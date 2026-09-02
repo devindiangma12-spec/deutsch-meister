@@ -1,0 +1,20 @@
+{
+  "testuser@example.com": {
+    "email": "testuser@example.com",
+    "name": "Test User",
+    "password": "$2b$10$DkHqedYUwKSnYfybL1juFumHwdA84Nl3qPsP/3cGbEeyaWQmCOUhC",
+    "createdAt": "2026-09-01T19:00:01.287Z"
+  },
+  "demo@deutschmeister.com": {
+    "email": "demo@deutschmeister.com",
+    "name": "Demo Learner",
+    "password": "$2b$10$Tu73lYhozxXjK8zKM4Mk/OZBP/nkL7JRNSYHKmXVFbMUFj7j2pTc2",
+    "createdAt": "2026-09-01T19:02:35.702Z"
+  },
+  "test@example.com": {
+    "email": "test@example.com",
+    "name": "dev",
+    "password": "$2b$10$mhnzlFteeBnZOPUu/P3XPe6/w200JS9PzDi1g/2raZ6bx54PCvRJq",
+    "createdAt": "2026-09-02T18:32:30.598Z"
+  }
+}

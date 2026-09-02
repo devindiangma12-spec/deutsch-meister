@@ -1,0 +1,57 @@
+{
+  "testuser@example.com": {
+    "currentLevel": null,
+    "hasCompletedPlacement": false,
+    "unlockedLevels": [],
+    "userProgress": {},
+    "cardStats": {},
+    "streak": 0,
+    "lastVisit": "2026-09-01T19:00:01.288Z"
+  },
+  "demo@deutschmeister.com": {
+    "currentLevel": "A1",
+    "hasCompletedPlacement": true,
+    "unlockedLevels": [
+      "A1",
+      "A2",
+      "B1"
+    ],
+    "userProgress": {
+      "a1-greetings": {
+        "completed": true,
+        "score": 95,
+        "lastAttempted": "2026-09-01T19:02:35.710Z"
+      },
+      "a1-pronouns": {
+        "completed": true,
+        "score": 85,
+        "lastAttempted": "2026-09-01T19:02:35.710Z"
+      }
+    },
+    "cardStats": {
+      "hello": {
+        "interval": 3,
+        "ease": 2.5,
+        "nextReview": "2026-09-04T19:02:35.710Z"
+      },
+      "goodbye": {
+        "interval": 1,
+        "ease": 2,
+        "nextReview": "2026-09-02T19:02:35.710Z"
+      }
+    },
+    "streak": 5,
+    "lastVisit": "2026-09-01T19:02:35.710Z"
+  },
+  "test@example.com": {
+    "currentLevel": "A1",
+    "hasCompletedPlacement": true,
+    "unlockedLevels": [
+      "A1"
+    ],
+    "userProgress": {},
+    "cardStats": {},
+    "streak": 0,
+    "lastVisit": "2026-09-02T18:50:04.677Z"
+  }
+}

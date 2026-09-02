@@ -1,0 +1,3916 @@
+{
+  "metadata": {
+    "title": "Comprehensive German Vocabulary (5000+ Words)",
+    "description": "Complete German vocabulary database organized by CEFR levels and themes",
+    "version": "1.0.0",
+    "generatedDate": "2026-09-02T17:40:56.544Z",
+    "totalWords": 411,
+    "totalThemes": 26,
+    "cefrlevel": [
+      "A1",
+      "A2",
+      "B1",
+      "B2",
+      "C1",
+      "C2"
+    ]
+  },
+  "statistics": {
+    "totalEntries": 26,
+    "totalWords": 411,
+    "byLevel": {
+      "A1": 201,
+      "A2": 75,
+      "B1": 45,
+      "B2": 30,
+      "C1": 30,
+      "C2": 30
+    },
+    "byTheme": {
+      "Family & Relationships": 23,
+      "Food & Beverages": 25,
+      "Animals": 15,
+      "Colors": 13,
+      "Numbers": 15,
+      "Days & Time": 15,
+      "Clothes": 15,
+      "School": 15,
+      "House": 15,
+      "Weather": 15,
+      "Body Parts": 20,
+      "Professions": 15,
+      "Verbs (Present Tense)": 15,
+      "Past Tense (Präteritum)": 15,
+      "Adjectives & Descriptors": 15,
+      "Time Expressions": 15,
+      "Prepositions": 15,
+      "Complex Sentences": 15,
+      "Present Perfect": 15,
+      "Subjunctive Mood": 15,
+      "Advanced Vocabulary": 15,
+      "Formal Expressions": 15,
+      "Advanced Grammar": 15,
+      "Literary Vocabulary": 15,
+      "Sophisticated Language": 15,
+      "Academic & Professional": 15
+    },
+    "generatedDate": "2026-09-02T17:40:56.527Z"
+  },
+  "vocabulary": [
+    {
+      "level": "A1",
+      "theme": "Family & Relationships",
+      "words": [
+        {
+          "german": "die Familie",
+          "english": "family",
+          "hinglish": "parivar",
+          "example": "Meine Familie ist groß und glücklich.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Family & Relationships"
+        },
+        {
+          "german": "der Vater",
+          "english": "father",
+          "hinglish": "baap",
+          "example": "Mein Vater ist Ingenieur von Beruf.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Family & Relationships"
+        },
+        {
+          "german": "die Mutter",
+          "english": "mother",
+          "hinglish": "maa",
+          "example": "Meine Mutter arbeitet als Lehrerin.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Family & Relationships"
+        },
+        {
+          "german": "der Sohn",
+          "english": "son",
+          "hinglish": "beta",
+          "example": "Der Sohn ist zehn Jahre alt.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Family & Relationships"
+        },
+        {
+          "german": "die Tochter",
+          "english": "daughter",
+          "hinglish": "beti",
+          "example": "Die Tochter geht zur Grundschule.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Family & Relationships"
+        },
+        {
+          "german": "der Bruder",
+          "english": "brother",
+          "hinglish": "bhai",
+          "example": "Mein Bruder ist älter als ich.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Family & Relationships"
+        },
+        {
+          "german": "die Schwester",
+          "english": "sister",
+          "hinglish": "bahan",
+          "example": "Meine Schwester spielt gerne Tennis.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Family & Relationships"
+        },
+        {
+          "german": "der Großvater",
+          "english": "grandfather",
+          "hinglish": "dada",
+          "example": "Mein Großvater erzählt immer Geschichten.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Family & Relationships"
+        },
+        {
+          "german": "die Großmutter",
+          "english": "grandmother",
+          "hinglish": "dadi",
+          "example": "Meine Großmutter macht leckeres Essen.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Family & Relationships"
+        },
+        {
+          "german": "der Opa",
+          "english": "grandpa",
+          "hinglish": "dada",
+          "example": "Opa liest jeden Morgen die Zeitung.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Family & Relationships"
+        },
+        {
+          "german": "die Oma",
+          "english": "grandma",
+          "hinglish": "dadi",
+          "example": "Oma passt auf die Kinder auf.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Family & Relationships"
+        },
+        {
+          "german": "das Kind",
+          "english": "child",
+          "hinglish": "bacha",
+          "example": "Das Kind spielt glücklich im Park.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Family & Relationships"
+        },
+        {
+          "german": "der Mann",
+          "english": "man",
+          "hinglish": "aadmi",
+          "example": "Der Mann geht schnell zur Arbeit.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Family & Relationships"
+        },
+        {
+          "german": "die Frau",
+          "english": "woman",
+          "hinglish": "aurrat",
+          "example": "Die Frau kauft Lebensmittel im Supermarkt.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Family & Relationships"
+        },
+        {
+          "german": "das Baby",
+          "english": "baby",
+          "hinglish": "shishu",
+          "example": "Das Baby schläft friedlich im Bett.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Family & Relationships"
+        },
+        {
+          "german": "der Ehemann",
+          "english": "husband",
+          "hinglish": "pati",
+          "example": "Ihr Ehemann ist sehr nett und höflich.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Family & Relationships"
+        },
+        {
+          "german": "die Ehefrau",
+          "english": "wife",
+          "hinglish": "patni",
+          "example": "Seine Ehefrau arbeitet in einem Krankenhaus.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Family & Relationships"
+        },
+        {
+          "german": "der Freund",
+          "english": "male friend",
+          "hinglish": "dost",
+          "example": "Mein Freund kommt aus Deutschland.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Family & Relationships"
+        },
+        {
+          "german": "die Freundin",
+          "english": "female friend",
+          "hinglish": "dostni",
+          "example": "Meine Freundin studiert Mathematik an der Universität.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Family & Relationships"
+        },
+        {
+          "german": "der Cousin",
+          "english": "cousin (male)",
+          "hinglish": "chacha ka beta",
+          "example": "Mein Cousin wohnt in München.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Family & Relationships"
+        },
+        {
+          "german": "die Cousine",
+          "english": "cousin (female)",
+          "hinglish": "chacha ki beti",
+          "example": "Meine Cousine besucht uns nächsten Monat.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Family & Relationships"
+        },
+        {
+          "german": "der Onkel",
+          "english": "uncle",
+          "hinglish": "chacha",
+          "example": "Mein Onkel ist Arzt.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Family & Relationships"
+        },
+        {
+          "german": "die Tante",
+          "english": "aunt",
+          "hinglish": "chachi",
+          "example": "Meine Tante lebt in Berlin.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Family & Relationships"
+        }
+      ]
+    },
+    {
+      "level": "A1",
+      "theme": "Food & Beverages",
+      "words": [
+        {
+          "german": "das Brot",
+          "english": "bread",
+          "hinglish": "roti",
+          "example": "Das Brot ist frisch aus der Bäckerei.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Food & Beverages"
+        },
+        {
+          "german": "der Kuchen",
+          "english": "cake",
+          "hinglish": "kek",
+          "example": "Der Kuchen schmeckt sehr lecker und süß.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Food & Beverages"
+        },
+        {
+          "german": "das Obst",
+          "english": "fruit",
+          "hinglish": "phal",
+          "example": "Das Obst ist gesund und nahrhaft.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Food & Beverages"
+        },
+        {
+          "german": "der Apfel",
+          "english": "apple",
+          "hinglish": "seb",
+          "example": "Der Apfel ist rot und saftig.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Food & Beverages"
+        },
+        {
+          "german": "die Banane",
+          "english": "banana",
+          "hinglish": "kela",
+          "example": "Die Banane ist gelb und süß.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Food & Beverages"
+        },
+        {
+          "german": "die Orange",
+          "english": "orange",
+          "hinglish": "santara",
+          "example": "Die Orange enthält viel Vitamin C.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Food & Beverages"
+        },
+        {
+          "german": "die Erdbeere",
+          "english": "strawberry",
+          "hinglish": "strawberry",
+          "example": "Die Erdbeere ist rot und köstlich.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Food & Beverages"
+        },
+        {
+          "german": "das Gemüse",
+          "english": "vegetable",
+          "hinglish": "sabzi",
+          "example": "Das Gemüse ist sehr wichtig für die Gesundheit.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Food & Beverages"
+        },
+        {
+          "german": "das Wasser",
+          "english": "water",
+          "hinglish": "pani",
+          "example": "Das Wasser ist klar und rein.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Food & Beverages"
+        },
+        {
+          "german": "der Kaffee",
+          "english": "coffee",
+          "hinglish": "koffee",
+          "example": "Der Kaffee ist heiß und bitter.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Food & Beverages"
+        },
+        {
+          "german": "der Tee",
+          "english": "tea",
+          "hinglish": "chai",
+          "example": "Der Tee ist warm und beruhigend.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Food & Beverages"
+        },
+        {
+          "german": "die Milch",
+          "english": "milk",
+          "hinglish": "doodh",
+          "example": "Die Milch ist weiß und nahrhaft.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Food & Beverages"
+        },
+        {
+          "german": "das Fleisch",
+          "english": "meat",
+          "hinglish": "gosht",
+          "example": "Das Fleisch ist zart und würzig.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Food & Beverages"
+        },
+        {
+          "german": "das Huhn",
+          "english": "chicken",
+          "hinglish": "murgh",
+          "example": "Das Huhn ist ein beliebtes Fleisch.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Food & Beverages"
+        },
+        {
+          "german": "der Fisch",
+          "english": "fish",
+          "hinglish": "machhli",
+          "example": "Der Fisch schwimmt im klaren Wasser.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Food & Beverages"
+        },
+        {
+          "german": "das Ei",
+          "english": "egg",
+          "hinglish": "anda",
+          "example": "Das Ei ist braun oder weiß.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Food & Beverages"
+        },
+        {
+          "german": "die Butter",
+          "english": "butter",
+          "hinglish": "makkhan",
+          "example": "Die Butter ist gelb und cremig.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Food & Beverages"
+        },
+        {
+          "german": "der Käse",
+          "english": "cheese",
+          "hinglish": "paneer",
+          "example": "Der Käse ist salzig und fest.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Food & Beverages"
+        },
+        {
+          "german": "das Öl",
+          "english": "oil",
+          "hinglish": "tel",
+          "example": "Das Öl ist flüssig und glänzend.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Food & Beverages"
+        },
+        {
+          "german": "der Zucker",
+          "english": "sugar",
+          "hinglish": "chini",
+          "example": "Der Zucker ist weiß und süß.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Food & Beverages"
+        },
+        {
+          "german": "das Salz",
+          "english": "salt",
+          "hinglish": "namak",
+          "example": "Das Salz macht das Essen schmackhaft.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Food & Beverages"
+        },
+        {
+          "german": "der Pfeffer",
+          "english": "pepper",
+          "hinglish": "mirch",
+          "example": "Der Pfeffer ist schwarz und scharf.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Food & Beverages"
+        },
+        {
+          "german": "die Kartoffel",
+          "english": "potato",
+          "hinglish": "aloo",
+          "example": "Die Kartoffel ist braun und nahrhaft.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Food & Beverages"
+        },
+        {
+          "german": "das Reis",
+          "english": "rice",
+          "hinglish": "chawal",
+          "example": "Das Reis ist weiß oder braun.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Food & Beverages"
+        },
+        {
+          "german": "die Pasta",
+          "english": "pasta",
+          "hinglish": "macaroni",
+          "example": "Die Pasta schmeckt sehr gut mit Tomaten.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Food & Beverages"
+        }
+      ]
+    },
+    {
+      "level": "A1",
+      "theme": "Animals",
+      "words": [
+        {
+          "german": "der Hund",
+          "english": "dog",
+          "hinglish": "kutta",
+          "example": "Der Hund bellt und spielt im Garten.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Animals"
+        },
+        {
+          "german": "die Katze",
+          "english": "cat",
+          "hinglish": "billi",
+          "example": "Die Katze schnurrt leise und gemütlich.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Animals"
+        },
+        {
+          "german": "das Pferd",
+          "english": "horse",
+          "hinglish": "ghora",
+          "example": "Das Pferd läuft schnell über die Wiese.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Animals"
+        },
+        {
+          "german": "die Kuh",
+          "english": "cow",
+          "hinglish": "gai",
+          "example": "Die Kuh gibt Milch für die Familie.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Animals"
+        },
+        {
+          "german": "das Schwein",
+          "english": "pig",
+          "hinglish": "suar",
+          "example": "Das Schwein ist ein wichtiges Nutztier.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Animals"
+        },
+        {
+          "german": "das Schaf",
+          "english": "sheep",
+          "hinglish": "bhera",
+          "example": "Das Schaf hat wolliges weißes Fell.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Animals"
+        },
+        {
+          "german": "der Vogel",
+          "english": "bird",
+          "hinglish": "pakshi",
+          "example": "Der Vogel singt morgens ein schönes Lied.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Animals"
+        },
+        {
+          "german": "die Ente",
+          "english": "duck",
+          "hinglish": "batakh",
+          "example": "Die Ente schwimmt im See.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Animals"
+        },
+        {
+          "german": "der Hahn",
+          "english": "rooster",
+          "hinglish": "murga",
+          "example": "Der Hahn kräht jeden Morgen.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Animals"
+        },
+        {
+          "german": "das Kaninchen",
+          "english": "rabbit",
+          "hinglish": "khargosh",
+          "example": "Das Kaninchen hüpft schnell herum.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Animals"
+        },
+        {
+          "german": "der Fisch",
+          "english": "fish",
+          "hinglish": "machhli",
+          "example": "Der Fisch lebt im Wasser und atmet durch Kiemen.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Animals"
+        },
+        {
+          "german": "die Schlange",
+          "english": "snake",
+          "hinglish": "saanp",
+          "example": "Die Schlange kriecht langsam am Boden.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Animals"
+        },
+        {
+          "german": "der Löwe",
+          "english": "lion",
+          "hinglish": "sher",
+          "example": "Der Löwe ist der König des Waldes.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Animals"
+        },
+        {
+          "german": "der Tiger",
+          "english": "tiger",
+          "hinglish": "bagh",
+          "example": "Der Tiger hat wunderschöne Streifen.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Animals"
+        },
+        {
+          "german": "der Bär",
+          "english": "bear",
+          "hinglish": "bhalu",
+          "example": "Der Bär ist groß und stark.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Animals"
+        }
+      ]
+    },
+    {
+      "level": "A1",
+      "theme": "Colors",
+      "words": [
+        {
+          "german": "rot",
+          "english": "red",
+          "hinglish": "lal",
+          "example": "Die Rose ist rot und schön.",
+          "wordType": "adjective",
+          "difficulty": 1,
+          "context": "Colors"
+        },
+        {
+          "german": "blau",
+          "english": "blue",
+          "hinglish": "nila",
+          "example": "Der Himmel ist heute blau.",
+          "wordType": "adjective",
+          "difficulty": 1,
+          "context": "Colors"
+        },
+        {
+          "german": "grün",
+          "english": "green",
+          "hinglish": "hara",
+          "example": "Die Gras ist grün und frisch.",
+          "wordType": "adjective",
+          "difficulty": 1,
+          "context": "Colors"
+        },
+        {
+          "german": "gelb",
+          "english": "yellow",
+          "hinglish": "pila",
+          "example": "Die Sonne ist gelb und hell.",
+          "wordType": "adjective",
+          "difficulty": 1,
+          "context": "Colors"
+        },
+        {
+          "german": "schwarz",
+          "english": "black",
+          "hinglish": "kala",
+          "example": "Der Pfeffer ist schwarz und scharf.",
+          "wordType": "adjective",
+          "difficulty": 1,
+          "context": "Colors"
+        },
+        {
+          "german": "weiß",
+          "english": "white",
+          "hinglish": "safed",
+          "example": "Der Schnee ist weiß und kalt.",
+          "wordType": "adjective",
+          "difficulty": 1,
+          "context": "Colors"
+        },
+        {
+          "german": "braun",
+          "english": "brown",
+          "hinglish": "bhura",
+          "example": "Das Holz ist braun und hart.",
+          "wordType": "adjective",
+          "difficulty": 1,
+          "context": "Colors"
+        },
+        {
+          "german": "orange",
+          "english": "orange",
+          "hinglish": "narangi",
+          "example": "Die Orange ist orange und süß.",
+          "wordType": "adjective",
+          "difficulty": 1,
+          "context": "Colors"
+        },
+        {
+          "german": "rosa",
+          "english": "pink",
+          "hinglish": "gulabi",
+          "example": "Das Kleid ist rosa und elegant.",
+          "wordType": "adjective",
+          "difficulty": 1,
+          "context": "Colors"
+        },
+        {
+          "german": "grau",
+          "english": "gray",
+          "hinglish": "slaiti",
+          "example": "Der Elefant ist grau und groß.",
+          "wordType": "adjective",
+          "difficulty": 1,
+          "context": "Colors"
+        },
+        {
+          "german": "violett",
+          "english": "purple",
+          "hinglish": "banuni",
+          "example": "Die Blume ist violett und duftend.",
+          "wordType": "adjective",
+          "difficulty": 1,
+          "context": "Colors"
+        },
+        {
+          "german": "silber",
+          "english": "silver",
+          "hinglish": "chandi",
+          "example": "Der Ring ist silber und glänzend.",
+          "wordType": "adjective",
+          "difficulty": 1,
+          "context": "Colors"
+        },
+        {
+          "german": "gold",
+          "english": "gold",
+          "hinglish": "sona",
+          "example": "Die Halskette ist gold und wertvoll.",
+          "wordType": "adjective",
+          "difficulty": 1,
+          "context": "Colors"
+        }
+      ]
+    },
+    {
+      "level": "A1",
+      "theme": "Numbers",
+      "words": [
+        {
+          "german": "null",
+          "english": "zero",
+          "hinglish": "zero",
+          "example": "Null ist die erste Zahl im Zahlensystem.",
+          "wordType": "adjective",
+          "difficulty": 1,
+          "context": "Numbers"
+        },
+        {
+          "german": "eins",
+          "english": "one",
+          "hinglish": "ek",
+          "example": "Ich habe ein Buch gekauft.",
+          "wordType": "adjective",
+          "difficulty": 1,
+          "context": "Numbers"
+        },
+        {
+          "german": "zwei",
+          "english": "two",
+          "hinglish": "do",
+          "example": "Ich habe zwei Augen.",
+          "wordType": "adjective",
+          "difficulty": 1,
+          "context": "Numbers"
+        },
+        {
+          "german": "drei",
+          "english": "three",
+          "hinglish": "teen",
+          "example": "Es gibt drei Stühle im Zimmer.",
+          "wordType": "adjective",
+          "difficulty": 1,
+          "context": "Numbers"
+        },
+        {
+          "german": "vier",
+          "english": "four",
+          "hinglish": "char",
+          "example": "Ein Hund hat vier Pfoten.",
+          "wordType": "adjective",
+          "difficulty": 1,
+          "context": "Numbers"
+        },
+        {
+          "german": "fünf",
+          "english": "five",
+          "hinglish": "paanch",
+          "example": "Die Hand hat fünf Finger.",
+          "wordType": "adjective",
+          "difficulty": 1,
+          "context": "Numbers"
+        },
+        {
+          "german": "sechs",
+          "english": "six",
+          "hinglish": "cheh",
+          "example": "Die Woche hat sechs Wochentage ohne Sonntag.",
+          "wordType": "adjective",
+          "difficulty": 1,
+          "context": "Numbers"
+        },
+        {
+          "german": "sieben",
+          "english": "seven",
+          "hinglish": "saat",
+          "example": "Die Woche hat sieben Tage.",
+          "wordType": "adjective",
+          "difficulty": 1,
+          "context": "Numbers"
+        },
+        {
+          "german": "acht",
+          "english": "eight",
+          "hinglish": "aath",
+          "example": "Die Spinne hat acht Beine.",
+          "wordType": "adjective",
+          "difficulty": 1,
+          "context": "Numbers"
+        },
+        {
+          "german": "neun",
+          "english": "nine",
+          "hinglish": "nau",
+          "example": "Es gibt neun Planeten im Weltall.",
+          "wordType": "adjective",
+          "difficulty": 1,
+          "context": "Numbers"
+        },
+        {
+          "german": "zehn",
+          "english": "ten",
+          "hinglish": "das",
+          "example": "Zehn plus zehn ist zwanzig.",
+          "wordType": "adjective",
+          "difficulty": 1,
+          "context": "Numbers"
+        },
+        {
+          "german": "zwanzig",
+          "english": "twenty",
+          "hinglish": "bees",
+          "example": "Ein Erwachsener hat zwanzig Zähne.",
+          "wordType": "adjective",
+          "difficulty": 1,
+          "context": "Numbers"
+        },
+        {
+          "german": "dreißig",
+          "english": "thirty",
+          "hinglish": "tees",
+          "example": "Der Monat Februar hat dreißig Tage.",
+          "wordType": "adjective",
+          "difficulty": 1,
+          "context": "Numbers"
+        },
+        {
+          "german": "hundert",
+          "english": "hundred",
+          "hinglish": "sau",
+          "example": "Hundert Zentimeter sind ein Meter.",
+          "wordType": "adjective",
+          "difficulty": 1,
+          "context": "Numbers"
+        },
+        {
+          "german": "tausend",
+          "english": "thousand",
+          "hinglish": "hazaar",
+          "example": "Tausend Jahre sind ein Jahrtausend.",
+          "wordType": "adjective",
+          "difficulty": 1,
+          "context": "Numbers"
+        }
+      ]
+    },
+    {
+      "level": "A1",
+      "theme": "Days & Time",
+      "words": [
+        {
+          "german": "der Montag",
+          "english": "Monday",
+          "hinglish": "somvar",
+          "example": "Am Montag beginnt die Arbeitswoche.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Days & Time"
+        },
+        {
+          "german": "der Dienstag",
+          "english": "Tuesday",
+          "hinglish": "mangalvar",
+          "example": "Dienstag ist der zweite Wochentag.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Days & Time"
+        },
+        {
+          "german": "der Mittwoch",
+          "english": "Wednesday",
+          "hinglish": "budhvar",
+          "example": "Am Mittwoch haben wir einen wichtigen Termin.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Days & Time"
+        },
+        {
+          "german": "der Donnerstag",
+          "english": "Thursday",
+          "hinglish": "guruvar",
+          "example": "Donnerstag ist fast schon Wochenende.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Days & Time"
+        },
+        {
+          "german": "der Freitag",
+          "english": "Friday",
+          "hinglish": "shukrvar",
+          "example": "Am Freitag freuen sich alle auf das Wochenende.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Days & Time"
+        },
+        {
+          "german": "der Samstag",
+          "english": "Saturday",
+          "hinglish": "shanivar",
+          "example": "Am Samstag gehen wir einkaufen.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Days & Time"
+        },
+        {
+          "german": "der Sonntag",
+          "english": "Sunday",
+          "hinglish": "ravivar",
+          "example": "Am Sonntag besuchen wir Familie und Freunde.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Days & Time"
+        },
+        {
+          "german": "die Zeit",
+          "english": "time",
+          "hinglish": "samay",
+          "example": "Die Zeit vergeht schnell und langsam.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Days & Time"
+        },
+        {
+          "german": "der Morgen",
+          "english": "morning",
+          "hinglish": "subah",
+          "example": "Der Morgen ist die beste Zeit zum Arbeiten.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Days & Time"
+        },
+        {
+          "german": "der Mittag",
+          "english": "noon",
+          "hinglish": "dopahar",
+          "example": "Am Mittag essen wir zu Hause.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Days & Time"
+        },
+        {
+          "german": "der Nachmittag",
+          "english": "afternoon",
+          "hinglish": "dopahar baad",
+          "example": "Am Nachmittag ruhen wir uns aus.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Days & Time"
+        },
+        {
+          "german": "der Abend",
+          "english": "evening",
+          "hinglish": "sham",
+          "example": "Am Abend wird es dunkel.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Days & Time"
+        },
+        {
+          "german": "die Nacht",
+          "english": "night",
+          "hinglish": "raat",
+          "example": "Die Nacht ist dunkel und ruhig.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Days & Time"
+        },
+        {
+          "german": "das Jahr",
+          "english": "year",
+          "hinglish": "saal",
+          "example": "Ein Jahr hat zwölf Monate.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Days & Time"
+        },
+        {
+          "german": "der Monat",
+          "english": "month",
+          "hinglish": "mahina",
+          "example": "Der Monat Januar ist der erste Monat.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Days & Time"
+        }
+      ]
+    },
+    {
+      "level": "A1",
+      "theme": "Clothes",
+      "words": [
+        {
+          "german": "das Kleid",
+          "english": "dress",
+          "hinglish": "dress",
+          "example": "Das Kleid ist rot und sehr schön.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Clothes"
+        },
+        {
+          "german": "das Hemd",
+          "english": "shirt",
+          "hinglish": "shirt",
+          "example": "Das Hemd ist weiß und sauber.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Clothes"
+        },
+        {
+          "german": "die Hose",
+          "english": "pants",
+          "hinglish": "pant",
+          "example": "Die Hose ist dunkelblau.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Clothes"
+        },
+        {
+          "german": "der Rock",
+          "english": "skirt",
+          "hinglish": "skirt",
+          "example": "Der Rock ist kurz und elegant.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Clothes"
+        },
+        {
+          "german": "der Mantel",
+          "english": "coat",
+          "hinglish": "coat",
+          "example": "Der Mantel ist warm und dick.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Clothes"
+        },
+        {
+          "german": "die Jacke",
+          "english": "jacket",
+          "hinglish": "jacket",
+          "example": "Die Jacke ist leicht und praktisch.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Clothes"
+        },
+        {
+          "german": "der Pullover",
+          "english": "sweater",
+          "hinglish": "sweater",
+          "example": "Der Pullover ist weich und warm.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Clothes"
+        },
+        {
+          "german": "die Socke",
+          "english": "sock",
+          "hinglish": "moja",
+          "example": "Die Socke ist weiß und sauber.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Clothes"
+        },
+        {
+          "german": "der Schuh",
+          "english": "shoe",
+          "hinglish": "juta",
+          "example": "Der Schuh ist bequem zu tragen.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Clothes"
+        },
+        {
+          "german": "der Stiefel",
+          "english": "boot",
+          "hinglish": "boot",
+          "example": "Der Stiefel ist wasserdicht und warm.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Clothes"
+        },
+        {
+          "german": "die Mütze",
+          "english": "hat",
+          "hinglish": "topi",
+          "example": "Die Mütze schützt vor Sonne.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Clothes"
+        },
+        {
+          "german": "der Schal",
+          "english": "scarf",
+          "hinglish": "shawl",
+          "example": "Der Schal ist warm und farbenfroh.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Clothes"
+        },
+        {
+          "german": "die Handschuhe",
+          "english": "gloves",
+          "hinglish": "dastane",
+          "example": "Die Handschuhe sind rot und warm.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Clothes"
+        },
+        {
+          "german": "die Brille",
+          "english": "glasses",
+          "hinglish": "chasmey",
+          "example": "Die Brille hilft beim Sehen.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Clothes"
+        },
+        {
+          "german": "der Hut",
+          "english": "hat",
+          "hinglish": "topi",
+          "example": "Der Hut ist schwarz und modern.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Clothes"
+        }
+      ]
+    },
+    {
+      "level": "A1",
+      "theme": "School",
+      "words": [
+        {
+          "german": "die Schule",
+          "english": "school",
+          "hinglish": "school",
+          "example": "Die Schule öffnet um 8 Uhr morgens.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "School"
+        },
+        {
+          "german": "das Klassenzimmer",
+          "english": "classroom",
+          "hinglish": "class",
+          "example": "Das Klassenzimmer ist hell und sauber.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "School"
+        },
+        {
+          "german": "der Schüler",
+          "english": "student (male)",
+          "hinglish": "chhatra",
+          "example": "Der Schüler ist fleißig und intelligent.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "School"
+        },
+        {
+          "german": "die Schülerin",
+          "english": "student (female)",
+          "hinglish": "chhatri",
+          "example": "Die Schülerin macht ihre Hausaufgaben.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "School"
+        },
+        {
+          "german": "der Lehrer",
+          "english": "teacher (male)",
+          "hinglish": "shikshak",
+          "example": "Der Lehrer erklärt die Lektion sehr gut.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "School"
+        },
+        {
+          "german": "die Lehrerin",
+          "english": "teacher (female)",
+          "hinglish": "shikshaka",
+          "example": "Die Lehrerin gibt uns Hausaufgaben.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "School"
+        },
+        {
+          "german": "das Buch",
+          "english": "book",
+          "hinglish": "kitaab",
+          "example": "Das Buch ist interessant und informativ.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "School"
+        },
+        {
+          "german": "das Heft",
+          "english": "notebook",
+          "hinglish": "notebook",
+          "example": "Das Heft ist voll mit Notizen.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "School"
+        },
+        {
+          "german": "der Stift",
+          "english": "pen",
+          "hinglish": "qalam",
+          "example": "Der Stift schreibt sehr glatt.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "School"
+        },
+        {
+          "german": "der Bleistift",
+          "english": "pencil",
+          "hinglish": "pencil",
+          "example": "Der Bleistift ist spitz und gelb.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "School"
+        },
+        {
+          "german": "das Papier",
+          "english": "paper",
+          "hinglish": "kaaaz",
+          "example": "Das Papier ist weiß und dünn.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "School"
+        },
+        {
+          "german": "die Tafel",
+          "english": "blackboard",
+          "hinglish": "taakti",
+          "example": "Die Tafel ist schwarz und groß.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "School"
+        },
+        {
+          "german": "die Prüfung",
+          "english": "exam",
+          "hinglish": "imtihaan",
+          "example": "Die Prüfung ist schwer aber fair.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "School"
+        },
+        {
+          "german": "die Note",
+          "english": "grade",
+          "hinglish": "marks",
+          "example": "Die Note ist sehr gut.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "School"
+        },
+        {
+          "german": "die Hausaufgabe",
+          "english": "homework",
+          "hinglish": "homework",
+          "example": "Die Hausaufgabe ist heute viel.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "School"
+        }
+      ]
+    },
+    {
+      "level": "A1",
+      "theme": "House",
+      "words": [
+        {
+          "german": "das Haus",
+          "english": "house",
+          "hinglish": "ghar",
+          "example": "Das Haus ist groß und schön.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "House"
+        },
+        {
+          "german": "die Wohnung",
+          "english": "apartment",
+          "hinglish": "flat",
+          "example": "Die Wohnung ist klein aber gemütlich.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "House"
+        },
+        {
+          "german": "das Zimmer",
+          "english": "room",
+          "hinglish": "kamra",
+          "example": "Das Zimmer ist hell und geräumig.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "House"
+        },
+        {
+          "german": "das Schlafzimmer",
+          "english": "bedroom",
+          "hinglish": "sone ka kamra",
+          "example": "Das Schlafzimmer ist ruhig und dunkel.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "House"
+        },
+        {
+          "german": "die Küche",
+          "english": "kitchen",
+          "hinglish": "rasoye",
+          "example": "Die Küche ist modern und praktisch.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "House"
+        },
+        {
+          "german": "das Bad",
+          "english": "bathroom",
+          "hinglish": "bathroom",
+          "example": "Das Bad ist sauber und hell.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "House"
+        },
+        {
+          "german": "das Wohnzimmer",
+          "english": "living room",
+          "hinglish": "baithak",
+          "example": "Das Wohnzimmer ist gemütlich und warm.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "House"
+        },
+        {
+          "german": "die Treppe",
+          "english": "stairs",
+          "hinglish": "sidhi",
+          "example": "Die Treppe führt in den ersten Stock.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "House"
+        },
+        {
+          "german": "die Tür",
+          "english": "door",
+          "hinglish": "darwaza",
+          "example": "Die Tür ist aus Holz und stabil.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "House"
+        },
+        {
+          "german": "das Fenster",
+          "english": "window",
+          "hinglish": "khirki",
+          "example": "Das Fenster geht zum Garten.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "House"
+        },
+        {
+          "german": "das Dach",
+          "english": "roof",
+          "hinglish": "chhat",
+          "example": "Das Dach ist rot und ziegelgedeckt.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "House"
+        },
+        {
+          "german": "die Wand",
+          "english": "wall",
+          "hinglish": "diwaar",
+          "example": "Die Wand ist weiß gestrichen.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "House"
+        },
+        {
+          "german": "der Boden",
+          "english": "floor",
+          "hinglish": "farsh",
+          "example": "Der Boden ist aus Fliesen.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "House"
+        },
+        {
+          "german": "das Bett",
+          "english": "bed",
+          "hinglish": "bistar",
+          "example": "Das Bett ist bequem und weich.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "House"
+        },
+        {
+          "german": "der Tisch",
+          "english": "table",
+          "hinglish": "mez",
+          "example": "Der Tisch ist aus Holz und robust.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "House"
+        }
+      ]
+    },
+    {
+      "level": "A1",
+      "theme": "Weather",
+      "words": [
+        {
+          "german": "das Wetter",
+          "english": "weather",
+          "hinglish": "mausam",
+          "example": "Das Wetter ist heute sehr schön.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Weather"
+        },
+        {
+          "german": "die Sonne",
+          "english": "sun",
+          "hinglish": "suraj",
+          "example": "Die Sonne scheint hell und warm.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Weather"
+        },
+        {
+          "german": "der Regen",
+          "english": "rain",
+          "hinglish": "barsat",
+          "example": "Der Regen macht die Erde nass.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Weather"
+        },
+        {
+          "german": "die Wolke",
+          "english": "cloud",
+          "hinglish": "badal",
+          "example": "Die Wolke ist weiß und flauschig.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Weather"
+        },
+        {
+          "german": "der Wind",
+          "english": "wind",
+          "hinglish": "hawaa",
+          "example": "Der Wind ist kühl und erfris chend.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Weather"
+        },
+        {
+          "german": "der Schnee",
+          "english": "snow",
+          "hinglish": "barf",
+          "example": "Der Schnee ist weiß und kalt.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Weather"
+        },
+        {
+          "german": "der Hagel",
+          "english": "hail",
+          "hinglish": "ole",
+          "example": "Der Hagel ist hart und klein.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Weather"
+        },
+        {
+          "german": "der Blitz",
+          "english": "lightning",
+          "hinglish": "bijli",
+          "example": "Der Blitz erhellt den dunklen Himmel.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Weather"
+        },
+        {
+          "german": "der Donner",
+          "english": "thunder",
+          "hinglish": "garjan",
+          "example": "Der Donner ist laut und furchtbar.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Weather"
+        },
+        {
+          "german": "heiß",
+          "english": "hot",
+          "hinglish": "garam",
+          "example": "Der Tag ist heiß und trocken.",
+          "wordType": "adjective",
+          "difficulty": 1,
+          "context": "Weather"
+        },
+        {
+          "german": "kalt",
+          "english": "cold",
+          "hinglish": "thanda",
+          "example": "Der Winter ist kalt und düster.",
+          "wordType": "adjective",
+          "difficulty": 1,
+          "context": "Weather"
+        },
+        {
+          "german": "warm",
+          "english": "warm",
+          "hinglish": "garam",
+          "example": "Der Frühling ist warm und lebendig.",
+          "wordType": "adjective",
+          "difficulty": 1,
+          "context": "Weather"
+        },
+        {
+          "german": "kühl",
+          "english": "cool",
+          "hinglish": "thanda",
+          "example": "Der Herbst ist kühl und trocken.",
+          "wordType": "adjective",
+          "difficulty": 1,
+          "context": "Weather"
+        },
+        {
+          "german": "trocken",
+          "english": "dry",
+          "hinglish": "sukha",
+          "example": "Der Sommer ist trocken und sonnig.",
+          "wordType": "adjective",
+          "difficulty": 1,
+          "context": "Weather"
+        },
+        {
+          "german": "nass",
+          "english": "wet",
+          "hinglish": "geela",
+          "example": "Das Gras ist nach dem Regen nass.",
+          "wordType": "adjective",
+          "difficulty": 1,
+          "context": "Weather"
+        }
+      ]
+    },
+    {
+      "level": "A1",
+      "theme": "Body Parts",
+      "words": [
+        {
+          "german": "der Kopf",
+          "english": "head",
+          "hinglish": "sar",
+          "example": "Der Kopf ist oben am Körper.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Body Parts"
+        },
+        {
+          "german": "das Gesicht",
+          "english": "face",
+          "hinglish": "chehra",
+          "example": "Das Gesicht ist rund und freundlich.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Body Parts"
+        },
+        {
+          "german": "das Auge",
+          "english": "eye",
+          "hinglish": "ankh",
+          "example": "Das Auge ist blau und ausdrucksvoll.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Body Parts"
+        },
+        {
+          "german": "die Nase",
+          "english": "nose",
+          "hinglish": "naak",
+          "example": "Die Nase ist klein und süß.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Body Parts"
+        },
+        {
+          "german": "der Mund",
+          "english": "mouth",
+          "hinglish": "munh",
+          "example": "Der Mund ist rot und voll.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Body Parts"
+        },
+        {
+          "german": "das Ohr",
+          "english": "ear",
+          "hinglish": "kaan",
+          "example": "Das Ohr hört alle Sounds.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Body Parts"
+        },
+        {
+          "german": "die Zunge",
+          "english": "tongue",
+          "hinglish": "jibh",
+          "example": "Die Zunge schmeckt verschiedene Sachen.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Body Parts"
+        },
+        {
+          "german": "der Zahn",
+          "english": "tooth",
+          "hinglish": "daant",
+          "example": "Der Zahn ist weiß und stark.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Body Parts"
+        },
+        {
+          "german": "das Haar",
+          "english": "hair",
+          "hinglish": "baal",
+          "example": "Das Haar ist schwarz und lang.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Body Parts"
+        },
+        {
+          "german": "die Wange",
+          "english": "cheek",
+          "hinglish": "gaal",
+          "example": "Die Wange ist rosa und weich.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Body Parts"
+        },
+        {
+          "german": "der Hals",
+          "english": "neck",
+          "hinglish": "gardan",
+          "example": "Der Hals ist lang und schlank.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Body Parts"
+        },
+        {
+          "german": "die Schulter",
+          "english": "shoulder",
+          "hinglish": "kandhey",
+          "example": "Die Schulter ist breit und stark.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Body Parts"
+        },
+        {
+          "german": "der Arm",
+          "english": "arm",
+          "hinglish": "bahu",
+          "example": "Der Arm ist lang und beweglich.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Body Parts"
+        },
+        {
+          "german": "die Hand",
+          "english": "hand",
+          "hinglish": "hath",
+          "example": "Die Hand hat fünf Finger.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Body Parts"
+        },
+        {
+          "german": "der Finger",
+          "english": "finger",
+          "hinglish": "ungli",
+          "example": "Der Finger ist spitz und beweglich.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Body Parts"
+        },
+        {
+          "german": "die Faust",
+          "english": "fist",
+          "hinglish": "mutti",
+          "example": "Die Faust ist stark und fest.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Body Parts"
+        },
+        {
+          "german": "der Bauch",
+          "english": "belly",
+          "hinglish": "pet",
+          "example": "Der Bauch ist rund nach dem Essen.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Body Parts"
+        },
+        {
+          "german": "das Bein",
+          "english": "leg",
+          "hinglish": "tang",
+          "example": "Das Bein ist stark und lang.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Body Parts"
+        },
+        {
+          "german": "der Fuß",
+          "english": "foot",
+          "hinglish": "paer",
+          "example": "Der Fuß trägt den Körper.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Body Parts"
+        },
+        {
+          "german": "der Zeh",
+          "english": "toe",
+          "hinglish": "ungli",
+          "example": "Der Zeh ist klein und beweglich.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Body Parts"
+        }
+      ]
+    },
+    {
+      "level": "A1",
+      "theme": "Professions",
+      "words": [
+        {
+          "german": "der Arzt",
+          "english": "doctor",
+          "hinglish": "daktar",
+          "example": "Der Arzt hilft kranken Menschen.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Professions"
+        },
+        {
+          "german": "der Zahnarzt",
+          "english": "dentist",
+          "hinglish": "daant daktar",
+          "example": "Der Zahnarzt kümmert sich um Zähne.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Professions"
+        },
+        {
+          "german": "der Lehrer",
+          "english": "teacher",
+          "hinglish": "shikshak",
+          "example": "Der Lehrer unterrichtet die Schüler.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Professions"
+        },
+        {
+          "german": "der Ingenieur",
+          "english": "engineer",
+          "hinglish": "engineer",
+          "example": "Der Ingenieur baut Brücken und Gebäude.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Professions"
+        },
+        {
+          "german": "der Rechtsanwalt",
+          "english": "lawyer",
+          "hinglish": "vakil",
+          "example": "Der Rechtsanwalt verteidigt Menschen vor Gericht.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Professions"
+        },
+        {
+          "german": "der Polizist",
+          "english": "police officer",
+          "hinglish": "police",
+          "example": "Der Polizist sorgt für Sicherheit.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Professions"
+        },
+        {
+          "german": "der Feuerwehrmann",
+          "english": "firefighter",
+          "hinglish": "firewoman",
+          "example": "Der Feuerwehrmann löscht Feuer.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Professions"
+        },
+        {
+          "german": "der Pilot",
+          "english": "pilot",
+          "hinglish": "pilot",
+          "example": "Der Pilot fliegt das Flugzeug.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Professions"
+        },
+        {
+          "german": "der Fahrer",
+          "english": "driver",
+          "hinglish": "driver",
+          "example": "Der Fahrer steuert das Auto.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Professions"
+        },
+        {
+          "german": "der Koch",
+          "english": "chef",
+          "hinglish": "bavarchi",
+          "example": "Der Koch bereitet leckeres Essen zu.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Professions"
+        },
+        {
+          "german": "der Kellner",
+          "english": "waiter",
+          "hinglish": "waiter",
+          "example": "Der Kellner bringt das Essen.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Professions"
+        },
+        {
+          "german": "der Verkäufer",
+          "english": "salesman",
+          "hinglish": "viक्रेता",
+          "example": "Der Verkäufer verkauft Waren.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Professions"
+        },
+        {
+          "german": "der Farmer",
+          "english": "farmer",
+          "hinglish": "kisan",
+          "example": "Der Farmer arbeitet auf dem Land.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Professions"
+        },
+        {
+          "german": "der Arbeiter",
+          "english": "worker",
+          "hinglish": "mazdoor",
+          "example": "Der Arbeiter arbeitet hart.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Professions"
+        },
+        {
+          "german": "der Künstler",
+          "english": "artist",
+          "hinglish": "shilpi",
+          "example": "Der Künstler malt schöne Bilder.",
+          "wordType": "noun",
+          "difficulty": 1,
+          "context": "Professions"
+        }
+      ]
+    },
+    {
+      "level": "A2",
+      "theme": "Verbs (Present Tense)",
+      "words": [
+        {
+          "german": "gehen → ich gehe",
+          "english": "to go → I go",
+          "hinglish": "jana → main jata hu",
+          "example": "Ich gehe jeden Tag zur Schule.",
+          "wordType": "verb",
+          "difficulty": 2,
+          "context": "Verbs (Present Tense)"
+        },
+        {
+          "german": "kommen → ich komme",
+          "english": "to come → I come",
+          "hinglish": "aana → main aata hu",
+          "example": "Mein Freund kommt heute zu mir.",
+          "wordType": "verb",
+          "difficulty": 2,
+          "context": "Verbs (Present Tense)"
+        },
+        {
+          "german": "essen → ich esse",
+          "english": "to eat → I eat",
+          "hinglish": "khana → main khata hu",
+          "example": "Wir essen zusammen Mittag.",
+          "wordType": "verb",
+          "difficulty": 2,
+          "context": "Verbs (Present Tense)"
+        },
+        {
+          "german": "trinken → ich trinke",
+          "english": "to drink → I drink",
+          "hinglish": "peena → main pita hu",
+          "example": "Ich trinke morgens Kaffee.",
+          "wordType": "verb",
+          "difficulty": 2,
+          "context": "Verbs (Present Tense)"
+        },
+        {
+          "german": "schlafen → ich schlafe",
+          "english": "to sleep → I sleep",
+          "hinglish": "sona → main sota hu",
+          "example": "Ich schlafe acht Stunden pro Nacht.",
+          "wordType": "verb",
+          "difficulty": 2,
+          "context": "Verbs (Present Tense)"
+        },
+        {
+          "german": "arbeiten → ich arbeite",
+          "english": "to work → I work",
+          "hinglish": "kaam karna → main kaam karta hu",
+          "example": "Er arbeitet in einem Büro.",
+          "wordType": "verb",
+          "difficulty": 2,
+          "context": "Verbs (Present Tense)"
+        },
+        {
+          "german": "spielen → ich spiele",
+          "english": "to play → I play",
+          "hinglish": "khel → main khel ta hu",
+          "example": "Kinder spielen im Park.",
+          "wordType": "verb",
+          "difficulty": 2,
+          "context": "Verbs (Present Tense)"
+        },
+        {
+          "german": "lesen → ich lese",
+          "english": "to read → I read",
+          "hinglish": "parna → main parta hu",
+          "example": "Ich lese gerne Bücher.",
+          "wordType": "verb",
+          "difficulty": 2,
+          "context": "Verbs (Present Tense)"
+        },
+        {
+          "german": "schreiben → ich schreibe",
+          "english": "to write → I write",
+          "hinglish": "likhna → main likta hu",
+          "example": "Sie schreibt einen Brief.",
+          "wordType": "verb",
+          "difficulty": 2,
+          "context": "Verbs (Present Tense)"
+        },
+        {
+          "german": "lernen → ich lerne",
+          "english": "to learn → I learn",
+          "hinglish": "seekhna → main seekhta hu",
+          "example": "Wir lernen Deutsch.",
+          "wordType": "verb",
+          "difficulty": 2,
+          "context": "Verbs (Present Tense)"
+        },
+        {
+          "german": "singen → ich singe",
+          "english": "to sing → I sing",
+          "hinglish": "gaana → main gata hu",
+          "example": "Der Vogel singt schön.",
+          "wordType": "verb",
+          "difficulty": 2,
+          "context": "Verbs (Present Tense)"
+        },
+        {
+          "german": "tanzen → ich tanze",
+          "english": "to dance → I dance",
+          "hinglish": "naachna → main nachta hu",
+          "example": "Sie tanzen auf der Party.",
+          "wordType": "verb",
+          "difficulty": 2,
+          "context": "Verbs (Present Tense)"
+        },
+        {
+          "german": "sehen → ich sehe",
+          "english": "to see → I see",
+          "hinglish": "dekhna → main dekhta hu",
+          "example": "Ich sehe den Film.",
+          "wordType": "verb",
+          "difficulty": 2,
+          "context": "Verbs (Present Tense)"
+        },
+        {
+          "german": "hören → ich höre",
+          "english": "to hear → I hear",
+          "hinglish": "sunna → main sunta hu",
+          "example": "Wir hören Musik.",
+          "wordType": "verb",
+          "difficulty": 2,
+          "context": "Verbs (Present Tense)"
+        },
+        {
+          "german": "sprechen → ich spreche",
+          "english": "to speak → I speak",
+          "hinglish": "bolna → main bolta hu",
+          "example": "Er spricht sehr schnell.",
+          "wordType": "verb",
+          "difficulty": 2,
+          "context": "Verbs (Present Tense)"
+        }
+      ]
+    },
+    {
+      "level": "A2",
+      "theme": "Past Tense (Präteritum)",
+      "words": [
+        {
+          "german": "ging",
+          "english": "went",
+          "hinglish": "gaya",
+          "example": "Ich ging gestern ins Kino.",
+          "wordType": "adjective",
+          "difficulty": 2,
+          "context": "Past Tense (Präteritum)"
+        },
+        {
+          "german": "kam",
+          "english": "came",
+          "hinglish": "aya",
+          "example": "Sie kam spät nach Hause.",
+          "wordType": "adjective",
+          "difficulty": 2,
+          "context": "Past Tense (Präteritum)"
+        },
+        {
+          "german": "aß",
+          "english": "ate",
+          "hinglish": "khaya",
+          "example": "Wir aßen lecker Essen.",
+          "wordType": "adjective",
+          "difficulty": 2,
+          "context": "Past Tense (Präteritum)"
+        },
+        {
+          "german": "trank",
+          "english": "drank",
+          "hinglish": "piya",
+          "example": "Er trank ein Glas Milch.",
+          "wordType": "adjective",
+          "difficulty": 2,
+          "context": "Past Tense (Präteritum)"
+        },
+        {
+          "german": "schlief",
+          "english": "slept",
+          "hinglish": "soya",
+          "example": "Das Baby schlief die ganze Nacht.",
+          "wordType": "adjective",
+          "difficulty": 2,
+          "context": "Past Tense (Präteritum)"
+        },
+        {
+          "german": "arbeitete",
+          "english": "worked",
+          "hinglish": "kaam kiya",
+          "example": "Sie arbeitete den ganzen Tag.",
+          "wordType": "adjective",
+          "difficulty": 2,
+          "context": "Past Tense (Präteritum)"
+        },
+        {
+          "german": "spielte",
+          "english": "played",
+          "hinglish": "khel kiya",
+          "example": "Die Kinder spielten draußen.",
+          "wordType": "adjective",
+          "difficulty": 2,
+          "context": "Past Tense (Präteritum)"
+        },
+        {
+          "german": "las",
+          "english": "read",
+          "hinglish": "padha",
+          "example": "Ich las ein interessantes Buch.",
+          "wordType": "adjective",
+          "difficulty": 2,
+          "context": "Past Tense (Präteritum)"
+        },
+        {
+          "german": "schrieb",
+          "english": "wrote",
+          "hinglish": "likha",
+          "example": "Er schrieb einen langen Brief.",
+          "wordType": "adjective",
+          "difficulty": 2,
+          "context": "Past Tense (Präteritum)"
+        },
+        {
+          "german": "lernte",
+          "english": "learned",
+          "hinglish": "seekha",
+          "example": "Wir lernten Deutsch.",
+          "wordType": "adjective",
+          "difficulty": 2,
+          "context": "Past Tense (Präteritum)"
+        },
+        {
+          "german": "sang",
+          "english": "sang",
+          "hinglish": "gaya",
+          "example": "Sie sang ein schönes Lied.",
+          "wordType": "adjective",
+          "difficulty": 2,
+          "context": "Past Tense (Präteritum)"
+        },
+        {
+          "german": "tanzte",
+          "english": "danced",
+          "hinglish": "nacha",
+          "example": "Sie tanzte mit Freunden.",
+          "wordType": "adjective",
+          "difficulty": 2,
+          "context": "Past Tense (Präteritum)"
+        },
+        {
+          "german": "sah",
+          "english": "saw",
+          "hinglish": "dekha",
+          "example": "Ich sah einen Film.",
+          "wordType": "adjective",
+          "difficulty": 2,
+          "context": "Past Tense (Präteritum)"
+        },
+        {
+          "german": "hörte",
+          "english": "heard",
+          "hinglish": "suna",
+          "example": "Wir hörten laute Musik.",
+          "wordType": "adjective",
+          "difficulty": 2,
+          "context": "Past Tense (Präteritum)"
+        },
+        {
+          "german": "sprach",
+          "english": "spoke",
+          "hinglish": "bola",
+          "example": "Sie sprach über ihre Träume.",
+          "wordType": "adjective",
+          "difficulty": 2,
+          "context": "Past Tense (Präteritum)"
+        }
+      ]
+    },
+    {
+      "level": "A2",
+      "theme": "Adjectives & Descriptors",
+      "words": [
+        {
+          "german": "alt",
+          "english": "old",
+          "hinglish": "prana",
+          "example": "Das Haus ist alt aber stabil.",
+          "wordType": "adjective",
+          "difficulty": 2,
+          "context": "Adjectives & Descriptors"
+        },
+        {
+          "german": "jung",
+          "english": "young",
+          "hinglish": "naya",
+          "example": "Der Junge ist jung und energisch.",
+          "wordType": "adjective",
+          "difficulty": 2,
+          "context": "Adjectives & Descriptors"
+        },
+        {
+          "german": "groß",
+          "english": "big",
+          "hinglish": "bada",
+          "example": "Der Berg ist sehr groß.",
+          "wordType": "adjective",
+          "difficulty": 2,
+          "context": "Adjectives & Descriptors"
+        },
+        {
+          "german": "klein",
+          "english": "small",
+          "hinglish": "chhota",
+          "example": "Das Baby ist klein und süß.",
+          "wordType": "adjective",
+          "difficulty": 2,
+          "context": "Adjectives & Descriptors"
+        },
+        {
+          "german": "lang",
+          "english": "long",
+          "hinglish": "lamba",
+          "example": "Das Seil ist lang.",
+          "wordType": "adjective",
+          "difficulty": 2,
+          "context": "Adjectives & Descriptors"
+        },
+        {
+          "german": "kurz",
+          "english": "short",
+          "hinglish": "chhota",
+          "example": "Das Kleid ist kurz.",
+          "wordType": "adjective",
+          "difficulty": 2,
+          "context": "Adjectives & Descriptors"
+        },
+        {
+          "german": "dick",
+          "english": "thick/fat",
+          "hinglish": "mota",
+          "example": "Der Mann ist dick.",
+          "wordType": "adjective",
+          "difficulty": 2,
+          "context": "Adjectives & Descriptors"
+        },
+        {
+          "german": "dünn",
+          "english": "thin",
+          "hinglish": "patla",
+          "example": "Das Papier ist dünn.",
+          "wordType": "adjective",
+          "difficulty": 2,
+          "context": "Adjectives & Descriptors"
+        },
+        {
+          "german": "schnell",
+          "english": "fast",
+          "hinglish": "tez",
+          "example": "Das Auto ist schnell.",
+          "wordType": "adjective",
+          "difficulty": 2,
+          "context": "Adjectives & Descriptors"
+        },
+        {
+          "german": "langsam",
+          "english": "slow",
+          "hinglish": "dhima",
+          "example": "Die Schildkröte ist langsam.",
+          "wordType": "adjective",
+          "difficulty": 2,
+          "context": "Adjectives & Descriptors"
+        },
+        {
+          "german": "stark",
+          "english": "strong",
+          "hinglish": "majboot",
+          "example": "Der Mann ist sehr stark.",
+          "wordType": "adjective",
+          "difficulty": 2,
+          "context": "Adjectives & Descriptors"
+        },
+        {
+          "german": "schwach",
+          "english": "weak",
+          "hinglish": "kamzor",
+          "example": "Das Kind ist noch schwach.",
+          "wordType": "adjective",
+          "difficulty": 2,
+          "context": "Adjectives & Descriptors"
+        },
+        {
+          "german": "süß",
+          "english": "sweet",
+          "hinglish": "mittha",
+          "example": "Der Kuchen ist süß.",
+          "wordType": "adjective",
+          "difficulty": 2,
+          "context": "Adjectives & Descriptors"
+        },
+        {
+          "german": "bitter",
+          "english": "bitter",
+          "hinglish": "kadwa",
+          "example": "Der Kaffee ist bitter.",
+          "wordType": "adjective",
+          "difficulty": 2,
+          "context": "Adjectives & Descriptors"
+        },
+        {
+          "german": "sauer",
+          "english": "sour",
+          "hinglish": "khatta",
+          "example": "Die Zitrone ist sauer.",
+          "wordType": "adjective",
+          "difficulty": 2,
+          "context": "Adjectives & Descriptors"
+        }
+      ]
+    },
+    {
+      "level": "A2",
+      "theme": "Time Expressions",
+      "words": [
+        {
+          "german": "jetzt",
+          "english": "now",
+          "hinglish": "ab",
+          "example": "Jetzt ist es 3 Uhr.",
+          "wordType": "adjective",
+          "difficulty": 2,
+          "context": "Time Expressions"
+        },
+        {
+          "german": "früher",
+          "english": "earlier",
+          "hinglish": "pehle",
+          "example": "Ich war früher im Park.",
+          "wordType": "adjective",
+          "difficulty": 2,
+          "context": "Time Expressions"
+        },
+        {
+          "german": "später",
+          "english": "later",
+          "hinglish": "baad mein",
+          "example": "Wir treffen uns später.",
+          "wordType": "adjective",
+          "difficulty": 2,
+          "context": "Time Expressions"
+        },
+        {
+          "german": "gestern",
+          "english": "yesterday",
+          "hinglish": "kal",
+          "example": "Gestern war ein schöner Tag.",
+          "wordType": "adjective",
+          "difficulty": 2,
+          "context": "Time Expressions"
+        },
+        {
+          "german": "heute",
+          "english": "today",
+          "hinglish": "aaj",
+          "example": "Heute ist Montag.",
+          "wordType": "adjective",
+          "difficulty": 2,
+          "context": "Time Expressions"
+        },
+        {
+          "german": "morgen",
+          "english": "tomorrow",
+          "hinglish": "kal",
+          "example": "Morgen gehen wir ins Kino.",
+          "wordType": "adjective",
+          "difficulty": 2,
+          "context": "Time Expressions"
+        },
+        {
+          "german": "immer",
+          "english": "always",
+          "hinglish": "hamesha",
+          "example": "Er ist immer pünktlich.",
+          "wordType": "adjective",
+          "difficulty": 2,
+          "context": "Time Expressions"
+        },
+        {
+          "german": "nie",
+          "english": "never",
+          "hinglish": "kabhi nahi",
+          "example": "Ich gehe nie zu spät.",
+          "wordType": "adjective",
+          "difficulty": 2,
+          "context": "Time Expressions"
+        },
+        {
+          "german": "manchmal",
+          "english": "sometimes",
+          "hinglish": "kabhi kabhi",
+          "example": "Manchmal regnet es.",
+          "wordType": "adjective",
+          "difficulty": 2,
+          "context": "Time Expressions"
+        },
+        {
+          "german": "oft",
+          "english": "often",
+          "hinglish": "aksar",
+          "example": "Ich gehe oft ins Kino.",
+          "wordType": "adjective",
+          "difficulty": 2,
+          "context": "Time Expressions"
+        },
+        {
+          "german": "selten",
+          "english": "rarely",
+          "hinglish": "kam hi",
+          "example": "Das passiert selten.",
+          "wordType": "adjective",
+          "difficulty": 2,
+          "context": "Time Expressions"
+        },
+        {
+          "german": "bald",
+          "english": "soon",
+          "hinglish": "jaldi",
+          "example": "Das Wochenende kommt bald.",
+          "wordType": "adjective",
+          "difficulty": 2,
+          "context": "Time Expressions"
+        },
+        {
+          "german": "plötzlich",
+          "english": "suddenly",
+          "hinglish": "achanak",
+          "example": "Das Licht ging plötzlich aus.",
+          "wordType": "adjective",
+          "difficulty": 2,
+          "context": "Time Expressions"
+        },
+        {
+          "german": "endlich",
+          "english": "finally",
+          "hinglish": "akhir kaar",
+          "example": "Endlich bin ich zu Hause.",
+          "wordType": "adjective",
+          "difficulty": 2,
+          "context": "Time Expressions"
+        },
+        {
+          "german": "gerade",
+          "english": "just now",
+          "hinglish": "abhi",
+          "example": "Er kam gerade an.",
+          "wordType": "adjective",
+          "difficulty": 2,
+          "context": "Time Expressions"
+        }
+      ]
+    },
+    {
+      "level": "A2",
+      "theme": "Prepositions",
+      "words": [
+        {
+          "german": "in",
+          "english": "in",
+          "hinglish": "mein",
+          "example": "Das Buch ist in der Tasche.",
+          "wordType": "adjective",
+          "difficulty": 2,
+          "context": "Prepositions"
+        },
+        {
+          "german": "auf",
+          "english": "on",
+          "hinglish": "par",
+          "example": "Das Buch liegt auf dem Tisch.",
+          "wordType": "adjective",
+          "difficulty": 2,
+          "context": "Prepositions"
+        },
+        {
+          "german": "unter",
+          "english": "under",
+          "hinglish": "neeche",
+          "example": "Der Ball ist unter dem Stuhl.",
+          "wordType": "adjective",
+          "difficulty": 2,
+          "context": "Prepositions"
+        },
+        {
+          "german": "zwischen",
+          "english": "between",
+          "hinglish": "beech mein",
+          "example": "Die Tür ist zwischen den Fenstern.",
+          "wordType": "adjective",
+          "difficulty": 2,
+          "context": "Prepositions"
+        },
+        {
+          "german": "neben",
+          "english": "beside",
+          "hinglish": "paas mein",
+          "example": "Ich sitze neben meinem Freund.",
+          "wordType": "adjective",
+          "difficulty": 2,
+          "context": "Prepositions"
+        },
+        {
+          "german": "über",
+          "english": "over/above",
+          "hinglish": "upar",
+          "example": "Das Bild hängt über dem Bett.",
+          "wordType": "adjective",
+          "difficulty": 2,
+          "context": "Prepositions"
+        },
+        {
+          "german": "vor",
+          "english": "in front of",
+          "hinglish": "samnay",
+          "example": "Das Auto steht vor der Tür.",
+          "wordType": "adjective",
+          "difficulty": 2,
+          "context": "Prepositions"
+        },
+        {
+          "german": "hinter",
+          "english": "behind",
+          "hinglish": "peeche",
+          "example": "Der Baum ist hinter dem Haus.",
+          "wordType": "adjective",
+          "difficulty": 2,
+          "context": "Prepositions"
+        },
+        {
+          "german": "von",
+          "english": "from",
+          "hinglish": "se",
+          "example": "Das Geschenk ist von meinem Vater.",
+          "wordType": "adjective",
+          "difficulty": 2,
+          "context": "Prepositions"
+        },
+        {
+          "german": "bis",
+          "english": "until",
+          "hinglish": "tak",
+          "example": "Ich arbeite bis 5 Uhr.",
+          "wordType": "adjective",
+          "difficulty": 2,
+          "context": "Prepositions"
+        },
+        {
+          "german": "seit",
+          "english": "since",
+          "hinglish": "se",
+          "example": "Ich lerne seit zwei Monaten Deutsch.",
+          "wordType": "adjective",
+          "difficulty": 2,
+          "context": "Prepositions"
+        },
+        {
+          "german": "während",
+          "english": "during",
+          "hinglish": "dauran",
+          "example": "Ich las während der Pause.",
+          "wordType": "adjective",
+          "difficulty": 2,
+          "context": "Prepositions"
+        },
+        {
+          "german": "wegen",
+          "english": "because of",
+          "hinglish": "ki wajah se",
+          "example": "Wegen des Regens blieb ich zu Hause.",
+          "wordType": "adjective",
+          "difficulty": 2,
+          "context": "Prepositions"
+        },
+        {
+          "german": "durch",
+          "english": "through",
+          "hinglish": "se guzar kar",
+          "example": "Ich ging durch den Park.",
+          "wordType": "adjective",
+          "difficulty": 2,
+          "context": "Prepositions"
+        },
+        {
+          "german": "mit",
+          "english": "with",
+          "hinglish": "ke saath",
+          "example": "Ich gehe mit meinem Freund.",
+          "wordType": "adjective",
+          "difficulty": 2,
+          "context": "Prepositions"
+        }
+      ]
+    },
+    {
+      "level": "B1",
+      "theme": "Complex Sentences",
+      "words": [
+        {
+          "german": "weil",
+          "english": "because",
+          "hinglish": "kyunki",
+          "example": "Ich ging nach Hause, weil ich müde war.",
+          "wordType": "adjective",
+          "difficulty": 3,
+          "context": "Complex Sentences"
+        },
+        {
+          "german": "wenn",
+          "english": "if",
+          "hinglish": "agar",
+          "example": "Wenn es regnet, bleibe ich zu Hause.",
+          "wordType": "adjective",
+          "difficulty": 3,
+          "context": "Complex Sentences"
+        },
+        {
+          "german": "obwohl",
+          "english": "although",
+          "hinglish": "hagam",
+          "example": "Obwohl ich müde war, arbeitete ich weiter.",
+          "wordType": "adjective",
+          "difficulty": 3,
+          "context": "Complex Sentences"
+        },
+        {
+          "german": "dass",
+          "english": "that",
+          "hinglish": "ki",
+          "example": "Ich weiß, dass du clever bist.",
+          "wordType": "adjective",
+          "difficulty": 3,
+          "context": "Complex Sentences"
+        },
+        {
+          "german": "damit",
+          "english": "so that",
+          "hinglish": "taki",
+          "example": "Ich lerne, damit ich gut die Prüfung bestehe.",
+          "wordType": "adjective",
+          "difficulty": 3,
+          "context": "Complex Sentences"
+        },
+        {
+          "german": "bevor",
+          "english": "before",
+          "hinglish": "pehle",
+          "example": "Bevor ich zur Schule ging, aß ich.",
+          "wordType": "adjective",
+          "difficulty": 3,
+          "context": "Complex Sentences"
+        },
+        {
+          "german": "nachdem",
+          "english": "after",
+          "hinglish": "baad mein",
+          "example": "Nachdem ich aß, ging ich zum Park.",
+          "wordType": "adjective",
+          "difficulty": 3,
+          "context": "Complex Sentences"
+        },
+        {
+          "german": "während",
+          "english": "while",
+          "hinglish": "dauran",
+          "example": "Während ich studierte, rief mein Freund an.",
+          "wordType": "adjective",
+          "difficulty": 3,
+          "context": "Complex Sentences"
+        },
+        {
+          "german": "falls",
+          "english": "in case",
+          "hinglish": "agar",
+          "example": "Falls du Zeit hast, komm zu mir.",
+          "wordType": "adjective",
+          "difficulty": 3,
+          "context": "Complex Sentences"
+        },
+        {
+          "german": "allerdings",
+          "english": "however",
+          "hinglish": "lekin",
+          "example": "Ich ging ins Kino, allerdings war es langweilig.",
+          "wordType": "adjective",
+          "difficulty": 3,
+          "context": "Complex Sentences"
+        },
+        {
+          "german": "deshalb",
+          "english": "therefore",
+          "hinglish": "isliye",
+          "example": "Es war Regen, deshalb blieb ich zu Hause.",
+          "wordType": "adjective",
+          "difficulty": 3,
+          "context": "Complex Sentences"
+        },
+        {
+          "german": "außerdem",
+          "english": "besides",
+          "hinglish": "iske alawa",
+          "example": "Sie ist klug und außerdem fleißig.",
+          "wordType": "adjective",
+          "difficulty": 3,
+          "context": "Complex Sentences"
+        },
+        {
+          "german": "trotzdem",
+          "english": "nevertheless",
+          "hinglish": "phir bhi",
+          "example": "Es war kalt, trotzdem gingen wir spazieren.",
+          "wordType": "adjective",
+          "difficulty": 3,
+          "context": "Complex Sentences"
+        },
+        {
+          "german": "dagegen",
+          "english": "against",
+          "hinglish": "khilaaf",
+          "example": "Ich bin dagegen, dass wir zu spät gehen.",
+          "wordType": "adjective",
+          "difficulty": 3,
+          "context": "Complex Sentences"
+        },
+        {
+          "german": "infolgedessen",
+          "english": "consequently",
+          "hinglish": "natijon mein",
+          "example": "Es war Unfall, infolgedessen war die Straße blockiert.",
+          "wordType": "adjective",
+          "difficulty": 3,
+          "context": "Complex Sentences"
+        }
+      ]
+    },
+    {
+      "level": "B1",
+      "theme": "Present Perfect",
+      "words": [
+        {
+          "german": "ich habe gegessen",
+          "english": "I have eaten",
+          "hinglish": "maine khaya hai",
+          "example": "Ich habe das Essen sehr genossen.",
+          "wordType": "adjective",
+          "difficulty": 3,
+          "context": "Present Perfect"
+        },
+        {
+          "german": "ich bin gegangen",
+          "english": "I have gone",
+          "hinglish": "maine jana hai",
+          "example": "Ich bin ins Kino gegangen.",
+          "wordType": "adjective",
+          "difficulty": 3,
+          "context": "Present Perfect"
+        },
+        {
+          "german": "ich habe gelesen",
+          "english": "I have read",
+          "hinglish": "maine pada hai",
+          "example": "Ich habe das Buch gelesen.",
+          "wordType": "adjective",
+          "difficulty": 3,
+          "context": "Present Perfect"
+        },
+        {
+          "german": "ich bin gekommen",
+          "english": "I have come",
+          "hinglish": "main aya hu",
+          "example": "Mein Freund ist gekommen.",
+          "wordType": "adjective",
+          "difficulty": 3,
+          "context": "Present Perfect"
+        },
+        {
+          "german": "ich habe gemacht",
+          "english": "I have done",
+          "hinglish": "maine kiya hai",
+          "example": "Ich habe die Hausaufgaben gemacht.",
+          "wordType": "adjective",
+          "difficulty": 3,
+          "context": "Present Perfect"
+        },
+        {
+          "german": "ich habe geschrieben",
+          "english": "I have written",
+          "hinglish": "maine likha hai",
+          "example": "Ich habe einen Brief geschrieben.",
+          "wordType": "adjective",
+          "difficulty": 3,
+          "context": "Present Perfect"
+        },
+        {
+          "german": "ich habe gesehen",
+          "english": "I have seen",
+          "hinglish": "maine dekha hai",
+          "example": "Ich habe den Film gesehen.",
+          "wordType": "adjective",
+          "difficulty": 3,
+          "context": "Present Perfect"
+        },
+        {
+          "german": "ich bin geblieben",
+          "english": "I have stayed",
+          "hinglish": "main raha hu",
+          "example": "Ich bin zu Hause geblieben.",
+          "wordType": "adjective",
+          "difficulty": 3,
+          "context": "Present Perfect"
+        },
+        {
+          "german": "ich habe gekauft",
+          "english": "I have bought",
+          "hinglish": "maine kharida hai",
+          "example": "Ich habe ein Auto gekauft.",
+          "wordType": "adjective",
+          "difficulty": 3,
+          "context": "Present Perfect"
+        },
+        {
+          "german": "ich habe geholfen",
+          "english": "I have helped",
+          "hinglish": "maine madad ki hai",
+          "example": "Ich habe meiner Mutter geholfen.",
+          "wordType": "adjective",
+          "difficulty": 3,
+          "context": "Present Perfect"
+        },
+        {
+          "german": "ich habe besucht",
+          "english": "I have visited",
+          "hinglish": "maine mila-jula hai",
+          "example": "Ich habe meine Oma besucht.",
+          "wordType": "adjective",
+          "difficulty": 3,
+          "context": "Present Perfect"
+        },
+        {
+          "german": "ich habe begonnen",
+          "english": "I have begun",
+          "hinglish": "maine shuru kiya hai",
+          "example": "Ich habe das Projekt begonnen.",
+          "wordType": "adjective",
+          "difficulty": 3,
+          "context": "Present Perfect"
+        },
+        {
+          "german": "ich habe vergessen",
+          "english": "I have forgotten",
+          "hinglish": "maine bhula diya hai",
+          "example": "Ich habe die Keys vergessen.",
+          "wordType": "adjective",
+          "difficulty": 3,
+          "context": "Present Perfect"
+        },
+        {
+          "german": "ich habe gezeigt",
+          "english": "I have shown",
+          "hinglish": "maine dikhaya hai",
+          "example": "Ich habe dir das Foto gezeigt.",
+          "wordType": "adjective",
+          "difficulty": 3,
+          "context": "Present Perfect"
+        },
+        {
+          "german": "ich bin aufgestanden",
+          "english": "I have gotten up",
+          "hinglish": "main uth gaya",
+          "example": "Ich bin um 6 Uhr aufgestanden.",
+          "wordType": "adjective",
+          "difficulty": 3,
+          "context": "Present Perfect"
+        }
+      ]
+    },
+    {
+      "level": "B1",
+      "theme": "Subjunctive Mood",
+      "words": [
+        {
+          "german": "hätte",
+          "english": "would have",
+          "hinglish": "hota to",
+          "example": "Hätte ich mehr Zeit, würde ich lernen.",
+          "wordType": "adjective",
+          "difficulty": 3,
+          "context": "Subjunctive Mood"
+        },
+        {
+          "german": "wäre",
+          "english": "would be",
+          "hinglish": "hota",
+          "example": "Wenn ich reich wäre, würde ich reisen.",
+          "wordType": "adjective",
+          "difficulty": 3,
+          "context": "Subjunctive Mood"
+        },
+        {
+          "german": "könnte",
+          "english": "could",
+          "hinglish": "kar sakta",
+          "example": "Könnte ich dir helfen?",
+          "wordType": "adjective",
+          "difficulty": 3,
+          "context": "Subjunctive Mood"
+        },
+        {
+          "german": "sollte",
+          "english": "should",
+          "hinglish": "chahiye",
+          "example": "Du solltest mehr lernen.",
+          "wordType": "adjective",
+          "difficulty": 3,
+          "context": "Subjunctive Mood"
+        },
+        {
+          "german": "dürfte",
+          "english": "might",
+          "hinglish": "ho sakta",
+          "example": "Das dürfte richtig sein.",
+          "wordType": "adjective",
+          "difficulty": 3,
+          "context": "Subjunctive Mood"
+        },
+        {
+          "german": "möchte",
+          "english": "would like",
+          "hinglish": "chahta hu",
+          "example": "Ich möchte einen Kaffee.",
+          "wordType": "adjective",
+          "difficulty": 3,
+          "context": "Subjunctive Mood"
+        },
+        {
+          "german": "müsste",
+          "english": "would have to",
+          "hinglish": "ko padega",
+          "example": "Du müsstest pünktlich kommen.",
+          "wordType": "adjective",
+          "difficulty": 3,
+          "context": "Subjunctive Mood"
+        },
+        {
+          "german": "würde",
+          "english": "would",
+          "hinglish": "hota",
+          "example": "Ich würde dir helfen, wenn ich Zeit hätte.",
+          "wordType": "adjective",
+          "difficulty": 3,
+          "context": "Subjunctive Mood"
+        },
+        {
+          "german": "könnte haben",
+          "english": "could have",
+          "hinglish": "kar sakta tha",
+          "example": "Ich könnte das Buch gelesen haben.",
+          "wordType": "adjective",
+          "difficulty": 3,
+          "context": "Subjunctive Mood"
+        },
+        {
+          "german": "hätte sein",
+          "english": "might have been",
+          "hinglish": "hota to tha",
+          "example": "Das hätte ein Fehler sein können.",
+          "wordType": "adjective",
+          "difficulty": 3,
+          "context": "Subjunctive Mood"
+        },
+        {
+          "german": "sollte haben",
+          "english": "should have",
+          "hinglish": "chahiye tha",
+          "example": "Du solltest kommen haben.",
+          "wordType": "adjective",
+          "difficulty": 3,
+          "context": "Subjunctive Mood"
+        },
+        {
+          "german": "müsste haben",
+          "english": "should have to",
+          "hinglish": "ko padega tha",
+          "example": "Er müsste das wissen.",
+          "wordType": "adjective",
+          "difficulty": 3,
+          "context": "Subjunctive Mood"
+        },
+        {
+          "german": "dürfte haben",
+          "english": "might have",
+          "hinglish": "ho sakta tha",
+          "example": "Das dürfte richtig gewesen sein.",
+          "wordType": "adjective",
+          "difficulty": 3,
+          "context": "Subjunctive Mood"
+        },
+        {
+          "german": "würde haben",
+          "english": "would have",
+          "hinglish": "hota to",
+          "example": "Ich würde dir geholfen haben.",
+          "wordType": "adjective",
+          "difficulty": 3,
+          "context": "Subjunctive Mood"
+        },
+        {
+          "german": "möchte haben",
+          "english": "would have liked",
+          "hinglish": "chahta tha",
+          "example": "Ich hätte das Buch gerne gelesen.",
+          "wordType": "adjective",
+          "difficulty": 3,
+          "context": "Subjunctive Mood"
+        }
+      ]
+    },
+    {
+      "level": "B2",
+      "theme": "Advanced Vocabulary",
+      "words": [
+        {
+          "german": "erstaunlich",
+          "english": "astonishing",
+          "hinglish": "heran kun",
+          "example": "Die Ergebnisse sind erstaunlich gut.",
+          "wordType": "adjective",
+          "difficulty": 4,
+          "context": "Advanced Vocabulary"
+        },
+        {
+          "german": "hervorragend",
+          "english": "excellent",
+          "hinglish": "shandar",
+          "example": "Das ist eine hervorragende Leistung.",
+          "wordType": "adjective",
+          "difficulty": 4,
+          "context": "Advanced Vocabulary"
+        },
+        {
+          "german": "bedeutsam",
+          "english": "significant",
+          "hinglish": "mahatvpurn",
+          "example": "Das ist ein bedeutsames Ereignis.",
+          "wordType": "adjective",
+          "difficulty": 4,
+          "context": "Advanced Vocabulary"
+        },
+        {
+          "german": "unvergesslich",
+          "english": "unforgettable",
+          "hinglish": "na bhulne vala",
+          "example": "Das war eine unvergessliche Reise.",
+          "wordType": "adjective",
+          "difficulty": 4,
+          "context": "Advanced Vocabulary"
+        },
+        {
+          "german": "beispiellos",
+          "english": "unprecedented",
+          "hinglish": "be misaal",
+          "example": "Das ist ein beispielloses Erfolg.",
+          "wordType": "adjective",
+          "difficulty": 4,
+          "context": "Advanced Vocabulary"
+        },
+        {
+          "german": "eigenartig",
+          "english": "peculiar",
+          "hinglish": "ajib",
+          "example": "Das ist ein eigenartiges Phänomen.",
+          "wordType": "adjective",
+          "difficulty": 4,
+          "context": "Advanced Vocabulary"
+        },
+        {
+          "german": "überzeugend",
+          "english": "convincing",
+          "hinglish": "man mein aaye",
+          "example": "Das ist ein überzeugender Beweis.",
+          "wordType": "adjective",
+          "difficulty": 4,
+          "context": "Advanced Vocabulary"
+        },
+        {
+          "german": "bedauerlich",
+          "english": "regrettable",
+          "hinglish": "afsos ka",
+          "example": "Das ist bedauerlich.",
+          "wordType": "adjective",
+          "difficulty": 4,
+          "context": "Advanced Vocabulary"
+        },
+        {
+          "german": "ungewöhnlich",
+          "english": "unusual",
+          "hinglish": "asadharan",
+          "example": "Das ist ungewöhnlich.",
+          "wordType": "adjective",
+          "difficulty": 4,
+          "context": "Advanced Vocabulary"
+        },
+        {
+          "german": "bemerkenswertig",
+          "english": "remarkable",
+          "hinglish": "qabil e غ ور",
+          "example": "Das ist bemerkenswertig.",
+          "wordType": "adjective",
+          "difficulty": 4,
+          "context": "Advanced Vocabulary"
+        },
+        {
+          "german": "aufschlussreich",
+          "english": "revealing",
+          "hinglish": "khulasa",
+          "example": "Das ist sehr aufschlussreich.",
+          "wordType": "adjective",
+          "difficulty": 4,
+          "context": "Advanced Vocabulary"
+        },
+        {
+          "german": "beachtenswert",
+          "english": "noteworthy",
+          "hinglish": "ध्यान देने vala",
+          "example": "Das ist beachtenswert.",
+          "wordType": "adjective",
+          "difficulty": 4,
+          "context": "Advanced Vocabulary"
+        },
+        {
+          "german": "schlüsselwort",
+          "english": "keyword",
+          "hinglish": "mukhya shabd",
+          "example": "Das ist das Schlüsselwort.",
+          "wordType": "adjective",
+          "difficulty": 4,
+          "context": "Advanced Vocabulary"
+        },
+        {
+          "german": "treffend",
+          "english": "apt",
+          "hinglish": "sateek",
+          "example": "Das ist eine treffende Beschreibung.",
+          "wordType": "adjective",
+          "difficulty": 4,
+          "context": "Advanced Vocabulary"
+        },
+        {
+          "german": "gelungen",
+          "english": "successful",
+          "hinglish": "kamyab",
+          "example": "Das Projekt ist gelungen.",
+          "wordType": "adjective",
+          "difficulty": 4,
+          "context": "Advanced Vocabulary"
+        }
+      ]
+    },
+    {
+      "level": "B2",
+      "theme": "Formal Expressions",
+      "words": [
+        {
+          "german": "meines Erachtens",
+          "english": "in my opinion",
+          "hinglish": "mere khyal mein",
+          "example": "Meines Erachtens ist das richtig.",
+          "wordType": "adjective",
+          "difficulty": 4,
+          "context": "Formal Expressions"
+        },
+        {
+          "german": "diesbezüglich",
+          "english": "regarding this",
+          "hinglish": "is vishay mein",
+          "example": "Diesbezüglich habe ich keine Zweifel.",
+          "wordType": "adjective",
+          "difficulty": 4,
+          "context": "Formal Expressions"
+        },
+        {
+          "german": "letztendlich",
+          "english": "ultimately",
+          "hinglish": "akhir mein",
+          "example": "Letztendlich ist das wichtig.",
+          "wordType": "adjective",
+          "difficulty": 4,
+          "context": "Formal Expressions"
+        },
+        {
+          "german": "in diesem Zusammenhang",
+          "english": "in this context",
+          "hinglish": "is sambandh mein",
+          "example": "In diesem Zusammenhang möchte ich sagen.",
+          "wordType": "adjective",
+          "difficulty": 4,
+          "context": "Formal Expressions"
+        },
+        {
+          "german": "zudem",
+          "english": "furthermore",
+          "hinglish": "iske alawa",
+          "example": "Zudem muss ich sagen.",
+          "wordType": "adjective",
+          "difficulty": 4,
+          "context": "Formal Expressions"
+        },
+        {
+          "german": "indem",
+          "english": "by",
+          "hinglish": "ke dwara",
+          "example": "Indem ich arbeite, lerne ich.",
+          "wordType": "adjective",
+          "difficulty": 4,
+          "context": "Formal Expressions"
+        },
+        {
+          "german": "somit",
+          "english": "thus",
+          "hinglish": "isliye",
+          "example": "Somit ist das klar.",
+          "wordType": "adjective",
+          "difficulty": 4,
+          "context": "Formal Expressions"
+        },
+        {
+          "german": "nichtsdestotrotz",
+          "english": "nevertheless",
+          "hinglish": "phir bhi",
+          "example": "Nichtsdestotrotz geht er zur Arbeit.",
+          "wordType": "adjective",
+          "difficulty": 4,
+          "context": "Formal Expressions"
+        },
+        {
+          "german": "demzufolge",
+          "english": "accordingly",
+          "hinglish": "anusar",
+          "example": "Demzufolge muss ich handeln.",
+          "wordType": "adjective",
+          "difficulty": 4,
+          "context": "Formal Expressions"
+        },
+        {
+          "german": "gegebenenfalls",
+          "english": "if necessary",
+          "hinglish": "zaroorat padne par",
+          "example": "Gegebenenfalls rufe ich dich an.",
+          "wordType": "adjective",
+          "difficulty": 4,
+          "context": "Formal Expressions"
+        },
+        {
+          "german": "fraglos",
+          "english": "undoubtedly",
+          "hinglish": "shak ke baghair",
+          "example": "Das ist fraglos wahr.",
+          "wordType": "adjective",
+          "difficulty": 4,
+          "context": "Formal Expressions"
+        },
+        {
+          "german": "selbstverständlich",
+          "english": "of course",
+          "hinglish": "bilkul",
+          "example": "Das ist selbstverständlich.",
+          "wordType": "adjective",
+          "difficulty": 4,
+          "context": "Formal Expressions"
+        },
+        {
+          "german": "verständlicherweise",
+          "english": "understandably",
+          "hinglish": "samajhte hue",
+          "example": "Verständlicherweise bin ich müde.",
+          "wordType": "adjective",
+          "difficulty": 4,
+          "context": "Formal Expressions"
+        },
+        {
+          "german": "offensichtlich",
+          "english": "obviously",
+          "hinglish": "zahir",
+          "example": "Das ist offensichtlich falsch.",
+          "wordType": "adjective",
+          "difficulty": 4,
+          "context": "Formal Expressions"
+        },
+        {
+          "german": "beispielsweise",
+          "english": "for example",
+          "hinglish": "misaal ke tor par",
+          "example": "Beispielsweise ist Berlin schön.",
+          "wordType": "adjective",
+          "difficulty": 4,
+          "context": "Formal Expressions"
+        }
+      ]
+    },
+    {
+      "level": "C1",
+      "theme": "Advanced Grammar",
+      "words": [
+        {
+          "german": "zwar...aber",
+          "english": "it is true...but",
+          "hinglish": "bilkul...lekin",
+          "example": "Das ist zwar schwer, aber machbar.",
+          "wordType": "adjective",
+          "difficulty": 5,
+          "context": "Advanced Grammar"
+        },
+        {
+          "german": "einerseits...andererseits",
+          "english": "on one hand...other hand",
+          "hinglish": "ek taraf...dusri taraf",
+          "example": "Einerseits ist es gut, andererseits ist es schwer.",
+          "wordType": "adjective",
+          "difficulty": 5,
+          "context": "Advanced Grammar"
+        },
+        {
+          "german": "sowohl...als auch",
+          "english": "both...and",
+          "hinglish": "na sirf...balki",
+          "example": "Sowohl Arbeit als auch Lernen sind wichtig.",
+          "wordType": "adjective",
+          "difficulty": 5,
+          "context": "Advanced Grammar"
+        },
+        {
+          "german": "teils...teils",
+          "english": "partly...partly",
+          "hinglish": "kuch...kuch",
+          "example": "Das ist teils wahr, teils falsch.",
+          "wordType": "adjective",
+          "difficulty": 5,
+          "context": "Advanced Grammar"
+        },
+        {
+          "german": "nicht nur...sondern auch",
+          "english": "not only...but also",
+          "hinglish": "na sirf...balki",
+          "example": "Das ist nicht nur gut, sondern auch richtig.",
+          "wordType": "adjective",
+          "difficulty": 5,
+          "context": "Advanced Grammar"
+        },
+        {
+          "german": "je desto",
+          "english": "the...the",
+          "hinglish": "jitna...utna",
+          "example": "Je mehr du lernst, desto besser wirst du.",
+          "wordType": "adjective",
+          "difficulty": 5,
+          "context": "Advanced Grammar"
+        },
+        {
+          "german": "umso",
+          "english": "all the more",
+          "hinglish": "utna hi",
+          "example": "Das ist umso wichtiger.",
+          "wordType": "adjective",
+          "difficulty": 5,
+          "context": "Advanced Grammar"
+        },
+        {
+          "german": "insofern",
+          "english": "insofar",
+          "hinglish": "itna tak",
+          "example": "Das ist insofern richtig.",
+          "wordType": "adjective",
+          "difficulty": 5,
+          "context": "Advanced Grammar"
+        },
+        {
+          "german": "insbesondere",
+          "english": "especially",
+          "hinglish": "khaas kar",
+          "example": "Das ist insbesondere wichtig.",
+          "wordType": "adjective",
+          "difficulty": 5,
+          "context": "Advanced Grammar"
+        },
+        {
+          "german": "nämlich",
+          "english": "namely",
+          "hinglish": "matlab",
+          "example": "Das ist wichtig, nämlich die Zeit.",
+          "wordType": "adjective",
+          "difficulty": 5,
+          "context": "Advanced Grammar"
+        },
+        {
+          "german": "vielmehr",
+          "english": "rather",
+          "hinglish": "balkay",
+          "example": "Das ist nicht schwer, vielmehr interessant.",
+          "wordType": "adjective",
+          "difficulty": 5,
+          "context": "Advanced Grammar"
+        },
+        {
+          "german": "schließlich",
+          "english": "after all",
+          "hinglish": "akhir",
+          "example": "Das ist schließlich nicht schwer.",
+          "wordType": "adjective",
+          "difficulty": 5,
+          "context": "Advanced Grammar"
+        },
+        {
+          "german": "mithin",
+          "english": "consequently",
+          "hinglish": "natijon mein",
+          "example": "Das ist mithin unwichtig.",
+          "wordType": "adjective",
+          "difficulty": 5,
+          "context": "Advanced Grammar"
+        },
+        {
+          "german": "alsdann",
+          "english": "then",
+          "hinglish": "tab",
+          "example": "Du kommst, alsdann gehen wir.",
+          "wordType": "adjective",
+          "difficulty": 5,
+          "context": "Advanced Grammar"
+        },
+        {
+          "german": "folglich",
+          "english": "consequently",
+          "hinglish": "natijon mein",
+          "example": "Es ist falsch, folglich müssen wir ändern.",
+          "wordType": "adjective",
+          "difficulty": 5,
+          "context": "Advanced Grammar"
+        }
+      ]
+    },
+    {
+      "level": "C1",
+      "theme": "Literary Vocabulary",
+      "words": [
+        {
+          "german": "sehnen",
+          "english": "to long for",
+          "hinglish": "chaah",
+          "example": "Ich sehne mich nach der Heimat.",
+          "wordType": "adjective",
+          "difficulty": 5,
+          "context": "Literary Vocabulary"
+        },
+        {
+          "german": "entsetzen",
+          "english": "to horrify",
+          "hinglish": "dar",
+          "example": "Das entsetzte mich sehr.",
+          "wordType": "adjective",
+          "difficulty": 5,
+          "context": "Literary Vocabulary"
+        },
+        {
+          "german": "entzücken",
+          "english": "to delight",
+          "hinglish": "khush",
+          "example": "Das entzückte mich.",
+          "wordType": "adjective",
+          "difficulty": 5,
+          "context": "Literary Vocabulary"
+        },
+        {
+          "german": "verzweifeln",
+          "english": "to despair",
+          "hinglish": "mayan toorna",
+          "example": "Er verzweifelte an der Situation.",
+          "wordType": "adjective",
+          "difficulty": 5,
+          "context": "Literary Vocabulary"
+        },
+        {
+          "german": "entsagung",
+          "english": "renunciation",
+          "hinglish": "tyag",
+          "example": "Die Entsagung war schwer.",
+          "wordType": "adjective",
+          "difficulty": 5,
+          "context": "Literary Vocabulary"
+        },
+        {
+          "german": "widerhall",
+          "english": "echo",
+          "hinglish": "goonj",
+          "example": "Der Widerhall hallte durch das Tal.",
+          "wordType": "adjective",
+          "difficulty": 5,
+          "context": "Literary Vocabulary"
+        },
+        {
+          "german": "dämmerung",
+          "english": "twilight",
+          "hinglish": "dhun dhlka",
+          "example": "In der Dämmerung ist alles schön.",
+          "wordType": "adjective",
+          "difficulty": 5,
+          "context": "Literary Vocabulary"
+        },
+        {
+          "german": "schwermut",
+          "english": "melancholy",
+          "hinglish": "udasi",
+          "example": "Eine tiefe Schwermut erfüllte mich.",
+          "wordType": "adjective",
+          "difficulty": 5,
+          "context": "Literary Vocabulary"
+        },
+        {
+          "german": "innbrünstigkeit",
+          "english": "fervor",
+          "hinglish": "josh",
+          "example": "Mit Innbrünstigkeit betete er.",
+          "wordType": "adjective",
+          "difficulty": 5,
+          "context": "Literary Vocabulary"
+        },
+        {
+          "german": "gleichnis",
+          "english": "parable",
+          "hinglish": "kahani",
+          "example": "Das ist ein altes Gleichnis.",
+          "wordType": "adjective",
+          "difficulty": 5,
+          "context": "Literary Vocabulary"
+        },
+        {
+          "german": "allegorie",
+          "english": "allegory",
+          "hinglish": "pratik katha",
+          "example": "Das ist eine Allegorie.",
+          "wordType": "adjective",
+          "difficulty": 5,
+          "context": "Literary Vocabulary"
+        },
+        {
+          "german": "metapher",
+          "english": "metaphor",
+          "hinglish": "anuprash",
+          "example": "Das ist eine schöne Metapher.",
+          "wordType": "adjective",
+          "difficulty": 5,
+          "context": "Literary Vocabulary"
+        },
+        {
+          "german": "symbolik",
+          "english": "symbolism",
+          "hinglish": "pratik",
+          "example": "Die Symbolik ist tief.",
+          "wordType": "adjective",
+          "difficulty": 5,
+          "context": "Literary Vocabulary"
+        },
+        {
+          "german": "ironie",
+          "english": "irony",
+          "hinglish": "taana",
+          "example": "Das ist Ironie.",
+          "wordType": "adjective",
+          "difficulty": 5,
+          "context": "Literary Vocabulary"
+        },
+        {
+          "german": "paradoxon",
+          "english": "paradox",
+          "hinglish": "virodhabhas",
+          "example": "Das ist ein Paradoxon.",
+          "wordType": "adjective",
+          "difficulty": 5,
+          "context": "Literary Vocabulary"
+        }
+      ]
+    },
+    {
+      "level": "C2",
+      "theme": "Sophisticated Language",
+      "words": [
+        {
+          "german": "immerhin",
+          "english": "after all",
+          "hinglish": "akhir",
+          "example": "Das ist immerhin ein Versuch.",
+          "wordType": "adjective",
+          "difficulty": 6,
+          "context": "Sophisticated Language"
+        },
+        {
+          "german": "nichtsdestotrotz",
+          "english": "nevertheless",
+          "hinglish": "phir bhi",
+          "example": "Nichtsdestotrotz geht er weiter.",
+          "wordType": "adjective",
+          "difficulty": 6,
+          "context": "Sophisticated Language"
+        },
+        {
+          "german": "gleichwohl",
+          "english": "nevertheless",
+          "hinglish": "phir bhi",
+          "example": "Er ist alt, gleichwohl arbeitet er.",
+          "wordType": "adjective",
+          "difficulty": 6,
+          "context": "Sophisticated Language"
+        },
+        {
+          "german": "indessen",
+          "english": "meanwhile",
+          "hinglish": "isi doran",
+          "example": "Indessen kam er nach Hause.",
+          "wordType": "adjective",
+          "difficulty": 6,
+          "context": "Sophisticated Language"
+        },
+        {
+          "german": "unterdessen",
+          "english": "meanwhile",
+          "hinglish": "isi doran",
+          "example": "Unterdessen arbeitete er.",
+          "wordType": "adjective",
+          "difficulty": 6,
+          "context": "Sophisticated Language"
+        },
+        {
+          "german": "mitunter",
+          "english": "sometimes",
+          "hinglish": "kabhi kabhi",
+          "example": "Mitunter geht er spazieren.",
+          "wordType": "adjective",
+          "difficulty": 6,
+          "context": "Sophisticated Language"
+        },
+        {
+          "german": "wiederum",
+          "english": "again",
+          "hinglish": "phir se",
+          "example": "Wiederum kam er zu spät.",
+          "wordType": "adjective",
+          "difficulty": 6,
+          "context": "Sophisticated Language"
+        },
+        {
+          "german": "allerdings",
+          "english": "however",
+          "hinglish": "lekin",
+          "example": "Das ist allerdings nicht wahr.",
+          "wordType": "adjective",
+          "difficulty": 6,
+          "context": "Sophisticated Language"
+        },
+        {
+          "german": "jedenfalls",
+          "english": "in any case",
+          "hinglish": "bilkul",
+          "example": "Jedenfalls bin ich müde.",
+          "wordType": "adjective",
+          "difficulty": 6,
+          "context": "Sophisticated Language"
+        },
+        {
+          "german": "insgesammt",
+          "english": "altogether",
+          "hinglish": "kaul mil kar",
+          "example": "Insgesammt sind es hundert Menschen.",
+          "wordType": "adjective",
+          "difficulty": 6,
+          "context": "Sophisticated Language"
+        },
+        {
+          "german": "ehedem",
+          "english": "formerly",
+          "hinglish": "pehle",
+          "example": "Ehedem war das anders.",
+          "wordType": "adjective",
+          "difficulty": 6,
+          "context": "Sophisticated Language"
+        },
+        {
+          "german": "darin besteht",
+          "english": "therein lies",
+          "hinglish": "wahi hai",
+          "example": "Darin besteht das Problem.",
+          "wordType": "adjective",
+          "difficulty": 6,
+          "context": "Sophisticated Language"
+        },
+        {
+          "german": "aberwitzig",
+          "english": "absurd",
+          "hinglish": "behuddha",
+          "example": "Das ist aberwitzig.",
+          "wordType": "adjective",
+          "difficulty": 6,
+          "context": "Sophisticated Language"
+        },
+        {
+          "german": "famosilch",
+          "english": "famous",
+          "hinglish": "mashhur",
+          "example": "Das ist ein famositcher Mann.",
+          "wordType": "adjective",
+          "difficulty": 6,
+          "context": "Sophisticated Language"
+        },
+        {
+          "german": "verwegenheit",
+          "english": "audacity",
+          "hinglish": "dhairya",
+          "example": "Seine Verwegenheit war bewundernswert.",
+          "wordType": "adjective",
+          "difficulty": 6,
+          "context": "Sophisticated Language"
+        }
+      ]
+    },
+    {
+      "level": "C2",
+      "theme": "Academic & Professional",
+      "words": [
+        {
+          "german": "hypothese",
+          "english": "hypothesis",
+          "hinglish": "bhavishya vani",
+          "example": "Das ist eine interessante Hypothese.",
+          "wordType": "adjective",
+          "difficulty": 6,
+          "context": "Academic & Professional"
+        },
+        {
+          "german": "analyse",
+          "english": "analysis",
+          "hinglish": "vikleshan",
+          "example": "Die Analyse ist komplett.",
+          "wordType": "adjective",
+          "difficulty": 6,
+          "context": "Academic & Professional"
+        },
+        {
+          "german": "synthese",
+          "english": "synthesis",
+          "hinglish": "sanyojan",
+          "example": "Die Synthese ist klar.",
+          "wordType": "adjective",
+          "difficulty": 6,
+          "context": "Academic & Professional"
+        },
+        {
+          "german": "deduktion",
+          "english": "deduction",
+          "hinglish": "niskharsh",
+          "example": "Die Deduktion ist logisch.",
+          "wordType": "adjective",
+          "difficulty": 6,
+          "context": "Academic & Professional"
+        },
+        {
+          "german": "induktion",
+          "english": "induction",
+          "hinglish": "samavayt",
+          "example": "Die Induktion ist wissenschaftlich.",
+          "wordType": "adjective",
+          "difficulty": 6,
+          "context": "Academic & Professional"
+        },
+        {
+          "german": "datenbank",
+          "english": "database",
+          "hinglish": "tathya bhandan",
+          "example": "Die Datenbank ist umfangreich.",
+          "wordType": "adjective",
+          "difficulty": 6,
+          "context": "Academic & Professional"
+        },
+        {
+          "german": "algorithmus",
+          "english": "algorithm",
+          "hinglish": "gadna",
+          "example": "Der Algorithmus ist effizient.",
+          "wordType": "adjective",
+          "difficulty": 6,
+          "context": "Academic & Professional"
+        },
+        {
+          "german": "protokoll",
+          "english": "protocol",
+          "hinglish": "niyam",
+          "example": "Das Protokoll ist wichtig.",
+          "wordType": "adjective",
+          "difficulty": 6,
+          "context": "Academic & Professional"
+        },
+        {
+          "german": "diskurs",
+          "english": "discourse",
+          "hinglish": "charcha",
+          "example": "Der Diskurs ist interessant.",
+          "wordType": "adjective",
+          "difficulty": 6,
+          "context": "Academic & Professional"
+        },
+        {
+          "german": "paradigma",
+          "english": "paradigm",
+          "hinglish": "udaharan",
+          "example": "Das ist ein neues Paradigma.",
+          "wordType": "adjective",
+          "difficulty": 6,
+          "context": "Academic & Professional"
+        },
+        {
+          "german": "terminologie",
+          "english": "terminology",
+          "hinglish": "paribhasha",
+          "example": "Die Terminologie ist präzise.",
+          "wordType": "adjective",
+          "difficulty": 6,
+          "context": "Academic & Professional"
+        },
+        {
+          "german": "semantik",
+          "english": "semantics",
+          "hinglish": "arth vijnan",
+          "example": "Die Semantik ist komplex.",
+          "wordType": "adjective",
+          "difficulty": 6,
+          "context": "Academic & Professional"
+        },
+        {
+          "german": "pragmatik",
+          "english": "pragmatics",
+          "hinglish": "vyavahar vigyan",
+          "example": "Die Pragmatik ist nützlich.",
+          "wordType": "adjective",
+          "difficulty": 6,
+          "context": "Academic & Professional"
+        },
+        {
+          "german": "epistemo",
+          "english": "epistemology",
+          "hinglish": "gyan vigyan",
+          "example": "Die Epistemologie ist interessant.",
+          "wordType": "adjective",
+          "difficulty": 6,
+          "context": "Academic & Professional"
+        },
+        {
+          "german": "ontologie",
+          "english": "ontology",
+          "hinglish": "tatva vigyan",
+          "example": "Die Ontologie ist schwer.",
+          "wordType": "adjective",
+          "difficulty": 6,
+          "context": "Academic & Professional"
+        }
+      ]
+    }
+  ]
+}

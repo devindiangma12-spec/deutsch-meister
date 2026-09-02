@@ -1,0 +1,284 @@
+{
+  "quizzes": [
+    {
+      "level": "A1",
+      "module": "Greetings",
+      "questions": [
+        {
+          "id": "q1",
+          "type": "multiple-choice",
+          "question": "What do you say when greeting someone in the morning in German?",
+          "options": [
+            {
+              "text": "Guten Morgen",
+              "correct": true
+            },
+            {
+              "text": "Guten Abend",
+              "correct": false
+            },
+            {
+              "text": "Gute Nacht",
+              "correct": false
+            },
+            {
+              "text": "Auf Wiedersehen",
+              "correct": false
+            }
+          ],
+          "explanation": "Guten Morgen is used in the morning, Guten Abend in evening, Gute Nacht at night, and Auf Wiedersehen is goodbye."
+        },
+        {
+          "id": "q2",
+          "type": "fill-in-blank",
+          "question": "Ich _____ Maria.",
+          "correctAnswer": "bin",
+          "hint": "Use the present tense of 'sein' (to be) for first person singular.",
+          "explanation": "The correct answer is 'bin'. Full sentence: 'Ich bin Maria' (I am Maria)."
+        },
+        {
+          "id": "q3",
+          "type": "multiple-choice",
+          "question": "How do you formally ask 'How are you?' in German?",
+          "options": [
+            {
+              "text": "Wie heißt du?",
+              "correct": false
+            },
+            {
+              "text": "Wie geht es Ihnen?",
+              "correct": true
+            },
+            {
+              "text": "Wie bist du?",
+              "correct": false
+            },
+            {
+              "text": "Wer bist du?",
+              "correct": false
+            }
+          ],
+          "explanation": "'Wie geht es Ihnen?' is the formal way to ask how someone is. 'Wie geht es dir?' is informal."
+        },
+        {
+          "id": "q4",
+          "type": "fill-in-blank",
+          "question": "Sie _____ Lehrer.",
+          "correctAnswer": "sind",
+          "hint": "Use the formal 'Sie' form of 'sein'.",
+          "explanation": "The correct answer is 'sind'. Full sentence: 'Sie sind Lehrer' (You are a teacher)."
+        },
+        {
+          "id": "q5",
+          "type": "multiple-choice",
+          "question": "Which article goes with the noun 'Frau' (woman)?",
+          "options": [
+            {
+              "text": "der",
+              "correct": false
+            },
+            {
+              "text": "die",
+              "correct": true
+            },
+            {
+              "text": "das",
+              "correct": false
+            },
+            {
+              "text": "ein",
+              "correct": false
+            }
+          ],
+          "explanation": "'Frau' is feminine, so it uses 'die'. The pattern is: masculine 'der', feminine 'die', neuter 'das'."
+        }
+      ]
+    },
+    {
+      "level": "A1",
+      "module": "Articles & Nouns",
+      "questions": [
+        {
+          "id": "q6",
+          "type": "multiple-choice",
+          "question": "Which noun is masculine (der)?",
+          "options": [
+            {
+              "text": "der Tisch",
+              "correct": true
+            },
+            {
+              "text": "die Tür",
+              "correct": false
+            },
+            {
+              "text": "das Fenster",
+              "correct": false
+            },
+            {
+              "text": "die Lampe",
+              "correct": false
+            }
+          ],
+          "explanation": "'Der Tisch' (the table) is masculine. Remember: der = masculine, die = feminine, das = neuter."
+        },
+        {
+          "id": "q7",
+          "type": "fill-in-blank",
+          "question": "Das ist _____ Problem.",
+          "correctAnswer": "ein",
+          "hint": "Use the neuter form of the indefinite article.",
+          "explanation": "The correct answer is 'ein'. Neuter nouns use 'ein' in indefinite form: 'Das ist ein Problem' (That's a problem)."
+        },
+        {
+          "id": "q8",
+          "type": "multiple-choice",
+          "question": "What is the correct plural form (no article)?",
+          "options": [
+            {
+              "text": "ein Männer",
+              "correct": false
+            },
+            {
+              "text": "die Männer",
+              "correct": false
+            },
+            {
+              "text": "Männer",
+              "correct": true
+            },
+            {
+              "text": "der Männer",
+              "correct": false
+            }
+          ],
+          "explanation": "In German plural, there's no indefinite article. 'Männer' (men) stands alone. 'Die' is used only with definite plural articles."
+        }
+      ]
+    },
+    {
+      "level": "A1",
+      "module": "Numbers",
+      "questions": [
+        {
+          "id": "q9",
+          "type": "multiple-choice",
+          "question": "What is 'drei' in English?",
+          "options": [
+            {
+              "text": "two",
+              "correct": false
+            },
+            {
+              "text": "three",
+              "correct": true
+            },
+            {
+              "text": "four",
+              "correct": false
+            },
+            {
+              "text": "five",
+              "correct": false
+            }
+          ],
+          "explanation": "'Drei' is the German word for three. Remember: null, eins, zwei, drei, vier, fünf..."
+        },
+        {
+          "id": "q10",
+          "type": "fill-in-blank",
+          "question": "The number 15 in German is _____.",
+          "correctAnswer": "fünfzehn",
+          "hint": "Numbers 13-19 end with '-zehn'.",
+          "explanation": "The correct answer is 'fünfzehn' (literally 'five-ten'). Thirteen to nineteen all end with '-zehn'."
+        },
+        {
+          "id": "q11",
+          "type": "multiple-choice",
+          "question": "How do you write 27 in German?",
+          "options": [
+            {
+              "text": "siebenundzwanzig",
+              "correct": true
+            },
+            {
+              "text": "zwanzigsiebenun",
+              "correct": false
+            },
+            {
+              "text": "sieben-zwanzig",
+              "correct": false
+            },
+            {
+              "text": "zweiundsiebenzig",
+              "correct": false
+            }
+          ],
+          "explanation": "German reverses the order: 27 = siebenundzwanzig (seven-and-twenty), not 'zwanzigsieben'."
+        }
+      ]
+    },
+    {
+      "level": "A1",
+      "module": "Daily Activities",
+      "questions": [
+        {
+          "id": "q12",
+          "type": "multiple-choice",
+          "question": "What does 'aufwachen' mean?",
+          "options": [
+            {
+              "text": "to get dressed",
+              "correct": false
+            },
+            {
+              "text": "to wake up",
+              "correct": true
+            },
+            {
+              "text": "to go to work",
+              "correct": false
+            },
+            {
+              "text": "to shower",
+              "correct": false
+            }
+          ],
+          "explanation": "'Aufwachen' means 'to wake up'. 'Auf-' is a prefix meaning 'up/open', and 'wachen' means 'to wake'."
+        },
+        {
+          "id": "q13",
+          "type": "fill-in-blank",
+          "question": "Ich _____ mich um 7 Uhr an.",
+          "correctAnswer": "wache",
+          "hint": "Use the first person singular present tense of 'aufwachen'.",
+          "explanation": "The correct answer is 'wache'. Full sentence: 'Ich wache mich um 7 Uhr auf' is incorrect; it should be 'Ich wache um 7 Uhr auf' (I wake up at 7 o'clock). The verb 'aufwachen' is not reflexive."
+        },
+        {
+          "id": "q14",
+          "type": "multiple-choice",
+          "question": "Which sentence is correct?",
+          "options": [
+            {
+              "text": "Sie duscht und ziehen dich an.",
+              "correct": false
+            },
+            {
+              "text": "Sie duscht und zieht sich an.",
+              "correct": true
+            },
+            {
+              "text": "Sie duscht und ziehen sich an.",
+              "correct": false
+            },
+            {
+              "text": "Sie duschen und zieht sich an.",
+              "correct": false
+            }
+          ],
+          "explanation": "'Sie duscht und zieht sich an' is correct. The reflexive verb 'sich anziehen' requires the reflexive pronoun 'sich' for third person singular."
+        }
+      ]
+    }
+  ]
+}

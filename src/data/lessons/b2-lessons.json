@@ -1,0 +1,90 @@
+{
+  "level": "B2",
+  "modules": [
+    {
+      "id": "b2-advanced-subjunctive",
+      "title": "Advanced Subjunctive I (Formal Discourse)",
+      "type": "grammar",
+      "lessons": [
+        {
+          "id": "b2-konjunktiv-i-advanced",
+          "title": "Konjunktiv I in Formal Writing",
+          "explanation": "Use in academic papers, reports, and formal documentation. Maintains speaker objectivity.",
+          "rules": [
+            "Common in academic/scientific writing",
+            "Preserves original speaker's perspective",
+            "Can replace würde construction in formal contexts",
+            "Often used with verbs: sagen, behaupten, bemerken, etc."
+          ],
+          "examples": [
+            { "german": "Der Professor sagte, die Theorie sei korrekt.", "english": "The professor said the theory is correct.", "hinglish": "Professor ne kaha theory theek hai." },
+            { "german": "Laut Bericht handle es sich um einen Fehler.", "english": "According to report, it is a mistake.", "hinglish": "Report ke anusar yeh galti hai." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b2-complex-sentences",
+      "title": "Complex Sentence Structures (Satzbau)",
+      "type": "grammar",
+      "lessons": [
+        {
+          "id": "b2-subordinate-clauses",
+          "title": "Advanced Subordinate Clauses",
+          "explanation": "Combine multiple ideas using different clause types. Verb placement changes with clause type.",
+          "rules": [
+            "Temporal: wenn, während, bevor, nachdem (when, while, before, after)",
+            "Causal: weil, da, zumal (because, since, especially since)",
+            "Conditional: wenn, falls (if, in case)",
+            "Concessive: obwohl, obgleich (although, even though)",
+            "Verb goes to end in subordinate clauses"
+          ],
+          "examples": [
+            { "german": "Weil es regnete, blieb ich zu Hause.", "english": "Because it rained, I stayed home.", "hinglish": "Kyunki barish hoti thi, main ghar raha." },
+            { "german": "Obwohl er müde war, arbeitete er weiter.", "english": "Although he was tired, he continued working.", "hinglish": "Chote ke baad bhi wo kaam karte rahe." },
+            { "german": "Nachdem wir gegessen hatten, gingen wir ins Kino.", "english": "After we ate, we went to the cinema.", "hinglish": "Khane ke baad ham cinema gaye." }
+          ]
+        },
+        {
+          "id": "b2-nominalization",
+          "title": "Nominalization (Nominalisierung)",
+          "explanation": "Convert verbs/adjectives to nouns for formal style. Common in written German.",
+          "rules": [
+            "Verb → Noun: sprechen → Sprechen (speaking)",
+            "Adjective → Noun: alt → das Alter (age/oldness)",
+            "Adds formality and conciseness",
+            "Nouns from verbs often use gerund form (infinitive as noun)"
+          ],
+          "examples": [
+            { "german": "Das Sprechen ist wichtig. (not: Zu sprechen ist wichtig)", "english": "Speaking is important.", "hinglish": "Bolna zaroori hai." },
+            { "german": "Das Lernen von Sprachen fällt mir leicht.", "english": "Learning languages comes easily to me.", "hinglish": "Bhashaye seekhna mujhe asaan lage." },
+            { "german": "Die Ankunft der Gäste verzögerte sich.", "english": "The arrival of the guests was delayed.", "hinglish": "Mehmaan ke aane mein deri hui." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b2-formal-registers",
+      "title": "Formal Language Register (Formale Ausdrücke)",
+      "type": "grammar",
+      "lessons": [
+        {
+          "id": "b2-formal-phrases",
+          "title": "Academic & Professional Expressions",
+          "explanation": "Advanced vocabulary for formal situations, business communication, and academic writing.",
+          "rules": [
+            "Use passive voice and impersonal constructions",
+            "Avoid contractions and casual forms",
+            "Use subjunctive for politeness and formality",
+            "Prefer longer, complex sentences"
+          ],
+          "examples": [
+            { "german": "Es wird darauf hingewiesen, dass...", "english": "It is pointed out that...", "hinglish": "Yeh dhyan diya jata hai ki..." },
+            { "german": "Wie bereits erwähnt wurde...", "english": "As mentioned before...", "hinglish": "Jaise pehle kaha gaya..." },
+            { "german": "Ferner ist zu bemerken, dass...", "english": "Furthermore, it should be noted that...", "hinglish": "Aage likha jaata hai ki..." }
+          ]
+        }
+      ]
+    }
+  ]
+}

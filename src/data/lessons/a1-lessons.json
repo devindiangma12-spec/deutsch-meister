@@ -1,0 +1,218 @@
+{
+  "level": "A1",
+  "modules": [
+    {
+      "id": "a1-greetings",
+      "title": "Greetings & Introductions",
+      "type": "grammar",
+      "lessons": [
+        {
+          "id": "greet-1",
+          "title": "Formal Greetings",
+          "german": "Guten Morgen / Guten Tag / Guten Abend",
+          "english": "Good morning / Good afternoon / Good evening",
+          "hinglish": "Subah mubarak / Din mubarak / Shaam mubarak",
+          "explanation": "German greetings are time-specific. Use 'Guten Morgen' until noon, 'Guten Tag' afternoon, 'Guten Abend' from evening.",
+          "hinglishExplanation": "Har time ke liye alag greeting hai. Subah tak 'Morgen', phir 'Tag', aur shaam se 'Abend'.",
+          "examples": [
+            { "german": "Guten Morgen, wie geht es Ihnen?", "english": "Good morning, how are you?", "hinglish": "Subah mubarak, aap kaise ho?" },
+            { "german": "Guten Tag, schön Sie zu sehen.", "english": "Good afternoon, nice to see you.", "hinglish": "Din mubarak, aapko dekhke khushi hui." },
+            { "german": "Guten Abend, alles klar?", "english": "Good evening, all good?", "hinglish": "Shaam mubarak, sab theek hai?" },
+            { "german": "Gute Nacht, schlaf gut!", "english": "Good night, sleep well!", "hinglish": "Shubh ratri, achchha so jao!" }
+          ],
+          "commonMistakes": [
+            { "mistake": "English speakers often forget time-specificity; Hindi speakers say 'namaste' for all times.", "correction": "Always match greeting to time of day." }
+          ]
+        },
+        {
+          "id": "greet-2",
+          "title": "Introductions - Sein (to be)",
+          "german": "Ich bin... / Sie sind... / Er/Sie ist...",
+          "english": "I am... / You are... / He/She is...",
+          "hinglish": "Main hoon... / Aap ho... / Woh hai...",
+          "explanation": "The verb 'sein' (to be) conjugates: ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind.",
+          "hinglishExplanation": "'Hona' ka forms: main hoon, tu hai, woh hai, hum hain, tum ho, wo hain. 'Sie' ke liye formal 'Sie sind' use karo.",
+          "examples": [
+            { "german": "Ich bin Maria.", "english": "I am Maria.", "hinglish": "Main Maria hoon." },
+            { "german": "Sie sind Lehrer.", "english": "You are a teacher.", "hinglish": "Aap shikshak ho." },
+            { "german": "Er ist Arzt.", "english": "He is a doctor.", "hinglish": "Woh daktar hai." },
+            { "german": "Wir sind Studenten.", "english": "We are students.", "hinglish": "Hum students hain." }
+          ],
+          "commonMistakes": [
+            { "mistake": "English speakers use 'am/is/are' inconsistently; Hindi speakers often omit the verb.", "correction": "Always conjugate 'sein' to match the subject pronoun." }
+          ]
+        },
+        {
+          "id": "greet-3",
+          "title": "Questions - Wie geht es?",
+          "german": "Wie geht es dir? / Wie geht es Ihnen?",
+          "english": "How are you? (informal/formal)",
+          "hinglish": "Tum kaise ho? / Aap kaise ho?",
+          "explanation": "Use 'dir' (dative) for informal 'du', 'Ihnen' (dative) for formal 'Sie'. Response: 'Mir geht es gut' (I'm doing well).",
+          "hinglishExplanation": "'Geht' dative case mein aata hai. Informal mein 'dir', formal mein 'Ihnen'. Jawab: 'Mujhe achchha lag raha hai'.",
+          "examples": [
+            { "german": "Wie geht es dir? - Mir geht es sehr gut!", "english": "How are you? - I'm very well!", "hinglish": "Tum kaise ho? - Mujhe bahut achchha hai!" },
+            { "german": "Wie geht es Ihnen? - Es geht mir danke.", "english": "How are you? (formal) - I'm okay, thanks.", "hinglish": "Aap kaise ho? - Theek hoon, shukriya." },
+            { "german": "Wie heißt du?", "english": "What's your name?", "hinglish": "Tera naam kya hai?" },
+            { "german": "Ich heiße Hans.", "english": "My name is Hans.", "hinglish": "Mera naam Hans hai." }
+          ],
+          "commonMistakes": [
+            { "mistake": "Using nominative 'ich' instead of dative 'mir' in responses.", "correction": "Say 'Mir geht es...' not 'Ich gehe es...'" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1-articles",
+      "title": "Articles & Nouns",
+      "type": "grammar",
+      "lessons": [
+        {
+          "id": "art-1",
+          "title": "Definite Articles (Der, Die, Das)",
+          "german": "der Mann, die Frau, das Kind",
+          "english": "the man, the woman, the child",
+          "hinglish": "ladka, ladki, bacha",
+          "explanation": "German has 3 genders: masculine (der), feminine (die), neuter (das). Every noun has a gender that must be memorized.",
+          "hinglishExplanation": "Teen gender hote hain: masculine (woh ladka), feminine (woh ladki), neuter (wo cheez). Har word ke saath gender aata hai.",
+          "examples": [
+            { "german": "der Tisch (table)", "english": "the table", "hinglish": "mez" },
+            { "german": "die Tür (door)", "english": "the door", "hinglish": "darwaza" },
+            { "german": "das Buch (book)", "english": "the book", "hinglish": "kitaab" },
+            { "german": "der Stuhl, die Lampe, das Fenster", "english": "the chair, the lamp, the window", "hinglish": "kursi, lamp, khidki" }
+          ],
+          "commonMistakes": [
+            { "mistake": "Treating gender as arbitrary or trying to guess it. English has no grammatical gender.", "correction": "Learn noun + article together as one unit. Gender is non-negotiable." }
+          ]
+        },
+        {
+          "id": "art-2",
+          "title": "Indefinite Articles (Ein, Eine, Ein)",
+          "german": "ein Mann, eine Frau, ein Kind",
+          "english": "a man, a woman, a child",
+          "hinglish": "ek ladka, ek ladki, ek bacha",
+          "explanation": "Indefinite articles follow gender: masculine 'ein', feminine 'eine', neuter 'ein'. Plural has no article (Männer, Frauen).",
+          "hinglishExplanation": "Ek ke bare mein: masculine 'ein', feminine 'eine', neuter 'ein'. Plural mein koi article nahi.",
+          "examples": [
+            { "german": "Ich habe ein Auto.", "english": "I have a car.", "hinglish": "Mera ek car hai." },
+            { "german": "Sie ist eine Ärztin.", "english": "She is a doctor.", "hinglish": "Woh ek doctor hai." },
+            { "german": "Das ist ein Problem.", "english": "That's a problem.", "hinglish": "Yeh ek pareshani hai." }
+          ],
+          "commonMistakes": [
+            { "mistake": "Hindi speakers use no article; English speakers might confuse with English 'a/an'.", "correction": "Gender determines the form of 'ein', not sound or English rules." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1-present",
+      "title": "Present Tense Verbs",
+      "type": "grammar",
+      "lessons": [
+        {
+          "id": "verb-1",
+          "title": "Regular Verbs (Present Tense)",
+          "german": "machen (to do), spielen (to play), lernen (to learn)",
+          "english": "Regular verbs conjugate with -e, -st, -t, -en, -t, -en endings",
+          "hinglish": "Conjugation: ich mache, du machst, er/sie/es macht, wir machen, ihr macht, sie/Sie machen",
+          "explanation": "Regular verbs in present tense follow a predictable pattern. Remove -en from infinitive, add appropriate ending based on pronoun.",
+          "hinglishExplanation": "Regular verbs easy hain. Infinitive se '-en' hata do, aur endings laga do. Har pronoun ka alag ending hai.",
+          "examples": [
+            { "german": "Ich lerne Deutsch.", "english": "I learn German.", "hinglish": "Main German seekh raha hoon." },
+            { "german": "Du spielst Fußball.", "english": "You play football.", "hinglish": "Tu football khel raha hai." },
+            { "german": "Sie macht ihre Hausaufgaben.", "english": "She does her homework.", "hinglish": "Woh apna homework kar rahi hai." },
+            { "german": "Wir machen einen Plan.", "english": "We make a plan.", "hinglish": "Hum ek plan banate hain." }
+          ],
+          "commonMistakes": [
+            { "mistake": "English and Hindi speakers might not change verb endings consistently.", "correction": "Each pronoun gets its own ending. Memorize: -e, -st, -t, -en, -t, -en." }
+          ]
+        },
+        {
+          "id": "verb-2",
+          "title": "Irregular Verbs (haben, sein, werden)",
+          "german": "haben (to have), sein (to be), werden (to become)",
+          "english": "Key irregular verbs that don't follow normal conjugation patterns",
+          "hinglish": "Hona (sein), honā (haben), banna (werden)",
+          "explanation": "These verbs conjugate irregularly and must be memorized. 'haben': ich habe, du hast, er/sie/es hat, wir haben, ihr habt, sie/Sie haben.",
+          "hinglishExplanation": "Ye verbs normal pattern nahi follow karte. Bas rote learning karo: haben - habe, hast, hat, haben, habt, haben.",
+          "examples": [
+            { "german": "Ich habe ein Buch.", "english": "I have a book.", "hinglish": "Mere paas ek kitaab hai." },
+            { "german": "Er hat viele Freunde.", "english": "He has many friends.", "hinglish": "Ke paas bohut dost hain." },
+            { "german": "Sie sind sehr glücklich.", "english": "They are very happy.", "hinglish": "Woh bohut khush hain." },
+            { "german": "Ich werde Arzt.", "english": "I will become a doctor.", "hinglish": "Main daktar banunga." }
+          ],
+          "commonMistakes": [
+            { "mistake": "Trying to apply regular patterns to irregular verbs.", "correction": "Memorize 'haben' and 'sein' conjugations early—they're foundational." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1-numbers",
+      "title": "Numbers & Counting",
+      "type": "vocabulary",
+      "lessons": [
+        {
+          "id": "num-1",
+          "title": "Numbers 0-20",
+          "german": "null, eins, zwei, drei, vier, fünf, sechs, sieben, acht, neun, zehn, elf, zwölf, dreizehn, vierzehn, fünfzehn, sechzehn, siebzehn, achtzehn, neunzehn, zwanzig",
+          "english": "0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20",
+          "hinglish": "zero, ek, do, teen, char, panch, chhe, saat, aath, nau, das, gyarah, barah, terah, chaudah, pandrah, solah, satrah, aṭṭarah, unnis, bees",
+          "explanation": "German numbers 13-19 add '-zehn' suffix. 20-99 follow pattern: (ones)(und)(tens). No 'and' in German like in English.",
+          "hinglishExplanation": "13-19 mein '-zehn' lagta hai. 20-99 mein ones + 'und' + tens. Jaise 21 = 'einundzwanzig' (literally 'one-and-twenty').",
+          "examples": [
+            { "german": "Ich bin 25 Jahre alt.", "english": "I am 25 years old.", "hinglish": "Main 25 saal ka hoon." },
+            { "german": "Das kostet 17 Euro.", "english": "That costs 17 euros.", "hinglish": "Yeh 17 euro ka hai." },
+            { "german": "Wir haben 12 Äpfel.", "english": "We have 12 apples.", "hinglish": "Hamre paas 12 seeb hain." },
+            { "german": "Das ist Nummer 8.", "english": "That's number 8.", "hinglish": "Yeh number 8 hai." }
+          ],
+          "commonMistakes": [
+            { "mistake": "Following English 'ones-tens' order (twenty-five) instead of German 'ones-und-tens' (fünfundzwanzig).", "correction": "German reverses the order and adds 'und'. Always do ones first." }
+          ]
+        },
+        {
+          "id": "num-2",
+          "title": "Higher Numbers & Tens",
+          "german": "zwanzig, dreißig, vierzig, fünfzig, sechzig, siebzig, achtzig, neunzig, einhundert, tausend",
+          "english": "20, 30, 40, 50, 60, 70, 80, 90, 100, 1000",
+          "hinglish": "bees, tees, chaas, pachas, saath, sattar, aasi, nabbe, sau, hazaar",
+          "explanation": "Multiples of 10 have unique names. Hundreds: einhundert = 100 (ein + hundert). Thousands: eintausend = 1000.",
+          "hinglishExplanation": "10 ke multiples unique hain. 100 = 'einhundert', 1000 = 'eintausend'. Compounds mein pattern same rahta hai.",
+          "examples": [
+            { "german": "Das Buch kostet 39 Euro.", "english": "The book costs 39 euros.", "hinglish": "Kitaab 39 euro ki hai." },
+            { "german": "Die Stadt hat 250,000 Einwohner.", "english": "The city has 250,000 inhabitants.", "hinglish": "Shahar mein 250,000 log rehte hain." },
+            { "german": "Ich verdiene 2,500 Euro pro Monat.", "english": "I earn 2,500 euros per month.", "hinglish": "Main mahine mein 2,500 euro kamata hoon." }
+          ],
+          "commonMistakes": [
+            { "mistake": "Confusing German number separators (period for thousands, comma for decimals—opposite of English).", "correction": "In German: 1.000,50 means 'one thousand point fifty', not the English way." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1-daily",
+      "title": "Daily Activities",
+      "type": "vocabulary",
+      "lessons": [
+        {
+          "id": "daily-1",
+          "title": "Morning & Evening Routine",
+          "german": "aufwachen, aufstehen, duschen, sich anziehen, frühstücken, zur Arbeit gehen, nach Hause kommen, zu Bett gehen",
+          "english": "to wake up, to get up, to shower, to get dressed, to have breakfast, to go to work, to come home, to go to bed",
+          "hinglish": "uthna, uṭh ke khada hona, nahana, kapde pehna, nashta karna, kaam par jana, ghar aina, sona",
+          "explanation": "Reflexive verbs like 'sich anziehen' require 'sich' (reflexive pronoun). 'Ich ziehe mich an' = I dress myself.",
+          "hinglishExplanation": "Reflexive verbs mein 'sich' lagta hai. 'Sich anziehen' = apne aap ko kapde pehna. Pronoun badalta hai: mich, dich, sich, uns, euch, sich.",
+          "examples": [
+            { "german": "Ich wache um 7 Uhr auf.", "english": "I wake up at 7 o'clock.", "hinglish": "Main 7 baje uthta hoon." },
+            { "german": "Du duschst und ziehst dich an.", "english": "You shower and get dressed.", "hinglish": "Tu nahata hai aur kapde pehnta hai." },
+            { "german": "Wir frühstücken zusammen.", "english": "We have breakfast together.", "hinglish": "Hum milke nashta karte hain." },
+            { "german": "Sie geht um 22 Uhr zu Bett.", "english": "She goes to bed at 10 PM.", "hinglish": "Woh raat ko 10 baje sone jaati hai." }
+          ],
+          "commonMistakes": [
+            { "mistake": "Forgetting to change reflexive pronoun based on subject: 'er sich anziehen' instead of 'er zieht sich an'.", "correction": "Reflexive pronouns change: mich, dich, sich, uns, euch, sich. Word order matters too." }
+          ]
+        }
+      ]
+    }
+  ]
+}

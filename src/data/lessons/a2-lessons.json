@@ -1,0 +1,274 @@
+{
+  "level": "A2",
+  "modules": [
+    {
+      "id": "a2-past-tense",
+      "title": "Past Tense (Präteritum & Perfekt)",
+      "type": "grammar",
+      "lessons": [
+        {
+          "id": "a2-perfekt-haben",
+          "title": "Perfekt with Haben (Helper verb)",
+          "explanation": "Perfekt is used for recent past events. Structure: haben + past participle. Very common in spoken German.",
+          "rules": [
+            "Use HABEN for most verbs",
+            "Past participle: ge + verb stem + t/en",
+            "Word order: Subject + haben + object + past participle",
+            "Common: spielen→gespielt, machen→gemacht, kaufen→gekauft"
+          ],
+          "examples": [
+            { "german": "Ich habe das Buch gelesen.", "english": "I have read the book.", "hinglish": "Maine kitaab padh li." },
+            { "german": "Du hast Kaffee getrunken.", "english": "You have drunk coffee.", "hinglish": "Tune chai pi li." },
+            { "german": "Er hat die Arbeit gemacht.", "english": "He has done the work.", "hinglish": "Us ne kaam kar diya." },
+            { "german": "Sie haben Hausaufgaben getan.", "english": "They have done homework.", "hinglish": "Un hone homework kar di." },
+            { "german": "Wir haben die Aufgabe gelöst.", "english": "We have solved the task.", "hinglish": "Ham ne smasya hal kar di." }
+          ],
+          "commonVerbs": [
+            "spielen (played) → gespielt",
+            "machen (made) → gemacht",
+            "kaufen (bought) → gekauft",
+            "trinken (drunk) → getrunken",
+            "essen (eaten) → gegessen",
+            "schreiben (written) → geschrieben",
+            "sprechen (spoken) → gesprochen",
+            "lernen (learned) → gelernt"
+          ],
+          "practice": "Translate to German: I have written a letter, We have watched TV, She has cooked dinner, They have played football, I have studied German"
+        },
+        {
+          "id": "a2-perfekt-sein",
+          "title": "Perfekt with Sein (Movement/Change)",
+          "explanation": "Use SEIN for movement verbs and verbs of change. Indicates the subject moved or changed state.",
+          "rules": [
+            "Use SEIN for movement (gehen, fahren, fliegen, laufen, spazieren)",
+            "Use SEIN for change of state (werden, aufwachen, aufstehen, sterben)",
+            "Common: gehen→gegangen, fahren→gefahren, fliegen→geflogen, laufen→gelaufen",
+            "Cannot use haben with these verbs"
+          ],
+          "examples": [
+            { "german": "Ich bin nach Berlin gefahren.", "english": "I have driven/gone to Berlin.", "hinglish": "Main Berlin gaya." },
+            { "german": "Sie ist aufgestanden.", "english": "She has gotten up.", "hinglish": "Wo uthi." },
+            { "german": "Wir sind spazieren gegangen.", "english": "We have gone for a walk.", "hinglish": "Ham walk ke liye gaye." },
+            { "german": "Er ist schnell gelaufen.", "english": "He has run quickly.", "hinglish": "Wo jaldi daud gaya." },
+            { "german": "Die Gäste sind angekommen.", "english": "The guests have arrived.", "hinglish": "Mehmaan aa gaye." }
+          ],
+          "commonVerbs": [
+            "gehen (went) → gegangen",
+            "fahren (drove) → gefahren",
+            "fliegen (flew) → geflogen",
+            "laufen (ran) → gelaufen",
+            "aufstehen (got up) → aufgestanden",
+            "aufwachen (woke up) → aufgewacht",
+            "kommen (came) → gekommen",
+            "ankommen (arrived) → angekommen"
+          ],
+          "practice": "Translate: I have traveled to Munich, They have run in the park, She has flown to Berlin, We have walked in the forest, He has woken up early"
+        },
+        {
+          "id": "a2-präteritum-regular",
+          "title": "Präteritum - Regular Verbs (Simple Past)",
+          "explanation": "Präteritum for storytelling and written narratives. Regular verbs: stem + te + ending. Common in formal writing.",
+          "rules": [
+            "Add -te + ending to verb stem",
+            "Regular: mach + te + n = machten",
+            "Used in stories, reports, formal writing, newspaper articles",
+            "Conjugation: ich -te, du -test, er/sie/es -te, wir -ten, ihr -tet, sie/Sie -ten"
+          ],
+          "examples": [
+            { "german": "Ich machte Hausaufgaben.", "english": "I did homework.", "hinglish": "Maine homework kiya." },
+            { "german": "Sie kaufte ein Kleid.", "english": "She bought a dress.", "hinglish": "Us ne ek frock kharid li." },
+            { "german": "Wir spielten Fußball.", "english": "We played football.", "hinglish": "Ham football khele." },
+            { "german": "Der Lehrer fragte die Schüler.", "english": "The teacher asked the students.", "hinglish": "Shikshak ne student se poocha." },
+            { "german": "Gestern arbeitete ich lange.", "english": "Yesterday I worked long.", "hinglish": "Kal maine lambi mehnat ki." }
+          ],
+          "conjugation": {
+            "verb": "machen",
+            "ich": "machte",
+            "du": "machtest",
+            "er/sie/es": "machte",
+            "wir": "machten",
+            "ihr": "machtet",
+            "sie/Sie": "machten"
+          },
+          "practice": "Conjugate these in Präteritum: spielen, trinken, arbeiten, fragen, kaufen. Write sentences about what you did yesterday."
+        },
+        {
+          "id": "a2-präteritum-irregular",
+          "title": "Präteritum - Irregular Verbs",
+          "explanation": "Irregular (strong) verbs change their stem in Präteritum. Must memorize common ones.",
+          "rules": [
+            "Irregular verbs change vowel: sprechen→sprach, geben→gab, sehen→sah",
+            "No -te ending added, just stem changes",
+            "Common irregular verbs must be memorized",
+            "Important for storytelling and historical narratives"
+          ],
+          "examples": [
+            { "german": "Ich schrieb einen Brief.", "english": "I wrote a letter.", "hinglish": "Maine letter likha." },
+            { "german": "Er aß Brote.", "english": "He ate bread.", "hinglish": "Us ne bread khaya." },
+            { "german": "Wir sprachen Deutsch.", "english": "We spoke German.", "hinglish": "Ham German bolte the." },
+            { "german": "Sie gab mir das Buch.", "english": "She gave me the book.", "hinglish": "Usne mujhe kitaab di." },
+            { "german": "Es begann zu regnen.", "english": "It began to rain.", "hinglish": "Barish shuru ho gayi." }
+          ],
+          "commonIrregularVerbs": [
+            "schreiben (wrote) → schrieb",
+            "essen (ate) → aß",
+            "sprechen (spoke) → sprach",
+            "geben (gave) → gab",
+            "beginnen (began) → begann",
+            "sehen (saw) → sah",
+            "nehmen (took) → nahm",
+            "fahren (drove) → fuhr",
+            "kommen (came) → kam",
+            "gehen (went) → ging"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-comparatives",
+      "title": "Comparatives & Superlatives",
+      "type": "grammar",
+      "lessons": [
+        {
+          "id": "a2-comparative-form",
+          "title": "Comparative Adjectives (Comparative)",
+          "explanation": "Compare two things or people. Structure: adjective + -er + als (than)",
+          "rules": [
+            "Add -er to adjective: groß → größer",
+            "Use 'als' (than) in comparison",
+            "Umlaut vowels (a, o, u) often change: alt→älter, groß→größer, dumm→dümmer",
+            "Adjective ending changes with noun gender/case: der schneller Zug, die schnellere Auto"
+          ],
+          "examples": [
+            { "german": "Dieser Film ist besser als jener.", "english": "This film is better than that one.", "hinglish": "Yeh film uss se behtar hai." },
+            { "german": "München ist größer als Bamberg.", "english": "Munich is bigger than Bamberg.", "hinglish": "Munich Bamberg se bada hai." },
+            { "german": "Tee ist billiger als Kaffee.", "english": "Tea is cheaper than coffee.", "hinglish": "Chai coffee se sasta hai." },
+            { "german": "Dein Auto ist schneller als meins.", "english": "Your car is faster than mine.", "hinglish": "Teri car meri se tez hai." },
+            { "german": "Das Buch ist interessanter als der Film.", "english": "The book is more interesting than the film.", "hinglish": "Kitaab film se zyada dilchasp hai." }
+          ],
+          "commonAdjectives": [
+            "groß (big) → größer (bigger)",
+            "klein (small) → kleiner (smaller)",
+            "schnell (fast) → schneller (faster)",
+            "langsam (slow) → langsamer (slower)",
+            "schön (beautiful) → schöner (more beautiful)",
+            "hässlich (ugly) → hässlicher (uglier)",
+            "gut (good) → besser (better)",
+            "schlecht (bad) → schlechter (worse)",
+            "alt (old) → älter (older)",
+            "jung (young) → jünger (younger)"
+          ],
+          "practice": "Compare: tall/short, intelligent/stupid, expensive/cheap, hot/cold, interesting/boring"
+        },
+        {
+          "id": "a2-superlative-form",
+          "title": "Superlative Adjectives (Superlative)",
+          "explanation": "Describe the highest or lowest degree. Structure: 'am' + adjective + '-sten' OR 'der/die/das' + '-ste' + noun",
+          "rules": [
+            "Use 'am' + adjective + -sten for predicate position (nach am)",
+            "Use 'der/die/das' + -ste + noun for attributive position (mit Substantiv)",
+            "Superlative is the highest form of comparison",
+            "Often adds -e- before -sten if adjective ends in d, t, s, z, sch, st"
+          ],
+          "examples": [
+            { "german": "Der Everest ist der höchste Berg.", "english": "Mount Everest is the highest mountain.", "hinglish": "Everest sabse uncha parbat hai." },
+            { "german": "Das ist die beste Lösung.", "english": "That is the best solution.", "hinglish": "Yeh sabse acha hal hai." },
+            { "german": "Im Sommer ist das Wetter am schönsten.", "english": "In summer the weather is the most beautiful.", "hinglish": "Garmi me mausam sabse accha hota hai." },
+            { "german": "Der schnellste Auto gewinnt.", "english": "The fastest car wins.", "hinglish": "Sabse tez car jeet jati hai." },
+            { "german": "Das ist die teuerste Stadt Europas.", "english": "This is the most expensive city in Europe.", "hinglish": "Yeh Europe ka sabse mehenga sheher hai." }
+          ],
+          "commonSuperlatives": [
+            "groß → größer → der/die/das größte (biggest)",
+            "gut → besser → der/die/das beste (best)",
+            "hoch → höher → der/die/das höchste (highest)",
+            "klein → kleiner → der/die/das kleinste (smallest)",
+            "schnell → schneller → der/die/das schnellste (fastest)",
+            "schön → schöner → der/die/das schönste (most beautiful)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-dative-case",
+      "title": "Dative Case (Wem? / To Whom?)",
+      "type": "grammar",
+      "lessons": [
+        {
+          "id": "a2-dative-basics",
+          "title": "Dative Case Introduction",
+          "explanation": "Dative answers 'Wem?' (To whom?). Indirect object case. Essential for many German verbs.",
+          "rules": [
+            "Der → dem, Die → der, Das → dem (articles change)",
+            "Ein → einem, Eine → einer, Ein → einem",
+            "Nouns add -n in dative plural (unless plural already ends in -n or -s)",
+            "Used with: geben, zeigen, helfen, danken, gefallen, etc."
+          ],
+          "examples": [
+            { "german": "Ich gebe dem Kind ein Buch.", "english": "I give the child a book.", "hinglish": "Main bacche ko kitaab deta hoon." },
+            { "german": "Sie hilft der Mutter.", "english": "She helps the mother.", "hinglish": "Wo maa ko madad karti hai." },
+            { "german": "Danke dem Lehrer!", "english": "Thank the teacher!", "hinglish": "Shikshak ko shukriya!" },
+            { "german": "Das Kleid gefällt der Frau.", "english": "The dress pleases the woman.", "hinglish": "Dress aurhat ko pasand hai." },
+            { "german": "Wir zeigen den Kindern das Museum.", "english": "We show the children the museum.", "hinglish": "Ham bachchon ko museum dikhate hain." }
+          ],
+          "dativeVerbs": [
+            "geben (to give): Ich gebe dir ein Geschenk",
+            "zeigen (to show): Zeig mir das!",
+            "helfen (to help): Hilf deinem Freund!",
+            "danken (to thank): Danke mir!",
+            "gefallen (to please): Das gefällt mir",
+            "antworten (to answer): Antworte mir!",
+            "folgen (to follow): Folge mir!",
+            "trauen (to trust): Ich traue dir"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-modal-verbs",
+      "title": "Modal Verbs (können, müssen, wollen, sollen, mögen, dürfen)",
+      "type": "grammar",
+      "lessons": [
+        {
+          "id": "a2-können-müssen",
+          "title": "Können & Müssen",
+          "explanation": "können = can/be able, müssen = must/have to. Structure: modal + infinitive. Very important!",
+          "rules": [
+            "Conjugate modal verb + infinitive at end",
+            "Können = ability/permission/possibility",
+            "Müssen = obligation/necessity/duty",
+            "Negative: nicht können = cannot, nicht müssen = don't have to"
+          ],
+          "examples": [
+            { "german": "Ich kann Deutsch sprechen.", "english": "I can speak German.", "hinglish": "Main German bol sakta hoon." },
+            { "german": "Ich muss arbeiten.", "english": "I must work.", "hinglish": "Mujhe kaam karna padta hai." },
+            { "german": "Kannst du mir helfen?", "english": "Can you help me?", "hinglish": "Kya tu meri madad kar sakta hai?" },
+            { "german": "Du musst pünktlich sein.", "english": "You must be on time.", "hinglish": "Tujhe time par hona padta hai." },
+            { "german": "Sie kann nicht schwimmen.", "english": "She cannot swim.", "hinglish": "Wo swimming nahi kar sakti." }
+          ],
+          "conjugation": {
+            "können": ["ich kann", "du kannst", "er/sie/es kann", "wir können", "ihr könnt", "sie/Sie können"],
+            "müssen": ["ich muss", "du musst", "er/sie/es muss", "wir müssen", "ihr müsst", "sie/Sie müssen"]
+          }
+        },
+        {
+          "id": "a2-wollen-sollen-dürfen",
+          "title": "Wollen, Sollen & Dürfen",
+          "explanation": "wollen = want to, sollen = should/supposed to, dürfen = may/be allowed to",
+          "rules": [
+            "wollen = desire/intention",
+            "sollen = duty/obligation (from external source)",
+            "dürfen = permission/possibility",
+            "All take infinitive in same way: modal + infinitive"
+          ],
+          "examples": [
+            { "german": "Ich will Arzt werden.", "english": "I want to become a doctor.", "hinglish": "Main daktar banana chahta hoon." },
+            { "german": "Du sollst deine Aufgaben machen.", "english": "You should do your tasks.", "hinglish": "Tujhe apne kaam karne chahiye." },
+            { "german": "Darf ich hier sitzen?", "english": "May I sit here?", "hinglish": "Kya main yahan baith sakta hoon?" },
+            { "german": "Sie darf nicht ins Kino gehen.", "english": "She is not allowed to go to the cinema.", "hinglish": "Us ko cinema jane ki ijazat nahi hai." },
+            { "german": "Wir sollen um 8 Uhr hier sein.", "english": "We are supposed to be here at 8.", "hinglish": "Hamko 8 baje yahan hona chahiye." }
+          ]
+        }
+      ]
+    }
+  ]
+}

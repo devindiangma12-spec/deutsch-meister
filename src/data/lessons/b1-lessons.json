@@ -1,0 +1,115 @@
+{
+  "level": "B1",
+  "modules": [
+    {
+      "id": "b1-subjunctive",
+      "title": "Konjunktiv I & II (Subjunctive Mood)",
+      "type": "grammar",
+      "lessons": [
+        {
+          "id": "b1-konjunktiv-ii-wishes",
+          "title": "Konjunktiv II - Wishes, Dreams & Hypotheticals",
+          "explanation": "Express wishes, dreams, polite requests, and hypothetical situations. Most commonly used in modern German.",
+          "rules": [
+            "Used for wishes (Ich wünschte, es wäre Sommer)",
+            "Used for hypotheticals (Wenn ich Zeit hätte, würde ich reisen)",
+            "Polite requests (Könntest du mir helfen?)",
+            "Structure: Wenn + subject + Konjunktiv II, würde + infinitive",
+            "würde + infinitive is modern standard"
+          ],
+          "examples": [
+            { "german": "Wenn ich Zeit hätte, würde ich reisen.", "english": "If I had time, I would travel.", "hinglish": "Agar mere paas time hota, to main travel karunga." },
+            { "german": "Ich wünschte, es wäre Sommer.", "english": "I wish it were summer.", "hinglish": "Kaash garmi hoti." },
+            { "german": "Könntest du mir helfen?", "english": "Could you help me? (polite)", "hinglish": "Kya tu meri madad kar sakta?" },
+            { "german": "Das wäre nicht schlecht.", "english": "That wouldn't be bad.", "hinglish": "Woh bura nahi hota." },
+            { "german": "Ich würde gerne Deutsch lernen.", "english": "I would like to learn German.", "hinglish": "Main German seekhna chahta hoon." }
+          ],
+          "conjugationKonjunktivII": {
+            "haben": ["ich hätte", "du hättest", "er/sie/es hätte", "wir hätten", "ihr hättet", "sie/Sie hätten"],
+            "sein": ["ich wäre", "du wärest", "er/sie/es wäre", "wir wären", "ihr wäret", "sie/Sie wären"],
+            "können": ["ich könnte", "du könntest", "er/sie/es könnte", "wir könnten", "ihr könntet", "sie/Sie könnten"],
+            "müssen": ["ich müsste", "du müsstest", "er/sie/es müsste", "wir müssten", "ihr müsstet", "sie/Sie müssten"]
+          }
+        },
+        {
+          "id": "b1-konjunktiv-i-indirect",
+          "title": "Konjunktiv I - Indirect Speech",
+          "explanation": "Report what someone said without using direct quotes. Common in news, literature, and formal writing.",
+          "rules": [
+            "Used for indirect speech/reported speech",
+            "Preserves original perspective (Er sagte, er GEHE...)",
+            "Common in journalism and academic writing",
+            "Often optional in modern German (can use Indikativ + dass-clause)"
+          ],
+          "examples": [
+            { "german": "Er sagte, er gehe ins Kino.", "english": "He said (that) he was going to the cinema.", "hinglish": "Us ne kaha, wo cinema ja raha tha." },
+            { "german": "Sie behauptet, sie könne Deutsch sprechen.", "english": "She claims she can speak German.", "hinglish": "Wo kehti hai wo German bol sakti hai." },
+            { "german": "Der Arzt sagte, der Patient sei gesund.", "english": "The doctor said the patient is healthy.", "hinglish": "Doctor ne kaha patient theek-thaak hai." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b1-passive-voice",
+      "title": "Passive Voice (Passiv)",
+      "type": "grammar",
+      "lessons": [
+        {
+          "id": "b1-passive-present",
+          "title": "Present Passive",
+          "explanation": "Focus on action/object rather than subject. Structure: werden + past participle",
+          "rules": [
+            "Passive: subject receives action",
+            "Active: Das Haus wird renoviert (The house is being renovated)",
+            "Passive: werden + past participle",
+            "Word order: Subject + werden + object + past participle",
+            "Agent (by person) introduced with 'von' (from)"
+          ],
+          "examples": [
+            { "german": "Das Haus wird renoviert.", "english": "The house is being renovated.", "hinglish": "Ghar ko renew kiya ja raha hai." },
+            { "german": "Das Auto wird von dem Mechaniker repariert.", "english": "The car is being repaired by the mechanic.", "hinglish": "Car ko mechanic repair kar raha hai." },
+            { "german": "Der Brief wird geschrieben.", "english": "The letter is being written.", "hinglish": "Letter lika ja raha hai." }
+          ]
+        },
+        {
+          "id": "b1-passive-perfect",
+          "title": "Passive with Sein (State Result)",
+          "explanation": "Show the state/result after action is completed. Uses sein instead of werden.",
+          "rules": [
+            "sein + past participle shows result",
+            "Das Haus ist renoviert (The house is renovated - completed)",
+            "Versus: Das Haus wird renoviert (being renovated - ongoing)",
+            "Emphasizes completion/state rather than ongoing action"
+          ],
+          "examples": [
+            { "german": "Das Haus ist renoviert.", "english": "The house is renovated. (completed)", "hinglish": "Ghar renew ho gaya hai." },
+            { "german": "Die Tür ist geschlossen.", "english": "The door is closed. (state)", "hinglish": "Darwaza band hai." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b1-relative-clauses",
+      "title": "Relative Clauses (Relativsätze)",
+      "type": "grammar",
+      "lessons": [
+        {
+          "id": "b1-relative-pronoun",
+          "title": "Relative Pronouns & Clause Structure",
+          "explanation": "Add descriptive information about nouns. Relative pronouns agree in gender/number with noun.",
+          "rules": [
+            "Relative pronouns: der, die, das, den, dem, etc.",
+            "Relative clause comes immediately after noun",
+            "Verb goes to end of clause",
+            "Main clause + relative clause = complex sentence"
+          ],
+          "examples": [
+            { "german": "Der Mann, der im Park sitzt, ist mein Bruder.", "english": "The man who sits in the park is my brother.", "hinglish": "Wo aadmi jo park mein baithta hai, mera bhai hai." },
+            { "german": "Das Buch, das ich gelesen habe, ist sehr interessant.", "english": "The book that I read is very interesting.", "hinglish": "Kitaab jo maine padhi hai, bohot dilchasp hai." },
+            { "german": "Die Frau, der ich Blumen gab, ist Ärtzin.", "english": "The woman to whom I gave flowers is a doctor.", "hinglish": "Aurhat jo maine phool di, daktar hai." }
+          ]
+        }
+      ]
+    }
+  ]
+}

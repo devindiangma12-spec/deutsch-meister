@@ -1,0 +1,639 @@
+{
+  "vocabulary": [
+    {
+      "level": "A1",
+      "theme": "Family & Relationships",
+      "words": [
+        {
+          "german": "die Mutter",
+          "english": "mother",
+          "hinglish": "maa",
+          "example": "Meine Mutter heißt Anna."
+        },
+        {
+          "german": "der Vater",
+          "english": "father",
+          "hinglish": "baap",
+          "example": "Mein Vater ist Ingenieur."
+        },
+        {
+          "german": "die Schwester",
+          "english": "sister",
+          "hinglish": "bahan",
+          "example": "Ich habe zwei Schwestern."
+        },
+        {
+          "german": "der Bruder",
+          "english": "brother",
+          "hinglish": "bhai",
+          "example": "Mein Bruder ist älter."
+        },
+        {
+          "german": "das Kind",
+          "english": "child",
+          "hinglish": "bacha",
+          "example": "Das Kind spielt im Park."
+        },
+        {
+          "german": "der Sohn",
+          "english": "son",
+          "hinglish": "beta",
+          "example": "Der Sohn ist 10 Jahre alt."
+        },
+        {
+          "german": "die Tochter",
+          "english": "daughter",
+          "hinglish": "beti",
+          "example": "Die Tochter geht zur Schule."
+        },
+        {
+          "german": "die Großmutter",
+          "english": "grandmother",
+          "hinglish": "nani/dadi",
+          "example": "Meine Großmutter ist 80 Jahre alt."
+        },
+        {
+          "german": "der Großvater",
+          "english": "grandfather",
+          "hinglish": "nana/dada",
+          "example": "Mein Großvater erzählt Geschichten."
+        },
+        {
+          "german": "die Oma",
+          "english": "grandma (informal)",
+          "hinglish": "dadi",
+          "example": "Oma macht leckeres Essen."
+        },
+        {
+          "german": "der Opa",
+          "english": "grandpa (informal)",
+          "hinglish": "dada",
+          "example": "Opa liest die Zeitung."
+        },
+        {
+          "german": "die Ehefrau",
+          "english": "wife",
+          "hinglish": "patni",
+          "example": "Seine Ehefrau ist Arzt."
+        },
+        {
+          "german": "der Ehemann",
+          "english": "husband",
+          "hinglish": "pati",
+          "example": "Ihr Ehemann ist nett."
+        },
+        {
+          "german": "der Freund",
+          "english": "male friend",
+          "hinglish": "dost",
+          "example": "Mein Freund kommt heute."
+        },
+        {
+          "german": "die Freundin",
+          "english": "female friend",
+          "hinglish": "dostni",
+          "example": "Meine Freundin ist clever."
+        }
+      ]
+    },
+    {
+      "level": "A1",
+      "theme": "Food & Eating",
+      "words": [
+        {
+          "german": "das Brot",
+          "english": "bread",
+          "hinglish": "roti",
+          "example": "Das Brot ist frisch."
+        },
+        {
+          "german": "die Milch",
+          "english": "milk",
+          "hinglish": "doodh",
+          "example": "Die Milch ist kalt."
+        },
+        {
+          "german": "der Käse",
+          "english": "cheese",
+          "hinglish": "paneer/cheese",
+          "example": "Der Käse ist gelb."
+        },
+        {
+          "german": "das Fleisch",
+          "english": "meat",
+          "hinglish": "gosht",
+          "example": "Das Fleisch ist zart."
+        },
+        {
+          "german": "das Huhn",
+          "english": "chicken",
+          "hinglish": "murgh",
+          "example": "Das Huhn ist weiß."
+        },
+        {
+          "german": "der Fisch",
+          "english": "fish",
+          "hinglish": "machhli",
+          "example": "Der Fisch schwimmt."
+        },
+        {
+          "german": "das Ei",
+          "english": "egg",
+          "hinglish": "anda",
+          "example": "Das Ei ist braun."
+        },
+        {
+          "german": "die Butter",
+          "english": "butter",
+          "hinglish": "makkhan",
+          "example": "Die Butter ist weiß."
+        },
+        {
+          "german": "das Öl",
+          "english": "oil",
+          "hinglish": "tel",
+          "example": "Das Öl ist heiß."
+        },
+        {
+          "german": "der Zucker",
+          "english": "sugar",
+          "hinglish": "chini",
+          "example": "Der Zucker ist süß."
+        },
+        {
+          "german": "das Salz",
+          "english": "salt",
+          "hinglish": "namak",
+          "example": "Das Salz ist weiß."
+        },
+        {
+          "german": "der Pfeffer",
+          "english": "pepper",
+          "hinglish": "kali mirch",
+          "example": "Der Pfeffer ist schwarz."
+        },
+        {
+          "german": "der Apfel",
+          "english": "apple",
+          "hinglish": "seb",
+          "example": "Der Apfel ist rot."
+        },
+        {
+          "german": "die Banane",
+          "english": "banana",
+          "hinglish": "kela",
+          "example": "Die Banane ist gelb."
+        },
+        {
+          "german": "die Orange",
+          "english": "orange",
+          "hinglish": "santara",
+          "example": "Die Orange ist saftig."
+        },
+        {
+          "german": "das Gemüse",
+          "english": "vegetable",
+          "hinglish": "sabzi",
+          "example": "Das Gemüse ist grün."
+        }
+      ]
+    },
+    {
+      "level": "A1",
+      "theme": "Travel",
+      "words": [
+        {
+          "german": "das Auto",
+          "english": "car",
+          "hinglish": "gaadi",
+          "example": "Das Auto ist schnell."
+        },
+        {
+          "german": "der Zug",
+          "english": "train",
+          "hinglish": "rail gaadi",
+          "example": "Der Zug fährt nach Berlin."
+        },
+        {
+          "german": "das Flugzeug",
+          "english": "airplane",
+          "hinglish": "havaai jahaz",
+          "example": "Das Flugzeug fliegt über die Alpen."
+        },
+        {
+          "german": "das Ticket",
+          "english": "ticket",
+          "hinglish": "ticket",
+          "example": "Ich kaufe ein Ticket."
+        },
+        {
+          "german": "die Karte",
+          "english": "map",
+          "hinglish": "naksha",
+          "example": "Die Karte zeigt den Weg."
+        },
+        {
+          "german": "das Hotel",
+          "english": "hotel",
+          "hinglish": "hotel",
+          "example": "Das Hotel ist sehr schön."
+        },
+        {
+          "german": "der Koffer",
+          "english": "suitcase",
+          "hinglish": "suitcase",
+          "example": "Der Koffer ist schwer."
+        },
+        {
+          "german": "die Reise",
+          "english": "trip/journey",
+          "hinglish": "safar",
+          "example": "Die Reise war wunderbar."
+        },
+        {
+          "german": "der Hafen",
+          "english": "port",
+          "hinglish": "bandargah",
+          "example": "Der Hafen ist nahe am Meer."
+        },
+        {
+          "german": "der Strand",
+          "english": "beach",
+          "hinglish": "samundar kinara",
+          "example": "Der Strand ist wunderschön."
+        }
+      ]
+    },
+    {
+      "level": "A1",
+      "theme": "Work",
+      "words": [
+        {
+          "german": "die Arbeit",
+          "english": "work",
+          "hinglish": "kaam",
+          "example": "Die Arbeit ist stressig."
+        },
+        {
+          "german": "der Beruf",
+          "english": "profession",
+          "hinglish": "pesha",
+          "example": "Mein Beruf ist Ingenieur."
+        },
+        {
+          "german": "der Arzt",
+          "english": "doctor",
+          "hinglish": "daktar",
+          "example": "Der Arzt ist kompetent."
+        },
+        {
+          "german": "der Lehrer",
+          "english": "teacher",
+          "hinglish": "shikshak",
+          "example": "Der Lehrer erklärt gut."
+        },
+        {
+          "german": "der Rechtsanwalt",
+          "english": "lawyer",
+          "hinglish": "vakil",
+          "example": "Der Rechtsanwalt hilft mir."
+        },
+        {
+          "german": "der Ingenieur",
+          "english": "engineer",
+          "hinglish": "engineer",
+          "example": "Der Ingenieur baut Brücken."
+        },
+        {
+          "german": "die Krankenschwester",
+          "english": "nurse",
+          "hinglish": "sester",
+          "example": "Die Krankenschwester ist hilfsbereit."
+        },
+        {
+          "german": "das Büro",
+          "english": "office",
+          "hinglish": "daftar",
+          "example": "Das Büro ist am dritten Stock."
+        },
+        {
+          "german": "der Kollege",
+          "english": "colleague",
+          "hinglish": "sathi",
+          "example": "Mein Kollege kommt aus München."
+        },
+        {
+          "german": "das Gehalt",
+          "english": "salary",
+          "hinglish": "tankhwah",
+          "example": "Das Gehalt ist anständig."
+        }
+      ]
+    },
+    {
+      "level": "A1",
+      "theme": "Emotions",
+      "words": [
+        {
+          "german": "glücklich",
+          "english": "happy",
+          "hinglish": "khush",
+          "example": "Ich bin sehr glücklich."
+        },
+        {
+          "german": "traurig",
+          "english": "sad",
+          "hinglish": "udaas",
+          "example": "Ich bin traurig, weil ich allein bin."
+        },
+        {
+          "german": "wütend",
+          "english": "angry",
+          "hinglish": "gussa",
+          "example": "Er ist sehr wütend."
+        },
+        {
+          "german": "ängstlich",
+          "english": "afraid",
+          "hinglish": "dar",
+          "example": "Das Kind ist ängstlich vor Hunden."
+        },
+        {
+          "german": "verliebt",
+          "english": "in love",
+          "hinglish": "ishq mein pagna",
+          "example": "Sie ist verliebt."
+        },
+        {
+          "german": "müde",
+          "english": "tired",
+          "hinglish": "thaka hua",
+          "example": "Ich bin sehr müde."
+        },
+        {
+          "german": "hungrig",
+          "english": "hungry",
+          "hinglish": "bhukha",
+          "example": "Ich bin hungrig."
+        },
+        {
+          "german": "durstig",
+          "english": "thirsty",
+          "hinglish": "payasa",
+          "example": "Der Hund ist durstig."
+        },
+        {
+          "german": "überrascht",
+          "english": "surprised",
+          "hinglish": "hairan",
+          "example": "Ich bin überrascht!"
+        },
+        {
+          "german": "ruhig",
+          "english": "calm/peaceful",
+          "hinglish": "shant",
+          "example": "Die Musik ist ruhig."
+        }
+      ]
+    },
+    {
+      "level": "A1",
+      "theme": "School & Education",
+      "words": [
+        {
+          "german": "die Schule",
+          "english": "school",
+          "hinglish": "school",
+          "example": "Die Schule beginnt um 8 Uhr."
+        },
+        {
+          "german": "die Universität",
+          "english": "university",
+          "hinglish": "vishwavidyalaya",
+          "example": "Die Universität ist groß."
+        },
+        {
+          "german": "das Klassenzimmer",
+          "english": "classroom",
+          "hinglish": "kaakshakoṭhi",
+          "example": "Das Klassenzimmer hat 30 Schüler."
+        },
+        {
+          "german": "der Schüler",
+          "english": "student",
+          "hinglish": "chhatra",
+          "example": "Der Schüler ist fleißig."
+        },
+        {
+          "german": "die Studentin",
+          "english": "female student",
+          "hinglish": "chhatri",
+          "example": "Die Studentin studiert Medizin."
+        },
+        {
+          "german": "das Buch",
+          "english": "book",
+          "hinglish": "kitaab",
+          "example": "Das Buch ist interessant."
+        },
+        {
+          "german": "der Stift",
+          "english": "pen",
+          "hinglish": "qalam",
+          "example": "Der Stift ist blau."
+        },
+        {
+          "german": "das Heft",
+          "english": "notebook",
+          "hinglish": "kahaani",
+          "example": "Das Heft ist voll."
+        },
+        {
+          "german": "die Prüfung",
+          "english": "exam",
+          "hinglish": "imtihaan",
+          "example": "Die Prüfung ist schwer."
+        },
+        {
+          "german": "die Note",
+          "english": "grade",
+          "hinglish": "marks",
+          "example": "Meine Note ist gut."
+        }
+      ]
+    },
+    {
+      "level": "A2",
+      "theme": "Present Perfect",
+      "words": [
+        {
+          "german": "fahren → bin gefahren",
+          "english": "to drive → have driven",
+          "hinglish": "chalna → chala hoon"
+        },
+        {
+          "german": "essen → habe gegessen",
+          "english": "to eat → have eaten",
+          "hinglish": "khana → khaya hoon"
+        },
+        {
+          "german": "trinken → habe getrunken",
+          "english": "to drink → have drunk",
+          "hinglish": "peena → piya hoon"
+        },
+        {
+          "german": "schreiben → habe geschrieben",
+          "english": "to write → have written",
+          "hinglish": "likhna → likha hoon"
+        },
+        {
+          "german": "singen → habe gesungen",
+          "english": "to sing → have sung",
+          "hinglish": "gana → gaya hoon"
+        }
+      ]
+    },
+    {
+      "level": "A2",
+      "theme": "Comparisons",
+      "words": [
+        {
+          "german": "gut → besser → der beste",
+          "english": "good → better → the best",
+          "hinglish": "achha → behtar → sabse achha"
+        },
+        {
+          "german": "schön → schöner → der schönste",
+          "english": "beautiful → more beautiful → most beautiful",
+          "hinglish": "sundar → zyada sundar → sabse sundar"
+        },
+        {
+          "german": "schnell → schneller → der schnellste",
+          "english": "fast → faster → fastest",
+          "hinglish": "tez → zyada tez → sabse tez"
+        }
+      ]
+    },
+    {
+      "level": "B1",
+      "theme": "Subjunctive Mood (Konjunktiv II)",
+      "words": [
+        {
+          "german": "hätte",
+          "english": "would have",
+          "hinglish": "hota to"
+        },
+        {
+          "german": "wäre",
+          "english": "would be",
+          "hinglish": "hota"
+        },
+        {
+          "german": "könnte",
+          "english": "could",
+          "hinglish": "kar sakta"
+        },
+        {
+          "german": "sollte",
+          "english": "should",
+          "hinglish": "chahiye"
+        }
+      ]
+    },
+    {
+      "level": "B1",
+      "theme": "Abstract Concepts",
+      "words": [
+        {
+          "german": "die Hoffnung",
+          "english": "hope",
+          "hinglish": "asha"
+        },
+        {
+          "german": "der Traum",
+          "english": "dream",
+          "hinglish": "sapna"
+        },
+        {
+          "german": "die Angst",
+          "english": "fear",
+          "hinglish": "dar"
+        },
+        {
+          "german": "die Liebe",
+          "english": "love",
+          "hinglish": "pyaar"
+        }
+      ]
+    },
+    {
+      "level": "B2",
+      "theme": "Formal Expression",
+      "words": [
+        {
+          "german": "meines Erachtens",
+          "english": "in my opinion",
+          "hinglish": "mere khyal mein"
+        },
+        {
+          "german": "diesbezüglich",
+          "english": "regarding this",
+          "hinglish": "is baat mein"
+        },
+        {
+          "german": "letztendlich",
+          "english": "ultimately",
+          "hinglish": "akhir mein"
+        }
+      ]
+    },
+    {
+      "level": "B2",
+      "theme": "Complex Structures",
+      "words": [
+        {
+          "german": "zwar...aber",
+          "english": "it is true that...but",
+          "hinglish": "bilkul... par"
+        },
+        {
+          "german": "einerseits...andererseits",
+          "english": "on one hand...on the other hand",
+          "hinglish": "ek taraf... dusri taraf"
+        }
+      ]
+    },
+    {
+      "level": "C1",
+      "theme": "Nuanced Expression",
+      "words": [
+        {
+          "german": "gegebenenfalls",
+          "english": "if necessary",
+          "hinglish": "zaroorat padne par"
+        },
+        {
+          "german": "fraglos",
+          "english": "undoubtedly",
+          "hinglish": "shak ke baghair"
+        }
+      ]
+    },
+    {
+      "level": "C2",
+      "theme": "Literary & Academic",
+      "words": [
+        {
+          "german": "immerhin",
+          "english": "after all",
+          "hinglish": "akhir"
+        },
+        {
+          "german": "nichtsdestotrotz",
+          "english": "nevertheless",
+          "hinglish": "phir bhi"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "cultureCards": [
+    {
+      "id": "cult-1",
+      "title": "German Punctuality",
+      "content": "Germans take punctuality very seriously. Being on time is not just polite—it's expected. If you're invited to dinner at 19:00, arriving at 19:05 is already late. For business meetings, arriving even 10 minutes early is common. 'Deutsche Pünktlichkeit' (German punctuality) is a cultural cornerstone.",
+      "hinglish": "Germans punctuality ko bahut seriously lete hain. Time par hona sirf polite nahi, expected hota hai. Agar 19:00 ko dinner ke liye aapko bulaya gaya to 19:05 minute late ho gaye. Business meetings mein 10 minute pehle aana common hai.",
+      "tip": "Set your watch a few minutes fast to combat lateness, and always communicate if you're running late."
+    },
+    {
+      "id": "cult-2",
+      "title": "Direct Communication Style",
+      "content": "Germans value directness and honesty in communication. They say what they mean without much sugar-coating. This isn't rudeness—it's respect for your intelligence. If your work isn't good, they'll tell you straight. This directness extends to negotiations, feedback, and even social interactions.",
+      "hinglish": "Germans direct communication pasand karte hain. Agar kaam achcha nahi hai to sidha kah denge. Yeh rudeness nahi, balki respect hoti hai. Negotiations aur feedback mein bhi aise hi seedhe baat karte hain.",
+      "tip": "Don't take direct criticism personally. It's often meant constructively and is a sign they take you seriously."
+    },
+    {
+      "id": "cult-3",
+      "title": "Recycling Culture (Mülltrennung)",
+      "content": "Germans are passionate about environmental protection. Recycling isn't optional—it's ingrained in society. Most households have 4-5 different bins: paper, plastic, glass, compost, and residual waste. Putting garbage in the wrong bin can result in your trash not being picked up. Plastic bags are rarely used at checkout; people bring their own reusable bags.",
+      "hinglish": "Germans environment ke liye passionate hain. Recycling mandatory hoti hai. Most ghar mein 4-5 bins hote hain: paper, plastic, glass, compost. Galat bin mein kachra daalne se trash pickup nahi hota. Plastic bags market mein use nahi hote.",
+      "tip": "Learn the recycling system wherever you go. Ask locals if unsure—they'll appreciate your effort."
+    },
+    {
+      "id": "cult-4",
+      "title": "The 'Du' vs 'Sie' Distinction",
+      "content": "'Sie' (formal you) vs 'du' (informal you) is crucial in German culture. Use 'Sie' with strangers, colleagues, and anyone older unless invited to switch to 'du'. Using 'du' without permission is disrespectful. Young people are more relaxed about this, but in professional settings, always start with 'Sie'. The transition to 'du' is sometimes formalized with a drink.",
+      "hinglish": "'Sie' aur 'du' ka difference very important hai. 'Sie' strangers, colleagues, aur older people ke sath use karo. 'Du' without permission disrespect hota hai. Young people relax hain, par office mein 'Sie' se start karo. 'Du' ka transition kabhi formal hota hai, drink ke saath.",
+      "tip": "When in doubt, use 'Sie'. Most people will tell you when they'd like to switch to 'du'."
+    },
+    {
+      "id": "cult-5",
+      "title": "Gemütlichkeit - Cozy Atmosphere",
+      "content": "'Gemütlichkeit' doesn't translate perfectly to English, but it means a cozy, warm, convivial atmosphere. It's about enjoying simple pleasures—sitting in a cafe with friends, a warm beer, candlelight, and good conversation. Germans love creating this feeling in their homes and gathering spaces. It's central to German social life.",
+      "hinglish": "'Gemütlichkeit' ek German concept hai jo coziness aur warmth ko describe karta hai. Cafe mein baithna, garam beer, mombatti ki light, achche dost—yeh sab Gemütlichkeit hoti hai. Germans apne ghar mein ye feeling create karte hain.",
+      "tip": "Embrace lingering over coffee or beer. Rushing through social time is not the German way."
+    },
+    {
+      "id": "cult-6",
+      "title": "Bread & Breakfast Culture",
+      "content": "Bread is central to German cuisine. There are over 1,300 varieties of bread in Germany! Breakfast ('Frühstück') is often a bread-based meal: different types of bread with butter, cheese, cold cuts, and jam. Sunday breakfast ('Sonntagsfrühstück') is a special tradition, often enjoyed leisurely with family. Germans take their bread seriously—it's an art form.",
+      "hinglish": "Roti/bread Germany mein bahut important hai. 1,300+ types of bread hain! Nashta bread se banota hai—butter, cheese, cold cuts, jam ke saath. Sunday breakfast special tradition hoti hai, family ke saath. Germans apne bread ko seriously lete hain.",
+      "tip": "Try a variety of German breads at a local bakery. You'll understand why this is such an important part of culture."
+    },
+    {
+      "id": "cult-7",
+      "title": "Beer Culture (Bierkultur)",
+      "content": "Beer is deeply embedded in German culture. The famous Oktoberfest is just one celebration among many. Germans drink beer socially but responsibly. Different regions have their own beer styles and traditions. Bavaria is especially known for beer culture. A traditional greeting when clinking beer glasses is 'Prost!' (cheers), and you should make eye contact—not doing so is considered bad luck.",
+      "hinglish": "Beer Germany mein culture ka part hai. Oktoberfest sirf ek celebration hai. Different regions ke apne beer traditions hain. Bavaria ke liye beer special hai. 'Prost!' bolte hain aur eye contact zaroor karo—nahi to bad luck hota hai.",
+      "tip": "If offered a beer, it's polite to accept. Always say 'Prost!' and maintain eye contact when clinking glasses."
+    },
+    {
+      "id": "cult-8",
+      "title": "Naturism & Nude Culture",
+      "content": "Germans are very comfortable with nudity in non-sexual contexts. Public swimming pools and lakes often have designated nude sections ('FKK'—Freikörperkultur, free body culture). Saunas are almost always nude spaces. This is completely normal and not considered inappropriate. It's about body positivity and freedom.",
+      "hinglish": "Germans non-sexual contexts mein nudity ke liye comfortable hain. Swimming pools aur lakes mein 'FKK' sections hote hain. Saunas nude hote hain. Yeh normal hai aur disrespectful nahi. Body positivity aur freedom ke bare mein hota hai.",
+      "tip": "If you use a public sauna or pool, research beforehand to know what's expected in that space."
+    }
+  ]
+}

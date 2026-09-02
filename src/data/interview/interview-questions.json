@@ -1,0 +1,79 @@
+{
+  "interviewQuestions": [
+    {
+      "id": "int-1",
+      "question": "Erzählen Sie bitte von Ihren beruflichen Erfahrungen.",
+      "englishTranslation": "Please tell me about your professional experience.",
+      "hinglishTranslation": "Apne professional experience ke bare mein batao.",
+      "modelAnswer": "Ich habe fünf Jahre im Bereich Software-Entwicklung gearbeitet. In meiner ersten Position als Junior Developer habe ich an verschiedenen Webprojekten mitgewirkt. Später bin ich zum Senior Developer befördert worden und habe Teams geleitet. Ich bin stolz auf meine Arbeit an mobilen Anwendungen, die von mehr als 100,000 Nutzern verwendet werden.",
+      "englishModelAnswer": "I have worked for five years in software development. In my first position as a Junior Developer, I participated in various web projects. Later, I was promoted to Senior Developer and led teams. I'm proud of my work on mobile applications used by more than 100,000 users.",
+      "hinglishModelAnswer": "Meine 5 saal software development mein kaam kiya hai. Pehle Junior Developer tha, web projects par kaam kiya. Baad mein Senior Developer ban gaya aur teams ko lead kiya. Mobile apps par kaam ka bohut proud hoon jo 100,000+ users use karte hain.",
+      "tips": [
+        "Use complete sentences in German, not short fragmented answers.",
+        "Provide specific examples and numbers (like '5 years', '100,000 users').",
+        "Mention your growth and progression in your career.",
+        "Use past tense (Präteritum or Perfekt) for describing previous experiences."
+      ]
+    },
+    {
+      "id": "int-2",
+      "question": "Was sind Ihre Stärken und Schwächen?",
+      "englishTranslation": "What are your strengths and weaknesses?",
+      "hinglishTranslation": "Aapke strengths aur weaknesses kya hain?",
+      "modelAnswer": "Meine Stärken sind Zuverlässigkeit und Teamfähigkeit. Ich bin organisiert und kann unter Druck gut arbeiten. Meine Schwäche ist, dass ich manchmal zu perfektionistisch bin und zu viel Zeit auf Details verwende. Aber ich arbeite aktiv daran, meine Zeit besser zu managen.",
+      "englishModelAnswer": "My strengths are reliability and teamwork. I'm organized and can work well under pressure. My weakness is that I'm sometimes too perfectionist and spend too much time on details. But I'm actively working to manage my time better.",
+      "hinglishModelAnswer": "Meri strengths reliability aur teamwork hain. Main organized hoon aur pressure mein achcha kaam karta hoon. Mera weakness perfectionist hona hai. Par main actively apna time better manage karne par kaam kar raha hoon.",
+      "tips": [
+        "Always acknowledge a weakness but also show you're working to improve it.",
+        "Choose strengths relevant to the job position.",
+        "Be honest but strategic—avoid weaknesses that are critical for the role.",
+        "Use 'aber' (but) or 'jedoch' (however) when transitioning from weakness to improvement efforts."
+      ]
+    },
+    {
+      "id": "int-3",
+      "question": "Warum möchten Sie bei unserem Unternehmen arbeiten?",
+      "englishTranslation": "Why would you like to work at our company?",
+      "hinglishTranslation": "Aap humari company mein kaam kyun karna chahte ho?",
+      "modelAnswer": "Ihre Firma ist in der Industrie für Innovation und Nachhaltigkeit bekannt. Ich bin begeistert von Ihren Produkten und Ihrer Unternehmenskultur. Ich glaube, dass meine Fähigkeiten in Projektmanagement gut zu Ihren Anforderungen passen. Besonders reizt mich die Möglichkeit, mit internationalen Teams zu arbeiten.",
+      "englishModelAnswer": "Your company is known for innovation and sustainability in the industry. I'm excited about your products and company culture. I believe my project management skills fit well with your requirements. I'm particularly attracted to the opportunity to work with international teams.",
+      "hinglishModelAnswer": "Aapki company innovation aur sustainability ke liye famous hai. Mujhe aapke products aur company culture se excitement hai. Mere project management skills aapke requirements se fit hain. International teams ke saath kaam karna mujhe attract karta hai.",
+      "tips": [
+        "Research the company beforehand and mention specific details.",
+        "Align your interests with the company's values and mission.",
+        "Use phrases like 'Ich bin begeistert von...' (I'm excited about) and 'Ich glaube, dass...' (I believe that).",
+        "Show enthusiasm but remain professional."
+      ]
+    },
+    {
+      "id": "int-4",
+      "question": "Wie würden Sie mit einem schwierigen Kollegen umgehen?",
+      "englishTranslation": "How would you handle a difficult colleague?",
+      "hinglishTranslation": "Ek difficult colleague ke saath kaise deal karoge?",
+      "modelAnswer": "Zuerst würde ich versuchen, das Problem direkt mit dem Kollegen in einem ruhigen Gespräch zu besprechen. Ich glaube an offene Kommunikation. Falls das nicht funktioniert, würde ich meinen Manager oder HR informieren. Es ist wichtig, professionell zu bleiben und die Situation nicht zu persönlich zu nehmen.",
+      "englishModelAnswer": "First, I would try to discuss the problem directly with the colleague in a calm conversation. I believe in open communication. If that doesn't work, I would inform my manager or HR. It's important to remain professional and not take the situation personally.",
+      "hinglishModelAnswer": "Pehle direct baat karna chahta hoon ek calm conversation mein. Main open communication mein believe karta hoon. Agar wo nahi ho to manager ya HR ko bataunga. Professional rehna important hai aur situation ko personal nahi lena.",
+      "tips": [
+        "Show that you prioritize communication and direct approach.",
+        "Mention escalation to management if necessary.",
+        "Demonstrate emotional intelligence and professionalism.",
+        "Use conditional tense: 'würde' (would) to show hypothetical thinking."
+      ]
+    },
+    {
+      "id": "int-5",
+      "question": "Wie organisieren Sie Ihre Arbeit und was ist Ihr Arbeitsstil?",
+      "englishTranslation": "How do you organize your work and what is your working style?",
+      "hinglishTranslation": "Aap apna kaam kaise organize karte ho aur aapki working style kya hai?",
+      "modelAnswer": "Ich verwende verschiedene Projektmanagement-Tools wie Trello und Asana, um meine Aufgaben zu verfolgen. Ich schreibe jeden Morgen eine To-Do-Liste mit Prioritäten. Mein Arbeitsstil ist strukturiert, aber flexibel genug, um auf Änderungen zu reagieren. Ich mag Zusammenarbeit und regelmäßige Check-ins mit meinem Team.",
+      "englishModelAnswer": "I use various project management tools like Trello and Asana to track my tasks. I write a prioritized to-do list every morning. My working style is structured but flexible enough to respond to changes. I enjoy collaboration and regular check-ins with my team.",
+      "hinglishModelAnswer": "Main Trello aur Asana jaise tools use karta hoon. Har subah priority-based to-do list likta hoon. Meri working style structured hoti hai par flexible bhi. Collaboration aur regular team check-ins pasand hain mujhe.",
+      "tips": [
+        "Mention specific tools and methods you use.",
+        "Show flexibility and adaptability.",
+        "Emphasize teamwork and communication.",
+        "Use 'mag' or 'gefällt mir' (I like) to express preferences."
+      ]
+    }
+  ]
+}

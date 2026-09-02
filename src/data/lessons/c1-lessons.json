@@ -1,0 +1,68 @@
+{
+  "level": "C1",
+  "modules": [
+    {
+      "id": "c1-formal-writing",
+      "title": "Formal Academic Writing (Wissenschaftliches Schreiben)",
+      "type": "grammar",
+      "lessons": [
+        {
+          "id": "c1-essay-structure",
+          "title": "Essay & Academic Structure",
+          "explanation": "Formal structure for academic essays and scientific papers. Clear argumentation and evidence.",
+          "rules": [
+            "Introduction: Thesis statement, context",
+            "Body: Arguments with evidence/examples",
+            "Conclusion: Summary and implications",
+            "Use passive voice and impersonal constructions",
+            "Avoid first person; use 'man' (one) instead"
+          ],
+          "examples": [
+            { "german": "Man könnte argumentieren, dass...", "english": "One could argue that...", "hinglish": "Man yeh kahun sakta hai ki..." },
+            { "german": "Es lässt sich feststellen, dass...", "english": "It can be determined that...", "hinglish": "Yeh dekha ja sakta hai ki..." },
+            { "german": "Die vorliegende Studie zeigt, dass...", "english": "The present study shows that...", "hinglish": "Yeh adhyayan dikhata hai ki..." }
+          ]
+        },
+        {
+          "id": "c1-rhetorical-devices",
+          "title": "Rhetorical Devices & Stylistic Elements",
+          "explanation": "Advanced techniques for persuasive and expressive writing.",
+          "rules": [
+            "Antithesis: Contrasting ideas for emphasis",
+            "Parallelism: Similar structures for rhythm",
+            "Alliteration: Repeated sounds for effect",
+            "Metaphor: Comparing unlike things",
+            "Irony: Saying opposite of intended meaning"
+          ],
+          "examples": [
+            { "german": "Leben ist nicht warten, bis der Sturm vorüber ist, sondern lernen, im Regen zu tanzen.", "english": "Life is not waiting for the storm to pass, but learning to dance in the rain.", "hinglish": "Jeevan thehar ke barish ka intezar nahi, par barish mein naachna seekhna hai." },
+            { "german": "Der Tag ist kurz, aber die Nacht ist ewig.", "english": "The day is short, but the night is eternal.", "hinglish": "Din chhota hai, par raat shaswat hai." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c1-nuanced-expression",
+      "title": "Nuanced Expression & Fine Distinctions",
+      "type": "grammar",
+      "lessons": [
+        {
+          "id": "c1-subtle-differences",
+          "title": "Subtle Differences Between Similar Words",
+          "explanation": "Master the precise distinctions between near-synonyms for precise communication.",
+          "rules": [
+            "already: bereits (formal/written), schon (spoken)",
+            "however: jedoch (formal), aber (common), allerdings (adversative)",
+            "therefore: daher, deswegen, folglich, demzufolge (hierarchy of formality)",
+            "recognize subtle contextual nuances"
+          ],
+          "examples": [
+            { "german": "Bereits um 6 Uhr war die Schule voll.", "english": "Already at 6 o'clock, the school was full.", "hinglish": "Pehle se 6 baje school full tha." },
+            { "german": "Es ist schon sehr spät!", "english": "It's already very late!", "hinglish": "Pehle se bohot late ho gaya!" },
+            { "german": "Dies ist jedoch nicht der Fall.", "english": "This is not, however, the case.", "hinglish": "Lekin yeh case nahi hai." }
+          ]
+        }
+      ]
+    }
+  ]
+}

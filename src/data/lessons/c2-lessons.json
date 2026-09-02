@@ -1,0 +1,71 @@
+{
+  "level": "C2",
+  "modules": [
+    {
+      "id": "c2-literary-german",
+      "title": "Literary German (Literarisches Deutsch)",
+      "type": "grammar",
+      "lessons": [
+        {
+          "id": "c2-literary-devices",
+          "title": "Literary Devices & Symbolism",
+          "explanation": "Master the symbolic and metaphorical language found in German literature and poetry.",
+          "rules": [
+            "Symbolism: Objects/characters represent abstract ideas",
+            "Allegory: Extended metaphor or symbolic narrative",
+            "Metaphor: Direct comparison of unlike things",
+            "Simile: Comparison using 'wie' (as)",
+            "Personification: Giving human qualities to non-human objects"
+          ],
+          "examples": [
+            { "german": "Die Nacht symbolisiert den Unbekannten.", "english": "Night symbolizes the unknown.", "hinglish": "Raat adhyan pratinik hai." },
+            { "german": "Das Leben ist eine Bühne, und Menschen sind Schauspieler.", "english": "Life is a stage, and people are actors.", "hinglish": "Jeevan ek stage hai, log actors hain." },
+            { "german": "Der Wald flüsterte geheimnisvoll.", "english": "The forest whispered mysteriously. (personification)", "hinglish": "Jungle ne rahasya-purn dhuni se kuch kaha." }
+          ]
+        },
+        {
+          "id": "c2-poetic-language",
+          "title": "Poetic & Archaic Language",
+          "explanation": "Understand and use archaic, poetic forms found in classical and contemporary literature.",
+          "rules": [
+            "Archaic pronouns: thee (dir), thou (du) - in older works",
+            "Poetic contractions: 'tis (es ist), 'twas (es war)",
+            "Inverted word order for rhythm and effect",
+            "Use of metaphor and abstract language",
+            "Subjunctive for wishes and hypotheticals (more common in literature)"
+          ],
+          "examples": [
+            { "german": "Möge die Zeit deine Wunden heilen.", "english": "May time heal your wounds.", "hinglish": "Time teri chot ko theek kare." },
+            { "german": "In stiller Nacht kam er zu mir.", "english": "In quiet night he came to me.", "hinglish": "Sukhan raat mein wo mere paas aa gaya." },
+            { "german": "Was wäre die Welt ohne Liebe?", "english": "What would the world be without love?", "hinglish": "Duniya pyar ke bina kya hoti?" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c2-advanced-idioms",
+      "title": "Advanced Idioms & Expressions (C2)",
+      "type": "vocabulary",
+      "lessons": [
+        {
+          "id": "c2-idioms-mastery",
+          "title": "Mastering Complex Idioms",
+          "explanation": "Master idiomatic expressions that convey cultural depth and native-like fluency.",
+          "rules": [
+            "Idioms are culturally specific and cannot be translated literally",
+            "Regional variations exist in German-speaking countries",
+            "Context determines meaning and appropriateness",
+            "Use cautiously in formal settings"
+          ],
+          "examples": [
+            { "german": "Das ist mir Schnee von gestern.", "english": "That is old news / irrelevant to me.", "hinglish": "Woh purani baat hai mujhe." },
+            { "german": "Jemanden über den Tisch ziehen.", "english": "To con someone / deceive someone.", "hinglish": "Kisi ko dhokha dena." },
+            { "german": "Grün und blau ärgern.", "english": "To beat black and blue / beat soundly.", "hinglish": "Dheele se pitna." },
+            { "german": "Den Vogel abschießen.", "english": "To take the cake / outdo everyone.", "hinglish": "Sabse acha performance karna." },
+            { "german": "Mit leeren Taschen dastehen.", "english": "To be left empty-handed / broke.", "hinglish": "Khali haath reh jana." }
+          ]
+        }
+      ]
+    }
+  ]
+}

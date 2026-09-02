@@ -1,0 +1,340 @@
+{
+  "placementTests": [
+    {
+      "level": "A1",
+      "description": "Absolute Beginner - Basic greetings, numbers, personal information",
+      "questions": [
+        {
+          "id": "a1-q1",
+          "question": "How do you greet someone formally in German?",
+          "options": [
+            { "text": "Hallo", "correct": false },
+            { "text": "Guten Tag", "correct": true },
+            { "text": "Wie bist du?", "correct": false },
+            { "text": "Servus", "correct": false }
+          ]
+        },
+        {
+          "id": "a1-q2",
+          "question": "What does 'Ich heiße Maria' mean?",
+          "options": [
+            { "text": "I like Maria", "correct": false },
+            { "text": "My name is Maria", "correct": true },
+            { "text": "Maria is here", "correct": false },
+            { "text": "I see Maria", "correct": false }
+          ]
+        },
+        {
+          "id": "a1-q3",
+          "question": "How do you say 'Thank you' in German?",
+          "options": [
+            { "text": "Bitte", "correct": false },
+            { "text": "Danke", "correct": true },
+            { "text": "Ja", "correct": false },
+            { "text": "Nein", "correct": false }
+          ]
+        },
+        {
+          "id": "a1-q4",
+          "question": "Count: eins, zwei, drei, ___?",
+          "options": [
+            { "text": "fünf", "correct": false },
+            { "text": "vier", "correct": true },
+            { "text": "sechs", "correct": false },
+            { "text": "drei", "correct": false }
+          ]
+        },
+        {
+          "id": "a1-q5",
+          "question": "Which is the correct article for 'Buch' (book)?",
+          "options": [
+            { "text": "die Buch", "correct": false },
+            { "text": "die Buch", "correct": false },
+            { "text": "das Buch", "correct": true },
+            { "text": "ein Buch", "correct": false }
+          ]
+        }
+      ]
+    },
+    {
+      "level": "A2",
+      "description": "Elementary - Past tense, comparisons, more complex sentences",
+      "questions": [
+        {
+          "id": "a2-q1",
+          "question": "Form the present perfect: 'Ich ___ nach Berlin gefahren'",
+          "options": [
+            { "text": "bin", "correct": true },
+            { "text": "habe", "correct": false },
+            { "text": "wurde", "correct": false },
+            { "text": "sein", "correct": false }
+          ]
+        },
+        {
+          "id": "a2-q2",
+          "question": "Which word means 'bigger' in German?",
+          "options": [
+            { "text": "klein", "correct": false },
+            { "text": "größer", "correct": true },
+            { "text": "große", "correct": false },
+            { "text": "groß", "correct": false }
+          ]
+        },
+        {
+          "id": "a2-q3",
+          "question": "What is the dative form of 'die Frau'?",
+          "options": [
+            { "text": "die Frau", "correct": false },
+            { "text": "der Frau", "correct": true },
+            { "text": "den Frau", "correct": false },
+            { "text": "des Frau", "correct": false }
+          ]
+        },
+        {
+          "id": "a2-q4",
+          "question": "Translate: 'I would like a coffee'",
+          "options": [
+            { "text": "Ich mag einen Kaffee", "correct": false },
+            { "text": "Ich möchte einen Kaffee", "correct": true },
+            { "text": "Ich will einen Kaffee", "correct": false },
+            { "text": "Ich nehme einen Kaffee", "correct": false }
+          ]
+        },
+        {
+          "id": "a2-q5",
+          "question": "Which preposition takes the dative after verbs of location?",
+          "options": [
+            { "text": "auf (always accusative)", "correct": false },
+            { "text": "in (with dative here)", "correct": true },
+            { "text": "zu (always accusative)", "correct": false },
+            { "text": "durch (always accusative)", "correct": false }
+          ]
+        }
+      ]
+    },
+    {
+      "level": "B1",
+      "description": "Intermediate - Complex grammar, advanced vocabulary, detailed conversations",
+      "questions": [
+        {
+          "id": "b1-q1",
+          "question": "Form the subjunctive II: 'Wenn ich Zeit hätte, ___ ich reisen'",
+          "options": [
+            { "text": "würde", "correct": true },
+            { "text": "werde", "correct": false },
+            { "text": "habe", "correct": false },
+            { "text": "hätte", "correct": false }
+          ]
+        },
+        {
+          "id": "b1-q2",
+          "question": "What does 'Das ist mir egal' mean?",
+          "options": [
+            { "text": "That is equal to me", "correct": false },
+            { "text": "I don't care about that", "correct": true },
+            { "text": "That is the same", "correct": false },
+            { "text": "I like that", "correct": false }
+          ]
+        },
+        {
+          "id": "b1-q3",
+          "question": "Which subordinate clause uses the subjunctive?",
+          "options": [
+            { "text": "'Weil du kommst'", "correct": false },
+            { "text": "'Obwohl du reich bist'", "correct": false },
+            { "text": "'Wenn du reich wärst'", "correct": true },
+            { "text": "'Nachdem du gegangen bist'", "correct": false }
+          ]
+        },
+        {
+          "id": "b1-q4",
+          "question": "Translate: 'The meeting was postponed because of the weather'",
+          "options": [
+            { "text": "Das Treffen wurde wegen des Wetters verschoben", "correct": true },
+            { "text": "Das Treffen war wegen dem Wetter verschoben", "correct": false },
+            { "text": "Das Treffen wurde verschoben der Wetter", "correct": false },
+            { "text": "Das Treffen ist wegen Wetter verschoben", "correct": false }
+          ]
+        },
+        {
+          "id": "b1-q5",
+          "question": "What is the difference between 'sagen' and 'erzählen'?",
+          "options": [
+            { "text": "No real difference", "correct": false },
+            { "text": "'Erzählen' implies telling a story or narrative", "correct": true },
+            { "text": "'Sagen' is only for questions", "correct": false },
+            { "text": "'Erzählen' means to command", "correct": false }
+          ]
+        }
+      ]
+    },
+    {
+      "level": "B2",
+      "description": "Upper-Intermediate - Abstract topics, nuanced expression, idioms",
+      "questions": [
+        {
+          "id": "b2-q1",
+          "question": "Form the passive voice: 'Die Arbeit ist getan werden müssen' - which is correct?",
+          "options": [
+            { "text": "That's not correct German", "correct": true },
+            { "text": "Die Arbeit musste getan werden", "correct": false },
+            { "text": "Die Arbeit muss getan werden", "correct": false },
+            { "text": "Die Arbeit wird getan müssen", "correct": false }
+          ]
+        },
+        {
+          "id": "b2-q2",
+          "question": "What does 'jemandem etwas beibringen' mean?",
+          "options": [
+            { "text": "To bring something to someone", "correct": false },
+            { "text": "To teach someone something", "correct": true },
+            { "text": "To repair something", "correct": false },
+            { "text": "To take someone somewhere", "correct": false }
+          ]
+        },
+        {
+          "id": "b2-q3",
+          "question": "Use the correct modal: 'Du ___ dich beeilen, sonst verpasst du den Bus'",
+          "options": [
+            { "text": "darfst", "correct": false },
+            { "text": "musst", "correct": true },
+            { "text": "kannst", "correct": false },
+            { "text": "magst", "correct": false }
+          ]
+        },
+        {
+          "id": "b2-q4",
+          "question": "Translate idiom: 'Das geht mir gegen den Strich'",
+          "options": [
+            { "text": "That goes against the grain for me / I don't like that", "correct": true },
+            { "text": "That stripe bothers me", "correct": false },
+            { "text": "I go against the stripe", "correct": false },
+            { "text": "That is wrong", "correct": false }
+          ]
+        },
+        {
+          "id": "b2-q5",
+          "question": "Complete: 'Ich hätte das lieber nicht getan. Jetzt ___ ich es rückgängig machen können'",
+          "options": [
+            { "text": "hätte", "correct": false },
+            { "text": "könnte", "correct": true },
+            { "text": "würde", "correct": false },
+            { "text": "wollte", "correct": false }
+          ]
+        }
+      ]
+    },
+    {
+      "level": "C1",
+      "description": "Advanced - Fine nuances, sophisticated structures, complex texts",
+      "questions": [
+        {
+          "id": "c1-q1",
+          "question": "What is the Konjunktiv I used for primarily?",
+          "options": [
+            { "text": "Hypothetical statements", "correct": false },
+            { "text": "Reported speech / Indirect quotation", "correct": true },
+            { "text": "Polite requests", "correct": false },
+            { "text": "Conditions", "correct": false }
+          ]
+        },
+        {
+          "id": "c1-q2",
+          "question": "Form Konjunktiv I indirect speech: 'Er sagte, er ___ krank' (sein)",
+          "options": [
+            { "text": "sei", "correct": true },
+            { "text": "ist", "correct": false },
+            { "text": "wäre", "correct": false },
+            { "text": "wurde", "correct": false }
+          ]
+        },
+        {
+          "id": "c1-q3",
+          "question": "What does 'etwas mit jemandem absprechen' mean?",
+          "options": [
+            { "text": "To argue with someone", "correct": false },
+            { "text": "To agree on something with someone / coordinate", "correct": true },
+            { "text": "To speak against someone", "correct": false },
+            { "text": "To refuse someone", "correct": false }
+          ]
+        },
+        {
+          "id": "c1-q4",
+          "question": "Identify the subtle distinction: 'Ich bin fertig' vs 'Ich bin fertig geworden'",
+          "options": [
+            { "text": "No meaningful difference", "correct": false },
+            { "text": "First is state, second emphasizes completed action/process", "correct": true },
+            { "text": "First is past, second is present", "correct": false },
+            { "text": "They're grammatically incorrect alternatives", "correct": false }
+          ]
+        },
+        {
+          "id": "c1-q5",
+          "question": "Complete with correct modal + infinitive: 'Der Text ist schwer zu verstehen. Man ___ genauer lesen'",
+          "options": [
+            { "text": "müsste", "correct": true },
+            { "text": "muss", "correct": false },
+            { "text": "kann", "correct": false },
+            { "text": "darf", "correct": false }
+          ]
+        }
+      ]
+    },
+    {
+      "level": "C2",
+      "description": "Mastery - Native-like proficiency, subtle distinctions, literary German",
+      "questions": [
+        {
+          "id": "c2-q1",
+          "question": "What is the contextual difference between 'beachten' and 'berücksichtigen'?",
+          "options": [
+            { "text": "No difference, they're synonyms", "correct": false },
+            { "text": "'Beachten' means observe/pay attention; 'berücksichtigen' means consider/take into account", "correct": true },
+            { "text": "'Berücksichtigen' is archaic", "correct": false },
+            { "text": "They're only used in technical German", "correct": false }
+          ]
+        },
+        {
+          "id": "c2-q2",
+          "question": "Translate the nuance: 'Das Problem ist von Belang' vs 'Das Problem ist belanglos'",
+          "options": [
+            { "text": "Both mean unimportant", "correct": false },
+            { "text": "First means important; second means unimportant", "correct": true },
+            { "text": "Both mean it belongs to something", "correct": false },
+            { "text": "Only first is used in modern German", "correct": false }
+          ]
+        },
+        {
+          "id": "c2-q3",
+          "question": "Complete the subjunctive construction: 'Sollte das Projekt scheitern, ___ wir alternative Strategien'",
+          "options": [
+            { "text": "hätten", "correct": false },
+            { "text": "müssten", "correct": true },
+            { "text": "hätten zu", "correct": false },
+            { "text": "würden zu", "correct": false }
+          ]
+        },
+        {
+          "id": "c2-q4",
+          "question": "What is 'der Denkzettel' in idiomatic German?",
+          "options": [
+            { "text": "A memo about thinking", "correct": false },
+            { "text": "A stern lesson / reminder of wrongdoing", "correct": true },
+            { "text": "A philosophical note", "correct": false },
+            { "text": "A thought-provoking text", "correct": false }
+          ]
+        },
+        {
+          "id": "c2-q5",
+          "question": "Choose the most sophisticated verb pairing: 'Ich ___ seine Kompetenz, aber ___ seinen Charakter'",
+          "options": [
+            { "text": "achte / kritisiere", "correct": false },
+            { "text": "würdige / bemitleide", "correct": true },
+            { "text": "kenne / kenne nicht", "correct": false },
+            { "text": "sehe / sehe nicht", "correct": false }
+          ]
+        }
+      ]
+    }
+  ]
+}
