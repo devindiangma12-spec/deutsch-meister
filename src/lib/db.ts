@@ -176,6 +176,26 @@ export const Mistake: Model<any> =
 export const Activity: Model<any> =
   mongoose.models.Activity || mongoose.model("Activity", activitySchema);
 
+/** One speaking-practice session + its end-of-session summary, saved to that
+ *  language's own progress (German and French sessions never mix). */
+const speakingSessionSchema = new Schema(
+  {
+    userId: { type: Schema.Types.ObjectId, ref: "User", index: true },
+    language: { type: String, enum: ["de", "fr"] },
+    level: String, // CEFR A1..C2 practised at
+    mode: String, // free | scenario id | course-tutor scenario
+    focus: String, // fluency | accuracy | shadowing
+    turns: { type: Number, default: 0 },
+    mistakes: { type: [String], default: [] },
+    chunks: { type: [String], default: [] },
+    canDo: String,
+    nextStep: String,
+  },
+  { timestamps: true },
+);
+export const SpeakingSession: Model<any> =
+  mongoose.models.SpeakingSession || mongoose.model("SpeakingSession", speakingSessionSchema);
+
 /* ------------------------------ Migration ------------------------------ */
 
 /** Drop legacy unique indexes that mixed/blocked per-language progress, then

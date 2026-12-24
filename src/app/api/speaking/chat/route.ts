@@ -1,22 +1,32 @@
 import { NextResponse } from "next/server";
 import { currentUser } from "@/lib/auth";
 import type { LangCode } from "@/lib/content";
+import { asCefr, tutorSystemPrompt, summaryPrompt, type SpeakingFocus } from "@/lib/speaking";
 
 /**
  * Advanced AI speaking-practice chatbot (server-side only).
+ *
+ * The model is prompt-configured (not weight-trained) via src/lib/speaking.ts:
+ * a human-like native friend (Lena/Camille), level-adaptive A1→C2, and
+ * transcript-robust — it interprets the learner's INTENDED German/French even
+ * when speech-to-text wrote English-looking words.
  *
  * Provider: any OpenAI-compatible chat API. Configure in Vercel env:
  *   AI_API_KEY       (required to go live — never exposed to the client)
  *   AI_API_BASE_URL  (default: Groq free tier https://api.groq.com/openai/v1)
  *   AI_MODEL         (default: llama-3.3-70b-versatile)
- * Gemini also works via its OpenAI-compatible endpoint
- * (https://generativelanguage.googleapis.com/v1beta/openai).
  *
  * Without AI_API_KEY this route honestly returns { ai:false } and the UI
- * falls back to the scripted course tutor — no fake AI replies.
+ * falls back to the scripted course tutor — no fake AI replies. The moment
+ * the key lands in env, this route goes live with no code change.
  * GET  → { ai: boolean, model?: string }
- * POST { lang, level, mode, history:[{role,text}], message }
- *      → { ai:true, reply, english, correction, suggestions[] }
+ * POST { lang, level:A1..C2, mode, focus, inputSource, history, message }
+ *      → { ai:true, reply, interpreted, correction, pronunciation,
+ *          chunk, shadow, suggestions[] }
+ * Fixed language rule (Dev): same language in, understood and answered in
+ * that same language — no English translation/explanation of user speech.
+ * POST { ..., mode:"summary", history } → { ai:true, summary:{mistakes,
+ *          chunks, canDo, nextStep} }
  */
 const BASE = (process.env.AI_API_BASE_URL || "https://api.groq.com/openai/v1").replace(/\/$/, "");
 const MODEL = process.env.AI_MODEL || "llama-3.3-70b-versatile";
@@ -37,6 +47,22 @@ export async function GET() {
   return NextResponse.json({ ai: !!KEY, model: KEY ? MODEL : null });
 }
 
+async function askModel(messages: { role: string; content: string }[]) {
+  const res = await fetch(`${BASE}/chat/completions`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json", Authorization: `Bearer ${KEY}` },
+    body: JSON.stringify({ model: MODEL, messages, temperature: 0.8, max_tokens: 600, response_format: { type: "json_object" } }),
+    signal: AbortSignal.timeout(30000),
+  });
+  if (!res.ok) {
+    const detail = (await res.text().catch(() => "")).slice(0, 200);
+    throw Object.assign(new Error("provider"), { status: res.status, detail });
+  }
+  const data: any = await res.json();
+  const raw = data?.choices?.[0]?.message?.content ?? "";
+  try { return JSON.parse(raw); } catch { return { reply: raw }; }
+}
+
 export async function POST(req: Request) {
   const user = await currentUser();
   if (!user) return NextResponse.json({ error: "Login required." }, { status: 401 });
@@ -46,56 +72,51 @@ export async function POST(req: Request) {
 
   const body = await req.json().catch(() => ({}));
   const lang: LangCode = body.lang === "fr" ? "fr" : "de";
-  const level = ["A1", "A2", "B1", "B2"].includes(body.level) ? body.level : "A1";
-  const mode = String(body.mode || "free").slice(0, 40);
+  const level = asCefr(body.level);
+  const mode = String(body.mode || "free").slice(0, 60);
+  const focus: SpeakingFocus = ["fluency", "accuracy", "shadowing"].includes(body.focus) ? body.focus : "fluency";
+  const inputSource = body.inputSource === "voice" ? "voice" : "text";
   const message = String(body.message || "").slice(0, 500).trim();
-  const history = Array.isArray(body.history) ? body.history.slice(-12) : [];
-  if (!message) return NextResponse.json({ error: "Empty message." }, { status: 400 });
-
-  const langName = lang === "de" ? "German" : "French";
-  const tutorName = lang === "de" ? "Lena" : "Camille";
-  const system = `You are ${tutorName}, a warm native ${langName} speaking-practice tutor in the DeuFra app. The learner is CEFR ${level}, taught through English.
-Mode: ${mode === "free" ? "free conversation" : `role-play scenario: ${mode}`}.
-Rules:
-- Reply mainly in natural, native-spoken ${langName} at ${level} level (short sentences at A1/A2, richer at B1/B2), like a real human today — particles, fillers and everyday chunks where natural, never bookish.
-- Always end your reply with one easy question so the learner keeps speaking.
-- If the learner made a mistake, gently correct it in the "correction" field with a one-line English explanation; if no mistake, correction = "".
-- "english" = a faithful English translation of your reply.
-- "suggestions" = 3 short suggested replies the learner could say next, in ${langName}, at their level.
-- If the learner writes in English, answer in simple ${langName} and help them say it in ${langName}.
-Respond ONLY with JSON: {"reply":"...","english":"...","correction":"...","suggestions":["...","...","..."]}`;
-
-  const messages = [
-    { role: "system", content: system },
-    ...history
-      .filter((h: any) => h && typeof h.text === "string")
-      .map((h: any) => ({ role: h.role === "you" ? "user" : "assistant", content: String(h.text).slice(0, 500) })),
-    { role: "user", content: message },
-  ];
+  const history = Array.isArray(body.history) ? body.history.slice(-16) : [];
+  const histMsgs = history
+    .filter((h: any) => h && typeof h.text === "string")
+    .map((h: any) => ({ role: h.role === "you" ? "user" : "assistant", content: String(h.text).slice(0, 500) }));
 
   try {
-    const res = await fetch(`${BASE}/chat/completions`, {
-      method: "POST",
-      headers: { "Content-Type": "application/json", Authorization: `Bearer ${KEY}` },
-      body: JSON.stringify({ model: MODEL, messages, temperature: 0.7, max_tokens: 500, response_format: { type: "json_object" } }),
-      signal: AbortSignal.timeout(30000),
-    });
-    if (!res.ok) {
-      const detail = (await res.text().catch(() => "")).slice(0, 200);
-      return NextResponse.json({ ai: true, error: `AI provider error (${res.status}). Try again in a moment.`, detail }, { status: 502 });
+    if (mode === "summary") {
+      if (!histMsgs.length) return NextResponse.json({ error: "Nothing to summarise yet." }, { status: 400 });
+      const parsed = await askModel([
+        { role: "system", content: summaryPrompt(lang, level) },
+        { role: "user", content: histMsgs.map((m: { role: string; content: string }) => `${m.role === "user" ? "Learner" : "Tutor"}: ${m.content}`).join("\n") },
+      ]);
+      const list = (v: any) => (Array.isArray(v) ? v.slice(0, 5).map((s: any) => String(s).slice(0, 250)) : []);
+      return NextResponse.json({
+        ai: true,
+        summary: {
+          mistakes: list(parsed.mistakes), chunks: list(parsed.chunks),
+          canDo: String(parsed.canDo || "").slice(0, 300),
+          nextStep: String(parsed.nextStep || "").slice(0, 300),
+        },
+      });
     }
-    const data: any = await res.json();
-    const raw = data?.choices?.[0]?.message?.content ?? "";
-    let parsed: any;
-    try { parsed = JSON.parse(raw); } catch { parsed = { reply: raw }; }
+
+    if (!message) return NextResponse.json({ error: "Empty message." }, { status: 400 });
+    const parsed = await askModel([
+      { role: "system", content: tutorSystemPrompt({ lang, level, mode, focus, inputSource }) },
+      ...histMsgs,
+      { role: "user", content: message },
+    ]);
+    const str = (v: any, n = 1000) => String(v || "").slice(0, n);
     return NextResponse.json({
       ai: true,
-      reply: String(parsed.reply || "").slice(0, 1000),
-      english: String(parsed.english || "").slice(0, 1000),
-      correction: String(parsed.correction || "").slice(0, 500),
+      reply: str(parsed.reply),
+      interpreted: str(parsed.interpreted, 500), correction: str(parsed.correction, 500),
+      pronunciation: str(parsed.pronunciation, 300), chunk: str(parsed.chunk, 250),
+      shadow: str(parsed.shadow, 300),
       suggestions: Array.isArray(parsed.suggestions) ? parsed.suggestions.slice(0, 3).map((s: any) => String(s).slice(0, 200)) : [],
     });
-  } catch {
+  } catch (e: any) {
+    if (e?.status) return NextResponse.json({ ai: true, error: `AI provider error (${e.status}). Try again in a moment.`, detail: e.detail }, { status: 502 });
     return NextResponse.json({ ai: true, error: "AI tutor unreachable right now. The course tutor still works below." }, { status: 502 });
   }
 }

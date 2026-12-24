@@ -51,12 +51,28 @@ the exact next lesson). Serial path, nothing tested before it is taught:
   RFI / Le Monde / franceinfo "Monde" sections for French; merged,
   de-duplicated, newest first, hourly cache, English glosses; if feeds are
   unreachable, clearly-labelled seeded starter headlines, never fake-live) ·
-  **Speaking practice** (advanced AI chatbot — free conversation + role-play,
-  native replies, gentle corrections with English explanation, suggested
-  replies, browser speech recognition/TTS — via any OpenAI-compatible API
-  configured with `AI_API_KEY`/`AI_API_BASE_URL`/`AI_MODEL` server-side
-  env vars, e.g. Groq free tier; until a key is set, the rule-based course
-  tutor runs as fallback and the page labels which is active — no fake AI).
+  **Speaking practice** (advanced AI chatbot, A1–C2 — free conversation +
+  role-play with Lena/Camille, a human-like native friend: short turns, one
+  question at a time, react first then gently correct, particles/fillers and
+  everyday chunks scaled to level, fluency/accuracy/shadowing focus,
+  pronunciation tips, new-chunk notes, suggested replies, end-of-session
+  summary saved per language. Speech recognition always listens in the
+  target language (`de-DE`/`fr-FR`, never English), the learner sees what
+  was heard and what the tutor understood, and garbled transcripts are read
+  as the intended German/French — never mocked, never a forced repeat.
+  Fixed language rule: same language in, understood and answered in that
+  same language — no English translation/explanation layer in speaking
+  practice; corrections and summary are in the target language, simply.
+  Teaching happens inside the conversation like a live human: when the
+  learner is stuck or asks "how do I say…?" in any language, the tutor
+  gives the German/French sentence, lets them say it, and continues the
+  conversation in that language.
+  Honest note: the model is **prompt-configured, not weight-trained** — the
+  persona/pedagogy lives in `src/lib/speaking.ts`. It runs via any
+  OpenAI-compatible API configured with `AI_API_KEY`/`AI_API_BASE_URL`/
+  `AI_MODEL` server-side env vars, e.g. Groq free tier, and goes live the
+  moment the key is set; until then the rule-based course tutor runs as
+  fallback and the page labels which is active — no fake AI).
 - Content is served from versioned data files (`src/data/`); MongoDB stores
   users and slug-keyed progress, so production content always matches code.
 
@@ -116,7 +132,7 @@ Now registered users, XP, streaks and card progress persist in MongoDB.
 | `/dashboard` | Own ID: per-language Continue, XP, streak, daily goal, progress (Both = side by side) |
 | `/learn/progress` | Lessons progress: how many done, what is done, per language |
 | `/learn/reading` | Jokes / stories / fun facts by level + live world trending news |
-| `/learn/speaking` | Speaking practice: AI chatbot (with `AI_API_KEY`) + course-tutor fallback, voice + text |
+| `/learn/speaking` | Speaking practice A1–C2: human-like AI tutor (with `AI_API_KEY`) + course-tutor fallback, fluency/accuracy/shadowing, target-language voice + text, session summary |
 | `/translate` | German ↔ French ↔ English dictionary translator |
 | `/learn/flashcards?lang=de\|fr` | Spaced-repetition flashcards + pronunciation |
 | `/learn/lessons` | Unit path of lessons with completion tracking |
@@ -141,8 +157,8 @@ Now registered users, XP, streaks and card progress persist in MongoDB.
 | `/api/profile/language-choice` | POST | ✅ | Save German/French/Both choice |
 | `/api/reading?lang=&type=&level=` | GET | ✅ | Jokes/stories/facts |
 | `/api/news?lang=` | GET | ✅ | Live WORLD trending news in de/fr (world-section RSS, hourly cache, seeded fallback labelled) |
-| `/api/speaking/complete` | POST | ✅ | Speaking completion +15 XP (that language) |
-| `/api/speaking/chat` | GET/POST | ✅ | AI tutor status / AI conversation (503 until `AI_API_KEY` set) |
+| `/api/speaking/complete` | POST | ✅ | Speaking completion +15 XP (that language), saves session summary |
+| `/api/speaking/chat` | GET/POST | ✅ | AI tutor status / AI conversation A1–C2 + summary (503 until `AI_API_KEY` set) |
 
 ## Database schema (MongoDB collections)
 
