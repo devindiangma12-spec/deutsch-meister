@@ -7,9 +7,9 @@ import ActivityGame from "@/components/ActivityGame";
 
 /** Unit colour worlds — DeuFra palette, cycling per unit. */
 const UNIT_COLORS = [
-  ["#e20074", "#f0158a"], ["#2456a6", "#3b82f6"], ["#f59e0b", "#fbbf24"],
-  ["#16a34a", "#22c55e"], ["#8b5cf6", "#a78bfa"], ["#0891b2", "#06b6d4"],
-  ["#dc2626", "#f87171"], ["#db2777", "#f472b6"],
+  ["#dc2626", "#ef4444"], ["#0284c7", "#38bdf8"], ["#b91c1c", "#f87171"],
+  ["#0369a1", "#0ea5e9"], ["#e11d48", "#fb7185"], ["#0c4a6e", "#0284c7"],
+  ["#991b1b", "#dc2626"], ["#075985", "#38bdf8"],
 ];
 /** S-curve offsets (px) — serial winding path, our own dotted route. */
 const OFFSETS = [0, 58, 88, 58, 0, -58, -88, -58];
@@ -135,11 +135,11 @@ function LessonsInner() {
                 className={`node scroll-mt-40 ${isCurrent ? "node-current" : ""} ${locked ? "node-locked" : ""}`}
                 style={{
                   background: l.completed
-                    ? "linear-gradient(180deg,#fbbf24,#f59e0b)"
+                    ? "linear-gradient(180deg,#7dd3fc,#0ea5e9)"
                     : locked ? "linear-gradient(180deg,#d6d3d1,#a8a29e)"
                     : `linear-gradient(180deg, ${c2}, ${c1})`,
                   boxShadow: isCurrent ? undefined : "0 6px 0 rgba(20,22,31,0.25)",
-                  outline: open === l.slug ? "4px solid rgba(226,0,116,0.35)" : undefined,
+                  outline: open === l.slug ? "4px solid rgba(220,38,38,0.35)" : undefined,
                 }}
                 onClick={() => setOpen(open === l.slug ? null : l.slug)}>
                 {isCurrent && <span className="start-bubble">▶ START</span>}
@@ -233,10 +233,10 @@ function LessonsInner() {
                       style={{
                         width: 64, height: 64, fontSize: 26,
                         background: a.completed
-                          ? "linear-gradient(180deg,#fbbf24,#f59e0b)"
+                          ? "linear-gradient(180deg,#7dd3fc,#0ea5e9)"
                           : `linear-gradient(180deg, ${c2}, ${c1})`,
                         boxShadow: "0 6px 0 rgba(20,22,31,0.25)",
-                        outline: openActivity === a.id ? "4px dashed rgba(226,0,116,0.5)" : "3px dashed rgba(255,255,255,0.65)",
+                        outline: openActivity === a.id ? "4px dashed rgba(220,38,38,0.5)" : "3px dashed rgba(255,255,255,0.65)",
                         outlineOffset: -7,
                       }}
                       onClick={() => setOpenActivity(openActivity === a.id ? null : a.id)}>

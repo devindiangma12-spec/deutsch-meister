@@ -3,7 +3,7 @@ import { useEffect, useRef, useState } from "react";
 
 /**
  * Pip — DeuFra's own mascot (Dev, 2026-12-25): a cute round fox with a
- * two-tone scarf (magenta + bleu, German/French). Original SVG, no external
+ * two-tone scarf (red + light blue, Dev's colours / DE-FR flags). Original SVG, no external
  * assets. Interactive: idle bob + blink + tail wag, tap/click reactions
  * (jump, spin, hearts), speech bubbles in English, moods for
  * celebrate / encourage / think / sleep. Respects prefers-reduced-motion
@@ -119,26 +119,26 @@ export default function Mascot({
             <path d={mouth} stroke="#14161f" strokeWidth="2.4" fill="none" strokeLinecap="round" />
           )}
           {/* two-tone scarf: magenta + bleu */}
-          <path d="M28 80 Q50 90 72 80 L72 88 Q50 98 28 88Z" fill="#e20074" />
-          <path d="M50 85 Q61 88 72 80 L72 88 Q61 93 50 93Z" fill="#2456a6" />
-          <rect x="62" y="86" width="9" height="12" rx="3" fill="#2456a6" transform="rotate(12 66 92)" />
+          <path d="M28 80 Q50 90 72 80 L72 88 Q50 98 28 88Z" fill="#dc2626" />
+          <path d="M50 85 Q61 88 72 80 L72 88 Q61 93 50 93Z" fill="#0284c7" />
+          <rect x="62" y="86" width="9" height="12" rx="3" fill="#0284c7" transform="rotate(12 66 92)" />
           {mood === "celebrate" && (
-            <g className="pip-stars" fill="#facc15">
+            <g className="pip-stars" fill="#bae6fd">
               <path d="M14 44 l2 5 5 1 -4 3 1 5 -4-3 -4 3 1-5 -4-3 5-1Z" />
               <path d="M84 34 l2 5 5 1 -4 3 1 5 -4-3 -4 3 1-5 -4-3 5-1Z" />
             </g>
           )}
           {mood === "sleep" && (
-            <text x="76" y="30" fontSize="13" fontWeight="800" fill="#2456a6" className="pip-zzz">z z</text>
+            <text x="76" y="30" fontSize="13" fontWeight="800" fill="#0284c7" className="pip-zzz">z z</text>
           )}
           {mood === "listening" && (
-            <g className="pip-listen-arcs" stroke="#e20074" strokeWidth="2.6" fill="none" strokeLinecap="round">
+            <g className="pip-listen-arcs" stroke="#dc2626" strokeWidth="2.6" fill="none" strokeLinecap="round">
               <path d="M8 44 Q3 52 8 60" />
               <path d="M92 44 Q97 52 92 60" />
             </g>
           )}
           {mood === "think" && (
-            <text x="74" y="28" fontSize="15" fontWeight="800" fill="#e20074">?</text>
+            <text x="74" y="28" fontSize="15" fontWeight="800" fill="#dc2626">?</text>
           )}
         </svg>
         {tap > 0 && <span className="pip-heart" aria-hidden="true">💛</span>}
@@ -149,7 +149,7 @@ export default function Mascot({
 
 /** Confetti-lite: pure CSS pieces, shown on completion. */
 export function Confetti({ pieces = 26 }: { pieces?: number }) {
-  const colors = ["#e20074", "#2456a6", "#f59e0b", "#22c55e", "#8b5cf6", "#06b6d4"];
+  const colors = ["#dc2626", "#38bdf8", "#ffffff", "#f87171", "#0284c7", "#bae6fd"];
   return (
     <div className="confetti" aria-hidden="true">
       {Array.from({ length: pieces }).map((_, i) => (

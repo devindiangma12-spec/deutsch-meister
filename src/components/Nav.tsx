@@ -56,20 +56,20 @@ export default function Nav() {
       title: "Learn",
       items: [
         { href: "/dashboard", icon: "🏠", label: "Dashboard", sub: "Continue where you left off", tint: "bg-brand/10" },
-        { href: `/learn/lessons?lang=${primaryLang}`, icon: "🛤️", label: "Lesson path", sub: "Your serial A1 → A2 journey", tint: "bg-violet-100" },
-        { href: "/learn/progress", icon: "📚", label: "Lessons progress", sub: "How many done, what's done", tint: "bg-amber-100" },
-        { href: `/learn/today?lang=${primaryLang}`, icon: "📅", label: "Today's flow", sub: "Revision → lesson → speaking", tint: "bg-emerald-100" },
+        { href: `/learn/lessons?lang=${primaryLang}`, icon: "🛤️", label: "Lesson path", sub: "Your serial A1 → A2 journey", tint: "bg-sky-100" },
+        { href: "/learn/progress", icon: "📚", label: "Lessons progress", sub: "How many done, what's done", tint: "bg-red-100" },
+        { href: `/learn/today?lang=${primaryLang}`, icon: "📅", label: "Today's flow", sub: "Revision → lesson → speaking", tint: "bg-sky-100" },
       ],
     },
     {
       title: "Practice",
       items: [
-        { href: `/learn/speaking?lang=${primaryLang}`, icon: "🦊", label: "Speaking with Pip", sub: "Voice call — hold the mic & talk", tint: "bg-orange-100" },
+        { href: `/learn/speaking?lang=${primaryLang}`, icon: "🦊", label: "Speaking with Pip", sub: "Voice call — hold the mic & talk", tint: "bg-red-100" },
         { href: `/learn/flashcards?lang=${primaryLang}`, icon: "🃏", label: "Flashcards", sub: "Words due for review", tint: "bg-sky-100" },
-        { href: `/learn/quiz?lang=${primaryLang}`, icon: "❓", label: "Quiz", sub: "Mixed exercises, instant score", tint: "bg-pink-100" },
-        { href: `/learn/reading?lang=${primaryLang}`, icon: "📖", label: "Reading", sub: "Jokes, stories & fun facts", tint: "bg-teal-100" },
-        { href: `/learn/reading?lang=${primaryLang}&tab=news`, icon: "🌍", label: "World news", sub: "Trending headlines, your language", tint: "bg-blue-100" },
-        { href: "/translate", icon: "🌐", label: "Translator", sub: "German ⇄ French dictionary", tint: "bg-indigo-100" },
+        { href: `/learn/quiz?lang=${primaryLang}`, icon: "❓", label: "Quiz", sub: "Mixed exercises, instant score", tint: "bg-red-100" },
+        { href: `/learn/reading?lang=${primaryLang}`, icon: "📖", label: "Reading", sub: "Jokes, stories & fun facts", tint: "bg-sky-100" },
+        { href: `/learn/reading?lang=${primaryLang}&tab=news`, icon: "🌍", label: "World news", sub: "Trending headlines, your language", tint: "bg-sky-100" },
+        { href: "/translate", icon: "🌐", label: "Translator", sub: "German ⇄ French dictionary", tint: "bg-sky-100" },
       ],
     },
     {

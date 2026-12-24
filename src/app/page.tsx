@@ -12,7 +12,7 @@ const FEATURES = [
     text: "Pre-A1 on-ramp, then A1 and A2 unit by unit in strict order. Nothing is tested before it is taught — you always know your next step.",
   },
   {
-    icon: "🦊", tint: "bg-orange-100", title: "Talk with Pip, out loud",
+    icon: "🦊", tint: "bg-red-100", title: "Talk with Pip, out loud",
     text: "Hold the mic and have a real voice conversation in German or French. Pip listens, understands you, and answers by voice — A1 to C2.",
   },
   {
@@ -48,8 +48,8 @@ export default async function Home() {
       <section className="relative overflow-hidden py-14 text-center sm:py-20">
         <span className="hero-blob left-[4%] top-10 h-16 w-16 bg-brand/25" aria-hidden="true" />
         <span className="hero-blob right-[6%] top-24 h-20 w-20 bg-bleu/25" style={{ animationDelay: "1.4s" }} aria-hidden="true" />
-        <span className="hero-blob bottom-8 left-[12%] h-10 w-10 bg-gold/40" style={{ animationDelay: "2.6s" }} aria-hidden="true" />
-        <span className="hero-blob bottom-16 right-[14%] h-12 w-12 bg-grape/25" style={{ animationDelay: "0.8s" }} aria-hidden="true" />
+        <span className="hero-blob bottom-8 left-[12%] h-10 w-10 bg-sky-300/50" style={{ animationDelay: "2.6s" }} aria-hidden="true" />
+        <span className="hero-blob bottom-16 right-[14%] h-12 w-12 bg-red-300/40" style={{ animationDelay: "0.8s" }} aria-hidden="true" />
 
         <div className="relative mb-3 flex justify-center">
           <Mascot size={168} mood="happy" message="Hi! I'm Pip, your learning buddy 🦊" />

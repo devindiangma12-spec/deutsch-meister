@@ -441,7 +441,7 @@ function SpeakingInner() {
         {/* Waveform while listening / speaking */}
         <div className="wave mx-auto mt-1 w-fit" data-live={call === "listening" || call === "speaking"} aria-hidden="true">
           {[0, 1, 2, 3, 4, 5, 6, 7, 8].map((i) => (
-            <span key={i} style={{ animationDelay: `${i * 0.09}s`, background: call === "speaking" ? "#2456a6" : undefined }} />
+            <span key={i} style={{ animationDelay: `${i * 0.09}s`, background: call === "speaking" ? "#0284c7" : undefined }} />
           ))}
         </div>
         <p className="mt-1 text-sm font-bold text-ink/60" role="status">{status}</p>

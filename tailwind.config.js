@@ -5,13 +5,13 @@ module.exports = {
     extend: {
       colors: {
         ink: "#191423",
-        paper: "#fffaf3",
-        cream: "#fff3e2",
-        brand: { DEFAULT: "#e20074", dark: "#b8005d", soft: "#ffe4f1" },
-        bleu: { DEFAULT: "#2456a6", dark: "#173a73", soft: "#e3edff" },
-        gold: { DEFAULT: "#f59e0b", soft: "#fef3c7" },
-        mint: { DEFAULT: "#0d9488", soft: "#ccfbf1" },
-        grape: { DEFAULT: "#7c3aed", soft: "#ede9fe" },
+        paper: "#f7fcff",
+        cream: "#e0f2fe",
+        brand: { DEFAULT: "#dc2626", dark: "#b91c1c", soft: "#fee2e2" },
+        bleu: { DEFAULT: "#0284c7", dark: "#075985", soft: "#e0f2fe" },
+        gold: { DEFAULT: "#38bdf8", soft: "#e0f2fe" },
+        mint: { DEFAULT: "#0284c7", soft: "#e0f2fe" },
+        grape: { DEFAULT: "#dc2626", soft: "#fee2e2" },
       },
       fontFamily: {
         sans: ["var(--font-body)", "system-ui", "sans-serif"],

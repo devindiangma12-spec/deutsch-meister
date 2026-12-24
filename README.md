@@ -10,7 +10,7 @@ quizzes, a German ↔ French ↔ English translator, and a dashboard with
 · Next.js API routes (backend) · MongoDB via Mongoose (database).
 
 **Design system v2 (2026-12-25, full redesign):** Baloo 2 display +
-Nunito body type (OFL, Google Fonts stylesheet with system fallbacks), warm cream canvas with magenta/bleu/gold glows, gradient
+Nunito body type (OFL, Google Fonts stylesheet with system fallbacks), white + light-blue canvas with red/light-blue glows (Dev's colours: red, white, light blue — Duolingo-app-inspired clean theme), gradient
 display headlines, eyebrow pills, stat tiles, chunky tactile buttons
 (primary/bleu/gold/ghost), layered soft cards, chips. **All UI text is
 English** — headings, buttons, menu, instructions, errors, summaries,
