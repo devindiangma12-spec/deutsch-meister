@@ -61,7 +61,8 @@ export async function currentUser() {
     await connectDb();
     const user = await User.findById(uid).select("-passwordHash").lean();
     if (!user) return null;
-    return { id: String(user._id), name: user.name, email: user.email, xp: user.xp, streak: user.streak };
+    return { id: String(user._id), name: user.name, email: user.email, xp: user.xp, streak: user.streak,
+      languageChoice: user.languageChoice ?? null };
   } catch {
     return null;
   }

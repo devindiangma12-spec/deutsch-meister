@@ -11,7 +11,9 @@ export async function GET(req: Request) {
   const lang: LangCode = new URL(req.url).searchParams.get("lang") === "fr" ? "fr" : "de";
   const done = user ? new Set((await LessonProgress.distinct("slug", { userId: user.id })).filter(Boolean)) : new Set();
   const lessons = serialLessons(lang).map((l) => ({ ...l, id: l.slug, completed: done.has(l.slug) }));
-  return NextResponse.json({ lessons });
+  // Resume point for THIS language only: first incomplete lesson in its path.
+  const nextLesson = lessons.find((l) => !l.completed)?.slug ?? null;
+  return NextResponse.json({ lessons, nextLesson, languageChoice: user?.languageChoice ?? null });
 }
 
 /** POST { slug|lessonId } — mark complete (+20 XP once). */
@@ -22,7 +24,13 @@ export async function POST(req: Request) {
   const slug = body.slug ?? body.lessonId;
   if (!slug) return NextResponse.json({ error: "slug required." }, { status: 400 });
   await connectDb();
+  const lang: LangCode = String(slug).startsWith("fr:") ? "fr" : "de";
   const existing = await LessonProgress.findOne({ userId: user.id, slug });
-  if (!existing) { await LessonProgress.create({ userId: user.id, slug }); await awardXp(user.id, 20); }
-  return NextResponse.json({ ok: true, alreadyCompleted: !!existing });
+  if (!existing) {
+    await LessonProgress.create({ userId: user.id, slug, language: lang });
+    await awardXp(user.id, 20, lang); // XP/streak land on this language only
+  }
+  const done = new Set((await LessonProgress.distinct("slug", { userId: user.id })).filter(Boolean));
+  const nextLesson = serialLessons(lang).find((l) => !done.has(l.slug))?.slug ?? null;
+  return NextResponse.json({ ok: true, alreadyCompleted: !!existing, language: lang, nextLesson });
 }

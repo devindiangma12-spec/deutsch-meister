@@ -32,6 +32,7 @@ export async function connectDb(): Promise<typeof mongoose> {
         console.log("[db] MONGODB_URI not set — using in-memory MongoDB (dev only, data resets on restart)");
       }
       await mongoose.connect(uri);
+      await migrateIndexes();
       await seedIfEmpty();
       return mongoose;
     })();
@@ -41,17 +42,36 @@ export async function connectDb(): Promise<typeof mongoose> {
 
 /* ------------------------------- Schemas ------------------------------- */
 
+/** Per-language stats: German and French progress never mix. */
+const langStatsSchema = new Schema(
+  {
+    xp: { type: Number, default: 0 },
+    streak: { type: Number, default: 0 },
+    lastActiveDay: { type: String, default: null }, // YYYY-MM-DD (UTC)
+    streakFreezes: { type: Number, default: 2 }, // no streak punishment
+  },
+  { _id: false },
+);
+
 const userSchema = new Schema(
   {
     name: { type: String, required: true },
     email: { type: String, required: true, unique: true, lowercase: true, index: true },
     passwordHash: { type: String, required: true }, // scrypt salt:hash
+    // Account totals (both languages combined) — per-language truth is perLang.
     xp: { type: Number, default: 0 },
     streak: { type: Number, default: 0 },
     lastActiveDay: { type: String, default: null }, // YYYY-MM-DD (UTC)
-    targetLang: { type: String, enum: ["de", "fr"], default: "de" },
+    streakFreezes: { type: Number, default: 2 },
+    // What to study, chosen after login: "de" | "fr" | "both" (side by side).
+    // null = not chosen yet (new + pre-feature accounts) → asked once.
+    languageChoice: { type: String, enum: ["de", "fr", "both", null], default: null },
+    perLang: {
+      de: { type: langStatsSchema, default: () => ({}) },
+      fr: { type: langStatsSchema, default: () => ({}) },
+    },
+    targetLang: { type: String, enum: ["de", "fr"], default: "de" }, // legacy, kept in sync
     sessionMinutes: { type: Number, default: 15 }, // 5/15/30/60 anti-boredom sessions
-    streakFreezes: { type: Number, default: 2 }, // no streak punishment
   },
   { timestamps: true },
 );
@@ -93,11 +113,15 @@ cardProgressSchema.index({ userId: 1, vocabId: 1 }, { unique: true });
 
 const lessonProgressSchema = new Schema({
   userId: { type: Schema.Types.ObjectId, ref: "User", index: true },
-  lessonId: { type: Schema.Types.ObjectId, ref: "Lesson" },
-  slug: { type: String, index: true },
+  lessonId: { type: Schema.Types.ObjectId, ref: "Lesson" }, // legacy seed lessons
+  slug: { type: String, index: true }, // serial slug, e.g. de:u1:l3 — language-prefixed
+  language: { type: String, enum: ["de", "fr"] },
   completedAt: { type: Date, default: Date.now },
 });
-lessonProgressSchema.index({ userId: 1, lessonId: 1 }, { unique: true });
+// One completion per user per lesson slug. (The old {userId, lessonId} unique
+// index broke slug-based progress: lessonId was absent, so only one lesson
+// per user could ever be stored. migrateIndexes drops it in production.)
+lessonProgressSchema.index({ userId: 1, slug: 1 }, { unique: true });
 
 const quizResultSchema = new Schema(
   {
@@ -130,9 +154,10 @@ const mistakeSchema = new Schema({
 const activitySchema = new Schema({
   userId: { type: Schema.Types.ObjectId, ref: "User", index: true },
   day: String, // YYYY-MM-DD (UTC)
+  language: { type: String, enum: ["de", "fr", null], default: null }, // daily goal is per language
   xp: { type: Number, default: 0 },
 });
-activitySchema.index({ userId: 1, day: 1 }, { unique: true });
+activitySchema.index({ userId: 1, day: 1, language: 1 }, { unique: true });
 
 export const User: Model<any> = mongoose.models.User || mongoose.model("User", userSchema);
 export const Vocabulary: Model<any> =
@@ -150,6 +175,24 @@ export const Mistake: Model<any> =
   mongoose.models.Mistake || mongoose.model("Mistake", mistakeSchema);
 export const Activity: Model<any> =
   mongoose.models.Activity || mongoose.model("Activity", activitySchema);
+
+/* ------------------------------ Migration ------------------------------ */
+
+/** Drop legacy unique indexes that mixed/blocked per-language progress, then
+ *  build the current ones. Safe to run on every boot; missing indexes are
+ *  ignored. Runs once per process via connectDb. */
+async function migrateIndexes() {
+  const drops: [any, string][] = [
+    [LessonProgress, "userId_1_lessonId_1"],
+    [Activity, "userId_1_day_1"],
+  ];
+  for (const [model, name] of drops) {
+    try { await model.collection.dropIndex(name); console.log(`[db] dropped legacy index ${name}`); }
+    catch { /* index absent — fine */ }
+  }
+  try { await Promise.all([LessonProgress.createIndexes(), Activity.createIndexes()]); }
+  catch (e) { console.error("[db] index build failed", e); }
+}
 
 /* ------------------------------- Seeding ------------------------------- */
 
@@ -174,24 +217,40 @@ async function seedIfEmpty() {
   console.log("[db] Seeded German + French content");
 }
 
-/** Award XP, update streak + daily activity. */
-export async function awardXp(userId: string, amount: number) {
+/** Streak update on a stats object (account or one language). */
+function applyStreak(stats: any, today: string) {
+  if (stats.lastActiveDay === today) return;
+  const yesterday = new Date(Date.now() - 864e5).toISOString().slice(0, 10);
+  if (stats.lastActiveDay === yesterday) stats.streak = (stats.streak ?? 0) + 1;
+  else if (stats.lastActiveDay && (stats.streakFreezes ?? 0) > 0 && (stats.streak ?? 0) > 0) {
+    stats.streakFreezes -= 1; stats.streak += 1; // freeze: a missed day never resets progress
+  } else stats.streak = 1;
+  stats.lastActiveDay = today;
+}
+
+/**
+ * Award XP for studying `lang`: updates that language's own XP/streak/daily
+ * activity AND the account totals. The other language is never touched, so
+ * German and French run side by side without disturbing each other.
+ */
+export async function awardXp(userId: string, amount: number, lang?: "de" | "fr") {
   await connectDb();
   const today = new Date().toISOString().slice(0, 10);
   const user = await User.findById(userId);
   if (!user) return;
-  if (user.lastActiveDay !== today) {
-    const yesterday = new Date(Date.now() - 864e5).toISOString().slice(0, 10);
-    if (user.lastActiveDay === yesterday) user.streak += 1;
-    else if (user.lastActiveDay && (user.streakFreezes ?? 0) > 0 && user.streak > 0) {
-      user.streakFreezes -= 1; user.streak += 1; // freeze: a missed day never resets progress
-    } else user.streak = 1;
-    user.lastActiveDay = today;
+  applyStreak(user, today);
+  user.xp = (user.xp ?? 0) + amount;
+  if (lang) {
+    if (!user.perLang) user.perLang = {};
+    if (!user.perLang[lang]) user.perLang[lang] = {};
+    const stats = user.perLang[lang];
+    applyStreak(stats, today);
+    stats.xp = (stats.xp ?? 0) + amount;
+    user.markModified("perLang");
   }
-  user.xp += amount;
   await user.save();
   await Activity.updateOne(
-    { userId, day: today },
+    { userId, day: today, language: lang ?? null },
     { $inc: { xp: amount } },
     { upsert: true },
   );

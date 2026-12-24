@@ -1,11 +1,13 @@
 "use client";
-import { useState } from "react";
-import { useRouter } from "next/navigation";
-import LangToggle, { type Lang } from "@/components/LangToggle";
+import { Suspense, useState } from "react";
+import { useRouter, useSearchParams } from "next/navigation";
+import LangToggle from "@/components/LangToggle";
+import { useLanguageChoice } from "@/components/useLanguageChoice";
 
-export default function Quiz() {
+function QuizInner() {
   const router = useRouter();
-  const [lang, setLang] = useState<Lang>("de");
+  const params = useSearchParams();
+  const { lang, setLang, single } = useLanguageChoice(params.get("lang") === "fr" ? "fr" : "de");
   const [questions, setQuestions] = useState<any[]>([]);
   const [answers, setAnswers] = useState<Record<string, string>>({});
   const [result, setResult] = useState<any>(null);
@@ -38,7 +40,7 @@ export default function Quiz() {
     <div className="mx-auto max-w-2xl py-12">
       <div className="mb-6 flex flex-wrap items-center justify-between gap-3">
         <h1 className="text-3xl font-extrabold">Quiz</h1>
-        <LangToggle lang={lang} setLang={setLang} />
+        {!single && <LangToggle lang={lang} setLang={setLang} />}
       </div>
 
       {questions.length === 0 && !result && (
@@ -96,3 +98,5 @@ export default function Quiz() {
     </div>
   );
 }
+
+export default function Quiz() { return <Suspense><QuizInner /></Suspense>; }

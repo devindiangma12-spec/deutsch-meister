@@ -71,6 +71,6 @@ export async function POST(req: Request) {
     detail.push({ id: a.id, correct, correctAnswer: expected, yourChoice: a.choice });
   }
   await QuizResult.create({ userId: user.id, language: lang, score, total: answers.length });
-  await awardXp(user.id, score * 5);
+  await awardXp(user.id, score * 5, lang);
   return NextResponse.json({ score, total: answers.length, detail });
 }

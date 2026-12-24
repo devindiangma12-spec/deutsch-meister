@@ -1,5 +1,5 @@
 "use client";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
 import Link from "next/link";
 
@@ -10,6 +10,13 @@ export default function AuthForm({ mode }: { mode: "login" | "register" }) {
   const [password, setPassword] = useState("");
   const [error, setError] = useState("");
   const [busy, setBusy] = useState(false);
+
+  // Already logged in? Straight to your ID/dashboard, never the landing flow.
+  useEffect(() => {
+    fetch("/api/auth/me").then((r) => r.json()).then((d) => {
+      if (d.user) router.replace(d.user.languageChoice ? "/dashboard" : "/choose-language");
+    }).catch(() => {});
+  }, [router]);
 
   async function submit(e: React.FormEvent) {
     e.preventDefault();
@@ -22,7 +29,9 @@ export default function AuthForm({ mode }: { mode: "login" | "register" }) {
     const data = await res.json().catch(() => ({}));
     setBusy(false);
     if (!res.ok) { setError(data.error || "Something went wrong."); return; }
-    router.push("/dashboard");
+    // First login (or pre-choice account): ask German / French / Both once.
+    // Returning learners go straight to their dashboard and Continue points.
+    router.push(data.user?.languageChoice ? "/dashboard" : "/choose-language");
     router.refresh();
   }
 

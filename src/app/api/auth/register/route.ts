@@ -13,5 +13,6 @@ export async function POST(req: Request) {
   }
   const user = await User.create({ name: name.trim(), email: email.toLowerCase(), passwordHash: hashPassword(password) });
   await createSession(String(user._id));
-  return NextResponse.json({ ok: true, user: { id: String(user._id), name: user.name, email: user.email } });
+  // languageChoice starts null → the app asks German / French / Both next.
+  return NextResponse.json({ ok: true, user: { id: String(user._id), name: user.name, email: user.email, languageChoice: null } });
 }

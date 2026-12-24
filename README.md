@@ -11,8 +11,15 @@ quizzes, a German ↔ French ↔ English translator, and a dashboard with
 
 ## Course design (research-based, implemented 2026-12-24)
 
-Taught through **English**; the learner picks German or French. Serial path,
-nothing tested before it is taught:
+Taught through **English**. Flow: the landing page is **pre-login only** —
+after login the learner goes straight to their own dashboard (first time:
+a one-time choice of German only / French only / **Both side by side**).
+The other language keeps running in the background, switchable anytime from
+the **top-corner switcher or the Menu**, and each language's progress
+(lessons, resume point, XP, streak, daily goal, cards, mistakes, can-do)
+is fully independent — one never disturbs the other. Every login continues
+each language exactly where it was left (prominent **Continue** button to
+the exact next lesson). Serial path, nothing tested before it is taught:
 
 - **Pre-A1 on-ramp** (6 micro-lessons per language): sounds/trap letters,
   gender as part of the noun, du/Sie · tu/vous, typing umlauts/accents,
@@ -36,6 +43,15 @@ nothing tested before it is taught:
   in preparation** — the data model slots them into the same serial path;
   the app does not claim levels that are not built. B2 honestly takes
   ~450–650 guided hours.
+- **Menu after login**: Switch language · Lessons progress (how many done,
+  what is done, per language) · Reading (level-wise jokes, stories, fun
+  facts with English help) · **Daily news** (live RSS headlines — Deutsche
+  Welle/tagesschau for German, France 24/franceinfo/RFI/Le Monde for
+  French — hourly cache, English glosses from the course deck; if feeds are
+  unreachable, clearly-labelled seeded starter headlines, never fake-live) ·
+  **Speaking practice** (rule-based conversation tutor from course content —
+  scenarios, corrections, suggested replies, English explanations, browser
+  speech recognition/TTS with text fallback; no AI key, honestly labelled).
 - Content is served from versioned data files (`src/data/`); MongoDB stores
   users and slug-keyed progress, so production content always matches code.
 
@@ -89,9 +105,13 @@ Now registered users, XP, streaks and card progress persist in MongoDB.
 
 | Route | What it is |
 |---|---|
-| `/` | Landing page (live content counts from DB) |
+| `/` | Landing page, **pre-login only** (logged-in → dashboard / language choice) |
+| `/choose-language` | One-time German / French / Both choice after first login |
 | `/register`, `/login` | Auth |
-| `/dashboard` | Level, XP, streak, daily goal, per-language progress %, due reviews |
+| `/dashboard` | Own ID: per-language Continue, XP, streak, daily goal, progress (Both = side by side) |
+| `/learn/progress` | Lessons progress: how many done, what is done, per language |
+| `/learn/reading` | Jokes / stories / fun facts by level + daily live news |
+| `/learn/speaking` | Speaking-practice chat tutor (rule-based, voice + text) |
 | `/translate` | German ↔ French ↔ English dictionary translator |
 | `/learn/flashcards?lang=de\|fr` | Spaced-repetition flashcards + pronunciation |
 | `/learn/lessons` | Unit path of lessons with completion tracking |
@@ -112,17 +132,22 @@ Now registered users, XP, streaks and card progress persist in MongoDB.
 | `/api/lessons` | POST | ✅ | Mark lesson complete (+20 XP once) |
 | `/api/quiz?lang=&count=` | GET | ✅ | Generated questions (answers not sent) |
 | `/api/quiz` | POST | ✅ | Grade answers, save result, +XP |
-| `/api/dashboard` | GET | ✅ | Level/XP/streak/daily goal/progress |
+| `/api/dashboard` | GET | ✅ | Choice + independent per-language progress/Continue |
+| `/api/profile/language-choice` | POST | ✅ | Save German/French/Both choice |
+| `/api/reading?lang=&type=&level=` | GET | ✅ | Jokes/stories/facts |
+| `/api/news?lang=` | GET | ✅ | Daily live news (RSS, hourly cache, seeded fallback labelled) |
+| `/api/speaking/complete` | POST | ✅ | Speaking completion +15 XP (that language) |
 
 ## Database schema (MongoDB collections)
 
-`users` (name, email unique, passwordHash, xp, streak, lastActiveDay) ·
+`users` (name, email unique, passwordHash, languageChoice de/fr/both,
+perLang {de,fr} xp/streak/lastActiveDay/streakFreezes, account xp/streak) ·
 `vocabularies` (language, slug, word, english, example, level, theme) ·
 `lessons` (language, slug, level, module=unit, title, body, examples, rules) ·
 `cardprogresses` (userId, vocabId, intervalDays, ease, reps, lapses, dueAt) ·
-`lessonprogresses` (userId, lessonId, completedAt) ·
+`lessonprogresses` (userId, slug, language, completedAt) ·
 `quizresults` (userId, language, score, total) ·
-`activities` (userId, day, xp). Schemas: `src/lib/db.ts`.
+`activities` (userId, day, language, xp) — daily goal per language. Schemas: `src/lib/db.ts`.
 
 ## Deployment (Vercel + Atlas)
 

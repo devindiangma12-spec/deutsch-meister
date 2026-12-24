@@ -31,6 +31,6 @@ export async function POST(req: Request) {
     await Mistake.create({ userId: user.id, slug, language: card.language,
       prompt: card.word, expected: card.english, given: "Again" });
   }
-  await awardXp(user.id, grade === 0 ? 2 : 10);
+  await awardXp(user.id, grade === 0 ? 2 : 10, card.language);
   return NextResponse.json({ ok: true, intervalDays: next.intervalDays, dueAt: next.dueAt, stability: Math.round(next.stability * 10) / 10 });
 }

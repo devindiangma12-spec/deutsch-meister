@@ -1,0 +1,143 @@
+"use client";
+import { Suspense, useCallback, useEffect, useState } from "react";
+import { useRouter, useSearchParams } from "next/navigation";
+import LangToggle from "@/components/LangToggle";
+import { useLanguageChoice } from "@/components/useLanguageChoice";
+import { LANG_LABEL } from "@/lib/choice";
+
+type Tab = "joke" | "story" | "fact" | "news";
+const TABS: [Tab, string][] = [
+  ["joke", "😂 Jokes"], ["story", "📖 Stories"], ["fact", "💡 Fun facts"], ["news", "📰 Daily news"],
+];
+
+function speak(text: string, lang: string) {
+  const u = new SpeechSynthesisUtterance(text);
+  u.lang = lang === "de" ? "de-DE" : "fr-FR";
+  u.rate = 0.85;
+  speechSynthesis.speak(u);
+}
+
+function ReadingInner() {
+  const router = useRouter();
+  const params = useSearchParams();
+  const { lang, setLang, single } = useLanguageChoice(params.get("lang") === "fr" ? "fr" : "de");
+  const [tab, setTab] = useState<Tab>(params.get("tab") === "news" ? "news" : "joke");
+  const [level, setLevel] = useState<string>("all");
+  const [items, setItems] = useState<any[]>([]);
+  const [news, setNews] = useState<any>(null);
+  const [showEnglish, setShowEnglish] = useState<Record<string, boolean>>({});
+  const [loading, setLoading] = useState(true);
+
+  const load = useCallback(async () => {
+    setLoading(true);
+    if (tab === "news") {
+      const r = await fetch(`/api/news?lang=${lang}`);
+      if (r.status === 401) { router.push("/login"); return; }
+      setNews(await r.json());
+    } else {
+      const q = new URLSearchParams({ lang, type: tab });
+      if (level !== "all") q.set("level", level);
+      const r = await fetch(`/api/reading?${q}`);
+      if (r.status === 401) { router.push("/login"); return; }
+      setItems((await r.json()).items ?? []);
+    }
+    setLoading(false);
+  }, [lang, tab, level, router]);
+  useEffect(() => { load(); }, [load]);
+
+  return (
+    <div className="mx-auto max-w-3xl py-12">
+      <div className="mb-6 flex flex-wrap items-center justify-between gap-3">
+        <h1 className="text-3xl font-extrabold">Reading {LANG_LABEL[lang].flag}</h1>
+        {!single && <LangToggle lang={lang} setLang={setLang} />}
+      </div>
+      <p className="mb-6 text-sm text-ink/50">
+        Fun reading in {LANG_LABEL[lang].name} at your level — jokes, stories, facts,
+        and real daily news. Tap 🔊 to listen, and open the English help only when you need it.
+      </p>
+      <div className="mb-4 flex flex-wrap gap-2">
+        {TABS.map(([t, label]) => (
+          <button key={t} onClick={() => setTab(t)}
+            className={`rounded-full px-4 py-2 font-semibold ${tab === t ? "bg-brand text-white" : "bg-ink/5"}`}>
+            {label}
+          </button>
+        ))}
+        {tab !== "news" && (
+          <div className="ml-auto flex gap-2">
+            {["all", "A1", "A2"].map((l) => (
+              <button key={l} onClick={() => setLevel(l)}
+                className={`rounded-full px-3 py-2 text-sm font-semibold ${level === l ? "bg-ink text-white" : "bg-ink/5"}`}>
+                {l === "all" ? "All levels" : l}
+              </button>
+            ))}
+          </div>
+        )}
+      </div>
+
+      {loading ? <p className="py-10 text-center text-ink/50">Loading…</p>
+      : tab === "news" ? (
+        <div className="space-y-4">
+          <div className={`rounded-2xl px-5 py-4 text-sm ${news?.live ? "bg-green-50 text-green-900" : "bg-amber-50 text-amber-900"}`}>
+            <p className="font-bold">
+              {news?.live ? `🟢 Live daily feed — ${news.source}` : "🟡 Starter headlines (live feed unreachable right now)"}
+            </p>
+            <p className="mt-1">{news?.note}</p>
+            {news?.fetchedAt && <p className="mt-1 text-xs opacity-70">Updated {new Date(news.fetchedAt).toLocaleString()} · refreshes hourly</p>}
+          </div>
+          {(news?.items ?? []).map((n: any, i: number) => (
+            <article key={i} className="card">
+              <h3 className="text-lg font-bold">
+                {n.title}
+                <button aria-label="Listen" className="ml-2 text-brand" onClick={() => speak(n.title, lang)}>🔊</button>
+              </h3>
+              {n.publishedAt && <p className="mt-1 text-xs text-ink/50">{new Date(n.publishedAt).toLocaleString()}</p>}
+              {n.summary && <p className="mt-2 text-ink/80">{n.summary}</p>}
+              {n.gloss?.length > 0 && (
+                <p className="mt-3 flex flex-wrap gap-2 text-xs">
+                  {n.gloss.map((g: any, j: number) => (
+                    <span key={j} className="rounded-full bg-paper px-2.5 py-1"><b>{g.word}</b> = {g.english}</span>
+                  ))}
+                </p>
+              )}
+              {n.link && (
+                <a href={n.link} target="_blank" rel="noreferrer" className="mt-3 inline-block font-semibold text-brand">
+                  Read the original →
+                </a>
+              )}
+            </article>
+          ))}
+        </div>
+      ) : items.length === 0 ? (
+        <p className="py-10 text-center text-ink/50">Nothing at this level yet — try All levels.</p>
+      ) : (
+        <div className="space-y-4">
+          {items.map((it) => (
+            <article key={it.id} className="card">
+              <div className="mb-2 flex items-center justify-between gap-2">
+                <h3 className="text-lg font-bold">{it.title}</h3>
+                <span className="rounded-full bg-ink/5 px-2.5 py-0.5 text-xs font-bold">{it.level}</span>
+              </div>
+              <p className="text-ink/85">
+                {it.text}
+                <button aria-label="Listen" className="ml-2 text-brand" onClick={() => speak(it.text, lang)}>🔊</button>
+              </p>
+              {it.gloss?.length > 0 && (
+                <p className="mt-3 flex flex-wrap gap-2 text-xs">
+                  {it.gloss.map((g: any, j: number) => (
+                    <span key={j} className="rounded-full bg-paper px-2.5 py-1"><b>{g.word}</b> = {g.english}</span>
+                  ))}
+                </p>
+              )}
+              <button className="mt-3 text-sm font-semibold text-brand"
+                onClick={() => setShowEnglish((s) => ({ ...s, [it.id]: !s[it.id] }))}>
+                {showEnglish[it.id] ? "Hide English" : "Show English help"}
+              </button>
+              {showEnglish[it.id] && <p className="mt-2 rounded-xl bg-paper px-4 py-3 text-sm text-ink/70">{it.english}</p>}
+            </article>
+          ))}
+        </div>
+      )}
+    </div>
+  );
+}
+export default function Page() { return <Suspense><ReadingInner /></Suspense>; }

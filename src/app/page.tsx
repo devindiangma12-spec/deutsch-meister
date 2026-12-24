@@ -1,9 +1,16 @@
 import Link from "next/link";
+import { redirect } from "next/navigation";
 import { contentCounts } from "@/lib/content";
+import { currentUser } from "@/lib/auth";
 
 export const dynamic = "force-dynamic";
 
 export default async function Home() {
+  // Landing page is PRE-login only. Logged-in users go straight to their
+  // own ID/dashboard (or the one-time language choice first) — they never
+  // see this page again after login.
+  const user = await currentUser();
+  if (user) redirect(user.languageChoice ? "/dashboard" : "/choose-language");
   const counts = contentCounts();
   const deCards = counts.de.cards, frCards = counts.fr.cards;
   const deLessons = counts.de.lessons, frLessons = counts.fr.lessons;

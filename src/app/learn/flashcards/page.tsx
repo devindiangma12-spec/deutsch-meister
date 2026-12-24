@@ -1,12 +1,13 @@
 "use client";
 import { Suspense, useCallback, useEffect, useState } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
-import LangToggle, { type Lang } from "@/components/LangToggle";
+import LangToggle from "@/components/LangToggle";
+import { useLanguageChoice } from "@/components/useLanguageChoice";
 
 function Flashcards() {
   const router = useRouter();
   const params = useSearchParams();
-  const [lang, setLang] = useState<Lang>(params.get("lang") === "fr" ? "fr" : "de");
+  const { lang, setLang, single } = useLanguageChoice(params.get("lang") === "fr" ? "fr" : "de");
   const [cards, setCards] = useState<any[]>([]);
   const [counts, setCounts] = useState<any>(null);
   const [loadCap, setLoadCap] = useState<any>(null);
@@ -45,7 +46,7 @@ function Flashcards() {
     <div className="mx-auto max-w-2xl py-12">
       <div className="mb-6 flex flex-wrap items-center justify-between gap-3">
         <h1 className="text-3xl font-extrabold">Flashcards</h1>
-        <LangToggle lang={lang} setLang={setLang} />
+        {!single && <LangToggle lang={lang} setLang={setLang} />}
       </div>
       {counts && (
         <p className="mb-6 text-sm text-ink/50">

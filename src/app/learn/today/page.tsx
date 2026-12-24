@@ -2,11 +2,12 @@
 import { useCallback, useEffect, useState, Suspense } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
 import Link from "next/link";
-import LangToggle, { type Lang } from "@/components/LangToggle";
+import LangToggle from "@/components/LangToggle";
+import { useLanguageChoice } from "@/components/useLanguageChoice";
 
 function TodayInner() {
   const router = useRouter(); const params = useSearchParams();
-  const [lang, setLang] = useState<Lang>(params.get("lang") === "fr" ? "fr" : "de");
+  const { lang, setLang, single } = useLanguageChoice(params.get("lang") === "fr" ? "fr" : "de");
   const [data, setData] = useState<any>(null);
   const [session, setSession] = useState(15);
   const load = useCallback(async () => {
@@ -20,7 +21,7 @@ function TodayInner() {
     <div className="mx-auto max-w-3xl py-12">
       <div className="mb-6 flex flex-wrap items-center justify-between gap-3">
         <h1 className="text-3xl font-extrabold">Today, step by step</h1>
-        <LangToggle lang={lang} setLang={setLang} />
+        {!single && <LangToggle lang={lang} setLang={setLang} />}
       </div>
       <p className="mb-4 text-sm text-ink/50">Same serial order every day: revision → mistake repair → new lesson → input → speaking → wrap-up. Pick your session length:</p>
       <div className="mb-6 flex gap-2">{[5, 15, 30, 60].map((m) => (

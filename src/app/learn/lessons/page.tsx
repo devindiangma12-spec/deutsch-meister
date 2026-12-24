@@ -13,25 +13,51 @@ function Speak({ text, lang }: { text: string; lang: Lang }) {
 function LessonsInner() {
   const params = useSearchParams();
   const [lang, setLang] = useState<Lang>(params.get("lang") === "fr" ? "fr" : "de");
+  const [choice, setChoice] = useState<string | null>(null);
   const [lessons, setLessons] = useState<any[]>([]);
-  const [open, setOpen] = useState<string | null>(null);
+  const [nextLesson, setNextLesson] = useState<string | null>(null);
+  const [open, setOpen] = useState<string | null>(params.get("lesson"));
   const [answers, setAnswers] = useState<Record<string, string>>({});
+  // Single-language mode: only the chosen language shows here.
+  useEffect(() => {
+    fetch("/api/auth/me").then((r) => r.json()).then((d) => {
+      const c = d.user?.languageChoice ?? null;
+      setChoice(c);
+      if (c === "de" || c === "fr") setLang(c);
+    }).catch(() => {});
+  }, []);
   const load = useCallback(async () => {
     const d = await (await fetch(`/api/lessons?lang=${lang}`)).json();
     setLessons(d.lessons ?? []);
+    setNextLesson(d.nextLesson ?? null);
   }, [lang]);
   useEffect(() => { load(); }, [load]);
+  // Continue deep-link (?lesson=slug): open that exact lesson and scroll to it.
+  useEffect(() => {
+    const target = params.get("lesson");
+    if (target && lessons.some((l) => l.slug === target)) {
+      setOpen(target);
+      requestAnimationFrame(() =>
+        document.getElementById(`lesson-${target}`)?.scrollIntoView({ behavior: "smooth", block: "start" }));
+    }
+  }, [lessons, params]);
   async function complete(slug: string) {
     const r = await fetch("/api/lessons", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ slug }) });
     if (r.status === 401) { window.location.href = "/login"; return; }
-    load();
+    const d = await r.json().catch(() => ({}));
+    await load();
+    if (d.nextLesson) { // flow straight into the next lesson in this language
+      setOpen(d.nextLesson);
+      requestAnimationFrame(() =>
+        document.getElementById(`lesson-${d.nextLesson}`)?.scrollIntoView({ behavior: "smooth", block: "start" }));
+    }
   }
   const doneCount = lessons.filter((l) => l.completed).length;
   return (
     <div className="mx-auto max-w-3xl py-12">
       <div className="mb-6 flex flex-wrap items-center justify-between gap-3">
         <h1 className="text-3xl font-extrabold">Your serial path</h1>
-        <LangToggle lang={lang} setLang={setLang} />
+        {choice !== "de" && choice !== "fr" && <LangToggle lang={lang} setLang={setLang} />}
       </div>
       <p className="mb-6 text-sm text-ink/50">{doneCount} of {lessons.length} lessons completed · Pre-A1 on-ramp first, then A1 units in order — nothing is tested before it is taught. A2–B2 units are in preparation and will slot into this same path.</p>
       <div className="space-y-3">
@@ -44,9 +70,10 @@ function LessonsInner() {
                 <div><p className="font-extrabold">{l.unit}</p>
                 <p className="text-xs text-ink/50">{lessons.filter((x) => x.unit === l.unit && x.completed).length}/{lessons.filter((x) => x.unit === l.unit).length} done · {l.level} · Can-do: {l.canDo}</p></div>
               </div>)}
-            <div className="card !p-0 overflow-hidden">
+            <div id={`lesson-${l.slug}`} className="card scroll-mt-24 !p-0 overflow-hidden">
               <button className="flex w-full items-center justify-between px-6 py-4 text-left" onClick={() => setOpen(open === l.slug ? null : l.slug)}>
                 <span><span className="mr-2 rounded-full bg-ink/5 px-2 py-0.5 text-xs font-bold">{l.level}</span>
+                {l.slug === nextLesson && <span className="mr-2 rounded-full bg-brand px-2 py-0.5 text-xs font-bold text-white">▶ Continue here</span>}
                 <span className="font-bold">{l.role}</span>
                 <span className="block text-sm text-ink/50">{l.title}</span></span>
                 <span>{l.completed ? "✅" : open === l.slug ? "▲" : "▼"}</span>
