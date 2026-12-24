@@ -5,13 +5,15 @@ import { useRouter, usePathname } from "next/navigation";
 import type { LanguageChoice } from "@/lib/choice";
 
 type NavUser = { name: string; languageChoice: LanguageChoice | null };
+type Item = { href: string; icon: string; label: string; sub: string; tint: string };
 
 /**
- * Top bar. Logged-out front page stays simple (Translator · Log in · Start
- * free). After login there is ONE main language and NO top-corner switcher
- * (Dev, 2026-12-25): switching language happens only in Menu → Settings →
- * Learning. The Menu carries Lessons progress, Reading, World news,
- * Speaking practice, Settings and the rest.
+ * Top bar + clean professional menu (Dev, 2026-12-25). Logged-out front
+ * page stays simple (Translator · Log in · Start free). After login there
+ * is ONE main language and NO top-corner switcher: switching language
+ * happens only in Menu → Settings → Learning. The menu is a tidy grouped
+ * sheet (Learn / Practice / Account) with icon tiles, subtitles and
+ * active states — like a real app.
  */
 export default function Nav() {
   const [user, setUser] = useState<NavUser | null>(null);
@@ -29,8 +31,10 @@ export default function Nav() {
     function onClick(e: MouseEvent) {
       if (menuRef.current && !menuRef.current.contains(e.target as Node)) setMenuOpen(false);
     }
+    function onKey(e: KeyboardEvent) { if (e.key === "Escape") setMenuOpen(false); }
     document.addEventListener("mousedown", onClick);
-    return () => document.removeEventListener("mousedown", onClick);
+    document.addEventListener("keydown", onKey);
+    return () => { document.removeEventListener("mousedown", onClick); document.removeEventListener("keydown", onKey); };
   }, []);
 
   async function logout() {
@@ -44,10 +48,46 @@ export default function Nav() {
   const link = "text-sm font-medium text-ink/70 hover:text-ink";
   const choice = user?.languageChoice ?? null;
   const primaryLang = choice === "fr" ? "fr" : "de";
-  const menuItem = "block rounded-lg px-3 py-2 text-sm font-medium text-ink/80 hover:bg-paper";
+  const firstName = user?.name.split(" ")[0] ?? "";
+  const initial = (firstName[0] ?? "D").toUpperCase();
+
+  const groups: { title: string; items: Item[] }[] = [
+    {
+      title: "Learn",
+      items: [
+        { href: "/dashboard", icon: "🏠", label: "Dashboard", sub: "Continue where you left off", tint: "bg-brand/10" },
+        { href: `/learn/lessons?lang=${primaryLang}`, icon: "🛤️", label: "Lesson path", sub: "Your serial A1 → A2 journey", tint: "bg-violet-100" },
+        { href: "/learn/progress", icon: "📚", label: "Lessons progress", sub: "How many done, what's done", tint: "bg-amber-100" },
+        { href: `/learn/today?lang=${primaryLang}`, icon: "📅", label: "Today's flow", sub: "Revision → lesson → speaking", tint: "bg-emerald-100" },
+      ],
+    },
+    {
+      title: "Practice",
+      items: [
+        { href: `/learn/speaking?lang=${primaryLang}`, icon: "🦊", label: "Speaking with Pip", sub: "Voice call — hold the mic & talk", tint: "bg-orange-100" },
+        { href: `/learn/flashcards?lang=${primaryLang}`, icon: "🃏", label: "Flashcards", sub: "Words due for review", tint: "bg-sky-100" },
+        { href: `/learn/quiz?lang=${primaryLang}`, icon: "❓", label: "Quiz", sub: "Mixed exercises, instant score", tint: "bg-pink-100" },
+        { href: `/learn/reading?lang=${primaryLang}`, icon: "📖", label: "Reading", sub: "Jokes, stories & fun facts", tint: "bg-teal-100" },
+        { href: `/learn/reading?lang=${primaryLang}&tab=news`, icon: "🌍", label: "World news", sub: "Trending headlines, your language", tint: "bg-blue-100" },
+        { href: "/translate", icon: "🌐", label: "Translator", sub: "German ⇄ French dictionary", tint: "bg-indigo-100" },
+      ],
+    },
+    {
+      title: "Account",
+      items: [
+        { href: "/settings", icon: "⚙️", label: "Settings", sub: "Account & learning language", tint: "bg-ink/5" },
+      ],
+    },
+  ];
+
+  const isActive = (href: string) => {
+    const path = href.split("?")[0];
+    if (path === "/learn/reading") return pathname === path; // news shares the page
+    return pathname === path;
+  };
 
   return (
-    <header className="sticky top-0 z-20 border-b border-ink/10 bg-paper/90 backdrop-blur">
+    <header className="sticky top-0 z-40 border-b border-ink/10 bg-paper/90 backdrop-blur">
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-3 px-4">
         <Link href={user ? "/dashboard" : "/"} className="text-lg font-extrabold tracking-tight">
           Deu<span className="text-brand">Fra</span>
@@ -56,40 +96,97 @@ export default function Nav() {
         <nav className="flex items-center gap-3 sm:gap-5">
           <Link className={`${link} hidden sm:inline`} href="/translate">Translator</Link>
           {user ? (
-            <>
-              <div className="relative" ref={menuRef}>
-                <button onClick={() => setMenuOpen((o) => !o)} aria-expanded={menuOpen}
-                  className="btn-ghost !px-4 !py-1.5 text-sm">
-                  ☰ Menu
-                </button>
-                {menuOpen && (
-                  <div className="absolute right-0 top-full z-30 mt-2 w-72 rounded-2xl border border-ink/10 bg-white p-3 shadow-xl">
-                    <p className="px-3 pb-2 text-xs text-ink/50">
-                      {choice ? `Learning ${choice === "de" ? "🇩🇪 German" : "🇫🇷 French"} — your main language.`
-                        : "Pick your main language to start."}
-                    </p>
-                    <div className="border-t border-ink/10 pt-2">
-                      <Link className={menuItem} href="/dashboard">🏠 Dashboard — continue where you left off</Link>
-                      <Link className={menuItem} href="/learn/progress">📚 Lessons — how many done, what&apos;s done</Link>
-                      <Link className={menuItem} href={`/learn/lessons?lang=${primaryLang}`}>🛤️ Lesson path</Link>
-                      <Link className={menuItem} href={`/learn/today?lang=${primaryLang}`}>📅 Today&apos;s serial flow</Link>
-                      <Link className={menuItem} href={`/learn/reading?lang=${primaryLang}`}>📖 Reading — jokes, stories &amp; fun</Link>
-                      <Link className={menuItem} href={`/learn/reading?lang=${primaryLang}&tab=news`}>🌍 World news — trending headlines</Link>
-                      <Link className={menuItem} href={`/learn/speaking?lang=${primaryLang}`}>🗣️ Speaking practice — chat tutor</Link>
-                      <Link className={menuItem} href={`/learn/flashcards?lang=${primaryLang}`}>🃏 Flashcards</Link>
-                      <Link className={menuItem} href={`/learn/quiz?lang=${primaryLang}`}>❓ Quiz</Link>
-                      <Link className={menuItem} href="/translate">🌐 Translator</Link>
-                      <Link className={menuItem} href="/settings">⚙️ Settings — account &amp; learning language</Link>
-                    </div>
-                    <div className="border-t border-ink/10 pt-2">
-                      <button onClick={logout} className={`${menuItem} w-full text-left`}>
-                        Log out ({user.name.split(" ")[0]})
-                      </button>
+            <div className="relative" ref={menuRef}>
+              <button
+                onClick={() => setMenuOpen((o) => !o)}
+                aria-expanded={menuOpen}
+                aria-haspopup="menu"
+                aria-label="Menu"
+                className={`flex items-center gap-2.5 rounded-full border py-1.5 pl-1.5 pr-3.5 transition-all duration-150 ${
+                  menuOpen
+                    ? "border-brand/40 bg-white shadow-md"
+                    : "border-ink/10 bg-white/80 shadow-sm hover:border-ink/20 hover:shadow"
+                }`}
+              >
+                <span className="flex h-8 w-8 items-center justify-center rounded-full bg-gradient-to-br from-brand to-bleu text-sm font-extrabold text-white">
+                  {initial}
+                </span>
+                <span className="hidden max-w-[7rem] truncate text-sm font-bold sm:inline">{firstName}</span>
+                <span className="menu-burger" data-open={menuOpen} aria-hidden="true">
+                  <span /><span /><span />
+                </span>
+              </button>
+
+              {menuOpen && (
+                <div
+                  role="menu"
+                  className="menu-sheet absolute right-0 top-full z-50 mt-2.5 w-[min(92vw,21rem)] overflow-hidden rounded-3xl border border-ink/10 bg-white shadow-2xl"
+                >
+                  {/* User header */}
+                  <div className="flex items-center gap-3 bg-gradient-to-r from-brand/[0.07] to-bleu/[0.07] px-4 py-3.5">
+                    <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-brand to-bleu text-lg font-extrabold text-white">
+                      {initial}
+                    </span>
+                    <div className="min-w-0">
+                      <p className="truncate font-extrabold leading-tight">{user.name}</p>
+                      <p className="text-xs text-ink/55">
+                        {choice
+                          ? `Learning ${choice === "de" ? "🇩🇪 German" : "🇫🇷 French"} — your main language`
+                          : "Pick your main language to start"}
+                      </p>
                     </div>
                   </div>
-                )}
-              </div>
-            </>
+
+                  <div className="max-h-[70vh] overflow-y-auto px-2 py-2">
+                    {groups.map((g) => (
+                      <div key={g.title} className="mb-1">
+                        <p className="px-2.5 pb-1 pt-2 text-[0.65rem] font-extrabold uppercase tracking-[0.14em] text-ink/35">
+                          {g.title}
+                        </p>
+                        {g.items.map((it) => {
+                          const active = isActive(it.href);
+                          return (
+                            <Link
+                              key={it.label}
+                              href={it.href}
+                              role="menuitem"
+                              aria-current={active ? "page" : undefined}
+                              className={`group flex items-center gap-3 rounded-2xl px-2.5 py-2 transition-colors ${
+                                active ? "bg-brand/[0.07]" : "hover:bg-paper"
+                              }`}
+                            >
+                              <span className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-xl text-lg ${it.tint}`}>
+                                {it.icon}
+                              </span>
+                              <span className="min-w-0 flex-1">
+                                <span className={`block truncate text-sm font-bold leading-tight ${active ? "text-brand" : ""}`}>
+                                  {it.label}
+                                </span>
+                                <span className="block truncate text-xs text-ink/45">{it.sub}</span>
+                              </span>
+                              {active
+                                ? <span className="h-2 w-2 shrink-0 rounded-full bg-brand" aria-hidden="true" />
+                                : <span className="shrink-0 text-ink/25 transition-transform group-hover:translate-x-0.5" aria-hidden="true">›</span>}
+                            </Link>
+                          );
+                        })}
+                      </div>
+                    ))}
+                  </div>
+
+                  <div className="border-t border-ink/10 px-2 py-2">
+                    <button
+                      onClick={logout}
+                      role="menuitem"
+                      className="flex w-full items-center gap-3 rounded-2xl px-2.5 py-2 text-left transition-colors hover:bg-red-50"
+                    >
+                      <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-red-50 text-lg">↩️</span>
+                      <span className="text-sm font-bold text-red-600">Log out</span>
+                    </button>
+                  </div>
+                </div>
+              )}
+            </div>
           ) : (
             <>
               <Link className={link} href="/login">Log in</Link>

@@ -28,7 +28,7 @@ export async function POST(req: Request) {
   const existing = await LessonProgress.findOne({ userId: user.id, slug });
   if (!existing) {
     await LessonProgress.create({ userId: user.id, slug, language: lang });
-    await awardXp(user.id, 20, lang); // XP/streak land on this language only
+    await awardXp(user.id, String(slug).includes(':act:') ? 10 : 20, lang); // lessons +20 XP, fun activities +10 XP; this language only
   }
   const done = new Set((await LessonProgress.distinct("slug", { userId: user.id })).filter(Boolean));
   const nextLesson = serialLessons(lang).find((l) => !done.has(l.slug))?.slug ?? null;

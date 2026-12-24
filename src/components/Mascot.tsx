@@ -9,7 +9,7 @@ import { useEffect, useRef, useState } from "react";
  * celebrate / encourage / think / sleep. Respects prefers-reduced-motion
  * (CSS in globals.css). Never blocks content: pointer events only on Pip.
  */
-export type MascotMood = "idle" | "happy" | "celebrate" | "encourage" | "think" | "sleep";
+export type MascotMood = "idle" | "happy" | "celebrate" | "encourage" | "think" | "sleep" | "listening" | "speaking";
 
 const TAP_LINES: Record<"de" | "fr", string[]> = {
   de: ["Hallo! 👋", "Du schaffst das! 💪", "Weiter so!", "Genau! 😄", "Noch eine Lektion?", "Stark! ⭐"],
@@ -23,6 +23,7 @@ export default function Mascot({
   lang = "de",
   interactive = true,
   className = "",
+  talking = false,
 }: {
   mood?: MascotMood;
   size?: number;
@@ -30,6 +31,8 @@ export default function Mascot({
   lang?: "de" | "fr";
   interactive?: boolean;
   className?: string;
+  /** Mouth opens/closes like speech (voice-call speaking state). */
+  talking?: boolean;
 }) {
   const [tap, setTap] = useState(0);
   const [bubble, setBubble] = useState<string | null>(message ?? null);
@@ -48,6 +51,7 @@ export default function Mascot({
   }
 
   const eyesClosed = mood === "sleep" || mood === "celebrate";
+  const isTalking = talking || mood === "speaking";
   const mouth =
     mood === "celebrate" || mood === "happy" ? "M46 62 Q50 68 54 62" :
     mood === "encourage" ? "M46 64 Q50 61 54 64" :
@@ -75,11 +79,13 @@ export default function Mascot({
             <path d="M78 78 Q96 74 94 56 Q92 44 82 48 Q74 52 76 66 Q77 74 78 78Z" fill="#f97316" />
             <path d="M94 56 Q92 44 82 48 Q86 56 88 62 Q92 60 94 56Z" fill="#fff7ed" />
           </g>
-          {/* ears */}
+          {/* ears (perk up while listening) */}
+          <g className={mood === "listening" ? "pip-ears-listen" : undefined}>
           <path d="M24 34 L18 10 L42 22Z" fill="#f97316" />
           <path d="M76 34 L82 10 L58 22Z" fill="#f97316" />
           <path d="M26 30 L22 16 L37 23Z" fill="#7c2d12" />
           <path d="M74 30 L78 16 L63 23Z" fill="#7c2d12" />
+          </g>
           {/* head */}
           <circle cx="50" cy="52" r="34" fill="#fb923c" />
           {/* cream muzzle / cheeks */}
@@ -105,7 +111,11 @@ export default function Mascot({
           )}
           {/* nose + mouth */}
           <ellipse cx="50" cy="58" rx="4" ry="3" fill="#14161f" />
-          <path d={mouth} stroke="#14161f" strokeWidth="2.4" fill="none" strokeLinecap="round" />
+          {isTalking ? (
+            <ellipse cx="50" cy="65" rx="4.6" ry="3.4" fill="#7c2d12" className="pip-mouth-talk" />
+          ) : (
+            <path d={mouth} stroke="#14161f" strokeWidth="2.4" fill="none" strokeLinecap="round" />
+          )}
           {/* two-tone scarf: magenta + bleu */}
           <path d="M28 80 Q50 90 72 80 L72 88 Q50 98 28 88Z" fill="#e20074" />
           <path d="M50 85 Q61 88 72 80 L72 88 Q61 93 50 93Z" fill="#2456a6" />
@@ -118,6 +128,12 @@ export default function Mascot({
           )}
           {mood === "sleep" && (
             <text x="76" y="30" fontSize="13" fontWeight="800" fill="#2456a6" className="pip-zzz">z z</text>
+          )}
+          {mood === "listening" && (
+            <g className="pip-listen-arcs" stroke="#e20074" strokeWidth="2.6" fill="none" strokeLinecap="round">
+              <path d="M8 44 Q3 52 8 60" />
+              <path d="M92 44 Q97 52 92 60" />
+            </g>
           )}
           {mood === "think" && (
             <text x="74" y="28" fontSize="15" fontWeight="800" fill="#e20074">?</text>

@@ -18,6 +18,16 @@ route line, progress ring per node, unit colour banners, bouncing START on
 the current node, grey locked nodes ahead) — Duolingo-inspired pattern,
 DeuFra's own palette/mascot/iconography, not a copy. Chunky tactile buttons,
 animated progress bars, micro-animations; `prefers-reduced-motion` respected.
+The menu is a clean professional grouped sheet (avatar chip + animated
+burger → Learn / Practice / Account, icon tiles, subtitles, active states).
+**Fun activities (2026-12-25):** 34 activity nodes per language woven into
+the ramp (2 Pre-A1 + 2 per unit × 16 units, after lessons 3 and 6) — matching
+pairs, tap-the-article race, listen & choose, sentence builder, odd-one-out,
+dialogue completion, memory flip, speed round, word building, picture choice.
+Each uses only material taught by that point, opens with a trick/loophole tip
+(e.g. German endings -ung/-heit/-keit are always *die*, -chen always *das*;
+French -tion/-té almost always *la*), gives instant feedback with Pip
+reactions, and awards +10 XP once.
 
 ## Course design (research-based, implemented 2026-12-24)
 
@@ -71,8 +81,15 @@ to their most recently active language. Serial path, nothing tested before it is
   RFI / Le Monde / franceinfo "Monde" sections for French; merged,
   de-duplicated, newest first, hourly cache, English glosses; if feeds are
   unreachable, clearly-labelled seeded starter headlines, never fake-live) ·
-  **Speaking practice** (advanced AI chatbot, A1–C2 — free conversation +
-  role-play with Lena/Camille, a human-like native friend: short turns, one
+  **Speaking practice = a voice call with Pip** (not a chat): Pip sits large
+  in the centre (listening ears/waveform, thinking, speaking with animated
+  mouth), one big mic button below — press-and-hold to talk, release to send,
+  slide up or tap the lock for hands-free listening. Pip speaks replies aloud
+  in a German/French voice with a subtitle line; corrections are spoken gently
+  + a small card; suggested replies are tappable chips that speak; transcript
+  history is collapsible and typing is only a fallback toggle. Advanced AI
+  tutor A1–C2 — free conversation + role-play, a human-like native friend:
+  short turns, one
   question at a time, react first then gently correct, particles/fillers and
   everyday chunks scaled to level, fluency/accuracy/shadowing focus,
   pronunciation tips, new-chunk notes, suggested replies, end-of-session
@@ -153,7 +170,8 @@ Now registered users, XP, streaks and card progress persist in MongoDB.
 | `/dashboard` | Own ID: main-language Continue, XP, streak, daily goal, progress |
 | `/learn/progress` | Lessons progress for the main language: how many done, what is done |
 | `/learn/reading` | Jokes / stories / fun facts by level + live world trending news |
-| `/learn/speaking` | Speaking practice A1–C2: human-like AI tutor (with `AI_API_KEY`) + course-tutor fallback, fluency/accuracy/shadowing, target-language voice + text, session summary |
+| `/learn/speaking` | Speaking voice call with Pip A1–C2: hold-to-talk mic + lock, Pip speaks aloud (TTS de/fr), human-like AI tutor (with `AI_API_KEY`) + course-tutor fallback, fluency/accuracy/shadowing, session summary |
+| `/api/activities` | GET | — | 34 fun activities/language for the path (2/unit + 2 Pre-A1), completion flags; +10 XP via `/api/lessons` POST |
 | `/translate` | German ↔ French ↔ English dictionary translator |
 | `/learn/flashcards?lang=de\|fr` | Spaced-repetition flashcards + pronunciation |
 | `/learn/lessons` | Unit path of lessons with completion tracking |

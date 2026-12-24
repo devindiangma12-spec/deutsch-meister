@@ -3,6 +3,7 @@ import { useCallback, useEffect, useState, Suspense } from "react";
 import { useSearchParams } from "next/navigation";
 import LangToggle, { type Lang } from "@/components/LangToggle";
 import Mascot, { Confetti } from "@/components/Mascot";
+import ActivityGame from "@/components/ActivityGame";
 
 /** Unit colour worlds — DeuFra palette, cycling per unit. */
 const UNIT_COLORS = [
@@ -41,6 +42,8 @@ function LessonsInner() {
   const [open, setOpen] = useState<string | null>(params.get("lesson"));
   const [answers, setAnswers] = useState<Record<string, string>>({});
   const [celebrate, setCelebrate] = useState<string | null>(null);
+  const [activities, setActivities] = useState<any[]>([]);
+  const [openActivity, setOpenActivity] = useState<string | null>(null);
   // Single-language mode: only the chosen language shows here.
   useEffect(() => {
     fetch("/api/auth/me").then((r) => r.json()).then((d) => {
@@ -53,6 +56,8 @@ function LessonsInner() {
     const d = await (await fetch(`/api/lessons?lang=${lang}`)).json();
     setLessons(d.lessons ?? []);
     setNextLesson(d.nextLesson ?? null);
+    const a = await (await fetch(`/api/activities?lang=${lang}`)).json().catch(() => ({}));
+    setActivities(a.activities ?? []);
   }, [lang]);
   useEffect(() => { load(); }, [load]);
   // Continue deep-link (?lesson=slug): open that exact lesson and scroll to it.
@@ -93,7 +98,7 @@ function LessonsInner() {
               ? (lang === "fr" ? "Salut ! On commence ?" : "Hallo! Fangen wir an?")
               : (lang === "fr" ? "Continue, tu avances bien !" : "Weiter so, du wächst!")} />
         <div className="min-w-0 flex-1">
-          <p className="mb-2 text-sm text-ink/50">{doneCount} of {lessons.length} lessons completed · Pre-A1 on-ramp first, then A1 units 1–8 and A2 units 9–16 in order — nothing is tested before it is taught. B1–B2 units are in preparation and will slot into this same path.</p>
+          <p className="mb-2 text-sm text-ink/50">{doneCount} of {lessons.length} lessons completed · {activities.filter((a) => a.completed).length}/{activities.length} fun activities done · Pre-A1 on-ramp first, then A1 units 1–8 and A2 units 9–16 in order — nothing is tested before it is taught. B1–B2 units are in preparation and will slot into this same path.</p>
           <div className="progress"><div style={{ width: `${lessons.length ? Math.round((doneCount / lessons.length) * 100) : 0}%` }} /></div>
         </div>
       </div>
@@ -210,6 +215,45 @@ function LessonsInner() {
                     {l.completed ? "Completed ✓" : "Mark complete (+20 XP)"}</button>
                 </div>)}
             </div>
+            {activities
+              .filter((a) => {
+                // 2 fun activities per unit, woven into the ramp after
+                // lesson 3 and lesson 6 (Pre-A1: after on-ramp 3 and 6).
+                const m = String(l.slug).match(/:u(\d+):l(\d+)$/);
+                if (a.unitIndex === -1) return l.kind === "pre" && (l.order === 2 || l.order === 5) && a.id.endsWith(l.order === 2 ? ":0" : ":1");
+                return !!m && Number(m[1]) === a.unitIndex + 1 && ((Number(m[2]) === 3 && a.id.endsWith(":0")) || (Number(m[2]) === 6 && a.id.endsWith(":1")));
+              })
+              .map((a) => (
+                <div key={a.id}>
+                  <div className="node-row py-3" style={{ transform: `translateX(${OFFSETS[(idx + 3) % OFFSETS.length]}px)` }}>
+                    <button
+                      aria-label={`Fun activity: ${a.title}${a.completed ? " (completed)" : ""}`}
+                      className="node"
+                      style={{
+                        width: 64, height: 64, fontSize: 26,
+                        background: a.completed
+                          ? "linear-gradient(180deg,#fbbf24,#f59e0b)"
+                          : `linear-gradient(180deg, ${c2}, ${c1})`,
+                        boxShadow: "0 6px 0 rgba(20,22,31,0.25)",
+                        outline: openActivity === a.id ? "4px dashed rgba(226,0,116,0.5)" : "3px dashed rgba(255,255,255,0.65)",
+                        outlineOffset: -7,
+                      }}
+                      onClick={() => setOpenActivity(openActivity === a.id ? null : a.id)}>
+                      <span aria-hidden="true">{a.completed ? "✅" : a.icon}</span>
+                    </button>
+                    <p className="mt-2 max-w-[190px] text-center text-xs font-bold leading-tight text-ink/70">
+                      🎮 Fun activity · +10 XP
+                      <span className="block font-medium text-ink/45">{a.title}</span>
+                    </p>
+                  </div>
+                  {openActivity === a.id && (
+                    <div className="card relative z-10">
+                      <ActivityGame activity={a} lang={lang}
+                        onDone={(id) => setActivities((xs) => xs.map((x) => x.id === id ? { ...x, completed: true } : x))} />
+                    </div>
+                  )}
+                </div>
+              ))}
           </div>); })}
       </div>
       <div className="mt-12 flex justify-center">

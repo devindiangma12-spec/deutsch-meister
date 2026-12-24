@@ -140,3 +140,48 @@ main > * { animation: rise 0.45s cubic-bezier(0.22, 1, 0.36, 1) both; }
     transition-duration: 0.01ms !important;
   }
 }
+
+/* ---------- Clean professional menu ---------- */
+.menu-burger { position: relative; width: 18px; height: 14px; display: inline-block; }
+.menu-burger span {
+  position: absolute; left: 0; width: 100%; height: 2.4px; border-radius: 999px;
+  background: rgba(20,22,31,0.75); transition: all 0.22s cubic-bezier(0.22,1,0.36,1);
+}
+.menu-burger span:nth-child(1) { top: 0; }
+.menu-burger span:nth-child(2) { top: 5.8px; }
+.menu-burger span:nth-child(3) { top: 11.6px; }
+.menu-burger[data-open="true"] span:nth-child(1) { top: 5.8px; transform: rotate(45deg); background: #e20074; }
+.menu-burger[data-open="true"] span:nth-child(2) { opacity: 0; transform: scaleX(0.4); }
+.menu-burger[data-open="true"] span:nth-child(3) { top: 5.8px; transform: rotate(-45deg); background: #e20074; }
+.menu-sheet { transform-origin: top right; animation: menu-in 0.2s cubic-bezier(0.22,1,0.36,1) both; }
+@keyframes menu-in { from { opacity: 0; transform: translateY(-6px) scale(0.97); } to { opacity: 1; transform: none; } }
+
+/* ---------- Pip voice-call states ---------- */
+.pip-listening { animation: pip-lean 1.6s ease-in-out infinite; }
+.pip-speaking { animation: pip-bob 1.1s ease-in-out infinite; }
+@keyframes pip-lean { 0%,100% { transform: rotate(-2.5deg) translateY(0); } 50% { transform: rotate(2.5deg) translateY(-3px); } }
+.pip-ears-listen { animation: pip-ear-perk 0.9s ease-in-out infinite alternate; transform-origin: 50% 30px; }
+@keyframes pip-ear-perk { from { transform: scaleY(1); } to { transform: scaleY(1.09) translateY(-2px); } }
+.pip-mouth-talk { animation: pip-talk 0.28s ease-in-out infinite alternate; transform-origin: 50px 65px; }
+@keyframes pip-talk { from { transform: scaleY(0.25); } to { transform: scaleY(1.25); } }
+.pip-listen-arcs { animation: pip-arcs 1s ease-in-out infinite; }
+@keyframes pip-arcs { 0%,100% { opacity: 0.25; } 50% { opacity: 1; } }
+
+/* Voice-call mic button + waveform */
+.mic-btn {
+  position: relative; width: 88px; height: 88px; border-radius: 999px; border: none;
+  display: flex; align-items: center; justify-content: center; font-size: 36px; color: #fff;
+  background: linear-gradient(180deg, #f0158a, #e20074);
+  box-shadow: 0 6px 0 #9c0050, 0 18px 34px -12px rgba(226,0,116,0.55);
+  touch-action: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none;
+  transition: transform 0.12s, filter 0.12s;
+}
+.mic-btn:active { transform: translateY(4px) scale(0.97); box-shadow: 0 2px 0 #9c0050; }
+.mic-btn[data-live="true"] { background: linear-gradient(180deg, #ef4444, #dc2626); box-shadow: 0 6px 0 #991b1b, 0 0 0 0 rgba(220,38,38,0.5); animation: mic-pulse 1.4s ease-out infinite; }
+.mic-btn[data-locked="true"] { background: linear-gradient(180deg, #2456a6, #1d4486); box-shadow: 0 6px 0 #122c57, 0 0 0 0 rgba(36,86,166,0.5); animation: mic-pulse-blue 1.4s ease-out infinite; }
+@keyframes mic-pulse { 0% { box-shadow: 0 6px 0 #991b1b, 0 0 0 0 rgba(220,38,38,0.45); } 100% { box-shadow: 0 6px 0 #991b1b, 0 0 0 26px rgba(220,38,38,0); } }
+@keyframes mic-pulse-blue { 0% { box-shadow: 0 6px 0 #122c57, 0 0 0 0 rgba(36,86,166,0.45); } 100% { box-shadow: 0 6px 0 #122c57, 0 0 0 26px rgba(36,86,166,0); } }
+.wave { display: flex; align-items: center; gap: 4px; height: 34px; }
+.wave span { width: 5px; border-radius: 999px; background: #e20074; height: 8px; }
+.wave[data-live="true"] span { animation: wave-bounce 0.7s ease-in-out infinite alternate; }
+@keyframes wave-bounce { from { height: 7px; opacity: 0.55; } to { height: 32px; opacity: 1; } }
