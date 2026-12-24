@@ -1,18 +1,18 @@
 "use client";
 import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
-import type { LanguageChoice } from "@/lib/choice";
+import { AVAILABLE_LANGUAGES, type LanguageChoice } from "@/lib/choice";
 
-const OPTIONS: { choice: LanguageChoice; title: string; detail: string }[] = [
-  { choice: "de", title: "🇩🇪 German only", detail: "Full serial path: Pre-A1 on-ramp → A1 units, native real-life track, flashcards and quizzes — all in German." },
-  { choice: "fr", title: "🇫🇷 French only", detail: "Full serial path: Pre-A1 on-ramp → A1 units, native real-life track, flashcards and quizzes — all in French." },
-  { choice: "both", title: "🇩🇪🇫🇷 Both, side by side", detail: "German and French together, each with its own lessons, XP, streak and resume point. One never disturbs the other." },
-];
+const OPTIONS = AVAILABLE_LANGUAGES.map((l) => ({
+  choice: l.code, title: `${l.flag} ${l.name}`,
+  detail: `Full serial path in ${l.name}: Pre-A1 on-ramp → A1 → A2 units, native real-life track, flashcards, quizzes and speaking practice.`,
+}));
 
 /**
- * Asked once after login/register (and changeable later from the dashboard):
- * what do you want to study? The choice is saved on the account, and every
- * login continues each chosen language exactly where it was left.
+ * Asked once after login/register: pick your ONE main language. It is saved
+ * on the account and every login continues it exactly where you left off.
+ * To learn another language later: Menu → Settings → Learning (progress is
+ * saved separately per language, so switching back resumes).
  */
 export default function ChooseLanguage() {
   const router = useRouter();
@@ -46,18 +46,18 @@ export default function ChooseLanguage() {
     <div className="mx-auto max-w-3xl py-16">
       <h1 className="mb-2 text-3xl font-extrabold">What do you want to study?</h1>
       <p className="mb-8 text-ink/60">
-        Pick your main language, or run both side by side. The other language keeps
-        running in the background too — switch to it any time from the top corner,
-        its progress is always saved. Every login continues exactly where you left off.
+        Pick your one main language. Every login continues it exactly where you
+        left off. Want another language later? Switch in Menu → Settings →
+        Learning — your progress in each language is saved separately.
       </p>
-      <div className="grid gap-4 sm:grid-cols-3">
+      <div className="grid gap-4 sm:grid-cols-2">
         {OPTIONS.map((o) => (
           <button key={o.choice} onClick={() => pick(o.choice)} disabled={busy !== null}
             className={`card text-left transition hover:border-brand ${current === o.choice ? "!border-brand ring-2 ring-brand/30" : ""}`}>
             <p className="mb-2 text-lg font-extrabold">{o.title}</p>
             <p className="text-sm text-ink/60">{o.detail}</p>
             <p className="mt-4 font-semibold text-brand">
-              {busy === o.choice ? "Saving…" : current === o.choice ? "Current choice ✓" : "Choose →"}
+              {busy === o.choice ? "Saving…" : current === o.choice ? "Current main language ✓" : "Choose →"}
             </p>
           </button>
         ))}

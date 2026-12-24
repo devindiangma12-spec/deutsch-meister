@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import { connectDb, User } from "@/lib/db";
 import { verifyPassword, createSession } from "@/lib/auth";
+import { migrateLegacyChoice } from "@/lib/choice";
 
 export async function POST(req: Request) {
   const { email, password } = await req.json().catch(() => ({}));
@@ -11,5 +12,5 @@ export async function POST(req: Request) {
   }
   await createSession(String(user._id));
   return NextResponse.json({ ok: true, user: { id: String(user._id), name: user.name, email: user.email,
-    languageChoice: user.languageChoice ?? null } });
+    languageChoice: migrateLegacyChoice(user) } });
 }

@@ -1,6 +1,7 @@
 import crypto from "node:crypto";
 import { cookies } from "next/headers";
 import { connectDb, User } from "./db";
+import { migrateLegacyChoice } from "./choice";
 
 /**
  * Auth: email + password (scrypt hash) and a signed session cookie.
@@ -61,8 +62,14 @@ export async function currentUser() {
     await connectDb();
     const user = await User.findById(uid).select("-passwordHash").lean();
     if (!user) return null;
+    // Legacy "both" accounts migrate once to their most recently used
+    // language as the single main language (progress per language kept).
+    let languageChoice = migrateLegacyChoice(user);
+    if (user.languageChoice === "both" && languageChoice) {
+      await User.updateOne({ _id: user._id }, { languageChoice, targetLang: languageChoice });
+    }
     return { id: String(user._id), name: user.name, email: user.email, xp: user.xp, streak: user.streak,
-      languageChoice: user.languageChoice ?? null };
+      languageChoice };
   } catch {
     return null;
   }

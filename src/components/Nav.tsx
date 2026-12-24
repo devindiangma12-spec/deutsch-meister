@@ -8,15 +8,14 @@ type NavUser = { name: string; languageChoice: LanguageChoice | null };
 
 /**
  * Top bar. Logged-out front page stays simple (Translator · Log in · Start
- * free). After login: a language switcher in the top corner (DE / FR /
- * Both) to switch/choose anytime without losing either progress, plus a
- * Menu with Switch language, Lessons progress, Reading, World news,
- * Speaking practice and the rest.
+ * free). After login there is ONE main language and NO top-corner switcher
+ * (Dev, 2026-12-25): switching language happens only in Menu → Settings →
+ * Learning. The Menu carries Lessons progress, Reading, World news,
+ * Speaking practice, Settings and the rest.
  */
 export default function Nav() {
   const [user, setUser] = useState<NavUser | null>(null);
   const [menuOpen, setMenuOpen] = useState(false);
-  const [busy, setBusy] = useState(false);
   const menuRef = useRef<HTMLDivElement>(null);
   const router = useRouter();
   const pathname = usePathname();
@@ -34,27 +33,6 @@ export default function Nav() {
     return () => document.removeEventListener("mousedown", onClick);
   }, []);
 
-  async function switchLanguage(choice: LanguageChoice) {
-    if (busy || user?.languageChoice === choice) { setMenuOpen(false); return; }
-    setBusy(true);
-    const res = await fetch("/api/profile/language-choice", {
-      method: "POST", headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ choice }),
-    });
-    setBusy(false);
-    setMenuOpen(false);
-    if (!res.ok) return;
-    setUser((u) => (u ? { ...u, languageChoice: choice } : u));
-    // On a learn page, jump straight into the newly chosen language
-    // (its own resume point); elsewhere just refresh in place.
-    if (pathname.startsWith("/learn/") && choice !== "both") {
-      router.push(`${pathname}?lang=${choice}`);
-    } else if (pathname === "/choose-language") {
-      router.push("/dashboard");
-    }
-    router.refresh();
-  }
-
   async function logout() {
     await fetch("/api/auth/logout", { method: "POST" });
     setUser(null);
@@ -66,18 +44,6 @@ export default function Nav() {
   const link = "text-sm font-medium text-ink/70 hover:text-ink";
   const choice = user?.languageChoice ?? null;
   const primaryLang = choice === "fr" ? "fr" : "de";
-  const switcher = (inMenu = false) => (
-    <div className={`inline-flex rounded-full border border-ink/15 bg-white p-0.5 ${inMenu ? "w-full justify-between" : ""}`}
-      role="group" aria-label="Switch language">
-      {([["de", "🇩🇪 DE"], ["fr", "🇫🇷 FR"], ["both", "🇩🇪🇫🇷 Both"]] as [LanguageChoice, string][]).map(([c, label]) => (
-        <button key={c} disabled={busy} onClick={() => switchLanguage(c)}
-          title={c === "both" ? "German and French side by side" : `Study ${c === "de" ? "German" : "French"} only`}
-          className={`rounded-full px-2.5 py-1 text-xs font-bold sm:px-3 ${choice === c ? "bg-brand text-white" : "text-ink/60 hover:text-ink"}`}>
-          {label}
-        </button>
-      ))}
-    </div>
-  );
   const menuItem = "block rounded-lg px-3 py-2 text-sm font-medium text-ink/80 hover:bg-paper";
 
   return (
@@ -91,8 +57,6 @@ export default function Nav() {
           <Link className={`${link} hidden sm:inline`} href="/translate">Translator</Link>
           {user ? (
             <>
-              {/* Top-corner language switch: change anytime, progress is kept */}
-              <div className="hidden md:block">{switcher()}</div>
               <div className="relative" ref={menuRef}>
                 <button onClick={() => setMenuOpen((o) => !o)} aria-expanded={menuOpen}
                   className="btn-ghost !px-4 !py-1.5 text-sm">
@@ -100,12 +64,9 @@ export default function Nav() {
                 </button>
                 {menuOpen && (
                   <div className="absolute right-0 top-full z-30 mt-2 w-72 rounded-2xl border border-ink/10 bg-white p-3 shadow-xl">
-                    <p className="px-3 pb-1 text-xs font-bold uppercase tracking-wide text-ink/40">Switch language</p>
-                    <div className="px-1 pb-2">{switcher(true)}</div>
                     <p className="px-3 pb-2 text-xs text-ink/50">
-                      {choice === "both" ? "Both side by side — each keeps its own progress."
-                        : choice ? `Studying ${choice === "de" ? "German" : "French"} only. Switching never loses progress.`
-                        : "Pick what to study — you can change anytime."}
+                      {choice ? `Learning ${choice === "de" ? "🇩🇪 German" : "🇫🇷 French"} — your main language.`
+                        : "Pick your main language to start."}
                     </p>
                     <div className="border-t border-ink/10 pt-2">
                       <Link className={menuItem} href="/dashboard">🏠 Dashboard — continue where you left off</Link>
@@ -118,12 +79,7 @@ export default function Nav() {
                       <Link className={menuItem} href={`/learn/flashcards?lang=${primaryLang}`}>🃏 Flashcards</Link>
                       <Link className={menuItem} href={`/learn/quiz?lang=${primaryLang}`}>❓ Quiz</Link>
                       <Link className={menuItem} href="/translate">🌐 Translator</Link>
-                      {choice === "both" && (
-                        <>
-                          <Link className={menuItem} href="/learn/lessons?lang=de">🇩🇪 German path</Link>
-                          <Link className={menuItem} href="/learn/lessons?lang=fr">🇫🇷 French path</Link>
-                        </>
-                      )}
+                      <Link className={menuItem} href="/settings">⚙️ Settings — account &amp; learning language</Link>
                     </div>
                     <div className="border-t border-ink/10 pt-2">
                       <button onClick={logout} className={`${menuItem} w-full text-left`}>

@@ -6,15 +6,13 @@ import { LANG_LABEL, type LanguageChoice } from "@/lib/choice";
 import type { LangCode } from "@/lib/content";
 
 /**
- * Dashboard settled 2026-12-25: after login, each chosen language has its
- * own panel with a prominent Continue button landing on the exact next
- * lesson where the learner stopped. Both-mode shows German and French side
- * by side; single-mode shows only the chosen language, with the other one
- * addable any time (its saved progress is never lost).
+ * Dashboard (Dev, 2026-12-25): ONE main language only — its panel with a
+ * prominent Continue button landing on the exact next lesson. No Both, no
+ * side-by-side, no background language. Switch language only in
+ * Menu → Settings → Learning; progress per language is saved separately.
  */
 export default function Dashboard() {
   const [data, setData] = useState<any>(null);
-  const [busy, setBusy] = useState(false);
   const router = useRouter();
 
   const load = useCallback(async () => {
@@ -26,20 +24,10 @@ export default function Dashboard() {
   }, [router]);
   useEffect(() => { load(); }, [load]);
 
-  async function setChoice(choice: LanguageChoice) {
-    setBusy(true);
-    await fetch("/api/profile/language-choice", {
-      method: "POST", headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ choice }),
-    });
-    setBusy(false);
-    load();
-  }
 
   if (!data) return <p className="py-16 text-center text-ink/50">Loading your progress…</p>;
 
-  const chosen: LangCode[] = data.chosenLangs ?? ["de", "fr"];
-  const other: LangCode | null = chosen.length === 1 ? (chosen[0] === "de" ? "fr" : "de") : null;
+  const chosen: LangCode[] = data.chosenLangs?.length ? data.chosenLangs : [data.languageChoice];
   const dueTotal = chosen.reduce((sum, l) => sum + (data[l]?.due ?? 0), 0);
 
   const langPanel = (lang: LangCode) => {
@@ -100,39 +88,16 @@ export default function Dashboard() {
         <div>
           <h1 className="text-3xl font-extrabold">Hallo, {data.user.name.split(" ")[0]}! 👋</h1>
           <p className="mt-1 text-sm text-ink/50">
-            {data.languageChoice === "both"
-              ? "German and French side by side — each continues where you left it."
-              : `Studying ${LANG_LABEL[chosen[0]].name} — continue exactly where you left off.`}
+            {`Learning ${LANG_LABEL[chosen[0]].flag} ${LANG_LABEL[chosen[0]].name} — continue exactly where you left off.`}
           </p>
         </div>
-        <div className="flex items-center gap-2 text-sm">
-          <span className="text-ink/50">Studying:</span>
-          {([["de", "🇩🇪 German"], ["fr", "🇫🇷 French"], ["both", "🇩🇪🇫🇷 Both"]] as [LanguageChoice, string][]).map(([c, label]) => (
-            <button key={c} disabled={busy} onClick={() => setChoice(c)}
-              className={`rounded-full px-3 py-1.5 font-semibold ${data.languageChoice === c ? "bg-brand text-white" : "bg-ink/5 text-ink/60"}`}>
-              {label}
-            </button>
-          ))}
-        </div>
+        <Link href="/settings" className="text-sm font-semibold text-brand">⚙️ Settings → Learning</Link>
       </div>
 
-      <div className={`mt-6 grid gap-5 ${chosen.length === 2 ? "md:grid-cols-2" : "mx-auto max-w-2xl"}`}>
+      <div className="mx-auto mt-6 grid max-w-2xl gap-5">
         {chosen.map(langPanel)}
       </div>
 
-      {other && (
-        <div className="mx-auto mt-5 max-w-2xl rounded-2xl border border-dashed border-ink/20 bg-white p-6 text-center">
-          <p className="font-bold">{LANG_LABEL[other].flag} {LANG_LABEL[other].name} is running in the background</p>
-          <p className="mt-1 text-sm text-ink/60">
-            It is ready anytime with its own lessons, XP and resume point —
-            switch from the top corner, or show both side by side. Your {LANG_LABEL[chosen[0]].name} progress stays exactly as it is.
-            {data[other].lessonsDone > 0 && <> You already have {data[other].lessonsDone} {LANG_LABEL[other].name} lessons done, saved and waiting.</>}
-          </p>
-          <button disabled={busy} onClick={() => setChoice("both")} className="btn-primary mt-4">
-            {busy ? "Saving…" : `Show both side by side →`}
-          </button>
-        </div>
-      )}
 
       <div className="card mt-6">
         <div className="flex flex-wrap items-center justify-between gap-2">

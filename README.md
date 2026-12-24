@@ -13,13 +13,16 @@ quizzes, a German ↔ French ↔ English translator, and a dashboard with
 
 Taught through **English**. Flow: the landing page is **pre-login only** —
 after login the learner goes straight to their own dashboard (first time:
-a one-time choice of German only / French only / **Both side by side**).
-The other language keeps running in the background, switchable anytime from
-the **top-corner switcher or the Menu**, and each language's progress
-(lessons, resume point, XP, streak, daily goal, cards, mistakes, can-do)
-is fully independent — one never disturbs the other. Every login continues
-each language exactly where it was left (prominent **Continue** button to
-the exact next lesson). Serial path, nothing tested before it is taught:
+a one-time choice of the **one main language** — German or French; no
+"Both", no side-by-side, no background language, no top-corner switcher).
+To learn another language, switch in **Menu → Settings → Learning**; that
+becomes the main language. Progress (lessons, resume point, XP, streak,
+daily goal, cards, mistakes, can-do) is saved separately per language, so
+switching back resumes exactly. Every login continues the main language
+where it was left (prominent **Continue** button to the exact next lesson).
+Future languages join via `AVAILABLE_LANGUAGES` in `src/lib/choice.ts` and
+appear in Settings → Learning automatically. Legacy "both" accounts migrate
+to their most recently active language. Serial path, nothing tested before it is taught:
 
 - **Pre-A1 on-ramp** (6 micro-lessons per language): sounds/trap letters,
   gender as part of the noun, du/Sie · tu/vous, typing umlauts/accents,
@@ -127,10 +130,11 @@ Now registered users, XP, streaks and card progress persist in MongoDB.
 | Route | What it is |
 |---|---|
 | `/` | Landing page, **pre-login only** (logged-in → dashboard / language choice) |
-| `/choose-language` | One-time German / French / Both choice after first login |
+| `/choose-language` | One-time choice of the one main language after first login |
+| `/settings` | Account + Learning — the only place to switch the main language |
 | `/register`, `/login` | Auth |
-| `/dashboard` | Own ID: per-language Continue, XP, streak, daily goal, progress (Both = side by side) |
-| `/learn/progress` | Lessons progress: how many done, what is done, per language |
+| `/dashboard` | Own ID: main-language Continue, XP, streak, daily goal, progress |
+| `/learn/progress` | Lessons progress for the main language: how many done, what is done |
 | `/learn/reading` | Jokes / stories / fun facts by level + live world trending news |
 | `/learn/speaking` | Speaking practice A1–C2: human-like AI tutor (with `AI_API_KEY`) + course-tutor fallback, fluency/accuracy/shadowing, target-language voice + text, session summary |
 | `/translate` | German ↔ French ↔ English dictionary translator |
@@ -153,8 +157,8 @@ Now registered users, XP, streaks and card progress persist in MongoDB.
 | `/api/lessons` | POST | ✅ | Mark lesson complete (+20 XP once) |
 | `/api/quiz?lang=&count=` | GET | ✅ | Generated questions (answers not sent) |
 | `/api/quiz` | POST | ✅ | Grade answers, save result, +XP |
-| `/api/dashboard` | GET | ✅ | Choice + independent per-language progress/Continue |
-| `/api/profile/language-choice` | POST | ✅ | Save German/French/Both choice |
+| `/api/dashboard` | GET | ✅ | Main language + its progress/Continue (per-language data kept separate) |
+| `/api/profile/language-choice` | POST | ✅ | Set the one main language (de/fr) — used by choose-language + Settings → Learning |
 | `/api/reading?lang=&type=&level=` | GET | ✅ | Jokes/stories/facts |
 | `/api/news?lang=` | GET | ✅ | Live WORLD trending news in de/fr (world-section RSS, hourly cache, seeded fallback labelled) |
 | `/api/speaking/complete` | POST | ✅ | Speaking completion +15 XP (that language), saves session summary |

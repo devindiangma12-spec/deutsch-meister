@@ -29,7 +29,7 @@ export default function AuthForm({ mode }: { mode: "login" | "register" }) {
     const data = await res.json().catch(() => ({}));
     setBusy(false);
     if (!res.ok) { setError(data.error || "Something went wrong."); return; }
-    // First login (or pre-choice account): ask German / French / Both once.
+    // First login (or pre-choice account): ask for the one main language once.
     // Returning learners go straight to their dashboard and Continue points.
     router.push(data.user?.languageChoice ? "/dashboard" : "/choose-language");
     router.refresh();

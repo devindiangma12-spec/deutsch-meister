@@ -1,27 +1,53 @@
 import type { LangCode } from "./content";
 
 /**
- * Language choice, settled 2026-12-25: after login the learner picks
- * German only, French only, or Both side by side. The choice is saved on
- * the user record; progress for each language is fully independent, so one
- * language never disturbs the other. `null` = not chosen yet (new users
- * and accounts created before this feature) — they are asked once.
+ * ONE main language (Dev, 2026-12-25): after login the learner picks ONE
+ * language and that is their main language — no "Both", no side-by-side,
+ * no second language running in the background, no top-corner switcher.
+ * To learn another language they go to Menu → Settings → Learning and
+ * switch there; that becomes the main language. Progress is still saved
+ * separately per language, so switching back resumes exactly.
+ *
+ * Extensible: future languages are added to AVAILABLE_LANGUAGES and then
+ * appear automatically in choose-language and Settings → Learning.
  */
-export type LanguageChoice = "de" | "fr" | "both";
+export type LanguageChoice = LangCode;
+
+export const AVAILABLE_LANGUAGES: { code: LangCode; flag: string; name: string }[] = [
+  { code: "de", flag: "🇩🇪", name: "German" },
+  { code: "fr", flag: "🇫🇷", name: "French" },
+];
 
 export function isLanguageChoice(v: unknown): v is LanguageChoice {
-  return v === "de" || v === "fr" || v === "both";
+  return AVAILABLE_LANGUAGES.some((l) => l.code === v);
 }
 
-/** Languages to show/study for a choice. Unchosen accounts see both until
- *  they pick (the dashboard sends them to the choice step first). */
+/** The single main language for a choice (null = not chosen yet). */
+export function mainLanguage(choice: LanguageChoice | null | undefined): LangCode | null {
+  return isLanguageChoice(choice) ? choice : null;
+}
+
+/** Kept for API compatibility: always exactly the one main language. */
 export function chosenLangs(choice: LanguageChoice | null | undefined): LangCode[] {
-  if (choice === "de") return ["de"];
-  if (choice === "fr") return ["fr"];
-  return ["de", "fr"];
+  const main = mainLanguage(choice);
+  return main ? [main] : [];
 }
 
-export const LANG_LABEL: Record<LangCode, { flag: string; name: string }> = {
-  de: { flag: "🇩🇪", name: "German" },
-  fr: { flag: "🇫🇷", name: "French" },
-};
+/**
+ * Legacy migration: accounts saved with languageChoice "both" (removed
+ * 2026-12-25) migrate to their most recently active language, else the
+ * one with more XP, else their last targetLang, else German.
+ */
+export function migrateLegacyChoice(user: any): LanguageChoice | null {
+  if (isLanguageChoice(user?.languageChoice)) return user.languageChoice;
+  if (user?.languageChoice !== "both") return null;
+  const de = user?.perLang?.de ?? {}, fr = user?.perLang?.fr ?? {};
+  if ((fr.lastActiveDay ?? "") > (de.lastActiveDay ?? "")) return "fr";
+  if ((de.lastActiveDay ?? "") > (fr.lastActiveDay ?? "")) return "de";
+  if ((fr.xp ?? 0) > (de.xp ?? 0)) return "fr";
+  if ((de.xp ?? 0) > (fr.xp ?? 0)) return "de";
+  return isLanguageChoice(user?.targetLang) ? user.targetLang : "de";
+}
+
+export const LANG_LABEL: Record<LangCode, { flag: string; name: string }> =
+  Object.fromEntries(AVAILABLE_LANGUAGES.map((l) => [l.code, { flag: l.flag, name: l.name }])) as any;

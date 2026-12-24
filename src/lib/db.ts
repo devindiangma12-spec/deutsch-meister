@@ -63,8 +63,9 @@ const userSchema = new Schema(
     streak: { type: Number, default: 0 },
     lastActiveDay: { type: String, default: null }, // YYYY-MM-DD (UTC)
     streakFreezes: { type: Number, default: 2 },
-    // What to study, chosen after login: "de" | "fr" | "both" (side by side).
-    // null = not chosen yet (new + pre-feature accounts) → asked once.
+    // The ONE main language, chosen after login: "de" | "fr". Switch only
+    // via Settings → Learning. ("both" is legacy pre-2026-12-25, migrated
+    // on read.) null = not chosen yet → asked once.
     languageChoice: { type: String, enum: ["de", "fr", "both", null], default: null },
     perLang: {
       de: { type: langStatsSchema, default: () => ({}) },

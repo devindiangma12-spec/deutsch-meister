@@ -10,14 +10,15 @@ import { chosenLangs, isLanguageChoice } from "@/lib/choice";
  * progress. Each language carries its own XP, streak, daily goal, lessons,
  * cards, mistakes, can-do portfolio and Continue point (the exact next
  * lesson where the learner stopped), so German and French run side by side
- * without disturbing each other. `languageChoice` null = ask once.
+ * saved separately; only the ONE main language is shown. `languageChoice`
+ * null = ask once. Legacy "both" is migrated in currentUser().
  */
 export async function GET() {
   const user = await currentUser();
   if (!user) return NextResponse.json({ error: "Login required." }, { status: 401 });
   await connectDb();
   const dbUser = await User.findById(user.id).lean();
-  const languageChoice = isLanguageChoice(dbUser?.languageChoice) ? dbUser.languageChoice : null;
+  const languageChoice = isLanguageChoice(user.languageChoice) ? user.languageChoice : null;
   const doneSlugs = new Set((await LessonProgress.distinct("slug", { userId: user.id })).filter(Boolean));
   const today = new Date().toISOString().slice(0, 10);
   const since = new Date(Date.now() - 6 * 864e5).toISOString().slice(0, 10);

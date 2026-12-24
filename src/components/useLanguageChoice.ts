@@ -3,9 +3,9 @@ import { useEffect, useState } from "react";
 import type { Lang } from "./LangToggle";
 
 /**
- * Reads the saved language choice. In single-language mode the learn pages
- * show only that language (no toggle, lang forced); in Both mode the toggle
- * switches between the two independent paths.
+ * Reads the saved ONE main language. Learn pages always show only that
+ * language (no toggle, lang forced); switching happens in Settings →
+ * Learning, never on the learn pages.
  */
 export function useLanguageChoice(initial: Lang) {
   const [lang, setLang] = useState<Lang>(initial);

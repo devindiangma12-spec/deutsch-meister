@@ -6,9 +6,8 @@ import { LANG_LABEL } from "@/lib/choice";
 import type { LangCode } from "@/lib/content";
 
 /**
- * Lessons progress view: how many lessons are done and exactly what is
- * done, per chosen language — German and French side by side in Both mode,
- * each with its own Continue point.
+ * Lessons progress view for the ONE main language: how many lessons are
+ * done and exactly what is done, with its Continue point.
  */
 export default function Progress() {
   const router = useRouter();
@@ -30,7 +29,7 @@ export default function Progress() {
   useEffect(() => { load(); }, [load]);
 
   if (!data) return <p className="py-16 text-center text-ink/50">Loading your progress…</p>;
-  const chosen: LangCode[] = data.chosenLangs ?? ["de", "fr"];
+  const chosen: LangCode[] = data.chosenLangs?.length ? data.chosenLangs : [data.languageChoice];
 
   const panel = (lang: LangCode) => {
     const s = data[lang];
@@ -87,11 +86,9 @@ export default function Progress() {
     <div className="py-12">
       <h1 className="text-3xl font-extrabold">Your lessons progress</h1>
       <p className="mt-1 text-sm text-ink/50">
-        {data.languageChoice === "both"
-          ? "German and French side by side — each path is independent."
-          : "Your saved progress — every login continues exactly here."}
+        Your saved progress — every login continues exactly here.
       </p>
-      <div className={`mt-6 grid gap-5 ${chosen.length === 2 ? "md:grid-cols-2" : "mx-auto max-w-2xl"}`}>
+      <div className="mx-auto mt-6 grid max-w-2xl gap-5">
         {chosen.map(panel)}
       </div>
     </div>
