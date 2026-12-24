@@ -26,7 +26,35 @@ function roleIcon(role: string, completed: boolean, locked: boolean) {
   return "⭐";
 }
 
-const STEPS = ["Can-do goal","Warm-up recall","New words: hear · see · meaning · say","Dialogue + audio","Grammar in plain English","Guided practice","Listening / dictation","Reading","Writing","Speaking out loud","Mixed mini-quiz","Summary + revision scheduled"];
+/** Child-simple lesson journey (Dev, 2026-12-25): line by line, one
+ *  small step at a time — Look, Listen, Say it, Play. */
+const JOURNEY = ["1 👀 Look", "2 👂 Listen", "3 🗣️ Say it", "4 🎮 Play"];
+function StepHead({ n, icon, title }: { n: number; icon: string; title: string }) {
+  return (
+    <h3 className="mb-3 mt-7 flex items-center gap-2.5 font-display text-2xl font-extrabold">
+      <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-brand text-lg text-white shadow">{n}</span>
+      {icon} {title}
+    </h3>
+  );
+}
+function LineCard({ target, english, lang, note }: { target: string; english?: string; lang: Lang; note?: string }) {
+  return (
+    <div className="flex items-center gap-3 rounded-3xl bg-white px-5 py-4 shadow ring-2 ring-ink/5">
+      <div className="min-w-0 flex-1">
+        <p className="target text-2xl leading-snug">{target}</p>
+        {english && <p className="gloss mt-0.5 text-lg">“{english}”</p>}
+        {note && <p className="mt-0.5 text-sm font-semibold text-ink/50">{note}</p>}
+      </div>
+      <button aria-label={`Listen: ${target}`} onClick={() => {
+        const u = new SpeechSynthesisUtterance(target);
+        u.lang = lang === "de" ? "de-DE" : "fr-FR"; u.rate = 0.8;
+        speechSynthesis.cancel(); speechSynthesis.speak(u);
+      }} className="flex h-14 w-14 shrink-0 items-center justify-center rounded-full bg-bleu/15 text-2xl transition hover:bg-bleu/25 active:scale-95">
+        🔊
+      </button>
+    </div>
+  );
+}
 function Speak({ text, lang }: { text: string; lang: Lang }) {
   if (!text) return null;
   return <button aria-label="Listen" className="ml-2 text-brand" onClick={() => {
@@ -107,7 +135,7 @@ function LessonsInner() {
               ? "Hi! Let's start!"
               : "Keep going — you're growing!"} />
         <div className="min-w-0 flex-1">
-          <p className="mb-2 text-sm text-ink/50">{doneCount} of {lessons.length} lessons completed · {activities.filter((a) => a.completed).length}/{activities.length} fun activities done · Pre-A1 on-ramp first, then A1 units 1–8 and A2 units 9–16 in order — nothing is tested before it is taught. B1–B2 units are in preparation and will slot into this same path.</p>
+          <p className="mb-2 text-base font-bold text-ink/60">{doneCount} of {lessons.length} lessons done ⭐ Tap the ▶ START circle. One lesson at a time!</p>
           <div className="progress"><div style={{ width: `${lessons.length ? Math.round((doneCount / lessons.length) * 100) : 0}%` }} /></div>
         </div>
       </div>
@@ -175,75 +203,180 @@ function LessonsInner() {
                 <button aria-label="Close lesson" onClick={() => setOpen(null)} className="text-lg text-ink/40 hover:text-ink">✕</button>
               </div>
               {open === l.slug && (
-                <div className="border-t border-ink/10 px-6 py-5">
-                  <ol className="mb-5 grid gap-1 text-xs text-ink/50 sm:grid-cols-2">
-                    {STEPS.map((s, i) => <li key={s}>{i + 1}. {s}</li>)}
-                  </ol>
+                <div className="border-t border-ink/10 px-5 py-5 sm:px-6">
+                  {/* The journey: 4 easy steps, always the same */}
+                  <div className="flex flex-wrap gap-2">
+                    {JOURNEY.map((j) => (
+                      <span key={j} className="rounded-full bg-bleu/10 px-4 py-2 font-display text-base font-extrabold">{j}</span>
+                    ))}
+                  </div>
+                  <p className="mt-4 rounded-3xl bg-emerald-50 px-5 py-3.5 text-lg font-bold text-emerald-900">
+                    🎯 After this lesson, you can: {l.canDo}
+                  </p>
+                  {l.story && (
+                    <p className="mt-3 rounded-3xl bg-paper px-5 py-3.5 text-lg font-semibold">📖 {l.story}</p>
+                  )}
+
+                  {/* STEP 1 — Look: new words, one line each */}
+                  {(l.examples?.length > 0 || l.body) && <StepHead n={1} icon="👀" title="Look at the new words" />}
+                  {l.body && (
+                    <div className="space-y-2">
+                      {String(l.body).split(/(?<=[.!?])\s+/).filter(Boolean).map((line: string, i: number) => (
+                        <p key={i} className="rounded-3xl bg-paper px-5 py-3.5 text-lg font-semibold leading-relaxed">{line}</p>
+                      ))}
+                    </div>
+                  )}
+                  {l.examples?.length > 0 && (
+                    <div className="mt-3 space-y-2.5">
+                      {l.examples.map((ex: any, i: number) => (
+                        <LineCard key={i} lang={lang}
+                          target={ex.target || ex.german || ex.french}
+                          english={ex.english} note={ex.note} />
+                      ))}
+                      <p className="pt-1 text-center font-bold text-ink/50">👆 Tap 🔊. Listen. Say it out loud too!</p>
+                    </div>
+                  )}
                   {l.vocabThemes?.length > 0 && (
-                    <div className="mb-4">
-                      <p className="mb-2 text-xs font-black uppercase tracking-widest text-ink/40">Words in this unit</p>
-                      <div className="flex flex-wrap gap-2">
-                        {l.vocabThemes.map((t: string) => <span key={t} className="chip !py-1 text-xs">{t}</span>)}
+                    <p className="mt-3 text-center text-sm font-bold text-ink/45">
+                      Words about: {l.vocabThemes.join(" · ")}
+                    </p>
+                  )}
+
+                  {/* STEP 2 — Listen: the talk, line by line */}
+                  {l.dialogue?.length > 0 && <StepHead n={2} icon="👂" title="Listen to the talk" />}
+                  {l.dialogue?.length > 0 && (
+                    <div className="space-y-2.5">
+                      {l.dialogue.map((d: any, i: number) => (
+                        <div key={i} className={`max-w-[92%] rounded-3xl px-5 py-3.5 shadow ring-2 ring-ink/5 ${i % 2 ? "ml-auto bg-bleu/10" : "bg-white"}`}>
+                          <p className="text-sm font-extrabold uppercase tracking-wide text-ink/45">{d.speaker}</p>
+                          <p className="target mt-0.5 text-2xl leading-snug">{d.target}
+                            <Speak text={d.target} lang={lang} /></p>
+                          <p className="gloss text-lg">“{d.english}”</p>
+                          {d.spoken && d.spoken !== d.target && (
+                            <p className="mt-1.5 text-base font-semibold text-ink/60">
+                              🗣️ Real people say: <span className="target">{d.spoken}</span>
+                              <Speak text={d.spoken} lang={lang} />
+                            </p>
+                          )}
+                        </div>
+                      ))}
+                      <p className="pt-1 text-center font-bold text-ink/50">Read one line. Listen. Say it. Then the next line!</p>
+                    </div>
+                  )}
+
+                  {/* Easy rule */}
+                  {l.grammar && (
+                    <>
+                      <StepHead n={3} icon="💡" title="The easy rule" />
+                      <div className="rounded-3xl bg-amber-50 px-5 py-4 ring-2 ring-amber-200">
+                        <p className="font-display text-xl font-extrabold">{l.grammar.title}</p>
+                        <div className="mt-2 space-y-1.5">
+                          {String(l.grammar.plainEnglish).split(/(?<=[.!?])\s+/).filter(Boolean).map((line: string, i: number) => (
+                            <p key={i} className="text-lg font-semibold leading-relaxed">{line}</p>
+                          ))}
+                        </div>
                       </div>
-                    </div>)}
-                  {l.story && <p className="mb-4 rounded-2xl bg-paper px-4 py-3 text-sm font-semibold">📖 {l.story}</p>}
-                  {l.body && <p className="mb-4 text-ink/80">{l.body}</p>}
-                  {l.examples?.length > 0 && <div className="mb-5 space-y-2">{l.examples.map((ex: any, i: number) => (
-                    <p key={i} className="rounded-xl bg-paper px-4 py-2 text-sm">
-                      <span className="target font-semibold">{ex.target || ex.german || ex.french}</span>
-                      <Speak text={ex.target || ex.german || ex.french} lang={lang} />
-                      <span className="gloss"> — {ex.english}{ex.note ? ` · ${ex.note}` : ""}</span></p>))}</div>}
-                  {l.practice?.length > 0 && <div className="mb-5 space-y-2">{l.practice.map((p: any, i: number) => (
-                    <details key={i} className="rounded-xl bg-paper px-4 py-2 text-sm">
-                      <summary className="cursor-pointer font-semibold">{p.prompt}</summary>
-                      <p className="target mt-1 text-ink/70">{p.answer}</p></details>))}</div>}
-                  {l.dialogue?.length > 0 && <div className="mb-5 space-y-2">
-                    <h3 className="section-title">Dialogue — book form + how natives really say it</h3>
-                    {l.dialogue.map((d: any, i: number) => (
-                      <div key={i} className="rounded-xl bg-paper px-4 py-2 text-sm">
-                        <span className="font-bold">{d.speaker}:</span> <span className="target font-semibold">{d.target}</span>
-                        <Speak text={d.target} lang={lang} />
-                        {d.spoken && d.spoken !== d.target && <span className="block text-ink/70">🗣 Native spoken: <span className="target">{d.spoken}</span><Speak text={d.spoken} lang={lang} /></span>}
-                        <span className="gloss block">{d.english}</span>
-                      </div>))}</div>}
-                  {l.grammar && <div className="mb-5 rounded-xl bg-paper px-4 py-3 text-sm">
-                    <h3 className="section-title mb-1">Grammar: {l.grammar.title}</h3>
-                    <p className="text-ink/80">{l.grammar.plainEnglish}</p>
-                    {(l.grammar.examples ?? []).map((ex: any, i: number) => (
-                      <p key={i} className="mt-1"><span className="target font-semibold">{ex.target}</span>
-                      <Speak text={ex.target} lang={lang} /><span className="gloss"> — {ex.english}</span></p>))}
-                  </div>}
-                  {l.mission && <p className="mb-5 text-sm">🎯 Real-life mission: {l.mission}</p>}
-                  {l.exercises?.length > 0 && <div className="mb-5 space-y-3"><h3 className="section-title">Practice</h3>
-                    {l.exercises.map((e: any, i: number) => { const key = `${l.slug}:${i}`; return (
-                      <div key={key} className="rounded-xl bg-paper px-4 py-3 text-sm">
-                        <p className="font-semibold">{e.prompt}</p>
-                        {e.options ? <div className="mt-2 flex flex-wrap gap-2">{e.options.map((o: string) => (
-                          <button key={o} onClick={() => setAnswers({ ...answers, [key]: o })}
-                            className={`target rounded-2xl px-4 py-2.5 font-bold transition ${answers[key] === o ? (o === e.answer ? "bg-green-500 text-white" : "bg-red-500 text-white") : "bg-ink/5 hover:bg-ink/10"}`}>{o}</button>))}
-                        </div> : <input className="input mt-2" placeholder="Type your answer"
-                          value={answers[key] ?? ""} onChange={(ev) => setAnswers({ ...answers, [key]: ev.target.value })} />}
-                        {answers[key] && <p className="mt-2 text-ink/70">
-                          {String(answers[key]).trim().toLowerCase() === String(e.answer).trim().toLowerCase() ? "✅ Correct. " : `Answer: ${e.answer}. `}{e.explanation}</p>}
-                      </div>); })}
-                  </div>}
-                  <div className="mt-6 rounded-3xl border-2 border-dashed border-brand/30 bg-paper p-4">
-                    <p className="eyebrow">🎮 Activity in this circle · 24 questions</p>
-                    <p className="mt-2 text-sm font-semibold text-ink/60">
-                      Speaking, listening, word arranging, matching, choosing and typing —
-                      only from what this lesson taught. Finish it to complete the lesson.
+                      {(l.grammar.examples ?? []).length > 0 && (
+                        <div className="mt-3 space-y-2.5">
+                          {(l.grammar.examples ?? []).map((ex: any, i: number) => (
+                            <LineCard key={i} lang={lang} target={ex.target} english={ex.english} />
+                          ))}
+                        </div>
+                      )}
+                    </>
+                  )}
+
+                  {/* STEP 3/4 — Your turn: say it + practice with clear feedback */}
+                  {(l.practice?.length > 0 || l.exercises?.length > 0) && (
+                    <StepHead n={l.grammar ? 4 : 3} icon="🗣️" title="Your turn — try it!" />
+                  )}
+                  {l.practice?.length > 0 && (
+                    <div className="space-y-2.5">
+                      {l.practice.map((p: any, i: number) => (
+                        <details key={i} className="rounded-3xl bg-white px-5 py-4 shadow ring-2 ring-ink/5">
+                          <summary className="cursor-pointer text-lg font-bold">{p.prompt}
+                            <span className="block text-sm font-extrabold text-bleu">Say your answer out loud, then tap to see 👇</span>
+                          </summary>
+                          <p className="target mt-2 text-2xl">{p.answer}<Speak text={p.answer} lang={lang} /></p>
+                        </details>
+                      ))}
+                    </div>
+                  )}
+                  {l.exercises?.length > 0 && (
+                    <div className="mt-3 space-y-3">
+                      {l.exercises.map((e: any, i: number) => {
+                        const key = `${l.slug}:${i}`;
+                        const given = answers[key];
+                        const isRight = given !== undefined &&
+                          String(given).trim().toLowerCase() === String(e.answer).trim().toLowerCase();
+                        return (
+                          <div key={key} className="rounded-3xl bg-paper px-5 py-4">
+                            <p className="text-lg font-bold">👉 {e.prompt}</p>
+                            {e.options ? (
+                              <div className="mt-3 grid gap-2.5 sm:grid-cols-2">
+                                {e.options.map((o: string) => (
+                                  <button key={o} onClick={() => setAnswers({ ...answers, [key]: o })}
+                                    className={`target min-h-[60px] rounded-3xl px-4 py-3 text-xl font-bold transition ${
+                                      given === o ? (o === e.answer ? "bg-green-500 text-white" : "bg-red-500 text-white")
+                                      : given && o === e.answer ? "bg-green-200 text-green-900 ring-4 ring-green-400"
+                                      : "bg-white shadow ring-2 ring-ink/10 hover:ring-bleu/50"}`}>
+                                    {o}{given && o === e.answer ? " ✅" : given === o ? " ❌" : ""}
+                                  </button>
+                                ))}
+                              </div>
+                            ) : (
+                              <input className="input mt-3 min-h-[60px] text-xl font-bold" placeholder="Type your answer here…"
+                                value={given ?? ""} onChange={(ev) => setAnswers({ ...answers, [key]: ev.target.value })} />
+                            )}
+                            {given && (
+                              <div role="status" className={`mt-3 rounded-2xl px-4 py-3 ${isRight ? "bg-emerald-100" : "bg-red-100"}`}>
+                                <p className="font-display text-xl font-extrabold">
+                                  {isRight ? "✅ Correct! Great job!" : "❌ Not quite. Good try!"}
+                                </p>
+                                {!isRight && (
+                                  <p className="mt-1 text-lg">Right answer: <span className="target text-xl">{e.answer}</span>
+                                    <Speak text={String(e.answer)} lang={lang} /></p>
+                                )}
+                                {e.explanation && <p className="mt-1 font-semibold text-ink/70">💡 {e.explanation}</p>}
+                                {!isRight && (
+                                  <button className="btn-ghost mt-3 min-h-[52px] px-5 text-base"
+                                    onClick={() => { const n = { ...answers }; delete n[key]; setAnswers(n); }}>
+                                    ↩️ Try again
+                                  </button>
+                                )}
+                              </div>
+                            )}
+                          </div>
+                        );
+                      })}
+                    </div>
+                  )}
+                  {l.mission && (
+                    <p className="mt-5 rounded-3xl bg-bleu/10 px-5 py-4 text-lg font-bold">
+                      🎯 Real-life mission: {l.mission}
+                    </p>
+                  )}
+
+                  {/* Final step — Play the game */}
+                  <div className="mt-7 rounded-3xl border-4 border-dashed border-brand/30 bg-paper p-4 sm:p-5">
+                    <p className="font-display text-2xl font-extrabold">🎮 Now play the game!</p>
+                    <p className="mt-1.5 text-base font-semibold text-ink/60">
+                      24 easy questions. Speaking, listening, word games.
+                      One question at a time. Pip helps you! 🦊
                     </p>
                     <div className="mt-4">
                       {lessonActs[l.slug] ? (
                         <ActivityGame activity={lessonActs[l.slug]} lang={lang}
                           onDone={() => { if (!l.completed) complete(l.slug); }} />
                       ) : (
-                        <p className="font-display font-bold text-ink/50">Loading your activity… 🦊</p>
+                        <p className="font-display text-lg font-bold text-ink/50">Loading your game… 🦊</p>
                       )}
                     </div>
                   </div>
-                  <button className={l.completed ? "btn-ghost mt-4" : "btn-primary mt-4"} onClick={() => complete(l.slug)} disabled={!!l.completed}>
-                    {l.completed ? "Completed ✓" : "Mark complete (+20 XP)"}</button>
+                  <button className={`${l.completed ? "btn-ghost" : "btn-primary"} mt-5 min-h-[60px] w-full text-lg`}
+                    onClick={() => complete(l.slug)} disabled={!!l.completed}>
+                    {l.completed ? "✅ Lesson done — great job!" : "I finished this lesson ✓ (+20 XP)"}
+                  </button>
                 </div>)}
             </div>
             {activities

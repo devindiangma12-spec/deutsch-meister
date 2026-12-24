@@ -37,6 +37,17 @@ Each uses only material taught by that point, opens with a trick/loophole tip
 French -tion/-té almost always *la*), gives instant feedback with Pip
 reactions, and awards +10 XP once.
 
+**Child-simple lessons (2026-12-25):** lessons teach line by line in a
+fixed 4-step journey (👀 Look → 👂 Listen → 🗣️ Say it → 🎮 Play) — one
+sentence/word per big card with translation and a big 🔊 button, dialogue
+as chat bubbles one line at a time, grammar as "The easy rule" in short
+lines. Every activity/quiz question states one clear job in simple
+English ("Make this sentence: …" with the English meaning shown big),
+big tap targets, a 🆘 Help me step-by-step hint, and feedback that always
+shows ✅/❌, what you made, the correct sentence (spoken + written), its
+meaning, and Try again. Quiz is one question at a time. No timers, no
+punishment — built to teach children the simplest way.
+
 ## Course design (research-based, implemented 2026-12-24)
 
 Taught through **English**. Flow: the landing page is **pre-login only** —

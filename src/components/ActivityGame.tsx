@@ -4,12 +4,20 @@ import Mascot, { Confetti, type MascotMood } from "@/components/Mascot";
 import type { Activity, Round } from "@/lib/activities";
 
 /**
- * Fun activity player (Dev, 2026-12-25): matching pairs, tap-the-article
- * race, listen & choose, sentence builder, odd-one-out, dialogue
- * completion, memory flip, speed round, word building, picture choice.
- * Instant feedback, Pip reactions, trick/loophole tip up front, +10 XP
- * on completion (saved via POST /api/lessons with the activity id).
+ * Child-simple activity player (Dev, 2026-12-25): ONE clear job per
+ * screen, in simple English. Every question says what to do, shows the
+ * target meaning, and after answering always shows ✅/❌, the correct
+ * sentence (spoken + written), its meaning, what was wrong in simple
+ * words, and a Try again button. Big tap targets, "Help me" hints,
+ * stars, no punishment — made to teach children the easiest way.
  */
+type AnswerDetail = {
+  correctText?: string; // target-language correct sentence/word
+  english?: string;     // its meaning
+  why?: string;         // simple-English explanation
+  yourText?: string;    // what the learner made/said (when different)
+};
+
 export default function ActivityGame({
   activity, lang, onDone,
 }: {
@@ -18,170 +26,282 @@ export default function ActivityGame({
   onDone: (id: string) => void;
 }) {
   const [roundIdx, setRoundIdx] = useState(0);
+  const [attempt, setAttempt] = useState(0);
   const [score, setScore] = useState(0);
-  const [feedback, setFeedback] = useState<{ ok: boolean; text: string } | null>(null);
+  const scoredRounds = useRef<Set<number>>(new Set());
+  const [feedback, setFeedback] = useState<({ ok: boolean } & AnswerDetail) | null>(null);
   const [finished, setFinished] = useState(false);
-  const [seconds, setSeconds] = useState(0);
+  const [showTrick, setShowTrick] = useState(false);
   const round: Round | undefined = activity.rounds[roundIdx];
   const total = activity.rounds.length;
-  const isSpeed = activity.type === "speed-round" || activity.type === "article-race";
 
-  useEffect(() => {
-    if (!isSpeed || finished) return;
-    const t = setInterval(() => setSeconds((s) => s + 1), 1000);
-    return () => clearInterval(t);
-  }, [isSpeed, finished]);
-
-  function speak(text?: string) {
+  function speak(text?: string, slow = false) {
     if (!text) return;
     const u = new SpeechSynthesisUtterance(text);
     u.lang = lang === "de" ? "de-DE" : "fr-FR";
-    u.rate = 0.85;
+    u.rate = slow ? 0.6 : 0.85;
     speechSynthesis.cancel();
     speechSynthesis.speak(u);
   }
-  function advance(ok: boolean, why?: string) {
-    if (ok) setScore((s) => s + 1);
-    setFeedback({
-      ok,
-      text: ok
-        ? "✅ Great job!"
-        : `💡 No problem! ${why ?? ""}`,
-    });
-    setTimeout(async () => {
-      setFeedback(null);
-      if (roundIdx + 1 >= total) {
-        setFinished(true);
-        if (!activity.completed) {
-          await fetch("/api/lessons", {
-            method: "POST", headers: { "Content-Type": "application/json" },
-            body: JSON.stringify({ slug: activity.id }),
-          }).catch(() => {});
-          onDone(activity.id);
-        }
-      } else setRoundIdx(roundIdx + 1);
-    }, ok ? 750 : 1900);
+
+  function answer(ok: boolean, detail: AnswerDetail = {}) {
+    if (ok && !scoredRounds.current.has(roundIdx)) {
+      scoredRounds.current.add(roundIdx);
+      setScore((s) => s + 1);
+    }
+    setFeedback({ ok, ...detail });
+    if (detail.correctText) speak(detail.correctText);
+  }
+
+  async function next() {
+    setFeedback(null);
+    setAttempt(0);
+    if (roundIdx + 1 >= total) {
+      setFinished(true);
+      if (!activity.completed) {
+        await fetch("/api/lessons", {
+          method: "POST", headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ slug: activity.id }),
+        }).catch(() => {});
+        onDone(activity.id);
+      }
+    } else setRoundIdx(roundIdx + 1);
   }
 
   const mood: MascotMood = finished ? "celebrate" : feedback ? (feedback.ok ? "happy" : "encourage") : "idle";
+  const stars = "⭐".repeat(Math.min(3, Math.round((score / Math.max(total, 1)) * 3)));
 
   return (
     <div className="relative">
       {finished && <Confetti />}
-      <div className="mb-3 flex items-start gap-3">
-        <Mascot size={76} lang={lang} mood={mood}
-          message={finished ? "Great job! +10 XP 🎉" : undefined} />
+      {/* Header: Pip + where am I + stars */}
+      <div className="mb-3 flex items-center gap-3">
+        <Mascot size={72} lang={lang} mood={mood}
+          message={finished ? "You did it! 🎉" : feedback ? (feedback.ok ? "Yes! Great job! ⭐" : "Good try! Look 👇") : undefined} />
         <div className="min-w-0 flex-1">
-          <p className="section-title">{activity.icon} {activity.title} <span className="chip ml-1 bg-brand/10 px-2.5 py-1 text-xs font-bold text-brand">+10 XP</span></p>
-          <p className="mt-1 rounded-xl bg-amber-50 px-3 py-2 text-sm text-amber-900">🪤 {activity.trick}</p>
-          <div className="progress mt-2"><div style={{ width: `${Math.round(((finished ? total : roundIdx) / total) * 100)}%` }} /></div>
-          <p className="mt-1 text-xs font-bold text-ink/45">
-            {finished ? `${score}/${total}` : `${roundIdx + 1}/${total} · ⭐ ${score}`}
-            {isSpeed && !finished ? ` · ⏱️ ${seconds}s` : ""}
+          <p className="font-display text-lg font-extrabold leading-tight">
+            {finished ? "🎉 Finished!" : `Question ${roundIdx + 1} of ${total}`}
           </p>
+          <p className="text-sm font-bold text-ink/50" aria-label={`${score} stars`}>
+            {"⭐".repeat(Math.min(score, 10))}{score > 10 ? ` ×${score}` : ""}{score === 0 ? "☆" : ""}
+          </p>
+          <div className="progress mt-1.5">
+            <div style={{ width: `${Math.round(((finished ? total : roundIdx) / total) * 100)}%` }} />
+          </div>
         </div>
       </div>
 
+      {!finished && (
+        <button onClick={() => setShowTrick((v) => !v)}
+          className="mb-3 rounded-full bg-amber-100 px-4 py-2 text-sm font-extrabold text-amber-900">
+          💡 Pip&apos;s trick {showTrick ? "▲" : "▼"}
+        </button>
+      )}
+      {showTrick && !finished && (
+        <p className="mb-3 rounded-2xl bg-amber-50 px-4 py-3 text-base font-semibold text-amber-900">{activity.trick}</p>
+      )}
+
       {finished ? (
-        <p className="rounded-2xl bg-emerald-50 px-4 py-3 text-center font-bold text-emerald-900">
-          🎉 Activity complete! {score}/{total}
-          {isSpeed ? ` · ⏱️ ${seconds}s` : ""} · +10 XP
-        </p>
+        <div className="rounded-3xl bg-emerald-50 px-5 py-6 text-center">
+          <p className="text-4xl" aria-hidden="true">{stars || "⭐"}</p>
+          <p className="font-display mt-2 text-2xl font-extrabold text-emerald-900">
+            You got {score} of {total} right!
+          </p>
+          <p className="mt-1 font-bold text-emerald-800">+10 XP 🎉 Pip is proud of you.</p>
+        </div>
       ) : round ? (
-        <RoundPlayer key={roundIdx} round={round} lang={lang} speak={speak} advance={advance} locked={!!feedback} />
+        <>
+          {/* The ONE job, in simple English */}
+          <p className="mb-3 rounded-2xl bg-bleu/10 px-4 py-3 text-center font-display text-lg font-extrabold leading-snug">
+            👉 {round.instruction}
+          </p>
+          <RoundPlayer key={`${roundIdx}-${attempt}`} round={round} lang={lang}
+            speak={speak} answer={answer} locked={!!feedback} />
+        </>
       ) : null}
-      {feedback && (
-        <p className={`mt-3 rounded-xl px-4 py-2.5 text-sm font-bold ${feedback.ok ? "bg-emerald-50 text-emerald-900" : "bg-red-50 text-red-800"}`} role="status">
-          {feedback.text}
-        </p>
+
+      {/* Feedback: always shows right/wrong + correct sentence + meaning */}
+      {feedback && !finished && (
+        <div role="status"
+          className={`mt-4 rounded-3xl border-2 px-5 py-4 ${feedback.ok
+            ? "border-emerald-300 bg-emerald-50" : "border-red-300 bg-red-50"}`}>
+          <p className="font-display text-2xl font-extrabold">
+            {feedback.ok ? "✅ Correct! Great job!" : "❌ Not quite. Good try!"}
+          </p>
+          {!feedback.ok && feedback.yourText && (
+            <p className="mt-2 text-base font-semibold text-ink/60">
+              You made: <span className="line-through decoration-red-400 decoration-2">{feedback.yourText}</span>
+            </p>
+          )}
+          {feedback.correctText && (
+            <p className="mt-2 text-xl">
+              <span className="font-bold text-ink/60">{feedback.ok ? "You made: " : "Right answer: "}</span>
+              <span className="target text-2xl">{feedback.correctText}</span>
+              <button aria-label="Listen to the right answer" onClick={() => speak(feedback.correctText)}
+                className="ml-2 inline-flex h-11 w-11 items-center justify-center rounded-full bg-white text-xl shadow">🔊</button>
+            </p>
+          )}
+          {feedback.english && (
+            <p className="gloss mt-1 text-lg">It means: “{feedback.english}”</p>
+          )}
+          {feedback.why && <p className="mt-2 text-base font-semibold text-ink/70">💡 {feedback.why}</p>}
+          <div className="mt-4 flex flex-wrap gap-2">
+            {!feedback.ok && (
+              <button className="btn-ghost min-h-[56px] flex-1 text-lg"
+                onClick={() => { setFeedback(null); setAttempt((a) => a + 1); }}>
+                ↩️ Try again
+              </button>
+            )}
+            <button className="btn-primary min-h-[56px] flex-1 text-lg" onClick={next}>
+              {roundIdx + 1 >= total ? "Finish 🎉" : "Next ➜"}
+            </button>
+          </div>
+        </div>
       )}
     </div>
   );
 }
 
-function RoundPlayer({ round, lang, speak, advance, locked }: {
-  round: Round; lang: "de" | "fr"; speak: (t?: string) => void;
-  advance: (ok: boolean, why?: string) => void; locked: boolean;
-}) {
-  if (round.kind === "choice") return <ChoiceRound round={round} speak={speak} advance={advance} locked={locked} />;
-  if (round.kind === "match") return <MatchRound round={round} advance={advance} />;
-  if (round.kind === "flip") return <FlipRound round={round} advance={advance} />;
-  if (round.kind === "speak") return <SpeakRound round={round} lang={lang} speak={speak} advance={advance} locked={locked} />;
-  if (round.kind === "type") return <TypeRound round={round} advance={advance} locked={locked} />;
-  return <OrderRound round={round} lang={lang} advance={advance} locked={locked} />;
-}
-
-function ChoiceRound({ round, speak, advance, locked }: any) {
-  const [picked, setPicked] = useState<string | null>(null);
-  useEffect(() => { if (round.speak && round.prompt.includes("🎧")) speak(round.speak); /* eslint-disable-next-line */ }, []);
+/** "Help me" — step-by-step hint, never a punishment. */
+function HelpButton({ hint, onHelp }: { hint: string; onHelp?: () => void }) {
+  const [open, setOpen] = useState(false);
   return (
-    <div>
-      <p className="mb-3 text-lg font-bold">
-        {round.prompt}
-        {round.speak && <button aria-label="Listen" className="ml-2 text-brand" onClick={() => speak(round.speak)}>🔊</button>}
-      </p>
-      <div className="flex flex-wrap gap-2">
-        {round.options.map((o: string) => (
-          <button key={o} disabled={locked || !!picked}
-            onClick={() => { setPicked(o); advance(o === round.answer, round.why ?? `→ ${round.answer}`); }}
-            className={`target rounded-2xl px-5 py-3.5 font-bold transition ${
-              picked === o ? (o === round.answer ? "bg-green-500 text-white" : "bg-red-500 text-white")
-              : picked && o === round.answer ? "bg-green-100 text-green-900" : "bg-ink/5 hover:bg-ink/10"}`}>
-            {o}
-          </button>
-        ))}
-      </div>
+    <div className="mt-4 text-center">
+      {!open ? (
+        <button className="rounded-full bg-white px-5 py-2.5 font-extrabold text-bleu shadow ring-2 ring-bleu/30"
+          onClick={() => { setOpen(true); onHelp?.(); }}>
+          🆘 Help me
+        </button>
+      ) : (
+        <p className="inline-block rounded-2xl bg-bleu/10 px-4 py-3 text-base font-bold">💡 {hint}</p>
+      )}
     </div>
   );
 }
 
-function MatchRound({ round, advance }: any) {
+function RoundPlayer({ round, lang, speak, answer, locked }: {
+  round: Round; lang: "de" | "fr";
+  speak: (t?: string, slow?: boolean) => void;
+  answer: (ok: boolean, d?: AnswerDetail) => void; locked: boolean;
+}) {
+  if (round.kind === "choice") return <ChoiceRound round={round} speak={speak} answer={answer} locked={locked} />;
+  if (round.kind === "match") return <MatchRound round={round} answer={answer} />;
+  if (round.kind === "flip") return <FlipRound round={round} answer={answer} />;
+  if (round.kind === "speak") return <SpeakRound round={round} lang={lang} speak={speak} answer={answer} locked={locked} />;
+  if (round.kind === "type") return <TypeRound round={round} answer={answer} locked={locked} />;
+  return <OrderRound round={round} speak={speak} answer={answer} locked={locked} />;
+}
+
+function ChoiceRound({ round, speak, answer, locked }: any) {
+  const [picked, setPicked] = useState<string | null>(null);
+  const isListen = !!round.speak && round.instruction.startsWith("Listen");
+  useEffect(() => { if (isListen) speak(round.speak); /* eslint-disable-next-line */ }, []);
+  return (
+    <div>
+      <div className="mb-4 text-center">
+        <p className="font-display text-3xl font-extrabold leading-snug">{round.prompt}</p>
+        {round.speak && (
+          <button onClick={() => speak(round.speak)}
+            className="btn-ghost mt-3 min-h-[56px] px-6 text-lg">
+            🔊 {isListen ? "Listen again" : "Hear it"}
+          </button>
+        )}
+      </div>
+      <div className="grid gap-2.5 sm:grid-cols-2">
+        {round.options.map((o: string) => (
+          <button key={o} disabled={locked || !!picked}
+            onClick={() => {
+              setPicked(o);
+              answer(o === round.answer, {
+                correctText: round.targetText ?? round.answer,
+                english: round.english, why: round.why,
+                yourText: o === round.answer ? undefined : o,
+              });
+            }}
+            className={`target min-h-[64px] rounded-3xl px-5 py-3 text-xl font-bold transition ${
+              picked === o ? (o === round.answer ? "bg-green-500 text-white" : "bg-red-500 text-white")
+              : picked && o === round.answer ? "bg-green-200 text-green-900 ring-4 ring-green-400"
+              : "bg-white shadow ring-2 ring-ink/10 hover:ring-bleu/50"}`}>
+            {o}{picked && o === round.answer ? " ✅" : picked === o ? " ❌" : ""}
+          </button>
+        ))}
+      </div>
+      {!picked && (
+        <HelpButton
+          hint={round.english
+            ? `It means “${round.english}”. Now tap the right one!`
+            : `The right answer starts with “${String(round.answer).charAt(0)}”.`}
+          onHelp={() => round.speak && speak(round.speak, true)} />
+      )}
+    </div>
+  );
+}
+
+function MatchRound({ round, answer }: any) {
   const left = useMemo(() => round.pairs.map((p: any) => p[0]), [round]);
   const right = useMemo(() => [...round.pairs.map((p: any) => p[1])].sort(() => 0.5 - Math.random()), [round]);
   const [sel, setSel] = useState<string | null>(null);
   const [donePairs, setDonePairs] = useState<Set<string>>(new Set());
   const [wrong, setWrong] = useState<string | null>(null);
+  const [flash, setFlash] = useState<string | null>(null);
   const mistakes = useRef(0);
   function tapRight(r: string) {
     if (!sel || donePairs.has(r)) return;
     const pair = round.pairs.find((p: any) => p[0] === sel);
     if (pair && pair[1] === r) {
       const next = new Set(donePairs); next.add(r); setDonePairs(next); setSel(null);
-      if (next.size === round.pairs.length) advance(mistakes.current <= 2, `${round.pairs.length} pairs!`);
+      if (next.size === round.pairs.length)
+        answer(true, { why: `All ${round.pairs.length} pairs found${mistakes.current ? ` — and you fixed your mistakes. That is learning!` : " — perfect!"}` });
     } else {
       mistakes.current += 1; setWrong(r);
-      setTimeout(() => setWrong(null), 600);
+      setTimeout(() => setWrong(null), 700);
     }
   }
   return (
-    <div className="grid grid-cols-2 gap-3">
-      <div className="space-y-2">
-        {left.map((l: string) => {
-          const isDone = round.pairs.some((p: any) => p[0] === l && donePairs.has(p[1]));
-          return (
-            <button key={l} disabled={isDone} onClick={() => setSel(l)}
-              className={`target block w-full rounded-2xl px-4 py-3.5 text-left font-bold transition ${
-                isDone ? "bg-green-100 text-green-800 opacity-60" : sel === l ? "bg-brand text-white" : "bg-ink/5 hover:bg-ink/10"}`}>
-              {l} {isDone ? "✅" : ""}
+    <div>
+      <p className="mb-3 text-center font-bold text-ink/60">
+        {sel ? <>Now tap the meaning of <span className="target">“{sel}”</span> 👉</> : "Tap a word on the left 👈"}
+        {" · "}{donePairs.size} of {round.pairs.length} pairs done
+      </p>
+      <div className="grid grid-cols-2 gap-3">
+        <div className="space-y-2.5">
+          {left.map((l: string) => {
+            const isDone = round.pairs.some((p: any) => p[0] === l && donePairs.has(p[1]));
+            return (
+              <button key={l} disabled={isDone} onClick={() => setSel(l)}
+                className={`target block min-h-[60px] w-full rounded-3xl px-4 py-3 text-left text-lg font-bold transition ${
+                  isDone ? "bg-green-100 text-green-800 opacity-70"
+                  : sel === l ? "bg-brand text-white ring-4 ring-brand/40"
+                  : flash === l ? "bg-amber-200 ring-4 ring-amber-400"
+                  : "bg-white shadow ring-2 ring-ink/10 hover:ring-bleu/50"}`}>
+                {l} {isDone ? "✅" : ""}
+              </button>
+            );
+          })}
+        </div>
+        <div className="space-y-2.5">
+          {right.map((r: string) => (
+            <button key={r} disabled={donePairs.has(r)} onClick={() => tapRight(r)}
+              className={`block min-h-[60px] w-full rounded-3xl px-4 py-3 text-left text-lg font-bold transition ${
+                donePairs.has(r) ? "bg-green-100 text-green-800 opacity-70"
+                : wrong === r ? "bg-red-500 text-white"
+                : flash === r ? "bg-amber-200 ring-4 ring-amber-400"
+                : "bg-bleu/10 ring-2 ring-bleu/20 hover:bg-bleu/20"}`}>
+              {r} {donePairs.has(r) ? "✅" : wrong === r ? "❌" : ""}
             </button>
-          );
-        })}
+          ))}
+        </div>
       </div>
-      <div className="space-y-2">
-        {right.map((r: string) => (
-          <button key={r} disabled={donePairs.has(r)} onClick={() => tapRight(r)}
-            className={`target block w-full rounded-2xl px-4 py-3.5 text-left font-bold transition ${
-              donePairs.has(r) ? "bg-green-100 text-green-800 opacity-60"
-              : wrong === r ? "bg-red-500 text-white" : "bg-bleu/10 hover:bg-bleu/20"}`}>
-            {r} {donePairs.has(r) ? "✅" : ""}
-          </button>
-        ))}
-      </div>
+      <HelpButton hint="Look! Pip shows you one pair. Tap those two!"
+        onHelp={() => {
+          const open = round.pairs.find((p: any) => !donePairs.has(p[1]));
+          if (open) { setFlash(open[0]); setTimeout(() => setFlash(open[1]), 600); setTimeout(() => setFlash(null), 2200); }
+        }} />
     </div>
   );
 }
 
-function FlipRound({ round, advance }: any) {
+function FlipRound({ round, answer }: any) {
   const cards = useMemo(() => {
     const all = round.pairs.flatMap((p: any, i: number) => [
       { id: `a${i}`, text: p[0], pair: i }, { id: `b${i}`, text: p[1], pair: i },
@@ -199,58 +319,102 @@ function FlipRound({ round, advance }: any) {
       const [a, b] = next.map((id) => cards.find((c: any) => c.id === id));
       if (a.pair === b.pair) {
         const m = new Set(matched); m.add(a.pair); setMatched(m); setOpen([]);
-        if (m.size === round.pairs.length) advance(mistakes.current <= 3, `${round.pairs.length} pairs!`);
+        if (m.size === round.pairs.length)
+          answer(true, { why: `All ${round.pairs.length} pairs found. Great memory!` });
       } else {
         mistakes.current += 1;
-        setTimeout(() => setOpen([]), 850);
+        setTimeout(() => setOpen([]), 1000);
       }
     }
   }
   return (
-    <div className="grid grid-cols-4 gap-2">
-      {cards.map((c: any) => {
-        const faceUp = open.includes(c.id) || matched.has(c.pair);
-        return (
-          <button key={c.id} onClick={() => tap(c)}
-            className={`min-h-[64px] rounded-2xl px-1.5 py-2 text-sm font-bold transition ${
-              matched.has(c.pair) ? "bg-green-100 text-green-800"
-              : faceUp ? "bg-brand text-white" : "bg-gradient-to-br from-brand/80 to-bleu/80 text-white hover:brightness-110"}`}>
-            {faceUp ? c.text : "🦊"}
-          </button>
-        );
-      })}
+    <div>
+      <p className="mb-3 text-center font-bold text-ink/60">
+        {matched.size} of {round.pairs.length} pairs found. Tap two cards!
+      </p>
+      <div className="grid grid-cols-4 gap-2.5">
+        {cards.map((c: any) => {
+          const faceUp = open.includes(c.id) || matched.has(c.pair);
+          return (
+            <button key={c.id} onClick={() => tap(c)} aria-label={faceUp ? c.text : "Hidden card"}
+              className={`min-h-[76px] rounded-3xl px-1.5 py-2 text-base font-bold transition ${
+                matched.has(c.pair) ? "bg-green-100 text-green-800 ring-2 ring-green-300"
+                : faceUp ? "bg-brand text-white"
+                : "bg-gradient-to-br from-brand/80 to-bleu/80 text-2xl text-white hover:brightness-110"}`}>
+              {faceUp ? c.text : "🦊"}
+            </button>
+          );
+        })}
+      </div>
+      <HelpButton hint="Say the word and its meaning out loud every time you flip a card. Your ears help your memory!" />
     </div>
   );
 }
 
-function OrderRound({ round, lang, advance, locked }: any) {
+function OrderRound({ round, speak, answer, locked }: any) {
   const [built, setBuilt] = useState<number[]>([]);
+  const [helpStep, setHelpStep] = useState(0);
   const used = new Set(built);
   const joiner = round.words.every((w: string) => w.length === 1) ? "" : " ";
   const current = built.map((i) => round.words[i]).join(joiner);
   const complete = built.length === round.words.length;
+  const correctWords = String(round.answer).split(joiner || " ");
+  function help() {
+    // Step by step: put the next right word in place for the child.
+    const want = correctWords[built.length];
+    const idx = round.words.findIndex((w: string, i: number) => w === want && !used.has(i));
+    if (idx >= 0) setBuilt([...built, idx]);
+    setHelpStep((s) => s + 1);
+  }
   return (
     <div>
-      <p className="mb-3 text-lg font-bold">{round.prompt}</p>
-      <div className="mb-3 flex min-h-[52px] flex-wrap items-center gap-1.5 rounded-2xl bg-paper px-3 py-2">
-        {built.length === 0 && <span className="text-sm text-ink/40">Tap the words…</span>}
+      {/* What am I making? The meaning, big and clear. */}
+      <div className="mb-4 rounded-3xl bg-white px-5 py-4 text-center shadow ring-2 ring-bleu/25">
+        <p className="text-sm font-extrabold uppercase tracking-wide text-ink/45">Make this sentence:</p>
+        <p className="font-display mt-1 text-3xl font-extrabold leading-snug">“{round.english ?? round.prompt}”</p>
+      </div>
+      <p className="mb-2 text-center font-bold text-ink/60">Your sentence 👇 tap a word to take it back</p>
+      <div className="mb-4 flex min-h-[72px] flex-wrap items-center justify-center gap-2 rounded-3xl border-4 border-dashed border-bleu/40 bg-paper px-3 py-3">
+        {built.length === 0 && <span className="text-lg font-bold text-ink/35">Tap the words below, one by one…</span>}
         {built.map((wi, pos) => (
-          <button key={pos} onClick={() => setBuilt(built.filter((_, p) => p !== pos))}
-            className="target rounded-xl bg-brand px-3.5 py-2.5 font-bold text-white">{round.words[wi]}</button>
+          <button key={pos} disabled={locked} onClick={() => setBuilt(built.filter((_, p) => p !== pos))}
+            className="target min-h-[56px] rounded-2xl bg-brand px-4 py-2.5 text-xl font-bold text-white shadow">
+            {round.words[wi]}
+          </button>
         ))}
       </div>
-      <div className="flex flex-wrap gap-1.5">
+      <div className="flex flex-wrap justify-center gap-2">
         {round.words.map((w: string, i: number) => (
           <button key={i} disabled={used.has(i) || locked} onClick={() => setBuilt([...built, i])}
-            className={`target rounded-xl px-3.5 py-2.5 font-bold transition ${used.has(i) ? "bg-ink/5 opacity-30" : "bg-ink/5 hover:bg-ink/10"}`}>
+            className={`target min-h-[56px] rounded-2xl px-4 py-2.5 text-xl font-bold transition ${
+              used.has(i) ? "bg-ink/5 opacity-25" : "bg-white shadow ring-2 ring-ink/10 hover:ring-bleu/60"}`}>
             {w}
           </button>
         ))}
       </div>
-      {complete && !locked && (
-        <button className="btn-primary mt-3" onClick={() => advance(current === round.answer, round.why ?? round.answer)}>
-          Check ✓
-        </button>
+      <button className="btn-primary mt-5 min-h-[60px] w-full text-xl" disabled={locked || !complete}
+        onClick={() => answer(current === round.answer, {
+          correctText: round.why ?? round.answer, english: round.english,
+          yourText: current === round.answer ? undefined : current,
+          why: current === round.answer ? undefined
+            : "Look at the right order. Say it out loud once — then try again!",
+        })}>
+        {complete ? "Check my sentence ✓" : `Use all the words (${built.length} of ${round.words.length})`}
+      </button>
+      {!locked && (
+        <div className="mt-1">
+          <HelpButton
+            key={helpStep}
+            hint={built.length === 0
+              ? `Pip put the first word for you: “${correctWords[0]}”. Now you try the next one!`
+              : "Pip put the next right word for you. Keep going!"}
+            onHelp={help} />
+          <p className="mt-2 text-center">
+            <button className="font-extrabold text-bleu underline" onClick={() => speak(round.answer, true)}>
+              🔊 Hear the right sentence (slow)
+            </button>
+          </p>
+        </div>
       )}
     </div>
   );
@@ -261,13 +425,13 @@ function normSpeech(s: string) {
     .normalize("NFD").replace(/[\u0300-\u036f]/g, "")
     .replace(/[^a-z0-9' ]/g, " ").replace(/\s+/g, " ").trim();
 }
-function SpeakRound({ round, lang, speak, advance, locked }: any) {
+function SpeakRound({ round, lang, speak, answer, locked }: any) {
   const [heard, setHeard] = useState("");
   const [listening, setListening] = useState(false);
   const [error, setError] = useState("");
   function listen() {
     const SR = (window as any).SpeechRecognition || (window as any).webkitSpeechRecognition;
-    if (!SR) { setError("Mic recognition is not available in this browser — say it out loud, then tap “I said it”."); return; }
+    if (!SR) { setError("This browser has no mic listening. Say it out loud, then tap “I said it”."); return; }
     const rec = new SR();
     rec.lang = lang === "de" ? "de-DE" : "fr-FR";
     rec.interimResults = true;
@@ -280,44 +444,72 @@ function SpeakRound({ round, lang, speak, advance, locked }: any) {
         const said = new Set(normSpeech(text).split(" "));
         const want = normSpeech(round.say).split(" ").filter(Boolean);
         const hits = want.filter((w: string) => said.has(w)).length;
-        advance(hits >= Math.ceil(want.length * 0.6), `Pip heard: “${text}” — target: ${round.say}`);
+        const ok = hits >= Math.ceil(want.length * 0.6);
+        answer(ok, {
+          correctText: round.say, english: round.english,
+          yourText: ok ? undefined : text,
+          why: ok ? undefined : "Pip heard something different. Listen once, then say it slowly, word by word.",
+        });
       }
     };
-    rec.onerror = () => { setListening(false); setError("Pip could not hear that — try again, or say it out loud and tap “I said it”."); };
+    rec.onerror = () => { setListening(false); setError("Pip could not hear you. Try again — or say it out loud and tap “I said it”."); };
     rec.onend = () => setListening(false);
     rec.start();
   }
   return (
     <div className="text-center">
-      <p className="mb-2 text-lg font-bold">{round.prompt}</p>
-      <p className="target text-2xl">{round.say}
-        <button aria-label="Listen" className="ml-2 text-brand" onClick={() => speak(round.say)}>🔊</button>
-      </p>
-      <p className="gloss mt-1">{round.english}</p>
-      {heard && <p className="mt-2 text-sm font-semibold text-ink/55">🎤 Pip heard: “{heard}”</p>}
-      {error && <p className="mt-2 text-sm font-semibold text-red-700">{error}</p>}
-      <div className="mt-4 flex flex-wrap justify-center gap-2">
-        <button className="btn-primary" disabled={locked || listening} onClick={listen}>
-          {listening ? "🔴 Listening…" : "🎤 Hold on — tap & speak"}
+      <div className="rounded-3xl bg-white px-5 py-5 shadow ring-2 ring-bleu/25">
+        <p className="text-sm font-extrabold uppercase tracking-wide text-ink/45">Say this:</p>
+        <p className="target mt-1 text-3xl leading-snug">{round.say}</p>
+        <p className="gloss mt-1 text-lg">It means: “{round.english}”</p>
+        <button className="btn-ghost mt-3 min-h-[56px] px-6 text-lg" onClick={() => speak(round.say, true)}>
+          🔊 Listen first
         </button>
-        <button className="btn-ghost" disabled={locked} onClick={() => advance(true, round.say)}>
+      </div>
+      {heard && <p className="mt-3 text-base font-bold text-ink/60">🎤 Pip heard: “{heard}”</p>}
+      {error && <p className="mt-3 font-bold text-red-700">{error}</p>}
+      <div className="mt-4 flex flex-wrap justify-center gap-2.5">
+        <button className="btn-primary min-h-[64px] flex-1 px-6 text-xl" disabled={locked || listening} onClick={listen}>
+          {listening ? "🔴 Listening… speak now!" : "🎤 Tap and speak"}
+        </button>
+        <button className="btn-ghost min-h-[64px] px-6 text-lg" disabled={locked}
+          onClick={() => answer(true, { correctText: round.say, english: round.english })}>
           I said it ✓
         </button>
       </div>
+      <HelpButton hint="Tap “Listen first”. Say it together with Pip, slowly. Then tap the mic."
+        onHelp={() => speak(round.say, true)} />
     </div>
   );
 }
-function TypeRound({ round, advance, locked }: any) {
+
+function TypeRound({ round, answer, locked }: any) {
   const [value, setValue] = useState("");
   const ok = normSpeech(value) === normSpeech(round.answer);
+  const firstLetters = String(round.answer).slice(0, 2);
+  function check() {
+    if (!value.trim() || locked) return;
+    answer(ok, {
+      correctText: round.answer, english: round.english,
+      yourText: ok ? undefined : value.trim(),
+      why: ok ? undefined : "Look at every letter. Say the word slowly, then type it again.",
+    });
+  }
   return (
-    <div>
-      <p className="mb-3 text-lg font-bold">{round.prompt}</p>
-      <input className="input" value={value} autoFocus placeholder="Type here…"
+    <div className="text-center">
+      <div className="mb-4 rounded-3xl bg-white px-5 py-4 shadow ring-2 ring-bleu/25">
+        <p className="text-sm font-extrabold uppercase tracking-wide text-ink/45">Type this word:</p>
+        <p className="font-display mt-1 text-3xl font-extrabold">“{round.english ?? round.prompt}”</p>
+      </div>
+      <input className="input min-h-[64px] text-center text-2xl font-bold" value={value} autoFocus
+        placeholder="Type here…" autoCapitalize="off" autoCorrect="off"
         onChange={(e) => setValue(e.target.value)}
-        onKeyDown={(e) => { if (e.key === "Enter" && value.trim() && !locked) advance(ok, round.why ?? round.answer); }} />
-      <button className="btn-primary mt-3" disabled={locked || !value.trim()}
-        onClick={() => advance(ok, round.why ?? round.answer)}>Check ✓</button>
+        onKeyDown={(e) => { if (e.key === "Enter") check(); }} />
+      <button className="btn-primary mt-4 min-h-[60px] w-full text-xl" disabled={locked || !value.trim()} onClick={check}>
+        Check ✓
+      </button>
+      <HelpButton hint={`It starts with “${firstLetters}…”. Pip filled the start for you!`}
+        onHelp={() => setValue(firstLetters)} />
     </div>
   );
 }

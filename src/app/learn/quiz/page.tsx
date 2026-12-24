@@ -5,41 +5,79 @@ import LangToggle from "@/components/LangToggle";
 import { useLanguageChoice } from "@/components/useLanguageChoice";
 import Mascot, { Confetti } from "@/components/Mascot";
 
+/**
+ * Child-simple quiz (Dev, 2026-12-25): ONE question at a time, simple
+ * English instruction, instant ✅/❌ with the right answer shown and
+ * spoken, then Next. Same API/XP/mistake-repair as before.
+ */
+function instructionFor(q: any): string {
+  const p = String(q.prompt ?? "");
+  if (q.type === "order" || p.startsWith("Put in order"))
+    return "Put the words in the right order. Type the full sentence.";
+  if (p.includes("native") || p.includes("actually say"))
+    return "How does a real person say this? Tap the right answer.";
+  if (p.startsWith("What does")) return "What does this word mean? Tap the meaning.";
+  if (p.startsWith("How do you say")) return "How do you say this? Tap the right word.";
+  return "Read. Then tap the right answer.";
+}
+
 function QuizInner() {
   const router = useRouter();
   const params = useSearchParams();
   const { lang, setLang, single } = useLanguageChoice(params.get("lang") === "fr" ? "fr" : "de");
   const [questions, setQuestions] = useState<any[]>([]);
+  const [idx, setIdx] = useState(0);
   const [answers, setAnswers] = useState<Record<string, string>>({});
+  const [typed, setTyped] = useState("");
+  const [feedback, setFeedback] = useState<{ ok: boolean; your: string } | null>(null);
   const [result, setResult] = useState<any>(null);
   const [busy, setBusy] = useState(false);
+  const q = questions[idx];
+  const scoreSoFar = questions.slice(0, idx).filter(
+    (x) => String(answers[x.id] ?? "").trim().toLowerCase() === String(x.answer).trim().toLowerCase()).length;
+
+  function speak(text: string) {
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang = lang === "de" ? "de-DE" : "fr-FR"; u.rate = 0.85;
+    speechSynthesis.cancel(); speechSynthesis.speak(u);
+  }
 
   async function start() {
-    setBusy(true); setResult(null); setAnswers({});
+    setBusy(true); setResult(null); setAnswers({}); setIdx(0); setFeedback(null); setTyped("");
     const r = await fetch(`/api/quiz?lang=${lang}&count=10`);
     if (r.status === 401) { router.push("/login"); return; }
     const d = await r.json();
-    setQuestions(d.questions);
+    setQuestions(d.questions ?? []);
     setBusy(false);
   }
 
-  async function submit() {
+  function answer(choice: string) {
+    if (feedback || !q) return;
+    setAnswers({ ...answers, [q.id]: choice });
+    const ok = choice.trim().toLowerCase() === String(q.answer).trim().toLowerCase();
+    setFeedback({ ok, your: choice });
+    speak(String(q.answer));
+  }
+
+  async function next() {
+    setFeedback(null); setTyped("");
+    if (idx + 1 < questions.length) { setIdx(idx + 1); return; }
     setBusy(true);
     const r = await fetch("/api/quiz", {
       method: "POST", headers: { "Content-Type": "application/json" },
       body: JSON.stringify({
         language: lang,
-        answers: questions.map((q) => ({ id: q.id, prompt: q.prompt, expected: q.answer, choice: answers[q.id] ?? "" })),
+        answers: questions.map((x) => ({ id: x.id, prompt: x.prompt, expected: x.answer, choice: answers[x.id] ?? "" })),
       }),
     });
     setResult(await r.json());
+    setQuestions([]);
     setBusy(false);
   }
 
-  const answered = Object.keys(answers).length;
   return (
     <div className="mx-auto max-w-2xl py-12">
-      <p className="eyebrow">🏆 Test yourself · +5 XP per correct answer</p>
+      <p className="eyebrow">🏆 Easy quiz · ⭐ +5 XP for every right answer</p>
       <div className="mb-6 flex flex-wrap items-center justify-between gap-3">
         <h1 className="display text-3xl font-extrabold sm:text-4xl">Quiz</h1>
         {!single && <LangToggle lang={lang} setLang={setLang} />}
@@ -47,36 +85,90 @@ function QuizInner() {
 
       {questions.length === 0 && !result && (
         <div className="card text-center">
-          <p className="mb-5 text-ink/60">Mixed exercises: vocabulary, “what would a native actually say?”, and unit practice. +5 XP per correct answer. Misses go into your mistake-repair loop.</p>
-          <button className="btn-primary" onClick={start} disabled={busy}>Start quiz</button>
+          <div className="mb-3 flex justify-center">
+            <Mascot size={100} lang={lang} mood="happy" message="10 easy questions! 🦊" />
+          </div>
+          <p className="mb-5 text-lg font-semibold text-ink/60">
+            One question at a time. Pip shows you the right answer every time.
+          </p>
+          <button className="btn-primary min-h-[60px] px-8 text-xl" onClick={start} disabled={busy}>
+            ▶ Start quiz
+          </button>
         </div>
       )}
 
-      {questions.length > 0 && !result && (
-        <div className="space-y-5">
-          {questions.map((q, i) => (
-            <div key={q.id} className="card">
-              <p className="eyebrow mb-1">Question {i + 1} of {questions.length} · {q.type}</p>
-              <p className="target mb-4 text-xl font-extrabold">{q.prompt}</p>
-              {q.example && <p className="target mb-3 text-sm text-ink/50">{q.example}</p>}
-              {q.options ? (
-              <div className="grid gap-2 sm:grid-cols-2">
-                {q.options.map((opt: string) => (
-                  <button key={opt} onClick={() => setAnswers({ ...answers, [q.id]: opt })}
-                    className={`target rounded-2xl border-2 px-5 py-3.5 text-left font-bold transition ${
-                      answers[q.id] === opt ? "border-brand bg-brand/5" : "border-ink/15 bg-white"}`}>
-                    {opt}
+      {q && (
+        <div className="card">
+          <div className="mb-3 flex items-center gap-3">
+            <Mascot size={64} lang={lang} mood={feedback ? (feedback.ok ? "happy" : "encourage") : "idle"} />
+            <div className="min-w-0 flex-1">
+              <p className="font-display text-lg font-extrabold">
+                Question {idx + 1} of {questions.length}
+                <span className="ml-2 text-base text-ink/50">{"⭐".repeat(scoreSoFar)}</span>
+              </p>
+              <div className="progress mt-1">
+                <div style={{ width: `${Math.round((idx / questions.length) * 100)}%` }} />
+              </div>
+            </div>
+          </div>
+          <p className="mb-3 rounded-2xl bg-bleu/10 px-4 py-3 text-center font-display text-lg font-extrabold">
+            👉 {instructionFor(q)}
+          </p>
+          <p className="target mb-4 text-center text-2xl font-extrabold leading-snug">{q.prompt}</p>
+          {q.example && <p className="target mb-4 text-center text-base text-ink/50">{q.example}</p>}
+          {q.options ? (
+            <div className="grid gap-2.5 sm:grid-cols-2">
+              {q.options.map((opt: string) => {
+                const picked = feedback && answers[q.id] === opt;
+                const isAnswer = opt === q.answer;
+                return (
+                  <button key={opt} disabled={!!feedback} onClick={() => answer(opt)}
+                    className={`target min-h-[64px] rounded-3xl px-5 py-3 text-xl font-bold transition ${
+                      picked ? (isAnswer ? "bg-green-500 text-white" : "bg-red-500 text-white")
+                      : feedback && isAnswer ? "bg-green-200 text-green-900 ring-4 ring-green-400"
+                      : "bg-white shadow ring-2 ring-ink/10 hover:ring-bleu/50"}`}>
+                    {opt}{feedback && isAnswer ? " ✅" : picked ? " ❌" : ""}
                   </button>
-                ))}
-              </div>) : (
-                <input className="input" placeholder="Type your answer"
-                  value={answers[q.id] ?? ""} onChange={(e) => setAnswers({ ...answers, [q.id]: e.target.value })} />
+                );
+              })}
+            </div>
+          ) : (
+            <div>
+              <input className="input min-h-[64px] text-center text-xl font-bold" placeholder="Type here…"
+                value={typed} disabled={!!feedback} autoCapitalize="off" autoCorrect="off"
+                onChange={(e) => setTyped(e.target.value)}
+                onKeyDown={(e) => { if (e.key === "Enter" && typed.trim()) answer(typed.trim()); }} />
+              {!feedback && (
+                <button className="btn-primary mt-4 min-h-[60px] w-full text-xl"
+                  disabled={!typed.trim()} onClick={() => answer(typed.trim())}>
+                  Check ✓
+                </button>
               )}
             </div>
-          ))}
-          <button className="btn-primary w-full" onClick={submit} disabled={busy || answered < questions.length}>
-            {answered < questions.length ? `Answer all questions (${answered}/${questions.length})` : "Submit answers"}
-          </button>
+          )}
+          {feedback && (
+            <div role="status" className={`mt-4 rounded-3xl border-2 px-5 py-4 ${
+              feedback.ok ? "border-emerald-300 bg-emerald-50" : "border-red-300 bg-red-50"}`}>
+              <p className="font-display text-2xl font-extrabold">
+                {feedback.ok ? "✅ Correct! Great job!" : "❌ Not quite. Good try!"}
+              </p>
+              {!feedback.ok && (
+                <p className="mt-1.5 font-semibold text-ink/60">
+                  You said: <span className="line-through decoration-red-400 decoration-2">{feedback.your || "—"}</span>
+                </p>
+              )}
+              <p className="mt-1.5 text-lg">
+                <span className="font-bold text-ink/60">Right answer: </span>
+                <span className="target text-2xl">{q.answer}</span>
+                <button aria-label="Listen to the right answer" onClick={() => speak(String(q.answer))}
+                  className="ml-2 inline-flex h-11 w-11 items-center justify-center rounded-full bg-white text-xl shadow">🔊</button>
+              </p>
+              {q.explanation && <p className="mt-1.5 font-semibold text-ink/70">💡 {q.explanation}</p>}
+              <button className="btn-primary mt-4 min-h-[60px] w-full text-xl" onClick={next} disabled={busy}>
+                {idx + 1 >= questions.length ? "Finish 🎉" : "Next question ➜"}
+              </button>
+            </div>
+          )}
         </div>
       )}
 
@@ -86,23 +178,15 @@ function QuizInner() {
           <div className="mb-2 flex justify-center">
             <Mascot size={110} lang={lang}
               mood={result.score === result.total ? "celebrate" : result.score >= result.total / 2 ? "happy" : "encourage"}
-              message={result.score === result.total
-                ? "Perfect! 🏆"
-                : "We'll fix the mistakes together 💪"} />
+              message={result.score === result.total ? "Perfect! 🏆" : "Good try! 💪"} />
           </div>
           <p className="display mb-1 text-center text-5xl font-extrabold">{result.score} / {result.total}</p>
-          <p className="mb-6 text-center text-ink/60">
-            {result.score === result.total ? "Perfect score! 🎉" : "Good effort — review the misses below."}
+          <p className="mb-6 text-center text-lg font-semibold text-ink/60">
+            {result.score === result.total
+              ? "Perfect score! 🎉"
+              : "The ones you missed will come back in your practice. That is how we learn!"}
           </p>
-          <ul className="space-y-2 text-sm">
-            {result.detail.map((d: any) => (
-              <li key={d.id} className={`rounded-xl px-4 py-2 ${d.correct ? "bg-green-50" : "bg-red-50"}`}>
-                {d.correct ? "✅" : "❌"} Answer: <b className="target">{d.correctAnswer}</b>
-                {!d.correct && <span className="text-ink/50"> (you chose: {d.yourChoice || "—"})</span>}
-              </li>
-            ))}
-          </ul>
-          <button className="btn-primary mt-6 w-full" onClick={start}>Play again</button>
+          <button className="btn-primary min-h-[60px] w-full text-xl" onClick={start}>▶ Play again</button>
         </div>
       )}
     </div>

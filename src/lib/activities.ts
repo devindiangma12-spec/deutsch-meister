@@ -9,13 +9,20 @@ import { cardsFor, curriculumFor, type LangCode } from "@/lib/content";
  * noun endings that always reveal the gender. Instant feedback, Pip
  * reactions and +10 XP live in the client (ActivityGame).
  */
+/**
+ * Every round tells the child, in simple English, exactly what to do
+ * (`instruction`), what the target means (`english`), and the correct
+ * target-language text to show + speak in feedback (`targetText`) —
+ * Dev, 2026-12-25: after answering, the learner must always know what
+ * was right, what was wrong, and what they were supposed to make.
+ */
 export type Round =
-  | { kind: "choice"; prompt: string; speak?: string; options: string[]; answer: string; why?: string }
-  | { kind: "match"; pairs: [string, string][] }
-  | { kind: "order"; prompt: string; words: string[]; answer: string; why?: string }
-  | { kind: "flip"; pairs: [string, string][] }
-  | { kind: "speak"; prompt: string; say: string; english: string }
-  | { kind: "type"; prompt: string; answer: string; why?: string };
+  | { kind: "choice"; instruction: string; prompt: string; speak?: string; options: string[]; answer: string; why?: string; english?: string; targetText?: string }
+  | { kind: "match"; instruction: string; pairs: [string, string][] }
+  | { kind: "order"; instruction: string; prompt: string; english?: string; words: string[]; answer: string; why?: string }
+  | { kind: "flip"; instruction: string; pairs: [string, string][] }
+  | { kind: "speak"; instruction: string; prompt: string; say: string; english: string }
+  | { kind: "type"; instruction: string; prompt: string; english?: string; answer: string; why?: string };
 export type Activity = {
   id: string; unitIndex: number; // -1 = Pre-A1, 0..15 = units 1..16
   type: string; icon: string; title: string; trick: string; rounds: Round[];
@@ -45,22 +52,22 @@ const TYPES = [
 ] as const;
 
 const TRICKS: Record<string, Record<LangCode, string>> = {
-  "matching": { de: "Trick: say each pair out loud — your ear remembers what your eyes forget.", fr: "Trick: say each pair out loud — your ear remembers what your eyes forget." },
+  "matching": { de: "Say each pair out loud. Your ear remembers!", fr: "Say each pair out loud. Your ear remembers!" },
   "article-race": {
-    de: "Loophole! Endings betray the gender: -ung, -heit, -keit, -ion, -ei are ALWAYS die. -chen, -lein are ALWAYS das. -er (person/machine) and -ig/-ich/-ismus are usually der. And plural is always die — free marks!",
-    fr: "Loophole! Endings betray the gender: -tion, -sion, -té, -ette, -ence are almost always la. -age, -ment, -eau, -isme are almost always le. Plural is always les — free marks!",
+    de: "Secret trick! Words ending in -ung, -heit, -keit are always die. Words ending in -chen are always das. Many words (plural) are always die!",
+    fr: "Secret trick! Words ending in -tion or -té are almost always la. Words ending in -age or -ment are almost always le. Many words (plural) are always les!",
   },
-  "listen-choose": { de: "Trick: don't translate word by word — catch the one word you know, the rest follows.", fr: "Trick: don't translate word by word — catch the one word you know, the rest follows." },
+  "listen-choose": { de: "Just catch one word you know. The rest will come.", fr: "Just catch one word you know. The rest will come." },
   "sentence-order": {
-    de: "Loophole: the verb is king and sits in position 2. Find the verb first, the rest lines up around it.",
-    fr: "Loophole: French order is mostly Subject → Verb → Object, just like English. Build it in English order first.",
+    de: "Secret trick! The doing word (verb) is almost always word number 2. Find it first!",
+    fr: "Secret trick! French is like English: who → doing word → thing. Build it in English order.",
   },
-  "odd-one-out": { de: "Trick: three belong to one family (same theme or same article) — hunt the family, the stranger pops out.", fr: "Trick: three belong to one family (same theme or same article) — hunt the family, the stranger pops out." },
-  "dialogue-complete": { de: "Trick: natives answer with chunks, not grammar rules. Pick the chunk that sounds like real life.", fr: "Trick: natives answer with chunks, not grammar rules. Pick the chunk that sounds like real life." },
-  "memory-flip": { de: "Trick: make a silly picture in your head linking word + meaning. Silly = sticky.", fr: "Trick: make a silly picture in your head linking word + meaning. Silly = sticky." },
-  "speed-round": { de: "Trick: first instinct is usually right. Fast and wrong beats slow and frozen — Pip forgives!", fr: "Trick: first instinct is usually right. Fast and wrong beats slow and frozen — Pip forgives!" },
-  "word-building": { de: "Loophole: German builds Lego words — split long words into pieces you already know.", fr: "Loophole: split the word into sounds you know — French spelling hides familiar sounds." },
-  "picture-choice": { de: "Trick: picture first, word second. If you can see it, you can say it.", fr: "Trick: picture first, word second. If you can see it, you can say it." },
+  "odd-one-out": { de: "Three words are friends. Find the family first.", fr: "Three words are friends. Find the family first." },
+  "dialogue-complete": { de: "Pick the answer that sounds like real talking.", fr: "Pick the answer that sounds like real talking." },
+  "memory-flip": { de: "Make a funny picture in your head. Funny things stick!", fr: "Make a funny picture in your head. Funny things stick!" },
+  "speed-round": { de: "Your first idea is usually right. Go fast!", fr: "Your first idea is usually right. Go fast!" },
+  "word-building": { de: "Long words are Lego. Split them into small pieces.", fr: "Split the word into sounds you know." },
+  "picture-choice": { de: "See the picture in your head. Then say the word.", fr: "See the picture in your head. Then say the word." },
 };
 
 const EMOJI: [RegExp, string][] = [
@@ -114,41 +121,45 @@ export function activitiesFor(lang: LangCode): Activity[] {
 
     switch (t.type) {
       case "matching":
-        rounds.push({ kind: "match", pairs: wordPairs(5, seed) });
+        rounds.push({ kind: "match", instruction: "Tap a word. Then tap its meaning.", pairs: wordPairs(5, seed) });
         break;
       case "memory-flip":
-        rounds.push({ kind: "flip", pairs: wordPairs(4, seed) });
+        rounds.push({ kind: "flip", instruction: "Tap two cards. Find the matching pair.", pairs: wordPairs(4, seed) });
         break;
       case "article-race": {
         const nouns = pool.map((w) => ({ w, a: articleOf(w.word, lang) })).filter((x) => x.a);
         const options = lang === "de" ? ["der", "die", "das"] : ["le", "la"];
         pick(nouns, 6, seed).forEach(({ w, a }) => rounds.push({
-          kind: "choice", prompt: `___ ${a!.noun}  (${w.english})`, speak: w.word,
+          kind: "choice", instruction: "Which little word goes in front? Tap it.",
+          prompt: `___ ${a!.noun}`, speak: w.word, english: w.english, targetText: w.word,
           options, answer: a!.article,
-          why: `It's ${w.word} — learn noun + article as one chunk.`,
+          why: `It is “${w.word}”. Learn the little word and the noun together, like one word.`,
         }));
         break;
       }
       case "listen-choose":
         pick(pool, 5, seed).forEach((w, i) => {
           const wrong = pick(pool.filter((x) => x.slug !== w.slug), 3, seed + i).map((x) => x.english);
-          rounds.push({ kind: "choice", prompt: "🎧 What did Pip say?", speak: w.word,
-            options: seeded([w.english, ...wrong], seed + i), answer: w.english, why: `${w.word} = ${w.english}` });
+          rounds.push({ kind: "choice", instruction: "Listen. What does it mean? Tap the meaning.",
+            prompt: "🎧 Tap 🔊 to listen again.", speak: w.word, english: w.english, targetText: w.word,
+            options: seeded([w.english, ...wrong], seed + i), answer: w.english, why: `“${w.word}” means “${w.english}”.` });
         });
         break;
       case "speed-round":
         pick(pool, 6, seed).forEach((w, i) => {
           const wrong = pick(pool.filter((x) => x.slug !== w.slug), 3, seed + i).map((x) => x.word);
-          rounds.push({ kind: "choice", prompt: `⚡ Fast! “${w.english}” = ?`,
-            options: seeded([w.word, ...wrong], seed + i), answer: w.word });
+          rounds.push({ kind: "choice", instruction: "Fast! Tap the right word.",
+            prompt: `⚡ “${w.english}”`, english: w.english, targetText: w.word,
+            options: seeded([w.word, ...wrong], seed + i), answer: w.word, why: `“${w.english}” is “${w.word}”.` });
         });
         break;
       case "picture-choice": {
         const withEmoji = pool.map((w) => ({ w, e: emojiFor(w.word, w.english) })).filter((x) => x.e);
         pick(withEmoji.length >= 4 ? withEmoji : pool.map((w) => ({ w, e: "⭐" })), 5, seed).forEach(({ w, e }, i) => {
           const wrong = pick(pool.filter((x) => x.slug !== w.slug), 3, seed + i).map((x) => x.word);
-          rounds.push({ kind: "choice", prompt: `${e}  (${w.english}) — say it!`, speak: w.word,
-            options: seeded([w.word, ...wrong], seed + i), answer: w.word });
+          rounds.push({ kind: "choice", instruction: "Look at the picture. Tap the right word.",
+            prompt: `${e}  “${w.english}”`, speak: w.word, english: w.english, targetText: w.word,
+            options: seeded([w.word, ...wrong], seed + i), answer: w.word, why: `“${w.english}” is “${w.word}”.` });
         });
         break;
       }
@@ -160,31 +171,39 @@ export function activitiesFor(lang: LangCode): Activity[] {
           const trio = pick(arr, 3, seed + i);
           const stranger = pick(pool.filter((w) => w.theme !== theme), 1, seed + i)[0];
           if (!stranger) return;
-          rounds.push({ kind: "choice", prompt: "🕵️ Which one does NOT belong?",
+          rounds.push({ kind: "choice", instruction: "Three words are friends. One is different. Tap the different one.",
+            prompt: "🕵️ Which one is different?", english: stranger.english, targetText: stranger.word,
             options: seeded([...trio.map((w) => w.word), stranger.word], seed + i),
-            answer: stranger.word, why: `The others are all “${theme}”. ${stranger.word} = ${stranger.english}.` });
+            answer: stranger.word, why: `The other three are all about “${theme}”. “${stranger.word}” means “${stranger.english}”.` });
         });
         break;
       }
       case "sentence-order": {
-        const lines = dialogue.map((d) => d.target).filter((s: string) => s && s.split(/\s+/).length >= 3 && s.split(/\s+/).length <= 8);
-        pick(lines.length ? lines : pool.map((w) => w.example).filter(Boolean), 4, seed).forEach((line: string, i) => {
-          const clean = line.replace(/[.!?]+$/, "");
-          rounds.push({ kind: "order", prompt: "🧱 Build the sentence:", words: seeded(clean.split(/\s+/), seed + i),
-            answer: clean, why: line });
+        const lines = dialogue
+          .filter((d) => d.target && d.target.split(/\s+/).length >= 3 && d.target.split(/\s+/).length <= 8)
+          .map((d) => ({ target: d.target as string, english: d.english as string }));
+        const fallback = pool.filter((w) => w.example).map((w) => ({ target: w.example as string, english: `A sentence with the word “${w.english}”` }));
+        pick(lines.length ? lines : fallback, 4, seed).forEach((line, i) => {
+          const clean = line.target.replace(/[.!?]+$/, "");
+          rounds.push({ kind: "order", instruction: "Make this sentence. Tap the words in the right order.",
+            prompt: "🧱 Make this sentence:", english: line.english,
+            words: seeded(clean.split(/\s+/), seed + i),
+            answer: clean, why: line.target });
         });
         break;
       }
       case "dialogue-complete": {
         if (exercises.length) {
           pick(exercises, Math.min(5, exercises.length), seed).forEach((e) => rounds.push({
-            kind: "choice", prompt: e.prompt, options: e.options, answer: e.answer, why: e.explanation,
+            kind: "choice", instruction: "Read. Then tap the right answer.",
+            prompt: e.prompt, options: e.options, answer: e.answer, why: e.explanation, targetText: e.answer,
           }));
         } else {
           pick(dialogue, 4, seed).forEach((d, i) => {
             const wrong = pick(dialogue.filter((x) => x.target !== d.target), 3, seed + i).map((x) => x.target);
-            rounds.push({ kind: "choice", prompt: `💬 “${d.english}” — how does Pip say it?`,
-              options: seeded([d.target, ...wrong], seed + i), answer: d.target });
+            rounds.push({ kind: "choice", instruction: "How does Pip say this? Tap the right sentence.",
+              prompt: `💬 “${d.english}”`, english: d.english, targetText: d.target,
+              options: seeded([d.target, ...wrong], seed + i), answer: d.target, why: `“${d.english}” is “${d.target}”.` });
           });
         }
         break;
@@ -197,7 +216,8 @@ export function activitiesFor(lang: LangCode): Activity[] {
         pick(long, 5, seed).forEach((w, i) => {
           const bare = w.word.replace(/^(der|die|das|le|la|les)\s+/i, "");
           const letters = seeded(bare.replace(/\s/g, "").split(""), seed + i);
-          rounds.push({ kind: "order", prompt: `🔤 Build the word for “${w.english}”:`,
+          rounds.push({ kind: "order", instruction: "Make this word. Tap the letters in the right order.",
+            prompt: "🔤 Make this word:", english: w.english,
             words: letters, answer: bare.replace(/\s/g, ""), why: w.word });
         });
         break;
@@ -270,61 +290,72 @@ export function lessonActivityFor(lang: LangCode, lessonSlug: string): Activity 
 
   // Listening ×4 — hear it, choose the meaning
   pick(pool, 4, seed + 1).forEach((w, i) => rounds.push({
-    kind: "choice", prompt: "🎧 Listen — what does it mean?", speak: w.word,
+    kind: "choice", instruction: "Listen. What does it mean? Tap the meaning.",
+    prompt: "🎧 Tap 🔊 to listen again.", speak: w.word, english: w.english, targetText: w.word,
     options: seeded([w.english, ...wrongEnglish(w, 3, seed + i)], seed + i),
-    answer: w.english, why: `${w.word} = ${w.english}`,
+    answer: w.english, why: `“${w.word}” means “${w.english}”.`,
   }));
   // Speaking ×4 — say the line out loud (mic check, tolerant)
   pick(lines.length ? lines : pool.map((w) => ({ target: w.word, english: w.english })), 4, seed + 2)
     .forEach((l: any) => rounds.push({
-      kind: "speak", prompt: "🎤 Say it out loud:", say: l.target, english: l.english,
+      kind: "speak", instruction: "Say this out loud. Then tap the mic and say it again.",
+      prompt: "🎤 Say this:", say: l.target, english: l.english,
     }));
   // Word arranging ×4 — build the sentence
-  const sentences = lines.map((l: any) => l.target).filter((t: string) => t.split(/\s+/).length >= 3 && t.split(/\s+/).length <= 9);
-  pick(sentences.length ? sentences : pool.map((w) => w.example).filter(Boolean), 4, seed + 3)
-    .forEach((line: string, i: number) => {
-      const clean = line.replace(/[.!?]+$/, "");
-      rounds.push({ kind: "order", prompt: "🧱 Arrange the words:", words: seeded(clean.split(/\s+/), seed + i), answer: clean, why: line });
+  const sentences = lines.filter((l: any) => l.target.split(/\s+/).length >= 2 && l.target.split(/\s+/).length <= 9);
+  const fallbackLines = pool.filter((w) => w.example).map((w) => ({ target: w.example as string, english: `A sentence with the word “${w.english}”` }));
+  pick(sentences.length ? sentences : fallbackLines, 4, seed + 3)
+    .forEach((line: any, i: number) => {
+      const clean = line.target.replace(/[.!?]+$/, "");
+      rounds.push({ kind: "order", instruction: "Make this sentence. Tap the words in the right order.",
+        prompt: "🧱 Make this sentence:", english: line.english,
+        words: seeded(clean.split(/\s+/), seed + i), answer: clean, why: line.target });
     });
   // Matching ×2 + memory flip ×1
-  rounds.push({ kind: "match", pairs: pick(pool, 5, seed + 4).map((w) => [w.word, w.english] as [string, string]) });
-  rounds.push({ kind: "match", pairs: pick(pool, 5, seed + 5).map((w) => [w.english, w.word] as [string, string]) });
-  rounds.push({ kind: "flip", pairs: pick(pool, 4, seed + 6).map((w) => [w.word, w.english] as [string, string]) });
+  rounds.push({ kind: "match", instruction: "Tap a word. Then tap its meaning.", pairs: pick(pool, 5, seed + 4).map((w) => [w.word, w.english] as [string, string]) });
+  rounds.push({ kind: "match", instruction: "Tap a meaning. Then tap the word.", pairs: pick(pool, 5, seed + 5).map((w) => [w.english, w.word] as [string, string]) });
+  rounds.push({ kind: "flip", instruction: "Tap two cards. Find the matching pair.", pairs: pick(pool, 4, seed + 6).map((w) => [w.word, w.english] as [string, string]) });
   // Choosing ×4 — meaning both directions
   pick(pool, 2, seed + 7).forEach((w, i) => rounds.push({
-    kind: "choice", prompt: `What does “${w.word}” mean?`, speak: w.word,
-    options: seeded([w.english, ...wrongEnglish(w, 3, seed + i)], seed + i), answer: w.english, why: `${w.word} = ${w.english}`,
+    kind: "choice", instruction: "What does this word mean? Tap the meaning.",
+    prompt: `“${w.word}”`, speak: w.word, english: w.english, targetText: w.word,
+    options: seeded([w.english, ...wrongEnglish(w, 3, seed + i)], seed + i), answer: w.english, why: `“${w.word}” means “${w.english}”.`,
   }));
   pick(pool, 2, seed + 8).forEach((w, i) => rounds.push({
-    kind: "choice", prompt: `How do you say “${w.english}”?`,
-    options: seeded([w.word, ...wrongWords(w, 3, seed + i)], seed + i), answer: w.word, why: `${w.word} = ${w.english}`,
+    kind: "choice", instruction: `How do you say this in ${lang === "de" ? "German" : "French"}? Tap the right word.`,
+    prompt: `“${w.english}”`, english: w.english, targetText: w.word,
+    options: seeded([w.word, ...wrongWords(w, 3, seed + i)], seed + i), answer: w.word, why: `“${w.english}” is “${w.word}”.`,
   }));
   // Grammar / dialogue choice ×3 (unit exercises, else dialogue meaning)
   if (exercises.length) {
     pick(exercises, Math.min(3, exercises.length), seed + 9).forEach((e) => rounds.push({
-      kind: "choice", prompt: e.prompt, options: e.options, answer: e.answer, why: e.explanation,
+      kind: "choice", instruction: "Read. Then tap the right answer.",
+      prompt: e.prompt, options: e.options, answer: e.answer, why: e.explanation, targetText: e.answer,
     }));
   }
   while (rounds.length < 21 && lines.length) {
     const d = pick(lines, 1, seed + rounds.length)[0];
     const wrong = pick(lines.filter((x: any) => x.target !== d.target), 3, seed + rounds.length).map((x: any) => x.target);
     if (wrong.length < 3) break;
-    rounds.push({ kind: "choice", prompt: `💬 “${d.english}” — how does Pip say it?`,
-      options: seeded([d.target, ...wrong], seed + rounds.length), answer: d.target });
+    rounds.push({ kind: "choice", instruction: "How does Pip say this? Tap the right sentence.",
+      prompt: `💬 “${d.english}”`, english: d.english, targetText: d.target,
+      options: seeded([d.target, ...wrong], seed + rounds.length), answer: d.target, why: `“${d.english}” is “${d.target}”.` });
   }
   // Typing ×3 — write the word
   pick(pool, 3, seed + 10).forEach((w) => rounds.push({
-    kind: "type", prompt: `⌨️ Type it in ${lang === "de" ? "German" : "French"}: “${w.english}”`,
-    answer: w.word, why: `${w.word} = ${w.english}`,
+    kind: "type", instruction: `Type this word in ${lang === "de" ? "German" : "French"}.`,
+    prompt: `⌨️ “${w.english}”`, english: w.english,
+    answer: w.word, why: `“${w.english}” is “${w.word}”.`,
   }));
   // Article race top-up to 24
   const nouns = pool.map((w) => ({ w, a: articleOf(w.word, lang) })).filter((x) => x.a);
   let ti = 0;
   while (rounds.length < 24 && nouns.length) {
     const { w, a } = pick(nouns, 1, seed + 20 + ti)[0]; ti += 1;
-    rounds.push({ kind: "choice", prompt: `🏁 ___ ${a!.noun}  (${w.english})`, speak: w.word,
+    rounds.push({ kind: "choice", instruction: "Which little word goes in front? Tap it.",
+      prompt: `🏁 ___ ${a!.noun}`, speak: w.word, english: w.english, targetText: w.word,
       options: lang === "de" ? ["der", "die", "das"] : ["le", "la"], answer: a!.article,
-      why: `It's ${w.word} — noun + article, one chunk.` });
+      why: `It is “${w.word}”. Learn the little word and the noun together, like one word.` });
   }
   return {
     id: `${lessonSlug}:act:lesson`, unitIndex: unitIdx, type: "lesson-activity",

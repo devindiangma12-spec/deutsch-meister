@@ -16,6 +16,7 @@
 }
 body {
   @apply bg-paper font-sans text-ink antialiased;
+  overflow-x: clip; /* winding path nodes never cause sideways scroll on phones */
   /* Clean white + light-blue app canvas (Duolingo-style): soft sky glows
      in the corners, one gentle red accent, and a barely-there dot grid
      so white cards still read as cards. Kept very pale for readability
