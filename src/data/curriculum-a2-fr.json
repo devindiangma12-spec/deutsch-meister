@@ -7,7 +7,7 @@
     "story": "Léa and Lucas meet for coffee on Monday morning. Léa tells Lucas about her weekend trip to see a friend, and Lucas explains why he stayed in Lyon and watched football with his friends instead.",
     "grammar": {
       "title": "Passé composé: avoir/être + participe passé",
-      "plainEnglish": "The passé composé is the everyday past tense: a helper verb in the present (usually avoir, sometimes être) plus a past participle. Regular participles: -er verbs become -é (parler → parlé, manger → mangé), -ir verbs become -i (finir → fini), and many -re verbs become -u (attendre → attendu). Common irregulars to learn by heart: fait (faire), pris (prendre), vu (voir), lu (lire), bu (boire), eu (avoir), été (être). A small group of movement and change verbs uses être instead of avoir: aller, venir, arriver, partir, entrer, sortir, monter, descendre, rester, tomber, naître, mourir — remember them as 'verbs of coming and going'. With être, the participle agrees with the subject like an adjective: Elle est allée (add -e for a woman), Ils sont partis (add -s for plural), Elles sont parties (-es). With avoir there is normally no agreement: Elle a mangé. Negation wraps around the helper: Je n'ai pas dormi. Useful time words: hier (yesterday), hier soir (last night), samedi dernier (last Saturday), le week-end dernier (last weekend), d'abord (first), puis (then). In spoken French the helper often shrinks: tu as → t'as, je suis → chuis.",
+      "plainEnglish": "The passé composé is the everyday past tense: a helper verb in the present (usually avoir, sometimes être) plus a past participle. Regular participles: -er verbs become -é (parler → parlé, manger → mangé), -ir verbs become -i (finir → fini), and many -re verbs become -u (attendre → attendu). Common irregulars to learn by heart: fait (faire), pris (prendre), vu (voir), lu (lire), bu (boire), eu (avoir), été (être). A small group of movement and change verbs uses être instead of avoir: aller, venir, arriver, partir, entrer, sortir, monter, descendre, rester, tomber, naître, mourir — remember them as 'verbs of coming and going'. With être, the participle agrees with the subject like an adjective: Elle est allée (add -e for a woman), Ils sont partis (add -s for plural), Elles sont parties (-es). With avoir there is normally no agreement: Elle a mangé. Negation wraps around the helper: Je n'ai pas dormi. Useful time words: hier (yesterday), hier soir (last night), samedi dernier (last Saturday), le week-end dernier (last weekend), d'abord (first), puis (then). In spoken French the helper often shrinks: tu as → t'as, je suis → chuis. Also at A2 — just done and in progress: passé récent is venir de + infinitive (have just done): Je viens de manger (I've just eaten), Elle vient d'arriver. Être en train de + infinitive stresses 'in the middle of doing': Je suis en train de travailler (I'm working right now), Ne dérange pas, il est en train de téléphoner. At a celebration: Nous venons de fêter son anniversaire (We've just celebrated his/her birthday). In the media: Je suis en train de regarder les informations (I'm watching the news).",
       "examples": [
         {
           "target": "Hier, j'ai travaillé toute la journée.",
@@ -32,6 +32,18 @@
         {
           "target": "Tu as pris le train ?",
           "english": "Did you take the train?"
+        },
+        {
+          "target": "Je viens de manger, merci.",
+          "english": "I've just eaten, thanks. (passé récent: venir de)"
+        },
+        {
+          "target": "Elle vient d'arriver à l'hôtel.",
+          "english": "She has just arrived at the hotel."
+        },
+        {
+          "target": "Je suis en train de travailler, je te rappelle.",
+          "english": "I'm in the middle of working, I'll call you back. (être en train de)"
         }
       ]
     },
@@ -83,7 +95,10 @@
       "weekend activities: sortir, visiter, regarder un film",
       "time words: hier, samedi dernier, le week-end dernier",
       "travel: le train, partir, arriver, rentrer",
-      "past participles: fait, pris, vu, mangé"
+      "past participles: fait, pris, vu, mangé",
+      "just done: venir de + infinitive (passé récent)",
+      "in progress: être en train de + infinitive",
+      "celebrations and media: fêter un anniversaire, les informations"
     ],
     "mission": "Tell a partner (or record one minute) about your last weekend: at least six passé composé sentences, two with être (aller, partir, rester…), one negative (je n'ai pas…), and finish by asking them: Et toi, tu as fait quoi ?",
     "exercises": [
@@ -156,7 +171,7 @@
     "story": "Rainy evening in Lyon: Léa shows Lucas photos of her childhood in Bordeaux, and Lucas tells her about summers at his grandparents' house near Lille. They compare what they used to do as children.",
     "grammar": {
       "title": "Imparfait, and passé composé vs imparfait",
-      "plainEnglish": "The imparfait describes the background: how things were, what used to happen, habits, feelings and weather in the past. Build it from the nous form of the present, drop -ons, and add -ais, -ais, -ait, -ions, -iez, -aient: nous parlons → je parlais, tu parlais, il parlait, nous parlions, vous parliez, ils parlaient. The only irregular stem is être → ét- : j'étais, nous étions. Use the imparfait for descriptions (Il faisait beau, J'étais petit), repeated habits (Chaque été, nous allions chez mes grands-parents — every summer we used to go), and actions in progress. Use the passé composé for finished events that move a story forward: Un jour, je suis tombé. In a story they work together: background in imparfait, sudden event in passé composé — Je marchais dans la rue quand le téléphone a sonné (I was walking down the street when the phone rang). Signal words for imparfait: quand j'étais enfant, chaque jour, souvent, toujours, d'habitude. Signal words for passé composé: un jour, soudain (suddenly), hier, d'abord… puis… enfin.",
+      "plainEnglish": "The imparfait describes the background: how things were, what used to happen, habits, feelings and weather in the past. Build it from the nous form of the present, drop -ons, and add -ais, -ais, -ait, -ions, -iez, -aient: nous parlons → je parlais, tu parlais, il parlait, nous parlions, vous parliez, ils parlaient. The only irregular stem is être → ét- : j'étais, nous étions. Use the imparfait for descriptions (Il faisait beau, J'étais petit), repeated habits (Chaque été, nous allions chez mes grands-parents — every summer we used to go), and actions in progress. Use the passé composé for finished events that move a story forward: Un jour, je suis tombé. In a story they work together: background in imparfait, sudden event in passé composé — Je marchais dans la rue quand le téléphone a sonné (I was walking down the street when the phone rang). Signal words for imparfait: quand j'étais enfant, chaque jour, souvent, toujours, d'habitude. Signal words for passé composé: un jour, soudain (suddenly), hier, d'abord… puis… enfin. Also at A2 — il y a + time means 'ago': il y a deux ans (two years ago), il y a trois jours, il y a longtemps. J'habitais à Bordeaux il y a dix ans. Do not confuse it with il y a = there is/are (Il y a un parc ici) or depuis (since/for, still true now: J'habite ici depuis deux ans). Childhood negation preview: Quand j'étais enfant, je ne mangeais jamais de légumes (I never ate vegetables).",
       "examples": [
         {
           "target": "Quand j'étais enfant, j'habitais à Bordeaux.",
@@ -181,6 +196,18 @@
         {
           "target": "Soudain, le chien est entré dans la cuisine.",
           "english": "Suddenly, the dog came into the kitchen."
+        },
+        {
+          "target": "Il y a deux ans, j'habitais à Bordeaux.",
+          "english": "Two years ago, I lived in Bordeaux. (il y a = ago)"
+        },
+        {
+          "target": "Je l'ai vu il y a trois jours.",
+          "english": "I saw him three days ago."
+        },
+        {
+          "target": "Quand j'étais petit, je ne buvais jamais de café.",
+          "english": "When I was little, I never drank coffee. (ne... jamais)"
         }
       ]
     },
@@ -232,7 +259,9 @@
       "childhood: quand j'étais enfant, petit(e), l'école",
       "habits: chaque jour, souvent, d'habitude, toujours",
       "story words: un jour, soudain, quand",
-      "family memories: les grands-parents, la maison, le jardin"
+      "family memories: les grands-parents, la maison, le jardin",
+      "ago: il y a deux ans / trois jours (not depuis)",
+      "childhood habits with jamais (never)"
     ],
     "mission": "Tell a two-minute childhood story: set the scene with three imparfait sentences (where you lived, what you used to do, the weather or feelings), then one sudden passé composé event with soudain or un jour, and how it ended.",
     "exercises": [
@@ -306,7 +335,7 @@
     "story": "Léa and Lucas plan a hiking trip for next weekend. They check the weather forecast on Lucas's phone, decide what to bring, and promise each other who will book the train and who will buy the food.",
     "grammar": {
       "title": "Futur proche (aller + infinitive) and futur simple",
-      "plainEnglish": "French has two easy futures. The futur proche — aller in the present + infinitive — is the spoken workhorse for plans and things about to happen: Je vais partir demain (I'm going to leave tomorrow), Il va pleuvoir (It's going to rain). The futur simple is one word: infinitive + -ai, -as, -a, -ons, -ez, -ont (parler → je parlerai, nous parlerons). For -re verbs drop the final -e first: attendre → j'attendrai. A few stems are irregular but very common: être → ser- (je serai), avoir → aur- (j'aurai), aller → ir- (j'irai), faire → fer- (je ferai), venir → viendr- (je viendrai), pleuvoir → il pleuvra. Use the futur simple for promises, predictions and more formal or distant plans: Je t'appellerai ce soir (I'll call you tonight), Demain, il fera beau (Tomorrow the weather will be fine). In everyday speech both often work, but futur proche sounds nearer and more certain. Weather set phrases: il va pleuvoir, il fera beau/chaud/froid, il y aura du soleil / des nuages. Time words: demain (tomorrow), après-demain (the day after tomorrow), la semaine prochaine (next week), bientôt (soon), dans deux jours (in two days).",
+      "plainEnglish": "French has two easy futures. The futur proche — aller in the present + infinitive — is the spoken workhorse for plans and things about to happen: Je vais partir demain (I'm going to leave tomorrow), Il va pleuvoir (It's going to rain). The futur simple is one word: infinitive + -ai, -as, -a, -ons, -ez, -ont (parler → je parlerai, nous parlerons). For -re verbs drop the final -e first: attendre → j'attendrai. A few stems are irregular but very common: être → ser- (je serai), avoir → aur- (j'aurai), aller → ir- (j'irai), faire → fer- (je ferai), venir → viendr- (je viendrai), pleuvoir → il pleuvra. Use the futur simple for promises, predictions and more formal or distant plans: Je t'appellerai ce soir (I'll call you tonight), Demain, il fera beau (Tomorrow the weather will be fine). In everyday speech both often work, but futur proche sounds nearer and more certain. Weather set phrases: il va pleuvoir, il fera beau/chaud/froid, il y aura du soleil / des nuages. Time words: demain (tomorrow), après-demain (the day after tomorrow), la semaine prochaine (next week), bientôt (soon), dans deux jours (in two days). Also at A2 — conditionnel for polite requests and wishes: futur stem + imparfait endings (-ais, -ais, -ait, -ions, -iez, -aient). The four survival forms: je voudrais (I would like: Je voudrais un café / une chambre double), j'aimerais (I would love to: J'aimerais visiter Lyon), je pourrais (I could) and vous pourriez (could you, polite: Pourriez-vous m'aider, s'il vous plaît ?). At the hotel: Je voudrais une chambre pour deux nuits. At the bank/post office: Je voudrais envoyer ce colis / faire un virement. Conditions with si: si + présent → futur simple for real future conditions: Si tu viens demain, nous irons au marché (If you come tomorrow, we'll go to the market). Never put the futur after si itself: Si je peux, je t'aiderai.",
       "examples": [
         {
           "target": "Demain, je vais prendre le train à neuf heures.",
@@ -331,6 +360,26 @@
         {
           "target": "Vous serez prêts à huit heures ?",
           "english": "Will you be ready at eight o'clock?"
+        },
+        {
+          "target": "Je voudrais une chambre double pour deux nuits.",
+          "english": "I would like a double room for two nights. (hotel, conditionnel)"
+        },
+        {
+          "target": "J'aimerais travailler dans un bureau.",
+          "english": "I would like to work in an office. (work)"
+        },
+        {
+          "target": "Pourriez-vous m'aider, s'il vous plaît ?",
+          "english": "Could you help me, please? (polite)"
+        },
+        {
+          "target": "Je pourrais payer par carte ?",
+          "english": "Could I pay by card? (bank/shop)"
+        },
+        {
+          "target": "Si tu viens demain, nous irons au marché.",
+          "english": "If you come tomorrow, we will go to the market. (si + présent → futur)"
         }
       ]
     },
@@ -382,7 +431,10 @@
       "plans: demain, la semaine prochaine, bientôt",
       "weather forecast: il fera beau, il va pleuvoir, du soleil",
       "outings: une randonnée, réserver, les billets",
-      "promises: promis, je t'appellerai, je n'oublierai pas"
+      "promises: promis, je t'appellerai, je n'oublierai pas",
+      "conditionnel polite: je voudrais, j'aimerais, je pourrais, vous pourriez",
+      "conditions: si + présent → futur simple",
+      "hotel/bank/post survival: une chambre, payer par carte, envoyer un colis"
     ],
     "mission": "Plan a real outing with a partner: say three things you are going to do (futur proche), check and report tomorrow's weather in French, and make two promises in the futur simple (je réserverai…, je t'appellerai…).",
     "exercises": [
@@ -459,7 +511,7 @@
     "story": "Léa is preparing a birthday surprise for Lucas's sister. At the market and in a bookshop, Léa and Lucas talk about the gift, the cake and the flowers — without repeating every noun ten times.",
     "grammar": {
       "title": "Object pronouns: le/la/les, lui/leur, me/te/nous/vous",
-      "plainEnglish": "Object pronouns replace a noun so you don't repeat it. Direct objects (the thing/person directly acted on) use le (masculine), la (feminine), les (plural), and l' before a vowel: Tu vois le gâteau ? — Oui, je le vois. Tu connais Léa ? — Je la connais. Indirect objects (à + person: to/for someone) use lui (to him/her) and leur (to them): Je parle à Lucas → Je lui parle. J'écris à mes parents → Je leur écris. For me/you/us the forms are me, te, nous, vous for both jobs: Il me regarde, Je te téléphone, Elle nous aide. Placement is the key rule: the pronoun goes immediately before the conjugated verb — Je le prends, Elle lui parle — and in the passé composé before the helper: Je l'ai acheté. With a modal or futur proche (vouloir, pouvoir, aller + infinitive) it goes before the infinitive: Je veux l'acheter, Je vais lui téléphoner. Negation wraps around pronoun + verb: Je ne le vois pas. Watch the trap: lui/leur never change for gender, and leur (pronoun, no -s) is different from leurs (their + plural noun).",
+      "plainEnglish": "Object pronouns replace a noun so you don't repeat it. Direct objects (the thing/person directly acted on) use le (masculine), la (feminine), les (plural), and l' before a vowel: Tu vois le gâteau ? — Oui, je le vois. Tu connais Léa ? — Je la connais. Indirect objects (à + person: to/for someone) use lui (to him/her) and leur (to them): Je parle à Lucas → Je lui parle. J'écris à mes parents → Je leur écris. For me/you/us the forms are me, te, nous, vous for both jobs: Il me regarde, Je te téléphone, Elle nous aide. Placement is the key rule: the pronoun goes immediately before the conjugated verb — Je le prends, Elle lui parle — and in the passé composé before the helper: Je l'ai acheté. With a modal or futur proche (vouloir, pouvoir, aller + infinitive) it goes before the infinitive: Je veux l'acheter, Je vais lui téléphoner. Negation wraps around pronoun + verb: Je ne le vois pas. Watch the trap: lui/leur never change for gender, and leur (pronoun, no -s) is different from leurs (their + plural noun). Also at A2 — full negation family: ne... pas (not), ne... jamais (never: Je ne fume jamais), ne... rien (nothing: Je ne vois rien), ne... personne (nobody: Je ne connais personne ici), ne... plus (no longer/not anymore: Je ne travaille plus ici) and ne... que (only: Je n'ai que dix euros). Rien and personne can also start a sentence as subject: Personne ne sait (Nobody knows), Rien n'est prêt. Survival scenes: at the post office Je voudrais envoyer cette lettre — vous avez des timbres ? At the bank Je ne peux pas retirer d'argent, le distributeur ne marche pas. For celebrations: Je lui ai offert un cadeau et je l'ai invité à la fête.",
       "examples": [
         {
           "target": "Tu vois le gâteau ? — Oui, je le vois.",
@@ -484,6 +536,26 @@
         {
           "target": "Il ne me regarde pas.",
           "english": "He isn't looking at me."
+        },
+        {
+          "target": "Je ne connais personne dans cette ville.",
+          "english": "I don't know anybody in this city. (ne... personne)"
+        },
+        {
+          "target": "Il ne mange rien le matin.",
+          "english": "He eats nothing in the morning. (ne... rien)"
+        },
+        {
+          "target": "Elle ne travaille plus le samedi.",
+          "english": "She no longer works on Saturdays. (ne... plus, work)"
+        },
+        {
+          "target": "Je n'ai que dix euros sur moi.",
+          "english": "I only have ten euros on me. (ne... que = only)"
+        },
+        {
+          "target": "Vous avez des timbres ? Je voudrais envoyer cette lettre.",
+          "english": "Do you have stamps? I would like to send this letter. (post office)"
         }
       ]
     },
@@ -535,7 +607,9 @@
       "gifts and parties: un cadeau, des fleurs, un gâteau",
       "helping: aider, montrer, donner, téléphoner à",
       "shopping verbs: acheter, commander, prendre",
-      "people pronouns: me, te, lui, leur"
+      "people pronouns: me, te, lui, leur",
+      "negation: ne... jamais / rien / personne / plus / ne... que",
+      "post and bank: un timbre, une enveloppe, le distributeur, un virement"
     ],
     "mission": "Go shopping (real or role-play) and describe it afterwards using pronouns: name three things, then say je le/la/les prends, je l'ai acheté, and one sentence with lui or leur about the person the gift is for.",
     "exercises": [
@@ -607,7 +681,7 @@
     "story": "Léa cooks a tomato soup for Lucas in her small kitchen. Lucas reads the recipe aloud, Léa gives instructions, and afterwards they plan how to get to a new café across town — and how much bread to buy on the way.",
     "grammar": {
       "title": "Pronouns y and en; the imperative (with pronouns)",
-      "plainEnglish": "Two small pronouns do heavy work. Y replaces à + place or thing: Tu vas à Lyon ? — Oui, j'y vais. Tu penses à ton examen ? — J'y pense. En replaces de + noun and quantities: Tu veux du pain ? — Oui, j'en veux. Tu as des frères ? — J'en ai deux. With a number, keep the number: J'en ai trois. The imperative gives instructions: take the tu, nous or vous present form and drop the subject — Parle ! (tu, -er verbs drop the final -s), Parlons !, Parlez !; irregulars: Sois calme !, Aie patience !, Va tout droit ! (but Vas-y ! keeps the -s before y). Pronouns attach after the verb in positive commands with hyphens, and me/te become moi/toi: Donne-le-moi ! (Give it to me), Prends-en ! (Take some), Vas-y ! (Go there / Go ahead). In negative commands everything goes back before the verb: Ne le prends pas !, N'y va pas ! Recipe language loves this: Ajoutez les tomates, mélangez, puis servez chaud. Quantities: un kilo de, une bouteille de, beaucoup de, un peu de — and answer with en: Il en faut combien ?",
+      "plainEnglish": "Two small pronouns do heavy work. Y replaces à + place or thing: Tu vas à Lyon ? — Oui, j'y vais. Tu penses à ton examen ? — J'y pense. En replaces de + noun and quantities: Tu veux du pain ? — Oui, j'en veux. Tu as des frères ? — J'en ai deux. With a number, keep the number: J'en ai trois. The imperative gives instructions: take the tu, nous or vous present form and drop the subject — Parle ! (tu, -er verbs drop the final -s), Parlons !, Parlez !; irregulars: Sois calme !, Aie patience !, Va tout droit ! (but Vas-y ! keeps the -s before y). Pronouns attach after the verb in positive commands with hyphens, and me/te become moi/toi: Donne-le-moi ! (Give it to me), Prends-en ! (Take some), Vas-y ! (Go there / Go ahead). In negative commands everything goes back before the verb: Ne le prends pas !, N'y va pas ! Recipe language loves this: Ajoutez les tomates, mélangez, puis servez chaud. Quantities: un kilo de, une bouteille de, beaucoup de, un peu de — and answer with en: Il en faut combien ? Quantities for real life: un kilo de pommes (a kilo of apples), une bouteille d'eau (a bottle of water) — after a quantity, de does not change: un kilo de, une bouteille de, beaucoup de. Survival instructions: at the hotel Montez au deuxième étage, la réception est à droite; for the environment Ne jetez pas les bouteilles ici, recyclez-les ! (Don't throw bottles here, recycle them!).",
       "examples": [
         {
           "target": "Tu vas au marché ? — Oui, j'y vais à dix heures.",
@@ -632,6 +706,14 @@
         {
           "target": "Ne prends pas ce train, prends-en un autre.",
           "english": "Don't take this train, take another one."
+        },
+        {
+          "target": "Je voudrais un kilo de pommes et une bouteille d'eau.",
+          "english": "I would like a kilo of apples and a bottle of water."
+        },
+        {
+          "target": "La réception est à droite, montez au premier étage.",
+          "english": "Reception is on the right, go up to the first floor. (hotel)"
         }
       ]
     },
@@ -683,7 +765,9 @@
       "quantities: un kilo de, une bouteille de, beaucoup de",
       "cooking instructions: ajoutez, mélangez, servez",
       "directions: va tout droit, prends à gauche, allons-y",
-      "market quantities: combien, j'en veux, il en faut"
+      "market quantities: combien, j'en veux, il en faut",
+      "quantities: un kilo de, une bouteille de",
+      "hotel directions: la réception, l'étage, à droite"
     ],
     "mission": "Write and say a five-step recipe or instruction set in the imperative (vous form), using en once for a quantity (ajoutez-en un peu) and y once for a place (mettez-y le plat). Then give a friend directions with vas-y / prends / va tout droit.",
     "exercises": [
@@ -760,7 +844,7 @@
     "story": "Léa's cousin visits from Paris and the three compare Lyon, Paris and Bordeaux over dinner — prices, weather, transport — and describe the people and places they love most.",
     "grammar": {
       "title": "Comparative, superlative, and relative pronouns qui/que",
-      "plainEnglish": "To compare, use plus… que (more… than), moins… que (less… than) and aussi… que (as… as): Lyon est plus calme que Paris, Ce café est moins cher que l'autre, Lucas est aussi grand que son frère. Adjectives agree as usual: plus grande, plus grandes. Two irregulars matter daily: bon → meilleur (better: Ce restaurant est meilleur), bien → mieux (better, adverb: Elle parle mieux). For 'the most', use le/la/les plus + adjective: C'est la plus belle ville, le plus grand parc; 'the best' is le meilleur / la meilleure. With nouns use plus de / moins de: Il y a plus de monde à Paris. Relative pronouns link sentences: qui is the subject (the person/thing doing the action) — la ville qui est près de la mer, l'ami qui habite à Lyon; que is the object — le livre que je lis, la chanson que tu aimes. The test: if a subject follows, use que (que je lis — je is the subject); if a verb follows directly, use qui. Spoken French keeps these exactly the same — qui/que are already natural.",
+      "plainEnglish": "To compare, use plus… que (more… than), moins… que (less… than) and aussi… que (as… as): Lyon est plus calme que Paris, Ce café est moins cher que l'autre, Lucas est aussi grand que son frère. Adjectives agree as usual: plus grande, plus grandes. Two irregulars matter daily: bon → meilleur (better: Ce restaurant est meilleur), bien → mieux (better, adverb: Elle parle mieux). For 'the most', use le/la/les plus + adjective: C'est la plus belle ville, le plus grand parc; 'the best' is le meilleur / la meilleure. With nouns use plus de / moins de: Il y a plus de monde à Paris. Relative pronouns link sentences: qui is the subject (the person/thing doing the action) — la ville qui est près de la mer, l'ami qui habite à Lyon; que is the object — le livre que je lis, la chanson que tu aimes. The test: if a subject follows, use que (que je lis — je is the subject); if a verb follows directly, use qui. Spoken French keeps these exactly the same — qui/que are already natural. Also at A2 — relative où (where/when) completes qui/que: la ville où j'habite (the town where I live), l'hôtel où nous dormons, le jour où je suis arrivé. Use où for places and time, qui for subjects, que for objects. Opinions and reported speech in the present: il dit que... (he says that...), elle pense que...: Il dit qu'il est fatigué, Elle dit que le film est intéressant (media). Keep the tense after que as in the original words when reporting in the present: « Je suis fatigué » → Il dit qu'il est fatigué. Environment opinion: À mon avis, la nature est plus importante que l'argent.",
       "examples": [
         {
           "target": "Lyon est plus calme que Paris.",
@@ -785,6 +869,22 @@
         {
           "target": "Le livre que je lis est très intéressant.",
           "english": "The book (that) I'm reading is very interesting."
+        },
+        {
+          "target": "C'est la ville où je suis né.",
+          "english": "It's the town where I was born. (relative où)"
+        },
+        {
+          "target": "L'hôtel où nous dormons est près de la gare.",
+          "english": "The hotel where we're sleeping is near the station."
+        },
+        {
+          "target": "Il dit qu'il est fatigué aujourd'hui.",
+          "english": "He says that he is tired today. (indirect speech: il dit que)"
+        },
+        {
+          "target": "Elle dit que ce film est très intéressant.",
+          "english": "She says that this film is very interesting. (media)"
         }
       ]
     },
@@ -836,7 +936,10 @@
       "comparing places: plus calme, moins cher, plus grand",
       "superlatives: le plus beau, la meilleure, le meilleur",
       "describing: la ville qui…, le livre que…",
-      "opinions: je préfère, à mon avis, c'est vrai"
+      "opinions: je préfère, à mon avis, c'est vrai",
+      "relative pronouns: qui / que / où (place and time)",
+      "reported speech present: il dit que, elle pense que",
+      "opinions: à mon avis, l'environnement, la nature"
     ],
     "mission": "Compare your town with another place in six sentences: two with plus… que, one with moins… que, one superlative (le/la plus…), one with meilleur or mieux, and one description with qui or que.",
     "exercises": [
@@ -909,7 +1012,7 @@
     "story": "Léa has an early exam and Lucas has a new job with early shifts. They compare their mornings, explain how their routines have changed, and Léa describes yesterday step by step.",
     "grammar": {
       "title": "Reflexive verbs in present and past; time connectors",
-      "plainEnglish": "Reflexive verbs describe what you do to/for yourself: se lever (to get up), se réveiller (to wake up), se doucher, s'habiller, se coucher, se dépêcher. The small pronoun changes with the person: je me lève, tu te lèves, il/elle se lève, nous nous levons, vous vous levez, ils se lèvent. Note lever changes its stem: je me lève but nous nous levons. In the passé composé, reflexive verbs always take être, and the participle agrees with the subject: Elle s'est levée à six heures, Ils se sont couchés tard. Negation wraps the whole block: Je ne me suis pas levé tôt. Sequencing words make a routine flow: d'abord (first), ensuite / puis (then), après (afterwards), enfin (finally). Pendant + duration says how long something lasted: J'ai dormi pendant huit heures. Depuis + starting point says since when, and with the present tense it means 'have been …ing': J'habite à Lyon depuis deux ans (I've lived in Lyon for two years — still true now). Depuis combien de temps… ? asks 'how long have you…?'. In speech, je me becomes j'me and tu te often shrinks: T'es levé à quelle heure ?",
+      "plainEnglish": "Reflexive verbs describe what you do to/for yourself: se lever (to get up), se réveiller (to wake up), se doucher, s'habiller, se coucher, se dépêcher. The small pronoun changes with the person: je me lève, tu te lèves, il/elle se lève, nous nous levons, vous vous levez, ils se lèvent. Note lever changes its stem: je me lève but nous nous levons. In the passé composé, reflexive verbs always take être, and the participle agrees with the subject: Elle s'est levée à six heures, Ils se sont couchés tard. Negation wraps the whole block: Je ne me suis pas levé tôt. Sequencing words make a routine flow: d'abord (first), ensuite / puis (then), après (afterwards), enfin (finally). Pendant + duration says how long something lasted: J'ai dormi pendant huit heures. Depuis + starting point says since when, and with the present tense it means 'have been …ing': J'habite à Lyon depuis deux ans (I've lived in Lyon for two years — still true now). Depuis combien de temps… ? asks 'how long have you…?'. In speech, je me becomes j'me and tu te often shrinks: T'es levé à quelle heure ? Also at A2 — adverbs in -ment (how?): form most from the feminine adjective + -ment: lente → lentement (slowly), douce → doucement (gently), heureuse → heureusement (fortunately), sérieuse → sérieusement. Adjectives ending in a vowel just add -ment: vrai → vraiment, poli → poliment. Common exceptions: bien (well), mal (badly), vite (quickly), souvent (often). Placement: usually right after the verb — Il parle lentement, Elle travaille sérieusement; with a short adverb it can go between helper and participle: J'ai bien dormi, Il a vite fini. Work routine: Au travail, je réponds poliment aux clients et je finis vite mes e-mails.",
       "examples": [
         {
           "target": "Je me lève à sept heures tous les jours.",
@@ -934,6 +1037,22 @@
         {
           "target": "Ils se sont couchés tard samedi soir.",
           "english": "They went to bed late on Saturday night."
+        },
+        {
+          "target": "Il parle lentement, je comprends tout.",
+          "english": "He speaks slowly, I understand everything. (-ment adverb)"
+        },
+        {
+          "target": "Heureusement, le train est à l'heure.",
+          "english": "Fortunately, the train is on time."
+        },
+        {
+          "target": "Elle répond poliment aux clients.",
+          "english": "She answers clients politely. (work)"
+        },
+        {
+          "target": "J'ai bien dormi cette nuit.",
+          "english": "I slept well last night. (bien after helper)"
         }
       ]
     },
@@ -985,7 +1104,9 @@
       "morning routine: se réveiller, se lever, se doucher",
       "evening routine: se coucher, se reposer, s'endormir",
       "sequencing: d'abord, ensuite, puis, enfin",
-      "duration: pendant huit heures, depuis deux ans"
+      "duration: pendant huit heures, depuis deux ans",
+      "adverbs in -ment: lentement, doucement, heureusement, poliment",
+      "adverb placement: after the verb / J'ai bien dormi"
     ],
     "mission": "Describe yesterday from waking to sleeping in eight sentences: at least four reflexive verbs in the passé composé (je me suis levé(e)…), sequenced with d'abord, ensuite, enfin, plus one pendant and one depuis sentence about your life now.",
     "exercises": [
@@ -1059,7 +1180,7 @@
     "story": "One year after Léa arrived in Lyon, she and Lucas celebrate at their market café. Léa tells the story of her year, compares Lyon with Bordeaux, shares her plans — and books her DELF A2 exam with confidence.",
     "grammar": {
       "title": "Review: the whole A2 toolkit, and DELF A2 pass rules",
-      "plainEnglish": "This unit reviews everything: passé composé for events (je suis allée, j'ai mangé), imparfait for background and habits (quand j'étais enfant, il faisait beau), futur proche and futur simple for plans and promises (je vais partir, je t'appellerai), object pronouns le/la/les/lui/leur/me/te (je le vois, je lui parle), y and en (j'y vais, j'en veux deux), the imperative (donne-le-moi, n'y va pas), comparisons (plus calme que, le meilleur, mieux), qui/que (la ville qui…, le livre que…), reflexive verbs present and past (je me lève, elle s'est levée), and connectors d'abord/ensuite/enfin/pendant/depuis. The DELF A2 exam has four parts, each marked out of 25: listening (compréhension orale), reading (compréhension écrite), writing (production écrite — two short texts, e.g. a message and a letter/email), and speaking (production orale — a short interview, a monologue, and a role-play dialogue). Total is out of 100; you pass with 50/100 overall, but you must score at least 5/25 in every part — a zero-ish section fails you even with a good total. Strategy: in listening, read the questions first; in writing, plan connectors (d'abord, ensuite, enfin) before you write; in speaking, keep talking with simple correct sentences rather than stopping for one perfect word.",
+      "plainEnglish": "This unit reviews everything: passé composé for events (je suis allée, j'ai mangé), imparfait for background and habits (quand j'étais enfant, il faisait beau), futur proche and futur simple for plans and promises (je vais partir, je t'appellerai), object pronouns le/la/les/lui/leur/me/te (je le vois, je lui parle), y and en (j'y vais, j'en veux deux), the imperative (donne-le-moi, n'y va pas), comparisons (plus calme que, le meilleur, mieux), qui/que (la ville qui…, le livre que…), reflexive verbs present and past (je me lève, elle s'est levée), and connectors d'abord/ensuite/enfin/pendant/depuis. The DELF A2 exam has four parts, each marked out of 25: listening (compréhension orale), reading (compréhension écrite), writing (production écrite — two short texts, e.g. a message and a letter/email), and speaking (production orale — a short interview, a monologue, and a role-play dialogue). Total is out of 100; you pass with 50/100 overall, but you must score at least 5/25 in every part — a zero-ish section fails you even with a good total. Strategy: in listening, read the questions first; in writing, plan connectors (d'abord, ensuite, enfin) before you write; in speaking, keep talking with simple correct sentences rather than stopping for one perfect word. New A2 toolkit to use in the mock: conditionnel polite (je voudrais, j'aimerais, pourriez-vous), relative où (la ville où j'habite), negation (ne... jamais/rien/personne/plus, ne... que), -ment adverbs (lentement, heureusement), reported speech (il dit que...), si + présent → futur (Si tu viens, nous irons...), il y a + time = ago, passé récent (je viens de manger) and être en train de. Survival scenes to practise aloud: hotel (la réception, une chambre double), post office (un timbre, une enveloppe), bank (le distributeur, un virement), celebrations (une invitation, félicitations !), media (les informations, un avis), environment (la nature, recycler) and work (un CV, un entretien).",
       "examples": [
         {
           "target": "Quand je suis arrivée à Lyon, je ne connaissais personne.",
@@ -1084,6 +1205,14 @@
         {
           "target": "Le café que nous aimons le plus est près du marché.",
           "english": "The café we love most is near the market."
+        },
+        {
+          "target": "Je voudrais une chambre double, s'il vous plaît.",
+          "english": "I would like a double room, please. (hotel)"
+        },
+        {
+          "target": "Félicitations ! C'est une très bonne nouvelle.",
+          "english": "Congratulations! That's very good news. (celebration)"
         }
       ]
     },
@@ -1135,7 +1264,8 @@
       "full A2 review: past, future, pronouns, comparisons",
       "DELF A2: listening, reading, writing, speaking",
       "exam words: réussir, s'inscrire, un examen, une note",
-      "celebrating progress: un an déjà, très contente"
+      "celebrating progress: un an déjà, très contente",
+      "survival review: hotel, post, bank, celebrations, media, environment, work"
     ],
     "mission": "Mock test: (1) Listening — listen to a two-minute French clip and note five facts. (2) Reading — read a short French text and answer five questions. (3) Writing — write a 60–80 word message about your last weekend and your plans, with d'abord/ensuite/enfin. (4) Speaking — record two minutes: your routine, a childhood memory, a comparison, and one promise. Score each part out of 25; aim for 50+ total with at least 5 in every part.",
     "exercises": [

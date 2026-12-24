@@ -101,7 +101,7 @@
  {
   "id": "l-epouse",
   "french": "l'épouse",
-  "english": "wife",
+  "english": "wife (f)",
   "example": "Son épouse travaille à l'hôpital.",
   "level": "A1",
   "theme": "Family",
@@ -145,7 +145,7 @@
  {
   "id": "l-oncle",
   "french": "l'oncle",
-  "english": "uncle",
+  "english": "uncle (m)",
   "example": "Mon oncle habite à Lyon.",
   "level": "A1",
   "theme": "Family",
@@ -167,7 +167,7 @@
  {
   "id": "les-parents",
   "french": "les parents",
-  "english": "parents",
+  "english": "parents (m pl)",
   "example": "Mes parents vivent à la campagne.",
   "level": "A1",
   "theme": "Family",
@@ -178,7 +178,7 @@
  {
   "id": "les-grands-parents",
   "french": "les grands-parents",
-  "english": "grandparents",
+  "english": "grandparents (m pl)",
   "example": "Mes grands-parents sont gentils.",
   "level": "A1",
   "theme": "Family",
@@ -211,7 +211,7 @@
  {
   "id": "l-amie",
   "french": "l'amie",
-  "english": "friend (female)",
+  "english": "friend (female) (f)",
   "example": "Mon amie s'appelle Marie.",
   "level": "A1",
   "theme": "Family",
@@ -255,7 +255,7 @@
  {
   "id": "l-age",
   "french": "l'âge",
-  "english": "age",
+  "english": "age (m)",
   "example": "Quel âge as-tu ?",
   "level": "A1",
   "theme": "Family",
@@ -299,7 +299,7 @@
  {
   "id": "les-toilettes",
   "french": "les toilettes",
-  "english": "toilet",
+  "english": "toilet (f pl)",
   "example": "Où sont les toilettes ?",
   "level": "A1",
   "theme": "Home",
@@ -332,7 +332,7 @@
  {
   "id": "l-escalier",
   "french": "l'escalier",
-  "english": "stairs",
+  "english": "stairs (m)",
   "example": "L'escalier est à gauche.",
   "level": "A1",
   "theme": "Home",
@@ -343,7 +343,7 @@
  {
   "id": "l-etage",
   "french": "l'étage",
-  "english": "floor / storey",
+  "english": "floor / storey (m)",
   "example": "J'habite au deuxième étage.",
   "level": "A1",
   "theme": "Home",
@@ -409,7 +409,7 @@
  {
   "id": "l-armoire",
   "french": "l'armoire",
-  "english": "wardrobe",
+  "english": "wardrobe (f)",
   "example": "Mes vêtements sont dans l'armoire.",
   "level": "A1",
   "theme": "Home",
@@ -596,7 +596,7 @@
  {
   "id": "les-lunettes",
   "french": "les lunettes",
-  "english": "glasses",
+  "english": "glasses (f pl)",
   "example": "Je porte des lunettes pour lire.",
   "level": "A1",
   "theme": "Home",
@@ -750,7 +750,7 @@
  {
   "id": "l-oeuf",
   "french": "l'œuf",
-  "english": "egg",
+  "english": "egg (m)",
   "example": "Je mange un œuf le matin.",
   "level": "A1",
   "theme": "Food",
@@ -838,7 +838,7 @@
  {
   "id": "l-oignon",
   "french": "l'oignon",
-  "english": "onion",
+  "english": "onion (m)",
   "example": "L'oignon me fait pleurer.",
   "level": "A1",
   "theme": "Food",
@@ -893,7 +893,7 @@
  {
   "id": "l-orange",
   "french": "l'orange",
-  "english": "orange",
+  "english": "orange (f)",
   "example": "L'orange est sucrée.",
   "level": "A1",
   "theme": "Food",
@@ -981,7 +981,7 @@
  {
   "id": "l-huile",
   "french": "l'huile",
-  "english": "oil",
+  "english": "oil (f)",
   "example": "L'huile est dans la cuisine.",
   "level": "A1",
   "theme": "Food",
@@ -1014,7 +1014,7 @@
  {
   "id": "les-pates",
   "french": "les pâtes",
-  "english": "pasta",
+  "english": "pasta (f pl)",
   "example": "Les pâtes sont prêtes.",
   "level": "A1",
   "theme": "Food",
@@ -1047,7 +1047,7 @@
  {
   "id": "l-addition",
   "french": "l'addition",
-  "english": "bill (restaurant)",
+  "english": "bill (restaurant) (f)",
   "example": "L'addition, s'il vous plaît.",
   "level": "A1",
   "theme": "Food",
@@ -1091,7 +1091,7 @@
  {
   "id": "l-assiette",
   "french": "l'assiette",
-  "english": "plate",
+  "english": "plate (f)",
   "example": "L'assiette est sur la table.",
   "level": "A1",
   "theme": "Food",
@@ -1212,7 +1212,7 @@
  {
   "id": "l-hopital",
   "french": "l'hôpital",
-  "english": "hospital",
+  "english": "hospital (m)",
   "example": "L'hôpital est dans cette rue.",
   "level": "A1",
   "theme": "City & Transport",
@@ -1289,7 +1289,7 @@
  {
   "id": "l-eglise",
   "french": "l'église",
-  "english": "church",
+  "english": "church (f)",
   "example": "L'église est très vieille.",
   "level": "A1",
   "theme": "City & Transport",
@@ -1333,7 +1333,7 @@
  {
   "id": "l-avion",
   "french": "l'avion",
-  "english": "plane",
+  "english": "plane (m)",
   "example": "L'avion part à huit heures.",
   "level": "A1",
   "theme": "City & Transport",
@@ -1410,7 +1410,7 @@
  {
   "id": "l-adresse",
   "french": "l'adresse",
-  "english": "address",
+  "english": "address (f)",
   "example": "Quelle est ton adresse ?",
   "level": "A1",
   "theme": "City & Transport",
@@ -1476,7 +1476,7 @@
  {
   "id": "l-entree",
   "french": "l'entrée",
-  "english": "entrance",
+  "english": "entrance (f)",
   "example": "L'entrée du musée est gratuite.",
   "level": "A1",
   "theme": "City & Transport",
@@ -1509,7 +1509,7 @@
  {
   "id": "l-est",
   "french": "l'est",
-  "english": "east",
+  "english": "east (m)",
   "example": "Le soleil se lève à l'est.",
   "level": "A1",
   "theme": "City & Transport",
@@ -1520,7 +1520,7 @@
  {
   "id": "l-ouest",
   "french": "l'ouest",
-  "english": "west",
+  "english": "west (m)",
   "example": "Le soleil se couche à l'ouest.",
   "level": "A1",
   "theme": "City & Transport",
@@ -1564,7 +1564,7 @@
  {
   "id": "l-universite",
   "french": "l'université",
-  "english": "university",
+  "english": "university (f)",
   "example": "L'université est grande.",
   "level": "A1",
   "theme": "Work & School",
@@ -1608,7 +1608,7 @@
  {
   "id": "l-examen",
   "french": "l'examen",
-  "english": "exam",
+  "english": "exam (m)",
   "example": "L'examen est lundi prochain.",
   "level": "A1",
   "theme": "Work & School",
@@ -1685,7 +1685,7 @@
  {
   "id": "l-anglais",
   "french": "l'anglais",
-  "english": "English (language)",
+  "english": "English (language) (m)",
   "example": "Je parle anglais et français.",
   "level": "A1",
   "theme": "Work & School",
@@ -1696,7 +1696,7 @@
  {
   "id": "l-allemand",
   "french": "l'allemand",
-  "english": "German (language)",
+  "english": "German (language) (m)",
   "example": "Elle apprend l'allemand.",
   "level": "A1",
   "theme": "Work & School",
@@ -1718,7 +1718,7 @@
  {
   "id": "l-etudiante",
   "french": "l'étudiante",
-  "english": "student (female)",
+  "english": "student (female) (f)",
   "example": "L'étudiante lit dans la bibliothèque.",
   "level": "A1",
   "theme": "Work & School",
@@ -1729,7 +1729,7 @@
  {
   "id": "l-eleve",
   "french": "l'élève",
-  "english": "pupil",
+  "english": "pupil (m/f)",
   "example": "L'élève écoute le professeur.",
   "level": "A1",
   "theme": "Work & School",
@@ -1751,7 +1751,7 @@
  {
   "id": "l-entreprise",
   "french": "l'entreprise",
-  "english": "company",
+  "english": "company (f)",
   "example": "L'entreprise a cent employés.",
   "level": "A1",
   "theme": "Work & School",
@@ -1762,7 +1762,7 @@
  {
   "id": "l-employe",
   "french": "l'employé",
-  "english": "employee",
+  "english": "employee (m)",
   "example": "L'employé travaille dans un bureau.",
   "level": "A1",
   "theme": "Work & School",
@@ -1817,7 +1817,7 @@
  {
   "id": "l-infirmier",
   "french": "l'infirmier",
-  "english": "nurse (male)",
+  "english": "nurse (male) (m)",
   "example": "L'infirmier travaille à l'hôpital.",
   "level": "A1",
   "theme": "Work & School",
@@ -1828,7 +1828,7 @@
  {
   "id": "l-infirmiere",
   "french": "l'infirmière",
-  "english": "nurse (female)",
+  "english": "nurse (female) (f)",
   "example": "L'infirmière est douce.",
   "level": "A1",
   "theme": "Work & School",
@@ -1872,7 +1872,7 @@
  {
   "id": "l-ingenieur",
   "french": "l'ingénieur",
-  "english": "engineer",
+  "english": "engineer (m)",
   "example": "Il veut devenir ingénieur.",
   "level": "A1",
   "theme": "Work & School",
@@ -1894,7 +1894,7 @@
  {
   "id": "l-ordinateur-portable",
   "french": "l'ordinateur portable",
-  "english": "laptop",
+  "english": "laptop (m)",
   "example": "Mon ordinateur portable est léger.",
   "level": "A1",
   "theme": "Work & School",
@@ -1938,7 +1938,7 @@
  {
   "id": "les-vacances",
   "french": "les vacances",
-  "english": "holidays / vacation",
+  "english": "holidays / vacation (f pl)",
   "example": "Les vacances commencent en juillet.",
   "level": "A1",
   "theme": "Work & School",
@@ -1960,7 +1960,7 @@
  {
   "id": "l-oeil",
   "french": "l'œil",
-  "english": "eye",
+  "english": "eye (m)",
   "example": "J'ai mal à l'œil.",
   "level": "A1",
   "theme": "Health & Body",
@@ -1971,7 +1971,7 @@
  {
   "id": "les-yeux",
   "french": "les yeux",
-  "english": "eyes",
+  "english": "eyes (m pl)",
   "example": "Ses yeux sont bleus.",
   "level": "A1",
   "theme": "Health & Body",
@@ -2004,7 +2004,7 @@
  {
   "id": "l-oreille",
   "french": "l'oreille",
-  "english": "ear",
+  "english": "ear (f)",
   "example": "J'ai mal à l'oreille.",
   "level": "A1",
   "theme": "Health & Body",
@@ -2015,7 +2015,7 @@
  {
   "id": "les-cheveux",
   "french": "les cheveux",
-  "english": "hair",
+  "english": "hair (m pl)",
   "example": "Ses cheveux sont longs.",
   "level": "A1",
   "theme": "Health & Body",
@@ -2125,7 +2125,7 @@
  {
   "id": "l-epaule",
   "french": "l'épaule",
-  "english": "shoulder",
+  "english": "shoulder (f)",
   "example": "Il porte le sac sur l'épaule.",
   "level": "A1",
   "theme": "Health & Body",
@@ -2389,7 +2389,7 @@
  {
   "id": "les-chaussures",
   "french": "les chaussures",
-  "english": "shoes",
+  "english": "shoes (f pl)",
   "example": "Mes chaussures sont neuves.",
   "level": "A1",
   "theme": "Clothes",
@@ -2400,7 +2400,7 @@
  {
   "id": "les-chaussettes",
   "french": "les chaussettes",
-  "english": "socks",
+  "english": "socks (f pl)",
   "example": "Les chaussettes sont dans l'armoire.",
   "level": "A1",
   "theme": "Clothes",
@@ -2422,7 +2422,7 @@
  {
   "id": "l-echarpe",
   "french": "l'écharpe",
-  "english": "scarf",
+  "english": "scarf (f)",
   "example": "L'écharpe est en laine.",
   "level": "A1",
   "theme": "Clothes",
@@ -2433,7 +2433,7 @@
  {
   "id": "les-gants",
   "french": "les gants",
-  "english": "gloves",
+  "english": "gloves (m pl)",
   "example": "Je mets des gants en hiver.",
   "level": "A1",
   "theme": "Clothes",
@@ -2565,7 +2565,7 @@
  {
   "id": "l-ete",
   "french": "l'été",
-  "english": "summer",
+  "english": "summer (m)",
   "example": "En été, il fait chaud.",
   "level": "A1",
   "theme": "Weather & Seasons",
@@ -2576,7 +2576,7 @@
  {
   "id": "l-automne",
   "french": "l'automne",
-  "english": "autumn",
+  "english": "autumn (m)",
   "example": "En automne, les feuilles tombent.",
   "level": "A1",
   "theme": "Weather & Seasons",
@@ -2587,7 +2587,7 @@
  {
   "id": "l-hiver",
   "french": "l'hiver",
-  "english": "winter",
+  "english": "winter (m)",
   "example": "En hiver, il neige souvent.",
   "level": "A1",
   "theme": "Weather & Seasons",
@@ -2631,7 +2631,7 @@
  {
   "id": "l-orage",
   "french": "l'orage",
-  "english": "storm / thunderstorm",
+  "english": "storm / thunderstorm (m)",
   "example": "L'orage arrive ce soir.",
   "level": "A1",
   "theme": "Weather & Seasons",
@@ -3016,7 +3016,7 @@
  {
   "id": "l-anniversaire",
   "french": "l'anniversaire",
-  "english": "birthday",
+  "english": "birthday (m)",
   "example": "Joyeux anniversaire !",
   "level": "A1",
   "theme": "Time",
@@ -3466,7 +3466,7 @@
  },
  {
   "id": "joli",
-  "french": "joli",
+  "french": "joli/jolie",
   "english": "pretty",
   "example": "C'est une jolie maison.",
   "level": "A1",
@@ -3477,7 +3477,7 @@
  },
  {
   "id": "laid",
-  "french": "laid",
+  "french": "laid/laide",
   "english": "ugly",
   "example": "Ce bâtiment est laid.",
   "level": "A1",
@@ -3488,7 +3488,7 @@
  },
  {
   "id": "long",
-  "french": "long",
+  "french": "long/longue",
   "english": "long",
   "example": "Le voyage est long.",
   "level": "A1",
@@ -3499,7 +3499,7 @@
  },
  {
   "id": "court",
-  "french": "court",
+  "french": "court/courte",
   "english": "short",
   "example": "Son prénom est court.",
   "level": "A1",
@@ -3510,7 +3510,7 @@
  },
  {
   "id": "haut",
-  "french": "haut",
+  "french": "haut/haute",
   "english": "high / tall",
   "example": "La tour est haute.",
   "level": "A1",
@@ -3521,7 +3521,7 @@
  },
  {
   "id": "bas",
-  "french": "bas",
+  "french": "bas/basse",
   "english": "low",
   "example": "La table est basse.",
   "level": "A1",
@@ -3554,7 +3554,7 @@
  },
  {
   "id": "important",
-  "french": "important",
+  "french": "important/importante",
   "english": "important",
   "example": "C'est un jour important.",
   "level": "A1",
@@ -3565,7 +3565,7 @@
  },
  {
   "id": "interessant",
-  "french": "intéressant",
+  "french": "intéressant/intéressante",
   "english": "interesting",
   "example": "Ce film est intéressant.",
   "level": "A1",
@@ -3576,7 +3576,7 @@
  },
  {
   "id": "ennuyeux",
-  "french": "ennuyeux",
+  "french": "ennuyeux/ennuyeuse",
   "english": "boring",
   "example": "Le cours est ennuyeux.",
   "level": "A1",
@@ -3598,7 +3598,7 @@
  },
  {
   "id": "gentil",
-  "french": "gentil",
+  "french": "gentil/gentille",
   "english": "kind / nice",
   "example": "Le professeur est gentil.",
   "level": "A1",
@@ -3609,7 +3609,7 @@
  },
  {
   "id": "mechant",
-  "french": "méchant",
+  "french": "méchant/méchante",
   "english": "mean / naughty",
   "example": "Le chien n'est pas méchant.",
   "level": "A1",
@@ -3620,7 +3620,7 @@
  },
  {
   "id": "content",
-  "french": "content",
+  "french": "content/contente",
   "english": "pleased / glad",
   "example": "Je suis content de te voir.",
   "level": "A1",
@@ -3642,7 +3642,7 @@
  },
  {
   "id": "malheureux",
-  "french": "malheureux",
+  "french": "malheureux/malheureuse",
   "english": "unhappy",
   "example": "Il semble malheureux.",
   "level": "A1",
@@ -3653,7 +3653,7 @@
  },
  {
   "id": "fort",
-  "french": "fort",
+  "french": "fort/forte",
   "english": "strong",
   "example": "Il est fort et sportif.",
   "level": "A1",
@@ -3697,7 +3697,7 @@
  },
  {
   "id": "cher",
-  "french": "cher",
+  "french": "cher/chère",
   "english": "expensive",
   "example": "Ce restaurant est cher.",
   "level": "A1",
@@ -3708,7 +3708,7 @@
  },
  {
   "id": "gratuit",
-  "french": "gratuit",
+  "french": "gratuit/gratuite",
   "english": "free (no cost)",
   "example": "L'entrée est gratuite.",
   "level": "A1",
@@ -3741,7 +3741,7 @@
  },
  {
   "id": "plein",
-  "french": "plein",
+  "french": "plein/pleine",
   "english": "full",
   "example": "Le verre est plein.",
   "level": "A1",
@@ -3763,7 +3763,7 @@
  },
  {
   "id": "ouvert",
-  "french": "ouvert",
+  "french": "ouvert/ouverte",
   "english": "open",
   "example": "Le magasin est ouvert.",
   "level": "A1",
@@ -3774,7 +3774,7 @@
  },
  {
   "id": "ferme",
-  "french": "fermé",
+  "french": "fermé/fermée",
   "english": "closed",
   "example": "La banque est fermée le dimanche.",
   "level": "A1",
@@ -3785,7 +3785,7 @@
  },
  {
   "id": "pret",
-  "french": "prêt",
+  "french": "prêt/prête",
   "english": "ready",
   "example": "Je suis prêt à partir.",
   "level": "A1",
@@ -3807,7 +3807,7 @@
  },
  {
   "id": "occupe",
-  "french": "occupé",
+  "french": "occupé/occupée",
   "english": "busy",
   "example": "Je suis occupé aujourd'hui.",
   "level": "A1",
@@ -3818,7 +3818,7 @@
  },
  {
   "id": "certain",
-  "french": "certain",
+  "french": "certain/certaine",
   "english": "certain / sure",
   "example": "Je suis certain de la réponse.",
   "level": "A1",
@@ -3851,7 +3851,7 @@
  },
  {
   "id": "different",
-  "french": "différent",
+  "french": "différent/différente",
   "english": "different",
   "example": "Nous avons des idées différentes.",
   "level": "A1",
@@ -3895,7 +3895,7 @@
  },
  {
   "id": "tout",
-  "french": "tout",
+  "french": "tout/toute",
   "english": "all / everything",
   "example": "Tout va bien.",
   "level": "A1",
@@ -5216,7 +5216,7 @@
  {
   "id": "l-histoire",
   "french": "l'histoire",
-  "english": "story / history",
+  "english": "story / history (f)",
   "example": "Raconte-moi une histoire.",
   "level": "A1",
   "theme": "Leisure",
@@ -5260,7 +5260,7 @@
  {
   "id": "l-euro",
   "french": "l'euro",
-  "english": "euro",
+  "english": "euro (m)",
   "example": "Ça coûte dix euros.",
   "level": "A1",
   "theme": "Shopping & Money",
@@ -5326,7 +5326,7 @@
  {
   "id": "les-courses",
   "french": "les courses",
-  "english": "shopping (groceries)",
+  "english": "shopping (groceries) (f pl)",
   "example": "Je fais les courses le samedi.",
   "level": "A1",
   "theme": "Shopping & Money",
@@ -5370,7 +5370,7 @@
  {
   "id": "les-soldes",
   "french": "les soldes",
-  "english": "sales",
+  "english": "sales (m pl)",
   "example": "Les soldes commencent en janvier.",
   "level": "A1",
   "theme": "Shopping & Money",
@@ -5524,7 +5524,7 @@
  {
   "id": "l-ile",
   "french": "l'île",
-  "english": "island",
+  "english": "island (f)",
   "example": "L'île est petite et belle.",
   "level": "A1",
   "theme": "Nature & Animals",
@@ -5557,7 +5557,7 @@
  {
   "id": "l-herbe",
   "french": "l'herbe",
-  "english": "grass",
+  "english": "grass (f)",
   "example": "L'herbe est verte au printemps.",
   "level": "A1",
   "theme": "Nature & Animals",
@@ -5612,7 +5612,7 @@
  {
   "id": "l-etoile",
   "french": "l'étoile",
-  "english": "star",
+  "english": "star (f)",
   "example": "Les étoiles brillent dans le ciel.",
   "level": "A1",
   "theme": "Nature & Animals",
@@ -5623,7 +5623,7 @@
  {
   "id": "l-animal",
   "french": "l'animal",
-  "english": "animal",
+  "english": "animal (m)",
   "example": "Quel est ton animal préféré ?",
   "level": "A1",
   "theme": "Nature & Animals",
@@ -5700,7 +5700,7 @@
  {
   "id": "l-ours",
   "french": "l'ours",
-  "english": "bear",
+  "english": "bear (m)",
   "example": "L'ours vit dans la forêt.",
   "level": "A1",
   "theme": "Nature & Animals",
@@ -5733,7 +5733,7 @@
  {
   "id": "l-elephant",
   "french": "l'éléphant",
-  "english": "elephant",
+  "english": "elephant (m)",
   "example": "L'éléphant est très grand.",
   "level": "A1",
   "theme": "Nature & Animals",
@@ -5777,7 +5777,7 @@
  {
   "id": "l-abeille",
   "french": "l'abeille",
-  "english": "bee",
+  "english": "bee (f)",
   "example": "L'abeille fait du miel.",
   "level": "A1",
   "theme": "Nature & Animals",

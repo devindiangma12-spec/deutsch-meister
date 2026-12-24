@@ -68,7 +68,7 @@
     {"id": "de-066", "book": "Sprechen Sie bitte langsamer.", "spoken": "Etwas langsamer, bitte.", "english": "A bit slower, please.", "register": "neutral", "examSafe": true, "level": "A1", "theme": "asking help/directions"},
     {"id": "de-067", "book": "Hallo, hier spricht Anna.", "spoken": "Hi, Anna hier.", "english": "Hi, Anna here.", "register": "casual", "examSafe": true, "level": "A1", "theme": "phone"},
     {"id": "de-068", "book": "Kann ich bitte mit Herrn Müller sprechen?", "spoken": "Ist Herr Müller da?", "english": "Is Mr Müller there?", "register": "neutral", "examSafe": true, "level": "A1", "theme": "phone"},
-    {"id": "de-069", "book": "Einen Moment, bitte.", "spoken": "Moment, bitte.", "english": "One moment, please.", "register": "neutral", "examSafe": true, "level": "A1", "theme": "phone"},
+    {"id": "de-069", "book": "Bleiben Sie bitte in der Leitung.", "spoken": "Bleiben Sie dran, bitte.", "english": "Please hold the line.", "register": "neutral", "examSafe": true, "level": "A1", "theme": "phone"},
     {"id": "de-070", "book": "Ich rufe dich später an.", "spoken": "Ich ruf dich später an.", "english": "I'll call you later.", "register": "casual", "examSafe": true, "level": "A1", "theme": "phone"},
     {"id": "de-071", "book": "Mein Akku ist leer.", "spoken": "Akku ist leer.", "english": "My battery is dead.", "register": "casual", "examSafe": true, "level": "A1", "theme": "phone"},
     {"id": "de-072", "book": "Ich habe kein Netz.", "spoken": "Kein Empfang hier.", "english": "No signal here.", "register": "casual", "examSafe": true, "level": "A1", "theme": "phone"},
@@ -264,7 +264,7 @@
     {"id": "fr-128", "book": "À tout de suite", "spoken": "à toute", "english": "See you in a sec (texting)", "register": "slang", "examSafe": false, "level": "A1", "theme": "texting"},
     {"id": "fr-129", "book": "C'est très drôle.", "spoken": "mdr", "english": "That's hilarious. (mort de rire)", "register": "slang", "examSafe": false, "level": "A1", "theme": "texting"},
     {"id": "fr-130", "book": "Oh mon Dieu !", "spoken": "omg", "english": "Oh my God!", "register": "slang", "examSafe": false, "level": "A1", "theme": "texting"},
-    {"id": "fr-131", "book": "Je ne sais pas.", "spoken": "jsp", "english": "I don't know. (texting)", "register": "slang", "examSafe": false, "level": "A1", "theme": "texting"},
+    {"id": "fr-131", "book": "Tu es où ?", "spoken": "T'es où ?", "english": "Where are you? (texting)", "register": "slang", "examSafe": false, "level": "A1", "theme": "texting"},
     {"id": "fr-132", "book": "Bonjour", "spoken": "bjr", "english": "Hello (texting)", "register": "slang", "examSafe": false, "level": "A1", "theme": "texting"}
   ]
 }

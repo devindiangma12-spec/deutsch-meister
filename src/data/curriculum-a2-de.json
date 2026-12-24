@@ -7,7 +7,7 @@
   "story": "Monday morning in Berlin. After her weekend trip to her family in Munich, Lena meets Ben in the stairwell and tells him everything she did. Ben stayed in Berlin — and lost his key.",
   "grammar": {
    "title": "Perfekt: haben/sein + Partizip II (the spoken past)",
-   "plainEnglish": "In spoken German, the past is mostly the Perfekt: a present-tense helper (haben or sein) in second position, and the Partizip II pushed to the very end, so the two parts wrap around the sentence like a bracket: Ich habe gestern meine Familie besucht. Regular participles are ge- + stem + -t (machen → gemacht, lernen → gelernt, kaufen → gekauft). Many common verbs are irregular with ge- + stem + -en, often with a vowel change (essen → gegessen, trinken → getrunken, sehen → gesehen, fahren → gefahren); learn these with the verb, like a team. Separable verbs put ge- in the middle (einkaufen → eingekauft, aufstehen → aufgestanden), and verbs ending in -ieren take no ge- at all (studieren → studiert, telefonieren → telefoniert). Use sein, not haben, with verbs of movement or change (gehen, fahren, kommen, aufstehen, bleiben): Ich bin nach München gefahren. Everything else takes haben. Useful time words: gestern (yesterday), vorgestern (the day before yesterday), am Wochenende (at the weekend), letzte Woche (last week), schon (already) and noch nicht (not yet): Ich habe noch nicht gegessen.",
+   "plainEnglish": "In spoken German, the past is mostly the Perfekt: a present-tense helper (haben or sein) in second position, and the Partizip II pushed to the very end, so the two parts wrap around the sentence like a bracket: Ich habe gestern meine Familie besucht. Regular participles are ge- + stem + -t (machen → gemacht, lernen → gelernt, kaufen → gekauft). Many common verbs are irregular with ge- + stem + -en, often with a vowel change (essen → gegessen, trinken → getrunken, sehen → gesehen, fahren → gefahren); learn these with the verb, like a team. Separable verbs put ge- in the middle (einkaufen → eingekauft, aufstehen → aufgestanden), and verbs ending in -ieren take no ge- at all (studieren → studiert, telefonieren → telefoniert). Use sein, not haben, with verbs of movement or change (gehen, fahren, kommen, aufstehen, bleiben): Ich bin nach München gefahren. Everything else takes haben. Useful time words: gestern (yesterday), vorgestern (the day before yesterday), am Wochenende (at the weekend), letzte Woche (last week), schon (already) and noch nicht (not yet): Ich habe noch nicht gegessen. Survival past at celebrations and in the media: Wir haben Weihnachten bei meiner Familie gefeiert (We celebrated Christmas at my family's), Ich habe die Nachrichten im Fernsehen gesehen (I watched the news on TV), and at work: Ich habe gestern eine E-Mail an meinen Chef geschickt (I sent my boss an email yesterday).",
    "examples": [
     {
      "target": "Ich habe am Wochenende meine Familie besucht.",
@@ -32,6 +32,14 @@
     {
      "target": "Nein, ich habe noch nicht gegessen.",
      "english": "No, I have not eaten yet."
+    },
+    {
+     "target": "Wir haben am Samstag Lenas Geburtstag gefeiert.",
+     "english": "We celebrated Lena's birthday on Saturday."
+    },
+    {
+     "target": "Ich habe gestern die Nachrichten im Fernsehen gesehen.",
+     "english": "I watched the news on TV yesterday."
     }
    ]
   },
@@ -83,7 +91,9 @@
    "weekend and free-time activities in the past",
    "travel verbs: fahren, kommen, gehen, bleiben",
    "time words: gestern, vorgestern, letzte Woche, schon, noch nicht",
-   "Partizip II teams: gemacht, gegessen, gesehen, gefahren"
+   "Partizip II teams: gemacht, gegessen, gesehen, gefahren",
+   "celebrations in the past: feiern, der Geburtstag, Weihnachten",
+   "media: die Nachrichten, das Fernsehen, die E-Mail"
   ],
   "mission": "Tell a partner (or record a voice note) about your last weekend in six to eight Perfekt sentences: where you went (sein), what you ate, who you visited, and one thing you have not done yet (noch nicht). Then ask your partner two questions: Was hast du gemacht? Bist du ... gefahren?",
   "exercises": [
@@ -148,7 +158,7 @@
   "story": "Ben was not in the course yesterday, and Lena is worried. He was ill at home with a fever, wanted to see a doctor, but could not even get up. Today he feels better and tells her the whole story.",
   "grammar": {
    "title": "Präteritum of sein/haben and modal verbs: war, hatte, konnte, musste, wollte",
-   "plainEnglish": "Most verbs use the Perfekt when you speak, but sein, haben and the modal verbs prefer their simple past (Präteritum) even in conversation — saying 'ich bin gewesen' sounds like a book. Learn these five as whole words: sein → war (ich war, du warst, er/sie war, wir waren, ihr wart, sie waren); haben → hatte (ich hatte, du hattest, wir hatten); können → konnte; müssen → musste; wollen → wollte. Notice the modal past drops the umlaut and adds -te: können → konnte, müssen → musste. A modal in the past still sends the main verb to the end as an infinitive: Ich musste im Bett bleiben. Ich konnte nicht aufstehen. Ich wollte zum Arzt gehen. Use war for states and places (Ich war krank. Wir waren in München), hatte for possession and symptoms (Ich hatte Fieber. Sie hatte keine Zeit), and the modal past for ability, duty and wishes that belong to the past. Negation works as before: Ich konnte nicht kommen; Ich hatte keine Zeit.",
+   "plainEnglish": "Most verbs use the Perfekt when you speak, but sein, haben and the modal verbs prefer their simple past (Präteritum) even in conversation — saying 'ich bin gewesen' sounds like a book. Learn these five as whole words: sein → war (ich war, du warst, er/sie war, wir waren, ihr wart, sie waren); haben → hatte (ich hatte, du hattest, wir hatten); können → konnte; müssen → musste; wollen → wollte. Notice the modal past drops the umlaut and adds -te: können → konnte, müssen → musste. A modal in the past still sends the main verb to the end as an infinitive: Ich musste im Bett bleiben. Ich konnte nicht aufstehen. Ich wollte zum Arzt gehen. Use war for states and places (Ich war krank. Wir waren in München), hatte for possession and symptoms (Ich hatte Fieber. Sie hatte keine Zeit), and the modal past for ability, duty and wishes that belong to the past. Negation works as before: Ich konnte nicht kommen; Ich hatte keine Zeit. Also at A2 — polite Konjunktiv II: could/would forms make requests soft and friendly, especially with Sie. Learn four chunks: könnte (could: Könnten Sie mir bitte helfen? — Could you help me, please?), wäre (would be: Das wäre sehr nett — That would be very kind), hätte (would have/like: Ich hätte gern ein Doppelzimmer — I would like a double room) and würde gern + infinitive at the end (I would like to: Ich würde gern ein Einzelzimmer reservieren). Advice uses sollen in the same soft form: du solltest / Sie sollten (you should): Du solltest mehr schlafen. Plain sollen also reports what someone is supposed to do: Ich soll um neun Uhr im Büro sein (I'm supposed to be in the office at nine).",
    "examples": [
     {
      "target": "Gestern war ich krank und hatte Fieber.",
@@ -173,6 +183,26 @@
     {
      "target": "Waren Sie gestern hier?",
      "english": "Were you here yesterday? (formal)"
+    },
+    {
+     "target": "Könnten Sie mir bitte helfen?",
+     "english": "Could you help me, please? (polite)"
+    },
+    {
+     "target": "Ich hätte gern ein Doppelzimmer für zwei Nächte.",
+     "english": "I would like a double room for two nights. (hotel)"
+    },
+    {
+     "target": "Das wäre sehr nett, danke.",
+     "english": "That would be very kind, thanks."
+    },
+    {
+     "target": "Ich würde gern mit Karte zahlen.",
+     "english": "I would like to pay by card. (bank/shop)"
+    },
+    {
+     "target": "Du solltest heute früher ins Bett gehen.",
+     "english": "You should go to bed earlier today. (advice)"
     }
    ]
   },
@@ -224,7 +254,10 @@
    "being ill and feeling better",
    "war/hatte: states, places and symptoms",
    "modal past: konnte, musste, wollte",
-   "excuses and explanations: keine Zeit, kein Geld, krank"
+   "excuses and explanations: keine Zeit, kein Geld, krank",
+   "polite Konjunktiv II: könnte, wäre, hätte gern, würde gern",
+   "advice: sollen, du solltest / Sie sollten",
+   "hotel survival: das Doppelzimmer, das Einzelzimmer, die Rezeption"
   ],
   "mission": "Explain a day that went wrong: say where you were (war), what you had (hatte), what you wanted to do (wollte), what you had to do instead (musste) and what you could not do (konnte nicht). Five sentences, spoken aloud twice.",
   "exercises": [
@@ -289,7 +322,7 @@
   "story": "In the stairwell Lena is carrying a heavy bag for their neighbour Frau Sommer. Ben helps her, and afterwards Lena invites him for coffee at her place to say thank you.",
   "grammar": {
    "title": "Dative case: dem/der/den, mir/dir/ihm/ihr, mit/bei/von/zu/nach/aus",
-   "plainEnglish": "The dative answers the question 'to/for whom?' (wem?) — the receiver, not the thing. Articles change: der/das → dem, die → der, and plural die → den plus an -n on the noun if it does not end in -n or -s (den Kindern, den Freunden). Possessives follow the same pattern: meinem Vater, meiner Mutter, meinen Freunden. Pronouns: mir (to me), dir (to you), ihm (to him/it), ihr (to her), uns (to us), euch (to you all), ihnen (to them), Ihnen (to you, formal). Some verbs always take a dative person: helfen (Ich helfe dir), danken (Ich danke Ihnen), gefallen (Das gefällt mir), gehören (Das gehört mir) and gratulieren. With geben/zeigen the person (dative) comes before the thing (accusative): Ich gebe dem Mann das Buch; Ich gebe ihm das Buch. Six prepositions always take the dative: mit (with), bei (at someone's place), von (from/of), zu (to a person or place), nach (to a city/country, after), aus (from/out of): mit dem Bus, bei meiner Schwester, von Ben, zu Frau Sommer, nach Hamburg, aus München. Short forms you will hear constantly: zum (zu dem), zur (zu der), beim (bei dem), vom (von dem).",
+   "plainEnglish": "The dative answers the question 'to/for whom?' (wem?) — the receiver, not the thing. Articles change: der/das → dem, die → der, and plural die → den plus an -n on the noun if it does not end in -n or -s (den Kindern, den Freunden). Possessives follow the same pattern: meinem Vater, meiner Mutter, meinen Freunden. Pronouns: mir (to me), dir (to you), ihm (to him/it), ihr (to her), uns (to us), euch (to you all), ihnen (to them), Ihnen (to you, formal). Some verbs always take a dative person: helfen (Ich helfe dir), danken (Ich danke Ihnen), gefallen (Das gefällt mir), gehören (Das gehört mir) and gratulieren. With geben/zeigen the person (dative) comes before the thing (accusative): Ich gebe dem Mann das Buch; Ich gebe ihm das Buch. Six prepositions always take the dative: mit (with), bei (at someone's place), von (from/of), zu (to a person or place), nach (to a city/country, after), aus (from/out of): mit dem Bus, bei meiner Schwester, von Ben, zu Frau Sommer, nach Hamburg, aus München. Short forms you will hear constantly: zum (zu dem), zur (zu der), beim (bei dem), vom (von dem). Also at A2 — possession with names: a person's name takes -s, with no apostrophe: Lenas Buch (Lena's book), Bens Fahrrad. The everyday alternative is von + dative: das Buch von Lena, das Fahrrad von Ben — use von when the name already ends in -s/-x/-z (das Auto von Max) or for clarity. Survival dative: at the post office Ich schicke meiner Mutter ein Paket (I'm sending my mother a parcel); at a celebration Ich gratuliere dir zum Geburtstag! (Happy birthday! — gratulieren takes dative + zu); at the bank Können Sie mir bitte helfen? Meine Bankkarte ist kaputt.",
    "examples": [
     {
      "target": "Kannst du mir helfen? Die Tasche ist schwer.",
@@ -314,6 +347,22 @@
     {
      "target": "Am Wochenende besuchen wir meine Eltern in München und kommen am Sonntag aus München zurück.",
      "english": "At the weekend we visit my parents in Munich and come back from Munich on Sunday."
+    },
+    {
+     "target": "Das ist Lenas Buch, nicht Bens Buch.",
+     "english": "That is Lena's book, not Ben's book. (name + -s)"
+    },
+    {
+     "target": "Das Fahrrad von Ben steht vor dem Haus.",
+     "english": "Ben's bicycle is in front of the house. (von + dative)"
+    },
+    {
+     "target": "Ich schicke meiner Mutter ein Paket.",
+     "english": "I'm sending my mother a parcel. (post)"
+    },
+    {
+     "target": "Ich gratuliere dir zum Geburtstag!",
+     "english": "Happy birthday! (literally: I congratulate you)"
     }
    ]
   },
@@ -365,7 +414,9 @@
    "helping, thanking and giving: helfen, danken, geben, zeigen",
    "dative pronouns: mir, dir, ihm, ihr, uns, euch, ihnen",
    "prepositions with dative: mit, bei, von, zu, nach, aus",
-   "at someone's place: bei mir, bei dir, zu mir, zu ihr"
+   "at someone's place: bei mir, bei dir, zu mir, zu ihr",
+   "possession: Lenas Buch (name + -s) and das Buch von Lena",
+   "post and celebrations: das Paket schicken, gratulieren zum Geburtstag"
   ],
   "mission": "Play a giving scene: give three imaginary things to three people (Ich gebe meiner Mutter ..., Ich gebe ihm ..., Ich gebe dir ...), thank someone (Ich danke dir/Ihnen), and say who three things in your room belong to (Das gehört mir/meiner Schwester).",
   "exercises": [
@@ -430,7 +481,7 @@
   "story": "Lena is rearranging her flat before her family visits. Ben helps her move the sofa, the table and a picture — and every sentence needs a decision: is it already there, or is it going there?",
   "grammar": {
    "title": "Two-way prepositions in/an/auf: wo? (dative) or wohin? (accusative)",
-   "plainEnglish": "Three prepositions you already know can take two cases, and the case tells the story. Ask wo? (where is it, no movement) and use the dative: Das Buch liegt auf dem Tisch. Das Bild hängt an der Wand. Lena ist in der Küche. Ask wohin? (where to, movement towards a goal) and use the accusative: Ich lege das Buch auf den Tisch. Ich hänge das Bild an die Wand. Ben geht in die Küche. Verb pairs help you: liegen (to lie) vs. legen (to lay/put), stehen (to stand) vs. stellen (to put upright), hängen (to hang, state) vs. hängen (to hang up, movement) — the case after the preposition shows which meaning you want. Learn the short forms: im = in dem (im Garten, im Bett), am = an dem (am Fenster, am Tisch), ins = in das (ins Bett, ins Kino), ans = an das (ans Fenster). The same wo/wohin logic also works for über, unter, vor, hinter, neben and zwischen, which you will meet in descriptions of rooms: Der Stuhl steht neben dem Tisch; Ich stelle den Stuhl neben den Tisch.",
+   "plainEnglish": "Three prepositions you already know can take two cases, and the case tells the story. Ask wo? (where is it, no movement) and use the dative: Das Buch liegt auf dem Tisch. Das Bild hängt an der Wand. Lena ist in der Küche. Ask wohin? (where to, movement towards a goal) and use the accusative: Ich lege das Buch auf den Tisch. Ich hänge das Bild an die Wand. Ben geht in die Küche. Verb pairs help you: liegen (to lie) vs. legen (to lay/put), stehen (to stand) vs. stellen (to put upright), hängen (to hang, state) vs. hängen (to hang up, movement) — the case after the preposition shows which meaning you want. Learn the short forms: im = in dem (im Garten, im Bett), am = an dem (am Fenster, am Tisch), ins = in das (ins Bett, ins Kino), ans = an das (ans Fenster). The same wo/wohin logic also works for über, unter, vor, hinter, neben and zwischen, which you will meet in descriptions of rooms: Der Stuhl steht neben dem Tisch; Ich stelle den Stuhl neben den Tisch. Survival places: at the hotel Der Schlüssel liegt an der Rezeption (The key is at reception — wo? dative), Ich stelle meinen Koffer ins Doppelzimmer (wohin? accusative). At home, when something is broken: Die Waschmaschine ist kaputt, der Handwerker kommt am Freitag (The washing machine is broken, the repairman is coming on Friday). For the environment: Wir stellen die Flaschen in den Container (We put the bottles in the recycling container).",
    "examples": [
     {
      "target": "Das Sofa steht am Fenster.",
@@ -455,6 +506,18 @@
     {
      "target": "Häng das Bild bitte hier an die Wand.",
      "english": "Hang the picture here on the wall, please."
+    },
+    {
+     "target": "Der Schlüssel liegt an der Rezeption.",
+     "english": "The key is at reception. (hotel, wo? → dative)"
+    },
+    {
+     "target": "Stell deinen Koffer bitte ins Zimmer.",
+     "english": "Put your suitcase in the room, please. (wohin? → accusative)"
+    },
+    {
+     "target": "Die Waschmaschine ist kaputt. Der Handwerker kommt morgen.",
+     "english": "The washing machine is broken. The repairman is coming tomorrow."
     }
    ]
   },
@@ -506,7 +569,9 @@
    "rooms and furniture: Sofa, Tisch, Lampe, Bild, Fenster, Wand",
    "position verbs: liegen, stehen, hängen",
    "putting verbs: legen, stellen, hängen",
-   "wo/wohin with in, an, auf and short forms im, am, ins, ans"
+   "wo/wohin with in, an, auf and short forms im, am, ins, ans",
+   "hotel: die Rezeption, der Schlüssel, das Zimmer",
+   "home repairs: kaputt, der Handwerker"
   ],
   "mission": "Describe your room in eight sentences: say where five things are (wo? + dative: auf dem Tisch, an der Wand, im Regal) and where you put three things when you tidy up (wohin? + accusative: auf den Tisch, in den Schrank).",
   "exercises": [
@@ -566,7 +631,7 @@
   "story": "Lena needs a new bicycle for a trip with Ben. In the shop they compare colours, sizes and prices — and Ben has strong opinions about which bike is best.",
   "grammar": {
    "title": "Adjective endings (intro) and comparative/superlative: größer als, am größten",
-   "plainEnglish": "When an adjective stands directly before a noun, it takes an ending. After ein/eine (nominative): ein großer Mann, eine große Stadt, ein großes Haus — the ending copies the gender signal (großer/große/großes). In the accusative only the masculine changes: einen großen Mann, but eine große Stadt, ein großes Haus. After der/die/das the ending is simply -e in the nominative (der große Mann, die große Stadt, das große Haus) and -en for masculine accusative (den großen Mann). After sein there is no ending at all: Berlin ist groß. To compare, add -er and use als (than): Berlin ist größer als München; Dieses Fahrrad ist billiger als das rote Fahrrad. Many short adjectives add an umlaut: alt → älter, lang → länger, groß → größer. The superlative is am + adjective + -sten: am größten, am billigsten, am schnellsten; before a noun it is der/die/das größte. Three irregulars to memorise: gut → besser → am besten; viel → mehr → am meisten; gern → lieber → am liebsten (Ich fahre lieber mit dem Fahrrad).",
+   "plainEnglish": "When an adjective stands directly before a noun, it takes an ending. After ein/eine (nominative): ein großer Mann, eine große Stadt, ein großes Haus — the ending copies the gender signal (großer/große/großes). In the accusative only the masculine changes: einen großen Mann, but eine große Stadt, ein großes Haus. After der/die/das the ending is simply -e in the nominative (der große Mann, die große Stadt, das große Haus) and -en for masculine accusative (den großen Mann). After sein there is no ending at all: Berlin ist groß. To compare, add -er and use als (than): Berlin ist größer als München; Dieses Fahrrad ist billiger als das rote Fahrrad. Many short adjectives add an umlaut: alt → älter, lang → länger, groß → größer. The superlative is am + adjective + -sten: am größten, am billigsten, am schnellsten; before a noun it is der/die/das größte. Three irregulars to memorise: gut → besser → am besten; viel → mehr → am meisten; gern → lieber → am liebsten (Ich fahre lieber mit dem Fahrrad). Survival describing: size — Welche Größe haben Sie? (What size do you take? — clothes/shoes: Größe 42), Dieses Hemd ist zu groß, haben Sie es kleiner? Clean and dirty compare too: Die Küche ist sauber, aber das Bad ist schmutziger (The kitchen is clean, but the bathroom is dirtier). For nature and the environment: Die Luft auf dem Land ist sauberer als in der Stadt (The air in the countryside is cleaner than in the city).",
    "examples": [
     {
      "target": "Lena kauft ein neues Fahrrad.",
@@ -591,6 +656,18 @@
     {
      "target": "Ich fahre lieber mit dem Fahrrad als mit dem Bus.",
      "english": "I prefer cycling to taking the bus."
+    },
+    {
+     "target": "Welche Größe haben Sie? — Größe zweiundvierzig.",
+     "english": "What size do you take? — Size 42."
+    },
+    {
+     "target": "Das Zimmer ist sauber, aber das Bad ist schmutzig.",
+     "english": "The room is clean, but the bathroom is dirty."
+    },
+    {
+     "target": "Die Luft hier ist sauberer als in der Stadt.",
+     "english": "The air here is cleaner than in the city. (environment)"
     }
    ]
   },
@@ -642,7 +719,9 @@
    "colours and describing things: neu, groß, klein, teuer, billig",
    "comparing prices and sizes: größer als, billiger als",
    "superlatives: am größten, am besten, am liebsten",
-   "shopping for a bicycle, clothes and furniture"
+   "shopping for a bicycle, clothes and furniture",
+   "size: die Größe, zu groß/klein, kleiner",
+   "clean/dirty and environment: sauber, schmutzig, die Luft, die Natur"
   ],
   "mission": "Compare three real things — three cities, three phones or three foods. Say which is bigger/better/cheaper than the others (größer als), which is the best (am besten), and which you prefer (lieber / am liebsten). Six sentences minimum.",
   "exercises": [
@@ -707,7 +786,7 @@
   "story": "Lena and Ben are planning their trip to Hamburg, Ben's home city. Lena explains why she learns German every day, Ben tells her what he thinks of her German, and even rain cannot stop their walk.",
   "grammar": {
    "title": "Subordinate clauses weil/dass/wenn (verb-final) + deshalb/trotzdem",
-   "plainEnglish": "weil (because), dass (that) and wenn (when/if) start a subordinate clause, and in that clause the conjugated verb goes to the very end, after a comma: Ich lerne Deutsch, weil ich in Berlin arbeiten möchte. Ich finde, dass dein Deutsch schon sehr gut ist. Wenn ich Zeit habe, übe ich mit dir. With a modal or separable verb, the conjugated part is last: weil ich früh aufstehen muss. In relaxed speech you will often hear weil with normal word order ('weil ich bin müde') — understand it, but in exams and writing always use the verb-final form. deshalb (therefore/that's why) and trotzdem (nevertheless) work the opposite way: they start a main clause, so the verb comes right after them, in second position: Es regnet, trotzdem gehen wir spazieren. Ich bin müde, deshalb gehe ich früh ins Bett. Think of it as two families: weil/dass/wenn push the verb to the end; deshalb/trotzdem pull the verb next to them.",
+   "plainEnglish": "weil (because), dass (that) and wenn (when/if) start a subordinate clause, and in that clause the conjugated verb goes to the very end, after a comma: Ich lerne Deutsch, weil ich in Berlin arbeiten möchte. Ich finde, dass dein Deutsch schon sehr gut ist. Wenn ich Zeit habe, übe ich mit dir. With a modal or separable verb, the conjugated part is last: weil ich früh aufstehen muss. In relaxed speech you will often hear weil with normal word order ('weil ich bin müde') — understand it, but in exams and writing always use the verb-final form. deshalb (therefore/that's why) and trotzdem (nevertheless) work the opposite way: they start a main clause, so the verb comes right after them, in second position: Es regnet, trotzdem gehen wir spazieren. Ich bin müde, deshalb gehe ich früh ins Bett. Think of it as two families: weil/dass/wenn push the verb to the end; deshalb/trotzdem pull the verb next to them. Also at A2 — infinitive with zu: after versuchen (try), vergessen (forget), Lust haben (feel like), anfangen and es ist wichtig, the second verb goes to the end as zu + infinitive: Ich versuche, jeden Tag Deutsch zu sprechen. Ich habe vergessen, die Briefmarke zu kaufen. Hast du Lust, mit mir ins Kino zu gehen? Separable verbs put zu in the middle: Ich habe Lust, früh aufzustehen. Future plans: Futur I is werde/wirst/wird/werden + infinitive at the end: Ich werde nächstes Jahr eine Ausbildung machen. In speech, present tense + time word is just as common: Morgen fahre ich nach Hamburg. Planning chunks: Ich habe vor, ... zu ... (I intend to) and Ich plane, ... zu ...: Ich habe vor, im Sommer zu arbeiten. Dates use ordinal numbers with am + -ten (1st–19th) or -sten (20th+): am dritten Mai (on 3 May), am ersten Januar, am zwanzigsten Dezember; ask Wann hast du Geburtstag? — Am dritten Mai. Media/environment opinions: Ich finde, dass wir die Umwelt schützen müssen (I think we must protect the environment).",
    "examples": [
     {
      "target": "Ich lerne jeden Tag Deutsch, weil ich in Berlin arbeiten möchte.",
@@ -732,6 +811,34 @@
     {
      "target": "Ich bin müde, deshalb gehe ich früh ins Bett.",
      "english": "I am tired, so I am going to bed early."
+    },
+    {
+     "target": "Ich versuche, jeden Tag ein bisschen Deutsch zu sprechen.",
+     "english": "I try to speak a little German every day. (versuchen + zu)"
+    },
+    {
+     "target": "Ich habe vergessen, eine Briefmarke zu kaufen.",
+     "english": "I forgot to buy a stamp. (post, vergessen + zu)"
+    },
+    {
+     "target": "Hast du Lust, am Samstag mit mir zu feiern?",
+     "english": "Do you feel like celebrating with me on Saturday? (Lust haben + zu)"
+    },
+    {
+     "target": "Ich werde nächstes Jahr in Berlin arbeiten.",
+     "english": "I will work in Berlin next year. (Futur I: werde + infinitive)"
+    },
+    {
+     "target": "Ich habe vor, im Sommer ein Praktikum zu machen.",
+     "english": "I intend to do an internship in summer. (vorhaben + zu, work)"
+    },
+    {
+     "target": "Mein Geburtstag ist am dritten Mai.",
+     "english": "My birthday is on 3 May. (ordinal date)"
+    },
+    {
+     "target": "Ich finde, dass wir die Umwelt schützen müssen.",
+     "english": "I think we must protect the environment."
     }
    ]
   },
@@ -783,7 +890,11 @@
    "reasons and explanations with weil",
    "opinions: Ich finde/denke/glaube, dass ...",
    "plans and conditions with wenn",
-   "connectors deshalb (therefore) and trotzdem (nevertheless)"
+   "connectors deshalb (therefore) and trotzdem (nevertheless)",
+   "infinitive with zu: versuchen/vergessen/Lust haben zu",
+   "future plans: Futur I werde + infinitive, vorhaben/planen zu",
+   "ordinal dates: am dritten Mai, am ersten Januar",
+   "environment and media opinions: die Umwelt, die Nachrichten"
   ],
   "mission": "Give your opinion and your reasons: say three things you think (Ich finde, dass ...), two reasons why you learn German (weil ...), one plan for good weather (Wenn ..., dann ...), and one thing you do despite a problem (trotzdem).",
   "exercises": [
@@ -848,7 +959,7 @@
   "story": "The Hamburg trip is booked. Lena is looking forward to it, Ben asks about her interests, and she remembers her first day in Berlin — nervous, new, and helped by a friendly neighbour.",
   "grammar": {
    "title": "Reflexive verbs (sich freuen, sich interessieren für, sich erinnern an) + verbs with prepositions",
-   "plainEnglish": "Reflexive verbs carry a little pronoun that points back at the subject: ich → mich, du → dich, er/sie/es → sich, wir → uns, ihr → euch, sie/Sie → sich. The pronoun sits right after the conjugated verb: Ich freue mich. Freust du dich? Wir beeilen uns. Many reflexive verbs come with a fixed preposition that you must learn as one team, including its case: sich freuen auf + accusative (looking forward to something in the future), sich freuen über + accusative (happy about something now or past), sich interessieren für + accusative, sich erinnern an + accusative. The same teamwork applies to non-reflexive verbs with prepositions: warten auf + accusative (Ich warte auf den Bus), denken an + accusative, sprechen über + accusative, träumen von + dative. Never translate the preposition from English — learn the whole chunk: 'sich interessieren für Geschichte' is one building block. Useful reflexives for everyday life: sich fühlen (to feel), sich treffen mit + dative (to meet someone), sich beeilen (to hurry), sich setzen (to sit down). When the thing is already known, German often replaces preposition + it with a da-word: Darüber freue ich mich (I am happy about that), Darauf warte ich (I am waiting for that).",
+   "plainEnglish": "Reflexive verbs carry a little pronoun that points back at the subject: ich → mich, du → dich, er/sie/es → sich, wir → uns, ihr → euch, sie/Sie → sich. The pronoun sits right after the conjugated verb: Ich freue mich. Freust du dich? Wir beeilen uns. Many reflexive verbs come with a fixed preposition that you must learn as one team, including its case: sich freuen auf + accusative (looking forward to something in the future), sich freuen über + accusative (happy about something now or past), sich interessieren für + accusative, sich erinnern an + accusative. The same teamwork applies to non-reflexive verbs with prepositions: warten auf + accusative (Ich warte auf den Bus), denken an + accusative, sprechen über + accusative, träumen von + dative. Never translate the preposition from English — learn the whole chunk: 'sich interessieren für Geschichte' is one building block. Useful reflexives for everyday life: sich fühlen (to feel), sich treffen mit + dative (to meet someone), sich beeilen (to hurry), sich setzen (to sit down). When the thing is already known, German often replaces preposition + it with a da-word: Darüber freue ich mich (I am happy about that), Darauf warte ich (I am waiting for that). Feelings and health: sich fühlen (to feel) — Wie fühlst du dich? Ich fühle mich heute nicht gut. Fear is die Angst with haben vor + dative: Ich habe Angst vor Hunden (I'm afraid of dogs). Work and environment interests: Ich interessiere mich für Computer und für die Umwelt (I'm interested in computers and the environment). Weather feelings: Wenn es regnet, fühle ich mich müde; wenn es schneit, freue ich mich.",
    "examples": [
     {
      "target": "Ich freue mich auf unsere Reise nach Hamburg.",
@@ -873,6 +984,18 @@
     {
      "target": "Ben trifft sich heute mit Lena.",
      "english": "Ben is meeting Lena today."
+    },
+    {
+     "target": "Wie fühlst du dich heute? — Ich fühle mich gut.",
+     "english": "How do you feel today? — I feel good. (sich fühlen)"
+    },
+    {
+     "target": "Ich habe Angst vor dem Zahnarzt.",
+     "english": "I'm afraid of the dentist. (Angst haben vor + dative)"
+    },
+    {
+     "target": "Sie interessiert sich für die Umwelt und die Natur.",
+     "english": "She is interested in the environment and nature."
     }
    ]
   },
@@ -924,7 +1047,9 @@
    "feelings: sich freuen, sich fühlen, nervös, glücklich",
    "interests and hobbies: sich interessieren für",
    "memories: sich erinnern an, der erste Tag",
-   "verb + preposition teams: warten auf, sprechen über, träumen von"
+   "verb + preposition teams: warten auf, sprechen über, träumen von",
+   "feelings: sich fühlen, die Angst haben vor",
+   "environment: die Umwelt, die Natur, regnen, schneien"
   ],
   "mission": "Talk about yourself for one minute: one thing you are looking forward to (sich freuen auf), one thing you are happy about (sich freuen über), one interest (sich interessieren für), one memory (sich erinnern an) and one dream (träumen von).",
   "exercises": [
@@ -989,7 +1114,7 @@
   "story": "On the train to Hamburg, Lena and Ben play exam: Ben reads announcements and messages aloud, Lena answers, writes a message to Frau Sommer, and together they plan their first day in Hamburg. Lena is ready for the real A2 test.",
   "grammar": {
    "title": "Review: A2 can-dos and Goethe-style mock tasks",
-   "plainEnglish": "A2 means you can handle everyday life in German, and the Goethe-Zertifikat A2 tests it in four parts. Hören (listening): short announcements, messages and conversations — listen for who, where, when and how much. Lesen (reading): notices, messages, emails and short articles — find the key information, do not translate every word. Schreiben (writing): a short message (SMS) and a short email, about 40 words each, with greeting, three content points and a friendly closing. Sprechen (speaking): ask and answer questions about yourself, talk briefly about a topic, and plan something together with your partner (machen wir ...? / Ich schlage vor, dass ...). Your A2 grammar toolkit: Perfekt for the spoken past, war/hatte/konnte/musste/wollte, dative with helfen/geben and mit/bei/von/zu/nach/aus, wo/wohin with in/an/auf, adjective endings and comparisons (größer als, am größten), weil/dass/wenn with the verb at the end, deshalb/trotzdem, and reflexive verbs with their prepositions. In the mock below, work like in the exam: read or listen once, answer, then check.",
+   "plainEnglish": "A2 means you can handle everyday life in German, and the Goethe-Zertifikat A2 tests it in four parts. Hören (listening): short announcements, messages and conversations — listen for who, where, when and how much. Lesen (reading): notices, messages, emails and short articles — find the key information, do not translate every word. Schreiben (writing): a short message (SMS) and a short email, about 40 words each, with greeting, three content points and a friendly closing. Sprechen (speaking): ask and answer questions about yourself, talk briefly about a topic, and plan something together with your partner (machen wir ...? / Ich schlage vor, dass ...). Your A2 grammar toolkit: Perfekt for the spoken past, war/hatte/konnte/musste/wollte, dative with helfen/geben and mit/bei/von/zu/nach/aus, wo/wohin with in/an/auf, adjective endings and comparisons (größer als, am größten), weil/dass/wenn with the verb at the end, deshalb/trotzdem, and reflexive verbs with their prepositions. In the mock below, work like in the exam: read or listen once, answer, then check. Goethe-Zertifikat A2 exam format (learn this exactly): four modules — Hören (listening, about 30 minutes, 4 parts, 25 tasks), Lesen (reading, 30 minutes, 4 parts, 25 tasks), Schreiben (writing, 30 minutes, 2 short texts of about 40 words each) and Sprechen (speaking, about 15 minutes, 3 parts: ask/answer questions, talk about a topic, plan something together). Each module is worth 25 points, so the total is 100 points. Pass rule: you pass with at least 60 out of 100 points overall (60/100). Score your mock the same way: 25 + 25 + 25 + 25 = 100, and check whether you reach 60.",
    "examples": [
     {
      "target": "Achtung: Der Zug nach Hamburg fährt heute von Gleis 5 ab.",
@@ -1014,6 +1139,14 @@
     {
      "target": "Könnten Sie mir bitte helfen?",
      "english": "Could you help me, please? (polite formal request)"
+    },
+    {
+     "target": "Die Prüfung hat vier Teile: Hören, Lesen, Schreiben und Sprechen.",
+     "english": "The exam has four parts: listening, reading, writing and speaking."
+    },
+    {
+     "target": "Man braucht sechzig von hundert Punkten.",
+     "english": "You need sixty out of a hundred points. (pass rule 60/100)"
     }
    ]
   },
@@ -1065,7 +1198,9 @@
    "full A2 review: past, dative, comparisons, reasons",
    "exam listening: announcements, platforms, times, prices",
    "exam writing: short message and email with greeting and closing",
-   "exam speaking: questions, a topic talk, planning together"
+   "exam speaking: questions, a topic talk, planning together",
+   "Goethe-Zertifikat A2 format: Hören/Lesen/Schreiben/Sprechen, pass at 60/100",
+   "survival review: hotel, post, bank, celebrations, media, environment, work"
   ],
   "mission": "Full mock: (1) Listening — a partner reads three short announcements; note who/where/when. (2) Reading — read a short message and answer three questions. (3) Writing — write a 40-word message: thank a friend, say where you were, suggest a meeting. (4) Speaking — plan a day trip with a partner in two minutes, using weil, deshalb and Ich schlage vor, dass ...",
   "exercises": [

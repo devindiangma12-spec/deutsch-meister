@@ -90,10 +90,14 @@ export function activitiesFor(lang: LangCode): Activity[] {
   const out: Activity[] = [];
 
   const vocabUpTo = (unitIdx: number) => {
-    const level = unitIdx < 8 ? "A1" : "A2";
-    const pool = words.filter((w) => level === "A2" || w.level === "A1");
-    // Prefer this unit's themes when they match vocab themes loosely.
-    return pool.length >= 12 ? pool : words;
+    // Serial guarantee: an activity only draws words from the share of the
+    // course already reached — A1 unit k gets the first (k+1)/8 of A1 words,
+    // A2 unit k gets all A1 + first (k-7)/8 of A2. B1+ words never leak in.
+    const a1 = words.filter((w) => w.level === "A1");
+    const a2 = words.filter((w) => w.level === "A2");
+    if (unitIdx < 0) return a1.slice(0, 60); // pre-A1 on-ramp: first words only
+    if (unitIdx < 8) return a1.slice(0, Math.max(40, Math.ceil((a1.length * (unitIdx + 1)) / 8)));
+    return [...a1, ...a2.slice(0, Math.ceil((a2.length * (unitIdx - 7)) / 8))];
   };
 
   function build(typeIdx: number, unitIdx: number, unit: any, slot: number): Activity {

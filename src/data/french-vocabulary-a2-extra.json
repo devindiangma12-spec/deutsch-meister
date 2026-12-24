@@ -42,7 +42,7 @@
   {
     "id": "l-itineraire",
     "french": "l'itinéraire",
-    "english": "itinerary/route",
+    "english": "itinerary/route (m)",
     "example": "Nous avons préparé un itinéraire pour visiter la région.",
     "level": "A2",
     "theme": "Travel"
@@ -58,7 +58,7 @@
   {
     "id": "l-arrivee",
     "french": "l'arrivée",
-    "english": "arrival",
+    "english": "arrival (f)",
     "example": "À l'arrivée, nous avons pris un taxi.",
     "level": "A2",
     "theme": "Travel"
@@ -74,7 +74,7 @@
   {
     "id": "l-aller-simple",
     "french": "l'aller simple",
-    "english": "one-way ticket",
+    "english": "one-way ticket (m)",
     "example": "Un aller simple pour Paris, s'il vous plaît.",
     "level": "A2",
     "theme": "Travel"
@@ -82,7 +82,7 @@
   {
     "id": "l-aller-retour",
     "french": "l'aller-retour",
-    "english": "return ticket",
+    "english": "return ticket (m)",
     "example": "Un aller-retour coûte moins cher que deux billets.",
     "level": "A2",
     "theme": "Travel"
@@ -114,7 +114,7 @@
   {
     "id": "l-horaire",
     "french": "l'horaire",
-    "english": "timetable/schedule",
+    "english": "timetable/schedule (m)",
     "example": "Regarde l'horaire des bus avant de partir.",
     "level": "A2",
     "theme": "Travel"
@@ -146,7 +146,7 @@
   {
     "id": "l-etranger",
     "french": "l'étranger",
-    "english": "abroad/foreigner",
+    "english": "abroad/foreigner (m)",
     "example": "Elle habite à l'étranger depuis deux ans.",
     "level": "A2",
     "theme": "Travel"
@@ -218,7 +218,7 @@
   {
     "id": "l-ocean",
     "french": "l'océan",
-    "english": "ocean",
+    "english": "ocean (m)",
     "example": "L'océan est immense et magnifique.",
     "level": "A2",
     "theme": "Travel"
@@ -325,7 +325,7 @@
   {
     "id": "l-atterrissage",
     "french": "l'atterrissage",
-    "english": "landing",
+    "english": "landing (m)",
     "example": "L'atterrissage à Paris s'est bien passé.",
     "level": "A2",
     "theme": "Travel"
@@ -349,7 +349,7 @@
   {
     "id": "l-autoroute",
     "french": "l'autoroute",
-    "english": "motorway/highway",
+    "english": "motorway/highway (f)",
     "example": "Nous prenons l'autoroute pour aller plus vite.",
     "level": "A2",
     "theme": "Travel"
@@ -365,7 +365,7 @@
   {
     "id": "l-essence",
     "french": "l'essence",
-    "english": "petrol/gasoline",
+    "english": "petrol/gasoline (f)",
     "example": "La voiture n'a presque plus d'essence.",
     "level": "A2",
     "theme": "Travel"
@@ -413,7 +413,7 @@
   {
     "id": "l-embouteillage",
     "french": "l'embouteillage",
-    "english": "traffic jam",
+    "english": "traffic jam (m)",
     "example": "Nous sommes bloqués dans un embouteillage.",
     "level": "A2",
     "theme": "Travel",
@@ -656,7 +656,7 @@
   {
     "id": "l-emploi",
     "french": "l'emploi",
-    "english": "job/employment",
+    "english": "job/employment (m)",
     "example": "Il cherche un emploi depuis trois mois.",
     "level": "A2",
     "theme": "Work"
@@ -680,7 +680,7 @@
   {
     "id": "l-entretien-d-embauche",
     "french": "l'entretien d'embauche",
-    "english": "job interview",
+    "english": "job interview (m)",
     "example": "Son entretien d'embauche est demain matin.",
     "level": "A2",
     "theme": "Work"
@@ -712,7 +712,7 @@
   {
     "id": "l-offre-d-emploi",
     "french": "l'offre d'emploi",
-    "english": "job offer/job advert",
+    "english": "job offer/job advert (f)",
     "example": "J'ai vu une offre d'emploi intéressante sur Internet.",
     "level": "A2",
     "theme": "Work"
@@ -720,7 +720,7 @@
   {
     "id": "l-annonce",
     "french": "l'annonce",
-    "english": "advertisement/ad",
+    "english": "advertisement/ad (f)",
     "example": "Elle a lu l'annonce dans le journal.",
     "level": "A2",
     "theme": "Work"
@@ -779,7 +779,7 @@
   {
     "id": "l-objectif",
     "french": "l'objectif",
-    "english": "objective/goal",
+    "english": "objective/goal (m)",
     "example": "Notre objectif est de finir le projet en juin.",
     "level": "A2",
     "theme": "Work"
@@ -795,7 +795,7 @@
   {
     "id": "les-heures-supplementaires",
     "french": "les heures supplémentaires",
-    "english": "overtime",
+    "english": "overtime (f pl)",
     "example": "Il fait souvent des heures supplémentaires le soir.",
     "level": "A2",
     "theme": "Work"
@@ -811,7 +811,7 @@
   {
     "id": "les-conges-payes",
     "french": "les congés payés",
-    "english": "paid leave",
+    "english": "paid leave (m pl)",
     "example": "Les congés payés sont importants pour se reposer.",
     "level": "A2",
     "theme": "Work"
@@ -867,7 +867,7 @@
   {
     "id": "l-experience",
     "french": "l'expérience",
-    "english": "experience",
+    "english": "experience (f)",
     "example": "Il a cinq ans d'expérience dans ce métier.",
     "level": "A2",
     "theme": "Work"
@@ -875,7 +875,7 @@
   {
     "id": "l-usine",
     "french": "l'usine",
-    "english": "factory",
+    "english": "factory (f)",
     "example": "L'usine produit des voitures électriques.",
     "level": "A2",
     "theme": "Work"
@@ -883,7 +883,7 @@
   {
     "id": "l-atelier",
     "french": "l'atelier",
-    "english": "workshop",
+    "english": "workshop (m)",
     "example": "Les ouvriers travaillent dans un grand atelier.",
     "level": "A2",
     "theme": "Work"
@@ -907,7 +907,7 @@
   {
     "id": "l-industrie",
     "french": "l'industrie",
-    "english": "industry",
+    "english": "industry (f)",
     "example": "L'industrie automobile emploie beaucoup de gens.",
     "level": "A2",
     "theme": "Work"
@@ -1246,7 +1246,7 @@
   {
     "id": "l-augmentation",
     "french": "l'augmentation",
-    "english": "raise/increase",
+    "english": "raise/increase (f)",
     "example": "Elle a demandé une augmentation à son patron.",
     "level": "A2",
     "theme": "Work"
@@ -1278,7 +1278,7 @@
   {
     "id": "l-ouvrier",
     "french": "l'ouvrier",
-    "english": "worker",
+    "english": "worker (m)",
     "example": "Les ouvriers construisent un nouveau pont.",
     "level": "A2",
     "theme": "Work"
@@ -1286,7 +1286,7 @@
   {
     "id": "l-agriculteur",
     "french": "l'agriculteur",
-    "english": "farmer",
+    "english": "farmer (m)",
     "example": "L'agriculteur se lève très tôt le matin.",
     "level": "A2",
     "theme": "Work"
@@ -1334,7 +1334,7 @@
   {
     "id": "les-charges",
     "french": "les charges",
-    "english": "service charges/utilities costs",
+    "english": "service charges/utilities costs (f pl)",
     "example": "Le loyer comprend les charges de chauffage.",
     "level": "A2",
     "theme": "Housing"
@@ -1358,7 +1358,7 @@
   {
     "id": "l-immeuble",
     "french": "l'immeuble",
-    "english": "building/block of flats",
+    "english": "building/block of flats (m)",
     "example": "Notre immeuble a six étages.",
     "level": "A2",
     "theme": "Housing"
@@ -1412,7 +1412,7 @@
   {
     "id": "l-etagere",
     "french": "l'étagère",
-    "english": "shelf",
+    "english": "shelf (f)",
     "example": "Mets les livres sur l'étagère du salon.",
     "level": "A2",
     "theme": "Housing"
@@ -1420,7 +1420,7 @@
   {
     "id": "l-oreiller",
     "french": "l'oreiller",
-    "english": "pillow",
+    "english": "pillow (m)",
     "example": "Cet oreiller est trop mou pour moi.",
     "level": "A2",
     "theme": "Housing"
@@ -1476,7 +1476,7 @@
   {
     "id": "l-ascenseur",
     "french": "l'ascenseur",
-    "english": "lift/elevator",
+    "english": "lift/elevator (m)",
     "example": "L'ascenseur est en panne, prenons l'escalier.",
     "level": "A2",
     "theme": "Housing"
@@ -1500,7 +1500,7 @@
   {
     "id": "l-evier",
     "french": "l'évier",
-    "english": "sink (kitchen)",
+    "english": "sink (kitchen) (m)",
     "example": "Lave les assiettes dans l'évier.",
     "level": "A2",
     "theme": "Housing"
@@ -1567,7 +1567,7 @@
   {
     "id": "l-aspirateur",
     "french": "l'aspirateur",
-    "english": "vacuum cleaner",
+    "english": "vacuum cleaner (m)",
     "example": "Passe l'aspirateur dans le salon, s'il te plaît.",
     "level": "A2",
     "theme": "Housing"
@@ -1911,7 +1911,7 @@
   {
     "id": "l-allergie",
     "french": "l'allergie",
-    "english": "allergy",
+    "english": "allergy (f)",
     "example": "Elle a une allergie aux arachides.",
     "level": "A2",
     "theme": "Health"
@@ -1935,7 +1935,7 @@
   {
     "id": "l-operation",
     "french": "l'opération",
-    "english": "operation/surgery",
+    "english": "operation/surgery (f)",
     "example": "L'opération du genou a bien réussi.",
     "level": "A2",
     "theme": "Health"
@@ -1951,7 +1951,7 @@
   {
     "id": "l-ordonnance",
     "french": "l'ordonnance",
-    "english": "prescription",
+    "english": "prescription (f)",
     "example": "Le médecin m'a donné une ordonnance.",
     "level": "A2",
     "theme": "Health"
@@ -1983,7 +1983,7 @@
   {
     "id": "les-urgences",
     "french": "les urgences",
-    "english": "emergency department",
+    "english": "emergency department (f pl)",
     "example": "Après l'accident, il est allé aux urgences.",
     "level": "A2",
     "theme": "Health"
@@ -1991,7 +1991,7 @@
   {
     "id": "l-ambulance",
     "french": "l'ambulance",
-    "english": "ambulance",
+    "english": "ambulance (f)",
     "example": "L'ambulance est arrivée en dix minutes.",
     "level": "A2",
     "theme": "Health"
@@ -2023,7 +2023,7 @@
   {
     "id": "l-assurance-maladie",
     "french": "l'assurance maladie",
-    "english": "health insurance",
+    "english": "health insurance (f)",
     "example": "L'assurance maladie rembourse une partie des soins.",
     "level": "A2",
     "theme": "Health"
@@ -2047,7 +2047,7 @@
   {
     "id": "l-activite-physique",
     "french": "l'activité physique",
-    "english": "physical activity",
+    "english": "physical activity (f)",
     "example": "L'activité physique régulière est bonne pour le cœur.",
     "level": "A2",
     "theme": "Health"
@@ -2111,7 +2111,7 @@
   {
     "id": "l-estomac",
     "french": "l'estomac",
-    "english": "stomach",
+    "english": "stomach (m)",
     "example": "Après un gros repas, l'estomac est plein.",
     "level": "A2",
     "theme": "Health"
@@ -2135,7 +2135,7 @@
   {
     "id": "l-os",
     "french": "l'os",
-    "english": "bone",
+    "english": "bone (m)",
     "example": "Il s'est cassé un os du pied.",
     "level": "A2",
     "theme": "Health"
@@ -2365,7 +2365,7 @@
   {
     "id": "l-ecran",
     "french": "l'écran",
-    "english": "screen",
+    "english": "screen (m)",
     "example": "L'écran de mon ordinateur est cassé.",
     "level": "A2",
     "theme": "Media & Phone"
@@ -2381,7 +2381,7 @@
   {
     "id": "l-imprimante",
     "french": "l'imprimante",
-    "english": "printer",
+    "english": "printer (f)",
     "example": "L'imprimante du bureau n'a plus de papier.",
     "level": "A2",
     "theme": "Media & Phone"
@@ -2389,7 +2389,7 @@
   {
     "id": "l-application",
     "french": "l'application",
-    "english": "app/application",
+    "english": "app/application (f)",
     "example": "Cette application aide à apprendre le français.",
     "level": "A2",
     "theme": "Media & Phone",
@@ -2432,7 +2432,7 @@
   {
     "id": "les-reseaux-sociaux",
     "french": "les réseaux sociaux",
-    "english": "social media/networks",
+    "english": "social media/networks (m pl)",
     "example": "Elle passe trop de temps sur les réseaux sociaux.",
     "level": "A2",
     "theme": "Media & Phone"
@@ -2456,7 +2456,7 @@
   {
     "id": "l-abonne",
     "french": "l'abonné",
-    "english": "subscriber/follower",
+    "english": "subscriber/follower (m)",
     "example": "Cette chaîne a un million d'abonnés.",
     "level": "A2",
     "theme": "Media & Phone"
@@ -2499,7 +2499,7 @@
   {
     "id": "les-ecouteurs",
     "french": "les écouteurs",
-    "english": "earphones",
+    "english": "earphones (m pl)",
     "example": "Il écoute de la musique avec ses écouteurs.",
     "level": "A2",
     "theme": "Media & Phone"
@@ -2515,7 +2515,7 @@
   {
     "id": "l-appareil-photo",
     "french": "l'appareil photo",
-    "english": "camera",
+    "english": "camera (m)",
     "example": "Elle prend des photos avec son appareil photo.",
     "level": "A2",
     "theme": "Media & Phone"
@@ -2555,7 +2555,7 @@
   {
     "id": "les-informations",
     "french": "les informations",
-    "english": "news",
+    "english": "news (f pl)",
     "example": "Les informations commencent à vingt heures.",
     "level": "A2",
     "theme": "Media & Phone",
@@ -2566,7 +2566,7 @@
   {
     "id": "l-article",
     "french": "l'article",
-    "english": "article",
+    "english": "article (m)",
     "example": "J'ai lu un article sur le climat ce matin.",
     "level": "A2",
     "theme": "Media & Phone"
@@ -2593,7 +2593,7 @@
   {
     "id": "l-emission",
     "french": "l'émission",
-    "english": "programme/show",
+    "english": "programme/show (f)",
     "example": "Cette émission parle de cuisine française.",
     "level": "A2",
     "theme": "Media & Phone"
@@ -2617,7 +2617,7 @@
   {
     "id": "l-interview",
     "french": "l'interview",
-    "english": "interview",
+    "english": "interview (f)",
     "example": "J'ai écouté une interview du chanteur à la radio.",
     "level": "A2",
     "theme": "Media & Phone"
@@ -2689,7 +2689,7 @@
   {
     "id": "les-donnees",
     "french": "les données",
-    "english": "data",
+    "english": "data (f pl)",
     "example": "Protège tes données personnelles en ligne.",
     "level": "A2",
     "theme": "Media & Phone"
@@ -2865,7 +2865,7 @@
   {
     "id": "l-epicerie",
     "french": "l'épicerie",
-    "english": "grocery shop",
+    "english": "grocery shop (f)",
     "example": "L'épicerie du village ferme tard le soir.",
     "level": "A2",
     "theme": "Shopping & Services"
@@ -2932,7 +2932,7 @@
   {
     "id": "les-especes",
     "french": "les espèces",
-    "english": "cash",
+    "english": "cash (f pl)",
     "example": "Je paie en espèces au marché.",
     "level": "A2",
     "theme": "Shopping & Services",
@@ -2967,7 +2967,7 @@
   {
     "id": "l-echange",
     "french": "l'échange",
-    "english": "exchange",
+    "english": "exchange (m)",
     "example": "L'échange du pantalon est possible avec le reçu.",
     "level": "A2",
     "theme": "Shopping & Services"
@@ -3007,7 +3007,7 @@
   {
     "id": "l-offre-speciale",
     "french": "l'offre spéciale",
-    "english": "special offer",
+    "english": "special offer (f)",
     "example": "Il y a une offre spéciale sur les chaussures cette semaine.",
     "level": "A2",
     "theme": "Shopping & Services",
@@ -3074,7 +3074,7 @@
   {
     "id": "les-economies",
     "french": "les économies",
-    "english": "savings",
+    "english": "savings (f pl)",
     "example": "Elle utilise ses économies pour acheter une voiture.",
     "level": "A2",
     "theme": "Shopping & Services"
@@ -3106,7 +3106,7 @@
   {
     "id": "l-assurance",
     "french": "l'assurance",
-    "english": "insurance",
+    "english": "insurance (f)",
     "example": "Une assurance protège ta maison et ta voiture.",
     "level": "A2",
     "theme": "Shopping & Services"
@@ -3146,7 +3146,7 @@
   {
     "id": "l-electricien",
     "french": "l'électricien",
-    "english": "electrician",
+    "english": "electrician (m)",
     "example": "L'électricien installe de nouvelles lampes.",
     "level": "A2",
     "theme": "Shopping & Services"
@@ -3178,7 +3178,7 @@
   {
     "id": "l-artisan",
     "french": "l'artisan",
-    "english": "craftsman/tradesperson",
+    "english": "craftsman/tradesperson (m)",
     "example": "Cet artisan fabrique des meubles en bois.",
     "level": "A2",
     "theme": "Shopping & Services"
@@ -3418,7 +3418,7 @@
   {
     "id": "l-environnement",
     "french": "l'environnement",
-    "english": "environment",
+    "english": "environment (m)",
     "example": "Protéger l'environnement est important pour l'avenir.",
     "level": "A2",
     "theme": "Nature & Environment"
@@ -3442,7 +3442,7 @@
   {
     "id": "l-eclair",
     "french": "l'éclair",
-    "english": "lightning flash",
+    "english": "lightning flash (m)",
     "example": "Un éclair a illuminé le ciel pendant l'orage.",
     "level": "A2",
     "theme": "Nature & Environment"
@@ -3458,7 +3458,7 @@
   {
     "id": "l-arc-en-ciel",
     "french": "l'arc-en-ciel",
-    "english": "rainbow",
+    "english": "rainbow (m)",
     "example": "Après la pluie, un arc-en-ciel apparaît dans le ciel.",
     "level": "A2",
     "theme": "Nature & Environment"
@@ -3474,7 +3474,7 @@
   {
     "id": "l-inondation",
     "french": "l'inondation",
-    "english": "flood",
+    "english": "flood (f)",
     "example": "L'inondation a fermé les routes du village.",
     "level": "A2",
     "theme": "Nature & Environment"
@@ -3594,7 +3594,7 @@
   {
     "id": "l-air",
     "french": "l'air",
-    "english": "air",
+    "english": "air (m)",
     "example": "L'air de la montagne est pur et frais.",
     "level": "A2",
     "theme": "Nature & Environment"
@@ -3634,7 +3634,7 @@
   {
     "id": "l-electricite",
     "french": "l'électricité",
-    "english": "electricity",
+    "english": "electricity (f)",
     "example": "L'électricité vient aussi du soleil et du vent.",
     "level": "A2",
     "theme": "Nature & Environment"
@@ -3642,7 +3642,7 @@
   {
     "id": "l-energie",
     "french": "l'énergie",
-    "english": "energy",
+    "english": "energy (f)",
     "example": "Économiser l'énergie aide la planète.",
     "level": "A2",
     "theme": "Nature & Environment"
@@ -3650,7 +3650,7 @@
   {
     "id": "l-espece",
     "french": "l'espèce",
-    "english": "species",
+    "english": "species (f)",
     "example": "Cette espèce d'oiseau devient rare.",
     "level": "A2",
     "theme": "Nature & Environment"
@@ -3930,7 +3930,7 @@
   {
     "id": "l-inquietude",
     "french": "l'inquiétude",
-    "english": "worry/anxiety",
+    "english": "worry/anxiety (f)",
     "example": "L'inquiétude l'empêche de dormir avant l'examen.",
     "level": "A2",
     "theme": "Feelings & Personality"
@@ -3954,7 +3954,7 @@
   {
     "id": "l-amour",
     "french": "l'amour",
-    "english": "love",
+    "english": "love (m)",
     "example": "L'amour rend les gens plus patients.",
     "level": "A2",
     "theme": "Feelings & Personality"
@@ -3962,7 +3962,7 @@
   {
     "id": "l-amitie",
     "french": "l'amitié",
-    "english": "friendship",
+    "english": "friendship (f)",
     "example": "Leur amitié dure depuis l'école primaire.",
     "level": "A2",
     "theme": "Feelings & Personality"
@@ -3994,7 +3994,7 @@
   {
     "id": "l-humour",
     "french": "l'humour",
-    "english": "humour",
+    "english": "humour (m)",
     "example": "Son humour fait rire toute la classe.",
     "level": "A2",
     "theme": "Feelings & Personality"
@@ -4010,7 +4010,7 @@
   {
     "id": "l-humeur",
     "french": "l'humeur",
-    "english": "mood",
+    "english": "mood (f)",
     "example": "Son humeur change quand il fait beau.",
     "level": "A2",
     "theme": "Feelings & Personality"
@@ -4034,7 +4034,7 @@
   {
     "id": "l-habitude",
     "french": "l'habitude",
-    "english": "habit",
+    "english": "habit (f)",
     "example": "Courir le matin est une bonne habitude.",
     "level": "A2",
     "theme": "Feelings & Personality"
@@ -4058,7 +4058,7 @@
   {
     "id": "l-opinion",
     "french": "l'opinion",
-    "english": "opinion",
+    "english": "opinion (f)",
     "example": "Chacun peut donner son opinion calmement.",
     "level": "A2",
     "theme": "Feelings & Personality"
@@ -4066,7 +4066,7 @@
   {
     "id": "l-idee",
     "french": "l'idée",
-    "english": "idea",
+    "english": "idea (f)",
     "example": "C'est une très bonne idée pour le week-end.",
     "level": "A2",
     "theme": "Feelings & Personality"
@@ -4218,7 +4218,7 @@
   },
   {
     "id": "joyeux",
-    "french": "joyeux",
+    "french": "joyeux/joyeuse",
     "english": "joyful/cheerful",
     "example": "C'est un enfant joyeux et sociable.",
     "level": "A2",
@@ -4226,7 +4226,7 @@
   },
   {
     "id": "inquiet",
-    "french": "inquiet",
+    "french": "inquiet/inquiète",
     "english": "worried/anxious",
     "example": "Elle est inquiète pour son examen demain.",
     "level": "A2",
@@ -4234,7 +4234,7 @@
   },
   {
     "id": "nerveux",
-    "french": "nerveux",
+    "french": "nerveux/nerveuse",
     "english": "nervous",
     "example": "Il est nerveux avant de parler en public.",
     "level": "A2",
@@ -4250,7 +4250,7 @@
   },
   {
     "id": "fache",
-    "french": "fâché",
+    "french": "fâché/fâchée",
     "english": "angry",
     "example": "Elle est fâchée contre son frère.",
     "level": "A2",
@@ -4258,7 +4258,7 @@
   },
   {
     "id": "decu",
-    "french": "déçu",
+    "french": "déçu/déçue",
     "english": "disappointed",
     "example": "Il est déçu par le résultat du match.",
     "level": "A2",
@@ -4266,7 +4266,7 @@
   },
   {
     "id": "surpris",
-    "french": "surpris",
+    "french": "surpris/surprise",
     "english": "surprised",
     "example": "Nous sommes surpris par cette nouvelle.",
     "level": "A2",
@@ -4290,7 +4290,7 @@
   },
   {
     "id": "curieux",
-    "french": "curieux",
+    "french": "curieux/curieuse",
     "english": "curious",
     "example": "Les enfants curieux posent beaucoup de questions.",
     "level": "A2",
@@ -4298,7 +4298,7 @@
   },
   {
     "id": "poli",
-    "french": "poli",
+    "french": "poli/polie",
     "english": "polite",
     "example": "Un élève poli écoute son professeur.",
     "level": "A2",
@@ -4306,7 +4306,7 @@
   },
   {
     "id": "impatient",
-    "french": "impatient",
+    "french": "impatient/impatiente",
     "english": "impatient",
     "example": "Il est impatient de partir en vacances.",
     "level": "A2",
@@ -4314,7 +4314,7 @@
   },
   {
     "id": "genereux",
-    "french": "généreux",
+    "french": "généreux/généreuse",
     "english": "generous",
     "example": "Elle est généreuse avec son temps et son argent.",
     "level": "A2",
@@ -4330,7 +4330,7 @@
   },
   {
     "id": "courageux",
-    "french": "courageux",
+    "french": "courageux/courageuse",
     "english": "brave",
     "example": "Le pompier courageux entre dans le bâtiment.",
     "level": "A2",
@@ -4338,7 +4338,7 @@
   },
   {
     "id": "paresseux",
-    "french": "paresseux",
+    "french": "paresseux/paresseuse",
     "english": "lazy",
     "example": "L'élève paresseux ne fait pas ses devoirs.",
     "level": "A2",
@@ -4346,7 +4346,7 @@
   },
   {
     "id": "travailleur",
-    "french": "travailleur",
+    "french": "travailleur/travailleuse",
     "english": "hard-working",
     "example": "C'est un étudiant travailleur et sérieux.",
     "level": "A2",
@@ -4354,7 +4354,7 @@
   },
   {
     "id": "intelligent",
-    "french": "intelligent",
+    "french": "intelligent/intelligente",
     "english": "intelligent",
     "example": "Elle est intelligente et curieuse.",
     "level": "A2",
@@ -4362,7 +4362,7 @@
   },
   {
     "id": "serieux",
-    "french": "sérieux",
+    "french": "sérieux/sérieuse",
     "english": "serious/reliable",
     "example": "C'est un employé sérieux et ponctuel.",
     "level": "A2",
@@ -4370,7 +4370,7 @@
   },
   {
     "id": "fier",
-    "french": "fier",
+    "french": "fier/fière",
     "english": "proud",
     "example": "Elle est fière de son diplôme.",
     "level": "A2",
@@ -4379,7 +4379,7 @@
   {
     "id": "l-education",
     "french": "l'éducation",
-    "english": "education",
+    "english": "education (f)",
     "example": "L'éducation des enfants commence à la maison.",
     "level": "A2",
     "theme": "Education"
@@ -4387,7 +4387,7 @@
   {
     "id": "l-enseignement",
     "french": "l'enseignement",
-    "english": "teaching/education",
+    "english": "teaching/education (m)",
     "example": "L'enseignement des langues demande de la patience.",
     "level": "A2",
     "theme": "Education"
@@ -4451,7 +4451,7 @@
   {
     "id": "les-mathematiques",
     "french": "les mathématiques",
-    "english": "mathematics",
+    "english": "mathematics (f pl)",
     "example": "Les mathématiques demandent beaucoup de pratique.",
     "level": "A2",
     "theme": "Education",
@@ -4510,7 +4510,7 @@
   {
     "id": "les-sciences",
     "french": "les sciences",
-    "english": "science",
+    "english": "science (f pl)",
     "example": "Les sciences intéressent beaucoup cet élève.",
     "level": "A2",
     "theme": "Education"
@@ -4518,7 +4518,7 @@
   {
     "id": "l-informatique",
     "french": "l'informatique",
-    "english": "computing/IT",
+    "english": "computing/IT (f)",
     "example": "Il étudie l'informatique à l'université.",
     "level": "A2",
     "theme": "Education",
@@ -4553,7 +4553,7 @@
   {
     "id": "l-orthographe",
     "french": "l'orthographe",
-    "english": "spelling",
+    "english": "spelling (f)",
     "example": "L'orthographe de ce mot est difficile.",
     "level": "A2",
     "theme": "Education"
@@ -4588,7 +4588,7 @@
   {
     "id": "l-exercice",
     "french": "l'exercice",
-    "english": "exercise",
+    "english": "exercise (m)",
     "example": "Fais cet exercice avant demain.",
     "level": "A2",
     "theme": "Education"
@@ -4620,7 +4620,7 @@
   {
     "id": "l-enseignant",
     "french": "l'enseignant",
-    "english": "teacher",
+    "english": "teacher (m)",
     "example": "L'enseignant explique la leçon deux fois.",
     "level": "A2",
     "theme": "Education"
@@ -4668,7 +4668,7 @@
   {
     "id": "l-emploi-du-temps",
     "french": "l'emploi du temps",
-    "english": "timetable/schedule",
+    "english": "timetable/schedule (m)",
     "example": "Mon emploi du temps change chaque semaine.",
     "level": "A2",
     "theme": "Education"
@@ -5124,7 +5124,7 @@
   {
     "id": "l-avenir",
     "french": "l'avenir",
-    "english": "future",
+    "english": "future (m)",
     "example": "Elle prépare son avenir avec soin.",
     "level": "A2",
     "theme": "Time & Connectors"
@@ -5164,7 +5164,7 @@
   {
     "id": "l-apres-midi",
     "french": "l'après-midi",
-    "english": "afternoon",
+    "english": "afternoon (m)",
     "example": "Nous visitons le musée cet après-midi.",
     "level": "A2",
     "theme": "Time & Connectors"
@@ -5184,5 +5184,101 @@
     "example": "Nous nous levons tôt pour voir le lever du soleil.",
     "level": "A2",
     "theme": "Time & Connectors"
+  },
+  {
+    "id": "la-reception",
+    "french": "la réception",
+    "english": "reception (hotel)",
+    "example": "La réception de l'hôtel est ouverte jour et nuit.",
+    "level": "A2",
+    "theme": "Travel"
+  },
+  {
+    "id": "le-receptionniste",
+    "french": "le réceptionniste",
+    "english": "receptionist",
+    "example": "Le réceptionniste nous donne la clé de la chambre.",
+    "level": "A2",
+    "theme": "Travel"
+  },
+  {
+    "id": "le-docteur",
+    "french": "le docteur",
+    "english": "doctor",
+    "example": "Je vais chez le docteur demain matin.",
+    "level": "A2",
+    "theme": "Health"
+  },
+  {
+    "id": "le-timbre",
+    "french": "le timbre",
+    "english": "stamp",
+    "example": "Je voudrais un timbre pour cette lettre.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "l-enveloppe",
+    "french": "l'enveloppe",
+    "english": "envelope (f)",
+    "example": "Mets la lettre dans l'enveloppe, s'il te plaît.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "l-avis",
+    "french": "l'avis",
+    "english": "opinion / notice (m)",
+    "example": "À mon avis, ce film est très intéressant.",
+    "level": "A2",
+    "theme": "Media & Phone"
+  },
+  {
+    "id": "le-kilo",
+    "french": "le kilo",
+    "english": "kilo",
+    "example": "Je voudrais un kilo de pommes.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "la-bouteille",
+    "french": "la bouteille",
+    "english": "bottle",
+    "example": "Une bouteille d'eau, s'il vous plaît.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "l-invitation",
+    "french": "l'invitation",
+    "english": "invitation (f)",
+    "example": "Merci pour l'invitation à ta fête !",
+    "level": "A2",
+    "theme": "Feelings & Personality"
+  },
+  {
+    "id": "les-felicitations",
+    "french": "les félicitations",
+    "english": "congratulations (f pl)",
+    "example": "Félicitations pour ton nouvel emploi !",
+    "level": "A2",
+    "theme": "Feelings & Personality"
+  },
+  {
+    "id": "le-distributeur-de-billets",
+    "french": "le distributeur de billets",
+    "english": "cash machine / ATM",
+    "example": "Le distributeur de billets est devant la banque.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "le-virement",
+    "french": "le virement",
+    "english": "bank transfer",
+    "example": "Je fais un virement pour payer le loyer.",
+    "level": "A2",
+    "theme": "Shopping & Services"
   }
 ]

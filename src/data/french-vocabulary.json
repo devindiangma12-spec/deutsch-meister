@@ -18,7 +18,7 @@
  {
   "id": "l-oiseau",
   "french": "l'oiseau",
-  "english": "bird",
+  "english": "bird (m)",
   "example": "L'oiseau chante le matin.",
   "level": "A1",
   "theme": "Animals"
@@ -74,7 +74,7 @@
  {
   "id": "l-appartement",
   "french": "l'appartement",
-  "english": "apartment",
+  "english": "apartment (m)",
   "example": "Mon appartement est en ville.",
   "level": "A1",
   "theme": "Home"
@@ -178,7 +178,7 @@
  {
   "id": "l-eau",
   "french": "l'eau",
-  "english": "water",
+  "english": "water (f)",
   "example": "Je bois de l'eau.",
   "level": "A1",
   "theme": "Food"
@@ -274,7 +274,7 @@
  {
   "id": "l-annee",
   "french": "l'année",
-  "english": "year",
+  "english": "year (f)",
   "example": "Bonne année !",
   "level": "A1",
   "theme": "Time"
@@ -282,7 +282,7 @@
  {
   "id": "l-heure",
   "french": "l'heure",
-  "english": "hour",
+  "english": "hour (f)",
   "example": "Il est quelle heure ?",
   "level": "A1",
   "theme": "Time"
@@ -314,7 +314,7 @@
  {
   "id": "l-ecole",
   "french": "l'école",
-  "english": "school",
+  "english": "school (f)",
   "example": "L'école commence à huit heures.",
   "level": "A1",
   "theme": "Places"
@@ -346,7 +346,7 @@
  {
   "id": "l-aeroport",
   "french": "l'aéroport",
-  "english": "airport",
+  "english": "airport (m)",
   "example": "L'aéroport est loin.",
   "level": "A1",
   "theme": "Places"
@@ -370,7 +370,7 @@
  {
   "id": "l-hotel",
   "french": "l'hôtel",
-  "english": "hotel",
+  "english": "hotel (m)",
   "example": "L'hôtel est au centre-ville.",
   "level": "A1",
   "theme": "Places"
@@ -402,7 +402,7 @@
  {
   "id": "l-homme",
   "french": "l'homme",
-  "english": "man",
+  "english": "man (m)",
   "example": "L'homme parle français.",
   "level": "A1",
   "theme": "People"
@@ -418,7 +418,7 @@
  {
   "id": "l-enfant",
   "french": "l'enfant",
-  "english": "child",
+  "english": "child (m/f)",
   "example": "L'enfant joue dehors.",
   "level": "A1",
   "theme": "People"
@@ -426,7 +426,7 @@
  {
   "id": "l-ami",
   "french": "l'ami",
-  "english": "friend",
+  "english": "friend (m)",
   "example": "Mon ami habite à Paris.",
   "level": "A1",
   "theme": "People"
@@ -450,7 +450,7 @@
  {
   "id": "l-etudiant",
   "french": "l'étudiant",
-  "english": "student",
+  "english": "student (m)",
   "example": "L'étudiant apprend le français.",
   "level": "A1",
   "theme": "People"
@@ -482,7 +482,7 @@
  {
   "id": "l-ordinateur",
   "french": "l'ordinateur",
-  "english": "computer",
+  "english": "computer (m)",
   "example": "L'ordinateur est rapide.",
   "level": "A1",
   "theme": "Objects"
@@ -514,7 +514,7 @@
  {
   "id": "l-argent",
   "french": "l'argent",
-  "english": "money",
+  "english": "money (m)",
   "example": "Je n'ai pas d'argent.",
   "level": "A1",
   "theme": "Objects"
@@ -625,7 +625,7 @@
  },
  {
   "id": "grand",
-  "french": "grand",
+  "french": "grand/grande",
   "english": "big",
   "example": "C'est un grand parc.",
   "level": "A1",
@@ -633,7 +633,7 @@
  },
  {
   "id": "petit",
-  "french": "petit",
+  "french": "petit/petite",
   "english": "small",
   "example": "Un petit café.",
   "level": "A1",
@@ -641,7 +641,7 @@
  },
  {
   "id": "bon",
-  "french": "bon",
+  "french": "bon/bonne",
   "english": "good",
   "example": "C'est très bon.",
   "level": "A1",
@@ -649,7 +649,7 @@
  },
  {
   "id": "nouveau",
-  "french": "nouveau",
+  "french": "nouveau/nouvelle",
   "english": "new",
   "example": "Un nouveau travail.",
   "level": "A1",
@@ -657,7 +657,7 @@
  },
  {
   "id": "vieux",
-  "french": "vieux",
+  "french": "vieux/vieille",
   "english": "old",
   "example": "Un vieux pont.",
   "level": "A1",
@@ -665,7 +665,7 @@
  },
  {
   "id": "beau",
-  "french": "beau",
+  "french": "beau/belle",
   "english": "beautiful",
   "example": "Un beau jardin.",
   "level": "A1",
@@ -681,7 +681,7 @@
  },
  {
   "id": "lent",
-  "french": "lent",
+  "french": "lent/lente",
   "english": "slow",
   "example": "Il parle lentement.",
   "level": "A1",
@@ -689,7 +689,7 @@
  },
  {
   "id": "chaud",
-  "french": "chaud",
+  "french": "chaud/chaude",
   "english": "hot",
   "example": "Le café est chaud.",
   "level": "A1",
@@ -697,7 +697,7 @@
  },
  {
   "id": "froid",
-  "french": "froid",
+  "french": "froid/froide",
   "english": "cold",
   "example": "Il fait froid aujourd'hui.",
   "level": "A1",
@@ -705,7 +705,7 @@
  },
  {
   "id": "heureux",
-  "french": "heureux",
+  "french": "heureux/heureuse",
   "english": "happy",
   "example": "Je suis heureux.",
   "level": "A1",
@@ -713,7 +713,7 @@
  },
  {
   "id": "fatigue",
-  "french": "fatigué",
+  "french": "fatigué/fatiguée",
   "english": "tired",
   "example": "Je suis fatigué ce soir.",
   "level": "A1",
@@ -986,7 +986,7 @@
  {
   "id": "l-arbre",
   "french": "l'arbre",
-  "english": "tree",
+  "english": "tree (m)",
   "example": "L'arbre est grand.",
   "level": "A1",
   "theme": "Nature"
@@ -1026,7 +1026,7 @@
  {
   "id": "l-equipe",
   "french": "l'équipe",
-  "english": "team",
+  "english": "team (f)",
   "example": "Notre équipe est forte.",
   "level": "A1",
   "theme": "Work"

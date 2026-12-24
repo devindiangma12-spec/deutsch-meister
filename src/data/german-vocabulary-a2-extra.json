@@ -4169,5 +4169,181 @@
     "example": "Am Sonntag machen wir einen Ausflug an den See.",
     "level": "A2",
     "theme": "Daily Life & Leisure"
+  },
+  {
+    "id": "die-rezeption",
+    "german": "die Rezeption",
+    "english": "reception (hotel)",
+    "example": "Der Schlüssel liegt an der Rezeption.",
+    "level": "A2",
+    "theme": "Travel & Transport"
+  },
+  {
+    "id": "die-uebernachtung",
+    "german": "die Übernachtung",
+    "english": "overnight stay",
+    "example": "Die Übernachtung im Hotel kostet achtzig Euro.",
+    "level": "A2",
+    "theme": "Travel & Transport"
+  },
+  {
+    "id": "das-doppelzimmer",
+    "german": "das Doppelzimmer",
+    "english": "double room",
+    "example": "Ich hätte gern ein Doppelzimmer für zwei Nächte.",
+    "level": "A2",
+    "theme": "Travel & Transport"
+  },
+  {
+    "id": "das-einzelzimmer",
+    "german": "das Einzelzimmer",
+    "english": "single room",
+    "example": "Ein Einzelzimmer ist billiger als ein Doppelzimmer.",
+    "level": "A2",
+    "theme": "Travel & Transport"
+  },
+  {
+    "id": "die-post",
+    "german": "die Post",
+    "english": "post office / mail",
+    "example": "Die Post ist neben der Bank.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "das-paket",
+    "german": "das Paket",
+    "english": "parcel / package",
+    "example": "Ich schicke meiner Mutter ein Paket.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "die-briefmarke",
+    "german": "die Briefmarke",
+    "english": "stamp",
+    "example": "Eine Briefmarke für den Brief, bitte.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "schicken",
+    "german": "schicken",
+    "english": "to send",
+    "example": "Kannst du mir die E-Mail heute schicken?",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "der-briefkasten",
+    "german": "der Briefkasten",
+    "english": "letterbox / postbox",
+    "example": "Der Brief liegt im Briefkasten.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "das-fest",
+    "german": "das Fest",
+    "english": "celebration / festival",
+    "example": "Das Fest im Sommer war sehr schön.",
+    "level": "A2",
+    "theme": "Daily Life & Leisure"
+  },
+  {
+    "id": "feiern",
+    "german": "feiern",
+    "english": "to celebrate",
+    "example": "Wir feiern am Samstag Lenas Geburtstag.",
+    "level": "A2",
+    "theme": "Daily Life & Leisure"
+  },
+  {
+    "id": "die-einladung",
+    "german": "die Einladung",
+    "english": "invitation",
+    "example": "Vielen Dank für die Einladung zum Fest!",
+    "level": "A2",
+    "theme": "Daily Life & Leisure"
+  },
+  {
+    "id": "das-geschenk",
+    "german": "das Geschenk",
+    "english": "present / gift",
+    "example": "Das Geschenk für Lena ist ein Buch.",
+    "level": "A2",
+    "theme": "Daily Life & Leisure"
+  },
+  {
+    "id": "das-weihnachten",
+    "german": "das Weihnachten",
+    "english": "Christmas",
+    "example": "Zu Weihnachten besuchen wir unsere Familie.",
+    "level": "A2",
+    "theme": "Daily Life & Leisure"
+  },
+  {
+    "id": "gratulieren",
+    "german": "gratulieren",
+    "english": "to congratulate",
+    "example": "Ich gratuliere dir zum Geburtstag!",
+    "level": "A2",
+    "theme": "Daily Life & Leisure"
+  },
+  {
+    "id": "sauber",
+    "german": "sauber",
+    "english": "clean",
+    "example": "Das Zimmer ist sauber und ruhig.",
+    "level": "A2",
+    "theme": "Housing & Home"
+  },
+  {
+    "id": "schmutzig",
+    "german": "schmutzig",
+    "english": "dirty",
+    "example": "Die Schuhe sind schmutzig.",
+    "level": "A2",
+    "theme": "Housing & Home"
+  },
+  {
+    "id": "kaputt",
+    "german": "kaputt",
+    "english": "broken",
+    "example": "Die Waschmaschine ist kaputt.",
+    "level": "A2",
+    "theme": "Housing & Home"
+  },
+  {
+    "id": "der-handwerker",
+    "german": "der Handwerker",
+    "english": "repairman / tradesman",
+    "example": "Der Handwerker repariert die Heizung.",
+    "level": "A2",
+    "theme": "Housing & Home"
+  },
+  {
+    "id": "regnen",
+    "german": "regnen",
+    "english": "to rain",
+    "example": "Heute regnet es den ganzen Tag.",
+    "level": "A2",
+    "theme": "Nature & Weather"
+  },
+  {
+    "id": "schneien",
+    "german": "schneien",
+    "english": "to snow",
+    "example": "Im Winter schneit es oft in den Bergen.",
+    "level": "A2",
+    "theme": "Nature & Weather"
+  },
+  {
+    "id": "die-groesse",
+    "german": "die Größe",
+    "english": "size",
+    "example": "Welche Größe haben Sie?",
+    "level": "A2",
+    "theme": "Shopping & Services"
   }
 ]

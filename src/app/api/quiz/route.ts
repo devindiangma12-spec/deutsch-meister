@@ -25,7 +25,7 @@ export async function GET(req: Request) {
   const allowed = unitsDone >= 8 ? ["A1", "A2"] : ["A1"];
   const cards = cardsFor(lang).filter((c) => allowed.includes(c.level));
   const words = cards.filter((c) => c.kind === "word");
-  const chunks = cards.filter((c) => c.kind === "chunk" && c.spoken !== c.word);
+  const chunks = cards.filter((c) => c.kind === "chunk" && c.spoken !== c.word && c.examSafe !== false);
   const questions: any[] = [];
 
   for (const w of shuffle([...words]).slice(0, Math.ceil(count * 0.5))) {

@@ -262,23 +262,31 @@
         "story": "Lena has just moved to Berlin for a new job and meets her neighbour Ben in the hallway. They introduce themselves and discover they both love coffee. This is the start of their story together in the city.",
         "grammar": {
           "title": "sein (to be) and heißen (to be called)",
-          "plainEnglish": "Use ich bin for 'I am', du bist for 'you are' (friendly), and Sie sind for formal 'you are'. For names, German says literally 'I am called Lena': Ich heiße Lena. Ask a friend Wie heißt du? and a stranger Wie heißen Sie? Woher kommst du? asks where you come from; answer Ich komme aus Indien. Wo wohnst du? asks where you live now.",
+          "plainEnglish": "Learn sein (to be) and haben (to have) whole, Sein: ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind. Haben: ich habe, du hast, er/sie/es hat, wir haben, ihr habt, sie/Sie haben. Use du for friends, children and fellow students; Sie (always capital, verb like sie 'they') for strangers, officials and older people: Wie heißen Sie? — Ich heiße Lena, literally 'I am called Lena'. Regular present verbs take -e, -st, -t, -en, -t, -en: ich wohne, du wohnst, er wohnt, wir wohnen, ihr wohnt, sie wohnen; likewise kommen, arbeiten (ich arbeite, du arbeitest), sprechen is irregular (see Unit 3). Questions come in two shapes. W-questions start with a question word, then the verb, then the subject: Wie heißt du? Wo wohnst du? Woher kommst du? Wann, was, wer, warum work the same. Yes/no questions put the verb first: Sprichst du Englisch? Wohnen Sie in Berlin? Answer Ja, Nein, or Doch to contradict a negative: Sprichst du kein Deutsch? — Doch, ein bisschen! Origin takes aus (Ich komme aus Indien), cities take in (Ich wohne in Berlin), and seit + time means 'for/since': seit zwei Jahren. Greetings: Guten Morgen/Tag/Abend; informal Hallo, Tschüss!",
           "examples": [
             {
-              "target": "Ich heiße Lena.",
-              "english": "My name is Lena."
+              "target": "Ich bin Lena und ich habe Zeit.",
+              "english": "I am Lena and I have time."
             },
             {
-              "target": "Ich komme aus Deutschland.",
-              "english": "I come from Germany."
+              "target": "Wir sind Studenten und ihr seid Freunde.",
+              "english": "We are students and you (all) are friends."
             },
             {
-              "target": "Ich wohne in Berlin.",
-              "english": "I live in Berlin."
+              "target": "Haben Sie Kinder? — Ja, ich habe zwei Kinder.",
+              "english": "Do you have children? (formal) — Yes, I have two children."
             },
             {
-              "target": "Wie heißen Sie?",
-              "english": "What is your name? (formal)"
+              "target": "Woher kommst du? — Ich komme aus Indien.",
+              "english": "Where do you come from? — I come from India."
+            },
+            {
+              "target": "Sprichst du Deutsch? — Ja, ein bisschen.",
+              "english": "Do you speak German? — Yes, a little."
+            },
+            {
+              "target": "Seit wann wohnst du hier? — Seit zwei Jahren.",
+              "english": "Since when have you lived here? — For two years."
             }
           ]
         },
@@ -286,43 +294,43 @@
           {
             "speaker": "Lena",
             "target": "Hallo! Ich heiße Lena. Ich wohne jetzt hier.",
-            "spoken": "Hallo! Ich heiße Lena. Ich wohne jetzt hier.",
+            "spoken": "Hallo! Ich heiß Lena, ich wohn jetzt hier.",
             "english": "Hello! My name is Lena. I live here now."
           },
           {
             "speaker": "Ben",
             "target": "Hallo Lena, ich bin Ben. Freut mich! Woher kommst du?",
-            "spoken": "Hallo Lena, ich bin Ben. Freut mich! Woher kommst du?",
+            "spoken": "Hallo Lena, ich bin Ben. Freut mich! Woher kommst du denn?",
             "english": "Hello Lena, I'm Ben. Nice to meet you! Where do you come from?"
           },
           {
             "speaker": "Lena",
             "target": "Ich komme aus München, aber jetzt arbeite ich in Berlin. Und du?",
-            "spoken": "Ich komme aus München, aber jetzt arbeite ich in Berlin. Und du?",
+            "spoken": "Ich komm aus München, arbeit aber jetzt hier in Berlin. Und du?",
             "english": "I come from Munich, but now I work in Berlin. And you?"
           },
           {
             "speaker": "Ben",
             "target": "Ich komme aus Hamburg und wohne seit zwei Jahren hier.",
-            "spoken": "Ich komme aus Hamburg und wohne seit zwei Jahren hier.",
+            "spoken": "Ich komm aus Hamburg und wohn schon seit zwei Jahren hier.",
             "english": "I come from Hamburg and have lived here for two years."
           },
           {
             "speaker": "Lena",
             "target": "Schön! Sprichst du Englisch?",
-            "spoken": "Schön! Sprichst du Englisch?",
+            "spoken": "Schön! Sprichst du auch Englisch?",
             "english": "Nice! Do you speak English?"
           },
           {
             "speaker": "Ben",
             "target": "Ein bisschen. Aber wir sprechen Deutsch, okay?",
-            "spoken": "Ein bisschen. Aber wir sprechen Deutsch, okay?",
+            "spoken": "'N bisschen ja. Aber wir sprechen Deutsch, okay?",
             "english": "A little. But we'll speak German, okay?"
           },
           {
             "speaker": "Lena",
             "target": "Gern! Bis später, Ben.",
-            "spoken": "Gern! Bis später, Ben.",
+            "spoken": "Gern, ja! Bis später dann, Ben.",
             "english": "Gladly! See you later, Ben."
           }
         ],
@@ -365,12 +373,6 @@
           {
             "type": "order",
             "prompt": "Put in order: wohne / in / Ich / Berlin",
-            "options": [
-              "Ich",
-              "wohne",
-              "in",
-              "Berlin"
-            ],
             "answer": "Ich wohne in Berlin.",
             "explanation": "Subject first, verb second."
           },
@@ -406,23 +408,31 @@
         "story": "Lena shows Ben a photo of her family on her phone. Ben talks about his sister and his best friend. They learn they both have small families and big groups of friends.",
         "grammar": {
           "title": "mein/dein (my/your) and der, die, das",
-          "plainEnglish": "Mein means 'my' and dein means 'your' (friendly). They change with the noun's gender: mein Vater (der), meine Mutter (die), mein Kind (das). The same pattern works for dein: dein Bruder, deine Schwester. For 'he/she is', use er ist and sie ist. Remember to learn people-words with their article: der Bruder, die Schwester, die Eltern (parents, plural).",
+          "plainEnglish": "Every German noun has a gender and a plural, so learn them together: der Vater, die Mutter, das Kind, die Eltern. In the nominative (the subject, and after sein) the definite article is der (masculine), die (feminine), das (neuter), die (plural); the indefinite article is ein Vater, eine Mutter, ein Kind, and no article in the plural (Kinder). Possessives copy ein/eine endings: mein/dein/sein/ihr/unser/euer/Ihr — mein Vater, meine Mutter, mein Kind, meine Eltern; dein Bruder, deine Schwester; sein Freund (his), ihre Schwester (her), unser Haus, euer Hund, Ihr Name (formal your). Note euer drops an e before an ending: eure Mutter. Plurals follow five common patterns: -e (der Tag → die Tage), -er, often with umlaut (das Kind → die Kinder, der Mann → die Männer), -(e)n (die Frau → die Frauen, die Schwester → die Schwestern), -s, mostly foreign words (das Auto → die Autos), and no ending, often with umlaut (der Bruder → die Brüder, das Mädchen → die Mädchen). Feminine jobs add -in: Lehrerin. Das ist mein Bruder introduces one person, Das sind meine Eltern several. Negate a noun with kein/keine (Das ist kein Problem) and a verb or adjective with nicht (Er ist nicht hier).",
           "examples": [
             {
-              "target": "Das ist mein Bruder.",
-              "english": "This is my brother."
+              "target": "Das ist mein Bruder und das ist meine Schwester.",
+              "english": "This is my brother and this is my sister."
             },
             {
-              "target": "Meine Mutter ist Lehrerin.",
-              "english": "My mother is a teacher."
+              "target": "Unsere Eltern wohnen in Nepal.",
+              "english": "Our parents live in Nepal."
             },
             {
-              "target": "Deine Schwester ist nett.",
-              "english": "Your sister is nice."
+              "target": "Seine Mutter ist Lehrerin, ihre Mutter ist Ärztin.",
+              "english": "His mother is a teacher, her mother is a doctor."
             },
             {
-              "target": "Er ist mein Freund.",
-              "english": "He is my friend."
+              "target": "Euer Haus ist groß und Ihr Name ist bekannt.",
+              "english": "Your (all) house is big and your (formal) name is well known."
+            },
+            {
+              "target": "Die Kinder, die Frauen und die Männer sind hier.",
+              "english": "The children, the women and the men are here."
+            },
+            {
+              "target": "Das ist kein Problem, er ist nicht müde.",
+              "english": "That is no problem, he is not tired."
             }
           ]
         },
@@ -430,43 +440,43 @@
           {
             "speaker": "Lena",
             "target": "Das ist meine Familie. Das ist meine Mutter und das ist mein Vater.",
-            "spoken": "Das ist meine Familie. Das ist meine Mutter und das ist mein Vater.",
+            "spoken": "Das is meine Familie. Das is meine Mutter und das mein Vater.",
             "english": "This is my family. This is my mother and this is my father."
           },
           {
             "speaker": "Ben",
             "target": "Und wer ist das hier?",
-            "spoken": "Und wer ist das hier?",
+            "spoken": "Und wer is das hier?",
             "english": "And who is this here?"
           },
           {
             "speaker": "Lena",
             "target": "Das ist mein Bruder Tim. Er ist Student und sehr lustig.",
-            "spoken": "Das ist mein Bruder Tim. Er ist Student und sehr lustig.",
+            "spoken": "Das is mein Bruder Tim. Er is Student und echt lustig.",
             "english": "That's my brother Tim. He's a student and very funny."
           },
           {
             "speaker": "Ben",
             "target": "Ich habe eine Schwester. Sie heißt Anna und wohnt in Hamburg.",
-            "spoken": "Ich habe eine Schwester. Sie heißt Anna und wohnt in Hamburg.",
+            "spoken": "Ich hab 'ne Schwester. Sie heißt Anna und wohnt in Hamburg.",
             "english": "I have a sister. Her name is Anna and she lives in Hamburg."
           },
           {
             "speaker": "Lena",
             "target": "Hast du auch Freunde hier in Berlin?",
-            "spoken": "Hast du auch Freunde hier in Berlin?",
+            "spoken": "Hast du hier in Berlin auch Freunde?",
             "english": "Do you have friends here in Berlin too?"
           },
           {
             "speaker": "Ben",
             "target": "Ja, viele. Mein bester Freund heißt Jonas.",
-            "spoken": "Ja, viele. Mein bester Freund heißt Jonas.",
+            "spoken": "Ja, viele. Mein bester Freund, der heißt Jonas.",
             "english": "Yes, many. My best friend is called Jonas."
           },
           {
             "speaker": "Lena",
             "target": "Schön. Familie und Freunde sind wichtig.",
-            "spoken": "Schön. Familie und Freunde sind wichtig.",
+            "spoken": "Schön. Familie und Freunde sind halt wichtig.",
             "english": "Nice. Family and friends are important."
           }
         ],
@@ -498,12 +508,6 @@
           {
             "type": "order",
             "prompt": "Put in order: ist / mein / Das / Bruder",
-            "options": [
-              "Das",
-              "ist",
-              "mein",
-              "Bruder"
-            ],
             "answer": "Das ist mein Bruder.",
             "explanation": "Das ist + person."
           },
@@ -545,23 +549,31 @@
         "story": "Lena invites Ben to see her small new flat. She explains her morning routine before work, and Ben laughs because his routine is almost the same — except he never makes his bed.",
         "grammar": {
           "title": "Present tense and separable verbs (aufstehen)",
-          "plainEnglish": "Regular verbs add endings: ich wohne, du wohnst, er wohnt. Some verbs split in a sentence: aufstehen (to get up) becomes Ich stehe um sieben Uhr auf — the auf goes to the end. Times use um: um sieben Uhr. Days use am: am Montag. Put time early for natural German: Morgens trinke ich Kaffee. The verb still stays in second place.",
+          "plainEnglish": "Regular present tense: stem + -e (ich), -st (du), -t (er/sie/es), -en (wir), -t (ihr), -en (sie/Sie): wohnen → wohne, wohnst, wohnt, wohnen, wohnt, wohnen. Verbs whose stem ends in -t/-d add an e: arbeiten → du arbeitest, er arbeitet. Many strong verbs change their vowel only for du and er/sie/es: fahren → du fährst, er fährt (a→ä); schlafen → er schläft; sprechen → du sprichst, er spricht (e→i); essen → er isst; lesen → er liest (e→ie); sehen → er sieht; geben → er gibt; nehmen → er nimmt. Wir/ihr/sie stay regular. Separable verbs split: the prefix goes to the very end — aufstehen: Ich stehe um sechs Uhr auf; einkaufen: Wir kaufen heute ein; fernsehen, anrufen, mitkommen work alike. In a statement the conjugated verb is always second, even when time comes first: Morgens trinke ich Kaffee; Dann fahre ich zur Arbeit. Time: um sechs Uhr (at six), halb sieben = 6:30 (halfway to seven!), Viertel nach sechs = 6:15, Viertel vor sieben = 6:45. Numbers: eins–zehn, elf, zwölf, zwanzig, dreißig, hundert. Prepositions of time: am Montag, am Morgen, aber in der Nacht; im Januar; von Montag bis Freitag. Rooms: die Küche, das Bad, der Tisch — Die Küche ist klein, aber hell.",
           "examples": [
             {
-              "target": "Ich stehe um sieben Uhr auf.",
-              "english": "I get up at seven o'clock."
+              "target": "Ich stehe um halb sieben auf.",
+              "english": "I get up at half past six."
             },
             {
-              "target": "Morgens trinke ich Kaffee.",
-              "english": "In the morning I drink coffee."
+              "target": "Er fährt mit dem Fahrrad und sie liest ein Buch.",
+              "english": "He goes by bicycle and she reads a book."
             },
             {
-              "target": "Die Küche ist klein.",
-              "english": "The kitchen is small."
+              "target": "Du sprichst gut Deutsch und er isst schnell.",
+              "english": "You speak German well and he eats quickly."
             },
             {
-              "target": "Am Montag arbeite ich.",
-              "english": "On Monday I work."
+              "target": "Morgens trinke ich Kaffee, abends koche ich.",
+              "english": "In the morning I drink coffee, in the evening I cook."
+            },
+            {
+              "target": "Am Montag arbeite ich, im Januar habe ich Urlaub.",
+              "english": "On Monday I work, in January I have holiday."
+            },
+            {
+              "target": "Es ist Viertel nach sechs, wir kaufen heute ein.",
+              "english": "It is quarter past six, we are shopping today."
             }
           ]
         },
@@ -569,43 +581,43 @@
           {
             "speaker": "Lena",
             "target": "Willkommen! Das ist meine Wohnung. Sie ist klein, aber hell.",
-            "spoken": "Willkommen! Das ist meine Wohnung. Sie ist klein, aber hell.",
+            "spoken": "Willkommen! Das is meine Wohnung. Klein, aber schön hell.",
             "english": "Welcome! This is my flat. It's small but bright."
           },
           {
             "speaker": "Ben",
             "target": "Schön! Wo ist die Küche?",
-            "spoken": "Schön! Wo ist die Küche?",
+            "spoken": "Schön! Wo is denn die Küche?",
             "english": "Nice! Where is the kitchen?"
           },
           {
             "speaker": "Lena",
             "target": "Hier links. Morgens stehe ich um sechs Uhr auf und trinke Kaffee.",
-            "spoken": "Hier links. Morgens stehe ich um sechs Uhr auf und trinke Kaffee.",
+            "spoken": "Hier links. Morgens steh ich um sechs auf und trink erst mal Kaffee.",
             "english": "Here on the left. In the morning I get up at six and drink coffee."
           },
           {
             "speaker": "Ben",
             "target": "Um sechs? Ich stehe um sieben auf und frühstücke schnell.",
-            "spoken": "Um sechs? Ich stehe um sieben auf und frühstücke schnell.",
+            "spoken": "Um sechs? Ich steh um sieben auf und frühstück schnell was.",
             "english": "At six? I get up at seven and have breakfast quickly."
           },
           {
             "speaker": "Lena",
             "target": "Dann fahre ich mit dem Fahrrad zur Arbeit.",
-            "spoken": "Dann fahre ich mit dem Fahrrad zur Arbeit.",
+            "spoken": "Dann fahr ich mit'm Fahrrad zur Arbeit.",
             "english": "Then I cycle to work."
           },
           {
             "speaker": "Ben",
             "target": "Ich fahre mit der U-Bahn. Abends koche ich zu Hause.",
-            "spoken": "Ich fahre mit der U-Bahn. Abends koche ich zu Hause.",
+            "spoken": "Ich fahr mit der U-Bahn. Abends koch ich zu Hause.",
             "english": "I take the underground. In the evening I cook at home."
           },
           {
             "speaker": "Lena",
             "target": "Ich auch. Zu Hause ist es am besten.",
-            "spoken": "Ich auch. Zu Hause ist es am besten.",
+            "spoken": "Ich auch. Zu Hause is es halt am besten.",
             "english": "Me too. Home is best."
           }
         ],
@@ -637,12 +649,6 @@
           {
             "type": "order",
             "prompt": "Put in order: trinke / Morgens / Kaffee / ich",
-            "options": [
-              "Morgens",
-              "trinke",
-              "ich",
-              "Kaffee"
-            ],
             "answer": "Morgens trinke ich Kaffee.",
             "explanation": "Time first, verb second, then subject."
           },
@@ -689,23 +695,31 @@
         "story": "On Saturday Lena and Ben go to the market together. Lena buys bread, cheese and apples, and Ben orders coffee for them both at a small café. Lena practises asking prices without switching to English.",
         "grammar": {
           "title": "möchte (would like) and einen/eine/ein",
-          "plainEnglish": "Ich möchte means 'I would like' and is the polite way to order. After möchte, the article changes for masculine nouns: einen Kaffee, but eine Pizza and ein Wasser stay the same. Ask prices with Was kostet das? or Wie viel kostet der Käse? Numbers and euros: drei Euro fünfzig. Always say bitte and danke — small words, big politeness in German shops.",
+          "plainEnglish": "Ordering politely uses möchte (would like): ich möchte, du möchtest, er möchte, wir möchten, ihr möchtet, sie möchten. After möchte, haben, brauchen and kaufen, the object is accusative. Only masculine changes: der → den, ein → einen, mein → meinen; feminine die/eine, neuter das/ein and plural die stay the same: Ich möchte einen Kaffee, eine Pizza, ein Wasser, zwei Äpfel. Learn prices with numbers: eins, zwei … zehn, elf, zwölf, zwanzig, einundzwanzig, dreißig, vierzig, fünfzig, hundert; 6,50 € is sechs Euro fünfzig, and Das macht … means 'that comes to …'. Ask Was kostet das? / Wie viel kostet der Käse? Negation: kein/keine/keinen negates a noun (Ich möchte keinen Zucker, keine Milch, kein Brot), nicht negates verbs, adjectives and whole ideas and usually stands late: Ich esse nicht viel; Das ist nicht teuer. Accusative pronouns replace the noun: mich (me), dich (you, friendly), ihn (him/it-masculine), sie (her/it-feminine/them), es (it-neuter), uns (us), euch (you all), Sie (you formal): Ich kenne ihn; Siehst du mich? Quantities: ein Kilo Äpfel, ein Liter Milch, eine Flasche Wasser, ein Stück Kuchen. Sonst noch etwas? — Nein danke, das ist alles.",
           "examples": [
             {
-              "target": "Ich möchte einen Kaffee, bitte.",
-              "english": "I would like a coffee, please."
+              "target": "Ich möchte einen Kaffee und eine Pizza, bitte.",
+              "english": "I would like a coffee and a pizza, please."
             },
             {
-              "target": "Ich möchte eine Pizza.",
-              "english": "I would like a pizza."
+              "target": "Er kauft den Käse und sie braucht das Brot.",
+              "english": "He buys the cheese and she needs the bread."
             },
             {
-              "target": "Was kostet das Brot?",
-              "english": "How much is the bread?"
+              "target": "Ich möchte keinen Zucker und keine Milch.",
+              "english": "I would like no sugar and no milk."
             },
             {
-              "target": "Das kostet drei Euro.",
-              "english": "That costs three euros."
+              "target": "Das kostet einundzwanzig Euro fünfzig.",
+              "english": "That costs twenty-one euros fifty."
+            },
+            {
+              "target": "Kennst du ihn? — Ja, ich kenne ihn gut.",
+              "english": "Do you know him? — Yes, I know him well."
+            },
+            {
+              "target": "Siehst du mich? Ich sehe dich und euch.",
+              "english": "Can you see me? I can see you and you all."
             }
           ]
         },
@@ -713,43 +727,43 @@
           {
             "speaker": "Lena",
             "target": "Guten Morgen! Ich möchte ein Brot und Käse, bitte.",
-            "spoken": "Guten Morgen! Ich möchte ein Brot und Käse, bitte.",
+            "spoken": "Guten Morgen! Ich hätt gern ein Brot und Käse, bitte.",
             "english": "Good morning! I'd like a loaf of bread and cheese, please."
           },
           {
             "speaker": "Verkäufer",
             "target": "Gern. Sonst noch etwas?",
-            "spoken": "Gern. Sonst noch etwas?",
+            "spoken": "Gern. Sonst noch was?",
             "english": "Gladly. Anything else?"
           },
           {
             "speaker": "Lena",
             "target": "Ja, vier Äpfel, bitte. Was kostet das zusammen?",
-            "spoken": "Ja, vier Äpfel, bitte. Was kostet das zusammen?",
+            "spoken": "Ja, vier Äpfel noch, bitte. Was macht das zusammen?",
             "english": "Yes, four apples, please. How much is that altogether?"
           },
           {
             "speaker": "Verkäufer",
             "target": "Das macht sechs Euro fünfzig.",
-            "spoken": "Das macht sechs Euro fünfzig.",
+            "spoken": "Das sind sechs Euro fünfzig.",
             "english": "That's six euros fifty."
           },
           {
             "speaker": "Ben",
             "target": "Und ich möchte zwei Kaffee, bitte. Mit Milch.",
-            "spoken": "Und ich möchte zwei Kaffee, bitte. Mit Milch.",
+            "spoken": "Und ich hätt gern zwei Kaffee, bitte. Mit Milch.",
             "english": "And I'd like two coffees, please. With milk."
           },
           {
             "speaker": "Lena",
             "target": "Danke, Ben. Der Kaffee hier ist wirklich gut.",
-            "spoken": "Danke, Ben. Der Kaffee hier ist wirklich gut.",
+            "spoken": "Danke, Ben. Der Kaffee hier is wirklich gut.",
             "english": "Thanks, Ben. The coffee here is really good."
           },
           {
             "speaker": "Ben",
             "target": "Ja! Am Samstag kommen wir wieder.",
-            "spoken": "Ja! Am Samstag kommen wir wieder.",
+            "spoken": "Ja! Am Samstag kommen wir wieder, oder?",
             "english": "Yes! We'll come again on Saturday."
           }
         ],
@@ -792,12 +806,6 @@
           {
             "type": "order",
             "prompt": "Put in order: kostet / Was / das / Brot",
-            "options": [
-              "Was",
-              "kostet",
-              "das",
-              "Brot"
-            ],
             "answer": "Was kostet das Brot?",
             "explanation": "Question word, then verb."
           },
@@ -833,23 +841,31 @@
         "story": "Lena needs to find the main station and Ben shows her the way through their neighbourhood. They pass the pharmacy, the park and a bus stop, and Lena notes every new street word in her phone.",
         "grammar": {
           "title": "wo/wohin and mit dem / mit der",
-          "plainEnglish": "Wo asks where something is: Wo ist der Bahnhof? Wohin asks where someone is going: Wohin fährst du? For transport, mit means 'by/with' and the article changes: mit dem Bus, mit dem Zug (masculine/neuter), but mit der U-Bahn (feminine). Directions: links (left), rechts (right), geradeaus (straight ahead). In der Nähe means nearby — a very useful phrase.",
+          "plainEnglish": "Wo asks where something is (Wo ist der Bahnhof?), wohin where someone is going (Wohin fährst du?). Place prepositions you need now: in (in), an (at/on), neben (next to), gegenüber von (opposite), vor (in front of), hinter (behind), zwischen (between), in der Nähe von (near). With a location they take dem/der: neben dem Park, gegenüber vom Café (von dem), an der Ecke, im Zentrum (in dem), zur Apotheke (zu der), zum Bahnhof (zu dem). Transport uses mit + dem/der: mit dem Bus/Zug/Fahrrad/Auto, mit der U-Bahn/Straßenbahn, but zu Fuß (on foot). Directions use the imperative. For du, drop -st: Geh geradeaus! Nimm die erste Straße links! Fahr mit dem Bus! For Sie, use the infinitive + Sie: Gehen Sie geradeaus, Nehmen Sie den Bus, Fahren Sie links. Sein is special: Sei ruhig! / Seien Sie ruhig! Bitte softens any command. Accusative pronouns point back to places and people: Ich sehe ihn (den Bahnhof), ich sehe sie (die Apotheke), ich sehe es (das Café); Kennst du mich/dich/uns/euch? Links, rechts, geradeaus, hier, dort, weit and nicht weit cover most A1 directions; Entschuldigung opens the question politely.",
           "examples": [
             {
-              "target": "Wo ist der Bahnhof?",
-              "english": "Where is the station?"
+              "target": "Wo ist der Bahnhof? — Gehen Sie geradeaus und dann links.",
+              "english": "Where is the station? — Go straight ahead and then left. (formal)"
             },
             {
-              "target": "Ich fahre mit dem Bus.",
-              "english": "I go by bus."
+              "target": "Nimm den Bus und fahr zum Zentrum!",
+              "english": "Take the bus and go to the centre! (friendly)"
             },
             {
-              "target": "Sie fährt mit der U-Bahn.",
-              "english": "She goes by underground."
+              "target": "Die Apotheke ist neben dem Park, gegenüber vom Café.",
+              "english": "The pharmacy is next to the park, opposite the café."
             },
             {
-              "target": "Gehen Sie geradeaus.",
-              "english": "Go straight ahead. (formal)"
+              "target": "Ich fahre mit dem Zug, sie fährt mit der U-Bahn.",
+              "english": "I go by train, she goes by underground."
+            },
+            {
+              "target": "Wohin gehst du? — Ich gehe zur Arbeit, zu Fuß.",
+              "english": "Where are you going? — I am going to work, on foot."
+            },
+            {
+              "target": "Ich sehe ihn, sie und es von hier.",
+              "english": "I can see him/it, her/it and it from here."
             }
           ]
         },
@@ -857,43 +873,43 @@
           {
             "speaker": "Lena",
             "target": "Entschuldigung, Ben — wo ist der Hauptbahnhof?",
-            "spoken": "Entschuldigung, Ben — wo ist der Hauptbahnhof?",
+            "spoken": "Entschuldigung, Ben — wo is denn der Hauptbahnhof?",
             "english": "Excuse me, Ben — where is the main station?"
           },
           {
             "speaker": "Ben",
             "target": "Nicht weit. Geh hier geradeaus und dann links.",
-            "spoken": "Nicht weit. Geh hier geradeaus und dann links.",
+            "spoken": "Nich weit. Geh hier geradeaus und dann links.",
             "english": "Not far. Go straight ahead here and then left."
           },
           {
             "speaker": "Lena",
             "target": "Und wo ist eine Apotheke? Ich brauche etwas.",
-            "spoken": "Und wo ist eine Apotheke? Ich brauche etwas.",
+            "spoken": "Und wo is 'ne Apotheke? Ich brauch was.",
             "english": "And where is a pharmacy? I need something."
           },
           {
             "speaker": "Ben",
             "target": "Die Apotheke ist neben dem Park, gegenüber vom Café.",
-            "spoken": "Die Apotheke ist neben dem Park, gegenüber vom Café.",
+            "spoken": "Die Apotheke is neben'm Park, gegenüber vom Café.",
             "english": "The pharmacy is next to the park, opposite the café."
           },
           {
             "speaker": "Lena",
             "target": "Fährst du mit dem Bus zur Arbeit?",
-            "spoken": "Fährst du mit dem Bus zur Arbeit?",
+            "spoken": "Fährst du mit'm Bus zur Arbeit?",
             "english": "Do you go to work by bus?"
           },
           {
             "speaker": "Ben",
             "target": "Nein, mit der U-Bahn. Das ist schneller.",
-            "spoken": "Nein, mit der U-Bahn. Das ist schneller.",
+            "spoken": "Nee, mit der U-Bahn. Das geht schneller.",
             "english": "No, by underground. That's faster."
           },
           {
             "speaker": "Lena",
             "target": "Gut zu wissen. Danke für deine Hilfe!",
-            "spoken": "Gut zu wissen. Danke für deine Hilfe!",
+            "spoken": "Gut zu wissen, danke dir!",
             "english": "Good to know. Thanks for your help!"
           }
         ],
@@ -931,12 +947,6 @@
           {
             "type": "order",
             "prompt": "Put in order: ist / Wo / der / Bahnhof",
-            "options": [
-              "Wo",
-              "ist",
-              "der",
-              "Bahnhof"
-            ],
             "answer": "Wo ist der Bahnhof?",
             "explanation": "Wo + verb + subject."
           },
@@ -972,23 +982,31 @@
         "story": "It is a sunny Sunday and Lena and Ben plan a picnic in the park. They talk about hobbies — Lena loves music and reading, Ben plays football — and agree to meet at three o'clock.",
         "grammar": {
           "title": "können/wollen + infinitive; es ist + weather",
-          "plainEnglish": "Modal verbs like können (can) and wollen (want to) send the main verb to the end as an infinitive: Ich kann gut kochen. Wir wollen am Sonntag Fußball spielen. Weather uses es: Es ist sonnig, Es regnet, Es ist kalt. Free time: in meiner Freizeit. Making plans: Hast du am Samstag Zeit? Treffen wir uns um drei Uhr?",
+          "plainEnglish": "Modal verbs send the main verb, as an infinitive, to the end: Ich kann gut kochen; Wir wollen Fußball spielen. Learn all five A1 modals whole. Können (can): ich kann, du kannst, er kann, wir können, ihr könnt, sie können. Müssen (must): muss, musst, muss, müssen, müsst, müssen. Dürfen (may/be allowed): darf, darfst, darf, dürfen, dürft, dürfen. Sollen (should/be supposed to): soll, sollst, soll, sollen, sollt, sollen. Wollen (want): will, willst, will, wollen, wollt, wollen. Ich and er forms match; möchte is polite 'would like'. Nicht with müssen means 'don't have to' (Du musst nicht kommen), while nicht dürfen means 'must not' (Du darfst hier nicht rauchen) — a classic exam trap. Dates: months Januar, Februar, März, April, Mai, Juni, Juli, August, September, Oktober, November, Dezember, with im Mai. Ordinals for dates: am ersten, zweiten, dritten, vierten … zwanzigsten, einundzwanzigsten Mai; ask Welches Datum ist heute? / Wann hast du Geburtstag? — Am dritten August. Clock: um drei, halb vier (3:30); am Samstag, heute, morgen. Weather uses es: Es ist sonnig/warm/kalt, Es regnet, Es schneit. Gern after a verb means 'like doing': Ich lese gern, Ich spiele gern Fußball.",
           "examples": [
             {
-              "target": "Ich kann gut kochen.",
-              "english": "I can cook well."
+              "target": "Ich kann schwimmen, aber ich muss heute arbeiten.",
+              "english": "I can swim, but I must work today."
             },
             {
-              "target": "Wir wollen Fußball spielen.",
-              "english": "We want to play football."
+              "target": "Darf ich hier parken? — Nein, hier darfst du nicht parken.",
+              "english": "May I park here? — No, you must not park here."
             },
             {
-              "target": "Es ist sonnig und warm.",
-              "english": "It is sunny and warm."
+              "target": "Wir wollen am Samstag Fußball spielen.",
+              "english": "We want to play football on Saturday."
             },
             {
-              "target": "Hast du am Samstag Zeit?",
-              "english": "Do you have time on Saturday?"
+              "target": "Du sollst früh schlafen und ihr sollt lernen.",
+              "english": "You should sleep early and you all should study."
+            },
+            {
+              "target": "Mein Geburtstag ist am dritten August.",
+              "english": "My birthday is on the third of August."
+            },
+            {
+              "target": "Treffen wir uns um halb vier im Park?",
+              "english": "Shall we meet at half past three in the park?"
             }
           ]
         },
@@ -996,43 +1014,43 @@
           {
             "speaker": "Ben",
             "target": "Heute ist es sonnig und warm. Perfekt für den Park!",
-            "spoken": "Heute ist es sonnig und warm. Perfekt für den Park!",
+            "spoken": "Heute is es sonnig und warm. Perfekt für'n Park!",
             "english": "Today it's sunny and warm. Perfect for the park!"
           },
           {
             "speaker": "Lena",
             "target": "Ja! Ich möchte ein Picknick machen. Hast du Zeit?",
-            "spoken": "Ja! Ich möchte ein Picknick machen. Hast du Zeit?",
+            "spoken": "Ja! Ich würd gern 'n Picknick machen. Hast du Zeit?",
             "english": "Yes! I'd like to have a picnic. Do you have time?"
           },
           {
             "speaker": "Ben",
             "target": "Gern. Treffen wir uns um drei Uhr am Park?",
-            "spoken": "Gern. Treffen wir uns um drei Uhr am Park?",
+            "spoken": "Gern. Treffen wir uns um drei am Park?",
             "english": "Gladly. Shall we meet at three o'clock at the park?"
           },
           {
             "speaker": "Lena",
             "target": "Gut. In meiner Freizeit lese ich gern und höre Musik.",
-            "spoken": "Gut. In meiner Freizeit lese ich gern und höre Musik.",
+            "spoken": "Gut. In meiner Freizeit les ich gern und hör Musik.",
             "english": "Good. In my free time I like reading and listening to music."
           },
           {
             "speaker": "Ben",
             "target": "Ich spiele Fußball und kann auch gut kochen.",
-            "spoken": "Ich spiele Fußball und kann auch gut kochen.",
+            "spoken": "Ich spiel Fußball und kann auch gut kochen.",
             "english": "I play football and can cook well too."
           },
           {
             "speaker": "Lena",
             "target": "Dann bringst du das Essen und ich bringe Getränke.",
-            "spoken": "Dann bringst du das Essen und ich bringe Getränke.",
+            "spoken": "Dann bringst du das Essen und ich bring die Getränke, okay?",
             "english": "Then you bring the food and I'll bring drinks."
           },
           {
             "speaker": "Ben",
             "target": "Abgemacht! Bis um drei.",
-            "spoken": "Abgemacht! Bis um drei.",
+            "spoken": "Abgemacht! Bis um drei dann.",
             "english": "Agreed! See you at three."
           }
         ],
@@ -1053,12 +1071,6 @@
           {
             "type": "order",
             "prompt": "Put in order: wollen / Wir / spielen / Fußball",
-            "options": [
-              "Wir",
-              "wollen",
-              "Fußball",
-              "spielen"
-            ],
             "answer": "Wir wollen Fußball spielen.",
             "explanation": "Modal verb second, infinitive last."
           },
@@ -1116,23 +1128,31 @@
         "story": "After the picnic Ben wakes up with a headache and a sore throat. Lena goes with him to the pharmacy, where he explains his symptoms politely and buys medicine.",
         "grammar": {
           "title": "Mir tut ... weh; ich habe + symptom",
-          "plainEnglish": "For pain, German says literally 'to me hurts the head': Mir tut der Kopf weh. For plural body parts: Mir tun die Füße weh. Many symptoms use haben: Ich habe Fieber, Ich habe Husten, Ich bin müde/krank. At the pharmacy, start with Ich brauche etwas gegen Kopfschmerzen (something for a headache). Rest advice: Sie müssen viel schlafen und Wasser trinken.",
+          "plainEnglish": "Health German mixes three patterns. Pain: Mir tut der Kopf weh (singular), Mir tun die Füße weh (plural) — literally 'to me hurts the head'; the body part is the subject, so tut/tun agrees with it. Symptoms with haben: Ich habe Fieber, Husten, Schnupfen, Kopfschmerzen, Halsschmerzen, Bauchschmerzen; feelings with sein: Ich bin krank, müde, gesund; and Mir geht es gut / nicht gut / schlecht answers Wie geht es dir/Ihnen? Body words keep their articles: der Kopf, der Hals, der Bauch, der Rücken, die Hand, die Füße (plural), das Bein, das Auge. At the pharmacy: Ich brauche etwas gegen Husten; Haben Sie etwas gegen Fieber? Advice uses modals and the Sie-imperative: Sie müssen viel Wasser trinken und schlafen; Nehmen Sie diese Tabletten; Trinken Sie viel Wasser; Ruhen Sie sich aus. Dürfen and sollen matter here: Sie dürfen keinen Alkohol trinken; Sie sollen im Bett bleiben. Negation review: kein negates nouns (Ich habe kein Fieber, keine Schmerzen), nicht negates the rest (Ich schlafe nicht gut). Accusative pronouns keep sentences short: Der Arzt untersucht mich/dich/ihn/sie/uns/euch/Sie. If it is serious: Ich brauche einen Arzt; Rufen Sie einen Krankenwagen, bitte! (Call an ambulance!)",
           "examples": [
             {
-              "target": "Mir tut der Kopf weh.",
-              "english": "My head hurts."
+              "target": "Mir tut der Hals weh und ich habe Fieber.",
+              "english": "My throat hurts and I have a fever."
             },
             {
-              "target": "Mir tun die Füße weh.",
-              "english": "My feet hurt."
+              "target": "Mir tun die Füße weh, ich bin sehr müde.",
+              "english": "My feet hurt, I am very tired."
             },
             {
-              "target": "Ich habe Fieber.",
-              "english": "I have a fever."
+              "target": "Sie müssen viel Wasser trinken und schlafen.",
+              "english": "You must drink lots of water and sleep. (formal)"
             },
             {
-              "target": "Ich brauche etwas gegen Husten.",
-              "english": "I need something for a cough."
+              "target": "Nehmen Sie diese Tabletten und ruhen Sie sich aus.",
+              "english": "Take these tablets and rest. (formal)"
+            },
+            {
+              "target": "Ich habe kein Fieber und keine Schmerzen.",
+              "english": "I have no fever and no pain."
+            },
+            {
+              "target": "Der Arzt untersucht mich und ruft einen Krankenwagen.",
+              "english": "The doctor examines me and calls an ambulance."
             }
           ]
         },
@@ -1140,43 +1160,43 @@
           {
             "speaker": "Ben",
             "target": "Mir geht es nicht gut. Mir tut der Kopf weh.",
-            "spoken": "Mir geht es nicht gut. Mir tut der Kopf weh.",
+            "spoken": "Mir geht's nich gut. Mir tut der Kopf weh.",
             "english": "I don't feel well. My head hurts."
           },
           {
             "speaker": "Lena",
             "target": "Oh nein. Hast du auch Fieber?",
-            "spoken": "Oh nein. Hast du auch Fieber?",
+            "spoken": "Oh nein. Hast du Fieber auch?",
             "english": "Oh no. Do you have a fever too?"
           },
           {
             "speaker": "Ben",
             "target": "Ein bisschen. Und mein Hals tut auch weh.",
-            "spoken": "Ein bisschen. Und mein Hals tut auch weh.",
+            "spoken": "'N bisschen. Und mein Hals tut auch weh.",
             "english": "A little. And my throat hurts too."
           },
           {
             "speaker": "Lena",
             "target": "Komm, wir gehen zur Apotheke.",
-            "spoken": "Komm, wir gehen zur Apotheke.",
+            "spoken": "Komm, wir gehen mal zur Apotheke.",
             "english": "Come on, we'll go to the pharmacy."
           },
           {
             "speaker": "Ben",
             "target": "Guten Tag, ich brauche etwas gegen Kopfschmerzen, bitte.",
-            "spoken": "Guten Tag, ich brauche etwas gegen Kopfschmerzen, bitte.",
+            "spoken": "Guten Tag, ich brauch was gegen Kopfschmerzen, bitte.",
             "english": "Hello, I need something for a headache, please."
           },
           {
             "speaker": "Apothekerin",
             "target": "Nehmen Sie diese Tabletten und trinken Sie viel Wasser.",
-            "spoken": "Nehmen Sie diese Tabletten und trinken Sie viel Wasser.",
+            "spoken": "Nehmen Sie die Tabletten hier und trinken Sie viel Wasser.",
             "english": "Take these tablets and drink lots of water."
           },
           {
             "speaker": "Lena",
             "target": "Und heute ruhst du dich aus, Ben.",
-            "spoken": "Und heute ruhst du dich aus, Ben.",
+            "spoken": "Und heute ruhst du dich mal aus, Ben.",
             "english": "And today you rest, Ben."
           }
         ],
@@ -1236,13 +1256,6 @@
           {
             "type": "order",
             "prompt": "Put in order: geht / Mir / gut / es / nicht",
-            "options": [
-              "Mir",
-              "geht",
-              "es",
-              "nicht",
-              "gut"
-            ],
             "answer": "Mir geht es nicht gut.",
             "explanation": "Fixed phrase for feeling unwell."
           }
@@ -1256,23 +1269,31 @@
         "story": "Lena and Ben look back on their first months as neighbours. Lena can now shop, travel and chat in German without help. They celebrate with coffee at their market café and plan a trip together.",
         "grammar": {
           "title": "Review: W-questions and verb-second order",
-          "plainEnglish": "A1 German rests on a few strong patterns. Questions start with wer, was, wo, woher, wann, wie, warum, then the verb: Wo wohnst du? Statements keep the verb second: Heute lerne ich Deutsch. Modals and separable verbs send a piece to the end: Ich will Deutsch lernen; Ich stehe früh auf. If you can do these calmly with bitte, danke and Sie/du correctly, you are ready for A2.",
+          "plainEnglish": "Mock format — Goethe-Zertifikat A1 (Start Deutsch 1): four parts, Hören (listening), Lesen (reading), Schreiben (writing) and Sprechen (speaking), marked out of 100 in total; you pass with 60/100. Practise announcements, signs, a form plus short message, and speaking: introduce yourself, ask/answer, make requests. Survival German beyond the earlier units: at a hotel, Ich habe ein Zimmer reserviert; at the post office or bank, Ich möchte ein Paket schicken / Geld wechseln; celebrations and invitations, Alles Gute zum Geburtstag! / Möchtest du am Samstag zu meiner Party kommen?; phone and media, Wie ist deine Telefonnummer? / Ich sehe gern Filme; environment, Wir trennen den Müll und sparen Wasser; work and study, Ich arbeite als Lehrer / Ich studiere Informatik. Form-filling (das Formular) asks: Name, Vorname, Adresse/Straße, Postleitzahl, Ort, Telefonnummer, E-Mail, Geburtsdatum, Unterschrift — write dates as Tag.Monat.Jahr, e.g. 03.08.2006. Grammar spine for the mock: verb second, W-question then verb, yes/no verb-first, modals and separable prefixes at the end, einen/den for masculine objects, kein vs nicht, and du vs Sie chosen correctly every time.",
           "examples": [
             {
-              "target": "Woher kommst du und wo wohnst du?",
-              "english": "Where do you come from and where do you live?"
+              "target": "Ich habe ein Zimmer im Hotel reserviert, auf den Namen Patel.",
+              "english": "I have reserved a room at the hotel, in the name of Patel."
             },
             {
-              "target": "Heute lerne ich Deutsch.",
-              "english": "Today I am learning German."
+              "target": "Ich möchte ein Paket schicken und Geld wechseln, bitte.",
+              "english": "I would like to send a parcel and change money, please."
             },
             {
-              "target": "Ich will gut Deutsch sprechen.",
-              "english": "I want to speak German well."
+              "target": "Alles Gute zum Geburtstag! Kommst du am Samstag zu meiner Party?",
+              "english": "Happy birthday! Are you coming to my party on Saturday?"
             },
             {
-              "target": "Können Sie das wiederholen, bitte?",
-              "english": "Can you repeat that, please? (formal)"
+              "target": "Wie ist deine Telefonnummer? Ich sehe gern Filme am Handy.",
+              "english": "What is your phone number? I like watching films on my phone."
+            },
+            {
+              "target": "Wir trennen den Müll und sparen Wasser und Strom.",
+              "english": "We separate the rubbish and save water and electricity."
+            },
+            {
+              "target": "Ich studiere Informatik; Name, Adresse, Telefon und Geburtsdatum stehen im Formular.",
+              "english": "I study computer science; name, address, phone and date of birth are on the form."
             }
           ]
         },
@@ -1280,43 +1301,43 @@
           {
             "speaker": "Ben",
             "target": "Lena, dein Deutsch ist jetzt wirklich gut!",
-            "spoken": "Lena, dein Deutsch ist jetzt wirklich gut!",
+            "spoken": "Lena, dein Deutsch is jetzt echt gut!",
             "english": "Lena, your German is really good now!"
           },
           {
             "speaker": "Lena",
             "target": "Danke! Ich kann einkaufen, fahren und mit Leuten sprechen.",
-            "spoken": "Danke! Ich kann einkaufen, fahren und mit Leuten sprechen.",
+            "spoken": "Danke! Ich kann schon einkaufen, fahren und mit Leuten sprechen.",
             "english": "Thanks! I can shop, travel and talk with people."
           },
           {
             "speaker": "Ben",
             "target": "Was machst du am Wochenende?",
-            "spoken": "Was machst du am Wochenende?",
+            "spoken": "Was machst du denn am Wochenende?",
             "english": "What are you doing at the weekend?"
           },
           {
             "speaker": "Lena",
             "target": "Am Samstag besuche ich meine Familie in München.",
-            "spoken": "Am Samstag besuche ich meine Familie in München.",
+            "spoken": "Am Samstag besuch ich meine Familie in München.",
             "english": "On Saturday I'm visiting my family in Munich."
           },
           {
             "speaker": "Ben",
             "target": "Und am Sonntag? Hast du Zeit für einen Kaffee?",
-            "spoken": "Und am Sonntag? Hast du Zeit für einen Kaffee?",
+            "spoken": "Und am Sonntag? Hast du Zeit für'n Kaffee?",
             "english": "And on Sunday? Do you have time for a coffee?"
           },
           {
             "speaker": "Lena",
             "target": "Gern! Um elf Uhr im Café am Markt.",
-            "spoken": "Gern! Um elf Uhr im Café am Markt.",
+            "spoken": "Gern! Um elf im Café am Markt.",
             "english": "Gladly! At eleven o'clock at the café by the market."
           },
           {
             "speaker": "Ben",
             "target": "Perfekt. Bis Sonntag, Lena!",
-            "spoken": "Perfekt. Bis Sonntag, Lena!",
+            "spoken": "Perfekt. Bis Sonntag dann, Lena!",
             "english": "Perfect. See you Sunday, Lena!"
           }
         ],
@@ -1326,7 +1347,7 @@
           "mock speaking and listening",
           "survival phrases for help"
         ],
-        "mission": "Mock test: record a two-minute German monologue covering who you are, family, routine, food you like, your city, weekend plans and how you feel today. Then answer five surprise questions from a partner.",
+        "mission": "Mock test (Goethe-Zertifikat A1, Start Deutsch 1): Hören, Lesen, Schreiben und Sprechen, 100 Punkte insgesamt, bestanden ab 60/100. Record a two-minute German monologue covering who you are, family, routine, food you like, your city, weekend plans and how you feel today, then answer five surprise questions. Also rehearse survival scenes: hotel check-in, post office/bank, a birthday invitation, giving your phone number, talking about work/study and the environment, and filling in a form (Name, Adresse, Telefonnummer, Geburtsdatum).",
         "exercises": [
           {
             "type": "mcq",
@@ -1348,12 +1369,6 @@
           {
             "type": "order",
             "prompt": "Mock order: will / Ich / lernen / Deutsch",
-            "options": [
-              "Ich",
-              "will",
-              "Deutsch",
-              "lernen"
-            ],
             "answer": "Ich will Deutsch lernen.",
             "explanation": "Modal + infinitive at end."
           },
@@ -1389,6 +1404,23 @@
             ],
             "answer": "My throat hurts.",
             "explanation": "der Hals = throat/neck."
+          },
+          {
+            "type": "mcq",
+            "prompt": "Mock survival: at a hotel you say:",
+            "options": [
+              "Ich habe ein Zimmer reserviert.",
+              "Ich bin ein Zimmer.",
+              "Zimmer schläft mich."
+            ],
+            "answer": "Ich habe ein Zimmer reserviert.",
+            "explanation": "reserviert = reserved/booked."
+          },
+          {
+            "type": "fill",
+            "prompt": "Mock form: Geburts___ : 03.08.2006 (date of birth)",
+            "answer": "datum",
+            "explanation": "das Geburtsdatum = date of birth; forms also ask Name, Adresse and Telefonnummer."
           }
         ]
       }
@@ -1662,23 +1694,31 @@
         "story": "Léa has just moved to Lyon for her studies and meets her neighbour Lucas in the hallway. They introduce themselves and discover they both love coffee. This is the start of their story together in the city.",
         "grammar": {
           "title": "être (to be) and s'appeler (to be called)",
-          "plainEnglish": "Je suis means 'I am', tu es is friendly 'you are', and vous êtes is formal or plural 'you are'. For names, French says literally 'I call myself Léa': Je m'appelle Léa. Ask a friend Comment tu t'appelles ? and a stranger Comment vous appelez-vous ? D'où viens-tu ? asks where you come from; Où habites-tu ? asks where you live now. Remember je becomes j' before a vowel: j'habite.",
+          "plainEnglish": "Learn être (to be) and avoir (to have) whole, Être: je suis, tu es, il/elle est, nous sommes, vous êtes, ils/elles sont. Avoir: j'ai, tu as, il/elle a, nous avons, vous avez, ils/elles ont. Tu is for friends, children and fellow students; vous is formal singular and also plural 'you': Comment vous appelez-vous ? S'appeler means 'to be called': je m'appelle, tu t'appelles, il s'appelle, nous nous appelons, vous vous appelez, ils s'appellent. Je becomes j' before a vowel (j'habite, j'étudie) and de becomes d' (je viens d'Inde). Questions have three A1 shapes: rising intonation (Tu parles anglais ?), est-ce que + statement (Est-ce que tu parles anglais ?), and inversion, mostly formal or written (Parlez-vous anglais ? D'où viens-tu ?). Question words: comment (how/what for names), où (where), d'où (from where), qui (who), quand (when), pourquoi (why), combien (how much/many), quel/quelle (which/what). Origin takes de/d' (Je viens de Bordeaux, d'Inde), living in a city takes à (J'habite à Lyon), and depuis + time means 'for/since': depuis deux ans. Greetings follow the clock: Bonjour, Bonsoir, Bonne nuit; informal Salut, À plus tard, Au revoir.",
           "examples": [
             {
-              "target": "Je m'appelle Léa.",
-              "english": "My name is Léa."
+              "target": "Je suis Léa et j'ai le temps.",
+              "english": "I am Léa and I have time."
             },
             {
-              "target": "Je viens de France.",
-              "english": "I come from France."
+              "target": "Nous sommes étudiants et vous êtes amis.",
+              "english": "We are students and you are friends."
             },
             {
-              "target": "J'habite à Lyon.",
-              "english": "I live in Lyon."
+              "target": "Vous avez des enfants ? — Oui, j'ai deux enfants.",
+              "english": "Do you have children? (formal) — Yes, I have two children."
             },
             {
-              "target": "Comment vous appelez-vous ?",
-              "english": "What is your name? (formal)"
+              "target": "D'où viens-tu ? — Je viens d'Inde.",
+              "english": "Where do you come from? — I come from India."
+            },
+            {
+              "target": "Est-ce que tu parles français ? — Oui, un peu.",
+              "english": "Do you speak French? — Yes, a little."
+            },
+            {
+              "target": "Depuis quand habites-tu ici ? — Depuis deux ans.",
+              "english": "Since when have you lived here? — For two years."
             }
           ]
         },
@@ -1686,43 +1726,43 @@
           {
             "speaker": "Léa",
             "target": "Bonjour ! Je m'appelle Léa. J'habite ici maintenant.",
-            "spoken": "Bonjour ! Je m'appelle Léa. J'habite ici maintenant.",
+            "spoken": "Bonjour ! Moi, c'est Léa. J'habite ici maintenant.",
             "english": "Hello! My name is Léa. I live here now."
           },
           {
             "speaker": "Lucas",
             "target": "Bonjour Léa, moi c'est Lucas. Enchanté ! Tu viens d'où ?",
-            "spoken": "Bonjour Léa, moi c'est Lucas. Enchanté ! Tu viens d'où ?",
+            "spoken": "Bonjour Léa, moi c'est Lucas. Enchanté ! Tu viens d'où, toi ?",
             "english": "Hello Léa, I'm Lucas. Nice to meet you! Where do you come from?"
           },
           {
             "speaker": "Léa",
             "target": "Je viens de Bordeaux, mais j'étudie à Lyon maintenant. Et toi ?",
-            "spoken": "Je viens de Bordeaux, mais j'étudie à Lyon maintenant. Et toi ?",
+            "spoken": "Je viens de Bordeaux, mais là j'étudie à Lyon. Et toi ?",
             "english": "I come from Bordeaux, but I study in Lyon now. And you?"
           },
           {
             "speaker": "Lucas",
             "target": "Je viens de Lille et j'habite ici depuis deux ans.",
-            "spoken": "Je viens de Lille et j'habite ici depuis deux ans.",
+            "spoken": "Moi, je viens de Lille et j'habite ici depuis deux ans.",
             "english": "I come from Lille and I've lived here for two years."
           },
           {
             "speaker": "Léa",
             "target": "Super ! Tu parles anglais ?",
-            "spoken": "Super ! Tu parles anglais ?",
+            "spoken": "Super ! Tu parles anglais, toi ?",
             "english": "Great! Do you speak English?"
           },
           {
             "speaker": "Lucas",
             "target": "Un peu. Mais on parle français, d'accord ?",
-            "spoken": "Un peu. Mais on parle français, d'accord ?",
+            "spoken": "Un peu, ouais. Mais on parle français, d'accord ?",
             "english": "A little. But we'll speak French, okay?"
           },
           {
             "speaker": "Léa",
             "target": "Avec plaisir ! À plus tard, Lucas.",
-            "spoken": "Avec plaisir ! À plus tard, Lucas.",
+            "spoken": "Avec plaisir ! À plus, Lucas.",
             "english": "With pleasure! See you later, Lucas."
           }
         ],
@@ -1806,23 +1846,31 @@
         "story": "Léa shows Lucas a photo of her family on her phone. Lucas talks about his sister and his best friend. They learn they both have small families and big groups of friends.",
         "grammar": {
           "title": "mon/ma/mes (my) and le, la, les",
-          "plainEnglish": "My is mon for masculine nouns, ma for feminine, and mes for plural: mon père, ma mère, mes parents. Your (friendly) is ton, ta, tes: ton frère, ta sœur. Before a vowel sound, even feminine nouns use mon: mon amie. For 'he/she is', use il est and elle est. Learn people-words with their article: le frère, la sœur, les parents.",
+          "plainEnglish": "Every French noun is masculine or feminine, singular or plural, so learn it with its article: le père, la mère, l'enfant, les parents. Definite articles are le (masculine), la (feminine), l' before a vowel, and les for every plural; indefinite articles are un père, une mère, des parents (some/any plural). Possessives agree with the thing owned, not the owner: mon/ma/mes (my), ton/ta/tes (your, friendly), son/sa/ses (his/her), notre/nos (our), votre/vos (your, formal/plural), leur/leurs (their): mon frère, ma sœur, mes parents; ton ami, ta sœur, tes amis; notre maison, nos enfants; votre nom, vos enfants; leur fils, leurs filles. Before a vowel, mon/ton/son even for feminine: mon amie. Adjectives usually add -e for feminine and -s for plural: grand → grande, grands, grandes; petit → petite; gentil → gentille; some are irregular: beau/belle, nouveau/nouvelle, vieux/vieille. Most adjectives follow the noun (une famille heureuse), but short common ones come before it — BAGS: Beauty (beau, joli), Age (jeune, vieux, nouveau), Goodness (bon, mauvais), Size (grand, petit): un grand frère, une petite sœur, un bon ami. C'est ma mère (one), Ce sont mes parents (several).",
           "examples": [
             {
-              "target": "C'est mon frère.",
-              "english": "This is my brother."
+              "target": "C'est mon frère et c'est ma sœur.",
+              "english": "This is my brother and this is my sister."
             },
             {
-              "target": "Ma mère est professeure.",
-              "english": "My mother is a teacher."
+              "target": "Nos parents habitent au Népal.",
+              "english": "Our parents live in Nepal."
             },
             {
-              "target": "Ta sœur est gentille.",
-              "english": "Your sister is nice."
+              "target": "Sa mère est professeure, son père est médecin.",
+              "english": "His/her mother is a teacher, his/her father is a doctor."
             },
             {
-              "target": "Il est mon ami.",
-              "english": "He is my friend."
+              "target": "Votre maison est grande et vos enfants sont gentils.",
+              "english": "Your house is big and your children are kind."
+            },
+            {
+              "target": "Leur fils et leurs filles sont ici.",
+              "english": "Their son and their daughters are here."
+            },
+            {
+              "target": "Une grande famille heureuse, un petit frère gentil.",
+              "english": "A big happy family, a kind little brother."
             }
           ]
         },
@@ -1830,43 +1878,43 @@
           {
             "speaker": "Léa",
             "target": "C'est ma famille. Voici ma mère et mon père.",
-            "spoken": "C'est ma famille. Voici ma mère et mon père.",
+            "spoken": "Ça, c'est ma famille. Là, c'est ma mère et mon père.",
             "english": "This is my family. Here is my mother and my father."
           },
           {
             "speaker": "Lucas",
             "target": "Et qui est-ce, ici ?",
-            "spoken": "Et qui est-ce, ici ?",
+            "spoken": "Et lui, là, c'est qui ?",
             "english": "And who is this, here?"
           },
           {
             "speaker": "Léa",
             "target": "C'est mon frère Hugo. Il est étudiant et très drôle.",
-            "spoken": "C'est mon frère Hugo. Il est étudiant et très drôle.",
+            "spoken": "C'est mon frère Hugo. Il est étudiant et super drôle.",
             "english": "That's my brother Hugo. He's a student and very funny."
           },
           {
             "speaker": "Lucas",
             "target": "Moi, j'ai une sœur. Elle s'appelle Emma et elle habite à Lille.",
-            "spoken": "Moi, j'ai une sœur. Elle s'appelle Emma et elle habite à Lille.",
+            "spoken": "Moi, j'ai une sœur. Elle s'appelle Emma, elle habite à Lille.",
             "english": "I have a sister. Her name is Emma and she lives in Lille."
           },
           {
             "speaker": "Léa",
             "target": "Tu as aussi des amis ici à Lyon ?",
-            "spoken": "Tu as aussi des amis ici à Lyon ?",
+            "spoken": "T'as aussi des amis ici, à Lyon ?",
             "english": "Do you have friends here in Lyon too?"
           },
           {
             "speaker": "Lucas",
             "target": "Oui, beaucoup. Mon meilleur ami s'appelle Noah.",
-            "spoken": "Oui, beaucoup. Mon meilleur ami s'appelle Noah.",
+            "spoken": "Oui, plein. Mon meilleur ami, c'est Noah.",
             "english": "Yes, lots. My best friend is called Noah."
           },
           {
             "speaker": "Léa",
             "target": "Super. La famille et les amis, c'est important.",
-            "spoken": "Super. La famille et les amis, c'est important.",
+            "spoken": "Super. La famille et les amis, c'est important, quoi.",
             "english": "Great. Family and friends are important."
           }
         ],
@@ -1944,23 +1992,31 @@
         "story": "Léa invites Lucas to see her small new flat. She explains her morning routine before classes, and Lucas laughs because his routine is almost the same — except he never makes his bed.",
         "grammar": {
           "title": "Present tense -er verbs and se lever",
-          "plainEnglish": "Most French verbs end in -er: habiter, travailler, regarder. In the present: j'habite, tu habites, il/elle habite, nous habitons, vous habitez. Reflexive verbs add me/te/se: je me lève (I get up), tu te lèves. Times use à: à sept heures. Days use le: le lundi. Le matin means in the morning: Le matin, je bois un café.",
+          "plainEnglish": "Most verbs end in -er: habiter, travailler, regarder, écouter. Present tense: j'habite, tu habites, il/elle habite, nous habitons, vous habitez, ils/elles habitent — the je/tu/il endings sound alike, but -ons, -ez and the silent -ent of ils must be written. -ger/-cer: nous mangeons, nous commençons. Reflexive verbs add me/te/se/nous/vous/se before the verb: se lever — je me lève, tu te lèves, il se lève, nous nous levons, vous vous levez, ils se lèvent; se coucher, se doucher, s'habiller work the same. The big irregulars start now. Aller (to go): je vais, tu vas, il va, nous allons, vous allez, ils vont. Faire (to do/make): je fais, tu fais, il fait, nous faisons, vous faites, ils font. Venir (to come): je viens, tu viens, il vient, nous venons, vous venez, ils viennent. Time uses à: à six heures, à six heures et demie (6:30), à six heures et quart (6:15), à sept heures moins le quart (6:45). Numbers: un, deux, trois, quatre, cinq, six, sept, huit, neuf, dix, onze, douze, vingt, trente, quarante, cinquante, soixante, cent. Le lundi = on Mondays, lundi = this Monday; le matin, le soir. La cuisine est petite mais lumineuse.",
           "examples": [
             {
-              "target": "Je me lève à sept heures.",
-              "english": "I get up at seven o'clock."
+              "target": "Je me lève à six heures et demie.",
+              "english": "I get up at half past six."
             },
             {
-              "target": "Le matin, je bois un café.",
-              "english": "In the morning, I drink a coffee."
+              "target": "Ils habitent à Lyon et elles travaillent le lundi.",
+              "english": "They live in Lyon and they (women) work on Mondays."
             },
             {
-              "target": "La cuisine est petite.",
-              "english": "The kitchen is small."
+              "target": "Je vais à l'université et je viens de Bordeaux.",
+              "english": "I go to university and I come from Bordeaux."
             },
             {
-              "target": "Le lundi, je travaille.",
-              "english": "On Mondays, I work."
+              "target": "Nous faisons les courses et vous faites la cuisine.",
+              "english": "We do the shopping and you do the cooking."
+            },
+            {
+              "target": "Le matin, je bois un café ; le soir, je me couche tôt.",
+              "english": "In the morning I drink a coffee; in the evening I go to bed early."
+            },
+            {
+              "target": "Il est sept heures moins le quart, on y va !",
+              "english": "It is quarter to seven, let's go!"
             }
           ]
         },
@@ -1968,43 +2024,43 @@
           {
             "speaker": "Léa",
             "target": "Bienvenue ! C'est mon appartement. Il est petit mais lumineux.",
-            "spoken": "Bienvenue ! C'est mon appartement. Il est petit mais lumineux.",
+            "spoken": "Bienvenue ! Ça, c'est mon appart. Il est petit mais lumineux.",
             "english": "Welcome! This is my flat. It's small but bright."
           },
           {
             "speaker": "Lucas",
             "target": "Sympa ! Où est la cuisine ?",
-            "spoken": "Sympa ! Où est la cuisine ?",
+            "spoken": "Sympa ! Elle est où, la cuisine ?",
             "english": "Nice! Where is the kitchen?"
           },
           {
             "speaker": "Léa",
             "target": "Ici, à gauche. Le matin, je me lève à six heures et je bois un café.",
-            "spoken": "Ici, à gauche. Le matin, je me lève à six heures et je bois un café.",
+            "spoken": "Ici, à gauche. Le matin, je me lève à six heures, je bois un café.",
             "english": "Here, on the left. In the morning, I get up at six and drink a coffee."
           },
           {
             "speaker": "Lucas",
             "target": "À six heures ? Moi, je me lève à sept heures et je déjeune vite.",
-            "spoken": "À six heures ? Moi, je me lève à sept heures et je déjeune vite.",
+            "spoken": "À six heures ? Moi, je me lève à sept heures et je déjeune vite fait.",
             "english": "At six? I get up at seven and have breakfast quickly."
           },
           {
             "speaker": "Léa",
             "target": "Ensuite, je vais à l'université à vélo.",
-            "spoken": "Ensuite, je vais à l'université à vélo.",
+            "spoken": "Après, je vais à la fac à vélo.",
             "english": "Then I go to university by bike."
           },
           {
             "speaker": "Lucas",
             "target": "Moi, je prends le métro. Le soir, je cuisine à la maison.",
-            "spoken": "Moi, je prends le métro. Le soir, je cuisine à la maison.",
+            "spoken": "Moi, c'est le métro. Le soir, je cuisine à la maison.",
             "english": "I take the metro. In the evening, I cook at home."
           },
           {
             "speaker": "Léa",
             "target": "Moi aussi. À la maison, c'est le mieux.",
-            "spoken": "Moi aussi. À la maison, c'est le mieux.",
+            "spoken": "Moi aussi. À la maison, y a pas mieux.",
             "english": "Me too. Home is best."
           }
         ],
@@ -2088,23 +2144,31 @@
         "story": "On Saturday Léa and Lucas go to the market together. Léa buys bread, cheese and apples, and Lucas orders coffee for them both at a small café. Léa practises asking prices without switching to English.",
         "grammar": {
           "title": "je voudrais (I would like) and du/de la",
-          "plainEnglish": "Je voudrais means 'I would like' and is the polite way to order: Je voudrais un café, s'il vous plaît. For some of a food, use du (masculine), de la (feminine), des (plural): du pain, de la salade, des pommes. Ask prices with C'est combien ? or Combien coûte le fromage ? Say s'il vous plaît and merci — small words, big politeness in French shops.",
+          "plainEnglish": "Ordering politely uses je voudrais (I would like): Je voudrais un café, s'il vous plaît. Articles decide 'a', 'the' or 'some': un café, une salade, des pommes (a/some countable things); le café, la salade, les pommes (the specific ones); and the partitive for uncountable food and drink — du pain, du fromage (masculine), de la salade, de la viande (feminine), de l'eau, de l'huile (before a vowel), des légumes (plural). After a quantity, everything becomes de: un kilo de pommes, un litre de lait, une bouteille d'eau, beaucoup de pain, un peu de sucre. Negation changes du/de la/des/un/une to de: Je ne veux pas de café; Il n'y a pas de pain. Full negation wraps the verb: ne … pas (je ne mange pas), ne … jamais (never: je ne bois jamais de café), ne … plus (no longer); ne becomes n' before a vowel. Ask C'est combien ? or Combien coûte le fromage ? Prices: trois euros cinquante; Ça fait six euros cinquante means 'that comes to …'. Demonstratives point things out: ce pain (masculine), cet hôtel (before a vowel), cette salade (feminine), ces pommes (plural). Et avec ça ? — Non merci, c'est tout.",
           "examples": [
             {
-              "target": "Je voudrais un café, s'il vous plaît.",
-              "english": "I would like a coffee, please."
+              "target": "Je voudrais du pain, de la salade et de l'eau, s'il vous plaît.",
+              "english": "I would like some bread, some salad and some water, please."
             },
             {
-              "target": "Je voudrais du pain.",
-              "english": "I would like some bread."
+              "target": "Un kilo de pommes et une bouteille d'eau, s'il vous plaît.",
+              "english": "A kilo of apples and a bottle of water, please."
             },
             {
-              "target": "C'est combien ?",
-              "english": "How much is it?"
+              "target": "Je ne veux pas de café et je ne bois jamais d'alcool.",
+              "english": "I don't want any coffee and I never drink alcohol."
             },
             {
-              "target": "Ça coûte trois euros.",
-              "english": "That costs three euros."
+              "target": "Ce pain, cette salade et ces pommes sont frais.",
+              "english": "This bread, this salad and these apples are fresh."
+            },
+            {
+              "target": "C'est combien ? — Ça fait vingt et un euros cinquante.",
+              "english": "How much is it? — That comes to twenty-one euros fifty."
+            },
+            {
+              "target": "Il n'y a pas de lait, mais il y a du fromage.",
+              "english": "There is no milk, but there is some cheese."
             }
           ]
         },
@@ -2112,43 +2176,43 @@
           {
             "speaker": "Léa",
             "target": "Bonjour ! Je voudrais du pain et du fromage, s'il vous plaît.",
-            "spoken": "Bonjour ! Je voudrais du pain et du fromage, s'il vous plaît.",
+            "spoken": "Bonjour ! Du pain et du fromage, s'il vous plaît.",
             "english": "Hello! I'd like some bread and cheese, please."
           },
           {
             "speaker": "Vendeur",
             "target": "Bien sûr. Et avec ça ?",
-            "spoken": "Bien sûr. Et avec ça ?",
+            "spoken": "Bien sûr. Avec ça ?",
             "english": "Of course. Anything else?"
           },
           {
             "speaker": "Léa",
             "target": "Quatre pommes, s'il vous plaît. C'est combien en tout ?",
-            "spoken": "Quatre pommes, s'il vous plaît. C'est combien en tout ?",
+            "spoken": "Quatre pommes, s'il vous plaît. Ça fait combien en tout ?",
             "english": "Four apples, please. How much is it in total?"
           },
           {
             "speaker": "Vendeur",
             "target": "Ça fait six euros cinquante.",
-            "spoken": "Ça fait six euros cinquante.",
+            "spoken": "Ça fera six euros cinquante.",
             "english": "That's six euros fifty."
           },
           {
             "speaker": "Lucas",
             "target": "Et moi, je voudrais deux cafés, s'il vous plaît. Avec du lait.",
-            "spoken": "Et moi, je voudrais deux cafés, s'il vous plaît. Avec du lait.",
+            "spoken": "Et moi, deux cafés, s'il vous plaît. Avec du lait.",
             "english": "And I'd like two coffees, please. With milk."
           },
           {
             "speaker": "Léa",
             "target": "Merci, Lucas. Le café ici est vraiment bon.",
-            "spoken": "Merci, Lucas. Le café ici est vraiment bon.",
+            "spoken": "Merci, Lucas. Le café, ici, il est vraiment bon.",
             "english": "Thanks, Lucas. The coffee here is really good."
           },
           {
             "speaker": "Lucas",
             "target": "Oui ! Samedi prochain, on revient.",
-            "spoken": "Oui ! Samedi prochain, on revient.",
+            "spoken": "Oui ! Samedi prochain, on revient, hein ?",
             "english": "Yes! Next Saturday, we'll come back."
           }
         ],
@@ -2225,23 +2289,31 @@
         "story": "Léa needs to find the main station and Lucas shows her the way through their neighbourhood. They pass the pharmacy, the park and a bus stop, and Léa notes every new street word in her phone.",
         "grammar": {
           "title": "où, aller à, and en/à for transport",
-          "plainEnglish": "Où asks where: Où est la gare ? Aller means to go: je vais, tu vas, il/elle va, nous allons, vous allez. Go to a place with à: je vais à la gare, au parc (à + le = au), aux magasins. Transport: en bus, en train, en métro, but à vélo and à pied (on foot). Directions: à gauche (left), à droite (right), tout droit (straight ahead).",
+          "plainEnglish": "Où asks where (Où est la gare ?), and aller à says where you are going: je vais à la gare, au parc (à + le = au), à la pharmacie, à l'école, aux magasins (à + les = aux). De contracts the same way: du parc (de + le), de la gare, des magasins — La pharmacie est à côté du parc, en face du café. Prepositions of place: dans (in), sur (on), sous (under), devant (in front of), derrière (behind), à côté de (next to), en face de (opposite), près de (near), loin de (far from), chez (at someone's home/place: chez moi, chez le médecin). Countries: en France, en Inde (feminine and vowel-initial), au Canada, au Japon (masculine), aux États-Unis (plural); cities always à: à Paris, à Lyon. Transport: en bus, en train, en métro, en voiture, en avion, but à vélo and à pied. Directions use the imperative — tu form drops the final -s of -er verbs: Va tout droit ! Tourne à gauche ! Prends la première rue ! Vous form: Allez tout droit, Tournez à droite, Prenez le bus. Être is irregular: Sois prudent ! / Soyez prudent ! Excusez-moi opens the question politely; à gauche, à droite, tout droit, ici, là-bas cover most A1 directions.",
           "examples": [
             {
-              "target": "Où est la gare ?",
-              "english": "Where is the station?"
+              "target": "Où est la gare ? — Allez tout droit, puis à gauche.",
+              "english": "Where is the station? — Go straight ahead, then left. (formal)"
             },
             {
-              "target": "Je vais à la gare.",
-              "english": "I'm going to the station."
+              "target": "Prends le bus et va au centre !",
+              "english": "Take the bus and go to the centre! (friendly)"
             },
             {
-              "target": "Elle va au parc.",
-              "english": "She's going to the park."
+              "target": "La pharmacie est à côté du parc, en face du café.",
+              "english": "The pharmacy is next to the park, opposite the café."
             },
             {
-              "target": "Je vais en métro.",
-              "english": "I go by metro."
+              "target": "Je vais en train, elle va en métro, il va à vélo.",
+              "english": "I go by train, she goes by metro, he goes by bike."
+            },
+            {
+              "target": "J'habite en France, au Canada l'été, chez mon ami.",
+              "english": "I live in France, in Canada in summer, at my friend's place."
+            },
+            {
+              "target": "Je vais à la pharmacie, au parc et aux magasins.",
+              "english": "I go to the pharmacy, to the park and to the shops."
             }
           ]
         },
@@ -2249,43 +2321,43 @@
           {
             "speaker": "Léa",
             "target": "Excuse-moi, Lucas — où est la gare ?",
-            "spoken": "Excuse-moi, Lucas — où est la gare ?",
+            "spoken": "Excuse-moi, Lucas — elle est où, la gare ?",
             "english": "Excuse me, Lucas — where is the station?"
           },
           {
             "speaker": "Lucas",
             "target": "Ce n'est pas loin. Va tout droit, puis à gauche.",
-            "spoken": "Ce n'est pas loin. Va tout droit, puis à gauche.",
+            "spoken": "C'est pas loin. Tu vas tout droit, puis à gauche.",
             "english": "It's not far. Go straight ahead, then left."
           },
           {
             "speaker": "Léa",
             "target": "Et où est une pharmacie ? J'ai besoin de quelque chose.",
-            "spoken": "Et où est une pharmacie ? J'ai besoin de quelque chose.",
+            "spoken": "Et y a une pharmacie où ? Faut que j'achète un truc.",
             "english": "And where is a pharmacy? I need something."
           },
           {
             "speaker": "Lucas",
             "target": "La pharmacie est à côté du parc, en face du café.",
-            "spoken": "La pharmacie est à côté du parc, en face du café.",
+            "spoken": "La pharmacie, elle est à côté du parc, en face du café.",
             "english": "The pharmacy is next to the park, opposite the café."
           },
           {
             "speaker": "Léa",
             "target": "Tu vas au travail en bus ?",
-            "spoken": "Tu vas au travail en bus ?",
+            "spoken": "Tu vas au boulot en bus, toi ?",
             "english": "Do you go to work by bus?"
           },
           {
             "speaker": "Lucas",
             "target": "Non, en métro. C'est plus rapide.",
-            "spoken": "Non, en métro. C'est plus rapide.",
+            "spoken": "Non, en métro, c'est plus rapide.",
             "english": "No, by metro. It's faster."
           },
           {
             "speaker": "Léa",
             "target": "Bon à savoir. Merci pour ton aide !",
-            "spoken": "Bon à savoir. Merci pour ton aide !",
+            "spoken": "Bon à savoir, merci !",
             "english": "Good to know. Thanks for your help!"
           }
         ],
@@ -2364,23 +2436,31 @@
         "story": "It is a sunny Sunday and Léa and Lucas plan a picnic in the park. They talk about hobbies — Léa loves music and reading, Lucas plays football — and agree to meet at three o'clock.",
         "grammar": {
           "title": "pouvoir/vouloir + infinitive; il fait + weather",
-          "plainEnglish": "Pouvoir (can) and vouloir (want) are followed by an infinitive: Je peux bien cuisiner. Nous voulons jouer au football dimanche. Weather uses il fait: Il fait beau, Il fait froid, but Il pleut means it is raining. Free time: pendant mon temps libre. Making plans: Tu es libre samedi ? On se retrouve à trois heures ?",
+          "plainEnglish": "Modal-style verbs are followed by an infinitive: Je peux bien cuisiner; Nous voulons jouer au football. Learn the paradigms whole. Pouvoir (can): je peux, tu peux, il peut, nous pouvons, vous pouvez, ils peuvent. Vouloir (want): je veux, tu veux, il veut, nous voulons, vous voulez, ils veulent; je voudrais is the polite 'I would like'. Devoir (must/have to): je dois, tu dois, il doit, nous devons, vous devez, ils doivent. Aller/faire return in Unit 3 forms for plans and weather. The futur proche is aller + infinitive: Je vais partir demain; Nous allons visiter Paris — the normal A1 way to talk about plans. -Ir and -re verbs complete the present tense: finir — je finis, tu finis, il finit, nous finissons, vous finissez, ils finissent; attendre — j'attends, tu attends, il attend, nous attendons, vous attendez, ils attendent; vendre, répondre, perdre work like attendre. Weather: Il fait beau/chaud/froid; Il pleut, Il neige. Dates: en mai, le trois août. Clock: trois heures et demie/et quart/moins le quart. J'aime + infinitive means 'I like doing': J'aime lire.",
           "examples": [
             {
-              "target": "Je peux bien cuisiner.",
-              "english": "I can cook well."
+              "target": "Je peux nager, mais je dois travailler aujourd'hui.",
+              "english": "I can swim, but I must work today."
             },
             {
-              "target": "Nous voulons jouer au football.",
-              "english": "We want to play football."
+              "target": "Nous voulons jouer au football samedi.",
+              "english": "We want to play football on Saturday."
             },
             {
-              "target": "Il fait beau et chaud.",
-              "english": "The weather is fine and warm."
+              "target": "Demain, je vais visiter Paris avec mes amis.",
+              "english": "Tomorrow, I am going to visit Paris with my friends."
             },
             {
-              "target": "Tu es libre samedi ?",
-              "english": "Are you free on Saturday?"
+              "target": "Nous finissons à cinq heures et ils attendent le bus.",
+              "english": "We finish at five o'clock and they wait for the bus."
+            },
+            {
+              "target": "Mon anniversaire, c'est le trois août.",
+              "english": "My birthday is on the third of August."
+            },
+            {
+              "target": "On se retrouve à trois heures et demie au parc ?",
+              "english": "Shall we meet at half past three at the park?"
             }
           ]
         },
@@ -2388,43 +2468,43 @@
           {
             "speaker": "Lucas",
             "target": "Aujourd'hui, il fait beau et chaud. Parfait pour le parc !",
-            "spoken": "Aujourd'hui, il fait beau et chaud. Parfait pour le parc !",
+            "spoken": "Aujourd'hui, il fait super beau et chaud. Parfait pour le parc !",
             "english": "Today the weather is fine and warm. Perfect for the park!"
           },
           {
             "speaker": "Léa",
             "target": "Oui ! Je voudrais faire un pique-nique. Tu es libre ?",
-            "spoken": "Oui ! Je voudrais faire un pique-nique. Tu es libre ?",
+            "spoken": "Oui ! J'aimerais bien faire un pique-nique. T'es libre ?",
             "english": "Yes! I'd like to have a picnic. Are you free?"
           },
           {
             "speaker": "Lucas",
             "target": "Avec plaisir. On se retrouve à trois heures au parc ?",
-            "spoken": "Avec plaisir. On se retrouve à trois heures au parc ?",
+            "spoken": "Avec plaisir. On se retrouve à trois heures au parc, ça te va ?",
             "english": "With pleasure. Shall we meet at three o'clock at the park?"
           },
           {
             "speaker": "Léa",
             "target": "D'accord. Pendant mon temps libre, j'aime lire et écouter de la musique.",
-            "spoken": "D'accord. Pendant mon temps libre, j'aime lire et écouter de la musique.",
+            "spoken": "D'accord. Mon temps libre, j'aime lire et écouter de la musique.",
             "english": "Okay. In my free time, I like reading and listening to music."
           },
           {
             "speaker": "Lucas",
             "target": "Moi, je joue au football et je peux bien cuisiner.",
-            "spoken": "Moi, je joue au football et je peux bien cuisiner.",
+            "spoken": "Moi, je joue au foot et je sais bien cuisiner.",
             "english": "I play football and I can cook well."
           },
           {
             "speaker": "Léa",
             "target": "Alors tu apportes la nourriture et j'apporte les boissons.",
-            "spoken": "Alors tu apportes la nourriture et j'apporte les boissons.",
+            "spoken": "Alors toi, t'apportes à manger et moi, j'apporte les boissons.",
             "english": "Then you bring the food and I'll bring the drinks."
           },
           {
             "speaker": "Lucas",
             "target": "Marché conclu ! À trois heures.",
-            "spoken": "Marché conclu ! À trois heures.",
+            "spoken": "Marché conclu ! À trois heures, alors.",
             "english": "Deal! See you at three."
           }
         ],
@@ -2508,23 +2588,31 @@
         "story": "After the picnic Lucas wakes up with a headache and a sore throat. Léa goes with him to the pharmacy, where he explains his symptoms politely and buys medicine.",
         "grammar": {
           "title": "J'ai mal à + body part",
-          "plainEnglish": "For pain, French says literally 'I have pain at the head': J'ai mal à la tête. Watch the article: mal au dos (à + le), mal à la gorge, mal aux pieds (à + les). Symptoms with avoir: J'ai de la fièvre, J'ai un rhume; feelings with être: Je suis fatigué(e), Je suis malade. At the pharmacy: Je voudrais quelque chose contre le mal de tête.",
+          "plainEnglish": "Health French mixes three patterns. Pain: J'ai mal à la tête (literally 'I have pain at the head'), with à + le = au (mal au dos, au ventre), à la gorge, à l'oreille, aux pieds (à + les). Symptoms with avoir: J'ai de la fièvre, un rhume, mal à la gorge; feelings with être: Je suis malade, fatigué(e); and Ça va bien / mal answers Comment allez-vous ? / Ça va ? Body words keep their articles: la tête, la gorge, le dos, le ventre, la main, les pieds, la jambe, l'œil/les yeux. At the pharmacy: Je voudrais quelque chose contre la toux / le mal de tête; Vous avez quelque chose contre la fièvre ? Advice uses devoir, pouvoir and the vous-imperative: Vous devez boire beaucoup d'eau et dormir; Prenez ces comprimés; Buvez beaucoup d'eau; Reposez-vous. Negation review: ne … pas wraps the verb and turns du/de la/des into de (Je n'ai pas de fièvre); ne … jamais means never (Je ne fume jamais). Demonstratives help you point: ce médicament, cette ordonnance, ces comprimés. If it is serious: J'ai besoin d'un médecin; Appelez une ambulance, s'il vous plaît ! (Call an ambulance!)",
           "examples": [
             {
-              "target": "J'ai mal à la tête.",
-              "english": "My head hurts."
+              "target": "J'ai mal à la gorge et j'ai de la fièvre.",
+              "english": "My throat hurts and I have a fever."
             },
             {
-              "target": "J'ai mal aux pieds.",
-              "english": "My feet hurt."
+              "target": "J'ai mal aux pieds et au dos, je suis fatigué.",
+              "english": "My feet and my back hurt, I am tired."
             },
             {
-              "target": "J'ai de la fièvre.",
-              "english": "I have a fever."
+              "target": "Vous devez boire beaucoup d'eau et dormir.",
+              "english": "You must drink lots of water and sleep. (formal)"
             },
             {
-              "target": "Je voudrais quelque chose contre la toux.",
-              "english": "I would like something for a cough."
+              "target": "Prenez ces comprimés et reposez-vous.",
+              "english": "Take these tablets and rest. (formal)"
+            },
+            {
+              "target": "Je n'ai pas de fièvre et je ne fume jamais.",
+              "english": "I have no fever and I never smoke."
+            },
+            {
+              "target": "Ce médicament est contre la toux, cette ordonnance est pour vous.",
+              "english": "This medicine is for coughs, this prescription is for you."
             }
           ]
         },
@@ -2532,43 +2620,43 @@
           {
             "speaker": "Lucas",
             "target": "Je ne me sens pas bien. J'ai mal à la tête.",
-            "spoken": "Je ne me sens pas bien. J'ai mal à la tête.",
+            "spoken": "Je me sens pas bien. J'ai mal à la tête.",
             "english": "I don't feel well. My head hurts."
           },
           {
             "speaker": "Léa",
             "target": "Oh non. Tu as aussi de la fièvre ?",
-            "spoken": "Oh non. Tu as aussi de la fièvre ?",
+            "spoken": "Oh non. T'as aussi de la fièvre ?",
             "english": "Oh no. Do you have a fever too?"
           },
           {
             "speaker": "Lucas",
             "target": "Un peu. Et j'ai mal à la gorge aussi.",
-            "spoken": "Un peu. Et j'ai mal à la gorge aussi.",
+            "spoken": "Un peu, ouais. Et j'ai mal à la gorge aussi.",
             "english": "A little. And my throat hurts too."
           },
           {
             "speaker": "Léa",
             "target": "Viens, on va à la pharmacie.",
-            "spoken": "Viens, on va à la pharmacie.",
+            "spoken": "Allez, viens, on va à la pharmacie.",
             "english": "Come on, we'll go to the pharmacy."
           },
           {
             "speaker": "Lucas",
             "target": "Bonjour, je voudrais quelque chose contre le mal de tête, s'il vous plaît.",
-            "spoken": "Bonjour, je voudrais quelque chose contre le mal de tête, s'il vous plaît.",
+            "spoken": "Bonjour, je voudrais un truc contre le mal de tête, s'il vous plaît.",
             "english": "Hello, I'd like something for a headache, please."
           },
           {
             "speaker": "Pharmacienne",
             "target": "Prenez ces comprimés et buvez beaucoup d'eau.",
-            "spoken": "Prenez ces comprimés et buvez beaucoup d'eau.",
+            "spoken": "Prenez ces comprimés et buvez beaucoup d'eau, d'accord ?",
             "english": "Take these tablets and drink lots of water."
           },
           {
             "speaker": "Léa",
             "target": "Et aujourd'hui, tu te reposes, Lucas.",
-            "spoken": "Et aujourd'hui, tu te reposes, Lucas.",
+            "spoken": "Et aujourd'hui, repos, Lucas.",
             "english": "And today, you rest, Lucas."
           }
         ],
@@ -2649,23 +2737,31 @@
         "story": "Léa and Lucas look back on their first months as neighbours. Léa can now shop, travel and chat in French without help. They celebrate with coffee at their market café and plan a trip together.",
         "grammar": {
           "title": "Review: question words and subject–verb order",
-          "plainEnglish": "A1 French rests on a few strong patterns. Questions use qui, quoi, où, d'où, quand, comment, pourquoi, combien: Où habites-tu ? Statements are subject, verb, then the rest: Aujourd'hui, j'apprends le français. Pouvoir and vouloir take an infinitive: Je veux bien parler français. With s'il vous plaît, merci, and tu/vous chosen well, you are ready for A2.",
+          "plainEnglish": "Mock format — DELF A1: four papers, compréhension orale (listening), compréhension écrite (reading), production écrite (writing) and production orale (speaking), each marked out of 25, 100 in total. You pass with 50/100 overall and at least 5/25 in every paper, so no paper can be ignored. Practise announcements, signs, a form plus short message, and speaking: introduce yourself, converse, role-play requests. Survival French: at a hotel, J'ai réservé une chambre; at the post office or bank, Je voudrais envoyer un colis / changer de l'argent; celebrations and invitations, Joyeux anniversaire ! / Tu viens à ma fête samedi ?; phone and media, Quel est ton numéro de téléphone ? / J'aime regarder des films; environment, On trie les déchets et on économise l'eau; work and study, Je travaille comme professeur / J'étudie l'informatique. Form-filling (le formulaire) asks: nom, prénom, adresse, code postal, ville, numéro de téléphone, e-mail, date de naissance, signature — write dates jour/mois/année, e.g. 03/08/2006. Mock spine: être/avoir, irregulars, -er/-ir/-re, ne … pas/pas de, partitives, possessives, quel, tu vs vous.",
           "examples": [
             {
-              "target": "D'où viens-tu et où habites-tu ?",
-              "english": "Where do you come from and where do you live?"
+              "target": "J'ai réservé une chambre à l'hôtel, au nom de Patel.",
+              "english": "I have reserved a room at the hotel, in the name of Patel."
             },
             {
-              "target": "Aujourd'hui, j'apprends le français.",
-              "english": "Today I am learning French."
+              "target": "Je voudrais envoyer un colis et changer de l'argent, s'il vous plaît.",
+              "english": "I would like to send a parcel and change money, please."
             },
             {
-              "target": "Je veux bien parler français.",
-              "english": "I want to speak French well."
+              "target": "Joyeux anniversaire ! Tu viens à ma fête samedi ?",
+              "english": "Happy birthday! Are you coming to my party on Saturday?"
             },
             {
-              "target": "Pouvez-vous répéter, s'il vous plaît ?",
-              "english": "Can you repeat, please? (formal)"
+              "target": "Quel est ton numéro de téléphone ? J'aime regarder des films.",
+              "english": "What is your phone number? I like watching films."
+            },
+            {
+              "target": "On trie les déchets et on économise l'eau et l'électricité.",
+              "english": "We sort the waste and save water and electricity."
+            },
+            {
+              "target": "J'étudie l'informatique ; nom, adresse, téléphone et date de naissance sont sur le formulaire.",
+              "english": "I study computer science; name, address, phone and date of birth are on the form."
             }
           ]
         },
@@ -2673,43 +2769,43 @@
           {
             "speaker": "Lucas",
             "target": "Léa, ton français est vraiment bon maintenant !",
-            "spoken": "Léa, ton français est vraiment bon maintenant !",
+            "spoken": "Léa, ton français, il est vraiment bon maintenant !",
             "english": "Léa, your French is really good now!"
           },
           {
             "speaker": "Léa",
             "target": "Merci ! Je peux faire les courses, voyager et parler avec les gens.",
-            "spoken": "Merci ! Je peux faire les courses, voyager et parler avec les gens.",
+            "spoken": "Merci ! Je peux faire les courses, voyager, parler avec les gens…",
             "english": "Thanks! I can shop, travel and talk with people."
           },
           {
             "speaker": "Lucas",
             "target": "Qu'est-ce que tu fais ce week-end ?",
-            "spoken": "Qu'est-ce que tu fais ce week-end ?",
+            "spoken": "Tu fais quoi, ce week-end ?",
             "english": "What are you doing this weekend?"
           },
           {
             "speaker": "Léa",
             "target": "Samedi, je rends visite à ma famille à Bordeaux.",
-            "spoken": "Samedi, je rends visite à ma famille à Bordeaux.",
+            "spoken": "Samedi, je vais voir ma famille à Bordeaux.",
             "english": "On Saturday, I'm visiting my family in Bordeaux."
           },
           {
             "speaker": "Lucas",
             "target": "Et dimanche ? Tu es libre pour un café ?",
-            "spoken": "Et dimanche ? Tu es libre pour un café ?",
+            "spoken": "Et dimanche ? T'es libre pour un café ?",
             "english": "And Sunday? Are you free for a coffee?"
           },
           {
             "speaker": "Léa",
             "target": "Avec plaisir ! À onze heures, au café du marché.",
-            "spoken": "Avec plaisir ! À onze heures, au café du marché.",
+            "spoken": "Avec plaisir ! Onze heures, au café du marché.",
             "english": "With pleasure! At eleven o'clock, at the market café."
           },
           {
             "speaker": "Lucas",
             "target": "Parfait. À dimanche, Léa !",
-            "spoken": "Parfait. À dimanche, Léa !",
+            "spoken": "Parfait. À dimanche alors, Léa !",
             "english": "Perfect. See you Sunday, Léa!"
           }
         ],
@@ -2719,7 +2815,7 @@
           "mock speaking and listening",
           "survival phrases for help"
         ],
-        "mission": "Mock test: record a two-minute French monologue covering who you are, family, routine, food you like, your city, weekend plans and how you feel today. Then answer five surprise questions from a partner.",
+        "mission": "Mock test (DELF A1): compréhension orale, compréhension écrite, production écrite et production orale, 25 points each, 100 in total; pass at 50/100 with at least 5/25 in every paper. Record a two-minute French monologue covering who you are, family, routine, food you like, your city, weekend plans and how you feel today, then answer five surprise questions. Also rehearse survival scenes: hotel check-in, post office/bank, a birthday invitation, giving your phone number, talking about work/study and the environment, and filling in a form (nom, adresse, téléphone, date de naissance).",
         "exercises": [
           {
             "type": "mcq",
@@ -2782,6 +2878,23 @@
             ],
             "answer": "My throat hurts.",
             "explanation": "la gorge = throat."
+          },
+          {
+            "type": "mcq",
+            "prompt": "Mock survival: at a hotel you say:",
+            "options": [
+              "J'ai réservé une chambre.",
+              "Je suis une chambre.",
+              "Chambre dort moi."
+            ],
+            "answer": "J'ai réservé une chambre.",
+            "explanation": "réservé = reserved/booked."
+          },
+          {
+            "type": "fill",
+            "prompt": "Mock form: date de ___ : 03/08/2006 (date of birth)",
+            "answer": "naissance",
+            "explanation": "la date de naissance = date of birth; forms also ask nom, adresse and numéro de téléphone."
           }
         ]
       }
