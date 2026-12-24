@@ -1,0 +1,93 @@
+"use client";
+import { useState } from "react";
+import { useRouter } from "next/navigation";
+import LangToggle, { type Lang } from "@/components/LangToggle";
+
+export default function Quiz() {
+  const router = useRouter();
+  const [lang, setLang] = useState<Lang>("de");
+  const [questions, setQuestions] = useState<any[]>([]);
+  const [answers, setAnswers] = useState<Record<string, string>>({});
+  const [result, setResult] = useState<any>(null);
+  const [busy, setBusy] = useState(false);
+
+  async function start() {
+    setBusy(true); setResult(null); setAnswers({});
+    const r = await fetch(`/api/quiz?lang=${lang}&count=10`);
+    if (r.status === 401) { router.push("/login"); return; }
+    const d = await r.json();
+    setQuestions(d.questions);
+    setBusy(false);
+  }
+
+  async function submit() {
+    setBusy(true);
+    const r = await fetch("/api/quiz", {
+      method: "POST", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        language: lang,
+        answers: questions.map((q) => ({ vocabId: q.vocabId, choice: answers[q.vocabId] ?? "" })),
+      }),
+    });
+    setResult(await r.json());
+    setBusy(false);
+  }
+
+  const answered = Object.keys(answers).length;
+  return (
+    <div className="mx-auto max-w-2xl py-12">
+      <div className="mb-6 flex flex-wrap items-center justify-between gap-3">
+        <h1 className="text-3xl font-extrabold">Quiz</h1>
+        <LangToggle lang={lang} setLang={setLang} />
+      </div>
+
+      {questions.length === 0 && !result && (
+        <div className="card text-center">
+          <p className="mb-5 text-ink/60">10 questions from the {lang === "de" ? "German" : "French"} vocabulary. +5 XP per correct answer.</p>
+          <button className="btn-primary" onClick={start} disabled={busy}>Start quiz</button>
+        </div>
+      )}
+
+      {questions.length > 0 && !result && (
+        <div className="space-y-5">
+          {questions.map((q, i) => (
+            <div key={q.vocabId} className="card">
+              <p className="mb-1 text-sm text-ink/50">Question {i + 1} of {questions.length} — what does this mean?</p>
+              <p className="mb-4 text-2xl font-extrabold">{q.prompt}</p>
+              <div className="grid gap-2 sm:grid-cols-2">
+                {q.options.map((opt: string) => (
+                  <button key={opt} onClick={() => setAnswers({ ...answers, [q.vocabId]: opt })}
+                    className={`rounded-xl border px-4 py-2.5 text-left font-medium ${
+                      answers[q.vocabId] === opt ? "border-brand bg-brand/5" : "border-ink/15 bg-white"}`}>
+                    {opt}
+                  </button>
+                ))}
+              </div>
+            </div>
+          ))}
+          <button className="btn-primary w-full" onClick={submit} disabled={busy || answered < questions.length}>
+            {answered < questions.length ? `Answer all questions (${answered}/${questions.length})` : "Submit answers"}
+          </button>
+        </div>
+      )}
+
+      {result && (
+        <div className="card">
+          <p className="mb-1 text-center text-4xl font-extrabold">{result.score} / {result.total}</p>
+          <p className="mb-6 text-center text-ink/60">
+            {result.score === result.total ? "Perfect score! 🎉" : "Good effort — review the misses below."}
+          </p>
+          <ul className="space-y-2 text-sm">
+            {result.detail.map((d: any) => (
+              <li key={d.vocabId} className={`rounded-xl px-4 py-2 ${d.correct ? "bg-green-50" : "bg-red-50"}`}>
+                {d.correct ? "✅" : "❌"} <b>{d.word}</b> = {d.correctAnswer}
+                {!d.correct && <span className="text-ink/50"> (you chose: {d.yourChoice || "—"})</span>}
+              </li>
+            ))}
+          </ul>
+          <button className="btn-primary mt-6 w-full" onClick={start}>Play again</button>
+        </div>
+      )}
+    </div>
+  );
+}

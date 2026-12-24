@@ -1,0 +1,14 @@
+import { NextResponse } from "next/server";
+import { connectDb, User } from "@/lib/db";
+import { verifyPassword, createSession } from "@/lib/auth";
+
+export async function POST(req: Request) {
+  const { email, password } = await req.json().catch(() => ({}));
+  await connectDb();
+  const user = await User.findOne({ email: (email ?? "").toLowerCase() });
+  if (!user || !verifyPassword(password ?? "", user.passwordHash)) {
+    return NextResponse.json({ error: "Wrong email or password." }, { status: 401 });
+  }
+  await createSession(String(user._id));
+  return NextResponse.json({ ok: true, user: { id: String(user._id), name: user.name, email: user.email } });
+}

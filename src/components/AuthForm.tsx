@@ -1,0 +1,62 @@
+"use client";
+import { useState } from "react";
+import { useRouter } from "next/navigation";
+import Link from "next/link";
+
+export default function AuthForm({ mode }: { mode: "login" | "register" }) {
+  const router = useRouter();
+  const [name, setName] = useState("");
+  const [email, setEmail] = useState("");
+  const [password, setPassword] = useState("");
+  const [error, setError] = useState("");
+  const [busy, setBusy] = useState(false);
+
+  async function submit(e: React.FormEvent) {
+    e.preventDefault();
+    setBusy(true); setError("");
+    const res = await fetch(`/api/auth/${mode}`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ name, email, password }),
+    });
+    const data = await res.json().catch(() => ({}));
+    setBusy(false);
+    if (!res.ok) { setError(data.error || "Something went wrong."); return; }
+    router.push("/dashboard");
+    router.refresh();
+  }
+
+  return (
+    <div className="mx-auto max-w-md py-16">
+      <h1 className="mb-2 text-3xl font-extrabold">
+        {mode === "register" ? "Create your account" : "Welcome back"}
+      </h1>
+      <p className="mb-8 text-ink/60">
+        {mode === "register"
+          ? "Free forever for the core learning tools. Your progress is saved to your account."
+          : "Log in to continue your German and French progress."}
+      </p>
+      <form onSubmit={submit} className="card space-y-4">
+        {mode === "register" && (
+          <input className="input" placeholder="Your name" value={name}
+            onChange={(e) => setName(e.target.value)} required />
+        )}
+        <input className="input" type="email" placeholder="Email" value={email}
+          onChange={(e) => setEmail(e.target.value)} required />
+        <input className="input" type="password" placeholder="Password (8+ characters)"
+          value={password} onChange={(e) => setPassword(e.target.value)} required minLength={8} />
+        {error && <p className="rounded-xl bg-red-50 px-4 py-2 text-sm text-red-700">{error}</p>}
+        <button className="btn-primary w-full" disabled={busy}>
+          {busy ? "Please wait…" : mode === "register" ? "Create account" : "Log in"}
+        </button>
+      </form>
+      <p className="mt-6 text-center text-sm text-ink/60">
+        {mode === "register" ? (
+          <>Already have an account? <Link className="font-semibold text-brand" href="/login">Log in</Link></>
+        ) : (
+          <>New here? <Link className="font-semibold text-brand" href="/register">Create free account</Link></>
+        )}
+      </p>
+    </div>
+  );
+}

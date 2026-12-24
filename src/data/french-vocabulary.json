@@ -1,0 +1,1058 @@
+[
+ {
+  "id": "le-chien",
+  "french": "le chien",
+  "english": "dog",
+  "example": "Le chien court dans le jardin.",
+  "level": "A1",
+  "theme": "Animals"
+ },
+ {
+  "id": "le-chat",
+  "french": "le chat",
+  "english": "cat",
+  "example": "Le chat dort sur le canapé.",
+  "level": "A1",
+  "theme": "Animals"
+ },
+ {
+  "id": "l-oiseau",
+  "french": "l'oiseau",
+  "english": "bird",
+  "example": "L'oiseau chante le matin.",
+  "level": "A1",
+  "theme": "Animals"
+ },
+ {
+  "id": "le-cheval",
+  "french": "le cheval",
+  "english": "horse",
+  "example": "Le cheval court vite.",
+  "level": "A1",
+  "theme": "Animals"
+ },
+ {
+  "id": "le-poisson",
+  "french": "le poisson",
+  "english": "fish",
+  "example": "Le poisson nage dans l'eau.",
+  "level": "A1",
+  "theme": "Animals"
+ },
+ {
+  "id": "la-vache",
+  "french": "la vache",
+  "english": "cow",
+  "example": "La vache mange de l'herbe.",
+  "level": "A1",
+  "theme": "Animals"
+ },
+ {
+  "id": "le-lapin",
+  "french": "le lapin",
+  "english": "rabbit",
+  "example": "Le lapin saute partout.",
+  "level": "A1",
+  "theme": "Animals"
+ },
+ {
+  "id": "le-lion",
+  "french": "le lion",
+  "english": "lion",
+  "example": "Le lion est le roi des animaux.",
+  "level": "A1",
+  "theme": "Animals"
+ },
+ {
+  "id": "la-maison",
+  "french": "la maison",
+  "english": "house",
+  "example": "La maison est grande.",
+  "level": "A1",
+  "theme": "Home"
+ },
+ {
+  "id": "l-appartement",
+  "french": "l'appartement",
+  "english": "apartment",
+  "example": "Mon appartement est en ville.",
+  "level": "A1",
+  "theme": "Home"
+ },
+ {
+  "id": "la-chambre",
+  "french": "la chambre",
+  "english": "bedroom",
+  "example": "La chambre est calme.",
+  "level": "A1",
+  "theme": "Home"
+ },
+ {
+  "id": "la-cuisine",
+  "french": "la cuisine",
+  "english": "kitchen",
+  "example": "La cuisine sent bon.",
+  "level": "A1",
+  "theme": "Home"
+ },
+ {
+  "id": "la-porte",
+  "french": "la porte",
+  "english": "door",
+  "example": "Ferme la porte, s'il te plaît.",
+  "level": "A1",
+  "theme": "Home"
+ },
+ {
+  "id": "la-fenetre",
+  "french": "la fenêtre",
+  "english": "window",
+  "example": "La fenêtre est ouverte.",
+  "level": "A1",
+  "theme": "Home"
+ },
+ {
+  "id": "la-table",
+  "french": "la table",
+  "english": "table",
+  "example": "Le livre est sur la table.",
+  "level": "A1",
+  "theme": "Home"
+ },
+ {
+  "id": "la-chaise",
+  "french": "la chaise",
+  "english": "chair",
+  "example": "La chaise est en bois.",
+  "level": "A1",
+  "theme": "Home"
+ },
+ {
+  "id": "le-lit",
+  "french": "le lit",
+  "english": "bed",
+  "example": "Je vais au lit à dix heures.",
+  "level": "A1",
+  "theme": "Home"
+ },
+ {
+  "id": "la-cle",
+  "french": "la clé",
+  "english": "key",
+  "example": "Où est la clé ?",
+  "level": "A1",
+  "theme": "Home"
+ },
+ {
+  "id": "le-pain",
+  "french": "le pain",
+  "english": "bread",
+  "example": "Je mange du pain le matin.",
+  "level": "A1",
+  "theme": "Food"
+ },
+ {
+  "id": "le-fromage",
+  "french": "le fromage",
+  "english": "cheese",
+  "example": "Le fromage français est célèbre.",
+  "level": "A1",
+  "theme": "Food"
+ },
+ {
+  "id": "le-cafe",
+  "french": "le café",
+  "english": "coffee",
+  "example": "Un café, s'il vous plaît.",
+  "level": "A1",
+  "theme": "Food"
+ },
+ {
+  "id": "le-lait",
+  "french": "le lait",
+  "english": "milk",
+  "example": "Le lait est dans le frigo.",
+  "level": "A1",
+  "theme": "Food"
+ },
+ {
+  "id": "l-eau",
+  "french": "l'eau",
+  "english": "water",
+  "example": "Je bois de l'eau.",
+  "level": "A1",
+  "theme": "Food"
+ },
+ {
+  "id": "la-pomme",
+  "french": "la pomme",
+  "english": "apple",
+  "example": "La pomme est rouge.",
+  "level": "A1",
+  "theme": "Food"
+ },
+ {
+  "id": "le-riz",
+  "french": "le riz",
+  "english": "rice",
+  "example": "Le riz est prêt.",
+  "level": "A1",
+  "theme": "Food"
+ },
+ {
+  "id": "le-poulet",
+  "french": "le poulet",
+  "english": "chicken",
+  "example": "Le poulet est délicieux.",
+  "level": "A1",
+  "theme": "Food"
+ },
+ {
+  "id": "le-sucre",
+  "french": "le sucre",
+  "english": "sugar",
+  "example": "Sans sucre, merci.",
+  "level": "A1",
+  "theme": "Food"
+ },
+ {
+  "id": "le-sel",
+  "french": "le sel",
+  "english": "salt",
+  "example": "Passe-moi le sel.",
+  "level": "A1",
+  "theme": "Food"
+ },
+ {
+  "id": "le-matin",
+  "french": "le matin",
+  "english": "morning",
+  "example": "Le matin, je bois un café.",
+  "level": "A1",
+  "theme": "Time"
+ },
+ {
+  "id": "le-soir",
+  "french": "le soir",
+  "english": "evening",
+  "example": "Le soir, je lis un livre.",
+  "level": "A1",
+  "theme": "Time"
+ },
+ {
+  "id": "la-nuit",
+  "french": "la nuit",
+  "english": "night",
+  "example": "Bonne nuit !",
+  "level": "A1",
+  "theme": "Time"
+ },
+ {
+  "id": "le-jour",
+  "french": "le jour",
+  "english": "day",
+  "example": "Quel jour sommes-nous ?",
+  "level": "A1",
+  "theme": "Time"
+ },
+ {
+  "id": "la-semaine",
+  "french": "la semaine",
+  "english": "week",
+  "example": "La semaine prochaine, je voyage.",
+  "level": "A1",
+  "theme": "Time"
+ },
+ {
+  "id": "le-mois",
+  "french": "le mois",
+  "english": "month",
+  "example": "Le mois de mai est beau.",
+  "level": "A1",
+  "theme": "Time"
+ },
+ {
+  "id": "l-annee",
+  "french": "l'année",
+  "english": "year",
+  "example": "Bonne année !",
+  "level": "A1",
+  "theme": "Time"
+ },
+ {
+  "id": "l-heure",
+  "french": "l'heure",
+  "english": "hour",
+  "example": "Il est quelle heure ?",
+  "level": "A1",
+  "theme": "Time"
+ },
+ {
+  "id": "aujourd-hui",
+  "french": "aujourd'hui",
+  "english": "today",
+  "example": "Aujourd'hui, il fait beau.",
+  "level": "A1",
+  "theme": "Time"
+ },
+ {
+  "id": "demain",
+  "french": "demain",
+  "english": "tomorrow",
+  "example": "Demain, je travaille.",
+  "level": "A1",
+  "theme": "Time"
+ },
+ {
+  "id": "hier",
+  "french": "hier",
+  "english": "yesterday",
+  "example": "Hier, j'étais fatigué.",
+  "level": "A1",
+  "theme": "Time"
+ },
+ {
+  "id": "l-ecole",
+  "french": "l'école",
+  "english": "school",
+  "example": "L'école commence à huit heures.",
+  "level": "A1",
+  "theme": "Places"
+ },
+ {
+  "id": "la-ville",
+  "french": "la ville",
+  "english": "city",
+  "example": "La ville est grande.",
+  "level": "A1",
+  "theme": "Places"
+ },
+ {
+  "id": "le-village",
+  "french": "le village",
+  "english": "village",
+  "example": "Le village est petit et calme.",
+  "level": "A1",
+  "theme": "Places"
+ },
+ {
+  "id": "la-gare",
+  "french": "la gare",
+  "english": "train station",
+  "example": "La gare est près d'ici.",
+  "level": "A1",
+  "theme": "Places"
+ },
+ {
+  "id": "l-aeroport",
+  "french": "l'aéroport",
+  "english": "airport",
+  "example": "L'aéroport est loin.",
+  "level": "A1",
+  "theme": "Places"
+ },
+ {
+  "id": "le-magasin",
+  "french": "le magasin",
+  "english": "shop",
+  "example": "Le magasin ouvre à neuf heures.",
+  "level": "A1",
+  "theme": "Places"
+ },
+ {
+  "id": "le-restaurant",
+  "french": "le restaurant",
+  "english": "restaurant",
+  "example": "Le restaurant est plein.",
+  "level": "A1",
+  "theme": "Places"
+ },
+ {
+  "id": "l-hotel",
+  "french": "l'hôtel",
+  "english": "hotel",
+  "example": "L'hôtel est au centre-ville.",
+  "level": "A1",
+  "theme": "Places"
+ },
+ {
+  "id": "la-rue",
+  "french": "la rue",
+  "english": "street",
+  "example": "La rue est longue.",
+  "level": "A1",
+  "theme": "Places"
+ },
+ {
+  "id": "le-pont",
+  "french": "le pont",
+  "english": "bridge",
+  "example": "Le pont traverse la rivière.",
+  "level": "A1",
+  "theme": "Places"
+ },
+ {
+  "id": "la-riviere",
+  "french": "la rivière",
+  "english": "river",
+  "example": "La rivière est calme.",
+  "level": "A1",
+  "theme": "Places"
+ },
+ {
+  "id": "l-homme",
+  "french": "l'homme",
+  "english": "man",
+  "example": "L'homme parle français.",
+  "level": "A1",
+  "theme": "People"
+ },
+ {
+  "id": "la-femme",
+  "french": "la femme",
+  "english": "woman",
+  "example": "La femme lit un journal.",
+  "level": "A1",
+  "theme": "People"
+ },
+ {
+  "id": "l-enfant",
+  "french": "l'enfant",
+  "english": "child",
+  "example": "L'enfant joue dehors.",
+  "level": "A1",
+  "theme": "People"
+ },
+ {
+  "id": "l-ami",
+  "french": "l'ami",
+  "english": "friend",
+  "example": "Mon ami habite à Paris.",
+  "level": "A1",
+  "theme": "People"
+ },
+ {
+  "id": "la-famille",
+  "french": "la famille",
+  "english": "family",
+  "example": "Ma famille est en Inde.",
+  "level": "A1",
+  "theme": "People"
+ },
+ {
+  "id": "le-professeur",
+  "french": "le professeur",
+  "english": "teacher",
+  "example": "Le professeur explique la leçon.",
+  "level": "A1",
+  "theme": "People"
+ },
+ {
+  "id": "l-etudiant",
+  "french": "l'étudiant",
+  "english": "student",
+  "example": "L'étudiant apprend le français.",
+  "level": "A1",
+  "theme": "People"
+ },
+ {
+  "id": "le-medecin",
+  "french": "le médecin",
+  "english": "doctor",
+  "example": "Le médecin est gentil.",
+  "level": "A1",
+  "theme": "People"
+ },
+ {
+  "id": "le-livre",
+  "french": "le livre",
+  "english": "book",
+  "example": "Le livre est intéressant.",
+  "level": "A1",
+  "theme": "Objects"
+ },
+ {
+  "id": "le-telephone",
+  "french": "le téléphone",
+  "english": "phone",
+  "example": "Mon téléphone est nouveau.",
+  "level": "A1",
+  "theme": "Objects"
+ },
+ {
+  "id": "l-ordinateur",
+  "french": "l'ordinateur",
+  "english": "computer",
+  "example": "L'ordinateur est rapide.",
+  "level": "A1",
+  "theme": "Objects"
+ },
+ {
+  "id": "la-voiture",
+  "french": "la voiture",
+  "english": "car",
+  "example": "La voiture est rouge.",
+  "level": "A1",
+  "theme": "Objects"
+ },
+ {
+  "id": "le-velo",
+  "french": "le vélo",
+  "english": "bicycle",
+  "example": "Je vais au travail en vélo.",
+  "level": "A1",
+  "theme": "Objects"
+ },
+ {
+  "id": "le-train",
+  "french": "le train",
+  "english": "train",
+  "example": "Le train arrive à midi.",
+  "level": "A1",
+  "theme": "Objects"
+ },
+ {
+  "id": "l-argent",
+  "french": "l'argent",
+  "english": "money",
+  "example": "Je n'ai pas d'argent.",
+  "level": "A1",
+  "theme": "Objects"
+ },
+ {
+  "id": "le-travail",
+  "french": "le travail",
+  "english": "work",
+  "example": "Le travail commence tôt.",
+  "level": "A1",
+  "theme": "Objects"
+ },
+ {
+  "id": "bonjour",
+  "french": "bonjour",
+  "english": "hello",
+  "example": "Bonjour, comment allez-vous ?",
+  "level": "A1",
+  "theme": "Phrases"
+ },
+ {
+  "id": "merci",
+  "french": "merci",
+  "english": "thank you",
+  "example": "Merci beaucoup !",
+  "level": "A1",
+  "theme": "Phrases"
+ },
+ {
+  "id": "au-revoir",
+  "french": "au revoir",
+  "english": "goodbye",
+  "example": "Au revoir, à demain !",
+  "level": "A1",
+  "theme": "Phrases"
+ },
+ {
+  "id": "s-il-vous-plait",
+  "french": "s'il vous plaît",
+  "english": "please",
+  "example": "Un thé, s'il vous plaît.",
+  "level": "A1",
+  "theme": "Phrases"
+ },
+ {
+  "id": "oui",
+  "french": "oui",
+  "english": "yes",
+  "example": "Oui, je comprends.",
+  "level": "A1",
+  "theme": "Phrases"
+ },
+ {
+  "id": "non",
+  "french": "non",
+  "english": "no",
+  "example": "Non, merci.",
+  "level": "A1",
+  "theme": "Phrases"
+ },
+ {
+  "id": "pardon",
+  "french": "pardon",
+  "english": "sorry",
+  "example": "Pardon, je suis en retard.",
+  "level": "A1",
+  "theme": "Phrases"
+ },
+ {
+  "id": "comment",
+  "french": "comment",
+  "english": "how",
+  "example": "Comment ça va ?",
+  "level": "A1",
+  "theme": "Phrases"
+ },
+ {
+  "id": "ou",
+  "french": "où",
+  "english": "where",
+  "example": "Où habites-tu ?",
+  "level": "A1",
+  "theme": "Phrases"
+ },
+ {
+  "id": "quand",
+  "french": "quand",
+  "english": "when",
+  "example": "Quand pars-tu ?",
+  "level": "A1",
+  "theme": "Phrases"
+ },
+ {
+  "id": "pourquoi",
+  "french": "pourquoi",
+  "english": "why",
+  "example": "Pourquoi apprends-tu le français ?",
+  "level": "A1",
+  "theme": "Phrases"
+ },
+ {
+  "id": "combien",
+  "french": "combien",
+  "english": "how much",
+  "example": "Combien ça coûte ?",
+  "level": "A1",
+  "theme": "Phrases"
+ },
+ {
+  "id": "grand",
+  "french": "grand",
+  "english": "big",
+  "example": "C'est un grand parc.",
+  "level": "A1",
+  "theme": "Adjectives"
+ },
+ {
+  "id": "petit",
+  "french": "petit",
+  "english": "small",
+  "example": "Un petit café.",
+  "level": "A1",
+  "theme": "Adjectives"
+ },
+ {
+  "id": "bon",
+  "french": "bon",
+  "english": "good",
+  "example": "C'est très bon.",
+  "level": "A1",
+  "theme": "Adjectives"
+ },
+ {
+  "id": "nouveau",
+  "french": "nouveau",
+  "english": "new",
+  "example": "Un nouveau travail.",
+  "level": "A1",
+  "theme": "Adjectives"
+ },
+ {
+  "id": "vieux",
+  "french": "vieux",
+  "english": "old",
+  "example": "Un vieux pont.",
+  "level": "A1",
+  "theme": "Adjectives"
+ },
+ {
+  "id": "beau",
+  "french": "beau",
+  "english": "beautiful",
+  "example": "Un beau jardin.",
+  "level": "A1",
+  "theme": "Adjectives"
+ },
+ {
+  "id": "rapide",
+  "french": "rapide",
+  "english": "fast",
+  "example": "Un train rapide.",
+  "level": "A1",
+  "theme": "Adjectives"
+ },
+ {
+  "id": "lent",
+  "french": "lent",
+  "english": "slow",
+  "example": "Il parle lentement.",
+  "level": "A1",
+  "theme": "Adjectives"
+ },
+ {
+  "id": "chaud",
+  "french": "chaud",
+  "english": "hot",
+  "example": "Le café est chaud.",
+  "level": "A1",
+  "theme": "Adjectives"
+ },
+ {
+  "id": "froid",
+  "french": "froid",
+  "english": "cold",
+  "example": "Il fait froid aujourd'hui.",
+  "level": "A1",
+  "theme": "Adjectives"
+ },
+ {
+  "id": "heureux",
+  "french": "heureux",
+  "english": "happy",
+  "example": "Je suis heureux.",
+  "level": "A1",
+  "theme": "Adjectives"
+ },
+ {
+  "id": "fatigue",
+  "french": "fatigué",
+  "english": "tired",
+  "example": "Je suis fatigué ce soir.",
+  "level": "A1",
+  "theme": "Adjectives"
+ },
+ {
+  "id": "manger",
+  "french": "manger",
+  "english": "to eat",
+  "example": "Je mange à midi.",
+  "level": "A1",
+  "theme": "Verbs"
+ },
+ {
+  "id": "boire",
+  "french": "boire",
+  "english": "to drink",
+  "example": "Tu bois du thé ?",
+  "level": "A1",
+  "theme": "Verbs"
+ },
+ {
+  "id": "aller",
+  "french": "aller",
+  "english": "to go",
+  "example": "Je vais à Paris.",
+  "level": "A1",
+  "theme": "Verbs"
+ },
+ {
+  "id": "venir",
+  "french": "venir",
+  "english": "to come",
+  "example": "Elle vient demain.",
+  "level": "A1",
+  "theme": "Verbs"
+ },
+ {
+  "id": "parler",
+  "french": "parler",
+  "english": "to speak",
+  "example": "Je parle français.",
+  "level": "A1",
+  "theme": "Verbs"
+ },
+ {
+  "id": "apprendre",
+  "french": "apprendre",
+  "english": "to learn",
+  "example": "Nous apprenons le français.",
+  "level": "A1",
+  "theme": "Verbs"
+ },
+ {
+  "id": "travailler",
+  "french": "travailler",
+  "english": "to work",
+  "example": "Il travaille dans un bureau.",
+  "level": "A1",
+  "theme": "Verbs"
+ },
+ {
+  "id": "habiter",
+  "french": "habiter",
+  "english": "to live",
+  "example": "J'habite en ville.",
+  "level": "A1",
+  "theme": "Verbs"
+ },
+ {
+  "id": "aimer",
+  "french": "aimer",
+  "english": "to love / to like",
+  "example": "J'aime la musique.",
+  "level": "A1",
+  "theme": "Verbs"
+ },
+ {
+  "id": "voir",
+  "french": "voir",
+  "english": "to see",
+  "example": "Je vois la tour Eiffel.",
+  "level": "A1",
+  "theme": "Verbs"
+ },
+ {
+  "id": "savoir",
+  "french": "savoir",
+  "english": "to know",
+  "example": "Je sais la réponse.",
+  "level": "A1",
+  "theme": "Verbs"
+ },
+ {
+  "id": "vouloir",
+  "french": "vouloir",
+  "english": "to want",
+  "example": "Je veux un café.",
+  "level": "A1",
+  "theme": "Verbs"
+ },
+ {
+  "id": "pouvoir",
+  "french": "pouvoir",
+  "english": "to be able to",
+  "example": "Tu peux m'aider ?",
+  "level": "A1",
+  "theme": "Verbs"
+ },
+ {
+  "id": "faire",
+  "french": "faire",
+  "english": "to do / to make",
+  "example": "Qu'est-ce que tu fais ?",
+  "level": "A1",
+  "theme": "Verbs"
+ },
+ {
+  "id": "le-rouge",
+  "french": "le rouge",
+  "english": "red",
+  "example": "Le rouge est ma couleur préférée.",
+  "level": "A1",
+  "theme": "Colors"
+ },
+ {
+  "id": "le-bleu",
+  "french": "le bleu",
+  "english": "blue",
+  "example": "Le ciel est bleu.",
+  "level": "A1",
+  "theme": "Colors"
+ },
+ {
+  "id": "le-vert",
+  "french": "le vert",
+  "english": "green",
+  "example": "L'herbe est verte.",
+  "level": "A1",
+  "theme": "Colors"
+ },
+ {
+  "id": "le-noir",
+  "french": "le noir",
+  "english": "black",
+  "example": "Un chat noir.",
+  "level": "A1",
+  "theme": "Colors"
+ },
+ {
+  "id": "le-blanc",
+  "french": "le blanc",
+  "english": "white",
+  "example": "La neige est blanche.",
+  "level": "A1",
+  "theme": "Colors"
+ },
+ {
+  "id": "le-jaune",
+  "french": "le jaune",
+  "english": "yellow",
+  "example": "Une fleur jaune.",
+  "level": "A1",
+  "theme": "Colors"
+ },
+ {
+  "id": "un",
+  "french": "un",
+  "english": "one",
+  "example": "Un café, s'il vous plaît.",
+  "level": "A1",
+  "theme": "Numbers"
+ },
+ {
+  "id": "deux",
+  "french": "deux",
+  "english": "two",
+  "example": "Deux billets, merci.",
+  "level": "A1",
+  "theme": "Numbers"
+ },
+ {
+  "id": "trois",
+  "french": "trois",
+  "english": "three",
+  "example": "Trois enfants jouent.",
+  "level": "A1",
+  "theme": "Numbers"
+ },
+ {
+  "id": "quatre",
+  "french": "quatre",
+  "english": "four",
+  "example": "Quatre saisons.",
+  "level": "A1",
+  "theme": "Numbers"
+ },
+ {
+  "id": "cinq",
+  "french": "cinq",
+  "english": "five",
+  "example": "Cinq minutes, s'il vous plaît.",
+  "level": "A1",
+  "theme": "Numbers"
+ },
+ {
+  "id": "dix",
+  "french": "dix",
+  "english": "ten",
+  "example": "Dix euros.",
+  "level": "A1",
+  "theme": "Numbers"
+ },
+ {
+  "id": "le-corps",
+  "french": "le corps",
+  "english": "body",
+  "example": "Le corps a besoin de repos.",
+  "level": "A1",
+  "theme": "Body"
+ },
+ {
+  "id": "la-tete",
+  "french": "la tête",
+  "english": "head",
+  "example": "J'ai mal à la tête.",
+  "level": "A1",
+  "theme": "Body"
+ },
+ {
+  "id": "la-main",
+  "french": "la main",
+  "english": "hand",
+  "example": "Lève la main.",
+  "level": "A1",
+  "theme": "Body"
+ },
+ {
+  "id": "le-cur",
+  "french": "le cœur",
+  "english": "heart",
+  "example": "Le cœur bat vite.",
+  "level": "A1",
+  "theme": "Body"
+ },
+ {
+  "id": "le-soleil",
+  "french": "le soleil",
+  "english": "sun",
+  "example": "Le soleil brille.",
+  "level": "A1",
+  "theme": "Nature"
+ },
+ {
+  "id": "la-pluie",
+  "french": "la pluie",
+  "english": "rain",
+  "example": "La pluie tombe.",
+  "level": "A1",
+  "theme": "Nature"
+ },
+ {
+  "id": "la-neige",
+  "french": "la neige",
+  "english": "snow",
+  "example": "La neige est blanche.",
+  "level": "A1",
+  "theme": "Nature"
+ },
+ {
+  "id": "l-arbre",
+  "french": "l'arbre",
+  "english": "tree",
+  "example": "L'arbre est grand.",
+  "level": "A1",
+  "theme": "Nature"
+ },
+ {
+  "id": "la-fleur",
+  "french": "la fleur",
+  "english": "flower",
+  "example": "La fleur sent bon.",
+  "level": "A1",
+  "theme": "Nature"
+ },
+ {
+  "id": "la-mer",
+  "french": "la mer",
+  "english": "sea",
+  "example": "La mer est bleue.",
+  "level": "A1",
+  "theme": "Nature"
+ },
+ {
+  "id": "le-bureau",
+  "french": "le bureau",
+  "english": "office",
+  "example": "Le bureau est au deuxième étage.",
+  "level": "A1",
+  "theme": "Work"
+ },
+ {
+  "id": "la-reunion",
+  "french": "la réunion",
+  "english": "meeting",
+  "example": "La réunion commence à dix heures.",
+  "level": "A1",
+  "theme": "Work"
+ },
+ {
+  "id": "l-equipe",
+  "french": "l'équipe",
+  "english": "team",
+  "example": "Notre équipe est forte.",
+  "level": "A1",
+  "theme": "Work"
+ },
+ {
+  "id": "le-projet",
+  "french": "le projet",
+  "english": "project",
+  "example": "Le projet avance bien.",
+  "level": "A1",
+  "theme": "Work"
+ },
+ {
+  "id": "le-client",
+  "french": "le client",
+  "english": "client",
+  "example": "Le client est satisfait.",
+  "level": "A1",
+  "theme": "Work"
+ },
+ {
+  "id": "le-prix",
+  "french": "le prix",
+  "english": "price",
+  "example": "Le prix est raisonnable.",
+  "level": "A1",
+  "theme": "Work"
+ }
+]

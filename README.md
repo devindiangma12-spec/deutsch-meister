@@ -1,99 +1,112 @@
-# Deutsch Meister
+# DeutschMeister — Learn German & French
 
-A free German learning web app with English and Hinglish (Hindi in Roman script)
-explanations, built for learners who think in Hindi and English.
+A Duolingo-style learning web app for **German 🇩🇪 and French 🇫🇷**:
+register/login, spaced-repetition flashcards, structured lessons (unit path),
+quizzes, a German ↔ French ↔ English translator, and a dashboard with
+**XP, level, streak, daily goal and progress %** — all user data saved in
+**MongoDB**.
 
-No account and no server: everything runs in your browser, and your progress is
-saved only in your browser's local storage.
+**Stack:** Next.js 15 (App Router) + TypeScript + Tailwind CSS (frontend)
+· Next.js API routes (backend) · MongoDB via Mongoose (database).
 
-## What's inside
+Content: 687 German vocabulary cards + 34 German lessons (A1–C2, reused from
+the original DeutschMeister content), 132 French starter cards + 6 French
+lessons, 28-phrase German/French/English phrase book. All counts shown in the
+UI are computed live from the database — no inflated claims.
 
-Content counts below are the actual bundled data (the app also computes them at
-runtime, so they can't drift from reality):
+See **[PLAN.md](PLAN.md)** for the initial layout, backend structure, data
+model, MongoDB vs Supabase comparison, and roadmap.
 
-- **687 vocabulary flashcards** across A1–C2 and 40+ themes, each with an English
-  meaning, a Hinglish meaning, and an example sentence
-- **34 short lessons** (A1–C2) covering grammar and usage, with examples and
-  common mistakes
-- **14 curated quiz questions**, plus a 10-question vocabulary challenge generated
-  from the flashcard deck
-- **8 culture notes** on everyday life in Germany
-- **5 German job-interview questions** with model answers
-- An optional **30-question placement self-check** to pick a starting level
-  (an estimate, not an official exam)
-
-## How learning works
-
-- **Spaced repetition:** grade each flashcard *Again / Hard / Good / Easy*. Cards
-  you know return after longer gaps; cards you miss come back sooner. A word
-  counts as "mastered" once its review interval reaches 21 days.
-- **Daily goal & streak:** earn XP for real work — 2 XP per card review, 5 XP
-  per correct quiz answer, 10 XP per finished lesson — and track it against a
-  daily goal you choose.
-- **Pronunciation:** tap the speaker icon to hear German words and sentences
-  using your browser's built-in text-to-speech.
-- **Your data is yours:** export your progress as JSON, import it on another
-  device, or delete it entirely from Settings.
-
-## Run it locally
-
-Requires Node.js 18+.
+## Run locally (zero setup)
 
 ```bash
-git clone https://github.com/devindiangma12-spec/deutsch-meister.git
-cd deutsch-meister
 npm install
 npm run dev
+# open http://localhost:3000
 ```
 
-Then open the URL Vite prints (usually http://localhost:5173).
+No database setup needed for a first look: if `MONGODB_URI` is not set, an
+in-memory MongoDB starts automatically and seeds itself with the German +
+French content. ⚠️ That data (including registered users) resets when the
+server restarts — it is for demo/local trial only.
 
-Production build:
+## Run with real MongoDB (MongoDB Atlas, free)
 
-```bash
-npm run build     # outputs to dist/
-npm run preview   # serve the production build locally
-```
+1. Create a free account at <https://www.mongodb.com/atlas>, create a free
+   **M0 cluster**.
+2. In Atlas: *Database Access* → add a database user (username + password).
+   *Network Access* → allow your IP (or `0.0.0.0/0` for demo/Vercel).
+3. *Connect → Drivers* → copy the connection string, e.g.
+   `mongodb+srv://<user>:<password>@<cluster>.mongodb.net/deutsch-meister?retryWrites=true&w=majority`
+4. Create `.env.local` (see `.env.example`):
+   ```bash
+   MONGODB_URI=mongodb+srv://...
+   SESSION_SECRET=<long random string>
+   ```
+5. Seed the content once, then run:
+   ```bash
+   MONGODB_URI="mongodb+srv://..." npm run seed
+   npm run dev
+   ```
+   (The app also auto-seeds an empty database on first start.)
 
-The build is a static site — `dist/` can be hosted on GitHub Pages, Netlify,
-Vercel, or any static file host. No environment variables or backend needed.
+Now registered users, XP, streaks and card progress persist in MongoDB.
 
-## Project structure
+## Environment variables
 
-```
-src/
-  App.jsx                  App shell and navigation
-  components/              Dashboard, lessons, flashcards, quizzes, explore, settings
-  lib/data.js              Loads and merges the bundled learning content
-  lib/store.js             Progress state, XP, streak, spaced-repetition scheduling
-  data/
-    vocabulary.json        Flashcards (German, English, Hinglish, example, level, theme)
-    lessons/               One JSON file per CEFR level (A1–C2)
-    quizzes/               Curated quiz questions
-    culture/               Culture notes
-    interview/             Interview questions with model answers
-    tests/                 Placement self-check questions
-```
+| Variable | Required | Purpose |
+|---|---|---|
+| `MONGODB_URI` | Production | MongoDB Atlas connection string. Unset = in-memory demo DB. |
+| `SESSION_SECRET` | Production | Signs session cookies. Use a long random string. |
+| `TRANSLATE_API_KEY` / `TRANSLATE_API_URL` | Optional | Plug in DeepL/Google Translate later (see `src/lib/translate.ts`). |
 
-## Contributing content
+## Pages
 
-Vocabulary entries live in `src/data/vocabulary.json`:
+| Route | What it is |
+|---|---|
+| `/` | Landing page (live content counts from DB) |
+| `/register`, `/login` | Auth |
+| `/dashboard` | Level, XP, streak, daily goal, per-language progress %, due reviews |
+| `/translate` | German ↔ French ↔ English dictionary translator |
+| `/learn/flashcards?lang=de\|fr` | Spaced-repetition flashcards + pronunciation |
+| `/learn/lessons` | Unit path of lessons with completion tracking |
+| `/learn/quiz` | Multiple-choice quiz, server-graded |
 
-```json
-{
-  "id": "der-apfel",
-  "german": "der Apfel",
-  "english": "apple",
-  "hinglish": "seb",
-  "example": "Der Apfel ist rot und saftig.",
-  "level": "A1",
-  "theme": "Food & Beverages"
-}
-```
+## API routes (backend)
 
-Keep example sentences correct and simple, include the article for nouns, and
-add a Hinglish meaning where one exists.
+| Route | Method | Auth | Purpose |
+|---|---|---|---|
+| `/api/auth/register` | POST | – | Create account (scrypt-hashed password), set session cookie |
+| `/api/auth/login` | POST | – | Log in |
+| `/api/auth/logout` | POST | – | Log out |
+| `/api/auth/me` | GET | cookie | Current user |
+| `/api/translate` | POST | – | `{text, from, to}` dictionary translation |
+| `/api/flashcards/due?lang=&limit=` | GET | ✅ | Due reviews + new cards |
+| `/api/flashcards/review` | POST | ✅ | Grade a card (0–3), reschedule, +XP |
+| `/api/lessons?lang=` | GET | optional | Lessons + completion flags |
+| `/api/lessons` | POST | ✅ | Mark lesson complete (+20 XP once) |
+| `/api/quiz?lang=&count=` | GET | ✅ | Generated questions (answers not sent) |
+| `/api/quiz` | POST | ✅ | Grade answers, save result, +XP |
+| `/api/dashboard` | GET | ✅ | Level/XP/streak/daily goal/progress |
 
-## License
+## Database schema (MongoDB collections)
 
-MIT
+`users` (name, email unique, passwordHash, xp, streak, lastActiveDay) ·
+`vocabularies` (language, slug, word, english, example, level, theme) ·
+`lessons` (language, slug, level, module=unit, title, body, examples, rules) ·
+`cardprogresses` (userId, vocabId, intervalDays, ease, reps, lapses, dueAt) ·
+`lessonprogresses` (userId, lessonId, completedAt) ·
+`quizresults` (userId, language, score, total) ·
+`activities` (userId, day, xp). Schemas: `src/lib/db.ts`.
+
+## Deployment (Vercel + Atlas)
+
+1. Push to GitHub, import the repo in Vercel.
+2. Set env vars `MONGODB_URI` (Atlas; allow `0.0.0.0/0` in Network Access)
+   and `SESSION_SECRET`.
+3. Deploy. Run `npm run seed` once against Atlas (or let first request
+   auto-seed).
+
+## Scripts
+
+`npm run dev` · `npm run build` · `npm run start` · `npm run seed`

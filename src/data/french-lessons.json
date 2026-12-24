@@ -1,0 +1,158 @@
+[
+ {
+  "slug": "fr-greetings",
+  "language": "fr",
+  "level": "A1",
+  "module": "Greetings",
+  "title": "Greetings & Introductions",
+  "body": "French greetings depend on formality: use 'bonjour' all day, 'bonsoir' in the evening, and 'salut' only with friends. 'Vous' is formal/plural, 'tu' is informal.",
+  "examples": [
+   {
+    "french": "Bonjour, comment allez-vous ?",
+    "english": "Hello, how are you? (formal)"
+   },
+   {
+    "french": "Salut, ça va ?",
+    "english": "Hi, how's it going? (informal)"
+   },
+   {
+    "french": "Je m'appelle Dev.",
+    "english": "My name is Dev."
+   },
+   {
+    "french": "Enchanté !",
+    "english": "Nice to meet you!"
+   }
+  ],
+  "rules": [
+   "bonjour = hello (daytime)",
+   "bonsoir = good evening",
+   "tu = informal you, vous = formal you"
+  ]
+ },
+ {
+  "slug": "fr-articles",
+  "language": "fr",
+  "level": "A1",
+  "module": "Grammar basics",
+  "title": "Articles: le, la, les, un, une",
+  "body": "Every French noun has a gender. Learn each word with its article: le (masculine), la (feminine), l' before a vowel, les (plural). Indefinite: un / une / des.",
+  "examples": [
+   {
+    "french": "le chien, la maison, l'école",
+    "english": "the dog, the house, the school"
+   },
+   {
+    "french": "un café, une pomme",
+    "english": "a coffee, an apple"
+   }
+  ],
+  "rules": [
+   "le + masculine noun",
+   "la + feminine noun",
+   "l' before vowel sound",
+   "les = plural 'the'"
+  ]
+ },
+ {
+  "slug": "fr-etre-avoir",
+  "language": "fr",
+  "level": "A1",
+  "module": "Grammar basics",
+  "title": "Être & Avoir (to be & to have)",
+  "body": "The two most important verbs. Être: je suis, tu es, il/elle est, nous sommes, vous êtes, ils sont. Avoir: j'ai, tu as, il a, nous avons, vous avez, ils ont.",
+  "examples": [
+   {
+    "french": "Je suis étudiant.",
+    "english": "I am a student."
+   },
+   {
+    "french": "Nous avons un rendez-vous.",
+    "english": "We have an appointment."
+   }
+  ],
+  "rules": [
+   "être = to be",
+   "avoir = to have",
+   "j'ai = I have (elision before vowel)"
+  ]
+ },
+ {
+  "slug": "fr-present",
+  "language": "fr",
+  "level": "A1",
+  "module": "Verbs",
+  "title": "Present tense of -er verbs",
+  "body": "Most French verbs end in -er (parler, travailler, habiter). Drop -er and add: -e, -es, -e, -ons, -ez, -ent.",
+  "examples": [
+   {
+    "french": "Je parle français.",
+    "english": "I speak French."
+   },
+   {
+    "french": "Nous travaillons ensemble.",
+    "english": "We work together."
+   },
+   {
+    "french": "Ils habitent à Paris.",
+    "english": "They live in Paris."
+   }
+  ],
+  "rules": [
+   "je parle / tu parles / il parle",
+   "nous parlons / vous parlez / ils parlent"
+  ]
+ },
+ {
+  "slug": "fr-questions",
+  "language": "fr",
+  "level": "A1",
+  "module": "Speaking",
+  "title": "Asking questions",
+  "body": "Question words: où (where), quand (when), pourquoi (why), comment (how), combien (how much), qui (who), quoi (what). Add 'est-ce que' to turn a statement into a question.",
+  "examples": [
+   {
+    "french": "Où habites-tu ?",
+    "english": "Where do you live?"
+   },
+   {
+    "french": "Combien ça coûte ?",
+    "english": "How much does it cost?"
+   },
+   {
+    "french": "Est-ce que tu parles allemand ?",
+    "english": "Do you speak German?"
+   }
+  ],
+  "rules": [
+   "où/quand/pourquoi/comment/combien",
+   "est-ce que + statement = question"
+  ]
+ },
+ {
+  "slug": "fr-cafe",
+  "language": "fr",
+  "level": "A1",
+  "module": "Everyday life",
+  "title": "At the café",
+  "body": "Order politely with 'je voudrais' (I would like) + item + 's'il vous plaît'. Ask for the bill with 'l'addition, s'il vous plaît'.",
+  "examples": [
+   {
+    "french": "Je voudrais un café, s'il vous plaît.",
+    "english": "I would like a coffee, please."
+   },
+   {
+    "french": "L'addition, s'il vous plaît.",
+    "english": "The bill, please."
+   },
+   {
+    "french": "C'est délicieux, merci !",
+    "english": "It's delicious, thank you!"
+   }
+  ],
+  "rules": [
+   "je voudrais = I would like (polite)",
+   "l'addition = the bill"
+  ]
+ }
+]

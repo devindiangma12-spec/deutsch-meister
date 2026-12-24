@@ -1,0 +1,99 @@
+"use client";
+import { Suspense, useCallback, useEffect, useState } from "react";
+import { useRouter, useSearchParams } from "next/navigation";
+import LangToggle, { type Lang } from "@/components/LangToggle";
+
+function Flashcards() {
+  const router = useRouter();
+  const params = useSearchParams();
+  const [lang, setLang] = useState<Lang>(params.get("lang") === "fr" ? "fr" : "de");
+  const [cards, setCards] = useState<any[]>([]);
+  const [counts, setCounts] = useState<any>(null);
+  const [i, setI] = useState(0);
+  const [flipped, setFlipped] = useState(false);
+  const [done, setDone] = useState(0);
+
+  const load = useCallback(async () => {
+    const r = await fetch(`/api/flashcards/due?lang=${lang}&limit=20`);
+    if (r.status === 401) { router.push("/login"); return; }
+    const d = await r.json();
+    setCards(d.cards); setCounts(d.counts); setI(0); setFlipped(false); setDone(0);
+  }, [lang, router]);
+
+  useEffect(() => { load(); }, [load]);
+
+  async function grade(g: number) {
+    const card = cards[i];
+    await fetch("/api/flashcards/review", {
+      method: "POST", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ vocabId: card.id, grade: g }),
+    });
+    setDone(done + 1);
+    setFlipped(false);
+    setI(i + 1);
+  }
+
+  function speak(text: string) {
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang = lang === "de" ? "de-DE" : "fr-FR";
+    speechSynthesis.speak(u);
+  }
+
+  const card = cards[i];
+  return (
+    <div className="mx-auto max-w-2xl py-12">
+      <div className="mb-6 flex flex-wrap items-center justify-between gap-3">
+        <h1 className="text-3xl font-extrabold">Flashcards</h1>
+        <LangToggle lang={lang} setLang={setLang} />
+      </div>
+      {counts && (
+        <p className="mb-6 text-sm text-ink/50">
+          {counts.started} of {counts.total} cards started · {counts.mastered} mastered
+        </p>
+      )}
+      {!card ? (
+        <div className="card text-center">
+          <p className="mb-2 text-2xl font-bold">{done > 0 ? "🎉 Session complete!" : "Nothing due right now"}</p>
+          <p className="mb-5 text-ink/60">
+            {done > 0 ? `You reviewed ${done} card${done === 1 ? "" : "s"}. Come back when the next batch is due.` : "All caught up. Try the other language or a quiz."}
+          </p>
+          <button className="btn-primary" onClick={load}>Load more cards</button>
+        </div>
+      ) : (
+        <>
+          <p className="mb-3 text-sm text-ink/50">
+            Card {i + 1} of {cards.length} · {card.kind === "new" ? "🆕 New" : "🔁 Review"} · {card.level} · {card.theme}
+          </p>
+          <button onClick={() => setFlipped(!flipped)}
+            className="card flex min-h-64 w-full flex-col items-center justify-center gap-3 text-center">
+            <span className="text-4xl font-extrabold">{card.word}</span>
+            {flipped ? (
+              <>
+                <span className="text-2xl font-semibold text-brand">{card.english}</span>
+                {card.example && <span className="text-ink/60">{card.example}</span>}
+              </>
+            ) : (
+              <span className="text-sm text-ink/40">Tap to reveal meaning</span>
+            )}
+          </button>
+          <button className="btn-ghost mt-3" onClick={() => speak(card.word)}>🔊 Pronounce</button>
+          {flipped && (
+            <div className="mt-5 grid grid-cols-4 gap-2">
+              {[["Again", 0, "bg-red-100 text-red-800"], ["Hard", 1, "bg-amber-100 text-amber-800"],
+                ["Good", 2, "bg-green-100 text-green-800"], ["Easy", 3, "bg-blue-100 text-blue-800"]].map(
+                ([label, g, cls]: any) => (
+                  <button key={label} onClick={() => grade(g)}
+                    className={`rounded-full py-2.5 font-semibold ${cls}`}>{label}</button>
+                ),
+              )}
+            </div>
+          )}
+        </>
+      )}
+    </div>
+  );
+}
+
+export default function Page() {
+  return <Suspense><Flashcards /></Suspense>;
+}
