@@ -37,7 +37,8 @@ export default function AuthForm({ mode }: { mode: "login" | "register" }) {
 
   return (
     <div className="mx-auto max-w-md py-16">
-      <h1 className="mb-2 text-3xl font-extrabold">
+      <p className="eyebrow">🦊 DeuFra</p>
+      <h1 className="display mb-2 text-3xl font-extrabold sm:text-4xl">
         {mode === "register" ? "Create your account" : "Welcome back"}
       </h1>
       <p className="mb-8 text-ink/60">
@@ -47,13 +48,22 @@ export default function AuthForm({ mode }: { mode: "login" | "register" }) {
       </p>
       <form onSubmit={submit} className="card space-y-4">
         {mode === "register" && (
-          <input className="input" placeholder="Your name" value={name}
-            onChange={(e) => setName(e.target.value)} required />
+          <label className="block">
+            <span className="mb-1 block text-sm font-bold">Name</span>
+            <input className="input" placeholder="Your name" value={name}
+              onChange={(e) => setName(e.target.value)} required />
+          </label>
         )}
-        <input className="input" type="email" placeholder="Email" value={email}
-          onChange={(e) => setEmail(e.target.value)} required />
-        <input className="input" type="password" placeholder="Password (8+ characters)"
-          value={password} onChange={(e) => setPassword(e.target.value)} required minLength={8} />
+        <label className="block">
+          <span className="mb-1 block text-sm font-bold">Email</span>
+          <input className="input" type="email" placeholder="Email" value={email}
+            onChange={(e) => setEmail(e.target.value)} required />
+        </label>
+        <label className="block">
+          <span className="mb-1 block text-sm font-bold">Password</span>
+          <input className="input" type="password" placeholder="Password (8+ characters)"
+            value={password} onChange={(e) => setPassword(e.target.value)} required minLength={8} />
+        </label>
         {error && <p className="rounded-xl bg-red-50 px-4 py-2 text-sm text-red-700">{error}</p>}
         <button className="btn-primary w-full" disabled={busy}>
           {busy ? "Please wait…" : mode === "register" ? "Create account" : "Log in"}

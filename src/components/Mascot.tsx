@@ -5,16 +5,18 @@ import { useEffect, useRef, useState } from "react";
  * Pip — DeuFra's own mascot (Dev, 2026-12-25): a cute round fox with a
  * two-tone scarf (magenta + bleu, German/French). Original SVG, no external
  * assets. Interactive: idle bob + blink + tail wag, tap/click reactions
- * (jump, spin, hearts), speech bubbles in the target language, moods for
+ * (jump, spin, hearts), speech bubbles in English, moods for
  * celebrate / encourage / think / sleep. Respects prefers-reduced-motion
  * (CSS in globals.css). Never blocks content: pointer events only on Pip.
  */
 export type MascotMood = "idle" | "happy" | "celebrate" | "encourage" | "think" | "sleep" | "listening" | "speaking";
 
-const TAP_LINES: Record<"de" | "fr", string[]> = {
-  de: ["Hallo! 👋", "Du schaffst das! 💪", "Weiter so!", "Genau! 😄", "Noch eine Lektion?", "Stark! ⭐"],
-  fr: ["Salut ! 👋", "Tu peux le faire ! 💪", "Continue !", "Exactement ! 😄", "Encore une leçon ?", "Super ! ⭐"],
-};
+/* UI text is English (Dev, 2026-12-25) — Pip's bubbles too. German/French
+   is learning content only, shown with English translation beside it. */
+const TAP_LINES: string[] = [
+  "Hi there! 👋", "You can do this! 💪", "Keep going!", "Exactly! 😄",
+  "One more lesson?", "Brilliant! ⭐", "Tap, tap — that's me!", "Small steps, big wins 🐾",
+];
 
 export default function Mascot({
   mood = "idle",
@@ -44,7 +46,7 @@ export default function Mascot({
   function onTap() {
     if (!interactive) return;
     setTap((t) => t + 1);
-    const lines = TAP_LINES[lang];
+    const lines = TAP_LINES;
     setBubble(lines[Math.floor(Math.random() * lines.length)]);
     if (timer.current) clearTimeout(timer.current);
     timer.current = setTimeout(() => setBubble(message ?? null), 2600);
@@ -68,7 +70,7 @@ export default function Mascot({
       <button
         type="button"
         onClick={onTap}
-        aria-label={lang === "fr" ? "Pip, ta mascotte — touche-moi !" : "Pip, dein Maskottchen — tippe mich an!"}
+        aria-label="Pip, your mascot — tap me!"
         className={`pip pip-${mood} ${tap ? "pip-tapped" : ""}`}
         key={tap}
         style={{ width: size, height: size, background: "none", border: "none", padding: 0, cursor: interactive ? "pointer" : "default" }}

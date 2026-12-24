@@ -44,8 +44,9 @@ function Flashcards() {
   const card = cards[i];
   return (
     <div className="mx-auto max-w-2xl py-12">
+      <p className="eyebrow">🃏 Spaced repetition · a little every day</p>
       <div className="mb-6 flex flex-wrap items-center justify-between gap-3">
-        <h1 className="text-3xl font-extrabold">Flashcards</h1>
+        <h1 className="display text-3xl font-extrabold sm:text-4xl">Flashcards</h1>
         {!single && <LangToggle lang={lang} setLang={setLang} />}
       </div>
       {counts && (
@@ -56,7 +57,7 @@ function Flashcards() {
       )}
       {!card ? (
         <div className="card text-center">
-          <p className="mb-2 text-2xl font-bold">{done > 0 ? "🎉 Session complete!" : "Nothing due right now"}</p>
+          <p className="display mb-2 text-2xl font-bold">{done > 0 ? "🎉 Session complete!" : "Nothing due right now"}</p>
           <p className="mb-5 text-ink/60">
             {done > 0 ? `You reviewed ${done} card${done === 1 ? "" : "s"}. Come back when the next batch is due.` : "All caught up. Try the other language or a quiz."}
           </p>
@@ -68,28 +69,28 @@ function Flashcards() {
             Card {i + 1} of {cards.length} · {card.kind === "new" ? "🆕 New" : "🔁 Review"} · {card.level} · {card.theme}
           </p>
           <button onClick={() => setFlipped(!flipped)}
-            className="card flex min-h-64 w-full flex-col items-center justify-center gap-3 text-center">
-            <span className="text-4xl font-extrabold">{card.word}</span>
+            className="card card-hover flex min-h-64 w-full flex-col items-center justify-center gap-3 text-center">
+            <span className="target display text-4xl font-extrabold">{card.word}</span>
             {flipped ? (
               <>
-                <span className="text-2xl font-semibold text-brand">{card.english}</span>
-                {card.example && <span className="text-ink/60">{card.example}</span>}
+                <span className="gloss text-2xl font-semibold text-brand">{card.english}</span>
+                {card.example && <span className="target text-ink/60">{card.example}</span>}
                 {card.spoken && card.spoken !== card.word && (
-                  <span className="text-sm text-ink/70">🗣 Natives say: <b>{card.spoken}</b></span>)}
+                  <span className="text-sm text-ink/70">🗣 Natives say: <b className="target">{card.spoken}</b></span>)}
                 <span className="text-xs text-ink/40">{card.register} · {card.examSafe ? "exam-safe ✓" : "recognise it — not for exams"}</span>
               </>
             ) : (
               <span className="text-sm text-ink/40">Tap to reveal meaning</span>
             )}
           </button>
-          <button className="btn-ghost mt-3" onClick={() => speak(card.word)}>🔊 Pronounce</button>
+          <button className="btn-bleu mt-3" onClick={() => speak(card.word)}>🔊 Pronounce</button>
           {flipped && (
             <div className="mt-5 grid grid-cols-4 gap-2">
               {[["Again", 0, "bg-red-100 text-red-800"], ["Hard", 1, "bg-amber-100 text-amber-800"],
                 ["Good", 2, "bg-green-100 text-green-800"], ["Easy", 3, "bg-blue-100 text-blue-800"]].map(
                 ([label, g, cls]: any) => (
                   <button key={label} onClick={() => grade(g)}
-                    className={`rounded-full py-2.5 font-semibold ${cls}`}>{label}</button>
+                    className={`rounded-2xl py-3.5 font-bold transition hover:brightness-95 ${cls}`}>{label}</button>
                 ),
               )}
             </div>

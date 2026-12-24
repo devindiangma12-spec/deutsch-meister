@@ -46,10 +46,11 @@ export default function Settings() {
 
   return (
     <div className="mx-auto max-w-2xl py-12">
-      <h1 className="mb-8 text-3xl font-extrabold">⚙️ Settings</h1>
+      <p className="eyebrow">⚙️ Your account</p>
+      <h1 className="display mb-8 text-3xl font-extrabold sm:text-4xl">Settings</h1>
 
       <section className="card mb-6">
-        <h2 className="mb-3 text-lg font-extrabold">Account</h2>
+        <h2 className="section-title mb-3">Account</h2>
         <dl className="grid gap-2 text-sm">
           <div className="flex justify-between"><dt className="text-ink/50">Name</dt><dd className="font-semibold">{user.name}</dd></div>
           <div className="flex justify-between"><dt className="text-ink/50">Email</dt><dd className="font-semibold">{user.email}</dd></div>
@@ -57,7 +58,7 @@ export default function Settings() {
       </section>
 
       <section className="card">
-        <h2 className="mb-1 text-lg font-extrabold">Learning</h2>
+        <h2 className="section-title mb-1">Learning</h2>
         <p className="mb-5 text-sm text-ink/60">
           You learn <b>one main language</b> at a time
           {current ? <> — right now <b>{current.flag} {current.name}</b></> : null}.
@@ -69,8 +70,8 @@ export default function Settings() {
             const isCurrent = user.languageChoice === l.code;
             return (
               <button key={l.code} onClick={() => switchTo(l.code)} disabled={busy !== null || isCurrent}
-                className={`rounded-2xl border p-4 text-left transition ${isCurrent ? "border-brand ring-2 ring-brand/30" : "border-ink/10 hover:border-brand"}`}>
-                <p className="text-lg font-extrabold">{l.flag} {l.name}</p>
+                className={`card-hover rounded-2xl border-2 p-5 text-left transition ${isCurrent ? "border-brand ring-2 ring-brand/30" : "border-ink/10 hover:border-brand"}`}>
+                <p className="display text-lg font-extrabold">{l.flag} {l.name}</p>
                 <p className="mt-1 text-sm font-semibold text-brand">
                   {busy === l.code ? "Switching…" : isCurrent ? "Main language ✓" : `Switch to ${l.name} →`}
                 </p>

@@ -2,39 +2,85 @@
 @tailwind components;
 @tailwind utilities;
 
-/* DeuFra cool aesthetic system (Dev, 2026-12-25): cohesive DE/FR palette —
-   magenta brand + bleu, warm paper, chunky tactile buttons, rounded cards,
-   micro-animations everywhere, Pip the mascot. Own version, not a copy. */
+/* ============================================================
+   DeuFra design system v2 (Dev, 2026-12-25) — full redesign.
+   Warm cream canvas, magenta + bleu + gold, chunky rounded type
+   (Baloo 2 display / Nunito body via next/font), tactile 3D
+   buttons, soft layered cards, dotted-route lesson path, Pip.
+   ALL UI text is English; German/French appears only as learning
+   content (.target) with English translation (.gloss) beside it.
+   ============================================================ */
+:root {
+  --font-display: "Baloo 2", "Nunito", system-ui, sans-serif;
+  --font-body: "Nunito", system-ui, sans-serif;
+}
 body {
-  @apply bg-paper text-ink antialiased;
+  @apply bg-paper font-sans text-ink antialiased;
   background-image:
-    radial-gradient(560px 320px at 8% -60px, rgba(226, 0, 116, 0.09), transparent 70%),
-    radial-gradient(560px 320px at 96% -40px, rgba(36, 86, 166, 0.1), transparent 70%);
+    radial-gradient(620px 360px at 6% -80px, rgba(226, 0, 116, 0.12), transparent 70%),
+    radial-gradient(620px 360px at 98% -60px, rgba(36, 86, 166, 0.13), transparent 70%),
+    radial-gradient(480px 300px at 50% 115%, rgba(245, 158, 11, 0.1), transparent 70%);
   background-attachment: fixed;
 }
 ::selection { background: #e20074; color: #fff; }
+h1, h2, h3 { @apply font-display; letter-spacing: -0.01em; }
 
-/* Chunky tactile buttons: solid fill, darker bottom edge, press = sink. */
+/* Type helpers */
+.display { @apply font-display font-extrabold leading-[1.05] tracking-tight; }
+.eyebrow {
+  @apply inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-[0.7rem] font-black uppercase tracking-[0.16em];
+  background: rgba(226, 0, 116, 0.09); color: #b8005d;
+}
+.section-title { @apply font-display text-2xl font-extrabold sm:text-3xl; }
+.lede { @apply text-base font-semibold leading-relaxed text-ink/60 sm:text-lg; }
+/* Learning content vs its English translation */
+.target { @apply font-display font-bold text-ink; }
+.gloss { @apply font-semibold text-ink/50; }
+.chip {
+  @apply inline-flex items-center gap-1.5 rounded-full border-2 border-ink/10 bg-white px-3.5 py-1.5 text-sm font-extrabold;
+  box-shadow: 0 3px 0 rgba(25, 20, 35, 0.1);
+  transition: transform 0.12s, border-color 0.12s, background 0.12s;
+}
+button.chip:hover, a.chip:hover { transform: translateY(-1px); border-color: rgba(226,0,116,0.45); }
+button.chip:active, a.chip:active { transform: translateY(2px); box-shadow: 0 1px 0 rgba(25,20,35,0.1); }
+.chip-on { background: #e20074; border-color: #e20074; color: #fff; box-shadow: 0 3px 0 #9c0050; }
+
+/* Chunky tactile buttons */
 .btn {
-  @apply inline-flex items-center justify-center gap-2 rounded-2xl px-5 py-2.5 font-bold transition-all duration-100;
-  box-shadow: 0 4px 0 rgba(20, 22, 31, 0.18);
+  @apply inline-flex items-center justify-center gap-2 rounded-2xl px-5 py-2.5 font-display text-base font-bold transition-all duration-100;
+  box-shadow: 0 4px 0 rgba(25, 20, 35, 0.18);
 }
-.btn:active { transform: translateY(3px); box-shadow: 0 1px 0 rgba(20, 22, 31, 0.18); }
-.btn-primary { @apply btn text-white; background: linear-gradient(180deg, #f0158a, #e20074); box-shadow: 0 4px 0 #9c0050; }
-.btn-primary:hover { filter: brightness(1.06); }
-.btn-primary:active { box-shadow: 0 1px 0 #9c0050; }
-.btn-ghost { @apply btn border-2 border-ink/10 bg-white hover:border-brand/50 hover:text-brand; box-shadow: 0 4px 0 rgba(20, 22, 31, 0.1); }
-.btn-ghost:active { box-shadow: 0 1px 0 rgba(20, 22, 31, 0.1); }
-.btn:disabled { opacity: 0.55; pointer-events: none; }
+.btn:active { transform: translateY(3px); box-shadow: 0 1px 0 rgba(25, 20, 35, 0.18); }
+.btn-primary { @apply btn text-white; background: linear-gradient(180deg, #f52b96, #e20074); box-shadow: 0 5px 0 #9c0050, 0 14px 26px -12px rgba(226,0,116,0.6); }
+.btn-primary:hover { filter: brightness(1.07); transform: translateY(-1px); }
+.btn-primary:active { transform: translateY(3px); box-shadow: 0 1px 0 #9c0050; }
+.btn-bleu { @apply btn text-white; background: linear-gradient(180deg, #2f66c4, #2456a6); box-shadow: 0 5px 0 #173a73, 0 14px 26px -12px rgba(36,86,166,0.6); }
+.btn-bleu:hover { filter: brightness(1.08); transform: translateY(-1px); }
+.btn-bleu:active { transform: translateY(3px); box-shadow: 0 1px 0 #173a73; }
+.btn-gold { @apply btn text-ink; background: linear-gradient(180deg, #fbbf24, #f59e0b); box-shadow: 0 5px 0 #b45309; }
+.btn-gold:hover { filter: brightness(1.05); transform: translateY(-1px); }
+.btn-gold:active { transform: translateY(3px); box-shadow: 0 1px 0 #b45309; }
+.btn-ghost { @apply btn border-2 border-ink/10 bg-white hover:border-brand/50 hover:text-brand; box-shadow: 0 4px 0 rgba(25, 20, 35, 0.1); }
+.btn-ghost:active { box-shadow: 0 1px 0 rgba(25, 20, 35, 0.1); }
+.btn:disabled, .btn-primary:disabled, .btn-bleu:disabled, .btn-gold:disabled, .btn-ghost:disabled { opacity: 0.55; pointer-events: none; }
 
+/* Cards */
 .card {
-  @apply rounded-3xl border border-ink/10 bg-white p-6;
-  box-shadow: 0 2px 0 rgba(20, 22, 31, 0.06), 0 14px 30px -18px rgba(20, 22, 31, 0.25);
+  @apply rounded-[1.75rem] border-2 border-ink/[0.07] bg-white p-6;
+  box-shadow: 0 2px 0 rgba(25, 20, 35, 0.05), 0 18px 36px -20px rgba(25, 20, 35, 0.35);
 }
-.input { @apply w-full rounded-2xl border-2 border-ink/10 bg-white px-4 py-2.5 outline-none transition focus:border-brand; }
+.card-hover { transition: transform 0.18s cubic-bezier(0.22,1,0.36,1), box-shadow 0.18s; }
+.card-hover:hover { transform: translateY(-3px); box-shadow: 0 4px 0 rgba(25,20,35,0.06), 0 26px 44px -22px rgba(25,20,35,0.4); }
+.card-tint { background: linear-gradient(125deg, #fff1f7, #eef4ff 70%); }
+.input {
+  @apply w-full rounded-2xl border-2 border-ink/10 bg-white px-4 py-3 font-semibold outline-none transition placeholder:font-semibold placeholder:text-ink/35 focus:border-brand focus:ring-4 focus:ring-brand/15;
+}
+.stat-tile { @apply rounded-2xl bg-cream px-4 py-3 text-center; }
+.stat-num { @apply font-display text-2xl font-extrabold leading-none; }
+.stat-label { @apply mt-1 text-[0.7rem] font-black uppercase tracking-[0.12em] text-ink/45; }
 
 /* Animated progress bars */
-.progress { @apply h-3 overflow-hidden rounded-full bg-ink/10; }
+.progress { @apply h-3.5 overflow-hidden rounded-full bg-ink/[0.08]; box-shadow: inset 0 2px 3px rgba(25,20,35,0.12); }
 .progress > div {
   height: 100%; border-radius: 999px;
   background: linear-gradient(90deg, #e20074, #f59e0b);
@@ -43,8 +89,16 @@ body {
 }
 .progress > div::after {
   content: ""; position: absolute; inset: 0; border-radius: 999px;
-  background: linear-gradient(180deg, rgba(255,255,255,0.35), transparent 55%);
+  background: linear-gradient(180deg, rgba(255,255,255,0.4), transparent 55%);
 }
+.progress-bleu > div { background: linear-gradient(90deg, #2456a6, #06b6d4); }
+
+/* Hero decoration */
+.hero-blob { position: absolute; border-radius: 999px; filter: blur(2px); opacity: 0.5; pointer-events: none; animation: floaty 7s ease-in-out infinite; }
+@keyframes floaty { 0%,100% { transform: translateY(0) rotate(0); } 50% { transform: translateY(-14px) rotate(6deg); } }
+.word-pop { display: inline-block; animation: word-pop 0.5s cubic-bezier(0.34,1.56,0.64,1) both; }
+@keyframes word-pop { from { opacity: 0; transform: translateY(14px) scale(0.92); } to { opacity: 1; transform: none; } }
+.grad-text { background: linear-gradient(92deg, #e20074, #f59e0b 55%, #2456a6); -webkit-background-clip: text; background-clip: text; color: transparent; }
 
 /* Page entrance */
 main > * { animation: rise 0.45s cubic-bezier(0.22, 1, 0.36, 1) both; }

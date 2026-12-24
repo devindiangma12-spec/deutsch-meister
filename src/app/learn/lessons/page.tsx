@@ -85,18 +85,19 @@ function LessonsInner() {
   const doneCount = lessons.filter((l) => l.completed).length;
   return (
     <div className="mx-auto max-w-3xl py-12">
+      <p className="eyebrow">🗺️ Lessons · one step at a time</p>
       <div className="mb-2 flex flex-wrap items-center justify-between gap-3">
-        <h1 className="text-3xl font-extrabold">Your serial path 🗺️</h1>
+        <h1 className="display text-3xl font-extrabold sm:text-4xl">Your serial path</h1>
         {choice !== "de" && choice !== "fr" && <LangToggle lang={lang} setLang={setLang} />}
       </div>
       <div className="mb-4 flex items-center gap-4">
         <Mascot size={92} lang={lang}
           mood={celebrate ? "celebrate" : doneCount === 0 ? "happy" : "idle"}
           message={celebrate
-            ? (lang === "fr" ? "Bravo ! +20 XP 🎉" : "Stark! +20 XP 🎉")
+            ? "Great job! +20 XP 🎉"
             : doneCount === 0
-              ? (lang === "fr" ? "Salut ! On commence ?" : "Hallo! Fangen wir an?")
-              : (lang === "fr" ? "Continue, tu avances bien !" : "Weiter so, du wächst!")} />
+              ? "Hi! Let's start!"
+              : "Keep going — you're growing!"} />
         <div className="min-w-0 flex-1">
           <p className="mb-2 text-sm text-ink/50">{doneCount} of {lessons.length} lessons completed · {activities.filter((a) => a.completed).length}/{activities.length} fun activities done · Pre-A1 on-ramp first, then A1 units 1–8 and A2 units 9–16 in order — nothing is tested before it is taught. B1–B2 units are in preparation and will slot into this same path.</p>
           <div className="progress"><div style={{ width: `${lessons.length ? Math.round((doneCount / lessons.length) * 100) : 0}%` }} /></div>
@@ -158,9 +159,9 @@ function LessonsInner() {
             </div>
             <div className="card relative z-10 scroll-mt-24 !p-0 overflow-hidden" style={{ display: open === l.slug ? undefined : "none" }}>
               <div className="flex w-full items-center justify-between px-6 py-4 text-left">
-                <span><span className="mr-2 rounded-full bg-ink/5 px-2 py-0.5 text-xs font-bold">{l.level}</span>
-                {isCurrent && <span className="mr-2 rounded-full bg-brand px-2 py-0.5 text-xs font-bold text-white">▶ Continue here · +20 XP</span>}
-                {locked && <span className="mr-2 rounded-full bg-ink/10 px-2 py-0.5 text-xs font-bold">🔒 Finish the previous lesson first — peek allowed</span>}
+                <span><span className="chip mr-2 bg-ink/5 px-2.5 py-1 text-xs font-bold">{l.level}</span>
+                {isCurrent && <span className="chip mr-2 bg-brand px-2.5 py-1 text-xs font-bold text-white">▶ Continue here · +20 XP</span>}
+                {locked && <span className="chip mr-2 bg-ink/10 px-2.5 py-1 text-xs font-bold">🔒 Finish the previous lesson first — peek allowed</span>}
                 <span className="font-bold">{l.role}</span>
                 <span className="block text-sm text-ink/50">{l.title}</span></span>
                 <button aria-label="Close lesson" onClick={() => setOpen(null)} className="text-lg text-ink/40 hover:text-ink">✕</button>
@@ -174,38 +175,38 @@ function LessonsInner() {
                   {l.body && <p className="mb-4 text-ink/80">{l.body}</p>}
                   {l.examples?.length > 0 && <div className="mb-5 space-y-2">{l.examples.map((ex: any, i: number) => (
                     <p key={i} className="rounded-xl bg-paper px-4 py-2 text-sm">
-                      <span className="font-semibold">{ex.target || ex.german || ex.french}</span>
+                      <span className="target font-semibold">{ex.target || ex.german || ex.french}</span>
                       <Speak text={ex.target || ex.german || ex.french} lang={lang} />
-                      <span className="text-ink/50"> — {ex.english}{ex.note ? ` · ${ex.note}` : ""}</span></p>))}</div>}
+                      <span className="gloss"> — {ex.english}{ex.note ? ` · ${ex.note}` : ""}</span></p>))}</div>}
                   {l.practice?.length > 0 && <div className="mb-5 space-y-2">{l.practice.map((p: any, i: number) => (
                     <details key={i} className="rounded-xl bg-paper px-4 py-2 text-sm">
                       <summary className="cursor-pointer font-semibold">{p.prompt}</summary>
-                      <p className="mt-1 text-ink/70">{p.answer}</p></details>))}</div>}
+                      <p className="target mt-1 text-ink/70">{p.answer}</p></details>))}</div>}
                   {l.dialogue?.length > 0 && <div className="mb-5 space-y-2">
-                    <h3 className="font-bold">Dialogue — book form + how natives really say it</h3>
+                    <h3 className="section-title">Dialogue — book form + how natives really say it</h3>
                     {l.dialogue.map((d: any, i: number) => (
                       <div key={i} className="rounded-xl bg-paper px-4 py-2 text-sm">
-                        <span className="font-bold">{d.speaker}:</span> <span className="font-semibold">{d.target}</span>
+                        <span className="font-bold">{d.speaker}:</span> <span className="target font-semibold">{d.target}</span>
                         <Speak text={d.target} lang={lang} />
-                        {d.spoken && d.spoken !== d.target && <span className="block text-ink/70">🗣 Native spoken: {d.spoken}<Speak text={d.spoken} lang={lang} /></span>}
-                        <span className="block text-ink/50">{d.english}</span>
+                        {d.spoken && d.spoken !== d.target && <span className="block text-ink/70">🗣 Native spoken: <span className="target">{d.spoken}</span><Speak text={d.spoken} lang={lang} /></span>}
+                        <span className="gloss block">{d.english}</span>
                       </div>))}</div>}
                   {l.grammar && <div className="mb-5 rounded-xl bg-paper px-4 py-3 text-sm">
-                    <h3 className="mb-1 font-bold">Grammar: {l.grammar.title}</h3>
+                    <h3 className="section-title mb-1">Grammar: {l.grammar.title}</h3>
                     <p className="text-ink/80">{l.grammar.plainEnglish}</p>
                     {(l.grammar.examples ?? []).map((ex: any, i: number) => (
-                      <p key={i} className="mt-1"><span className="font-semibold">{ex.target}</span>
-                      <Speak text={ex.target} lang={lang} /><span className="text-ink/50"> — {ex.english}</span></p>))}
+                      <p key={i} className="mt-1"><span className="target font-semibold">{ex.target}</span>
+                      <Speak text={ex.target} lang={lang} /><span className="gloss"> — {ex.english}</span></p>))}
                   </div>}
                   {l.mission && <p className="mb-5 text-sm">🎯 Real-life mission: {l.mission}</p>}
-                  {l.exercises?.length > 0 && <div className="mb-5 space-y-3"><h3 className="font-bold">Practice</h3>
+                  {l.exercises?.length > 0 && <div className="mb-5 space-y-3"><h3 className="section-title">Practice</h3>
                     {l.exercises.map((e: any, i: number) => { const key = `${l.slug}:${i}`; return (
                       <div key={key} className="rounded-xl bg-paper px-4 py-3 text-sm">
                         <p className="font-semibold">{e.prompt}</p>
                         {e.options ? <div className="mt-2 flex flex-wrap gap-2">{e.options.map((o: string) => (
                           <button key={o} onClick={() => setAnswers({ ...answers, [key]: o })}
-                            className={`rounded-full px-3 py-1 ${answers[key] === o ? (o === e.answer ? "bg-green-500 text-white" : "bg-red-500 text-white") : "bg-ink/5"}`}>{o}</button>))}
-                        </div> : <input className="mt-2 w-full rounded-lg border border-ink/10 px-3 py-2" placeholder="Type your answer"
+                            className={`target rounded-2xl px-4 py-2.5 font-bold transition ${answers[key] === o ? (o === e.answer ? "bg-green-500 text-white" : "bg-red-500 text-white") : "bg-ink/5 hover:bg-ink/10"}`}>{o}</button>))}
+                        </div> : <input className="input mt-2" placeholder="Type your answer"
                           value={answers[key] ?? ""} onChange={(ev) => setAnswers({ ...answers, [key]: ev.target.value })} />}
                         {answers[key] && <p className="mt-2 text-ink/70">
                           {String(answers[key]).trim().toLowerCase() === String(e.answer).trim().toLowerCase() ? "✅ Correct. " : `Answer: ${e.answer}. `}{e.explanation}</p>}
@@ -259,8 +260,8 @@ function LessonsInner() {
       <div className="mt-12 flex justify-center">
         <Mascot size={110} lang={lang} mood={nextLesson ? "encourage" : "celebrate"}
           message={nextLesson
-            ? (lang === "fr" ? "Petit pas par petit pas 🐾" : "Schritt für Schritt 🐾")
-            : (lang === "fr" ? "Tout est terminé, bravo ! 🏆" : "Alles geschafft, stark! 🏆")} />
+            ? "Step by step 🐾"
+            : "All done — great job! 🏆"} />
       </div>
     </div>
   );

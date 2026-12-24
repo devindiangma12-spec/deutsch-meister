@@ -26,7 +26,7 @@ export default function Dashboard() {
   useEffect(() => { load(); }, [load]);
 
 
-  if (!data) return <p className="py-16 text-center text-ink/50">Loading your progress…</p>;
+  if (!data) return <p className="py-16 text-center font-display text-xl font-bold text-ink/50">Loading your progress… 🦊</p>;
 
   const chosen: LangCode[] = data.chosenLangs?.length ? data.chosenLangs : [data.languageChoice];
   const dueTotal = chosen.reduce((sum, l) => sum + (data[l]?.due ?? 0), 0);
@@ -36,7 +36,7 @@ export default function Dashboard() {
     const { flag, name } = LANG_LABEL[lang];
     return (
       <div key={lang} className="card">
-        <h3 className="mb-1 text-lg font-bold">{flag} {name}</h3>
+        <h3 className="mb-1 font-display text-2xl font-extrabold">{flag} {name}</h3>
         <p className="mb-4 text-sm text-ink/50">{s.cefr} · {s.progressPct}% of lessons done · ⭐ {s.xp} XP · 🔥 {s.streak} day streak</p>
         <div className="progress mb-4">
           <div style={{ width: `${s.progressPct}%` }} />
@@ -87,7 +87,8 @@ export default function Dashboard() {
     <div className="py-12">
       <div className="flex flex-wrap items-end justify-between gap-3">
         <div>
-          <h1 className="text-3xl font-extrabold">Hallo, {data.user.name.split(" ")[0]}! 👋</h1>
+          <p className="eyebrow">Your dashboard</p>
+          <h1 className="display mt-2 text-4xl">Hi, {data.user.name.split(" ")[0]}! 👋</h1>
           <p className="mt-1 text-sm text-ink/50">
             {`Learning ${LANG_LABEL[chosen[0]].flag} ${LANG_LABEL[chosen[0]].name} — continue exactly where you left off.`}
           </p>
@@ -95,24 +96,22 @@ export default function Dashboard() {
         <Link href="/settings" className="text-sm font-semibold text-brand">⚙️ Settings → Learning</Link>
       </div>
 
-      <div className="card mt-6 flex flex-wrap items-center gap-5" style={{ background: "linear-gradient(120deg,#fff1f7,#eef4ff)" }}>
+      <div className="card card-tint mt-6 flex flex-wrap items-center gap-5">
         <Mascot size={128} lang={chosen[0]}
           mood={data[chosen[0]]?.streak > 0 ? "happy" : "encourage"}
           message={(() => {
             const s = data[chosen[0]];
             const fr = chosen[0] === "fr";
-            if (s?.due > 0) return fr ? `${s.due} cartes t'attendent ! 🃏` : `${s.due} Karten warten auf dich! 🃏`;
-            if (s?.streak > 0) return fr ? `${s.streak} jours de suite ! 🔥` : `${s.streak} Tage am Stück! 🔥`;
-            return fr ? "Salut ! On apprend ensemble ?" : "Hallo! Lernen wir zusammen?";
+            if (s?.due > 0) return `${s.due} cards are waiting for you! 🃏`;
+            if (s?.streak > 0) return `${s.streak}-day streak — keep it burning! 🔥`;
+            return "Hi! Shall we learn together?";
           })()} />
         <div className="min-w-[220px] flex-1">
-          <p className="text-lg font-extrabold">{chosen[0] === "fr" ? "Pip, ton copain d'apprentissage" : "Pip, dein Lernfreund"}</p>
+          <p className="font-display text-xl font-extrabold">Pip, your learning buddy</p>
           <p className="mt-1 text-sm text-ink/60">
-            {chosen[0] === "fr"
-              ? "Touche Pip — il réagit ! Il fête tes leçons, garde ta série et te montre le prochain pas sur ton chemin."
-              : "Tippe Pip an — er reagiert! Er feiert deine Lektionen, hütet deine Serie und zeigt dir den nächsten Schritt auf deinem Weg."}
+"Tap Pip — he reacts! He celebrates your lessons, guards your streak and shows you the next step on your path."
           </p>
-          <Link href={`/learn/lessons?lang=${chosen[0]}`} className="btn-primary mt-3">🗺️ {chosen[0] === "fr" ? "Voir mon chemin" : "Meinen Weg ansehen"}</Link>
+          <Link href={`/learn/lessons?lang=${chosen[0]}`} className="btn-primary mt-3">🗺️ See my path</Link>
         </div>
       </div>
 
@@ -123,7 +122,7 @@ export default function Dashboard() {
 
       <div className="card mt-6">
         <div className="flex flex-wrap items-center justify-between gap-2">
-          <p className="text-lg font-extrabold">⭐ Account Level {data.level.level}</p>
+          <p className="font-display text-xl font-extrabold">⭐ Account Level {data.level.level}</p>
           <p className="text-sm text-ink/50">{data.level.xpToNextLevel} XP to Level {data.level.level + 1} · {data.user.xp} total XP · 🔥 {data.user.streak} day streak{data.user.streakFreezes != null ? ` · ${data.user.streakFreezes} freezes` : ""} · {dueTotal} cards due</p>
         </div>
         <div className="progress mt-3">
@@ -133,7 +132,7 @@ export default function Dashboard() {
 
       <div className="mt-6 grid gap-5 md:grid-cols-2">
         <div className="card">
-          <h3 className="mb-3 font-bold">Last 7 days</h3>
+          <h3 className="mb-3 text-lg font-extrabold">Last 7 days</h3>
           {data.activity.length === 0 ? (
             <p className="text-sm text-ink/50">No activity yet — press Continue and do your first lesson today.</p>
           ) : (
@@ -148,7 +147,7 @@ export default function Dashboard() {
           )}
         </div>
         <div className="card">
-          <h3 className="mb-3 font-bold">Recent quizzes</h3>
+          <h3 className="mb-3 text-lg font-extrabold">Recent quizzes</h3>
           {data.quizzes.length === 0 ? (
             <p className="text-sm text-ink/50">No quizzes yet. <Link className="font-semibold text-brand" href={`/learn/quiz?lang=${chosen[0]}`}>Take one</Link></p>
           ) : (

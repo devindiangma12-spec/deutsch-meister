@@ -119,7 +119,7 @@ export function activitiesFor(lang: LangCode): Activity[] {
         pick(nouns, 6, seed).forEach(({ w, a }) => rounds.push({
           kind: "choice", prompt: `___ ${a!.noun}  (${w.english})`, speak: w.word,
           options, answer: a!.article,
-          why: lang === "de" ? `It's ${w.word} — learn noun + article as one chunk.` : `C'est ${w.word} — learn noun + article as one chunk.`,
+          why: `It's ${w.word} — learn noun + article as one chunk.`,
         }));
         break;
       }

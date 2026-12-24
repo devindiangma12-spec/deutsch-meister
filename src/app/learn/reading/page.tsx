@@ -47,8 +47,9 @@ function ReadingInner() {
 
   return (
     <div className="mx-auto max-w-3xl py-12">
+      <p className="eyebrow">📖 Fun reading · {LANG_LABEL[lang].name}</p>
       <div className="mb-6 flex flex-wrap items-center justify-between gap-3">
-        <h1 className="text-3xl font-extrabold">Reading {LANG_LABEL[lang].flag}</h1>
+        <h1 className="display text-3xl font-extrabold sm:text-4xl">Reading {LANG_LABEL[lang].flag}</h1>
         {!single && <LangToggle lang={lang} setLang={setLang} />}
       </div>
       <p className="mb-6 text-sm text-ink/50">
@@ -58,7 +59,7 @@ function ReadingInner() {
       <div className="mb-4 flex flex-wrap gap-2">
         {TABS.map(([t, label]) => (
           <button key={t} onClick={() => setTab(t)}
-            className={`rounded-full px-4 py-2 font-semibold ${tab === t ? "bg-brand text-white" : "bg-ink/5"}`}>
+            className={`chip px-4 py-2.5 font-semibold ${tab === t ? "bg-brand text-white" : "bg-ink/5"}`}>
             {label}
           </button>
         ))}
@@ -66,7 +67,7 @@ function ReadingInner() {
           <div className="ml-auto flex gap-2">
             {["all", "A1", "A2"].map((l) => (
               <button key={l} onClick={() => setLevel(l)}
-                className={`rounded-full px-3 py-2 text-sm font-semibold ${level === l ? "bg-ink text-white" : "bg-ink/5"}`}>
+                className={`chip px-3.5 py-2.5 text-sm font-semibold ${level === l ? "bg-ink text-white" : "bg-ink/5"}`}>
                 {l === "all" ? "All levels" : l}
               </button>
             ))}
@@ -85,17 +86,18 @@ function ReadingInner() {
             {news?.fetchedAt && <p className="mt-1 text-xs opacity-70">Updated {new Date(news.fetchedAt).toLocaleString()} · refreshes hourly</p>}
           </div>
           {(news?.items ?? []).map((n: any, i: number) => (
-            <article key={i} className="card">
-              <h3 className="text-lg font-bold">
+            <article key={i} className="card card-hover">
+              <h3 className="target text-lg font-bold">
                 {n.title}
                 <button aria-label="Listen" className="ml-2 text-brand" onClick={() => speak(n.title, lang)}>🔊</button>
               </h3>
               {n.publishedAt && <p className="mt-1 text-xs text-ink/50">{new Date(n.publishedAt).toLocaleString()}</p>}
-              {n.summary && <p className="mt-2 text-ink/80">{n.summary}</p>}
+              {n.summary && <p className="target mt-2 text-ink/80">{n.summary}</p>}
+              {n.englishGloss && <p className="gloss mt-2">🇬🇧 {n.englishGloss}</p>}
               {n.gloss?.length > 0 && (
                 <p className="mt-3 flex flex-wrap gap-2 text-xs">
                   {n.gloss.map((g: any, j: number) => (
-                    <span key={j} className="rounded-full bg-paper px-2.5 py-1"><b>{g.word}</b> = {g.english}</span>
+                    <span key={j} className="chip bg-paper px-2.5 py-1"><b className="target">{g.word}</b> = <span className="gloss">{g.english}</span></span>
                   ))}
                 </p>
               )}
@@ -112,19 +114,19 @@ function ReadingInner() {
       ) : (
         <div className="space-y-4">
           {items.map((it) => (
-            <article key={it.id} className="card">
+            <article key={it.id} className="card card-hover">
               <div className="mb-2 flex items-center justify-between gap-2">
-                <h3 className="text-lg font-bold">{it.title}</h3>
-                <span className="rounded-full bg-ink/5 px-2.5 py-0.5 text-xs font-bold">{it.level}</span>
+                <h3 className="target text-lg font-bold">{it.title}</h3>
+                <span className="chip bg-ink/5 px-2.5 py-1 text-xs font-bold">{it.level}</span>
               </div>
-              <p className="text-ink/85">
+              <p className="target text-ink/85">
                 {it.text}
                 <button aria-label="Listen" className="ml-2 text-brand" onClick={() => speak(it.text, lang)}>🔊</button>
               </p>
               {it.gloss?.length > 0 && (
                 <p className="mt-3 flex flex-wrap gap-2 text-xs">
                   {it.gloss.map((g: any, j: number) => (
-                    <span key={j} className="rounded-full bg-paper px-2.5 py-1"><b>{g.word}</b> = {g.english}</span>
+                    <span key={j} className="chip bg-paper px-2.5 py-1"><b className="target">{g.word}</b> = <span className="gloss">{g.english}</span></span>
                   ))}
                 </p>
               )}
@@ -132,7 +134,7 @@ function ReadingInner() {
                 onClick={() => setShowEnglish((s) => ({ ...s, [it.id]: !s[it.id] }))}>
                 {showEnglish[it.id] ? "Hide English" : "Show English help"}
               </button>
-              {showEnglish[it.id] && <p className="mt-2 rounded-xl bg-paper px-4 py-3 text-sm text-ink/70">{it.english}</p>}
+              {showEnglish[it.id] && <p className="gloss mt-2 rounded-xl bg-paper px-4 py-3 text-sm">{it.english}</p>}
             </article>
           ))}
         </div>

@@ -9,9 +9,17 @@ quizzes, a German ↔ French ↔ English translator, and a dashboard with
 **Stack:** Next.js 15 (App Router) + TypeScript + Tailwind CSS (frontend)
 · Next.js API routes (backend) · MongoDB via Mongoose (database).
 
+**Design system v2 (2026-12-25, full redesign):** Baloo 2 display +
+Nunito body type (OFL, Google Fonts stylesheet with system fallbacks), warm cream canvas with magenta/bleu/gold glows, gradient
+display headlines, eyebrow pills, stat tiles, chunky tactile buttons
+(primary/bleu/gold/ghost), layered soft cards, chips. **All UI text is
+English** — headings, buttons, menu, instructions, errors, summaries,
+activity and speaking-page labels. German/French appears only as learning
+content, always with the English translation beside it (`.target` /
+`.gloss`); Pip's spoken conversation stays same-language German/French.
 **UI (2026-12-25):** Pip 🦊, DeuFra's own animated fox mascot (original
 SVG/CSS, no external assets) — idle bob/blink/tail-wag, tap reactions with
-speech bubbles in the target language, celebrates lesson/quiz completion
+speech bubbles in English, celebrates lesson/quiz completion
 (confetti-lite), encourages on mistakes, guards the streak on the dashboard.
 Lesson path is a serial winding column of circular nodes (S-curve, dotted
 route line, progress ring per node, unit colour banners, bouncing START on

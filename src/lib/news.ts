@@ -15,6 +15,9 @@ import { cardsFor, type LangCode } from "./content";
  */
 export type NewsItem = {
   title: string; summary: string; link: string; publishedAt: string | null;
+  /** English translation/gloss of the headline + summary, when known
+   *  (seeded starter headlines; live RSS items rely on word glosses). */
+  englishGloss?: string;
   gloss: { word: string; english: string }[];
 };
 export type NewsFeed = {
@@ -24,27 +27,27 @@ export type NewsFeed = {
 
 const FEEDS: Record<LangCode, { name: string; url: string }[]> = {
   de: [
-    { name: "tagesschau.de — Ausland (world)", url: "https://www.tagesschau.de/ausland/index~rss2.xml" },
-    { name: "Deutsche Welle — Themen des Tages (top stories)", url: "https://rss.dw.com/rdf/rss-de-top" },
+    { name: "tagesschau.de — World", url: "https://www.tagesschau.de/ausland/index~rss2.xml" },
+    { name: "Deutsche Welle — Top stories", url: "https://rss.dw.com/rdf/rss-de-top" },
   ],
   fr: [
-    { name: "France 24 — Monde (world)", url: "https://www.france24.com/fr/monde/rss" },
-    { name: "RFI — Monde (world)", url: "https://www.rfi.fr/fr/monde/rss" },
-    { name: "Le Monde — International (world)", url: "https://www.lemonde.fr/international/rss_full.xml" },
-    { name: "franceinfo — Monde (world)", url: "https://www.francetvinfo.fr/monde.rss" },
+    { name: "France 24 — World", url: "https://www.france24.com/fr/monde/rss" },
+    { name: "RFI — World", url: "https://www.rfi.fr/fr/monde/rss" },
+    { name: "Le Monde — International", url: "https://www.lemonde.fr/international/rss_full.xml" },
+    { name: "franceinfo — World", url: "https://www.francetvinfo.fr/monde.rss" },
   ],
 };
 
-const SEEDED: Record<LangCode, { title: string; summary: string }[]> = {
+const SEEDED: Record<LangCode, { title: string; summary: string; englishGloss: string }[]> = {
   de: [
-    { title: "Willkommen bei den DeuFra-Nachrichten", summary: "Die Live-Nachrichten sind gerade nicht erreichbar. Hier sind Start-Schlagzeilen zum Üben — versuch es später noch einmal für echte, aktuelle Nachrichten." },
-    { title: "Wetter: Sonne und Wolken am Wochenende", summary: "Am Wochenende wird es in vielen Städten freundlich. Die Temperaturen liegen zwischen 15 und 22 Grad." },
-    { title: "Die Welt übt: Start-Schlagzeilen aus aller Welt", summary: "Das sind Übungs-Schlagzeilen über die Welt, keine echten Nachrichten von heute." },
+    { title: "Willkommen bei den DeuFra-Nachrichten", summary: "Die Live-Nachrichten sind gerade nicht erreichbar. Hier sind Start-Schlagzeilen zum Üben — versuch es später noch einmal für echte, aktuelle Nachrichten.", englishGloss: "Welcome to the DeuFra news — live news is unreachable right now; these are starter headlines for practice, try again later for real, current news." },
+    { title: "Wetter: Sonne und Wolken am Wochenende", summary: "Am Wochenende wird es in vielen Städten freundlich. Die Temperaturen liegen zwischen 15 und 22 Grad.", englishGloss: "Weather: sun and clouds at the weekend — pleasant in many cities, temperatures between 15 and 22 degrees." },
+    { title: "Die Welt übt: Start-Schlagzeilen aus aller Welt", summary: "Das sind Übungs-Schlagzeilen über die Welt, keine echten Nachrichten von heute.", englishGloss: "The world practises: starter headlines from around the world — practice headlines, not real news from today." },
   ],
   fr: [
-    { title: "Bienvenue aux infos DeuFra", summary: "Les infos en direct ne sont pas joignables pour le moment. Voici des titres de démarrage pour t'entraîner — réessaie plus tard pour de vraies infos du jour." },
-    { title: "Météo : soleil et nuages ce week-end", summary: "Ce week-end, le temps sera agréable dans beaucoup de villes. Les températures seront entre 15 et 22 degrés." },
-    { title: "Le monde s'entraîne : titres de démarrage du monde entier", summary: "Ce sont des titres d'entraînement sur le monde, pas de vraies infos d'aujourd'hui." },
+    { title: "Bienvenue aux infos DeuFra", summary: "Les infos en direct ne sont pas joignables pour le moment. Voici des titres de démarrage pour t'entraîner — réessaie plus tard pour de vraies infos du jour.", englishGloss: "Welcome to the DeuFra news — live news is unreachable right now; these are starter headlines for practice, try again later for real news of the day." },
+    { title: "Météo : soleil et nuages ce week-end", summary: "Ce week-end, le temps sera agréable dans beaucoup de villes. Les températures seront entre 15 et 22 degrés.", englishGloss: "Weather: sun and clouds this weekend — pleasant in many cities, temperatures between 15 and 22 degrees." },
+    { title: "Le monde s'entraîne : titres de démarrage du monde entier", summary: "Ce sont des titres d'entraînement sur le monde, pas de vraies infos d'aujourd'hui.", englishGloss: "The world practises: starter headlines from around the world — practice headlines, not real news from today." },
   ],
 };
 
@@ -124,9 +127,7 @@ export async function getNews(lang: LangCode): Promise<NewsFeed> {
       lang, live: true,
       source: ok.map((r) => r.name).join(" + "),
       fetchedAt: new Date().toISOString(),
-      note: lang === "de"
-        ? "Die größten Geschichten der Welt — auf Deutsch. Echte Nachrichten sind B1+-Lesen: nutze die englischen Glossen und öffne das Original, wenn du bereit bist."
-        : "Les plus grandes histoires du monde — en français. Les vraies infos sont une lecture B1+ : utilise les gloses en anglais et ouvre l'original quand tu es prêt.",
+      note: `The biggest stories in the world — in ${lang === "de" ? "German" : "French"}. Real news is B1+ reading: use the English glosses and open the original when you're ready.`,
       items,
     };
     cache.set(lang, { at: Date.now(), feed: out });

@@ -40,56 +40,33 @@ function SpeakingInner() {
   const params = useSearchParams();
   const { lang, setLang, single } = useLanguageChoice(params.get("lang") === "fr" ? "fr" : "de");
   const tutor: any = (tutorData as any)[lang];
-  const T = lang === "de" ? {
-    title: "Sprechen mit Pip", freeTalk: "🦊 Freies Gespräch", courseTutor: "Kurs-Tutor",
-    level: "Niveau", heard: "Gehört", understood: "Verstanden als",
-    hold: "🎤 Halten & sprechen", holdHint: "Knopf gedrückt halten, sprechen, loslassen. Nach oben wischen = freihändig 🔒",
-    listening: "Ich höre zu… sprich weiter", locked: "🔒 Freihändig — tippen zum Senden",
-    thinking: "Pip denkt nach…", speaking: "Pip spricht…", tapPip: "Tippe Pip an 👋",
-    suggestions: "Du kannst sagen — tippen, Pip spricht es vor",
-    endSession: "🏁 Fertig — Zusammenfassung (+15 XP)", again: "Nochmal üben",
-    summary: "🎉 Zusammenfassung · +15 XP", canNow: "Du kannst jetzt:", fix: "Besser so:",
-    newChunks: "Neue Sätze:", next: "Weiter:", shadow: "🪞 Sprich mir nach:",
-    focus: { fluency: "🗣️ Flüssig", accuracy: "🎯 Genau", shadowing: "🪞 Nachsprechen" } as Record<SpeakingFocus, string>,
-    aiLive: "KI-Tutor ist da — freies Gespräch A1–C2.",
-    aiOff: "Kurs-Tutor aktiv. Der KI-Tutor startet, sobald sein Schlüssel auf dem Server ist.",
-    errAi: "⚠️ KI-Tutor gerade nicht erreichbar. Der Kurs-Tutor geht weiter.",
-    errNet: "⚠️ Netzproblem — versuch es nochmal.",
-    trySuggest: "💡 Fast! Nimm einen Vorschlag unten — oder sag es auf deine Art.",
-    localNext: "Übe dasselbe Gespräch noch einmal laut, ein bisschen schneller.",
-    scriptedNext: "Versuch dasselbe Gespräch nur mit Sprechen — ohne Tippen.",
-    typeInstead: "⌨️ Schreiben statt sprechen", hideType: "⌨️ Schreiben ausblenden",
-    history: "Gespräch ansehen", send: "Senden",
-    micDenied: "🎤 Mikrofon blockiert. Erlaube das Mikrofon im Browser (Schloss-Symbol oben), dann halte den Knopf nochmal. Oder schreib unten.",
-    micNone: "🎤 Kein Mikrofon gefunden. Schließ eines an — oder schreib unten.",
-    micUnsupported: "🎤 Spracherkennung geht in diesem Browser nicht (Chrome geht am besten). Schreib unten weiter.",
-    micNoSpeech: "🎤 Nichts gehört — halte den Knopf und sprich ein bisschen lauter.",
-    youSaid: "Du:",
-  } : {
-    title: "Parler avec Pip", freeTalk: "🦊 Discussion libre", courseTutor: "Tuteur du cours",
-    level: "Niveau", heard: "Entendu", understood: "Compris comme",
-    hold: "🎤 Maintiens & parle", holdHint: "Maintiens le bouton, parle, relâche. Glisse vers le haut = mains libres 🔒",
-    listening: "J'écoute… continue de parler", locked: "🔒 Mains libres — touche pour envoyer",
-    thinking: "Pip réfléchit…", speaking: "Pip parle…", tapPip: "Touche Pip 👋",
-    suggestions: "Tu peux dire — touche, Pip le dit à voix haute",
-    endSession: "🏁 Terminer — résumé (+15 XP)", again: "Pratiquer encore",
-    summary: "🎉 Résumé · +15 XP", canNow: "Tu peux maintenant :", fix: "Mieux comme ça :",
-    newChunks: "Nouvelles phrases :", next: "Ensuite :", shadow: "🪞 Répète après moi :",
-    focus: { fluency: "🗣️ Libre", accuracy: "🎯 Juste", shadowing: "🪞 Répéter" } as Record<SpeakingFocus, string>,
-    aiLive: "Tuteur IA actif — discussion libre A1–C2.",
-    aiOff: "Tuteur du cours actif. Le tuteur IA démarre dès que sa clé est sur le serveur.",
-    errAi: "⚠️ Tuteur IA injoignable pour le moment. Le tuteur du cours continue.",
-    errNet: "⚠️ Problème de réseau — réessaie.",
-    trySuggest: "💡 Presque ! Prends une suggestion ci-dessous — ou dis-le à ta façon.",
-    localNext: "Refais la même conversation à voix haute, un peu plus vite.",
-    scriptedNext: "Essaie la même conversation en parlant seulement — sans écrire.",
-    typeInstead: "⌨️ Écrire au lieu de parler", hideType: "⌨️ Masquer l'écriture",
-    history: "Voir la conversation", send: "Envoyer",
-    micDenied: "🎤 Micro bloqué. Autorise le micro dans le navigateur (icône cadenas en haut), puis maintiens encore. Ou écris ci-dessous.",
-    micNone: "🎤 Aucun micro trouvé. Branche-en un — ou écris ci-dessous.",
-    micUnsupported: "🎤 La reconnaissance vocale ne marche pas dans ce navigateur (Chrome marche le mieux). Écris ci-dessous.",
-    micNoSpeech: "🎤 Rien entendu — maintiens le bouton et parle un peu plus fort.",
-    youSaid: "Toi :",
+  // UI chrome is ALWAYS English (Dev's rule); only Pip's spoken
+  // conversation + suggestion chips stay in the target language.
+  const T = {
+    title: "Speaking with Pip", freeTalk: "🦊 Free talk", courseTutor: "Course tutor",
+    level: "Level", heard: "Heard", understood: "Understood as",
+    hold: "🎤 Hold & speak", holdHint: "Press and hold the button, speak, then release. Slide up = hands-free 🔒",
+    listening: "I'm listening… keep talking", locked: "🔒 Hands-free — tap to send",
+    thinking: "Pip is thinking…", speaking: "Pip is speaking…", tapPip: "Tap Pip 👋",
+    suggestions: "You can say — tap one and Pip says it out loud",
+    endSession: "🏁 Finish — summary (+15 XP)", again: "Practice again",
+    summary: "🎉 Summary · +15 XP", canNow: "You can now:", fix: "Say it better:",
+    newChunks: "New phrases:", next: "Next step:", shadow: "🪞 Repeat after me:",
+    focus: { fluency: "🗣️ Fluency", accuracy: "🎯 Accuracy", shadowing: "🪞 Shadowing" } as Record<SpeakingFocus, string>,
+    aiLive: "AI tutor is live — free conversation from A1 to C2.",
+    aiOff: "Course tutor active. The AI tutor starts as soon as its key is on the server.",
+    errAi: "⚠️ AI tutor unreachable right now. The course tutor carries on.",
+    errNet: "⚠️ Network problem — try again.",
+    trySuggest: "💡 Almost! Try one of the suggestions below — or say it your own way.",
+    localNext: "Do the same conversation out loud once more, a little faster.",
+    scriptedNext: "Try the same conversation speaking only — no typing.",
+    typeInstead: "⌨️ Type instead of speaking", hideType: "⌨️ Hide typing",
+    history: "View conversation", send: "Send",
+    micDenied: "🎤 Microphone blocked. Allow the microphone in your browser (lock icon at the top), then hold the button again. Or type below.",
+    micNone: "🎤 No microphone found. Plug one in — or type below.",
+    micUnsupported: "🎤 Speech recognition doesn't work in this browser (Chrome works best). Type below instead.",
+    micNoSpeech: "🎤 Heard nothing — hold the button and speak a little louder.",
+    youSaid: "You:",
   };
 
   const [level, setLevel] = useState<CefrLevel>("A1");
@@ -262,7 +239,7 @@ function SpeakingInner() {
     if (!sum) {
       sum = {
         mistakes: corrections.slice(0, 5), chunks: chunksSeen.slice(0, 5),
-        canDo: lang === "de" ? `Gespräch auf Niveau ${level} führen` : `Tenir une conversation au niveau ${level}`,
+        canDo: `Hold a conversation at ${level} level`,
         nextStep: T.localNext,
       };
     }
@@ -281,7 +258,7 @@ function SpeakingInner() {
     const hit = groups.some((g) => g.some((k) => said.includes(norm(k))));
     const nextMsgs: Msg[] = [...msgs, { from: "you", text, heard: viaVoice ? text : undefined }];
     if (hit || misses >= 1) {
-      nextMsgs.push({ from: "tip", text: hit ? (lang === "de" ? "✅ Gut gemacht!" : "✅ Très bien !") : (lang === "de" ? "👍 Weiter geht's!" : "👍 On continue !") });
+      nextMsgs.push({ from: "tip", text: hit ? "✅ Great job!" : "👍 Let's keep going!" });
       const nextStep = step + 1;
       if (nextStep >= scenario.steps.length) {
         const endLine = lang === "de" ? "Fertig! Du hast das Gespräch geschafft." : "Terminé ! Tu as réussi la conversation.";
@@ -414,8 +391,9 @@ function SpeakingInner() {
 
   return (
     <div className="mx-auto max-w-2xl py-6 sm:py-10">
+      <p className="eyebrow">🎙️ Voice call · {LANG_LABEL[lang].name}</p>
       <div className="mb-2 flex flex-wrap items-center justify-between gap-3">
-        <h1 className="text-2xl font-extrabold sm:text-3xl">{T.title} {LANG_LABEL[lang].flag}</h1>
+        <h1 className="display text-3xl font-extrabold sm:text-4xl">{T.title} {LANG_LABEL[lang].flag}</h1>
         {!single && <LangToggle lang={lang} setLang={setLang} />}
       </div>
       <p className="mb-4 text-sm text-ink/50">{aiLive ? T.aiLive : T.aiOff}</p>
@@ -425,30 +403,30 @@ function SpeakingInner() {
         <span className="text-xs font-bold uppercase tracking-wide text-ink/40">{T.level}</span>
         {CEFR_LEVELS.map((l) => (
           <button key={l} onClick={() => setLevel(l)}
-            className={`rounded-full px-2.5 py-1 text-xs font-bold ${level === l ? "bg-brand text-white" : "bg-ink/5"}`}>{l}</button>
+            className={`chip px-3 py-1.5 text-xs font-bold ${level === l ? "bg-brand text-white" : "bg-ink/5"}`}>{l}</button>
         ))}
         <span className="mx-1 text-ink/20">|</span>
         {SPEAKING_FOCI.map((f) => (
           <button key={f.id} onClick={() => setFocus(f.id)}
-            className={`rounded-full px-2.5 py-1 text-xs font-bold ${focus === f.id ? "bg-bleu text-white" : "bg-ink/5"}`}>{T.focus[f.id]}</button>
+            className={`chip px-3 py-1.5 text-xs font-bold ${focus === f.id ? "bg-bleu text-white" : "bg-ink/5"}`}>{T.focus[f.id]}</button>
         ))}
       </div>
       <div className="mb-4 flex flex-wrap gap-1.5">
         {aiLive && (
           <button onClick={() => startAi("free")}
-            className={`rounded-full px-3 py-1.5 text-sm font-semibold ${aiMode && scenarioId === "free" ? "bg-brand text-white" : "bg-ink/5"}`}>
+            className={`chip px-4 py-2 text-sm font-semibold ${aiMode && scenarioId === "free" ? "bg-brand text-white" : "bg-ink/5"}`}>
             {T.freeTalk}
           </button>
         )}
         {tutor.scenarios.map((s: any) => (
           <button key={s.id} onClick={() => (aiLive ? startAi(s.id) : start(s.id))}
-            className={`rounded-full px-3 py-1.5 text-sm font-semibold ${scenarioId === s.id && (!aiLive || aiMode) ? "bg-brand text-white" : "bg-ink/5"}`}>
-            {({ intro: lang === "de" ? "👋 Sich vorstellen" : "👋 Se présenter", cafe: lang === "de" ? "☕ Im Café" : "☕ Au café", shopping: lang === "de" ? "🛒 Einkaufen" : "🛒 Faire des achats", directions: lang === "de" ? "🧭 Weg fragen" : "🧭 Demander le chemin", doctor: lang === "de" ? "🩺 Beim Arzt" : "🩺 Chez le médecin" } as Record<string, string>)[s.id] ?? s.title} · {s.level}
+            className={`chip px-4 py-2 text-sm font-semibold ${scenarioId === s.id && (!aiLive || aiMode) ? "bg-brand text-white" : "bg-ink/5"}`}>
+            {({ intro: "👋 Introduce yourself", cafe: "☕ At the café", shopping: "🛒 Shopping", directions: "🧭 Asking directions", doctor: "🩺 At the doctor" } as Record<string, string>)[s.id] ?? s.title} · {s.level}
           </button>
         ))}
         {aiLive && aiMode && (
           <button onClick={() => { setAiMode(false); start(scenarioId === "free" ? "intro" : scenarioId); }}
-            className="rounded-full bg-ink/5 px-3 py-1.5 text-sm font-semibold">{T.courseTutor}</button>
+            className="chip bg-ink/5 px-4 py-2 text-sm font-semibold">{T.courseTutor}</button>
         )}
       </div>
 
@@ -470,7 +448,7 @@ function SpeakingInner() {
 
         {/* Subtitle: what Pip just said */}
         {subtitle && (
-          <p className="mx-auto mt-3 max-w-md rounded-2xl bg-paper px-4 py-3 text-lg font-bold leading-snug">
+          <p className="target mx-auto mt-3 max-w-md rounded-2xl bg-paper px-4 py-3 text-lg font-bold leading-snug">
             {subtitle}
             <button aria-label="Listen again" className="ml-2 text-brand" onClick={() => speak(subtitle)}>🔊</button>
           </p>
@@ -483,12 +461,12 @@ function SpeakingInner() {
         )}
         {correction && call !== "listening" && (
           <p className="mx-auto mt-3 max-w-md rounded-2xl bg-amber-50 px-4 py-2.5 text-sm font-semibold text-amber-900">
-            ✏️ {correction}
+            ✏️ <span className="target">{correction}</span>
           </p>
         )}
         {shadow && (
           <p className="mx-auto mt-3 max-w-md rounded-2xl bg-ink/5 px-4 py-2.5 text-sm">
-            {T.shadow} <strong>{shadow}</strong>
+            {T.shadow} <strong className="target">{shadow}</strong>
             <button aria-label="Listen again" className="ml-2 text-brand" onClick={() => speak(shadow)}>🔊</button>
           </p>
         )}
@@ -499,9 +477,9 @@ function SpeakingInner() {
         {summary && (
           <div className="mx-auto mt-4 max-w-md rounded-2xl bg-emerald-50 px-4 py-3 text-left text-sm text-emerald-900">
             <p className="font-bold">{T.summary}</p>
-            <p className="mt-1"><strong>{T.canNow}</strong> {summary.canDo}</p>
-            {summary.mistakes.length > 0 && <><p className="mt-2 font-semibold">{T.fix}</p><ul className="list-disc pl-5">{summary.mistakes.map((x, i) => <li key={i}>{x}</li>)}</ul></>}
-            {summary.chunks.length > 0 && <><p className="mt-2 font-semibold">{T.newChunks}</p><ul className="list-disc pl-5">{summary.chunks.map((x, i) => <li key={i}>{x}</li>)}</ul></>}
+            <p className="mt-1"><strong>{T.canNow}</strong> <span className="gloss">{summary.canDo}</span></p>
+            {summary.mistakes.length > 0 && <><p className="mt-2 font-semibold">{T.fix}</p><ul className="list-disc pl-5">{summary.mistakes.map((x, i) => <li key={i} className="target">{x}</li>)}</ul></>}
+            {summary.chunks.length > 0 && <><p className="mt-2 font-semibold">{T.newChunks}</p><ul className="list-disc pl-5">{summary.chunks.map((x, i) => <li key={i} className="target">{x}</li>)}</ul></>}
             {summary.nextStep && <p className="mt-2"><strong>{T.next}</strong> {summary.nextStep}</p>}
           </div>
         )}
@@ -513,7 +491,7 @@ function SpeakingInner() {
             <div className="flex flex-wrap justify-center gap-2">
               {suggestions.map((s) => (
                 <button key={s} onClick={() => tapChip(s)}
-                  className="rounded-full bg-ink/5 px-3.5 py-2 text-sm font-semibold hover:bg-ink/10">
+                  className="chip target bg-ink/5 px-4 py-2.5 text-sm font-semibold hover:bg-ink/10">
                   🔊 {s}
                 </button>
               ))}
@@ -574,7 +552,7 @@ function SpeakingInner() {
             {showType && (
               <form className="mx-auto mt-2 flex max-w-md gap-2" onSubmit={(e) => { e.preventDefault(); reply(input); }}>
                 <input className="input flex-1" value={input} onChange={(e) => setInput(e.target.value)}
-                  placeholder={lang === "de" ? "Antworte auf Deutsch…" : "Réponds en français…"} />
+                  placeholder={`Reply in ${LANG_LABEL[lang].name}…`} />
                 <button className="btn-primary" type="submit">{T.send}</button>
               </form>
             )}
@@ -584,7 +562,7 @@ function SpeakingInner() {
 
       {/* Transcript history: small + collapsible */}
       <details className="mt-4 rounded-3xl border border-ink/10 bg-white px-5 py-3">
-        <summary className="cursor-pointer text-sm font-bold text-ink/60">{T.history} ({msgs.length})</summary>
+        <summary className="section-title cursor-pointer text-sm text-ink/60">{T.history} ({msgs.length})</summary>
         <div className="mt-3 space-y-2">
           {msgs.map((m, i) => (
             <div key={i} className={m.from === "you" ? "text-right" : ""}>

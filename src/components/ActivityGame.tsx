@@ -45,8 +45,8 @@ export default function ActivityGame({
     setFeedback({
       ok,
       text: ok
-        ? (lang === "fr" ? "✅ Bravo !" : "✅ Stark!")
-        : `${lang === "fr" ? "💡 Pas grave !" : "💡 Kein Problem!"} ${why ?? ""}`,
+        ? "✅ Great job!"
+        : `💡 No problem! ${why ?? ""}`,
     });
     setTimeout(async () => {
       setFeedback(null);
@@ -70,9 +70,9 @@ export default function ActivityGame({
       {finished && <Confetti />}
       <div className="mb-3 flex items-start gap-3">
         <Mascot size={76} lang={lang} mood={mood}
-          message={finished ? (lang === "fr" ? "+10 XP 🎉" : "+10 XP 🎉") : undefined} />
+          message={finished ? "Great job! +10 XP 🎉" : undefined} />
         <div className="min-w-0 flex-1">
-          <p className="font-extrabold">{activity.icon} {activity.title} <span className="text-sm font-bold text-brand">+10 XP</span></p>
+          <p className="section-title">{activity.icon} {activity.title} <span className="chip ml-1 bg-brand/10 px-2.5 py-1 text-xs font-bold text-brand">+10 XP</span></p>
           <p className="mt-1 rounded-xl bg-amber-50 px-3 py-2 text-sm text-amber-900">🪤 {activity.trick}</p>
           <div className="progress mt-2"><div style={{ width: `${Math.round(((finished ? total : roundIdx) / total) * 100)}%` }} /></div>
           <p className="mt-1 text-xs font-bold text-ink/45">
@@ -84,7 +84,7 @@ export default function ActivityGame({
 
       {finished ? (
         <p className="rounded-2xl bg-emerald-50 px-4 py-3 text-center font-bold text-emerald-900">
-          🎉 {lang === "fr" ? "Activité terminée !" : "Aktivität geschafft!"} {score}/{total}
+          🎉 Activity complete! {score}/{total}
           {isSpeed ? ` · ⏱️ ${seconds}s` : ""} · +10 XP
         </p>
       ) : round ? (
@@ -122,7 +122,7 @@ function ChoiceRound({ round, speak, advance, locked }: any) {
         {round.options.map((o: string) => (
           <button key={o} disabled={locked || !!picked}
             onClick={() => { setPicked(o); advance(o === round.answer, round.why ?? `→ ${round.answer}`); }}
-            className={`rounded-2xl px-4 py-2.5 font-bold transition ${
+            className={`target rounded-2xl px-5 py-3.5 font-bold transition ${
               picked === o ? (o === round.answer ? "bg-green-500 text-white" : "bg-red-500 text-white")
               : picked && o === round.answer ? "bg-green-100 text-green-900" : "bg-ink/5 hover:bg-ink/10"}`}>
             {o}
@@ -158,7 +158,7 @@ function MatchRound({ round, advance }: any) {
           const isDone = round.pairs.some((p: any) => p[0] === l && donePairs.has(p[1]));
           return (
             <button key={l} disabled={isDone} onClick={() => setSel(l)}
-              className={`block w-full rounded-2xl px-3 py-2.5 text-left font-bold transition ${
+              className={`target block w-full rounded-2xl px-4 py-3.5 text-left font-bold transition ${
                 isDone ? "bg-green-100 text-green-800 opacity-60" : sel === l ? "bg-brand text-white" : "bg-ink/5 hover:bg-ink/10"}`}>
               {l} {isDone ? "✅" : ""}
             </button>
@@ -168,7 +168,7 @@ function MatchRound({ round, advance }: any) {
       <div className="space-y-2">
         {right.map((r: string) => (
           <button key={r} disabled={donePairs.has(r)} onClick={() => tapRight(r)}
-            className={`block w-full rounded-2xl px-3 py-2.5 text-left font-bold transition ${
+            className={`target block w-full rounded-2xl px-4 py-3.5 text-left font-bold transition ${
               donePairs.has(r) ? "bg-green-100 text-green-800 opacity-60"
               : wrong === r ? "bg-red-500 text-white" : "bg-bleu/10 hover:bg-bleu/20"}`}>
             {r} {donePairs.has(r) ? "✅" : ""}
@@ -231,23 +231,23 @@ function OrderRound({ round, lang, advance, locked }: any) {
     <div>
       <p className="mb-3 text-lg font-bold">{round.prompt}</p>
       <div className="mb-3 flex min-h-[52px] flex-wrap items-center gap-1.5 rounded-2xl bg-paper px-3 py-2">
-        {built.length === 0 && <span className="text-sm text-ink/40">{lang === "fr" ? "Touche les mots…" : "Tippe die Wörter…"}</span>}
+        {built.length === 0 && <span className="text-sm text-ink/40">Tap the words…</span>}
         {built.map((wi, pos) => (
           <button key={pos} onClick={() => setBuilt(built.filter((_, p) => p !== pos))}
-            className="rounded-xl bg-brand px-2.5 py-1.5 font-bold text-white">{round.words[wi]}</button>
+            className="target rounded-xl bg-brand px-3.5 py-2.5 font-bold text-white">{round.words[wi]}</button>
         ))}
       </div>
       <div className="flex flex-wrap gap-1.5">
         {round.words.map((w: string, i: number) => (
           <button key={i} disabled={used.has(i) || locked} onClick={() => setBuilt([...built, i])}
-            className={`rounded-xl px-2.5 py-1.5 font-bold ${used.has(i) ? "bg-ink/5 opacity-30" : "bg-ink/5 hover:bg-ink/10"}`}>
+            className={`target rounded-xl px-3.5 py-2.5 font-bold transition ${used.has(i) ? "bg-ink/5 opacity-30" : "bg-ink/5 hover:bg-ink/10"}`}>
             {w}
           </button>
         ))}
       </div>
       {complete && !locked && (
         <button className="btn-primary mt-3" onClick={() => advance(current === round.answer, round.why ?? round.answer)}>
-          {lang === "fr" ? "Vérifier ✓" : "Prüfen ✓"}
+          Check ✓
         </button>
       )}
     </div>

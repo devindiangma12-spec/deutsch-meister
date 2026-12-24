@@ -87,9 +87,9 @@ export default function Nav() {
   };
 
   return (
-    <header className="sticky top-0 z-40 border-b border-ink/10 bg-paper/90 backdrop-blur">
+    <header className="sticky top-0 z-40 border-b-2 border-ink/[0.07] bg-paper/85 backdrop-blur-md">
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-3 px-4">
-        <Link href={user ? "/dashboard" : "/"} className="text-lg font-extrabold tracking-tight">
+        <Link href={user ? "/dashboard" : "/"} className="font-display text-2xl font-extrabold tracking-tight">
           Deu<span className="text-brand">Fra</span>
           <span className="ml-2 hidden text-xs font-semibold text-bleu sm:inline">DE · FR</span>
         </Link>

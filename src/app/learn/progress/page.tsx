@@ -41,12 +41,12 @@ export default function Progress() {
     }
     return (
       <div key={lang} className="card">
-        <h2 className="text-xl font-extrabold">{LANG_LABEL[lang].flag} {LANG_LABEL[lang].name} lessons</h2>
+        <h2 className="display text-xl font-extrabold">{LANG_LABEL[lang].flag} {LANG_LABEL[lang].name} lessons</h2>
         <p className="mt-1 text-sm text-ink/50">
           {s.lessonsDone} of {s.totalLessons} done ({s.progressPct}%) · {s.cefr} · ⭐ {s.xp} XP · 🔥 {s.streak} day streak
         </p>
-        <div className="mt-3 h-2.5 overflow-hidden rounded-full bg-ink/10">
-          <div className="h-full bg-brand" style={{ width: `${s.progressPct}%` }} />
+        <div className="progress mt-3">
+          <div style={{ width: `${s.progressPct}%` }} />
         </div>
         {s.nextLesson && (
           <Link href={s.nextLesson.href} className="btn-primary mt-4 w-full">
@@ -66,7 +66,7 @@ export default function Progress() {
                   {u.lessons.map((l) => (
                     <li key={l.slug} className={l.completed ? "text-ink/80" : "text-ink/40"}>
                       {l.completed ? "✓" : "·"} {l.role}
-                      {s.nextLesson?.slug === l.slug && <span className="ml-2 rounded-full bg-brand px-2 py-0.5 text-xs font-bold text-white">next</span>}
+                      {s.nextLesson?.slug === l.slug && <span className="chip ml-2 bg-brand px-2.5 py-1 text-xs font-bold text-white">next</span>}
                     </li>
                   ))}
                 </ul>
@@ -84,7 +84,8 @@ export default function Progress() {
 
   return (
     <div className="py-12">
-      <h1 className="text-3xl font-extrabold">Your lessons progress</h1>
+      <p className="eyebrow">📈 Saved on your account</p>
+      <h1 className="display text-3xl font-extrabold sm:text-4xl">Your lessons progress</h1>
       <p className="mt-1 text-sm text-ink/50">
         Your saved progress — every login continues exactly here.
       </p>

@@ -39,8 +39,9 @@ function QuizInner() {
   const answered = Object.keys(answers).length;
   return (
     <div className="mx-auto max-w-2xl py-12">
+      <p className="eyebrow">🏆 Test yourself · +5 XP per correct answer</p>
       <div className="mb-6 flex flex-wrap items-center justify-between gap-3">
-        <h1 className="text-3xl font-extrabold">Quiz</h1>
+        <h1 className="display text-3xl font-extrabold sm:text-4xl">Quiz</h1>
         {!single && <LangToggle lang={lang} setLang={setLang} />}
       </div>
 
@@ -55,20 +56,20 @@ function QuizInner() {
         <div className="space-y-5">
           {questions.map((q, i) => (
             <div key={q.id} className="card">
-              <p className="mb-1 text-sm text-ink/50">Question {i + 1} of {questions.length} · {q.type}</p>
-              <p className="mb-4 text-xl font-extrabold">{q.prompt}</p>
-              {q.example && <p className="mb-3 text-sm text-ink/50">{q.example}</p>}
+              <p className="eyebrow mb-1">Question {i + 1} of {questions.length} · {q.type}</p>
+              <p className="target mb-4 text-xl font-extrabold">{q.prompt}</p>
+              {q.example && <p className="target mb-3 text-sm text-ink/50">{q.example}</p>}
               {q.options ? (
               <div className="grid gap-2 sm:grid-cols-2">
                 {q.options.map((opt: string) => (
                   <button key={opt} onClick={() => setAnswers({ ...answers, [q.id]: opt })}
-                    className={`rounded-xl border px-4 py-2.5 text-left font-medium ${
+                    className={`target rounded-2xl border-2 px-5 py-3.5 text-left font-bold transition ${
                       answers[q.id] === opt ? "border-brand bg-brand/5" : "border-ink/15 bg-white"}`}>
                     {opt}
                   </button>
                 ))}
               </div>) : (
-                <input className="w-full rounded-xl border border-ink/15 px-4 py-2.5" placeholder="Type your answer"
+                <input className="input" placeholder="Type your answer"
                   value={answers[q.id] ?? ""} onChange={(e) => setAnswers({ ...answers, [q.id]: e.target.value })} />
               )}
             </div>
@@ -86,17 +87,17 @@ function QuizInner() {
             <Mascot size={110} lang={lang}
               mood={result.score === result.total ? "celebrate" : result.score >= result.total / 2 ? "happy" : "encourage"}
               message={result.score === result.total
-                ? (lang === "fr" ? "Parfait ! 🏆" : "Perfekt! 🏆")
-                : (lang === "fr" ? "On répare les erreurs ensemble 💪" : "Fehler reparieren wir zusammen 💪")} />
+                ? "Perfect! 🏆"
+                : "We'll fix the mistakes together 💪"} />
           </div>
-          <p className="mb-1 text-center text-4xl font-extrabold">{result.score} / {result.total}</p>
+          <p className="display mb-1 text-center text-5xl font-extrabold">{result.score} / {result.total}</p>
           <p className="mb-6 text-center text-ink/60">
             {result.score === result.total ? "Perfect score! 🎉" : "Good effort — review the misses below."}
           </p>
           <ul className="space-y-2 text-sm">
             {result.detail.map((d: any) => (
               <li key={d.id} className={`rounded-xl px-4 py-2 ${d.correct ? "bg-green-50" : "bg-red-50"}`}>
-                {d.correct ? "✅" : "❌"} Answer: <b>{d.correctAnswer}</b>
+                {d.correct ? "✅" : "❌"} Answer: <b className="target">{d.correctAnswer}</b>
                 {!d.correct && <span className="text-ink/50"> (you chose: {d.yourChoice || "—"})</span>}
               </li>
             ))}

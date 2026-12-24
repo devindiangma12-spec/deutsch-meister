@@ -34,7 +34,8 @@ export default function TranslatePage() {
 
   return (
     <div className="mx-auto max-w-3xl py-12">
-      <h1 className="mb-2 text-3xl font-extrabold">Translator</h1>
+      <p className="eyebrow">🔁 German ↔ French ↔ English</p>
+      <h1 className="display mb-2 text-3xl font-extrabold sm:text-4xl">Translator</h1>
       <p className="mb-8 text-ink/60">
         German ↔ French ↔ English, powered by the built-in dictionary
         (every flashcard word + an everyday phrase book). Coverage is labelled
@@ -56,12 +57,12 @@ export default function TranslatePage() {
         {result && (
           <div className="rounded-2xl bg-paper p-5">
             {result.translation ? (
-              <p className="text-2xl font-bold">{result.translation}</p>
+              <p className="target display text-2xl font-bold">{result.translation}</p>
             ) : (
               <p className="font-semibold text-ink/70">No dictionary match yet.</p>
             )}
             {result.alternatives?.length > 0 && (
-              <p className="mt-2 text-sm text-ink/60">Also: {result.alternatives.join(", ")}</p>
+              <p className="mt-2 text-sm text-ink/60">Also: <span className="target">{result.alternatives.join(", ")}</span></p>
             )}
             <p className="mt-3 text-sm text-ink/50">{result.note}</p>
           </div>
@@ -69,7 +70,7 @@ export default function TranslatePage() {
       </div>
       <div className="mt-6 flex flex-wrap gap-2">
         {["Guten Morgen", "der Hund", "le fromage", "thank you", "Wo ist der Bahnhof?", "la maison"].map((ex) => (
-          <button key={ex} className="btn-ghost !px-3 !py-1 text-sm" onClick={() => setText(ex)}>{ex}</button>
+          <button key={ex} className="chip target bg-ink/5 px-3.5 py-2 text-sm font-semibold hover:bg-ink/10" onClick={() => setText(ex)}>{ex}</button>
         ))}
       </div>
     </div>
