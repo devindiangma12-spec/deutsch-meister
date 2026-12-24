@@ -1,0 +1,89 @@
+import germanVocab from "@/data/german-vocabulary.json";
+import frenchVocab from "@/data/french-vocabulary.json";
+import frenchExtra from "@/data/french-vocabulary-a1-extra.json";
+import chunksData from "@/data/chunks.json";
+import curriculum from "@/data/curriculum-a1.json";
+
+/**
+ * Versioned content served from data files (not DB seed), so production
+ * always matches the deployed code. Progress in MongoDB is keyed by slug.
+ * Dual-track model: every item can carry book form + native spoken form +
+ * register + examSafe (research §17).
+ */
+export type LangCode = "de" | "fr";
+export type Card = {
+  slug: string; language: LangCode; word: string; spoken: string; english: string;
+  example: string; level: string; theme: string; register: string; examSafe: boolean; kind: "word" | "chunk";
+};
+
+function normVocab(rows: any[], lang: LangCode, key: string): Card[] {
+  return rows.map((v) => ({
+    slug: `${lang}:${v.id}`, language: lang, word: v[key], spoken: v.spoken ?? v[key],
+    english: v.english, example: v.example ?? "", level: v.level ?? "A1", theme: v.theme ?? "General",
+    register: v.register ?? "neutral", examSafe: v.examSafe ?? true, kind: "word" as const,
+  }));
+}
+
+const chunkCards: Card[] = (["de", "fr"] as LangCode[]).flatMap((lang) =>
+  ((chunksData as any)[lang] ?? []).map((c: any) => ({
+    slug: `${lang}:chunk:${c.id}`, language: lang, word: c.book, spoken: c.spoken ?? c.book,
+    english: c.english, example: "", level: c.level ?? "A1", theme: c.theme ?? "Real life",
+    register: c.register ?? "neutral", examSafe: c.examSafe ?? true, kind: "chunk" as const,
+  })),
+);
+
+export const ALL_CARDS: Card[] = [
+  ...normVocab(germanVocab as any[], "de", "german"),
+  ...normVocab(frenchVocab as any[], "fr", "french"),
+  ...normVocab(frenchExtra as any[], "fr", "french"),
+  ...chunkCards,
+];
+export const cardsFor = (lang: LangCode) => ALL_CARDS.filter((c) => c.language === lang);
+export const cardBySlug = (slug: string) => ALL_CARDS.find((c) => c.slug === slug);
+
+export const CURRICULUM: any = curriculum;
+export function curriculumFor(lang: LangCode) {
+  return CURRICULUM[lang] ?? { preA1: [], units: [] };
+}
+/** Flatten units into serial lessons: each unit = 6 lesson roles (L1-L6). */
+export function serialLessons(lang: LangCode) {
+  const { preA1, units } = curriculumFor(lang);
+  const lessons: any[] = (preA1 ?? []).map((l: any, i: number) => ({
+    slug: `${lang}:pre:${l.slug}`, language: lang, level: "Pre-A1", unit: "Pre-A1 · Start here",
+    order: i, role: "On-ramp", title: l.title, canDo: "Sounds, letters and how this course works — before Lesson 1.",
+    body: l.body, examples: l.examples ?? [], practice: l.practice ?? [], kind: "pre",
+  }));
+  (units ?? []).forEach((u: any, ui: number) => {
+    const roles = [
+      ["Dialogue + new words", u.dialogue, u.canDo],
+      ["Grammar in plain English", null, u.grammar?.title],
+      ["Listening + reading", u.dialogue, "Understand the unit dialogue at natural speed, then read it."],
+      ["More words + grammar practice", null, u.grammar?.title],
+      ["Speaking + writing mission", null, u.mission],
+      ["Review, quiz + mistake clinic", null, "Check the whole unit and repair your mistakes."],
+    ];
+    roles.forEach(([role, , sub]: any, ri: number) => {
+      lessons.push({
+        slug: `${lang}:u${ui + 1}:l${ri + 1}`, language: lang, level: u.level ?? "A1",
+        unit: `Unit ${ui + 1} · ${u.title}`, order: 100 + ui * 6 + ri, role,
+        title: `${u.title} — ${role}`, canDo: u.canDo, story: u.story, mission: u.mission,
+        grammar: u.grammar, dialogue: u.dialogue, exercises: u.exercises ?? [],
+        vocabThemes: u.vocabThemes ?? [], subtitle: sub, kind: "unit", unitSlug: u.slug,
+      });
+    });
+  });
+  return lessons;
+}
+export function contentCounts() {
+  const by = (lang: LangCode) => {
+    const cards = cardsFor(lang);
+    const levels: Record<string, number> = {};
+    cards.forEach((c) => (levels[c.level] = (levels[c.level] ?? 0) + 1));
+    return { cards: cards.length, words: cards.filter((c) => c.kind === "word").length,
+      chunks: cards.filter((c) => c.kind === "chunk").length, levels,
+      lessons: serialLessons(lang).length,
+      units: (curriculumFor(lang).units ?? []).length,
+      preA1: (curriculumFor(lang).preA1 ?? []).length };
+  };
+  return { de: by("de"), fr: by("fr") };
+}

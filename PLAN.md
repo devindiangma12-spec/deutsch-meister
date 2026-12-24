@@ -136,3 +136,21 @@ Full steps in README.
 - **Phase 3:** speaking practice (speech recognition), listening exercises,
   leaderboards/friends, certificates, paid plans (Stripe), admin panel for
   adding content, mobile app (React Native reusing the same API).
+
+
+## 7. Research implementation status (2026-12-24)
+
+Implemented from the four-part DeuFra research (curriculum, sequential
+materials/vocabulary, native real-life layer, zero-beginner audit):
+Pre-A1 on-ramp + complete serial A1 (8 units × L1–L6) for both languages,
+dual-track book/native content with register + exam-safe labels, 132 chunks
+per language, French A1 vocabulary expanded 132 → 660 words, FSRS-style
+scheduling with load caps, mistake repair, daily serial flow, can-do
+portfolio, streak freezes, mixed exercise quiz (vocab MCQ, native-choice,
+register, unit exercises), translator register labels.
+
+Remaining for A2–B2 completion: author units 9–32 per language in the same
+locked sequence (vocab to ~3,900 productive + 1,500–2,000 receptive lemmas
+per language), cliff-bridge lessons, graded readers/listening, exam mocks
+(Goethe/DELF), pronunciation scoring, native audio review. Content data
+files are structured so these slot in serially without engine changes.

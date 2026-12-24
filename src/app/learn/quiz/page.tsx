@@ -26,7 +26,7 @@ export default function Quiz() {
       method: "POST", headers: { "Content-Type": "application/json" },
       body: JSON.stringify({
         language: lang,
-        answers: questions.map((q) => ({ vocabId: q.vocabId, choice: answers[q.vocabId] ?? "" })),
+        answers: questions.map((q) => ({ id: q.id, prompt: q.prompt, expected: q.answer, choice: answers[q.id] ?? "" })),
       }),
     });
     setResult(await r.json());
@@ -43,7 +43,7 @@ export default function Quiz() {
 
       {questions.length === 0 && !result && (
         <div className="card text-center">
-          <p className="mb-5 text-ink/60">10 questions from the {lang === "de" ? "German" : "French"} vocabulary. +5 XP per correct answer.</p>
+          <p className="mb-5 text-ink/60">Mixed exercises: vocabulary, “what would a native actually say?”, and unit practice. +5 XP per correct answer. Misses go into your mistake-repair loop.</p>
           <button className="btn-primary" onClick={start} disabled={busy}>Start quiz</button>
         </div>
       )}
@@ -51,18 +51,23 @@ export default function Quiz() {
       {questions.length > 0 && !result && (
         <div className="space-y-5">
           {questions.map((q, i) => (
-            <div key={q.vocabId} className="card">
-              <p className="mb-1 text-sm text-ink/50">Question {i + 1} of {questions.length} — what does this mean?</p>
-              <p className="mb-4 text-2xl font-extrabold">{q.prompt}</p>
+            <div key={q.id} className="card">
+              <p className="mb-1 text-sm text-ink/50">Question {i + 1} of {questions.length} · {q.type}</p>
+              <p className="mb-4 text-xl font-extrabold">{q.prompt}</p>
+              {q.example && <p className="mb-3 text-sm text-ink/50">{q.example}</p>}
+              {q.options ? (
               <div className="grid gap-2 sm:grid-cols-2">
                 {q.options.map((opt: string) => (
-                  <button key={opt} onClick={() => setAnswers({ ...answers, [q.vocabId]: opt })}
+                  <button key={opt} onClick={() => setAnswers({ ...answers, [q.id]: opt })}
                     className={`rounded-xl border px-4 py-2.5 text-left font-medium ${
-                      answers[q.vocabId] === opt ? "border-brand bg-brand/5" : "border-ink/15 bg-white"}`}>
+                      answers[q.id] === opt ? "border-brand bg-brand/5" : "border-ink/15 bg-white"}`}>
                     {opt}
                   </button>
                 ))}
-              </div>
+              </div>) : (
+                <input className="w-full rounded-xl border border-ink/15 px-4 py-2.5" placeholder="Type your answer"
+                  value={answers[q.id] ?? ""} onChange={(e) => setAnswers({ ...answers, [q.id]: e.target.value })} />
+              )}
             </div>
           ))}
           <button className="btn-primary w-full" onClick={submit} disabled={busy || answered < questions.length}>
@@ -79,8 +84,8 @@ export default function Quiz() {
           </p>
           <ul className="space-y-2 text-sm">
             {result.detail.map((d: any) => (
-              <li key={d.vocabId} className={`rounded-xl px-4 py-2 ${d.correct ? "bg-green-50" : "bg-red-50"}`}>
-                {d.correct ? "✅" : "❌"} <b>{d.word}</b> = {d.correctAnswer}
+              <li key={d.id} className={`rounded-xl px-4 py-2 ${d.correct ? "bg-green-50" : "bg-red-50"}`}>
+                {d.correct ? "✅" : "❌"} Answer: <b>{d.correctAnswer}</b>
                 {!d.correct && <span className="text-ink/50"> (you chose: {d.yourChoice || "—"})</span>}
               </li>
             ))}

@@ -9,6 +9,7 @@ function Flashcards() {
   const [lang, setLang] = useState<Lang>(params.get("lang") === "fr" ? "fr" : "de");
   const [cards, setCards] = useState<any[]>([]);
   const [counts, setCounts] = useState<any>(null);
+  const [loadCap, setLoadCap] = useState<any>(null);
   const [i, setI] = useState(0);
   const [flipped, setFlipped] = useState(false);
   const [done, setDone] = useState(0);
@@ -17,7 +18,7 @@ function Flashcards() {
     const r = await fetch(`/api/flashcards/due?lang=${lang}&limit=20`);
     if (r.status === 401) { router.push("/login"); return; }
     const d = await r.json();
-    setCards(d.cards); setCounts(d.counts); setI(0); setFlipped(false); setDone(0);
+    setCards(d.cards); setCounts(d.counts); setLoadCap(d.loadCap); setI(0); setFlipped(false); setDone(0);
   }, [lang, router]);
 
   useEffect(() => { load(); }, [load]);
@@ -26,7 +27,7 @@ function Flashcards() {
     const card = cards[i];
     await fetch("/api/flashcards/review", {
       method: "POST", headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ vocabId: card.id, grade: g }),
+      body: JSON.stringify({ slug: card.slug ?? card.id, grade: g }),
     });
     setDone(done + 1);
     setFlipped(false);
@@ -49,6 +50,7 @@ function Flashcards() {
       {counts && (
         <p className="mb-6 text-sm text-ink/50">
           {counts.started} of {counts.total} cards started · {counts.mastered} mastered
+          {loadCap && <> · New today {loadCap.newToday}/{loadCap.cap} ({loadCap.level} load cap — steady beats cramming)</>}
         </p>
       )}
       {!card ? (
@@ -71,6 +73,9 @@ function Flashcards() {
               <>
                 <span className="text-2xl font-semibold text-brand">{card.english}</span>
                 {card.example && <span className="text-ink/60">{card.example}</span>}
+                {card.spoken && card.spoken !== card.word && (
+                  <span className="text-sm text-ink/70">🗣 Natives say: <b>{card.spoken}</b></span>)}
+                <span className="text-xs text-ink/40">{card.register} · {card.examSafe ? "exam-safe ✓" : "recognise it — not for exams"}</span>
               </>
             ) : (
               <span className="text-sm text-ink/40">Tap to reveal meaning</span>

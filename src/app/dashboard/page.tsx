@@ -28,9 +28,12 @@ export default function Dashboard() {
         <div><dt className="text-ink/50">Mastered</dt><dd className="font-bold">{s.mastered}</dd></div>
         <div><dt className="text-ink/50">Lessons done</dt><dd className="font-bold">{s.lessonsDone} / {s.totalLessons}</dd></div>
       </dl>
-      <Link href={`/learn/flashcards?lang=${lang}`} className="btn-primary mt-5 w-full">
-        {s.due > 0 ? `Review ${s.due} due card${s.due === 1 ? "" : "s"}` : "Learn new cards"}
-      </Link>
+      <Link href={`/learn/today?lang=${lang}`} className="btn-primary mt-5 w-full">Today&apos;s serial flow →</Link>
+      <div className="mt-2 grid grid-cols-3 gap-2 text-center text-sm font-semibold">
+        <Link className="btn-ghost" href={`/learn/lessons?lang=${lang}`}>Lessons</Link>
+        <Link className="btn-ghost" href={`/learn/flashcards?lang=${lang}`}>{s.due > 0 ? `Review ${s.due}` : "Cards"}</Link>
+        <Link className="btn-ghost" href={`/learn/quiz?lang=${lang}`}>Quiz</Link>
+      </div>
     </div>
   );
 
@@ -60,7 +63,7 @@ export default function Dashboard() {
         </div>
         <div className="card text-center">
           <p className="text-4xl font-extrabold">🔥 {data.user.streak}</p>
-          <p className="text-sm text-ink/50">Day streak</p>
+          <p className="text-sm text-ink/50">Day streak{data.user.streakFreezes != null ? ` · ${data.user.streakFreezes} freezes (a missed day never resets you)` : ""}</p>
         </div>
         <div className="card text-center">
           <p className="text-4xl font-extrabold">{data.de.due + data.fr.due}</p>

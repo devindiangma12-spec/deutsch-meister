@@ -9,10 +9,35 @@ quizzes, a German ↔ French ↔ English translator, and a dashboard with
 **Stack:** Next.js 15 (App Router) + TypeScript + Tailwind CSS (frontend)
 · Next.js API routes (backend) · MongoDB via Mongoose (database).
 
-Content: 687 German vocabulary cards + 34 German lessons (A1–C2, reused from the
-original Deutsch Meister content), 132 French starter cards + 6 French
-lessons, 28-phrase German/French/English phrase book. All counts shown in the
-UI are computed live from the database — no inflated claims.
+## Course design (research-based, implemented 2026-12-24)
+
+Taught through **English**; the learner picks German or French. Serial path,
+nothing tested before it is taught:
+
+- **Pre-A1 on-ramp** (6 micro-lessons per language): sounds/trap letters,
+  gender as part of the noun, du/Sie · tu/vous, typing umlauts/accents,
+  plain-English grammar primer, how to study and speak aloud.
+- **A1 complete** (8 units × 6 lesson roles L1–L6 = 48 lessons per language):
+  identity → family → home/routine → food/shopping → city/transport →
+  leisure/weather/time → health → A1 review/mock. Continuing story cast,
+  can-do goal per unit, real-life mission, 12-step lesson structure.
+- **Dual-track native layer**: book/exam form + how natives really talk,
+  with register label (formal/neutral/casual/slang) and exam-safe flag.
+  132 real-life chunks per language (particles/fillers, café, shopping,
+  transport, phone, texting — slang is recognise-first).
+- **FSRS-style scheduling** (90% target retention) replacing SM-2, daily
+  new-card load caps (A1 ≤8, A2 ≤10, B1 ≤12, B2 ≤15), review backlog cap,
+  mistake-repair loop, serial daily flow (revision → mistake repair → new
+  lesson → input → speaking → wrap-up), can-do portfolio, 5/15/30/60-minute
+  sessions, streak freezes (a missed day never resets progress).
+- **Honest content counts**: German 819 cards (687 words across A1–C2 from
+  the original content + 132 A1 chunks; A1 words 365) and French 792 cards
+  (660 A1 words + 132 A1 chunks); 54 lessons per language. **A2–B2 units are
+  in preparation** — the data model slots them into the same serial path;
+  the app does not claim levels that are not built. B2 honestly takes
+  ~450–650 guided hours.
+- Content is served from versioned data files (`src/data/`); MongoDB stores
+  users and slug-keyed progress, so production content always matches code.
 
 See **[PLAN.md](PLAN.md)** for the initial layout, backend structure, data
 model, MongoDB vs Supabase comparison, and roadmap.

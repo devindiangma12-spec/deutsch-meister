@@ -1,35 +1,36 @@
 import { NextResponse } from "next/server";
-import { connectDb, Vocabulary, CardProgress, awardXp } from "@/lib/db";
+import { connectDb, ItemProgress, Mistake, awardXp } from "@/lib/db";
 import { currentUser } from "@/lib/auth";
+import { cardBySlug } from "@/lib/content";
+import { fsrsReview } from "@/lib/fsrs";
 
-/** POST { vocabId, grade } grade: 0=Again 1=Hard 2=Good 3=Easy (SM-2 style). */
+/** POST { slug|vocabId, grade } grade 0=Again 1=Hard 2=Good 3=Easy (FSRS). */
 export async function POST(req: Request) {
   const user = await currentUser();
   if (!user) return NextResponse.json({ error: "Login required." }, { status: 401 });
-  const { vocabId, grade } = await req.json().catch(() => ({}));
-  if (!vocabId || ![0, 1, 2, 3].includes(grade)) {
-    return NextResponse.json({ error: "vocabId and grade (0-3) required." }, { status: 400 });
+  const body = await req.json().catch(() => ({}));
+  const slug = body.slug ?? body.vocabId;
+  const grade = body.grade;
+  if (!slug || ![0, 1, 2, 3].includes(grade)) {
+    return NextResponse.json({ error: "slug and grade (0-3) required." }, { status: 400 });
   }
+  const card = cardBySlug(slug);
+  if (!card) return NextResponse.json({ error: "Card not found." }, { status: 404 });
   await connectDb();
-  if (!(await Vocabulary.exists({ _id: vocabId }))) {
-    return NextResponse.json({ error: "Card not found." }, { status: 404 });
-  }
-  const prev = await CardProgress.findOne({ userId: user.id, vocabId });
-  let interval = prev?.intervalDays ?? 0;
-  let ease = prev?.ease ?? 2.5;
-  const reps = (prev?.reps ?? 0) + 1;
-  let lapses = prev?.lapses ?? 0;
-  if (grade === 0) { interval = 0; lapses++; ease = Math.max(1.3, ease - 0.2); }
-  else if (grade === 1) { interval = Math.max(1, interval * 1.2); ease = Math.max(1.3, ease - 0.15); }
-  else if (grade === 2) { interval = interval === 0 ? 1 : interval * ease; }
-  else { interval = interval === 0 ? 4 : interval * ease * 1.3; ease += 0.15; }
-  interval = Math.min(interval, 365);
-  const dueAt = new Date(Date.now() + interval * 864e5);
-  await CardProgress.updateOne(
-    { userId: user.id, vocabId },
-    { intervalDays: interval, ease, reps, lapses, dueAt, lastReviewedAt: new Date() },
+  const prev = await ItemProgress.findOne({ userId: user.id, slug }).lean();
+  const elapsed = prev?.lastReviewedAt ? (Date.now() - +new Date(prev.lastReviewedAt)) / 864e5 : 0;
+  const next = fsrsReview(prev ? { stability: prev.stability, difficulty: prev.difficulty, reps: prev.reps, lapses: prev.lapses } : null, grade, elapsed);
+  await ItemProgress.updateOne(
+    { userId: user.id, slug },
+    { language: card.language, level: card.level, stability: next.stability, difficulty: next.difficulty,
+      intervalDays: next.intervalDays, reps: next.reps, lapses: next.lapses, dueAt: next.dueAt,
+      lastReviewedAt: new Date(), ...(prev ? {} : { firstSeenDay: new Date().toISOString().slice(0, 10) }) },
     { upsert: true },
   );
+  if (grade === 0) {
+    await Mistake.create({ userId: user.id, slug, language: card.language,
+      prompt: card.word, expected: card.english, given: "Again" });
+  }
   await awardXp(user.id, grade === 0 ? 2 : 10);
-  return NextResponse.json({ ok: true, intervalDays: Math.round(interval * 10) / 10, dueAt });
+  return NextResponse.json({ ok: true, intervalDays: next.intervalDays, dueAt: next.dueAt, stability: Math.round(next.stability * 10) / 10 });
 }

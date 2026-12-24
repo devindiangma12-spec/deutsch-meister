@@ -1,4 +1,4 @@
-import { connectDb, Vocabulary } from "./db";
+import { ALL_CARDS } from "./content";
 import phrases from "@/data/phrases.json";
 
 export type Lang = "de" | "fr" | "en";
@@ -55,6 +55,15 @@ async function translateViaDictionary(text: string, from: Lang, to: Lang): Promi
     }
   }
 
+  // 1b) Real-life chunk match (book or spoken form)
+  for (const c of ALL_CARDS.filter((x) => x.kind === "chunk")) {
+    if ((from === c.language && (norm(c.word) === q || norm(c.spoken) === q)) || (from === "en" && norm(c.english) === q)) {
+      const translation = to === "en" ? c.english : to === c.language ? c.word : null;
+      if (translation) return { ...base, translation, matched: "phrase" as const,
+        note: `Real-life chunk (${c.register}${c.examSafe ? ", exam-safe" : ", recognise only — not for exams"}; natives say: ${c.spoken}).` };
+    }
+  }
+
   // 2) Single word / vocabulary match (pivot through English for de<->fr)
   const word = await lookupWord(q, from, to);
   if (word) return { ...base, ...word };
@@ -87,11 +96,8 @@ async function lookupWord(q: string, from: Lang, to: Lang) {
   const bare = stripArticle(q);
   if (from === to) return null;
 
-  await connectDb();
-  const cache: Record<string, { word: string; english: string }[]> = {};
   const findIn = async (lang: "de" | "fr", byEnglish: boolean, value: string = bare) => {
-    if (!cache[lang]) cache[lang] = await Vocabulary.find({ language: lang }).select("word english").lean();
-    const rows = cache[lang];
+    const rows = ALL_CARDS.filter((c) => c.language === lang);
     return rows.filter((r) =>
       byEnglish
         ? norm(r.english) === value || norm(r.english).split(" / ").includes(value)
@@ -103,14 +109,15 @@ async function lookupWord(q: string, from: Lang, to: Lang) {
     const hits = await findIn(to, true);
     if (hits.length) return {
       translation: hits[0].word, matched: "word" as const,
-      note: "Dictionary match.", alternatives: hits.slice(1, 4).map((h) => h.word),
+      note: `Dictionary match (${hits[0].register}${hits[0].examSafe ? ", exam-safe" : ", recognise only — not for exams"}${hits[0].spoken !== hits[0].word ? `; natives say: ${hits[0].spoken}` : ""}).`,
+      alternatives: hits.slice(1, 4).map((h) => h.word),
     };
   }
   if ((from === "de" || from === "fr") && to === "en") {
     const hits = await findIn(from, false);
     if (hits.length) return {
       translation: hits[0].english, matched: "word" as const,
-      note: `Dictionary match (${hits[0].word}).`, alternatives: [],
+      note: `Dictionary match (${hits[0].word}, ${hits[0].register}${hits[0].examSafe ? ", exam-safe" : ", recognise only"}${hits[0].spoken !== hits[0].word ? `; natives say: ${hits[0].spoken}` : ""}).`, alternatives: [],
     };
   }
   if ((from === "de" && to === "fr") || (from === "fr" && to === "de")) {

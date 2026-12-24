@@ -49,6 +49,9 @@ const userSchema = new Schema(
     xp: { type: Number, default: 0 },
     streak: { type: Number, default: 0 },
     lastActiveDay: { type: String, default: null }, // YYYY-MM-DD (UTC)
+    targetLang: { type: String, enum: ["de", "fr"], default: "de" },
+    sessionMinutes: { type: Number, default: 15 }, // 5/15/30/60 anti-boredom sessions
+    streakFreezes: { type: Number, default: 2 }, // no streak punishment
   },
   { timestamps: true },
 );
@@ -91,6 +94,7 @@ cardProgressSchema.index({ userId: 1, vocabId: 1 }, { unique: true });
 const lessonProgressSchema = new Schema({
   userId: { type: Schema.Types.ObjectId, ref: "User", index: true },
   lessonId: { type: Schema.Types.ObjectId, ref: "Lesson" },
+  slug: { type: String, index: true },
   completedAt: { type: Date, default: Date.now },
 });
 lessonProgressSchema.index({ userId: 1, lessonId: 1 }, { unique: true });
@@ -104,6 +108,24 @@ const quizResultSchema = new Schema(
   },
   { timestamps: true },
 );
+
+const itemProgressSchema = new Schema({
+  userId: { type: Schema.Types.ObjectId, ref: "User", index: true },
+  slug: { type: String, index: true }, // content slug, e.g. de:das-kaninchen
+  language: String, level: String,
+  stability: { type: Number, default: 0 }, difficulty: { type: Number, default: 5 },
+  intervalDays: { type: Number, default: 0 },
+  reps: { type: Number, default: 0 }, lapses: { type: Number, default: 0 },
+  dueAt: { type: Date, default: Date.now }, lastReviewedAt: Date,
+  firstSeenDay: String, // for daily new-card caps
+});
+itemProgressSchema.index({ userId: 1, slug: 1 }, { unique: true });
+
+const mistakeSchema = new Schema({
+  userId: { type: Schema.Types.ObjectId, ref: "User", index: true },
+  slug: String, language: String, prompt: String, expected: String, given: String,
+  repaired: { type: Boolean, default: false },
+}, { timestamps: true });
 
 const activitySchema = new Schema({
   userId: { type: Schema.Types.ObjectId, ref: "User", index: true },
@@ -122,6 +144,10 @@ export const LessonProgress: Model<any> =
   mongoose.models.LessonProgress || mongoose.model("LessonProgress", lessonProgressSchema);
 export const QuizResult: Model<any> =
   mongoose.models.QuizResult || mongoose.model("QuizResult", quizResultSchema);
+export const ItemProgress: Model<any> =
+  mongoose.models.ItemProgress || mongoose.model("ItemProgress", itemProgressSchema);
+export const Mistake: Model<any> =
+  mongoose.models.Mistake || mongoose.model("Mistake", mistakeSchema);
 export const Activity: Model<any> =
   mongoose.models.Activity || mongoose.model("Activity", activitySchema);
 
@@ -156,7 +182,10 @@ export async function awardXp(userId: string, amount: number) {
   if (!user) return;
   if (user.lastActiveDay !== today) {
     const yesterday = new Date(Date.now() - 864e5).toISOString().slice(0, 10);
-    user.streak = user.lastActiveDay === yesterday ? user.streak + 1 : 1;
+    if (user.lastActiveDay === yesterday) user.streak += 1;
+    else if (user.lastActiveDay && (user.streakFreezes ?? 0) > 0 && user.streak > 0) {
+      user.streakFreezes -= 1; user.streak += 1; // freeze: a missed day never resets progress
+    } else user.streak = 1;
     user.lastActiveDay = today;
   }
   user.xp += amount;

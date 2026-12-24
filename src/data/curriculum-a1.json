@@ -1,0 +1,2790 @@
+{
+  "de": {
+    "preA1": [
+      {
+        "slug": "de-pre-sounds",
+        "title": "German sounds: the trap letters",
+        "body": "German spelling is mostly honest: you usually say what you see. The traps are a few letters that do not sound like English. W sounds like English V, V often sounds like F, and J sounds like Y. Z sounds like TS, SCH sounds like SH, and EI sounds like the I in 'my', while IE sounds like EE. EU sounds like OY. Learn these first and new words stop looking scary; you can read signs, names and menus aloud with confidence from day one.",
+        "examples": [
+          {
+            "target": "Wasser",
+            "english": "water",
+            "note": "W = V sound"
+          },
+          {
+            "target": "Vater",
+            "english": "father",
+            "note": "V = F sound"
+          },
+          {
+            "target": "ja",
+            "english": "yes",
+            "note": "J = Y sound"
+          },
+          {
+            "target": "Zeit",
+            "english": "time",
+            "note": "Z = TS sound"
+          },
+          {
+            "target": "Schule",
+            "english": "school",
+            "note": "SCH = SH"
+          },
+          {
+            "target": "mein / die Liebe",
+            "english": "my / love",
+            "note": "EI = 'my', IE = 'ee'"
+          }
+        ],
+        "practice": [
+          {
+            "prompt": "Read aloud: Wasser, Vater, ja, Zeit",
+            "answer": "VAH-ser, FAH-ter, yah, tsite"
+          },
+          {
+            "prompt": "Which word has the SH sound: Schule or Zeit?",
+            "answer": "Schule"
+          },
+          {
+            "prompt": "Say 'my' in German spelling: mein — what sound is EI?",
+            "answer": "Like the I in English 'my'."
+          }
+        ]
+      },
+      {
+        "slug": "de-pre-gender",
+        "title": "Gender is part of the noun",
+        "body": "Every German noun has a gender: der for masculine, die for feminine, and das for neuter. Gender is often not logical, so never learn a noun alone. Learn the whole chunk: der Tisch, die Tür, das Haus. The article later changes for grammar jobs, but the gender stays with the noun for life. In the plural, the article is always die, which is a helpful break. Say each new noun aloud with its article three times; your ear will remember the pair.",
+        "examples": [
+          {
+            "target": "der Tisch",
+            "english": "the table",
+            "note": "masculine"
+          },
+          {
+            "target": "die Tür",
+            "english": "the door",
+            "note": "feminine"
+          },
+          {
+            "target": "das Haus",
+            "english": "the house",
+            "note": "neuter"
+          },
+          {
+            "target": "die Tische",
+            "english": "the tables",
+            "note": "plural is always die"
+          }
+        ],
+        "practice": [
+          {
+            "prompt": "Learn as a chunk: ___ Apfel (the apple)",
+            "answer": "der Apfel"
+          },
+          {
+            "prompt": "Learn as a chunk: ___ Stadt (the city)",
+            "answer": "die Stadt"
+          },
+          {
+            "prompt": "What is the plural article for all nouns?",
+            "answer": "die"
+          }
+        ]
+      },
+      {
+        "slug": "de-pre-du-sie",
+        "title": "du or Sie: friendly or formal?",
+        "body": "German has two words for 'you'. Use du with friends, family, children, students and people your age in casual settings. Use Sie, always written with a capital S, with strangers, older people, officials, teachers, customers and in formal emails. The verb changes too: du bist, but Sie sind. When in doubt with an adult you do not know, start with Sie; it is polite, never rude. If they offer du, accept happily and switch. Choosing well shows respect before your grammar is perfect.",
+        "examples": [
+          {
+            "target": "Wie heißt du?",
+            "english": "What's your name? (friendly)",
+            "note": "to a friend or fellow student"
+          },
+          {
+            "target": "Wie heißen Sie?",
+            "english": "What's your name? (formal)",
+            "note": "to a stranger or official"
+          },
+          {
+            "target": "Du bist nett.",
+            "english": "You are nice. (friendly)",
+            "note": "du + bist"
+          },
+          {
+            "target": "Sie sind nett.",
+            "english": "You are nice. (formal)",
+            "note": "Sie + sind"
+          }
+        ],
+        "practice": [
+          {
+            "prompt": "A new student your age: du or Sie?",
+            "answer": "du"
+          },
+          {
+            "prompt": "A police officer you don't know: du or Sie?",
+            "answer": "Sie"
+          },
+          {
+            "prompt": "Make it formal: Wie heißt du?",
+            "answer": "Wie heißen Sie?"
+          }
+        ]
+      },
+      {
+        "slug": "de-pre-typing",
+        "title": "Typing ä, ö, ü and ß",
+        "body": "German uses three umlaut letters, ä, ö and ü, plus ß. They are real letters, not decoration: schon means 'already', schön means 'beautiful'. On a phone, hold A, O, U or S to find them. On a computer, use a German keyboard layout or copy them from the lesson. If you truly cannot type them, write ae, oe, ue and ss instead; Germans understand this. Also remember that all German nouns start with a capital letter, even in the middle of a sentence: Ich trinke Wasser.",
+        "examples": [
+          {
+            "target": "schön",
+            "english": "beautiful",
+            "note": "ö changes the word"
+          },
+          {
+            "target": "schon",
+            "english": "already",
+            "note": "no umlaut, different word"
+          },
+          {
+            "target": "die Straße",
+            "english": "the street",
+            "note": "ß = a sharp s; write ss if needed"
+          },
+          {
+            "target": "Ich trinke Wasser.",
+            "english": "I drink water.",
+            "note": "Wasser is a noun, so capital W"
+          }
+        ],
+        "practice": [
+          {
+            "prompt": "Write 'beautiful' with the umlaut",
+            "answer": "schön"
+          },
+          {
+            "prompt": "If you cannot type ü, what can you write instead?",
+            "answer": "ue"
+          },
+          {
+            "prompt": "Fix the capital: ich esse brot.",
+            "answer": "Ich esse Brot."
+          }
+        ]
+      },
+      {
+        "slug": "de-pre-study",
+        "title": "How to study: speak aloud, little and often",
+        "body": "German grows in your mouth, not only in your eyes. Study in short daily sessions rather than one long weekly session. For every new sentence: listen, pause, say it aloud at full voice, then say it again without looking. Shadow short dialogues by copying the rhythm and melody, not just the words. Record yourself once a week and compare. Mistakes are information, not failure; note the pattern and retest it tomorrow. Ten focused minutes daily, spoken aloud, beats an hour of silent reading.",
+        "examples": [
+          {
+            "target": "Noch einmal, bitte.",
+            "english": "Once more, please.",
+            "note": "useful in every lesson"
+          },
+          {
+            "target": "Langsamer, bitte.",
+            "english": "More slowly, please.",
+            "note": "ask without shame"
+          },
+          {
+            "target": "Ich übe jeden Tag.",
+            "english": "I practise every day.",
+            "note": "small daily habit"
+          }
+        ],
+        "practice": [
+          {
+            "prompt": "Say aloud three times: Ich übe jeden Tag.",
+            "answer": "Ich übe jeden Tag. (spoken aloud)"
+          },
+          {
+            "prompt": "How do you ask someone to speak more slowly?",
+            "answer": "Langsamer, bitte."
+          },
+          {
+            "prompt": "What is better: 10 spoken minutes daily or 1 silent hour weekly?",
+            "answer": "10 spoken minutes daily."
+          }
+        ]
+      },
+      {
+        "slug": "de-pre-grammar-primer",
+        "title": "Grammar in plain English",
+        "body": "Grammar words are just labels for jobs in a sentence. A noun is a person, place or thing: Lena, Berlin, Tisch. A verb is the action or state: lernen, sein. A pronoun replaces a noun: ich, du, er, sie. An adjective describes: klein, gut. In a normal German statement the verb is the second idea: Ich lerne Deutsch, and Heute lerne ich Deutsch. You do not need to love grammar; you only need these labels so explanations in this course make sense quickly.",
+        "examples": [
+          {
+            "target": "Lena lernt Deutsch.",
+            "english": "Lena is learning German.",
+            "note": "noun + verb"
+          },
+          {
+            "target": "Ich lerne Deutsch.",
+            "english": "I am learning German.",
+            "note": "pronoun + verb"
+          },
+          {
+            "target": "Das Haus ist klein.",
+            "english": "The house is small.",
+            "note": "adjective: klein"
+          },
+          {
+            "target": "Heute lerne ich Deutsch.",
+            "english": "Today I am learning German.",
+            "note": "verb stays second"
+          }
+        ],
+        "practice": [
+          {
+            "prompt": "In 'Ich lerne Deutsch', which word is the verb?",
+            "answer": "lerne"
+          },
+          {
+            "prompt": "In 'Das Haus ist klein', which word is the adjective?",
+            "answer": "klein"
+          },
+          {
+            "prompt": "Put 'heute' first: Ich lerne heute Deutsch.",
+            "answer": "Heute lerne ich Deutsch."
+          }
+        ]
+      }
+    ],
+    "units": [
+      {
+        "slug": "de-a1-1-identity",
+        "level": "A1",
+        "title": "Identity and greetings",
+        "canDo": "I can greet people, say my name, where I am from and where I live, and ask the same.",
+        "story": "Lena has just moved to Berlin for a new job and meets her neighbour Ben in the hallway. They introduce themselves and discover they both love coffee. This is the start of their story together in the city.",
+        "grammar": {
+          "title": "sein (to be) and heißen (to be called)",
+          "plainEnglish": "Use ich bin for 'I am', du bist for 'you are' (friendly), and Sie sind for formal 'you are'. For names, German says literally 'I am called Lena': Ich heiße Lena. Ask a friend Wie heißt du? and a stranger Wie heißen Sie? Woher kommst du? asks where you come from; answer Ich komme aus Indien. Wo wohnst du? asks where you live now.",
+          "examples": [
+            {
+              "target": "Ich heiße Lena.",
+              "english": "My name is Lena."
+            },
+            {
+              "target": "Ich komme aus Deutschland.",
+              "english": "I come from Germany."
+            },
+            {
+              "target": "Ich wohne in Berlin.",
+              "english": "I live in Berlin."
+            },
+            {
+              "target": "Wie heißen Sie?",
+              "english": "What is your name? (formal)"
+            }
+          ]
+        },
+        "dialogue": [
+          {
+            "speaker": "Lena",
+            "target": "Hallo! Ich heiße Lena. Ich wohne jetzt hier.",
+            "spoken": "Hallo! Ich heiße Lena. Ich wohne jetzt hier.",
+            "english": "Hello! My name is Lena. I live here now."
+          },
+          {
+            "speaker": "Ben",
+            "target": "Hallo Lena, ich bin Ben. Freut mich! Woher kommst du?",
+            "spoken": "Hallo Lena, ich bin Ben. Freut mich! Woher kommst du?",
+            "english": "Hello Lena, I'm Ben. Nice to meet you! Where do you come from?"
+          },
+          {
+            "speaker": "Lena",
+            "target": "Ich komme aus München, aber jetzt arbeite ich in Berlin. Und du?",
+            "spoken": "Ich komme aus München, aber jetzt arbeite ich in Berlin. Und du?",
+            "english": "I come from Munich, but now I work in Berlin. And you?"
+          },
+          {
+            "speaker": "Ben",
+            "target": "Ich komme aus Hamburg und wohne seit zwei Jahren hier.",
+            "spoken": "Ich komme aus Hamburg und wohne seit zwei Jahren hier.",
+            "english": "I come from Hamburg and have lived here for two years."
+          },
+          {
+            "speaker": "Lena",
+            "target": "Schön! Sprichst du Englisch?",
+            "spoken": "Schön! Sprichst du Englisch?",
+            "english": "Nice! Do you speak English?"
+          },
+          {
+            "speaker": "Ben",
+            "target": "Ein bisschen. Aber wir sprechen Deutsch, okay?",
+            "spoken": "Ein bisschen. Aber wir sprechen Deutsch, okay?",
+            "english": "A little. But we'll speak German, okay?"
+          },
+          {
+            "speaker": "Lena",
+            "target": "Gern! Bis später, Ben.",
+            "spoken": "Gern! Bis später, Ben.",
+            "english": "Gladly! See you later, Ben."
+          }
+        ],
+        "vocabThemes": [
+          "greetings and goodbyes",
+          "countries, cities and languages",
+          "jobs and studies",
+          "numbers 0–20"
+        ],
+        "mission": "Introduce yourself to a partner or record a 30-second voice note: greeting, name, origin, city, job/study, one language you speak, and a polite goodbye. Then ask them three questions back.",
+        "exercises": [
+          {
+            "type": "mcq",
+            "prompt": "How do you say 'My name is Lena' naturally?",
+            "options": [
+              "Ich heiße Lena.",
+              "Ich bin heiße Lena.",
+              "Mein Name Lena ist."
+            ],
+            "answer": "Ich heiße Lena.",
+            "explanation": "heißen means 'to be called': Ich heiße Lena."
+          },
+          {
+            "type": "fill",
+            "prompt": "Complete: Ich ___ aus Indien. (come)",
+            "answer": "komme",
+            "explanation": "ich komme = I come."
+          },
+          {
+            "type": "register",
+            "prompt": "You meet an older official. Which is polite?",
+            "options": [
+              "Wie heißt du?",
+              "Wie heißen Sie?",
+              "Heißt du wie?"
+            ],
+            "answer": "Wie heißen Sie?",
+            "explanation": "Use Sie with officials and strangers."
+          },
+          {
+            "type": "order",
+            "prompt": "Put in order: wohne / in / Ich / Berlin",
+            "options": [
+              "Ich",
+              "wohne",
+              "in",
+              "Berlin"
+            ],
+            "answer": "Ich wohne in Berlin.",
+            "explanation": "Subject first, verb second."
+          },
+          {
+            "type": "nativeChoice",
+            "prompt": "Ben asks 'Woher kommst du?' What is the natural answer?",
+            "options": [
+              "Ich wohne gut.",
+              "Ich komme aus Hamburg.",
+              "Ich heiße Hamburg."
+            ],
+            "answer": "Ich komme aus Hamburg.",
+            "explanation": "Woher asks about origin: aus + place."
+          },
+          {
+            "type": "mcq",
+            "prompt": "Which means 'Nice to meet you'?",
+            "options": [
+              "Bis später!",
+              "Freut mich!",
+              "Gute Nacht!"
+            ],
+            "answer": "Freut mich!",
+            "explanation": "Freut mich is the standard friendly phrase."
+          }
+        ]
+      },
+      {
+        "slug": "de-a1-2-family",
+        "level": "A1",
+        "title": "Family and people",
+        "canDo": "I can talk about my family and friends, say who people are, and describe them simply.",
+        "story": "Lena shows Ben a photo of her family on her phone. Ben talks about his sister and his best friend. They learn they both have small families and big groups of friends.",
+        "grammar": {
+          "title": "mein/dein (my/your) and der, die, das",
+          "plainEnglish": "Mein means 'my' and dein means 'your' (friendly). They change with the noun's gender: mein Vater (der), meine Mutter (die), mein Kind (das). The same pattern works for dein: dein Bruder, deine Schwester. For 'he/she is', use er ist and sie ist. Remember to learn people-words with their article: der Bruder, die Schwester, die Eltern (parents, plural).",
+          "examples": [
+            {
+              "target": "Das ist mein Bruder.",
+              "english": "This is my brother."
+            },
+            {
+              "target": "Meine Mutter ist Lehrerin.",
+              "english": "My mother is a teacher."
+            },
+            {
+              "target": "Deine Schwester ist nett.",
+              "english": "Your sister is nice."
+            },
+            {
+              "target": "Er ist mein Freund.",
+              "english": "He is my friend."
+            }
+          ]
+        },
+        "dialogue": [
+          {
+            "speaker": "Lena",
+            "target": "Das ist meine Familie. Das ist meine Mutter und das ist mein Vater.",
+            "spoken": "Das ist meine Familie. Das ist meine Mutter und das ist mein Vater.",
+            "english": "This is my family. This is my mother and this is my father."
+          },
+          {
+            "speaker": "Ben",
+            "target": "Und wer ist das hier?",
+            "spoken": "Und wer ist das hier?",
+            "english": "And who is this here?"
+          },
+          {
+            "speaker": "Lena",
+            "target": "Das ist mein Bruder Tim. Er ist Student und sehr lustig.",
+            "spoken": "Das ist mein Bruder Tim. Er ist Student und sehr lustig.",
+            "english": "That's my brother Tim. He's a student and very funny."
+          },
+          {
+            "speaker": "Ben",
+            "target": "Ich habe eine Schwester. Sie heißt Anna und wohnt in Hamburg.",
+            "spoken": "Ich habe eine Schwester. Sie heißt Anna und wohnt in Hamburg.",
+            "english": "I have a sister. Her name is Anna and she lives in Hamburg."
+          },
+          {
+            "speaker": "Lena",
+            "target": "Hast du auch Freunde hier in Berlin?",
+            "spoken": "Hast du auch Freunde hier in Berlin?",
+            "english": "Do you have friends here in Berlin too?"
+          },
+          {
+            "speaker": "Ben",
+            "target": "Ja, viele. Mein bester Freund heißt Jonas.",
+            "spoken": "Ja, viele. Mein bester Freund heißt Jonas.",
+            "english": "Yes, many. My best friend is called Jonas."
+          },
+          {
+            "speaker": "Lena",
+            "target": "Schön. Familie und Freunde sind wichtig.",
+            "spoken": "Schön. Familie und Freunde sind wichtig.",
+            "english": "Nice. Family and friends are important."
+          }
+        ],
+        "vocabThemes": [
+          "family members",
+          "people and professions",
+          "describing people (nett, lustig, jung)",
+          "haben: ich habe, du hast"
+        ],
+        "mission": "Draw or open a family photo and introduce five people in German: name, relation to you, city, and one describing word. Use mein/meine correctly.",
+        "exercises": [
+          {
+            "type": "fill",
+            "prompt": "Complete: Das ist ___ Mutter. (my)",
+            "answer": "meine",
+            "explanation": "die Mutter is feminine, so meine."
+          },
+          {
+            "type": "mcq",
+            "prompt": "Which is correct?",
+            "options": [
+              "mein Schwester",
+              "meine Schwester",
+              "meinen Schwester"
+            ],
+            "answer": "meine Schwester",
+            "explanation": "die Schwester takes meine."
+          },
+          {
+            "type": "order",
+            "prompt": "Put in order: ist / mein / Das / Bruder",
+            "options": [
+              "Das",
+              "ist",
+              "mein",
+              "Bruder"
+            ],
+            "answer": "Das ist mein Bruder.",
+            "explanation": "Das ist + person."
+          },
+          {
+            "type": "register",
+            "prompt": "Ask a stranger about their family politely:",
+            "options": [
+              "Hast du Kinder?",
+              "Haben Sie Kinder?",
+              "Du hast Kinder?"
+            ],
+            "answer": "Haben Sie Kinder?",
+            "explanation": "Formal Sie takes haben Sie."
+          },
+          {
+            "type": "nativeChoice",
+            "prompt": "Someone shows a photo. Natural question:",
+            "options": [
+              "Wer ist das?",
+              "Was ist das Name?",
+              "Wo ist das Mensch?"
+            ],
+            "answer": "Wer ist das?",
+            "explanation": "Wer asks 'who' for people."
+          },
+          {
+            "type": "fill",
+            "prompt": "Complete: Ich ___ eine Schwester. (have)",
+            "answer": "habe",
+            "explanation": "ich habe = I have."
+          }
+        ]
+      },
+      {
+        "slug": "de-a1-3-home-routine",
+        "level": "A1",
+        "title": "Home and daily routine",
+        "canDo": "I can describe my home and say what I do each day and at what time.",
+        "story": "Lena invites Ben to see her small new flat. She explains her morning routine before work, and Ben laughs because his routine is almost the same — except he never makes his bed.",
+        "grammar": {
+          "title": "Present tense and separable verbs (aufstehen)",
+          "plainEnglish": "Regular verbs add endings: ich wohne, du wohnst, er wohnt. Some verbs split in a sentence: aufstehen (to get up) becomes Ich stehe um sieben Uhr auf — the auf goes to the end. Times use um: um sieben Uhr. Days use am: am Montag. Put time early for natural German: Morgens trinke ich Kaffee. The verb still stays in second place.",
+          "examples": [
+            {
+              "target": "Ich stehe um sieben Uhr auf.",
+              "english": "I get up at seven o'clock."
+            },
+            {
+              "target": "Morgens trinke ich Kaffee.",
+              "english": "In the morning I drink coffee."
+            },
+            {
+              "target": "Die Küche ist klein.",
+              "english": "The kitchen is small."
+            },
+            {
+              "target": "Am Montag arbeite ich.",
+              "english": "On Monday I work."
+            }
+          ]
+        },
+        "dialogue": [
+          {
+            "speaker": "Lena",
+            "target": "Willkommen! Das ist meine Wohnung. Sie ist klein, aber hell.",
+            "spoken": "Willkommen! Das ist meine Wohnung. Sie ist klein, aber hell.",
+            "english": "Welcome! This is my flat. It's small but bright."
+          },
+          {
+            "speaker": "Ben",
+            "target": "Schön! Wo ist die Küche?",
+            "spoken": "Schön! Wo ist die Küche?",
+            "english": "Nice! Where is the kitchen?"
+          },
+          {
+            "speaker": "Lena",
+            "target": "Hier links. Morgens stehe ich um sechs Uhr auf und trinke Kaffee.",
+            "spoken": "Hier links. Morgens stehe ich um sechs Uhr auf und trinke Kaffee.",
+            "english": "Here on the left. In the morning I get up at six and drink coffee."
+          },
+          {
+            "speaker": "Ben",
+            "target": "Um sechs? Ich stehe um sieben auf und frühstücke schnell.",
+            "spoken": "Um sechs? Ich stehe um sieben auf und frühstücke schnell.",
+            "english": "At six? I get up at seven and have breakfast quickly."
+          },
+          {
+            "speaker": "Lena",
+            "target": "Dann fahre ich mit dem Fahrrad zur Arbeit.",
+            "spoken": "Dann fahre ich mit dem Fahrrad zur Arbeit.",
+            "english": "Then I cycle to work."
+          },
+          {
+            "speaker": "Ben",
+            "target": "Ich fahre mit der U-Bahn. Abends koche ich zu Hause.",
+            "spoken": "Ich fahre mit der U-Bahn. Abends koche ich zu Hause.",
+            "english": "I take the underground. In the evening I cook at home."
+          },
+          {
+            "speaker": "Lena",
+            "target": "Ich auch. Zu Hause ist es am besten.",
+            "spoken": "Ich auch. Zu Hause ist es am besten.",
+            "english": "Me too. Home is best."
+          }
+        ],
+        "vocabThemes": [
+          "rooms and furniture",
+          "daily routine verbs",
+          "times and days of the week",
+          "transport to work/school"
+        ],
+        "mission": "Describe your real day in eight German sentences with times: get up, breakfast, travel, work/study, lunch, evening, sleep. Say it aloud twice.",
+        "exercises": [
+          {
+            "type": "fill",
+            "prompt": "Complete: Ich stehe um sieben Uhr ___. (aufstehen)",
+            "answer": "auf",
+            "explanation": "Separable verb: auf goes to the end."
+          },
+          {
+            "type": "mcq",
+            "prompt": "Which sentence is correct?",
+            "options": [
+              "Ich aufstehe um sieben.",
+              "Ich stehe um sieben auf.",
+              "Auf ich stehe sieben."
+            ],
+            "answer": "Ich stehe um sieben auf.",
+            "explanation": "The prefix auf moves to the end."
+          },
+          {
+            "type": "order",
+            "prompt": "Put in order: trinke / Morgens / Kaffee / ich",
+            "options": [
+              "Morgens",
+              "trinke",
+              "ich",
+              "Kaffee"
+            ],
+            "answer": "Morgens trinke ich Kaffee.",
+            "explanation": "Time first, verb second, then subject."
+          },
+          {
+            "type": "nativeChoice",
+            "prompt": "Ben asks about your morning. Natural answer:",
+            "options": [
+              "Ich frühstücke um acht Uhr.",
+              "Ich bin Frühstück acht.",
+              "Frühstück ich Uhr acht."
+            ],
+            "answer": "Ich frühstücke um acht Uhr.",
+            "explanation": "Use um + time."
+          },
+          {
+            "type": "mcq",
+            "prompt": "'Die Küche' means:",
+            "options": [
+              "the bedroom",
+              "the kitchen",
+              "the bathroom"
+            ],
+            "answer": "the kitchen",
+            "explanation": "Küche = kitchen."
+          },
+          {
+            "type": "register",
+            "prompt": "Invite your teacher in politely:",
+            "options": [
+              "Komm rein!",
+              "Kommen Sie herein, bitte.",
+              "Du kommst rein."
+            ],
+            "answer": "Kommen Sie herein, bitte.",
+            "explanation": "Formal imperative uses Sie."
+          }
+        ]
+      },
+      {
+        "slug": "de-a1-4-food",
+        "level": "A1",
+        "title": "Food and shopping",
+        "canDo": "I can order food and drink, ask prices, and buy simple things in a shop.",
+        "story": "On Saturday Lena and Ben go to the market together. Lena buys bread, cheese and apples, and Ben orders coffee for them both at a small café. Lena practises asking prices without switching to English.",
+        "grammar": {
+          "title": "möchte (would like) and einen/eine/ein",
+          "plainEnglish": "Ich möchte means 'I would like' and is the polite way to order. After möchte, the article changes for masculine nouns: einen Kaffee, but eine Pizza and ein Wasser stay the same. Ask prices with Was kostet das? or Wie viel kostet der Käse? Numbers and euros: drei Euro fünfzig. Always say bitte and danke — small words, big politeness in German shops.",
+          "examples": [
+            {
+              "target": "Ich möchte einen Kaffee, bitte.",
+              "english": "I would like a coffee, please."
+            },
+            {
+              "target": "Ich möchte eine Pizza.",
+              "english": "I would like a pizza."
+            },
+            {
+              "target": "Was kostet das Brot?",
+              "english": "How much is the bread?"
+            },
+            {
+              "target": "Das kostet drei Euro.",
+              "english": "That costs three euros."
+            }
+          ]
+        },
+        "dialogue": [
+          {
+            "speaker": "Lena",
+            "target": "Guten Morgen! Ich möchte ein Brot und Käse, bitte.",
+            "spoken": "Guten Morgen! Ich möchte ein Brot und Käse, bitte.",
+            "english": "Good morning! I'd like a loaf of bread and cheese, please."
+          },
+          {
+            "speaker": "Verkäufer",
+            "target": "Gern. Sonst noch etwas?",
+            "spoken": "Gern. Sonst noch etwas?",
+            "english": "Gladly. Anything else?"
+          },
+          {
+            "speaker": "Lena",
+            "target": "Ja, vier Äpfel, bitte. Was kostet das zusammen?",
+            "spoken": "Ja, vier Äpfel, bitte. Was kostet das zusammen?",
+            "english": "Yes, four apples, please. How much is that altogether?"
+          },
+          {
+            "speaker": "Verkäufer",
+            "target": "Das macht sechs Euro fünfzig.",
+            "spoken": "Das macht sechs Euro fünfzig.",
+            "english": "That's six euros fifty."
+          },
+          {
+            "speaker": "Ben",
+            "target": "Und ich möchte zwei Kaffee, bitte. Mit Milch.",
+            "spoken": "Und ich möchte zwei Kaffee, bitte. Mit Milch.",
+            "english": "And I'd like two coffees, please. With milk."
+          },
+          {
+            "speaker": "Lena",
+            "target": "Danke, Ben. Der Kaffee hier ist wirklich gut.",
+            "spoken": "Danke, Ben. Der Kaffee hier ist wirklich gut.",
+            "english": "Thanks, Ben. The coffee here is really good."
+          },
+          {
+            "speaker": "Ben",
+            "target": "Ja! Am Samstag kommen wir wieder.",
+            "spoken": "Ja! Am Samstag kommen wir wieder.",
+            "english": "Yes! We'll come again on Saturday."
+          }
+        ],
+        "vocabThemes": [
+          "food and drinks",
+          "numbers and prices in euros",
+          "in a café and at the market",
+          "bitte, danke, gern"
+        ],
+        "mission": "Go to a real or imaginary café and order three things in German, ask the price, pay, and thank the staff. Record yourself doing the whole scene.",
+        "exercises": [
+          {
+            "type": "fill",
+            "prompt": "Complete: Ich möchte ___ Kaffee, bitte. (a)",
+            "answer": "einen",
+            "explanation": "der Kaffee is masculine: einen after möchte."
+          },
+          {
+            "type": "mcq",
+            "prompt": "Which is the polite way to order?",
+            "options": [
+              "Ich will Kaffee!",
+              "Ich möchte einen Kaffee, bitte.",
+              "Gib Kaffee."
+            ],
+            "answer": "Ich möchte einen Kaffee, bitte.",
+            "explanation": "möchte + bitte is polite."
+          },
+          {
+            "type": "nativeChoice",
+            "prompt": "The seller asks 'Sonst noch etwas?' You are done. Say:",
+            "options": [
+              "Nein danke, das ist alles.",
+              "Ja, nein.",
+              "Alles gut Geld."
+            ],
+            "answer": "Nein danke, das ist alles.",
+            "explanation": "A natural closing phrase."
+          },
+          {
+            "type": "order",
+            "prompt": "Put in order: kostet / Was / das / Brot",
+            "options": [
+              "Was",
+              "kostet",
+              "das",
+              "Brot"
+            ],
+            "answer": "Was kostet das Brot?",
+            "explanation": "Question word, then verb."
+          },
+          {
+            "type": "mcq",
+            "prompt": "'Vier Äpfel' means:",
+            "options": [
+              "four apples",
+              "for apples",
+              "five apples"
+            ],
+            "answer": "four apples",
+            "explanation": "vier = four, Äpfel = apples."
+          },
+          {
+            "type": "register",
+            "prompt": "Ask a shop assistant the price politely:",
+            "options": [
+              "Was kostet das?",
+              "Kostet was, du?",
+              "Preis!"
+            ],
+            "answer": "Was kostet das?",
+            "explanation": "Simple and polite with bitte/danke around it."
+          }
+        ]
+      },
+      {
+        "slug": "de-a1-5-city",
+        "level": "A1",
+        "title": "City and transport",
+        "canDo": "I can ask where places are, understand simple directions, and talk about transport.",
+        "story": "Lena needs to find the main station and Ben shows her the way through their neighbourhood. They pass the pharmacy, the park and a bus stop, and Lena notes every new street word in her phone.",
+        "grammar": {
+          "title": "wo/wohin and mit dem / mit der",
+          "plainEnglish": "Wo asks where something is: Wo ist der Bahnhof? Wohin asks where someone is going: Wohin fährst du? For transport, mit means 'by/with' and the article changes: mit dem Bus, mit dem Zug (masculine/neuter), but mit der U-Bahn (feminine). Directions: links (left), rechts (right), geradeaus (straight ahead). In der Nähe means nearby — a very useful phrase.",
+          "examples": [
+            {
+              "target": "Wo ist der Bahnhof?",
+              "english": "Where is the station?"
+            },
+            {
+              "target": "Ich fahre mit dem Bus.",
+              "english": "I go by bus."
+            },
+            {
+              "target": "Sie fährt mit der U-Bahn.",
+              "english": "She goes by underground."
+            },
+            {
+              "target": "Gehen Sie geradeaus.",
+              "english": "Go straight ahead. (formal)"
+            }
+          ]
+        },
+        "dialogue": [
+          {
+            "speaker": "Lena",
+            "target": "Entschuldigung, Ben — wo ist der Hauptbahnhof?",
+            "spoken": "Entschuldigung, Ben — wo ist der Hauptbahnhof?",
+            "english": "Excuse me, Ben — where is the main station?"
+          },
+          {
+            "speaker": "Ben",
+            "target": "Nicht weit. Geh hier geradeaus und dann links.",
+            "spoken": "Nicht weit. Geh hier geradeaus und dann links.",
+            "english": "Not far. Go straight ahead here and then left."
+          },
+          {
+            "speaker": "Lena",
+            "target": "Und wo ist eine Apotheke? Ich brauche etwas.",
+            "spoken": "Und wo ist eine Apotheke? Ich brauche etwas.",
+            "english": "And where is a pharmacy? I need something."
+          },
+          {
+            "speaker": "Ben",
+            "target": "Die Apotheke ist neben dem Park, gegenüber vom Café.",
+            "spoken": "Die Apotheke ist neben dem Park, gegenüber vom Café.",
+            "english": "The pharmacy is next to the park, opposite the café."
+          },
+          {
+            "speaker": "Lena",
+            "target": "Fährst du mit dem Bus zur Arbeit?",
+            "spoken": "Fährst du mit dem Bus zur Arbeit?",
+            "english": "Do you go to work by bus?"
+          },
+          {
+            "speaker": "Ben",
+            "target": "Nein, mit der U-Bahn. Das ist schneller.",
+            "spoken": "Nein, mit der U-Bahn. Das ist schneller.",
+            "english": "No, by underground. That's faster."
+          },
+          {
+            "speaker": "Lena",
+            "target": "Gut zu wissen. Danke für deine Hilfe!",
+            "spoken": "Gut zu wissen. Danke für deine Hilfe!",
+            "english": "Good to know. Thanks for your help!"
+          }
+        ],
+        "vocabThemes": [
+          "places in the city",
+          "directions: links, rechts, geradeaus",
+          "transport: Bus, Zug, U-Bahn, Fahrrad",
+          "neben, gegenüber, in der Nähe"
+        ],
+        "mission": "Give directions from your home to a real place nearby in German: start point, two turns, one landmark, and how long it takes.",
+        "exercises": [
+          {
+            "type": "fill",
+            "prompt": "Complete: Ich fahre mit ___ Bus. (the)",
+            "answer": "dem",
+            "explanation": "der Bus → mit dem Bus."
+          },
+          {
+            "type": "fill",
+            "prompt": "Complete: Sie fährt mit ___ U-Bahn. (the)",
+            "answer": "der",
+            "explanation": "die U-Bahn → mit der U-Bahn."
+          },
+          {
+            "type": "mcq",
+            "prompt": "'Geradeaus' means:",
+            "options": [
+              "left",
+              "right",
+              "straight ahead"
+            ],
+            "answer": "straight ahead",
+            "explanation": "geradeaus = straight on."
+          },
+          {
+            "type": "order",
+            "prompt": "Put in order: ist / Wo / der / Bahnhof",
+            "options": [
+              "Wo",
+              "ist",
+              "der",
+              "Bahnhof"
+            ],
+            "answer": "Wo ist der Bahnhof?",
+            "explanation": "Wo + verb + subject."
+          },
+          {
+            "type": "register",
+            "prompt": "Ask a stranger for directions politely:",
+            "options": [
+              "Wo Bahnhof?",
+              "Entschuldigung, wo ist der Bahnhof?",
+              "Sag mir Bahnhof!"
+            ],
+            "answer": "Entschuldigung, wo ist der Bahnhof?",
+            "explanation": "Entschuldigung softens the question."
+          },
+          {
+            "type": "nativeChoice",
+            "prompt": "Ben says the station is 'nicht weit'. He means:",
+            "options": [
+              "It is very far.",
+              "It is not far.",
+              "It is closed."
+            ],
+            "answer": "It is not far.",
+            "explanation": "weit = far; nicht weit = not far."
+          }
+        ]
+      },
+      {
+        "slug": "de-a1-6-leisure",
+        "level": "A1",
+        "title": "Leisure, weather and time",
+        "canDo": "I can talk about hobbies, free time, the weather, and make simple plans with times and days.",
+        "story": "It is a sunny Sunday and Lena and Ben plan a picnic in the park. They talk about hobbies — Lena loves music and reading, Ben plays football — and agree to meet at three o'clock.",
+        "grammar": {
+          "title": "können/wollen + infinitive; es ist + weather",
+          "plainEnglish": "Modal verbs like können (can) and wollen (want to) send the main verb to the end as an infinitive: Ich kann gut kochen. Wir wollen am Sonntag Fußball spielen. Weather uses es: Es ist sonnig, Es regnet, Es ist kalt. Free time: in meiner Freizeit. Making plans: Hast du am Samstag Zeit? Treffen wir uns um drei Uhr?",
+          "examples": [
+            {
+              "target": "Ich kann gut kochen.",
+              "english": "I can cook well."
+            },
+            {
+              "target": "Wir wollen Fußball spielen.",
+              "english": "We want to play football."
+            },
+            {
+              "target": "Es ist sonnig und warm.",
+              "english": "It is sunny and warm."
+            },
+            {
+              "target": "Hast du am Samstag Zeit?",
+              "english": "Do you have time on Saturday?"
+            }
+          ]
+        },
+        "dialogue": [
+          {
+            "speaker": "Ben",
+            "target": "Heute ist es sonnig und warm. Perfekt für den Park!",
+            "spoken": "Heute ist es sonnig und warm. Perfekt für den Park!",
+            "english": "Today it's sunny and warm. Perfect for the park!"
+          },
+          {
+            "speaker": "Lena",
+            "target": "Ja! Ich möchte ein Picknick machen. Hast du Zeit?",
+            "spoken": "Ja! Ich möchte ein Picknick machen. Hast du Zeit?",
+            "english": "Yes! I'd like to have a picnic. Do you have time?"
+          },
+          {
+            "speaker": "Ben",
+            "target": "Gern. Treffen wir uns um drei Uhr am Park?",
+            "spoken": "Gern. Treffen wir uns um drei Uhr am Park?",
+            "english": "Gladly. Shall we meet at three o'clock at the park?"
+          },
+          {
+            "speaker": "Lena",
+            "target": "Gut. In meiner Freizeit lese ich gern und höre Musik.",
+            "spoken": "Gut. In meiner Freizeit lese ich gern und höre Musik.",
+            "english": "Good. In my free time I like reading and listening to music."
+          },
+          {
+            "speaker": "Ben",
+            "target": "Ich spiele Fußball und kann auch gut kochen.",
+            "spoken": "Ich spiele Fußball und kann auch gut kochen.",
+            "english": "I play football and can cook well too."
+          },
+          {
+            "speaker": "Lena",
+            "target": "Dann bringst du das Essen und ich bringe Getränke.",
+            "spoken": "Dann bringst du das Essen und ich bringe Getränke.",
+            "english": "Then you bring the food and I'll bring drinks."
+          },
+          {
+            "speaker": "Ben",
+            "target": "Abgemacht! Bis um drei.",
+            "spoken": "Abgemacht! Bis um drei.",
+            "english": "Agreed! See you at three."
+          }
+        ],
+        "vocabThemes": [
+          "hobbies and free time",
+          "weather words",
+          "days, times and plans",
+          "gern + verb (like doing)"
+        ],
+        "mission": "Invite a friend to a real activity in German: say the day, time, place, weather hope, and what each person brings. Accept or decline politely too.",
+        "exercises": [
+          {
+            "type": "fill",
+            "prompt": "Complete: Ich ___ gut kochen. (can)",
+            "answer": "kann",
+            "explanation": "ich kann = I can; kochen goes to the end."
+          },
+          {
+            "type": "order",
+            "prompt": "Put in order: wollen / Wir / spielen / Fußball",
+            "options": [
+              "Wir",
+              "wollen",
+              "Fußball",
+              "spielen"
+            ],
+            "answer": "Wir wollen Fußball spielen.",
+            "explanation": "Modal verb second, infinitive last."
+          },
+          {
+            "type": "mcq",
+            "prompt": "'Es regnet' means:",
+            "options": [
+              "It is sunny.",
+              "It is raining.",
+              "It is snowing."
+            ],
+            "answer": "It is raining.",
+            "explanation": "regnen = to rain."
+          },
+          {
+            "type": "nativeChoice",
+            "prompt": "You like reading. Natural German:",
+            "options": [
+              "Ich lese gern.",
+              "Ich gern lese Buch.",
+              "Gern ich bin lesen."
+            ],
+            "answer": "Ich lese gern.",
+            "explanation": "gern after the verb = like doing."
+          },
+          {
+            "type": "mcq",
+            "prompt": "How do you ask 'Do you have time on Saturday?' (friendly)",
+            "options": [
+              "Hast du am Samstag Zeit?",
+              "Haben Zeit Samstag du?",
+              "Zeit du Samstag hast?"
+            ],
+            "answer": "Hast du am Samstag Zeit?",
+            "explanation": "hast du + am Samstag + Zeit."
+          },
+          {
+            "type": "register",
+            "prompt": "Invite your teacher to an event politely:",
+            "options": [
+              "Kommst du Samstag?",
+              "Haben Sie am Samstag Zeit?",
+              "Du hast Zeit?"
+            ],
+            "answer": "Haben Sie am Samstag Zeit?",
+            "explanation": "Formal Sie form."
+          }
+        ]
+      },
+      {
+        "slug": "de-a1-7-health",
+        "level": "A1",
+        "title": "Health and body",
+        "canDo": "I can say how I feel, name body parts, and explain simple health problems at the pharmacy or doctor.",
+        "story": "After the picnic Ben wakes up with a headache and a sore throat. Lena goes with him to the pharmacy, where he explains his symptoms politely and buys medicine.",
+        "grammar": {
+          "title": "Mir tut ... weh; ich habe + symptom",
+          "plainEnglish": "For pain, German says literally 'to me hurts the head': Mir tut der Kopf weh. For plural body parts: Mir tun die Füße weh. Many symptoms use haben: Ich habe Fieber, Ich habe Husten, Ich bin müde/krank. At the pharmacy, start with Ich brauche etwas gegen Kopfschmerzen (something for a headache). Rest advice: Sie müssen viel schlafen und Wasser trinken.",
+          "examples": [
+            {
+              "target": "Mir tut der Kopf weh.",
+              "english": "My head hurts."
+            },
+            {
+              "target": "Mir tun die Füße weh.",
+              "english": "My feet hurt."
+            },
+            {
+              "target": "Ich habe Fieber.",
+              "english": "I have a fever."
+            },
+            {
+              "target": "Ich brauche etwas gegen Husten.",
+              "english": "I need something for a cough."
+            }
+          ]
+        },
+        "dialogue": [
+          {
+            "speaker": "Ben",
+            "target": "Mir geht es nicht gut. Mir tut der Kopf weh.",
+            "spoken": "Mir geht es nicht gut. Mir tut der Kopf weh.",
+            "english": "I don't feel well. My head hurts."
+          },
+          {
+            "speaker": "Lena",
+            "target": "Oh nein. Hast du auch Fieber?",
+            "spoken": "Oh nein. Hast du auch Fieber?",
+            "english": "Oh no. Do you have a fever too?"
+          },
+          {
+            "speaker": "Ben",
+            "target": "Ein bisschen. Und mein Hals tut auch weh.",
+            "spoken": "Ein bisschen. Und mein Hals tut auch weh.",
+            "english": "A little. And my throat hurts too."
+          },
+          {
+            "speaker": "Lena",
+            "target": "Komm, wir gehen zur Apotheke.",
+            "spoken": "Komm, wir gehen zur Apotheke.",
+            "english": "Come on, we'll go to the pharmacy."
+          },
+          {
+            "speaker": "Ben",
+            "target": "Guten Tag, ich brauche etwas gegen Kopfschmerzen, bitte.",
+            "spoken": "Guten Tag, ich brauche etwas gegen Kopfschmerzen, bitte.",
+            "english": "Hello, I need something for a headache, please."
+          },
+          {
+            "speaker": "Apothekerin",
+            "target": "Nehmen Sie diese Tabletten und trinken Sie viel Wasser.",
+            "spoken": "Nehmen Sie diese Tabletten und trinken Sie viel Wasser.",
+            "english": "Take these tablets and drink lots of water."
+          },
+          {
+            "speaker": "Lena",
+            "target": "Und heute ruhst du dich aus, Ben.",
+            "spoken": "Und heute ruhst du dich aus, Ben.",
+            "english": "And today you rest, Ben."
+          }
+        ],
+        "vocabThemes": [
+          "body parts",
+          "symptoms: Fieber, Husten, Schmerzen",
+          "at the pharmacy and doctor",
+          "feeling well/unwell"
+        ],
+        "mission": "Role-play a pharmacy visit: greet, explain two symptoms, ask for medicine, understand one instruction, pay and say goodbye.",
+        "exercises": [
+          {
+            "type": "fill",
+            "prompt": "Complete: Mir ___ der Kopf weh. (hurts, singular)",
+            "answer": "tut",
+            "explanation": "Singular body part: tut ... weh."
+          },
+          {
+            "type": "fill",
+            "prompt": "Complete: Mir ___ die Füße weh. (hurt, plural)",
+            "answer": "tun",
+            "explanation": "Plural body parts: tun ... weh."
+          },
+          {
+            "type": "mcq",
+            "prompt": "'Ich habe Fieber' means:",
+            "options": [
+              "I am hungry.",
+              "I have a fever.",
+              "I am tired."
+            ],
+            "answer": "I have a fever.",
+            "explanation": "Fieber = fever."
+          },
+          {
+            "type": "nativeChoice",
+            "prompt": "At the pharmacy, natural request:",
+            "options": [
+              "Ich brauche etwas gegen Husten, bitte.",
+              "Gib Husten Medizin schnell.",
+              "Husten ich brauche Geld."
+            ],
+            "answer": "Ich brauche etwas gegen Husten, bitte.",
+            "explanation": "etwas gegen + symptom."
+          },
+          {
+            "type": "register",
+            "prompt": "The pharmacist advises you formally. Which fits?",
+            "options": [
+              "Trink Wasser!",
+              "Trinken Sie viel Wasser.",
+              "Du trinkst Wasser."
+            ],
+            "answer": "Trinken Sie viel Wasser.",
+            "explanation": "Formal imperative with Sie."
+          },
+          {
+            "type": "order",
+            "prompt": "Put in order: geht / Mir / gut / es / nicht",
+            "options": [
+              "Mir",
+              "geht",
+              "es",
+              "nicht",
+              "gut"
+            ],
+            "answer": "Mir geht es nicht gut.",
+            "explanation": "Fixed phrase for feeling unwell."
+          }
+        ]
+      },
+      {
+        "slug": "de-a1-8-review",
+        "level": "A1",
+        "title": "A1 review and mock test",
+        "canDo": "I can handle a full A1 conversation: introduce myself, talk about family, routine, food, city, plans and health.",
+        "story": "Lena and Ben look back on their first months as neighbours. Lena can now shop, travel and chat in German without help. They celebrate with coffee at their market café and plan a trip together.",
+        "grammar": {
+          "title": "Review: W-questions and verb-second order",
+          "plainEnglish": "A1 German rests on a few strong patterns. Questions start with wer, was, wo, woher, wann, wie, warum, then the verb: Wo wohnst du? Statements keep the verb second: Heute lerne ich Deutsch. Modals and separable verbs send a piece to the end: Ich will Deutsch lernen; Ich stehe früh auf. If you can do these calmly with bitte, danke and Sie/du correctly, you are ready for A2.",
+          "examples": [
+            {
+              "target": "Woher kommst du und wo wohnst du?",
+              "english": "Where do you come from and where do you live?"
+            },
+            {
+              "target": "Heute lerne ich Deutsch.",
+              "english": "Today I am learning German."
+            },
+            {
+              "target": "Ich will gut Deutsch sprechen.",
+              "english": "I want to speak German well."
+            },
+            {
+              "target": "Können Sie das wiederholen, bitte?",
+              "english": "Can you repeat that, please? (formal)"
+            }
+          ]
+        },
+        "dialogue": [
+          {
+            "speaker": "Ben",
+            "target": "Lena, dein Deutsch ist jetzt wirklich gut!",
+            "spoken": "Lena, dein Deutsch ist jetzt wirklich gut!",
+            "english": "Lena, your German is really good now!"
+          },
+          {
+            "speaker": "Lena",
+            "target": "Danke! Ich kann einkaufen, fahren und mit Leuten sprechen.",
+            "spoken": "Danke! Ich kann einkaufen, fahren und mit Leuten sprechen.",
+            "english": "Thanks! I can shop, travel and talk with people."
+          },
+          {
+            "speaker": "Ben",
+            "target": "Was machst du am Wochenende?",
+            "spoken": "Was machst du am Wochenende?",
+            "english": "What are you doing at the weekend?"
+          },
+          {
+            "speaker": "Lena",
+            "target": "Am Samstag besuche ich meine Familie in München.",
+            "spoken": "Am Samstag besuche ich meine Familie in München.",
+            "english": "On Saturday I'm visiting my family in Munich."
+          },
+          {
+            "speaker": "Ben",
+            "target": "Und am Sonntag? Hast du Zeit für einen Kaffee?",
+            "spoken": "Und am Sonntag? Hast du Zeit für einen Kaffee?",
+            "english": "And on Sunday? Do you have time for a coffee?"
+          },
+          {
+            "speaker": "Lena",
+            "target": "Gern! Um elf Uhr im Café am Markt.",
+            "spoken": "Gern! Um elf Uhr im Café am Markt.",
+            "english": "Gladly! At eleven o'clock at the café by the market."
+          },
+          {
+            "speaker": "Ben",
+            "target": "Perfekt. Bis Sonntag, Lena!",
+            "spoken": "Perfekt. Bis Sonntag, Lena!",
+            "english": "Perfect. See you Sunday, Lena!"
+          }
+        ],
+        "vocabThemes": [
+          "full A1 review: identity, family, home",
+          "food, city, leisure, health",
+          "mock speaking and listening",
+          "survival phrases for help"
+        ],
+        "mission": "Mock test: record a two-minute German monologue covering who you are, family, routine, food you like, your city, weekend plans and how you feel today. Then answer five surprise questions from a partner.",
+        "exercises": [
+          {
+            "type": "mcq",
+            "prompt": "Mock: 'Woher kommst du?' — best answer:",
+            "options": [
+              "Ich komme aus Indien.",
+              "Ich wohne gut.",
+              "Ich heiße Indien."
+            ],
+            "answer": "Ich komme aus Indien.",
+            "explanation": "Origin: aus + country."
+          },
+          {
+            "type": "fill",
+            "prompt": "Mock: Ich stehe um sechs Uhr ___ . (aufstehen)",
+            "answer": "auf",
+            "explanation": "Separable prefix at the end."
+          },
+          {
+            "type": "order",
+            "prompt": "Mock order: will / Ich / lernen / Deutsch",
+            "options": [
+              "Ich",
+              "will",
+              "Deutsch",
+              "lernen"
+            ],
+            "answer": "Ich will Deutsch lernen.",
+            "explanation": "Modal + infinitive at end."
+          },
+          {
+            "type": "register",
+            "prompt": "Mock: ask a stranger to repeat, politely:",
+            "options": [
+              "Wiederhol das!",
+              "Können Sie das wiederholen, bitte?",
+              "Was? Sag nochmal du."
+            ],
+            "answer": "Können Sie das wiederholen, bitte?",
+            "explanation": "Formal, polite survival phrase."
+          },
+          {
+            "type": "nativeChoice",
+            "prompt": "Mock: natural way to order coffee:",
+            "options": [
+              "Ich möchte einen Kaffee, bitte.",
+              "Kaffee geben mir jetzt.",
+              "Ich bin Kaffee möchte."
+            ],
+            "answer": "Ich möchte einen Kaffee, bitte.",
+            "explanation": "möchte + einen + bitte."
+          },
+          {
+            "type": "mcq",
+            "prompt": "Mock: 'Mir tut der Hals weh' means:",
+            "options": [
+              "My throat hurts.",
+              "I am hungry.",
+              "My hand is fine."
+            ],
+            "answer": "My throat hurts.",
+            "explanation": "der Hals = throat/neck."
+          }
+        ]
+      }
+    ]
+  },
+  "fr": {
+    "preA1": [
+      {
+        "slug": "fr-pre-sounds",
+        "title": "French sounds: silent letters and nasals",
+        "body": "French spelling hides some sounds and adds others. Final consonants are often silent: vous sounds like 'voo', and merci has no silent trap but Paris ends without the S. The combinations an, en, on and in can be nasal vowels, made partly through the nose: bon, vin, dans. The letter U is tight and forward, different from OU, which sounds like 'oo'. The French R is soft in the throat. Learn these sounds first, listen a lot, and do not read French with English letter rules.",
+        "examples": [
+          {
+            "target": "vous",
+            "english": "you (formal/plural)",
+            "note": "final s is silent"
+          },
+          {
+            "target": "Paris",
+            "english": "Paris",
+            "note": "final s is silent"
+          },
+          {
+            "target": "bon / vin / dans",
+            "english": "good / wine / in",
+            "note": "nasal vowels"
+          },
+          {
+            "target": "tu / tout",
+            "english": "you / everything",
+            "note": "u is tight; ou = 'oo'"
+          },
+          {
+            "target": "merci",
+            "english": "thank you",
+            "note": "soft throat R"
+          }
+        ],
+        "practice": [
+          {
+            "prompt": "Is the final s in 'vous' pronounced?",
+            "answer": "No, it is silent."
+          },
+          {
+            "prompt": "Which word has the 'oo' sound: tu or tout?",
+            "answer": "tout"
+          },
+          {
+            "prompt": "Read aloud: bon, vin, dans",
+            "answer": "Say them with nasal vowels, not a hard n."
+          }
+        ]
+      },
+      {
+        "slug": "fr-pre-gender",
+        "title": "Gender is part of the noun",
+        "body": "Every French noun is masculine or feminine. There is no neuter. Learn the noun together with its article: le livre, la table, un café, une maison. Endings can hint — many words ending in -e are feminine — but there are exceptions, so the chunk matters more than the rule. In the plural, le and la both become les, and un and une become des. Adjectives also change to match: un petit livre, une petite maison. Say the whole chunk aloud every time.",
+        "examples": [
+          {
+            "target": "le livre",
+            "english": "the book",
+            "note": "masculine"
+          },
+          {
+            "target": "la table",
+            "english": "the table",
+            "note": "feminine"
+          },
+          {
+            "target": "un café",
+            "english": "a coffee",
+            "note": "masculine"
+          },
+          {
+            "target": "une maison",
+            "english": "a house",
+            "note": "feminine"
+          },
+          {
+            "target": "les livres",
+            "english": "the books",
+            "note": "plural: les for both genders"
+          }
+        ],
+        "practice": [
+          {
+            "prompt": "Learn as a chunk: ___ maison (the house)",
+            "answer": "la maison"
+          },
+          {
+            "prompt": "Learn as a chunk: ___ café (a coffee)",
+            "answer": "un café"
+          },
+          {
+            "prompt": "What is the plural of le and la?",
+            "answer": "les"
+          }
+        ]
+      },
+      {
+        "slug": "fr-pre-tu-vous",
+        "title": "tu or vous: friendly or formal?",
+        "body": "French has two words for 'you'. Use tu with friends, family, children, students and people you know well. Use vous with strangers, older people, officials, teachers, customers, and always for more than one person. The verb changes too: tu es, but vous êtes. In a shop or office, vous is the safe, polite start. If someone uses tu with you and the setting is casual, you can usually answer with tu. Choosing well is part of sounding natural and respectful in French.",
+        "examples": [
+          {
+            "target": "Comment tu t'appelles ?",
+            "english": "What's your name? (friendly)",
+            "note": "to a friend"
+          },
+          {
+            "target": "Comment vous appelez-vous ?",
+            "english": "What's your name? (formal)",
+            "note": "to a stranger or official"
+          },
+          {
+            "target": "Tu es prêt ?",
+            "english": "Are you ready? (friendly)",
+            "note": "tu + es"
+          },
+          {
+            "target": "Vous êtes prêt ?",
+            "english": "Are you ready? (formal)",
+            "note": "vous + êtes"
+          }
+        ],
+        "practice": [
+          {
+            "prompt": "A close friend: tu or vous?",
+            "answer": "tu"
+          },
+          {
+            "prompt": "A shop assistant you don't know: tu or vous?",
+            "answer": "vous"
+          },
+          {
+            "prompt": "Two people together: tu or vous?",
+            "answer": "vous"
+          }
+        ]
+      },
+      {
+        "slug": "fr-pre-typing",
+        "title": "Typing accents: é, è, à, ç",
+        "body": "Accents are part of French spelling and can change meaning: ou means 'or', où means 'where'; a means 'has', à means 'to/at'. The common marks are é (café), è (très), ê (être), à (à Paris), ù (où) and ç (français), which sounds like s. On a phone, hold the letter to choose the accent. On a computer, add a French keyboard or copy from the lesson. Do not drop accents in writing; French readers notice, and some words become different words.",
+        "examples": [
+          {
+            "target": "un café",
+            "english": "a coffee",
+            "note": "é sounds like 'ay'"
+          },
+          {
+            "target": "très bien",
+            "english": "very well",
+            "note": "è is open"
+          },
+          {
+            "target": "à Paris",
+            "english": "in/to Paris",
+            "note": "à is not a (has)"
+          },
+          {
+            "target": "français",
+            "english": "French",
+            "note": "ç sounds like s"
+          },
+          {
+            "target": "où ?",
+            "english": "where?",
+            "note": "ù only in où"
+          }
+        ],
+        "practice": [
+          {
+            "prompt": "Write 'coffee' with its accent",
+            "answer": "café"
+          },
+          {
+            "prompt": "Which means 'where': ou or où?",
+            "answer": "où"
+          },
+          {
+            "prompt": "What sound does ç make in français?",
+            "answer": "An s sound."
+          }
+        ]
+      },
+      {
+        "slug": "fr-pre-study",
+        "title": "How to study: speak aloud, little and often",
+        "body": "French lives in rhythm and linked sounds, so silent reading is not enough. Study a little every day. For each new sentence: listen, pause, repeat aloud at full voice, then say it without looking. Copy the melody of short dialogues, including liaisons where a silent letter links to the next vowel, as in vous avez. Record yourself weekly and compare with the model. Note your repeated mistakes and retest them the next day. Ten spoken minutes daily will build real French faster than rare long sessions.",
+        "examples": [
+          {
+            "target": "Encore une fois, s'il vous plaît.",
+            "english": "Once more, please.",
+            "note": "useful in every lesson"
+          },
+          {
+            "target": "Plus lentement, s'il vous plaît.",
+            "english": "More slowly, please.",
+            "note": "ask without shame"
+          },
+          {
+            "target": "Je pratique tous les jours.",
+            "english": "I practise every day.",
+            "note": "small daily habit"
+          }
+        ],
+        "practice": [
+          {
+            "prompt": "Say aloud three times: Je pratique tous les jours.",
+            "answer": "Je pratique tous les jours. (spoken aloud)"
+          },
+          {
+            "prompt": "How do you ask someone to speak more slowly, politely?",
+            "answer": "Plus lentement, s'il vous plaît."
+          },
+          {
+            "prompt": "What links in 'vous avez'?",
+            "answer": "The s of vous links to avez (liaison)."
+          }
+        ]
+      },
+      {
+        "slug": "fr-pre-grammar-primer",
+        "title": "Grammar in plain English",
+        "body": "Grammar words are labels for jobs in a sentence. A noun is a person, place or thing: Léa, Paris, table. A verb is the action or state: apprendre, être. A pronoun replaces a noun: je, tu, il, elle, nous, vous. An adjective describes: petit, bon, and in French it usually comes after the noun and matches its gender: une maison petite. A normal French statement is subject, verb, then the rest: Je parle français. These few labels make every later explanation in this course easier.",
+        "examples": [
+          {
+            "target": "Léa apprend le français.",
+            "english": "Léa is learning French.",
+            "note": "noun + verb"
+          },
+          {
+            "target": "Je parle français.",
+            "english": "I speak French.",
+            "note": "pronoun + verb"
+          },
+          {
+            "target": "La maison est petite.",
+            "english": "The house is small.",
+            "note": "adjective matches: petite"
+          },
+          {
+            "target": "Nous habitons à Lyon.",
+            "english": "We live in Lyon.",
+            "note": "subject + verb + place"
+          }
+        ],
+        "practice": [
+          {
+            "prompt": "In 'Je parle français', which word is the verb?",
+            "answer": "parle"
+          },
+          {
+            "prompt": "In 'La maison est petite', which word is the adjective?",
+            "answer": "petite"
+          },
+          {
+            "prompt": "Say 'We live in Lyon' in French.",
+            "answer": "Nous habitons à Lyon."
+          }
+        ]
+      }
+    ],
+    "units": [
+      {
+        "slug": "fr-a1-1-identity",
+        "level": "A1",
+        "title": "Identity and greetings",
+        "canDo": "I can greet people, say my name, where I am from and where I live, and ask the same.",
+        "story": "Léa has just moved to Lyon for her studies and meets her neighbour Lucas in the hallway. They introduce themselves and discover they both love coffee. This is the start of their story together in the city.",
+        "grammar": {
+          "title": "être (to be) and s'appeler (to be called)",
+          "plainEnglish": "Je suis means 'I am', tu es is friendly 'you are', and vous êtes is formal or plural 'you are'. For names, French says literally 'I call myself Léa': Je m'appelle Léa. Ask a friend Comment tu t'appelles ? and a stranger Comment vous appelez-vous ? D'où viens-tu ? asks where you come from; Où habites-tu ? asks where you live now. Remember je becomes j' before a vowel: j'habite.",
+          "examples": [
+            {
+              "target": "Je m'appelle Léa.",
+              "english": "My name is Léa."
+            },
+            {
+              "target": "Je viens de France.",
+              "english": "I come from France."
+            },
+            {
+              "target": "J'habite à Lyon.",
+              "english": "I live in Lyon."
+            },
+            {
+              "target": "Comment vous appelez-vous ?",
+              "english": "What is your name? (formal)"
+            }
+          ]
+        },
+        "dialogue": [
+          {
+            "speaker": "Léa",
+            "target": "Bonjour ! Je m'appelle Léa. J'habite ici maintenant.",
+            "spoken": "Bonjour ! Je m'appelle Léa. J'habite ici maintenant.",
+            "english": "Hello! My name is Léa. I live here now."
+          },
+          {
+            "speaker": "Lucas",
+            "target": "Bonjour Léa, moi c'est Lucas. Enchanté ! Tu viens d'où ?",
+            "spoken": "Bonjour Léa, moi c'est Lucas. Enchanté ! Tu viens d'où ?",
+            "english": "Hello Léa, I'm Lucas. Nice to meet you! Where do you come from?"
+          },
+          {
+            "speaker": "Léa",
+            "target": "Je viens de Bordeaux, mais j'étudie à Lyon maintenant. Et toi ?",
+            "spoken": "Je viens de Bordeaux, mais j'étudie à Lyon maintenant. Et toi ?",
+            "english": "I come from Bordeaux, but I study in Lyon now. And you?"
+          },
+          {
+            "speaker": "Lucas",
+            "target": "Je viens de Lille et j'habite ici depuis deux ans.",
+            "spoken": "Je viens de Lille et j'habite ici depuis deux ans.",
+            "english": "I come from Lille and I've lived here for two years."
+          },
+          {
+            "speaker": "Léa",
+            "target": "Super ! Tu parles anglais ?",
+            "spoken": "Super ! Tu parles anglais ?",
+            "english": "Great! Do you speak English?"
+          },
+          {
+            "speaker": "Lucas",
+            "target": "Un peu. Mais on parle français, d'accord ?",
+            "spoken": "Un peu. Mais on parle français, d'accord ?",
+            "english": "A little. But we'll speak French, okay?"
+          },
+          {
+            "speaker": "Léa",
+            "target": "Avec plaisir ! À plus tard, Lucas.",
+            "spoken": "Avec plaisir ! À plus tard, Lucas.",
+            "english": "With pleasure! See you later, Lucas."
+          }
+        ],
+        "vocabThemes": [
+          "greetings and goodbyes",
+          "countries, cities and languages",
+          "jobs and studies",
+          "numbers 0–20"
+        ],
+        "mission": "Introduce yourself to a partner or record a 30-second voice note: greeting, name, origin, city, job/study, one language you speak, and a polite goodbye. Then ask them three questions back.",
+        "exercises": [
+          {
+            "type": "mcq",
+            "prompt": "How do you say 'My name is Léa' naturally?",
+            "options": [
+              "Je m'appelle Léa.",
+              "Je suis appelle Léa.",
+              "Mon nom Léa est."
+            ],
+            "answer": "Je m'appelle Léa.",
+            "explanation": "s'appeler: je m'appelle."
+          },
+          {
+            "type": "fill",
+            "prompt": "Complete: J'___ à Lyon. (live)",
+            "answer": "habite",
+            "explanation": "j'habite = I live; je becomes j' before a vowel."
+          },
+          {
+            "type": "register",
+            "prompt": "You meet an older official. Which is polite?",
+            "options": [
+              "Comment tu t'appelles ?",
+              "Comment vous appelez-vous ?",
+              "Ton nom ?"
+            ],
+            "answer": "Comment vous appelez-vous ?",
+            "explanation": "Use vous with officials and strangers."
+          },
+          {
+            "type": "order",
+            "prompt": "Put in order: viens / Je / de / Bordeaux",
+            "options": [
+              "Je",
+              "viens",
+              "de",
+              "Bordeaux"
+            ],
+            "answer": "Je viens de Bordeaux.",
+            "explanation": "Subject, verb, then de + place."
+          },
+          {
+            "type": "nativeChoice",
+            "prompt": "Lucas asks 'Tu viens d'où ?' Natural answer:",
+            "options": [
+              "J'habite bien.",
+              "Je viens de Lille.",
+              "Je m'appelle Lille."
+            ],
+            "answer": "Je viens de Lille.",
+            "explanation": "d'où asks about origin."
+          },
+          {
+            "type": "mcq",
+            "prompt": "Which means 'Nice to meet you'?",
+            "options": [
+              "À plus tard !",
+              "Enchanté !",
+              "Bonne nuit !"
+            ],
+            "answer": "Enchanté !",
+            "explanation": "Enchanté(e) is the standard phrase."
+          }
+        ]
+      },
+      {
+        "slug": "fr-a1-2-family",
+        "level": "A1",
+        "title": "Family and people",
+        "canDo": "I can talk about my family and friends, say who people are, and describe them simply.",
+        "story": "Léa shows Lucas a photo of her family on her phone. Lucas talks about his sister and his best friend. They learn they both have small families and big groups of friends.",
+        "grammar": {
+          "title": "mon/ma/mes (my) and le, la, les",
+          "plainEnglish": "My is mon for masculine nouns, ma for feminine, and mes for plural: mon père, ma mère, mes parents. Your (friendly) is ton, ta, tes: ton frère, ta sœur. Before a vowel sound, even feminine nouns use mon: mon amie. For 'he/she is', use il est and elle est. Learn people-words with their article: le frère, la sœur, les parents.",
+          "examples": [
+            {
+              "target": "C'est mon frère.",
+              "english": "This is my brother."
+            },
+            {
+              "target": "Ma mère est professeure.",
+              "english": "My mother is a teacher."
+            },
+            {
+              "target": "Ta sœur est gentille.",
+              "english": "Your sister is nice."
+            },
+            {
+              "target": "Il est mon ami.",
+              "english": "He is my friend."
+            }
+          ]
+        },
+        "dialogue": [
+          {
+            "speaker": "Léa",
+            "target": "C'est ma famille. Voici ma mère et mon père.",
+            "spoken": "C'est ma famille. Voici ma mère et mon père.",
+            "english": "This is my family. Here is my mother and my father."
+          },
+          {
+            "speaker": "Lucas",
+            "target": "Et qui est-ce, ici ?",
+            "spoken": "Et qui est-ce, ici ?",
+            "english": "And who is this, here?"
+          },
+          {
+            "speaker": "Léa",
+            "target": "C'est mon frère Hugo. Il est étudiant et très drôle.",
+            "spoken": "C'est mon frère Hugo. Il est étudiant et très drôle.",
+            "english": "That's my brother Hugo. He's a student and very funny."
+          },
+          {
+            "speaker": "Lucas",
+            "target": "Moi, j'ai une sœur. Elle s'appelle Emma et elle habite à Lille.",
+            "spoken": "Moi, j'ai une sœur. Elle s'appelle Emma et elle habite à Lille.",
+            "english": "I have a sister. Her name is Emma and she lives in Lille."
+          },
+          {
+            "speaker": "Léa",
+            "target": "Tu as aussi des amis ici à Lyon ?",
+            "spoken": "Tu as aussi des amis ici à Lyon ?",
+            "english": "Do you have friends here in Lyon too?"
+          },
+          {
+            "speaker": "Lucas",
+            "target": "Oui, beaucoup. Mon meilleur ami s'appelle Noah.",
+            "spoken": "Oui, beaucoup. Mon meilleur ami s'appelle Noah.",
+            "english": "Yes, lots. My best friend is called Noah."
+          },
+          {
+            "speaker": "Léa",
+            "target": "Super. La famille et les amis, c'est important.",
+            "spoken": "Super. La famille et les amis, c'est important.",
+            "english": "Great. Family and friends are important."
+          }
+        ],
+        "vocabThemes": [
+          "family members",
+          "people and professions",
+          "describing people (gentil, drôle, jeune)",
+          "avoir: j'ai, tu as"
+        ],
+        "mission": "Open a family photo and introduce five people in French: name, relation to you, city, and one describing word. Use mon/ma/mes correctly.",
+        "exercises": [
+          {
+            "type": "fill",
+            "prompt": "Complete: C'est ___ mère. (my)",
+            "answer": "ma",
+            "explanation": "la mère is feminine, so ma."
+          },
+          {
+            "type": "mcq",
+            "prompt": "Which is correct?",
+            "options": [
+              "mon sœur",
+              "ma sœur",
+              "mes sœur"
+            ],
+            "answer": "ma sœur",
+            "explanation": "la sœur takes ma (singular)."
+          },
+          {
+            "type": "order",
+            "prompt": "Put in order: est / mon / C'est / frère",
+            "options": [
+              "C'est",
+              "mon",
+              "frère"
+            ],
+            "answer": "C'est mon frère.",
+            "explanation": "C'est + person."
+          },
+          {
+            "type": "register",
+            "prompt": "Ask a stranger about their family politely:",
+            "options": [
+              "Tu as des enfants ?",
+              "Vous avez des enfants ?",
+              "Enfants tu as ?"
+            ],
+            "answer": "Vous avez des enfants ?",
+            "explanation": "Formal vous takes avez."
+          },
+          {
+            "type": "nativeChoice",
+            "prompt": "Someone shows a photo. Natural question:",
+            "options": [
+              "Qui est-ce ?",
+              "Quoi est nom ?",
+              "Où est personne ?"
+            ],
+            "answer": "Qui est-ce ?",
+            "explanation": "Qui asks 'who' for people."
+          },
+          {
+            "type": "fill",
+            "prompt": "Complete: J'___ une sœur. (have)",
+            "answer": "ai",
+            "explanation": "j'ai = I have."
+          }
+        ]
+      },
+      {
+        "slug": "fr-a1-3-home-routine",
+        "level": "A1",
+        "title": "Home and daily routine",
+        "canDo": "I can describe my home and say what I do each day and at what time.",
+        "story": "Léa invites Lucas to see her small new flat. She explains her morning routine before classes, and Lucas laughs because his routine is almost the same — except he never makes his bed.",
+        "grammar": {
+          "title": "Present tense -er verbs and se lever",
+          "plainEnglish": "Most French verbs end in -er: habiter, travailler, regarder. In the present: j'habite, tu habites, il/elle habite, nous habitons, vous habitez. Reflexive verbs add me/te/se: je me lève (I get up), tu te lèves. Times use à: à sept heures. Days use le: le lundi. Le matin means in the morning: Le matin, je bois un café.",
+          "examples": [
+            {
+              "target": "Je me lève à sept heures.",
+              "english": "I get up at seven o'clock."
+            },
+            {
+              "target": "Le matin, je bois un café.",
+              "english": "In the morning, I drink a coffee."
+            },
+            {
+              "target": "La cuisine est petite.",
+              "english": "The kitchen is small."
+            },
+            {
+              "target": "Le lundi, je travaille.",
+              "english": "On Mondays, I work."
+            }
+          ]
+        },
+        "dialogue": [
+          {
+            "speaker": "Léa",
+            "target": "Bienvenue ! C'est mon appartement. Il est petit mais lumineux.",
+            "spoken": "Bienvenue ! C'est mon appartement. Il est petit mais lumineux.",
+            "english": "Welcome! This is my flat. It's small but bright."
+          },
+          {
+            "speaker": "Lucas",
+            "target": "Sympa ! Où est la cuisine ?",
+            "spoken": "Sympa ! Où est la cuisine ?",
+            "english": "Nice! Where is the kitchen?"
+          },
+          {
+            "speaker": "Léa",
+            "target": "Ici, à gauche. Le matin, je me lève à six heures et je bois un café.",
+            "spoken": "Ici, à gauche. Le matin, je me lève à six heures et je bois un café.",
+            "english": "Here, on the left. In the morning, I get up at six and drink a coffee."
+          },
+          {
+            "speaker": "Lucas",
+            "target": "À six heures ? Moi, je me lève à sept heures et je déjeune vite.",
+            "spoken": "À six heures ? Moi, je me lève à sept heures et je déjeune vite.",
+            "english": "At six? I get up at seven and have breakfast quickly."
+          },
+          {
+            "speaker": "Léa",
+            "target": "Ensuite, je vais à l'université à vélo.",
+            "spoken": "Ensuite, je vais à l'université à vélo.",
+            "english": "Then I go to university by bike."
+          },
+          {
+            "speaker": "Lucas",
+            "target": "Moi, je prends le métro. Le soir, je cuisine à la maison.",
+            "spoken": "Moi, je prends le métro. Le soir, je cuisine à la maison.",
+            "english": "I take the metro. In the evening, I cook at home."
+          },
+          {
+            "speaker": "Léa",
+            "target": "Moi aussi. À la maison, c'est le mieux.",
+            "spoken": "Moi aussi. À la maison, c'est le mieux.",
+            "english": "Me too. Home is best."
+          }
+        ],
+        "vocabThemes": [
+          "rooms and furniture",
+          "daily routine verbs",
+          "times and days of the week",
+          "transport to work/school"
+        ],
+        "mission": "Describe your real day in eight French sentences with times: get up, breakfast, travel, work/study, lunch, evening, sleep. Say it aloud twice.",
+        "exercises": [
+          {
+            "type": "fill",
+            "prompt": "Complete: Je ___ lève à sept heures. (get up)",
+            "answer": "me",
+            "explanation": "Reflexive: je me lève."
+          },
+          {
+            "type": "mcq",
+            "prompt": "Which sentence is correct?",
+            "options": [
+              "Je lève me à sept heures.",
+              "Je me lève à sept heures.",
+              "Me je lève sept."
+            ],
+            "answer": "Je me lève à sept heures.",
+            "explanation": "me comes before the verb."
+          },
+          {
+            "type": "order",
+            "prompt": "Put in order: bois / Le matin / un café / je",
+            "options": [
+              "Le matin",
+              "je",
+              "bois",
+              "un café"
+            ],
+            "answer": "Le matin, je bois un café.",
+            "explanation": "Time, subject, verb, object."
+          },
+          {
+            "type": "nativeChoice",
+            "prompt": "Lucas asks about your morning. Natural answer:",
+            "options": [
+              "Je déjeune à huit heures.",
+              "Je suis petit-déjeuner huit.",
+              "Déjeuner je heure huit."
+            ],
+            "answer": "Je déjeune à huit heures.",
+            "explanation": "Use à + time."
+          },
+          {
+            "type": "mcq",
+            "prompt": "'La cuisine' means:",
+            "options": [
+              "the bedroom",
+              "the kitchen",
+              "the bathroom"
+            ],
+            "answer": "the kitchen",
+            "explanation": "cuisine = kitchen (and cooking)."
+          },
+          {
+            "type": "register",
+            "prompt": "Invite your teacher in politely:",
+            "options": [
+              "Entre !",
+              "Entrez, s'il vous plaît.",
+              "Tu entres."
+            ],
+            "answer": "Entrez, s'il vous plaît.",
+            "explanation": "Formal imperative uses vous form."
+          }
+        ]
+      },
+      {
+        "slug": "fr-a1-4-food",
+        "level": "A1",
+        "title": "Food and shopping",
+        "canDo": "I can order food and drink, ask prices, and buy simple things in a shop.",
+        "story": "On Saturday Léa and Lucas go to the market together. Léa buys bread, cheese and apples, and Lucas orders coffee for them both at a small café. Léa practises asking prices without switching to English.",
+        "grammar": {
+          "title": "je voudrais (I would like) and du/de la",
+          "plainEnglish": "Je voudrais means 'I would like' and is the polite way to order: Je voudrais un café, s'il vous plaît. For some of a food, use du (masculine), de la (feminine), des (plural): du pain, de la salade, des pommes. Ask prices with C'est combien ? or Combien coûte le fromage ? Say s'il vous plaît and merci — small words, big politeness in French shops.",
+          "examples": [
+            {
+              "target": "Je voudrais un café, s'il vous plaît.",
+              "english": "I would like a coffee, please."
+            },
+            {
+              "target": "Je voudrais du pain.",
+              "english": "I would like some bread."
+            },
+            {
+              "target": "C'est combien ?",
+              "english": "How much is it?"
+            },
+            {
+              "target": "Ça coûte trois euros.",
+              "english": "That costs three euros."
+            }
+          ]
+        },
+        "dialogue": [
+          {
+            "speaker": "Léa",
+            "target": "Bonjour ! Je voudrais du pain et du fromage, s'il vous plaît.",
+            "spoken": "Bonjour ! Je voudrais du pain et du fromage, s'il vous plaît.",
+            "english": "Hello! I'd like some bread and cheese, please."
+          },
+          {
+            "speaker": "Vendeur",
+            "target": "Bien sûr. Et avec ça ?",
+            "spoken": "Bien sûr. Et avec ça ?",
+            "english": "Of course. Anything else?"
+          },
+          {
+            "speaker": "Léa",
+            "target": "Quatre pommes, s'il vous plaît. C'est combien en tout ?",
+            "spoken": "Quatre pommes, s'il vous plaît. C'est combien en tout ?",
+            "english": "Four apples, please. How much is it in total?"
+          },
+          {
+            "speaker": "Vendeur",
+            "target": "Ça fait six euros cinquante.",
+            "spoken": "Ça fait six euros cinquante.",
+            "english": "That's six euros fifty."
+          },
+          {
+            "speaker": "Lucas",
+            "target": "Et moi, je voudrais deux cafés, s'il vous plaît. Avec du lait.",
+            "spoken": "Et moi, je voudrais deux cafés, s'il vous plaît. Avec du lait.",
+            "english": "And I'd like two coffees, please. With milk."
+          },
+          {
+            "speaker": "Léa",
+            "target": "Merci, Lucas. Le café ici est vraiment bon.",
+            "spoken": "Merci, Lucas. Le café ici est vraiment bon.",
+            "english": "Thanks, Lucas. The coffee here is really good."
+          },
+          {
+            "speaker": "Lucas",
+            "target": "Oui ! Samedi prochain, on revient.",
+            "spoken": "Oui ! Samedi prochain, on revient.",
+            "english": "Yes! Next Saturday, we'll come back."
+          }
+        ],
+        "vocabThemes": [
+          "food and drinks",
+          "numbers and prices in euros",
+          "in a café and at the market",
+          "s'il vous plaît, merci, avec plaisir"
+        ],
+        "mission": "Go to a real or imaginary café and order three things in French, ask the price, pay, and thank the staff. Record yourself doing the whole scene.",
+        "exercises": [
+          {
+            "type": "fill",
+            "prompt": "Complete: Je voudrais ___ pain. (some)",
+            "answer": "du",
+            "explanation": "le pain is masculine: du pain."
+          },
+          {
+            "type": "fill",
+            "prompt": "Complete: Je voudrais ___ salade. (some)",
+            "answer": "de la",
+            "explanation": "la salade is feminine: de la salade."
+          },
+          {
+            "type": "mcq",
+            "prompt": "Which is the polite way to order?",
+            "options": [
+              "Je veux un café !",
+              "Je voudrais un café, s'il vous plaît.",
+              "Donne café."
+            ],
+            "answer": "Je voudrais un café, s'il vous plaît.",
+            "explanation": "voudrais + s'il vous plaît is polite."
+          },
+          {
+            "type": "nativeChoice",
+            "prompt": "The seller asks 'Et avec ça ?' You are done. Say:",
+            "options": [
+              "Non merci, c'est tout.",
+              "Oui, non.",
+              "Tout bien argent."
+            ],
+            "answer": "Non merci, c'est tout.",
+            "explanation": "A natural closing phrase."
+          },
+          {
+            "type": "order",
+            "prompt": "Put in order: combien / C'est",
+            "options": [
+              "C'est",
+              "combien"
+            ],
+            "answer": "C'est combien ?",
+            "explanation": "Fixed price question."
+          },
+          {
+            "type": "mcq",
+            "prompt": "'Quatre pommes' means:",
+            "options": [
+              "four apples",
+              "for apples",
+              "five apples"
+            ],
+            "answer": "four apples",
+            "explanation": "quatre = four, pommes = apples."
+          }
+        ]
+      },
+      {
+        "slug": "fr-a1-5-city",
+        "level": "A1",
+        "title": "City and transport",
+        "canDo": "I can ask where places are, understand simple directions, and talk about transport.",
+        "story": "Léa needs to find the main station and Lucas shows her the way through their neighbourhood. They pass the pharmacy, the park and a bus stop, and Léa notes every new street word in her phone.",
+        "grammar": {
+          "title": "où, aller à, and en/à for transport",
+          "plainEnglish": "Où asks where: Où est la gare ? Aller means to go: je vais, tu vas, il/elle va, nous allons, vous allez. Go to a place with à: je vais à la gare, au parc (à + le = au), aux magasins. Transport: en bus, en train, en métro, but à vélo and à pied (on foot). Directions: à gauche (left), à droite (right), tout droit (straight ahead).",
+          "examples": [
+            {
+              "target": "Où est la gare ?",
+              "english": "Where is the station?"
+            },
+            {
+              "target": "Je vais à la gare.",
+              "english": "I'm going to the station."
+            },
+            {
+              "target": "Elle va au parc.",
+              "english": "She's going to the park."
+            },
+            {
+              "target": "Je vais en métro.",
+              "english": "I go by metro."
+            }
+          ]
+        },
+        "dialogue": [
+          {
+            "speaker": "Léa",
+            "target": "Excuse-moi, Lucas — où est la gare ?",
+            "spoken": "Excuse-moi, Lucas — où est la gare ?",
+            "english": "Excuse me, Lucas — where is the station?"
+          },
+          {
+            "speaker": "Lucas",
+            "target": "Ce n'est pas loin. Va tout droit, puis à gauche.",
+            "spoken": "Ce n'est pas loin. Va tout droit, puis à gauche.",
+            "english": "It's not far. Go straight ahead, then left."
+          },
+          {
+            "speaker": "Léa",
+            "target": "Et où est une pharmacie ? J'ai besoin de quelque chose.",
+            "spoken": "Et où est une pharmacie ? J'ai besoin de quelque chose.",
+            "english": "And where is a pharmacy? I need something."
+          },
+          {
+            "speaker": "Lucas",
+            "target": "La pharmacie est à côté du parc, en face du café.",
+            "spoken": "La pharmacie est à côté du parc, en face du café.",
+            "english": "The pharmacy is next to the park, opposite the café."
+          },
+          {
+            "speaker": "Léa",
+            "target": "Tu vas au travail en bus ?",
+            "spoken": "Tu vas au travail en bus ?",
+            "english": "Do you go to work by bus?"
+          },
+          {
+            "speaker": "Lucas",
+            "target": "Non, en métro. C'est plus rapide.",
+            "spoken": "Non, en métro. C'est plus rapide.",
+            "english": "No, by metro. It's faster."
+          },
+          {
+            "speaker": "Léa",
+            "target": "Bon à savoir. Merci pour ton aide !",
+            "spoken": "Bon à savoir. Merci pour ton aide !",
+            "english": "Good to know. Thanks for your help!"
+          }
+        ],
+        "vocabThemes": [
+          "places in the city",
+          "directions: à gauche, à droite, tout droit",
+          "transport: bus, train, métro, vélo",
+          "à côté de, en face de, près de"
+        ],
+        "mission": "Give directions from your home to a real place nearby in French: start point, two turns, one landmark, and how long it takes.",
+        "exercises": [
+          {
+            "type": "fill",
+            "prompt": "Complete: Je vais ___ parc. (to the)",
+            "answer": "au",
+            "explanation": "à + le = au."
+          },
+          {
+            "type": "fill",
+            "prompt": "Complete: Je vais ___ métro. (by)",
+            "answer": "en",
+            "explanation": "en métro, en bus, en train."
+          },
+          {
+            "type": "mcq",
+            "prompt": "'Tout droit' means:",
+            "options": [
+              "left",
+              "right",
+              "straight ahead"
+            ],
+            "answer": "straight ahead",
+            "explanation": "tout droit = straight on."
+          },
+          {
+            "type": "order",
+            "prompt": "Put in order: est / Où / la / gare",
+            "options": [
+              "Où",
+              "est",
+              "la",
+              "gare"
+            ],
+            "answer": "Où est la gare ?",
+            "explanation": "Où + verb + subject."
+          },
+          {
+            "type": "register",
+            "prompt": "Ask a stranger for directions politely:",
+            "options": [
+              "Où gare ?",
+              "Excusez-moi, où est la gare ?",
+              "Dis-moi gare !"
+            ],
+            "answer": "Excusez-moi, où est la gare ?",
+            "explanation": "Excusez-moi is the formal opener."
+          },
+          {
+            "type": "nativeChoice",
+            "prompt": "Lucas says the station is 'pas loin'. He means:",
+            "options": [
+              "It is very far.",
+              "It is not far.",
+              "It is closed."
+            ],
+            "answer": "It is not far.",
+            "explanation": "loin = far; pas loin = not far."
+          }
+        ]
+      },
+      {
+        "slug": "fr-a1-6-leisure",
+        "level": "A1",
+        "title": "Leisure, weather and time",
+        "canDo": "I can talk about hobbies, free time, the weather, and make simple plans with times and days.",
+        "story": "It is a sunny Sunday and Léa and Lucas plan a picnic in the park. They talk about hobbies — Léa loves music and reading, Lucas plays football — and agree to meet at three o'clock.",
+        "grammar": {
+          "title": "pouvoir/vouloir + infinitive; il fait + weather",
+          "plainEnglish": "Pouvoir (can) and vouloir (want) are followed by an infinitive: Je peux bien cuisiner. Nous voulons jouer au football dimanche. Weather uses il fait: Il fait beau, Il fait froid, but Il pleut means it is raining. Free time: pendant mon temps libre. Making plans: Tu es libre samedi ? On se retrouve à trois heures ?",
+          "examples": [
+            {
+              "target": "Je peux bien cuisiner.",
+              "english": "I can cook well."
+            },
+            {
+              "target": "Nous voulons jouer au football.",
+              "english": "We want to play football."
+            },
+            {
+              "target": "Il fait beau et chaud.",
+              "english": "The weather is fine and warm."
+            },
+            {
+              "target": "Tu es libre samedi ?",
+              "english": "Are you free on Saturday?"
+            }
+          ]
+        },
+        "dialogue": [
+          {
+            "speaker": "Lucas",
+            "target": "Aujourd'hui, il fait beau et chaud. Parfait pour le parc !",
+            "spoken": "Aujourd'hui, il fait beau et chaud. Parfait pour le parc !",
+            "english": "Today the weather is fine and warm. Perfect for the park!"
+          },
+          {
+            "speaker": "Léa",
+            "target": "Oui ! Je voudrais faire un pique-nique. Tu es libre ?",
+            "spoken": "Oui ! Je voudrais faire un pique-nique. Tu es libre ?",
+            "english": "Yes! I'd like to have a picnic. Are you free?"
+          },
+          {
+            "speaker": "Lucas",
+            "target": "Avec plaisir. On se retrouve à trois heures au parc ?",
+            "spoken": "Avec plaisir. On se retrouve à trois heures au parc ?",
+            "english": "With pleasure. Shall we meet at three o'clock at the park?"
+          },
+          {
+            "speaker": "Léa",
+            "target": "D'accord. Pendant mon temps libre, j'aime lire et écouter de la musique.",
+            "spoken": "D'accord. Pendant mon temps libre, j'aime lire et écouter de la musique.",
+            "english": "Okay. In my free time, I like reading and listening to music."
+          },
+          {
+            "speaker": "Lucas",
+            "target": "Moi, je joue au football et je peux bien cuisiner.",
+            "spoken": "Moi, je joue au football et je peux bien cuisiner.",
+            "english": "I play football and I can cook well."
+          },
+          {
+            "speaker": "Léa",
+            "target": "Alors tu apportes la nourriture et j'apporte les boissons.",
+            "spoken": "Alors tu apportes la nourriture et j'apporte les boissons.",
+            "english": "Then you bring the food and I'll bring the drinks."
+          },
+          {
+            "speaker": "Lucas",
+            "target": "Marché conclu ! À trois heures.",
+            "spoken": "Marché conclu ! À trois heures.",
+            "english": "Deal! See you at three."
+          }
+        ],
+        "vocabThemes": [
+          "hobbies and free time",
+          "weather words",
+          "days, times and plans",
+          "aimer + infinitive (like doing)"
+        ],
+        "mission": "Invite a friend to a real activity in French: say the day, time, place, weather hope, and what each person brings. Accept or decline politely too.",
+        "exercises": [
+          {
+            "type": "fill",
+            "prompt": "Complete: Je ___ bien cuisiner. (can)",
+            "answer": "peux",
+            "explanation": "je peux = I can, then infinitive."
+          },
+          {
+            "type": "order",
+            "prompt": "Put in order: voulons / Nous / jouer / au football",
+            "options": [
+              "Nous",
+              "voulons",
+              "jouer",
+              "au football"
+            ],
+            "answer": "Nous voulons jouer au football.",
+            "explanation": "Modal verb, then infinitive."
+          },
+          {
+            "type": "mcq",
+            "prompt": "'Il pleut' means:",
+            "options": [
+              "It is sunny.",
+              "It is raining.",
+              "It is snowing."
+            ],
+            "answer": "It is raining.",
+            "explanation": "pleuvoir = to rain."
+          },
+          {
+            "type": "nativeChoice",
+            "prompt": "You like reading. Natural French:",
+            "options": [
+              "J'aime lire.",
+              "Je aime livre lire.",
+              "Lire je suis aime."
+            ],
+            "answer": "J'aime lire.",
+            "explanation": "aimer + infinitive."
+          },
+          {
+            "type": "mcq",
+            "prompt": "How do you ask 'Are you free on Saturday?' (friendly)",
+            "options": [
+              "Tu es libre samedi ?",
+              "Libre samedi tu es ?",
+              "Es libre tu samedi ?"
+            ],
+            "answer": "Tu es libre samedi ?",
+            "explanation": "tu es libre + day."
+          },
+          {
+            "type": "register",
+            "prompt": "Invite your teacher to an event politely:",
+            "options": [
+              "Tu es libre samedi ?",
+              "Vous êtes libre samedi ?",
+              "Libre samedi ?"
+            ],
+            "answer": "Vous êtes libre samedi ?",
+            "explanation": "Formal vous form."
+          }
+        ]
+      },
+      {
+        "slug": "fr-a1-7-health",
+        "level": "A1",
+        "title": "Health and body",
+        "canDo": "I can say how I feel, name body parts, and explain simple health problems at the pharmacy or doctor.",
+        "story": "After the picnic Lucas wakes up with a headache and a sore throat. Léa goes with him to the pharmacy, where he explains his symptoms politely and buys medicine.",
+        "grammar": {
+          "title": "J'ai mal à + body part",
+          "plainEnglish": "For pain, French says literally 'I have pain at the head': J'ai mal à la tête. Watch the article: mal au dos (à + le), mal à la gorge, mal aux pieds (à + les). Symptoms with avoir: J'ai de la fièvre, J'ai un rhume; feelings with être: Je suis fatigué(e), Je suis malade. At the pharmacy: Je voudrais quelque chose contre le mal de tête.",
+          "examples": [
+            {
+              "target": "J'ai mal à la tête.",
+              "english": "My head hurts."
+            },
+            {
+              "target": "J'ai mal aux pieds.",
+              "english": "My feet hurt."
+            },
+            {
+              "target": "J'ai de la fièvre.",
+              "english": "I have a fever."
+            },
+            {
+              "target": "Je voudrais quelque chose contre la toux.",
+              "english": "I would like something for a cough."
+            }
+          ]
+        },
+        "dialogue": [
+          {
+            "speaker": "Lucas",
+            "target": "Je ne me sens pas bien. J'ai mal à la tête.",
+            "spoken": "Je ne me sens pas bien. J'ai mal à la tête.",
+            "english": "I don't feel well. My head hurts."
+          },
+          {
+            "speaker": "Léa",
+            "target": "Oh non. Tu as aussi de la fièvre ?",
+            "spoken": "Oh non. Tu as aussi de la fièvre ?",
+            "english": "Oh no. Do you have a fever too?"
+          },
+          {
+            "speaker": "Lucas",
+            "target": "Un peu. Et j'ai mal à la gorge aussi.",
+            "spoken": "Un peu. Et j'ai mal à la gorge aussi.",
+            "english": "A little. And my throat hurts too."
+          },
+          {
+            "speaker": "Léa",
+            "target": "Viens, on va à la pharmacie.",
+            "spoken": "Viens, on va à la pharmacie.",
+            "english": "Come on, we'll go to the pharmacy."
+          },
+          {
+            "speaker": "Lucas",
+            "target": "Bonjour, je voudrais quelque chose contre le mal de tête, s'il vous plaît.",
+            "spoken": "Bonjour, je voudrais quelque chose contre le mal de tête, s'il vous plaît.",
+            "english": "Hello, I'd like something for a headache, please."
+          },
+          {
+            "speaker": "Pharmacienne",
+            "target": "Prenez ces comprimés et buvez beaucoup d'eau.",
+            "spoken": "Prenez ces comprimés et buvez beaucoup d'eau.",
+            "english": "Take these tablets and drink lots of water."
+          },
+          {
+            "speaker": "Léa",
+            "target": "Et aujourd'hui, tu te reposes, Lucas.",
+            "spoken": "Et aujourd'hui, tu te reposes, Lucas.",
+            "english": "And today, you rest, Lucas."
+          }
+        ],
+        "vocabThemes": [
+          "body parts",
+          "symptoms: fièvre, toux, douleur",
+          "at the pharmacy and doctor",
+          "feeling well/unwell"
+        ],
+        "mission": "Role-play a pharmacy visit: greet, explain two symptoms, ask for medicine, understand one instruction, pay and say goodbye.",
+        "exercises": [
+          {
+            "type": "fill",
+            "prompt": "Complete: J'ai mal ___ tête. (to the)",
+            "answer": "à la",
+            "explanation": "la tête is feminine: à la tête."
+          },
+          {
+            "type": "fill",
+            "prompt": "Complete: J'ai mal ___ pieds. (to the, plural)",
+            "answer": "aux",
+            "explanation": "à + les = aux."
+          },
+          {
+            "type": "mcq",
+            "prompt": "'J'ai de la fièvre' means:",
+            "options": [
+              "I am hungry.",
+              "I have a fever.",
+              "I am tired."
+            ],
+            "answer": "I have a fever.",
+            "explanation": "la fièvre = fever."
+          },
+          {
+            "type": "nativeChoice",
+            "prompt": "At the pharmacy, natural request:",
+            "options": [
+              "Je voudrais quelque chose contre la toux, s'il vous plaît.",
+              "Donne médecine toux vite.",
+              "Toux je veux argent."
+            ],
+            "answer": "Je voudrais quelque chose contre la toux, s'il vous plaît.",
+            "explanation": "quelque chose contre + symptom."
+          },
+          {
+            "type": "register",
+            "prompt": "The pharmacist advises you formally. Which fits?",
+            "options": [
+              "Bois de l'eau !",
+              "Buvez beaucoup d'eau.",
+              "Tu bois eau."
+            ],
+            "answer": "Buvez beaucoup d'eau.",
+            "explanation": "Formal imperative with vous."
+          },
+          {
+            "type": "order",
+            "prompt": "Put in order: sens / Je / pas / bien / me / ne",
+            "options": [
+              "Je",
+              "ne",
+              "me",
+              "sens",
+              "pas",
+              "bien"
+            ],
+            "answer": "Je ne me sens pas bien.",
+            "explanation": "ne ... pas wraps the verb phrase."
+          }
+        ]
+      },
+      {
+        "slug": "fr-a1-8-review",
+        "level": "A1",
+        "title": "A1 review and mock test",
+        "canDo": "I can handle a full A1 conversation: introduce myself, talk about family, routine, food, city, plans and health.",
+        "story": "Léa and Lucas look back on their first months as neighbours. Léa can now shop, travel and chat in French without help. They celebrate with coffee at their market café and plan a trip together.",
+        "grammar": {
+          "title": "Review: question words and subject–verb order",
+          "plainEnglish": "A1 French rests on a few strong patterns. Questions use qui, quoi, où, d'où, quand, comment, pourquoi, combien: Où habites-tu ? Statements are subject, verb, then the rest: Aujourd'hui, j'apprends le français. Pouvoir and vouloir take an infinitive: Je veux bien parler français. With s'il vous plaît, merci, and tu/vous chosen well, you are ready for A2.",
+          "examples": [
+            {
+              "target": "D'où viens-tu et où habites-tu ?",
+              "english": "Where do you come from and where do you live?"
+            },
+            {
+              "target": "Aujourd'hui, j'apprends le français.",
+              "english": "Today I am learning French."
+            },
+            {
+              "target": "Je veux bien parler français.",
+              "english": "I want to speak French well."
+            },
+            {
+              "target": "Pouvez-vous répéter, s'il vous plaît ?",
+              "english": "Can you repeat, please? (formal)"
+            }
+          ]
+        },
+        "dialogue": [
+          {
+            "speaker": "Lucas",
+            "target": "Léa, ton français est vraiment bon maintenant !",
+            "spoken": "Léa, ton français est vraiment bon maintenant !",
+            "english": "Léa, your French is really good now!"
+          },
+          {
+            "speaker": "Léa",
+            "target": "Merci ! Je peux faire les courses, voyager et parler avec les gens.",
+            "spoken": "Merci ! Je peux faire les courses, voyager et parler avec les gens.",
+            "english": "Thanks! I can shop, travel and talk with people."
+          },
+          {
+            "speaker": "Lucas",
+            "target": "Qu'est-ce que tu fais ce week-end ?",
+            "spoken": "Qu'est-ce que tu fais ce week-end ?",
+            "english": "What are you doing this weekend?"
+          },
+          {
+            "speaker": "Léa",
+            "target": "Samedi, je rends visite à ma famille à Bordeaux.",
+            "spoken": "Samedi, je rends visite à ma famille à Bordeaux.",
+            "english": "On Saturday, I'm visiting my family in Bordeaux."
+          },
+          {
+            "speaker": "Lucas",
+            "target": "Et dimanche ? Tu es libre pour un café ?",
+            "spoken": "Et dimanche ? Tu es libre pour un café ?",
+            "english": "And Sunday? Are you free for a coffee?"
+          },
+          {
+            "speaker": "Léa",
+            "target": "Avec plaisir ! À onze heures, au café du marché.",
+            "spoken": "Avec plaisir ! À onze heures, au café du marché.",
+            "english": "With pleasure! At eleven o'clock, at the market café."
+          },
+          {
+            "speaker": "Lucas",
+            "target": "Parfait. À dimanche, Léa !",
+            "spoken": "Parfait. À dimanche, Léa !",
+            "english": "Perfect. See you Sunday, Léa!"
+          }
+        ],
+        "vocabThemes": [
+          "full A1 review: identity, family, home",
+          "food, city, leisure, health",
+          "mock speaking and listening",
+          "survival phrases for help"
+        ],
+        "mission": "Mock test: record a two-minute French monologue covering who you are, family, routine, food you like, your city, weekend plans and how you feel today. Then answer five surprise questions from a partner.",
+        "exercises": [
+          {
+            "type": "mcq",
+            "prompt": "Mock: 'D'où viens-tu ?' — best answer:",
+            "options": [
+              "Je viens d'Inde.",
+              "J'habite bien.",
+              "Je m'appelle Inde."
+            ],
+            "answer": "Je viens d'Inde.",
+            "explanation": "Origin: de/d' + country."
+          },
+          {
+            "type": "fill",
+            "prompt": "Mock: Je me ___ à six heures. (get up)",
+            "answer": "lève",
+            "explanation": "je me lève = I get up."
+          },
+          {
+            "type": "order",
+            "prompt": "Mock order: veux / Je / apprendre / le français",
+            "options": [
+              "Je",
+              "veux",
+              "apprendre",
+              "le français"
+            ],
+            "answer": "Je veux apprendre le français.",
+            "explanation": "vouloir + infinitive."
+          },
+          {
+            "type": "register",
+            "prompt": "Mock: ask a stranger to repeat, politely:",
+            "options": [
+              "Répète ça !",
+              "Pouvez-vous répéter, s'il vous plaît ?",
+              "Quoi ? Dis encore tu."
+            ],
+            "answer": "Pouvez-vous répéter, s'il vous plaît ?",
+            "explanation": "Formal, polite survival phrase."
+          },
+          {
+            "type": "nativeChoice",
+            "prompt": "Mock: natural way to order coffee:",
+            "options": [
+              "Je voudrais un café, s'il vous plaît.",
+              "Café donne-moi maintenant.",
+              "Je suis café voudrais."
+            ],
+            "answer": "Je voudrais un café, s'il vous plaît.",
+            "explanation": "voudrais + s'il vous plaît."
+          },
+          {
+            "type": "mcq",
+            "prompt": "Mock: 'J'ai mal à la gorge' means:",
+            "options": [
+              "My throat hurts.",
+              "I am hungry.",
+              "My hand is fine."
+            ],
+            "answer": "My throat hurts.",
+            "explanation": "la gorge = throat."
+          }
+        ]
+      }
+    ]
+  }
+}
