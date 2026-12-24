@@ -24,7 +24,7 @@ export default function Nav() {
     <header className="sticky top-0 z-10 border-b border-ink/10 bg-paper/90 backdrop-blur">
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-4">
         <Link href="/" className="text-lg font-extrabold tracking-tight">
-          Deutsch<span className="text-brand">Meister</span>
+          Deu<span className="text-brand">Fra</span>
           <span className="ml-2 hidden text-xs font-semibold text-bleu sm:inline">DE · FR</span>
         </Link>
         <nav className="flex items-center gap-5">

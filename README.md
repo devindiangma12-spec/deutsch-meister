@@ -1,4 +1,4 @@
-# DeutschMeister — Learn German & French
+# DeuFra — Learn German & French
 
 A Duolingo-style learning web app for **German 🇩🇪 and French 🇫🇷**:
 register/login, spaced-repetition flashcards, structured lessons (unit path),
@@ -9,8 +9,8 @@ quizzes, a German ↔ French ↔ English translator, and a dashboard with
 **Stack:** Next.js 15 (App Router) + TypeScript + Tailwind CSS (frontend)
 · Next.js API routes (backend) · MongoDB via Mongoose (database).
 
-Content: 687 German vocabulary cards + 34 German lessons (A1–C2, reused from
-the original DeutschMeister content), 132 French starter cards + 6 French
+Content: 687 German vocabulary cards + 34 German lessons (A1–C2, reused from the
+original Deutsch Meister content), 132 French starter cards + 6 French
 lessons, 28-phrase German/French/English phrase book. All counts shown in the
 UI are computed live from the database — no inflated claims.
 
@@ -37,7 +37,7 @@ server restarts — it is for demo/local trial only.
 2. In Atlas: *Database Access* → add a database user (username + password).
    *Network Access* → allow your IP (or `0.0.0.0/0` for demo/Vercel).
 3. *Connect → Drivers* → copy the connection string, e.g.
-   `mongodb+srv://<user>:<password>@<cluster>.mongodb.net/deutsch-meister?retryWrites=true&w=majority`
+   `mongodb+srv://<user>:<password>@<cluster>.mongodb.net/deufra?retryWrites=true&w=majority`
 4. Create `.env.local` (see `.env.example`):
    ```bash
    MONGODB_URI=mongodb+srv://...

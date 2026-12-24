@@ -1,4 +1,4 @@
-# DeutschMeister — Initial Plan
+# DeuFra — Initial Plan
 
 Demo-first, Duolingo-style app where clients register, learn German and
 French, and track their level/progress. **Next.js + Tailwind frontend,
@@ -9,7 +9,7 @@ Next.js API routes backend, MongoDB for all user data.** No Supabase
 
 ```
 ┌──────────────────────────────────────────────────────────────┐
-│ Nav: DeutschMeister DE·FR | Translator Lessons Flashcards    │
+│ Nav: DeuFra DE·FR | Translator Lessons Flashcards    │
 │      Quiz | Log in / Start free   (or Dashboard / Log out)   │
 ├──────────────────────────────────────────────────────────────┤
 │ /  LANDING                                                   │
