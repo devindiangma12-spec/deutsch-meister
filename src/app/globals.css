@@ -2,9 +2,141 @@
 @tailwind components;
 @tailwind utilities;
 
-body { @apply bg-paper text-ink antialiased; }
-.btn { @apply inline-flex items-center justify-center gap-2 rounded-full px-5 py-2.5 font-semibold transition; }
-.btn-primary { @apply btn bg-brand text-white hover:bg-brand-dark; }
-.btn-ghost { @apply btn border border-ink/15 bg-white hover:border-ink/40; }
-.card { @apply rounded-2xl border border-ink/10 bg-white p-6 shadow-sm; }
-.input { @apply w-full rounded-xl border border-ink/15 bg-white px-4 py-2.5 outline-none focus:border-brand; }
+/* DeuFra cool aesthetic system (Dev, 2026-12-25): cohesive DE/FR palette —
+   magenta brand + bleu, warm paper, chunky tactile buttons, rounded cards,
+   micro-animations everywhere, Pip the mascot. Own version, not a copy. */
+body {
+  @apply bg-paper text-ink antialiased;
+  background-image:
+    radial-gradient(560px 320px at 8% -60px, rgba(226, 0, 116, 0.09), transparent 70%),
+    radial-gradient(560px 320px at 96% -40px, rgba(36, 86, 166, 0.1), transparent 70%);
+  background-attachment: fixed;
+}
+::selection { background: #e20074; color: #fff; }
+
+/* Chunky tactile buttons: solid fill, darker bottom edge, press = sink. */
+.btn {
+  @apply inline-flex items-center justify-center gap-2 rounded-2xl px-5 py-2.5 font-bold transition-all duration-100;
+  box-shadow: 0 4px 0 rgba(20, 22, 31, 0.18);
+}
+.btn:active { transform: translateY(3px); box-shadow: 0 1px 0 rgba(20, 22, 31, 0.18); }
+.btn-primary { @apply btn text-white; background: linear-gradient(180deg, #f0158a, #e20074); box-shadow: 0 4px 0 #9c0050; }
+.btn-primary:hover { filter: brightness(1.06); }
+.btn-primary:active { box-shadow: 0 1px 0 #9c0050; }
+.btn-ghost { @apply btn border-2 border-ink/10 bg-white hover:border-brand/50 hover:text-brand; box-shadow: 0 4px 0 rgba(20, 22, 31, 0.1); }
+.btn-ghost:active { box-shadow: 0 1px 0 rgba(20, 22, 31, 0.1); }
+.btn:disabled { opacity: 0.55; pointer-events: none; }
+
+.card {
+  @apply rounded-3xl border border-ink/10 bg-white p-6;
+  box-shadow: 0 2px 0 rgba(20, 22, 31, 0.06), 0 14px 30px -18px rgba(20, 22, 31, 0.25);
+}
+.input { @apply w-full rounded-2xl border-2 border-ink/10 bg-white px-4 py-2.5 outline-none transition focus:border-brand; }
+
+/* Animated progress bars */
+.progress { @apply h-3 overflow-hidden rounded-full bg-ink/10; }
+.progress > div {
+  height: 100%; border-radius: 999px;
+  background: linear-gradient(90deg, #e20074, #f59e0b);
+  transition: width 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+  position: relative;
+}
+.progress > div::after {
+  content: ""; position: absolute; inset: 0; border-radius: 999px;
+  background: linear-gradient(180deg, rgba(255,255,255,0.35), transparent 55%);
+}
+
+/* Page entrance */
+main > * { animation: rise 0.45s cubic-bezier(0.22, 1, 0.36, 1) both; }
+@keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+
+/* ---------- Pip the mascot ---------- */
+.pip { animation: pip-bob 2.6s ease-in-out infinite; transform-origin: 50% 90%; }
+.pip-celebrate { animation: pip-jump 0.55s ease-in-out infinite; }
+.pip-sleep { animation: pip-breathe 3.4s ease-in-out infinite; }
+.pip-encourage { animation: pip-nod 1.6s ease-in-out infinite; }
+.pip-tapped { animation: pip-spin 0.6s cubic-bezier(0.22, 1, 0.36, 1); }
+.pip-eyes { animation: pip-blink 4.2s infinite; transform-origin: 50% 47px; }
+.pip-tail { animation: pip-wag 1.8s ease-in-out infinite; transform-origin: 78px 76px; }
+.pip-stars { animation: pip-twinkle 0.8s ease-in-out infinite alternate; transform-origin: center; }
+.pip-zzz { animation: pip-float 2.2s ease-in-out infinite; }
+.pip-heart {
+  position: absolute; top: -6px; right: 2px; font-size: 20px; pointer-events: none;
+  animation: pip-heart 0.9s ease-out both;
+}
+.pip-bubble {
+  position: relative; margin-bottom: 6px; max-width: 240px; text-align: center;
+  background: #fff; border: 2px solid rgba(20,22,31,0.1); border-radius: 18px;
+  padding: 8px 14px; font-weight: 700; font-size: 0.9rem; line-height: 1.3;
+  box-shadow: 0 4px 0 rgba(20,22,31,0.08);
+  animation: pip-pop 0.3s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+.pip-bubble-tail {
+  position: absolute; left: 50%; bottom: -8px; width: 14px; height: 14px;
+  background: #fff; border-right: 2px solid rgba(20,22,31,0.1); border-bottom: 2px solid rgba(20,22,31,0.1);
+  transform: translateX(-50%) rotate(45deg); border-bottom-right-radius: 4px;
+}
+@keyframes pip-bob { 0%,100% { transform: translateY(0) rotate(-1deg); } 50% { transform: translateY(-6px) rotate(1deg); } }
+@keyframes pip-jump { 0%,100% { transform: translateY(0) scale(1,1); } 35% { transform: translateY(-16px) scale(0.96,1.05); } 60% { transform: translateY(0) scale(1.06,0.92); } }
+@keyframes pip-breathe { 0%,100% { transform: scale(1); } 50% { transform: scale(1.03); } }
+@keyframes pip-nod { 0%,100% { transform: rotate(0); } 25% { transform: rotate(-4deg); } 75% { transform: rotate(4deg); } }
+@keyframes pip-spin { 0% { transform: rotate(0) scale(1); } 50% { transform: rotate(180deg) scale(1.12); } 100% { transform: rotate(360deg) scale(1); } }
+@keyframes pip-blink { 0%, 92%, 100% { transform: scaleY(1); } 95% { transform: scaleY(0.08); } }
+@keyframes pip-wag { 0%,100% { transform: rotate(0); } 50% { transform: rotate(9deg); } }
+@keyframes pip-twinkle { from { opacity: 0.5; transform: scale(0.9); } to { opacity: 1; transform: scale(1.1); } }
+@keyframes pip-float { 0%,100% { transform: translateY(0); opacity: 0.7; } 50% { transform: translateY(-5px); opacity: 1; } }
+@keyframes pip-heart { 0% { opacity: 0; transform: translateY(6px) scale(0.6); } 30% { opacity: 1; } 100% { opacity: 0; transform: translateY(-26px) scale(1.25); } }
+@keyframes pip-pop { from { opacity: 0; transform: scale(0.8) translateY(6px); } to { opacity: 1; transform: scale(1); } }
+
+/* ---------- Lesson path: serial winding circular nodes ---------- */
+.path-wrap { position: relative; }
+.path-route {
+  position: absolute; top: 0; bottom: 0; left: 50%; width: 0;
+  border-left: 4px dotted rgba(20,22,31,0.22); transform: translateX(-50%);
+}
+.unit-banner {
+  @apply relative z-10 rounded-3xl px-5 py-4 text-white;
+  box-shadow: 0 4px 0 rgba(20,22,31,0.22), 0 16px 30px -18px rgba(20,22,31,0.45);
+}
+.node-row { position: relative; z-index: 10; display: flex; flex-direction: column; align-items: center; }
+.node {
+  position: relative; width: 76px; height: 76px; border-radius: 999px; border: none;
+  display: flex; align-items: center; justify-content: center; font-size: 30px;
+  transition: transform 0.15s cubic-bezier(0.34, 1.56, 0.64, 1), filter 0.15s;
+}
+.node:hover { transform: scale(1.08); filter: brightness(1.05); }
+.node:active { transform: scale(0.95); }
+.node-current { animation: node-pulse 1.8s ease-in-out infinite; }
+.node-locked { filter: grayscale(0.9); opacity: 0.75; }
+@keyframes node-pulse {
+  0%,100% { box-shadow: 0 6px 0 rgba(20,22,31,0.25), 0 0 0 0 rgba(226,0,116,0.45); }
+  50% { box-shadow: 0 6px 0 rgba(20,22,31,0.25), 0 0 0 14px rgba(226,0,116,0); }
+}
+.start-bubble {
+  position: absolute; top: -34px; left: 50%; transform: translateX(-50%);
+  background: #fff; color: #e20074; font-weight: 900; font-size: 0.72rem; letter-spacing: 0.08em;
+  padding: 4px 12px; border-radius: 999px; border: 2px solid rgba(20,22,31,0.1);
+  box-shadow: 0 3px 0 rgba(20,22,31,0.12); white-space: nowrap; z-index: 20;
+  animation: start-bounce 1.2s ease-in-out infinite;
+}
+@keyframes start-bounce { 0%,100% { transform: translateX(-50%) translateY(0); } 50% { transform: translateX(-50%) translateY(-5px); } }
+
+/* Confetti-lite */
+.confetti { position: relative; height: 0; overflow: visible; pointer-events: none; z-index: 30; }
+.confetti span {
+  position: absolute; top: -10px; width: 9px; height: 14px; border-radius: 2px;
+  animation: confetti-fall 1.9s ease-in both;
+}
+@keyframes confetti-fall {
+  0% { opacity: 1; transform: translateY(0) rotate(0); }
+  100% { opacity: 0; transform: translateY(190px) rotate(560deg); }
+}
+
+/* Respect reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

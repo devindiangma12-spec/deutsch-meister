@@ -2,6 +2,7 @@ import Link from "next/link";
 import { redirect } from "next/navigation";
 import { contentCounts } from "@/lib/content";
 import { currentUser } from "@/lib/auth";
+import Mascot from "@/components/Mascot";
 
 export const dynamic = "force-dynamic";
 
@@ -17,7 +18,10 @@ export default async function Home() {
 
   return (
     <div>
-      <section className="py-16 text-center sm:py-24">
+      <section className="py-12 text-center sm:py-20">
+        <div className="mb-2 flex justify-center">
+          <Mascot size={150} mood="happy" message="Hallo! Salut! Ich bin Pip 🦊" />
+        </div>
         <p className="mb-4 text-sm font-bold uppercase tracking-widest text-brand">
           German 🇩🇪 · French 🇫🇷 · English
         </p>

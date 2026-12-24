@@ -9,6 +9,16 @@ quizzes, a German ↔ French ↔ English translator, and a dashboard with
 **Stack:** Next.js 15 (App Router) + TypeScript + Tailwind CSS (frontend)
 · Next.js API routes (backend) · MongoDB via Mongoose (database).
 
+**UI (2026-12-25):** Pip 🦊, DeuFra's own animated fox mascot (original
+SVG/CSS, no external assets) — idle bob/blink/tail-wag, tap reactions with
+speech bubbles in the target language, celebrates lesson/quiz completion
+(confetti-lite), encourages on mistakes, guards the streak on the dashboard.
+Lesson path is a serial winding column of circular nodes (S-curve, dotted
+route line, progress ring per node, unit colour banners, bouncing START on
+the current node, grey locked nodes ahead) — Duolingo-inspired pattern,
+DeuFra's own palette/mascot/iconography, not a copy. Chunky tactile buttons,
+animated progress bars, micro-animations; `prefers-reduced-motion` respected.
+
 ## Course design (research-based, implemented 2026-12-24)
 
 Taught through **English**. Flow: the landing page is **pre-login only** —

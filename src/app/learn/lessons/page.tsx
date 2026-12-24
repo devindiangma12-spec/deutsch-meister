@@ -2,6 +2,28 @@
 import { useCallback, useEffect, useState, Suspense } from "react";
 import { useSearchParams } from "next/navigation";
 import LangToggle, { type Lang } from "@/components/LangToggle";
+import Mascot, { Confetti } from "@/components/Mascot";
+
+/** Unit colour worlds — DeuFra palette, cycling per unit. */
+const UNIT_COLORS = [
+  ["#e20074", "#f0158a"], ["#2456a6", "#3b82f6"], ["#f59e0b", "#fbbf24"],
+  ["#16a34a", "#22c55e"], ["#8b5cf6", "#a78bfa"], ["#0891b2", "#06b6d4"],
+  ["#dc2626", "#f87171"], ["#db2777", "#f472b6"],
+];
+/** S-curve offsets (px) — serial winding path, our own dotted route. */
+const OFFSETS = [0, 58, 88, 58, 0, -58, -88, -58];
+function roleIcon(role: string, completed: boolean, locked: boolean) {
+  if (completed) return "✅";
+  if (locked) return "🔒";
+  const r = role.toLowerCase();
+  if (r.includes("dialogue") || r.includes("vocab a")) return "💬";
+  if (r.includes("grammar")) return "🧩";
+  if (r.includes("listening") || r.includes("reading")) return "🎧";
+  if (r.includes("speaking") || r.includes("writing")) return "🗣️";
+  if (r.includes("review") || r.includes("quiz") || r.includes("mock")) return "🏆";
+  if (r.includes("sound") || r.includes("alphabet")) return "🔤";
+  return "⭐";
+}
 
 const STEPS = ["Can-do goal","Warm-up recall","New words: hear · see · meaning · say","Dialogue + audio","Grammar in plain English","Guided practice","Listening / dictation","Reading","Writing","Speaking out loud","Mixed mini-quiz","Summary + revision scheduled"];
 function Speak({ text, lang }: { text: string; lang: Lang }) {
@@ -18,6 +40,7 @@ function LessonsInner() {
   const [nextLesson, setNextLesson] = useState<string | null>(null);
   const [open, setOpen] = useState<string | null>(params.get("lesson"));
   const [answers, setAnswers] = useState<Record<string, string>>({});
+  const [celebrate, setCelebrate] = useState<string | null>(null);
   // Single-language mode: only the chosen language shows here.
   useEffect(() => {
     fetch("/api/auth/me").then((r) => r.json()).then((d) => {
@@ -45,6 +68,8 @@ function LessonsInner() {
     const r = await fetch("/api/lessons", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ slug }) });
     if (r.status === 401) { window.location.href = "/login"; return; }
     const d = await r.json().catch(() => ({}));
+    setCelebrate(slug);
+    setTimeout(() => setCelebrate(null), 3200);
     await load();
     if (d.nextLesson) { // flow straight into the next lesson in this language
       setOpen(d.nextLesson);
@@ -55,29 +80,86 @@ function LessonsInner() {
   const doneCount = lessons.filter((l) => l.completed).length;
   return (
     <div className="mx-auto max-w-3xl py-12">
-      <div className="mb-6 flex flex-wrap items-center justify-between gap-3">
-        <h1 className="text-3xl font-extrabold">Your serial path</h1>
+      <div className="mb-2 flex flex-wrap items-center justify-between gap-3">
+        <h1 className="text-3xl font-extrabold">Your serial path 🗺️</h1>
         {choice !== "de" && choice !== "fr" && <LangToggle lang={lang} setLang={setLang} />}
       </div>
-      <p className="mb-6 text-sm text-ink/50">{doneCount} of {lessons.length} lessons completed · Pre-A1 on-ramp first, then A1 units 1–8 and A2 units 9–16 in order — nothing is tested before it is taught. B1–B2 units are in preparation and will slot into this same path.</p>
-      <div className="space-y-3">
-        {lessons.map((l, idx) => (
+      <div className="mb-4 flex items-center gap-4">
+        <Mascot size={92} lang={lang}
+          mood={celebrate ? "celebrate" : doneCount === 0 ? "happy" : "idle"}
+          message={celebrate
+            ? (lang === "fr" ? "Bravo ! +20 XP 🎉" : "Stark! +20 XP 🎉")
+            : doneCount === 0
+              ? (lang === "fr" ? "Salut ! On commence ?" : "Hallo! Fangen wir an?")
+              : (lang === "fr" ? "Continue, tu avances bien !" : "Weiter so, du wächst!")} />
+        <div className="min-w-0 flex-1">
+          <p className="mb-2 text-sm text-ink/50">{doneCount} of {lessons.length} lessons completed · Pre-A1 on-ramp first, then A1 units 1–8 and A2 units 9–16 in order — nothing is tested before it is taught. B1–B2 units are in preparation and will slot into this same path.</p>
+          <div className="progress"><div style={{ width: `${lessons.length ? Math.round((doneCount / lessons.length) * 100) : 0}%` }} /></div>
+        </div>
+      </div>
+      {celebrate && <Confetti />}
+      <div className="path-wrap">
+        <div className="path-route" aria-hidden="true" />
+        {lessons.map((l, idx) => {
+          const unitIdx = lessons.slice(0, idx + 1).filter((x, i, a) => i === 0 || a[i - 1].unit !== x.unit).length - 1;
+          const [c1, c2] = UNIT_COLORS[unitIdx % UNIT_COLORS.length];
+          const isCurrent = l.slug === nextLesson;
+          const nextIdx = lessons.findIndex((x) => x.slug === nextLesson);
+          const locked = !l.completed && nextIdx >= 0 && idx > nextIdx;
+          const unitLessons = lessons.filter((x) => x.unit === l.unit);
+          const unitDone = unitLessons.filter((x) => x.completed).length;
+          return (
           <div key={l.slug}>
             {(idx === 0 || lessons[idx - 1].unit !== l.unit) && (
-              <div className="mb-1 mt-6 flex items-center gap-3">
-                <span className="flex h-9 w-9 items-center justify-center rounded-full bg-brand font-extrabold text-white">
-                  {lessons.slice(0, idx + 1).filter((x, i, a) => i === 0 || a[i - 1].unit !== x.unit).length}</span>
-                <div><p className="font-extrabold">{l.unit}</p>
-                <p className="text-xs text-ink/50">{lessons.filter((x) => x.unit === l.unit && x.completed).length}/{lessons.filter((x) => x.unit === l.unit).length} done · {l.level} · Can-do: {l.canDo}</p></div>
+              <div className="unit-banner mb-2 mt-10" style={{ background: `linear-gradient(120deg, ${c1}, ${c2})` }}>
+                <p className="text-[11px] font-black uppercase tracking-[0.18em] text-white/80">{l.level} · Unit {unitIdx + 1}</p>
+                <div className="flex flex-wrap items-end justify-between gap-2">
+                  <p className="text-lg font-extrabold leading-tight">{l.unit}</p>
+                  <p className="text-sm font-bold text-white/90">{unitDone}/{unitLessons.length} done</p>
+                </div>
+                <p className="mt-1 text-sm text-white/85">🎯 Can-do: {l.canDo}</p>
+                <div className="mt-2 h-2 overflow-hidden rounded-full bg-white/25">
+                  <div className="h-full rounded-full bg-white transition-all duration-700" style={{ width: `${unitLessons.length ? (unitDone / unitLessons.length) * 100 : 0}%` }} />
+                </div>
               </div>)}
-            <div id={`lesson-${l.slug}`} className="card scroll-mt-24 !p-0 overflow-hidden">
-              <button className="flex w-full items-center justify-between px-6 py-4 text-left" onClick={() => setOpen(open === l.slug ? null : l.slug)}>
+            <div className="node-row py-3" style={{ transform: `translateX(${OFFSETS[idx % OFFSETS.length]}px)` }}>
+              <button
+                id={`lesson-${l.slug}`}
+                aria-label={`${l.role}: ${l.title}${l.completed ? " (completed)" : locked ? " (locked — finish the previous lesson first)" : isCurrent ? " (continue here)" : ""}`}
+                className={`node scroll-mt-40 ${isCurrent ? "node-current" : ""} ${locked ? "node-locked" : ""}`}
+                style={{
+                  background: l.completed
+                    ? "linear-gradient(180deg,#fbbf24,#f59e0b)"
+                    : locked ? "linear-gradient(180deg,#d6d3d1,#a8a29e)"
+                    : `linear-gradient(180deg, ${c2}, ${c1})`,
+                  boxShadow: isCurrent ? undefined : "0 6px 0 rgba(20,22,31,0.25)",
+                  outline: open === l.slug ? "4px solid rgba(226,0,116,0.35)" : undefined,
+                }}
+                onClick={() => setOpen(open === l.slug ? null : l.slug)}>
+                {isCurrent && <span className="start-bubble">▶ START</span>}
+                <span aria-hidden="true">{roleIcon(l.role, !!l.completed, locked)}</span>
+                {/* progress ring: completed = full gold ring */}
+                <svg className="pointer-events-none absolute inset-0" viewBox="0 0 76 76" aria-hidden="true">
+                  <circle cx="38" cy="38" r="35" fill="none" stroke="rgba(255,255,255,0.35)" strokeWidth="4" />
+                  <circle cx="38" cy="38" r="35" fill="none" stroke="#fff" strokeWidth="4" strokeLinecap="round"
+                    strokeDasharray="220" strokeDashoffset={l.completed ? 0 : isCurrent ? 150 : 220}
+                    transform="rotate(-90 38 38)" style={{ transition: "stroke-dashoffset 0.7s" }} />
+                </svg>
+              </button>
+              <p className="mt-2 max-w-[190px] text-center text-xs font-bold leading-tight text-ink/70">
+                {l.role}
+                <span className="block font-medium text-ink/45">{l.title}</span>
+              </p>
+            </div>
+            <div className="card relative z-10 scroll-mt-24 !p-0 overflow-hidden" style={{ display: open === l.slug ? undefined : "none" }}>
+              <div className="flex w-full items-center justify-between px-6 py-4 text-left">
                 <span><span className="mr-2 rounded-full bg-ink/5 px-2 py-0.5 text-xs font-bold">{l.level}</span>
-                {l.slug === nextLesson && <span className="mr-2 rounded-full bg-brand px-2 py-0.5 text-xs font-bold text-white">▶ Continue here</span>}
+                {isCurrent && <span className="mr-2 rounded-full bg-brand px-2 py-0.5 text-xs font-bold text-white">▶ Continue here · +20 XP</span>}
+                {locked && <span className="mr-2 rounded-full bg-ink/10 px-2 py-0.5 text-xs font-bold">🔒 Finish the previous lesson first — peek allowed</span>}
                 <span className="font-bold">{l.role}</span>
                 <span className="block text-sm text-ink/50">{l.title}</span></span>
-                <span>{l.completed ? "✅" : open === l.slug ? "▲" : "▼"}</span>
-              </button>
+                <button aria-label="Close lesson" onClick={() => setOpen(null)} className="text-lg text-ink/40 hover:text-ink">✕</button>
+              </div>
               {open === l.slug && (
                 <div className="border-t border-ink/10 px-6 py-5">
                   <ol className="mb-5 grid gap-1 text-xs text-ink/50 sm:grid-cols-2">
@@ -128,7 +210,13 @@ function LessonsInner() {
                     {l.completed ? "Completed ✓" : "Mark complete (+20 XP)"}</button>
                 </div>)}
             </div>
-          </div>))}
+          </div>); })}
+      </div>
+      <div className="mt-12 flex justify-center">
+        <Mascot size={110} lang={lang} mood={nextLesson ? "encourage" : "celebrate"}
+          message={nextLesson
+            ? (lang === "fr" ? "Petit pas par petit pas 🐾" : "Schritt für Schritt 🐾")
+            : (lang === "fr" ? "Tout est terminé, bravo ! 🏆" : "Alles geschafft, stark! 🏆")} />
       </div>
     </div>
   );

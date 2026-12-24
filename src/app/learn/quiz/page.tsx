@@ -3,6 +3,7 @@ import { Suspense, useState } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
 import LangToggle from "@/components/LangToggle";
 import { useLanguageChoice } from "@/components/useLanguageChoice";
+import Mascot, { Confetti } from "@/components/Mascot";
 
 function QuizInner() {
   const router = useRouter();
@@ -80,6 +81,14 @@ function QuizInner() {
 
       {result && (
         <div className="card">
+          {result.score === result.total && <Confetti />}
+          <div className="mb-2 flex justify-center">
+            <Mascot size={110} lang={lang}
+              mood={result.score === result.total ? "celebrate" : result.score >= result.total / 2 ? "happy" : "encourage"}
+              message={result.score === result.total
+                ? (lang === "fr" ? "Parfait ! 🏆" : "Perfekt! 🏆")
+                : (lang === "fr" ? "On répare les erreurs ensemble 💪" : "Fehler reparieren wir zusammen 💪")} />
+          </div>
           <p className="mb-1 text-center text-4xl font-extrabold">{result.score} / {result.total}</p>
           <p className="mb-6 text-center text-ink/60">
             {result.score === result.total ? "Perfect score! 🎉" : "Good effort — review the misses below."}

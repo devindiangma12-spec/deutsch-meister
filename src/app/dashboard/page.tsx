@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { LANG_LABEL, type LanguageChoice } from "@/lib/choice";
 import type { LangCode } from "@/lib/content";
+import Mascot from "@/components/Mascot";
 
 /**
  * Dashboard (Dev, 2026-12-25): ONE main language only — its panel with a
@@ -37,8 +38,8 @@ export default function Dashboard() {
       <div key={lang} className="card">
         <h3 className="mb-1 text-lg font-bold">{flag} {name}</h3>
         <p className="mb-4 text-sm text-ink/50">{s.cefr} · {s.progressPct}% of lessons done · ⭐ {s.xp} XP · 🔥 {s.streak} day streak</p>
-        <div className="mb-4 h-2.5 overflow-hidden rounded-full bg-ink/10">
-          <div className="h-full bg-brand" style={{ width: `${s.progressPct}%` }} />
+        <div className="progress mb-4">
+          <div style={{ width: `${s.progressPct}%` }} />
         </div>
         {s.nextLesson ? (
           <>
@@ -60,8 +61,8 @@ export default function Dashboard() {
             <p className="font-bold">🎯 {name} daily goal</p>
             <p className="text-ink/50">{s.dailyGoal.todayXp} / {s.dailyGoal.goalXp} XP today</p>
           </div>
-          <div className="mt-2 h-2.5 overflow-hidden rounded-full bg-ink/10">
-            <div className="h-full bg-green-500" style={{ width: `${s.dailyGoal.pct}%` }} />
+          <div className="progress mt-2">
+            <div style={{ width: `${s.dailyGoal.pct}%` }} />
           </div>
         </div>
         <dl className="mt-4 grid grid-cols-2 gap-3 text-sm">
@@ -94,6 +95,27 @@ export default function Dashboard() {
         <Link href="/settings" className="text-sm font-semibold text-brand">⚙️ Settings → Learning</Link>
       </div>
 
+      <div className="card mt-6 flex flex-wrap items-center gap-5" style={{ background: "linear-gradient(120deg,#fff1f7,#eef4ff)" }}>
+        <Mascot size={128} lang={chosen[0]}
+          mood={data[chosen[0]]?.streak > 0 ? "happy" : "encourage"}
+          message={(() => {
+            const s = data[chosen[0]];
+            const fr = chosen[0] === "fr";
+            if (s?.due > 0) return fr ? `${s.due} cartes t'attendent ! 🃏` : `${s.due} Karten warten auf dich! 🃏`;
+            if (s?.streak > 0) return fr ? `${s.streak} jours de suite ! 🔥` : `${s.streak} Tage am Stück! 🔥`;
+            return fr ? "Salut ! On apprend ensemble ?" : "Hallo! Lernen wir zusammen?";
+          })()} />
+        <div className="min-w-[220px] flex-1">
+          <p className="text-lg font-extrabold">{chosen[0] === "fr" ? "Pip, ton copain d'apprentissage" : "Pip, dein Lernfreund"}</p>
+          <p className="mt-1 text-sm text-ink/60">
+            {chosen[0] === "fr"
+              ? "Touche Pip — il réagit ! Il fête tes leçons, garde ta série et te montre le prochain pas sur ton chemin."
+              : "Tippe Pip an — er reagiert! Er feiert deine Lektionen, hütet deine Serie und zeigt dir den nächsten Schritt auf deinem Weg."}
+          </p>
+          <Link href={`/learn/lessons?lang=${chosen[0]}`} className="btn-primary mt-3">🗺️ {chosen[0] === "fr" ? "Voir mon chemin" : "Meinen Weg ansehen"}</Link>
+        </div>
+      </div>
+
       <div className="mx-auto mt-6 grid max-w-2xl gap-5">
         {chosen.map(langPanel)}
       </div>
@@ -104,8 +126,8 @@ export default function Dashboard() {
           <p className="text-lg font-extrabold">⭐ Account Level {data.level.level}</p>
           <p className="text-sm text-ink/50">{data.level.xpToNextLevel} XP to Level {data.level.level + 1} · {data.user.xp} total XP · 🔥 {data.user.streak} day streak{data.user.streakFreezes != null ? ` · ${data.user.streakFreezes} freezes` : ""} · {dueTotal} cards due</p>
         </div>
-        <div className="mt-3 h-3 overflow-hidden rounded-full bg-ink/10">
-          <div className="h-full bg-brand" style={{ width: `${data.level.progressPct}%` }} />
+        <div className="progress mt-3">
+          <div style={{ width: `${data.level.progressPct}%` }} />
         </div>
       </div>
 

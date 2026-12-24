@@ -6,6 +6,7 @@ import { useLanguageChoice } from "@/components/useLanguageChoice";
 import { LANG_LABEL } from "@/lib/choice";
 import { CEFR_LEVELS, SPEAKING_FOCI, speechLocale, type CefrLevel, type SpeakingFocus } from "@/lib/speaking";
 import tutorData from "@/data/tutor.json";
+import Mascot from "@/components/Mascot";
 
 /**
  * Speaking practice, A1→C2, human-like.
@@ -271,7 +272,11 @@ function SpeakingInner() {
   return (
     <div className="mx-auto max-w-3xl py-12">
       <div className="mb-6 flex flex-wrap items-center justify-between gap-3">
-        <h1 className="text-3xl font-extrabold">{T.title} {LANG_LABEL[lang].flag}</h1>
+        <div className="flex items-center gap-3">
+          <Mascot size={72} lang={lang} mood="happy"
+            message={lang === "fr" ? "Parle, je t'écoute !" : "Sprich, ich höre zu!"} />
+          <h1 className="text-3xl font-extrabold">{T.title} {LANG_LABEL[lang].flag}</h1>
+        </div>
         {!single && <LangToggle lang={lang} setLang={setLang} />}
       </div>
       <p className="mb-4 text-sm text-ink/50">

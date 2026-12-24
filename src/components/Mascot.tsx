@@ -1,0 +1,150 @@
+"use client";
+import { useEffect, useRef, useState } from "react";
+
+/**
+ * Pip — DeuFra's own mascot (Dev, 2026-12-25): a cute round fox with a
+ * two-tone scarf (magenta + bleu, German/French). Original SVG, no external
+ * assets. Interactive: idle bob + blink + tail wag, tap/click reactions
+ * (jump, spin, hearts), speech bubbles in the target language, moods for
+ * celebrate / encourage / think / sleep. Respects prefers-reduced-motion
+ * (CSS in globals.css). Never blocks content: pointer events only on Pip.
+ */
+export type MascotMood = "idle" | "happy" | "celebrate" | "encourage" | "think" | "sleep";
+
+const TAP_LINES: Record<"de" | "fr", string[]> = {
+  de: ["Hallo! 👋", "Du schaffst das! 💪", "Weiter so!", "Genau! 😄", "Noch eine Lektion?", "Stark! ⭐"],
+  fr: ["Salut ! 👋", "Tu peux le faire ! 💪", "Continue !", "Exactement ! 😄", "Encore une leçon ?", "Super ! ⭐"],
+};
+
+export default function Mascot({
+  mood = "idle",
+  size = 120,
+  message,
+  lang = "de",
+  interactive = true,
+  className = "",
+}: {
+  mood?: MascotMood;
+  size?: number;
+  message?: string;
+  lang?: "de" | "fr";
+  interactive?: boolean;
+  className?: string;
+}) {
+  const [tap, setTap] = useState(0);
+  const [bubble, setBubble] = useState<string | null>(message ?? null);
+  const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
+
+  useEffect(() => { setBubble(message ?? null); }, [message]);
+  useEffect(() => () => { if (timer.current) clearTimeout(timer.current); }, []);
+
+  function onTap() {
+    if (!interactive) return;
+    setTap((t) => t + 1);
+    const lines = TAP_LINES[lang];
+    setBubble(lines[Math.floor(Math.random() * lines.length)]);
+    if (timer.current) clearTimeout(timer.current);
+    timer.current = setTimeout(() => setBubble(message ?? null), 2600);
+  }
+
+  const eyesClosed = mood === "sleep" || mood === "celebrate";
+  const mouth =
+    mood === "celebrate" || mood === "happy" ? "M46 62 Q50 68 54 62" :
+    mood === "encourage" ? "M46 64 Q50 61 54 64" :
+    mood === "think" ? "M47 64 Q50 63 53 64" : "M46 62 Q50 66 54 62";
+
+  return (
+    <div className={`relative inline-flex flex-col items-center ${className}`} style={{ width: size }}>
+      {bubble && (
+        <div className="pip-bubble" role="status">
+          {bubble}
+          <span className="pip-bubble-tail" />
+        </div>
+      )}
+      <button
+        type="button"
+        onClick={onTap}
+        aria-label={lang === "fr" ? "Pip, ta mascotte — touche-moi !" : "Pip, dein Maskottchen — tippe mich an!"}
+        className={`pip pip-${mood} ${tap ? "pip-tapped" : ""}`}
+        key={tap}
+        style={{ width: size, height: size, background: "none", border: "none", padding: 0, cursor: interactive ? "pointer" : "default" }}
+      >
+        <svg viewBox="0 0 100 100" width={size} height={size} aria-hidden="true">
+          {/* tail */}
+          <g className="pip-tail">
+            <path d="M78 78 Q96 74 94 56 Q92 44 82 48 Q74 52 76 66 Q77 74 78 78Z" fill="#f97316" />
+            <path d="M94 56 Q92 44 82 48 Q86 56 88 62 Q92 60 94 56Z" fill="#fff7ed" />
+          </g>
+          {/* ears */}
+          <path d="M24 34 L18 10 L42 22Z" fill="#f97316" />
+          <path d="M76 34 L82 10 L58 22Z" fill="#f97316" />
+          <path d="M26 30 L22 16 L37 23Z" fill="#7c2d12" />
+          <path d="M74 30 L78 16 L63 23Z" fill="#7c2d12" />
+          {/* head */}
+          <circle cx="50" cy="52" r="34" fill="#fb923c" />
+          {/* cream muzzle / cheeks */}
+          <ellipse cx="50" cy="66" rx="22" ry="16" fill="#fff7ed" />
+          <circle cx="30" cy="60" r="6" fill="#fdba74" opacity="0.8" />
+          <circle cx="70" cy="60" r="6" fill="#fdba74" opacity="0.8" />
+          {/* blush */}
+          <circle cx="31" cy="58" r="4" fill="#fda4af" opacity="0.85" />
+          <circle cx="69" cy="58" r="4" fill="#fda4af" opacity="0.85" />
+          {/* eyes */}
+          {eyesClosed ? (
+            <>
+              <path d="M33 48 Q38 43 43 48" stroke="#14161f" strokeWidth="3" fill="none" strokeLinecap="round" />
+              <path d="M57 48 Q62 43 67 48" stroke="#14161f" strokeWidth="3" fill="none" strokeLinecap="round" />
+            </>
+          ) : (
+            <g className="pip-eyes">
+              <circle cx="38" cy="47" r="4.5" fill="#14161f" />
+              <circle cx="62" cy="47" r="4.5" fill="#14161f" />
+              <circle cx="39.5" cy="45.5" r="1.6" fill="#fff" />
+              <circle cx="63.5" cy="45.5" r="1.6" fill="#fff" />
+            </g>
+          )}
+          {/* nose + mouth */}
+          <ellipse cx="50" cy="58" rx="4" ry="3" fill="#14161f" />
+          <path d={mouth} stroke="#14161f" strokeWidth="2.4" fill="none" strokeLinecap="round" />
+          {/* two-tone scarf: magenta + bleu */}
+          <path d="M28 80 Q50 90 72 80 L72 88 Q50 98 28 88Z" fill="#e20074" />
+          <path d="M50 85 Q61 88 72 80 L72 88 Q61 93 50 93Z" fill="#2456a6" />
+          <rect x="62" y="86" width="9" height="12" rx="3" fill="#2456a6" transform="rotate(12 66 92)" />
+          {mood === "celebrate" && (
+            <g className="pip-stars" fill="#facc15">
+              <path d="M14 44 l2 5 5 1 -4 3 1 5 -4-3 -4 3 1-5 -4-3 5-1Z" />
+              <path d="M84 34 l2 5 5 1 -4 3 1 5 -4-3 -4 3 1-5 -4-3 5-1Z" />
+            </g>
+          )}
+          {mood === "sleep" && (
+            <text x="76" y="30" fontSize="13" fontWeight="800" fill="#2456a6" className="pip-zzz">z z</text>
+          )}
+          {mood === "think" && (
+            <text x="74" y="28" fontSize="15" fontWeight="800" fill="#e20074">?</text>
+          )}
+        </svg>
+        {tap > 0 && <span className="pip-heart" aria-hidden="true">💛</span>}
+      </button>
+    </div>
+  );
+}
+
+/** Confetti-lite: pure CSS pieces, shown on completion. */
+export function Confetti({ pieces = 26 }: { pieces?: number }) {
+  const colors = ["#e20074", "#2456a6", "#f59e0b", "#22c55e", "#8b5cf6", "#06b6d4"];
+  return (
+    <div className="confetti" aria-hidden="true">
+      {Array.from({ length: pieces }).map((_, i) => (
+        <span
+          key={i}
+          style={{
+            left: `${(i * 37) % 100}%`,
+            background: colors[i % colors.length],
+            animationDelay: `${(i % 9) * 0.09}s`,
+            transform: `rotate(${(i * 53) % 360}deg)`,
+          }}
+        />
+      ))}
+    </div>
+  );
+}
