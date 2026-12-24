@@ -7,11 +7,12 @@ import { LANG_LABEL } from "@/lib/choice";
 import tutorData from "@/data/tutor.json";
 
 /**
- * Speaking practice chatbot. Honest scope: this is a rule-based/scripted
- * conversation tutor built from the course content (no AI API key), with
- * corrections, suggested replies and English explanations. Voice in/out
- * uses the browser's speech recognition + TTS where available, with a text
- * fallback everywhere.
+ * Speaking practice chatbot. Two modes:
+ *  - AI tutor (advanced): free conversation + role-play with a real AI
+ *    model via /api/speaking/chat, when AI_API_KEY is configured server-side.
+ *  - Course tutor: rule-based/scripted tutor from course content, always
+ *    available as fallback. The page honestly labels which one is active.
+ * Voice in/out uses browser speech recognition + TTS, text fallback everywhere.
  */
 type Msg = { from: "bot" | "you" | "tip"; text: string; english?: string };
 
@@ -42,6 +43,11 @@ function SpeakingInner() {
   const [done, setDone] = useState(false);
   const [listening, setListening] = useState(false);
   const [showEnglish, setShowEnglish] = useState(true);
+  const [aiLive, setAiLive] = useState<boolean | null>(null);
+  const [aiMode, setAiMode] = useState(false);
+  const [aiBusy, setAiBusy] = useState(false);
+  const [aiSuggest, setAiSuggest] = useState<string[]>([]);
+  const [aiTurns, setAiTurns] = useState(0);
   const bottomRef = useRef<HTMLDivElement>(null);
 
   const scenario = useMemo(
@@ -56,7 +62,9 @@ function SpeakingInner() {
     setMsgs([{ from: "bot", text: sc.steps[0].bot, english: sc.steps[0].english }]);
   }
   // Restart cleanly whenever the language switches (progress stays separate).
-  useEffect(() => { start("intro"); /* eslint-disable-next-line react-hooks/exhaustive-deps */ }, [lang]);
+  useEffect(() => { start("intro"); setAiMode(false); setAiTurns(0); setAiSuggest([]);
+    fetch("/api/speaking/chat").then((r) => r.json()).then((d) => setAiLive(!!d.ai)).catch(() => setAiLive(false));
+    /* eslint-disable-next-line react-hooks/exhaustive-deps */ }, [lang]);
   useEffect(() => { bottomRef.current?.scrollIntoView({ behavior: "smooth" }); }, [msgs]);
 
   async function finish() {
@@ -68,7 +76,54 @@ function SpeakingInner() {
     if (r.status === 401) router.push("/login");
   }
 
+  function startAi(mode: string) {
+    setAiMode(true); setScenarioId(mode); setDone(false); setAiTurns(0); setInput("");
+    const opener = mode === "free"
+      ? (lang === "de" ? "Hallo! Ich bin Lena. Worüber möchtest du heute sprechen?" : "Salut ! Je suis Camille. De quoi veux-tu parler aujourd'hui ?")
+      : (tutor.scenarios.find((s: any) => s.id === mode)?.steps[0].bot ?? "");
+    const openerEn = mode === "free"
+      ? (lang === "de" ? "Hello! I'm Lena. What would you like to talk about today?" : "Hi! I'm Camille. What would you like to talk about today?")
+      : (tutor.scenarios.find((s: any) => s.id === mode)?.steps[0].english ?? "");
+    setMsgs([{ from: "bot", text: opener, english: openerEn }]);
+    setAiSuggest([]);
+    speak(opener, lang);
+  }
+
+  async function replyAi(raw: string) {
+    const text = raw.trim();
+    if (!text || aiBusy) return;
+    setInput(""); setAiBusy(true);
+    const history = msgs.filter((m) => m.from !== "tip").map((m) => ({ role: m.from, text: m.text }));
+    setMsgs([...msgs, { from: "you", text }]);
+    try {
+      const r = await fetch("/api/speaking/chat", {
+        method: "POST", headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ lang, level: "A1", mode: scenarioId, history, message: text }),
+      });
+      const d = await r.json().catch(() => ({}));
+      if (!r.ok || !d.reply) {
+        setMsgs((m) => [...m, { from: "tip", text: `⚠️ ${d.error || "AI tutor unavailable right now."} You can switch to the course tutor below.` }]);
+        return;
+      }
+      setMsgs((m) => [
+        ...m,
+        ...(d.correction ? [{ from: "tip" as const, text: `✏️ ${d.correction}` }] : []),
+        { from: "bot" as const, text: d.reply, english: d.english },
+      ]);
+      setAiSuggest(d.suggestions ?? []);
+      speak(d.reply, lang);
+      const turns = aiTurns + 1; setAiTurns(turns);
+      if (turns === 6) { // reward a real conversation: +15 XP, this language only
+        fetch("/api/speaking/complete", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ lang, scenario: `ai-${scenarioId}` }) }).catch(() => {});
+        setMsgs((m) => [...m, { from: "tip", text: "🎉 Great conversation! +15 XP" }]);
+      }
+    } catch {
+      setMsgs((m) => [...m, { from: "tip", text: "⚠️ Network problem — try again, or use the course tutor." }]);
+    } finally { setAiBusy(false); }
+  }
+
   function reply(raw: string) {
+    if (aiMode) { replyAi(raw); return; }
     const text = raw.trim();
     if (!text || done) return;
     setInput("");
@@ -119,15 +174,29 @@ function SpeakingInner() {
       <p className="mb-6 text-sm text-ink/50">
         Chat with {tutor.name}, your {LANG_LABEL[lang].name} conversation tutor — corrections,
         suggested replies and English help after every answer. Speak with 🎤 or type.
-        (Rule-based tutor built from your course — no AI key needed.)
+        {aiLive
+          ? " 🤖 Advanced AI tutor is live — free conversation, native replies."
+          : " Course tutor active. The advanced AI tutor switches on as soon as its API key is added on the server."}
       </p>
       <div className="mb-4 flex flex-wrap gap-2">
+        {aiLive && (
+          <button onClick={() => startAi("free")}
+            className={`rounded-full px-4 py-2 font-semibold ${aiMode && scenarioId === "free" ? "bg-brand text-white" : "bg-ink/5"}`}>
+            🤖 AI free talk
+          </button>
+        )}
         {tutor.scenarios.map((s: any) => (
-          <button key={s.id} onClick={() => start(s.id)}
-            className={`rounded-full px-4 py-2 font-semibold ${scenarioId === s.id ? "bg-brand text-white" : "bg-ink/5"}`}>
-            {s.title} · {s.level}
+          <button key={s.id} onClick={() => (aiLive ? startAi(s.id) : start(s.id))}
+            className={`rounded-full px-4 py-2 font-semibold ${scenarioId === s.id && (!aiLive || aiMode) ? "bg-brand text-white" : "bg-ink/5"}`}>
+            {aiLive ? "🤖 " : ""}{s.title} · {s.level}
           </button>
         ))}
+        {aiLive && aiMode && (
+          <button onClick={() => { setAiMode(false); start(scenarioId === "free" ? "intro" : scenarioId); }}
+            className="rounded-full bg-ink/5 px-4 py-2 font-semibold">
+            Course tutor instead
+          </button>
+        )}
         <label className="ml-auto flex items-center gap-2 text-sm text-ink/60">
           <input type="checkbox" checked={showEnglish} onChange={(e) => setShowEnglish(e.target.checked)} />
           English help
@@ -153,11 +222,11 @@ function SpeakingInner() {
           ))}
           <div ref={bottomRef} />
         </div>
-        {!done && (
+        {(!done || aiMode) && (
           <div className="border-t border-ink/10 px-5 py-4">
-            <p className="mb-2 text-xs font-bold uppercase tracking-wide text-ink/40">Suggested replies — tap or say your own</p>
+            <p className="mb-2 text-xs font-bold uppercase tracking-wide text-ink/40">Suggested replies — tap or say your own{aiBusy ? " · 🤖 thinking…" : ""}</p>
             <div className="mb-3 flex flex-wrap gap-2">
-              {(current.suggest ?? []).map((s: string) => (
+              {(aiMode ? aiSuggest : current.suggest ?? []).map((s: string) => (
                 <button key={s} onClick={() => reply(s)} className="rounded-full bg-ink/5 px-3 py-1.5 text-sm font-medium hover:bg-ink/10">
                   {s}
                 </button>
@@ -174,7 +243,7 @@ function SpeakingInner() {
             </form>
           </div>
         )}
-        {done && (
+        {done && !aiMode && (
           <div className="border-t border-ink/10 px-5 py-4 text-center">
             <button className="btn-primary" onClick={() => start(scenarioId)}>Practise again</button>
           </div>

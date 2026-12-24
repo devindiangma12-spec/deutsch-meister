@@ -45,13 +45,18 @@ the exact next lesson). Serial path, nothing tested before it is taught:
   ~450–650 guided hours.
 - **Menu after login**: Switch language · Lessons progress (how many done,
   what is done, per language) · Reading (level-wise jokes, stories, fun
-  facts with English help) · **Daily news** (live RSS headlines — Deutsche
-  Welle/tagesschau for German, France 24/franceinfo/RFI/Le Monde for
-  French — hourly cache, English glosses from the course deck; if feeds are
+  facts with English help) · **World news** (the world's trending/top
+  stories — not Germany/France domestic news — presented in the learning
+  language: tagesschau "Ausland" + DW top stories for German, France 24 /
+  RFI / Le Monde / franceinfo "Monde" sections for French; merged,
+  de-duplicated, newest first, hourly cache, English glosses; if feeds are
   unreachable, clearly-labelled seeded starter headlines, never fake-live) ·
-  **Speaking practice** (rule-based conversation tutor from course content —
-  scenarios, corrections, suggested replies, English explanations, browser
-  speech recognition/TTS with text fallback; no AI key, honestly labelled).
+  **Speaking practice** (advanced AI chatbot — free conversation + role-play,
+  native replies, gentle corrections with English explanation, suggested
+  replies, browser speech recognition/TTS — via any OpenAI-compatible API
+  configured with `AI_API_KEY`/`AI_API_BASE_URL`/`AI_MODEL` server-side
+  env vars, e.g. Groq free tier; until a key is set, the rule-based course
+  tutor runs as fallback and the page labels which is active — no fake AI).
 - Content is served from versioned data files (`src/data/`); MongoDB stores
   users and slug-keyed progress, so production content always matches code.
 
@@ -110,8 +115,8 @@ Now registered users, XP, streaks and card progress persist in MongoDB.
 | `/register`, `/login` | Auth |
 | `/dashboard` | Own ID: per-language Continue, XP, streak, daily goal, progress (Both = side by side) |
 | `/learn/progress` | Lessons progress: how many done, what is done, per language |
-| `/learn/reading` | Jokes / stories / fun facts by level + daily live news |
-| `/learn/speaking` | Speaking-practice chat tutor (rule-based, voice + text) |
+| `/learn/reading` | Jokes / stories / fun facts by level + live world trending news |
+| `/learn/speaking` | Speaking practice: AI chatbot (with `AI_API_KEY`) + course-tutor fallback, voice + text |
 | `/translate` | German ↔ French ↔ English dictionary translator |
 | `/learn/flashcards?lang=de\|fr` | Spaced-repetition flashcards + pronunciation |
 | `/learn/lessons` | Unit path of lessons with completion tracking |
@@ -135,8 +140,9 @@ Now registered users, XP, streaks and card progress persist in MongoDB.
 | `/api/dashboard` | GET | ✅ | Choice + independent per-language progress/Continue |
 | `/api/profile/language-choice` | POST | ✅ | Save German/French/Both choice |
 | `/api/reading?lang=&type=&level=` | GET | ✅ | Jokes/stories/facts |
-| `/api/news?lang=` | GET | ✅ | Daily live news (RSS, hourly cache, seeded fallback labelled) |
+| `/api/news?lang=` | GET | ✅ | Live WORLD trending news in de/fr (world-section RSS, hourly cache, seeded fallback labelled) |
 | `/api/speaking/complete` | POST | ✅ | Speaking completion +15 XP (that language) |
+| `/api/speaking/chat` | GET/POST | ✅ | AI tutor status / AI conversation (503 until `AI_API_KEY` set) |
 
 ## Database schema (MongoDB collections)
 

@@ -7,7 +7,7 @@ import { LANG_LABEL } from "@/lib/choice";
 
 type Tab = "joke" | "story" | "fact" | "news";
 const TABS: [Tab, string][] = [
-  ["joke", "😂 Jokes"], ["story", "📖 Stories"], ["fact", "💡 Fun facts"], ["news", "📰 Daily news"],
+  ["joke", "😂 Jokes"], ["story", "📖 Stories"], ["fact", "💡 Fun facts"], ["news", "🌍 World news"],
 ];
 
 function speak(text: string, lang: string) {
@@ -53,7 +53,7 @@ function ReadingInner() {
       </div>
       <p className="mb-6 text-sm text-ink/50">
         Fun reading in {LANG_LABEL[lang].name} at your level — jokes, stories, facts,
-        and real daily news. Tap 🔊 to listen, and open the English help only when you need it.
+        and the world's trending news in your learning language. Tap 🔊 to listen, and open the English help only when you need it.
       </p>
       <div className="mb-4 flex flex-wrap gap-2">
         {TABS.map(([t, label]) => (
@@ -79,7 +79,7 @@ function ReadingInner() {
         <div className="space-y-4">
           <div className={`rounded-2xl px-5 py-4 text-sm ${news?.live ? "bg-green-50 text-green-900" : "bg-amber-50 text-amber-900"}`}>
             <p className="font-bold">
-              {news?.live ? `🟢 Live daily feed — ${news.source}` : "🟡 Starter headlines (live feed unreachable right now)"}
+              {news?.live ? `🟢 Live world trending news — ${news.source}` : "🟡 Starter headlines (live feed unreachable right now)"}
             </p>
             <p className="mt-1">{news?.note}</p>
             {news?.fetchedAt && <p className="mt-1 text-xs opacity-70">Updated {new Date(news.fetchedAt).toLocaleString()} · refreshes hourly</p>}

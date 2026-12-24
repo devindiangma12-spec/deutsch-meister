@@ -1,14 +1,17 @@
 import { cardsFor, type LangCode } from "./content";
 
 /**
- * Daily news, live from free public RSS feeds (no API key):
- *  - German: Deutsche Welle (verified reachable) → tagesschau fallback.
- *  - French: France 24 → franceinfo → RFI → Le Monde fallbacks.
- * Fetched server-side, cached in memory for 1 hour, so headlines update
- * through the day. If every feed is unreachable we return clearly-labelled
- * seeded starter headlines with live:false — never fake "live" dates.
- * Real headlines are B1+ reading; we add English glosses for words the
- * learner already knows from the course deck, plus the original link.
+ * Daily news = WORLD trending/top stories, presented in the learning
+ * language (Dev's rule: not Germany-only or France-only domestic news —
+ * the biggest stories in the world, in German for German learners and
+ * French for French learners). Free public WORLD-section RSS feeds:
+ *  - German: tagesschau "Ausland" (world) + DW "Themen des Tages" (top
+ *    stories), merged, de-duplicated, newest first.
+ *  - French: France 24 "Monde" + RFI "Monde" + Le Monde "International"
+ *    + franceinfo "Monde", merged the same way.
+ * Fetched server-side, cached 1 hour. If every feed is unreachable we
+ * return clearly-labelled seeded headlines with live:false — never fake
+ * "live" dates. English glosses use words from the course deck.
  */
 export type NewsItem = {
   title: string; summary: string; link: string; publishedAt: string | null;
@@ -21,14 +24,14 @@ export type NewsFeed = {
 
 const FEEDS: Record<LangCode, { name: string; url: string }[]> = {
   de: [
-    { name: "Deutsche Welle (DW Deutsch)", url: "https://rss.dw.com/rdf/rss-de-all" },
-    { name: "tagesschau.de (ARD)", url: "https://www.tagesschau.de/infoservices/alle-meldungen-100~rss2.xml" },
+    { name: "tagesschau.de — Ausland (world)", url: "https://www.tagesschau.de/ausland/index~rss2.xml" },
+    { name: "Deutsche Welle — Themen des Tages (top stories)", url: "https://rss.dw.com/rdf/rss-de-top" },
   ],
   fr: [
-    { name: "France 24", url: "https://www.france24.com/fr/rss" },
-    { name: "franceinfo", url: "https://www.francetvinfo.fr/titres.rss" },
-    { name: "RFI", url: "https://www.rfi.fr/fr/rss" },
-    { name: "Le Monde", url: "https://www.lemonde.fr/rss/une.xml" },
+    { name: "France 24 — Monde (world)", url: "https://www.france24.com/fr/monde/rss" },
+    { name: "RFI — Monde (world)", url: "https://www.rfi.fr/fr/monde/rss" },
+    { name: "Le Monde — International (world)", url: "https://www.lemonde.fr/international/rss_full.xml" },
+    { name: "franceinfo — Monde (world)", url: "https://www.francetvinfo.fr/monde.rss" },
   ],
 };
 
@@ -36,12 +39,12 @@ const SEEDED: Record<LangCode, { title: string; summary: string }[]> = {
   de: [
     { title: "Willkommen bei den DeuFra-Nachrichten", summary: "Die Live-Nachrichten sind gerade nicht erreichbar. Hier sind Start-Schlagzeilen zum Üben — versuch es später noch einmal für echte, aktuelle Nachrichten." },
     { title: "Wetter: Sonne und Wolken am Wochenende", summary: "Am Wochenende wird es in vielen Städten freundlich. Die Temperaturen liegen zwischen 15 und 22 Grad." },
-    { title: "Neue Züge für die Deutsche Bahn", summary: "Die Deutsche Bahn kauft neue, schnellere Züge. Die ersten Züge fahren ab nächstem Jahr." },
+    { title: "Die Welt übt: Start-Schlagzeilen aus aller Welt", summary: "Das sind Übungs-Schlagzeilen über die Welt, keine echten Nachrichten von heute." },
   ],
   fr: [
     { title: "Bienvenue aux infos DeuFra", summary: "Les infos en direct ne sont pas joignables pour le moment. Voici des titres de démarrage pour t'entraîner — réessaie plus tard pour de vraies infos du jour." },
     { title: "Météo : soleil et nuages ce week-end", summary: "Ce week-end, le temps sera agréable dans beaucoup de villes. Les températures seront entre 15 et 22 degrés." },
-    { title: "De nouveaux trains pour la SNCF", summary: "La SNCF achète de nouveaux trains plus rapides. Les premiers trains circuleront dès l'année prochaine." },
+    { title: "Le monde s'entraîne : titres de démarrage du monde entier", summary: "Ce sont des titres d'entraînement sur le monde, pas de vraies infos d'aujourd'hui." },
   ],
 };
 
@@ -98,28 +101,40 @@ function parseFeed(xml: string, lang: LangCode): NewsItem[] {
 export async function getNews(lang: LangCode): Promise<NewsFeed> {
   const hit = cache.get(lang);
   if (hit && Date.now() - hit.at < CACHE_MS) return hit.feed;
-  for (const feed of FEEDS[lang]) {
+  const results = await Promise.all(FEEDS[lang].map(async (feed) => {
     try {
       const res = await fetch(feed.url, {
         headers: { "user-agent": "DeuFra/1.0 (language learning app; RSS reader)" },
         signal: AbortSignal.timeout(8000),
         next: { revalidate: 3600 },
       } as any);
-      if (!res.ok) continue;
+      if (!res.ok) return null;
       const items = parseFeed(await res.text(), lang);
-      if (!items.length) continue;
-      const out: NewsFeed = {
-        lang, live: true, source: feed.name, fetchedAt: new Date().toISOString(),
-        note: "Real headlines, updated through the day. Real news is B1+ reading — use the English glosses and open the original when you are ready.",
-        items,
-      };
-      cache.set(lang, { at: Date.now(), feed: out });
-      return out;
-    } catch { /* try next feed */ }
+      return items.length ? { name: feed.name, items } : null;
+    } catch { return null; }
+  }));
+  const ok = results.filter(Boolean) as { name: string; items: NewsItem[] }[];
+  if (ok.length) {
+    const seen = new Set<string>();
+    const items = ok.flatMap((r) => r.items)
+      .filter((i) => { const k = i.title.toLowerCase(); if (seen.has(k)) return false; seen.add(k); return true; })
+      .sort((a, b) => (b.publishedAt ?? "").localeCompare(a.publishedAt ?? ""))
+      .slice(0, 12);
+    const out: NewsFeed = {
+      lang, live: true,
+      source: ok.map((r) => r.name).join(" + "),
+      fetchedAt: new Date().toISOString(),
+      note: lang === "de"
+        ? "Die größten Geschichten der Welt — auf Deutsch. Echte Nachrichten sind B1+-Lesen: nutze die englischen Glossen und öffne das Original, wenn du bereit bist."
+        : "Les plus grandes histoires du monde — en français. Les vraies infos sont une lecture B1+ : utilise les gloses en anglais et ouvre l'original quand tu es prêt.",
+      items,
+    };
+    cache.set(lang, { at: Date.now(), feed: out });
+    return out;
   }
   const out: NewsFeed = {
     lang, live: false, source: "DeuFra starter headlines (seeded)", fetchedAt: new Date().toISOString(),
-    note: "Live feeds are unreachable right now, so these are seeded practice headlines — not today's news. Try again later for the live feed.",
+    note: "Live world-news feeds are unreachable right now, so these are seeded practice headlines — not today's news. Try again later for the live feed.",
     items: SEEDED[lang].map((s) => ({ ...s, link: "", publishedAt: null, gloss: glossFor(lang, `${s.title} ${s.summary}`) })),
   };
   cache.set(lang, { at: Date.now(), feed: out });

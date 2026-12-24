@@ -10,7 +10,7 @@ type NavUser = { name: string; languageChoice: LanguageChoice | null };
  * Top bar. Logged-out front page stays simple (Translator · Log in · Start
  * free). After login: a language switcher in the top corner (DE / FR /
  * Both) to switch/choose anytime without losing either progress, plus a
- * Menu with Switch language, Lessons progress, Reading, Daily news,
+ * Menu with Switch language, Lessons progress, Reading, World news,
  * Speaking practice and the rest.
  */
 export default function Nav() {
@@ -113,7 +113,7 @@ export default function Nav() {
                       <Link className={menuItem} href={`/learn/lessons?lang=${primaryLang}`}>🛤️ Lesson path</Link>
                       <Link className={menuItem} href={`/learn/today?lang=${primaryLang}`}>📅 Today&apos;s serial flow</Link>
                       <Link className={menuItem} href={`/learn/reading?lang=${primaryLang}`}>📖 Reading — jokes, stories &amp; fun</Link>
-                      <Link className={menuItem} href={`/learn/reading?lang=${primaryLang}&tab=news`}>📰 Daily news — live headlines</Link>
+                      <Link className={menuItem} href={`/learn/reading?lang=${primaryLang}&tab=news`}>🌍 World news — trending headlines</Link>
                       <Link className={menuItem} href={`/learn/speaking?lang=${primaryLang}`}>🗣️ Speaking practice — chat tutor</Link>
                       <Link className={menuItem} href={`/learn/flashcards?lang=${primaryLang}`}>🃏 Flashcards</Link>
                       <Link className={menuItem} href={`/learn/quiz?lang=${primaryLang}`}>❓ Quiz</Link>
