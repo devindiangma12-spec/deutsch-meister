@@ -1,0 +1,6187 @@
+{
+ "vocabulary": [
+  {
+   "id": "das-kaninchen",
+   "german": "das Kaninchen",
+   "english": "rabbit",
+   "hinglish": "khargosh",
+   "example": "Das Kaninchen hüpft schnell herum.",
+   "level": "A1",
+   "theme": "Animals"
+  },
+  {
+   "id": "das-pferd",
+   "german": "das Pferd",
+   "english": "horse",
+   "hinglish": "ghora",
+   "example": "Das Pferd läuft schnell über die Wiese.",
+   "level": "A1",
+   "theme": "Animals"
+  },
+  {
+   "id": "das-schaf",
+   "german": "das Schaf",
+   "english": "sheep",
+   "hinglish": "bhera",
+   "example": "Das Schaf hat wolliges weißes Fell.",
+   "level": "A1",
+   "theme": "Animals"
+  },
+  {
+   "id": "das-schwein",
+   "german": "das Schwein",
+   "english": "pig",
+   "hinglish": "suar",
+   "example": "Das Schwein ist ein wichtiges Nutztier.",
+   "level": "A1",
+   "theme": "Animals"
+  },
+  {
+   "id": "der-b-r",
+   "german": "der Bär",
+   "english": "bear",
+   "hinglish": "bhalu",
+   "example": "Der Bär ist groß und stark.",
+   "level": "A1",
+   "theme": "Animals"
+  },
+  {
+   "id": "der-hahn",
+   "german": "der Hahn",
+   "english": "rooster",
+   "hinglish": "murga",
+   "example": "Der Hahn kräht jeden Morgen.",
+   "level": "A1",
+   "theme": "Animals"
+  },
+  {
+   "id": "der-hund",
+   "german": "der Hund",
+   "english": "dog",
+   "hinglish": "kutta",
+   "example": "Der Hund bellt und spielt im Garten.",
+   "level": "A1",
+   "theme": "Animals"
+  },
+  {
+   "id": "der-l-we",
+   "german": "der Löwe",
+   "english": "lion",
+   "hinglish": "sher",
+   "example": "Der Löwe ist der König des Waldes.",
+   "level": "A1",
+   "theme": "Animals"
+  },
+  {
+   "id": "der-tiger",
+   "german": "der Tiger",
+   "english": "tiger",
+   "hinglish": "bagh",
+   "example": "Der Tiger hat wunderschöne Streifen.",
+   "level": "A1",
+   "theme": "Animals"
+  },
+  {
+   "id": "der-vogel",
+   "german": "der Vogel",
+   "english": "bird",
+   "hinglish": "pakshi",
+   "example": "Der Vogel singt morgens ein schönes Lied.",
+   "level": "A1",
+   "theme": "Animals"
+  },
+  {
+   "id": "die-ente",
+   "german": "die Ente",
+   "english": "duck",
+   "hinglish": "batakh",
+   "example": "Die Ente schwimmt im See.",
+   "level": "A1",
+   "theme": "Animals"
+  },
+  {
+   "id": "die-katze",
+   "german": "die Katze",
+   "english": "cat",
+   "hinglish": "billi",
+   "example": "Die Katze schnurrt leise und gemütlich.",
+   "level": "A1",
+   "theme": "Animals"
+  },
+  {
+   "id": "die-kuh",
+   "german": "die Kuh",
+   "english": "cow",
+   "hinglish": "gai",
+   "example": "Die Kuh gibt Milch für die Familie.",
+   "level": "A1",
+   "theme": "Animals"
+  },
+  {
+   "id": "die-schlange",
+   "german": "die Schlange",
+   "english": "snake",
+   "hinglish": "saanp",
+   "example": "Die Schlange kriecht langsam am Boden.",
+   "level": "A1",
+   "theme": "Animals"
+  },
+  {
+   "id": "das-auge",
+   "german": "das Auge",
+   "english": "eye",
+   "hinglish": "ankh",
+   "example": "Das Auge ist blau und ausdrucksvoll.",
+   "level": "A1",
+   "theme": "Body Parts"
+  },
+  {
+   "id": "das-bein",
+   "german": "das Bein",
+   "english": "leg",
+   "hinglish": "tang",
+   "example": "Das Bein ist stark und lang.",
+   "level": "A1",
+   "theme": "Body Parts"
+  },
+  {
+   "id": "das-gesicht",
+   "german": "das Gesicht",
+   "english": "face",
+   "hinglish": "chehra",
+   "example": "Das Gesicht ist rund und freundlich.",
+   "level": "A1",
+   "theme": "Body Parts"
+  },
+  {
+   "id": "das-haar",
+   "german": "das Haar",
+   "english": "hair",
+   "hinglish": "baal",
+   "example": "Das Haar ist schwarz und lang.",
+   "level": "A1",
+   "theme": "Body Parts"
+  },
+  {
+   "id": "das-ohr",
+   "german": "das Ohr",
+   "english": "ear",
+   "hinglish": "kaan",
+   "example": "Das Ohr hört alle Sounds.",
+   "level": "A1",
+   "theme": "Body Parts"
+  },
+  {
+   "id": "der-arm",
+   "german": "der Arm",
+   "english": "arm",
+   "hinglish": "bahu",
+   "example": "Der Arm ist lang und beweglich.",
+   "level": "A1",
+   "theme": "Body Parts"
+  },
+  {
+   "id": "der-bauch",
+   "german": "der Bauch",
+   "english": "belly",
+   "hinglish": "pet",
+   "example": "Der Bauch ist rund nach dem Essen.",
+   "level": "A1",
+   "theme": "Body Parts"
+  },
+  {
+   "id": "der-finger",
+   "german": "der Finger",
+   "english": "finger",
+   "hinglish": "ungli",
+   "example": "Der Finger ist spitz und beweglich.",
+   "level": "A1",
+   "theme": "Body Parts"
+  },
+  {
+   "id": "der-fu",
+   "german": "der Fuß",
+   "english": "foot",
+   "hinglish": "paer",
+   "example": "Der Fuß trägt den Körper.",
+   "level": "A1",
+   "theme": "Body Parts"
+  },
+  {
+   "id": "der-hals",
+   "german": "der Hals",
+   "english": "neck",
+   "hinglish": "gardan",
+   "example": "Der Hals ist lang und schlank.",
+   "level": "A1",
+   "theme": "Body Parts"
+  },
+  {
+   "id": "der-kopf",
+   "german": "der Kopf",
+   "english": "head",
+   "hinglish": "sar",
+   "example": "Der Kopf ist oben am Körper.",
+   "level": "A1",
+   "theme": "Body Parts"
+  },
+  {
+   "id": "der-mund",
+   "german": "der Mund",
+   "english": "mouth",
+   "hinglish": "munh",
+   "example": "Der Mund ist rot und voll.",
+   "level": "A1",
+   "theme": "Body Parts"
+  },
+  {
+   "id": "der-zahn",
+   "german": "der Zahn",
+   "english": "tooth",
+   "hinglish": "daant",
+   "example": "Der Zahn ist weiß und stark.",
+   "level": "A1",
+   "theme": "Body Parts"
+  },
+  {
+   "id": "der-zeh",
+   "german": "der Zeh",
+   "english": "toe",
+   "hinglish": "ungli",
+   "example": "Der Zeh ist klein und beweglich.",
+   "level": "A1",
+   "theme": "Body Parts"
+  },
+  {
+   "id": "die-faust",
+   "german": "die Faust",
+   "english": "fist",
+   "hinglish": "mutti",
+   "example": "Die Faust ist stark und fest.",
+   "level": "A1",
+   "theme": "Body Parts"
+  },
+  {
+   "id": "die-hand",
+   "german": "die Hand",
+   "english": "hand",
+   "hinglish": "hath",
+   "example": "Die Hand hat fünf Finger.",
+   "level": "A1",
+   "theme": "Body Parts"
+  },
+  {
+   "id": "die-nase",
+   "german": "die Nase",
+   "english": "nose",
+   "hinglish": "naak",
+   "example": "Die Nase ist klein und süß.",
+   "level": "A1",
+   "theme": "Body Parts"
+  },
+  {
+   "id": "die-schulter",
+   "german": "die Schulter",
+   "english": "shoulder",
+   "hinglish": "kandhey",
+   "example": "Die Schulter ist breit und stark.",
+   "level": "A1",
+   "theme": "Body Parts"
+  },
+  {
+   "id": "die-wange",
+   "german": "die Wange",
+   "english": "cheek",
+   "hinglish": "gaal",
+   "example": "Die Wange ist rosa und weich.",
+   "level": "A1",
+   "theme": "Body Parts"
+  },
+  {
+   "id": "die-zunge",
+   "german": "die Zunge",
+   "english": "tongue",
+   "hinglish": "jibh",
+   "example": "Die Zunge schmeckt verschiedene Sachen.",
+   "level": "A1",
+   "theme": "Body Parts"
+  },
+  {
+   "id": "das-hemd",
+   "german": "das Hemd",
+   "english": "shirt",
+   "hinglish": "shirt",
+   "example": "Das Hemd ist weiß und sauber.",
+   "level": "A1",
+   "theme": "Clothes"
+  },
+  {
+   "id": "das-kleid",
+   "german": "das Kleid",
+   "english": "dress",
+   "hinglish": "dress",
+   "example": "Das Kleid ist rot und sehr schön.",
+   "level": "A1",
+   "theme": "Clothes"
+  },
+  {
+   "id": "der-hut",
+   "german": "der Hut",
+   "english": "hat",
+   "hinglish": "topi",
+   "example": "Der Hut ist schwarz und modern.",
+   "level": "A1",
+   "theme": "Clothes"
+  },
+  {
+   "id": "der-mantel",
+   "german": "der Mantel",
+   "english": "coat",
+   "hinglish": "coat",
+   "example": "Der Mantel ist warm und dick.",
+   "level": "A1",
+   "theme": "Clothes"
+  },
+  {
+   "id": "der-pullover",
+   "german": "der Pullover",
+   "english": "sweater",
+   "hinglish": "sweater",
+   "example": "Der Pullover ist weich und warm.",
+   "level": "A1",
+   "theme": "Clothes"
+  },
+  {
+   "id": "der-rock",
+   "german": "der Rock",
+   "english": "skirt",
+   "hinglish": "skirt",
+   "example": "Der Rock ist kurz und elegant.",
+   "level": "A1",
+   "theme": "Clothes"
+  },
+  {
+   "id": "der-schal",
+   "german": "der Schal",
+   "english": "scarf",
+   "hinglish": "shawl",
+   "example": "Der Schal ist warm und farbenfroh.",
+   "level": "A1",
+   "theme": "Clothes"
+  },
+  {
+   "id": "der-schuh",
+   "german": "der Schuh",
+   "english": "shoe",
+   "hinglish": "juta",
+   "example": "Der Schuh ist bequem zu tragen.",
+   "level": "A1",
+   "theme": "Clothes"
+  },
+  {
+   "id": "der-stiefel",
+   "german": "der Stiefel",
+   "english": "boot",
+   "hinglish": "boot",
+   "example": "Der Stiefel ist wasserdicht und warm.",
+   "level": "A1",
+   "theme": "Clothes"
+  },
+  {
+   "id": "die-brille",
+   "german": "die Brille",
+   "english": "glasses",
+   "hinglish": "chasmey",
+   "example": "Die Brille hilft beim Sehen.",
+   "level": "A1",
+   "theme": "Clothes"
+  },
+  {
+   "id": "die-handschuhe",
+   "german": "die Handschuhe",
+   "english": "gloves",
+   "hinglish": "dastane",
+   "example": "Die Handschuhe sind rot und warm.",
+   "level": "A1",
+   "theme": "Clothes"
+  },
+  {
+   "id": "die-hose",
+   "german": "die Hose",
+   "english": "pants",
+   "hinglish": "pant",
+   "example": "Die Hose ist dunkelblau.",
+   "level": "A1",
+   "theme": "Clothes"
+  },
+  {
+   "id": "die-jacke",
+   "german": "die Jacke",
+   "english": "jacket",
+   "hinglish": "jacket",
+   "example": "Die Jacke ist leicht und praktisch.",
+   "level": "A1",
+   "theme": "Clothes"
+  },
+  {
+   "id": "die-m-tze",
+   "german": "die Mütze",
+   "english": "hat",
+   "hinglish": "topi",
+   "example": "Die Mütze schützt vor Sonne.",
+   "level": "A1",
+   "theme": "Clothes"
+  },
+  {
+   "id": "die-socke",
+   "german": "die Socke",
+   "english": "sock",
+   "hinglish": "moja",
+   "example": "Die Socke ist weiß und sauber.",
+   "level": "A1",
+   "theme": "Clothes"
+  },
+  {
+   "id": "das-armband",
+   "german": "das Armband",
+   "english": "bracelet",
+   "hinglish": "bracelet",
+   "example": "Das Armband ist silber.",
+   "level": "A1",
+   "theme": "Clothing"
+  },
+  {
+   "id": "das-etuikleid",
+   "german": "das Etuikleid",
+   "english": "sheath dress",
+   "hinglish": "sheath dress",
+   "example": "Das Etuikleid ist tailiert und elegant.",
+   "level": "A1",
+   "theme": "Clothing"
+  },
+  {
+   "id": "das-t-shirt",
+   "german": "das T-Shirt",
+   "english": "t-shirt",
+   "hinglish": "t-shirt",
+   "example": "Das T-Shirt ist einfach und bequem.",
+   "level": "A1",
+   "theme": "Clothing"
+  },
+  {
+   "id": "der-anzug",
+   "german": "der Anzug",
+   "english": "suit",
+   "hinglish": "suit",
+   "example": "Der Anzug ist braun und formell.",
+   "level": "A1",
+   "theme": "Clothing"
+  },
+  {
+   "id": "der-badeanzug",
+   "german": "der Badeanzug",
+   "english": "bathing suit",
+   "hinglish": "bathing suit",
+   "example": "Der Badeanzug ist für den Strand.",
+   "level": "A1",
+   "theme": "Clothing"
+  },
+  {
+   "id": "der-bikini",
+   "german": "der Bikini",
+   "english": "bikini",
+   "hinglish": "bikini",
+   "example": "Der Bikini ist praktisch.",
+   "level": "A1",
+   "theme": "Clothing"
+  },
+  {
+   "id": "der-g-rtel",
+   "german": "der Gürtel",
+   "english": "belt",
+   "hinglish": "belt",
+   "example": "Der Gürtel ist braun und praktisch.",
+   "level": "A1",
+   "theme": "Clothing"
+  },
+  {
+   "id": "der-koffer",
+   "german": "der Koffer",
+   "english": "suitcase",
+   "hinglish": "suitcase",
+   "example": "Der Koffer ist für die Reise.",
+   "level": "A1",
+   "theme": "Clothing"
+  },
+  {
+   "id": "der-ohrring",
+   "german": "der Ohrring",
+   "english": "earring",
+   "hinglish": "earring",
+   "example": "Der Ohrring ist glänzend.",
+   "level": "A1",
+   "theme": "Clothing"
+  },
+  {
+   "id": "der-pantoffel",
+   "german": "der Pantoffel",
+   "english": "slipper",
+   "hinglish": "slipper",
+   "example": "Der Pantoffel ist weich.",
+   "level": "A1",
+   "theme": "Clothing"
+  },
+  {
+   "id": "der-ring",
+   "german": "der Ring",
+   "english": "ring",
+   "hinglish": "ring",
+   "example": "Der Ring ist wertvoll.",
+   "level": "A1",
+   "theme": "Clothing"
+  },
+  {
+   "id": "der-rucksack",
+   "german": "der Rucksack",
+   "english": "backpack",
+   "hinglish": "school bag",
+   "example": "Der Rucksack ist schwer.",
+   "level": "A1",
+   "theme": "Clothing"
+  },
+  {
+   "id": "der-schlafanzug",
+   "german": "der Schlafanzug",
+   "english": "pajamas",
+   "hinglish": "pajamas",
+   "example": "Der Schlafanzug ist bequem.",
+   "level": "A1",
+   "theme": "Clothing"
+  },
+  {
+   "id": "der-unterrock",
+   "german": "der Unterrock",
+   "english": "slip",
+   "hinglish": "slip",
+   "example": "Der Unterrock ist aus Seide.",
+   "level": "A1",
+   "theme": "Clothing"
+  },
+  {
+   "id": "die-bluse",
+   "german": "die Bluse",
+   "english": "blouse",
+   "hinglish": "blouse",
+   "example": "Die Bluse ist elegant und weiß.",
+   "level": "A1",
+   "theme": "Clothing"
+  },
+  {
+   "id": "die-brieftasche",
+   "german": "die Brieftasche",
+   "english": "wallet",
+   "hinglish": "wallet",
+   "example": "Die Brieftasche ist leder.",
+   "level": "A1",
+   "theme": "Clothing"
+  },
+  {
+   "id": "die-geldb-rse",
+   "german": "die Geldbörse",
+   "english": "purse",
+   "hinglish": "purse",
+   "example": "Die Geldbörse ist klein und praktisch.",
+   "level": "A1",
+   "theme": "Clothing"
+  },
+  {
+   "id": "die-kette",
+   "german": "die Kette",
+   "english": "necklace",
+   "hinglish": "necklace",
+   "example": "Die Kette ist aus Gold.",
+   "level": "A1",
+   "theme": "Clothing"
+  },
+  {
+   "id": "die-krawatte",
+   "german": "die Krawatte",
+   "english": "tie",
+   "hinglish": "tie",
+   "example": "Die Krawatte ist rot gestreift.",
+   "level": "A1",
+   "theme": "Clothing"
+  },
+  {
+   "id": "die-sch-rze",
+   "german": "die Schürze",
+   "english": "apron",
+   "hinglish": "apron",
+   "example": "Die Schürze schützt die Kleidung.",
+   "level": "A1",
+   "theme": "Clothing"
+  },
+  {
+   "id": "die-sonnenbrille",
+   "german": "die Sonnenbrille",
+   "english": "sunglasses",
+   "hinglish": "sunglasses",
+   "example": "Die Sonnenbrille schützt die Augen.",
+   "level": "A1",
+   "theme": "Clothing"
+  },
+  {
+   "id": "die-tasche",
+   "german": "die Tasche",
+   "english": "bag",
+   "hinglish": "bag",
+   "example": "Die Tasche ist groß und praktisch.",
+   "level": "A1",
+   "theme": "Clothing"
+  },
+  {
+   "id": "beige",
+   "german": "beige",
+   "english": "beige",
+   "hinglish": "beige",
+   "example": "Die Wand ist beige.",
+   "level": "A1",
+   "theme": "Colors"
+  },
+  {
+   "id": "blau",
+   "german": "blau",
+   "english": "blue",
+   "hinglish": "nila",
+   "example": "Der Himmel ist heute blau.",
+   "level": "A1",
+   "theme": "Colors"
+  },
+  {
+   "id": "braun",
+   "german": "braun",
+   "english": "brown",
+   "hinglish": "bhura",
+   "example": "Das Holz ist braun und hart.",
+   "level": "A1",
+   "theme": "Colors"
+  },
+  {
+   "id": "bunt",
+   "german": "bunt",
+   "english": "colorful",
+   "hinglish": "rang birangi",
+   "example": "Das Bild ist bunt.",
+   "level": "A1",
+   "theme": "Colors"
+  },
+  {
+   "id": "dunkelblau",
+   "german": "dunkelblau",
+   "english": "navy blue",
+   "hinglish": "gahre nila",
+   "example": "Die Hose ist dunkelblau.",
+   "level": "A1",
+   "theme": "Colors"
+  },
+  {
+   "id": "dunkelrot",
+   "german": "dunkelrot",
+   "english": "dark red",
+   "hinglish": "gahre lal",
+   "example": "Die Wein ist dunkelrot.",
+   "level": "A1",
+   "theme": "Colors"
+  },
+  {
+   "id": "gelb",
+   "german": "gelb",
+   "english": "yellow",
+   "hinglish": "pila",
+   "example": "Die Sonne ist gelb und hell.",
+   "level": "A1",
+   "theme": "Colors"
+  },
+  {
+   "id": "gelblich",
+   "german": "gelblich",
+   "english": "yellowish",
+   "hinglish": "pila jaisa",
+   "example": "Das Papier ist gelblich.",
+   "level": "A1",
+   "theme": "Colors"
+  },
+  {
+   "id": "gl-nzend",
+   "german": "glänzend",
+   "english": "shiny",
+   "hinglish": "chamkta hua",
+   "example": "Die Oberfläche ist glänzend.",
+   "level": "A1",
+   "theme": "Colors"
+  },
+  {
+   "id": "gold",
+   "german": "gold",
+   "english": "gold",
+   "hinglish": "sona",
+   "example": "Die Halskette ist gold und wertvoll.",
+   "level": "A1",
+   "theme": "Colors"
+  },
+  {
+   "id": "grau",
+   "german": "grau",
+   "english": "gray",
+   "hinglish": "slaiti",
+   "example": "Der Elefant ist grau und groß.",
+   "level": "A1",
+   "theme": "Colors"
+  },
+  {
+   "id": "gr-n",
+   "german": "grün",
+   "english": "green",
+   "hinglish": "hara",
+   "example": "Die Gras ist grün und frisch.",
+   "level": "A1",
+   "theme": "Colors"
+  },
+  {
+   "id": "gr-nlich",
+   "german": "grünlich",
+   "english": "greenish",
+   "hinglish": "hare jaisa",
+   "example": "Das Wasser ist grünlich.",
+   "level": "A1",
+   "theme": "Colors"
+  },
+  {
+   "id": "hellblau",
+   "german": "hellblau",
+   "english": "light blue",
+   "hinglish": "halke nila",
+   "example": "Das Hemd ist hellblau.",
+   "level": "A1",
+   "theme": "Colors"
+  },
+  {
+   "id": "hellrot",
+   "german": "hellrot",
+   "english": "light red",
+   "hinglish": "halke lal",
+   "example": "Der Lippenstift ist hellrot.",
+   "level": "A1",
+   "theme": "Colors"
+  },
+  {
+   "id": "matt",
+   "german": "matt",
+   "english": "matte",
+   "hinglish": "matt",
+   "example": "Die Farbe ist matt.",
+   "level": "A1",
+   "theme": "Colors"
+  },
+  {
+   "id": "orange",
+   "german": "orange",
+   "english": "orange",
+   "hinglish": "narangi",
+   "example": "Die Orange ist orange und süß.",
+   "level": "A1",
+   "theme": "Colors"
+  },
+  {
+   "id": "rosa",
+   "german": "rosa",
+   "english": "pink",
+   "hinglish": "gulabi",
+   "example": "Das Kleid ist rosa und elegant.",
+   "level": "A1",
+   "theme": "Colors"
+  },
+  {
+   "id": "rot",
+   "german": "rot",
+   "english": "red",
+   "hinglish": "lal",
+   "example": "Die Rose ist rot und schön.",
+   "level": "A1",
+   "theme": "Colors"
+  },
+  {
+   "id": "r-tlich",
+   "german": "rötlich",
+   "english": "reddish",
+   "hinglish": "lal jaisa",
+   "example": "Das Licht ist rötlich.",
+   "level": "A1",
+   "theme": "Colors"
+  },
+  {
+   "id": "schwarz",
+   "german": "schwarz",
+   "english": "black",
+   "hinglish": "kala",
+   "example": "Der Pfeffer ist schwarz und scharf.",
+   "level": "A1",
+   "theme": "Colors"
+  },
+  {
+   "id": "silber",
+   "german": "silber",
+   "english": "silver",
+   "hinglish": "chandi",
+   "example": "Der Ring ist silber und glänzend.",
+   "level": "A1",
+   "theme": "Colors"
+  },
+  {
+   "id": "transparent",
+   "german": "transparent",
+   "english": "transparent",
+   "hinglish": "shaffaf",
+   "example": "Das Glas ist transparent.",
+   "level": "A1",
+   "theme": "Colors"
+  },
+  {
+   "id": "violett",
+   "german": "violett",
+   "english": "purple",
+   "hinglish": "banuni",
+   "example": "Die Blume ist violett und duftend.",
+   "level": "A1",
+   "theme": "Colors"
+  },
+  {
+   "id": "wei",
+   "german": "weiß",
+   "english": "white",
+   "hinglish": "safed",
+   "example": "Der Schnee ist weiß und kalt.",
+   "level": "A1",
+   "theme": "Colors"
+  },
+  {
+   "id": "das-wochenende",
+   "german": "das Wochenende",
+   "english": "weekend",
+   "hinglish": "weekend",
+   "example": "Das Wochenende ist kurz.",
+   "level": "A1",
+   "theme": "Days & Months"
+  },
+  {
+   "id": "der-april",
+   "german": "der April",
+   "english": "April",
+   "hinglish": "April",
+   "example": "Der April ist warm und grün.",
+   "level": "A1",
+   "theme": "Days & Months"
+  },
+  {
+   "id": "der-august",
+   "german": "der August",
+   "english": "August",
+   "hinglish": "August",
+   "example": "Der August ist Ferienzeit.",
+   "level": "A1",
+   "theme": "Days & Months"
+  },
+  {
+   "id": "der-dezember",
+   "german": "der Dezember",
+   "english": "December",
+   "hinglish": "December",
+   "example": "Der Dezember ist Weihnachtszeit.",
+   "level": "A1",
+   "theme": "Days & Months"
+  },
+  {
+   "id": "der-februar",
+   "german": "der Februar",
+   "english": "February",
+   "hinglish": "February",
+   "example": "Der Februar ist kalt und kurz.",
+   "level": "A1",
+   "theme": "Days & Months"
+  },
+  {
+   "id": "der-fr-hling",
+   "german": "der Frühling",
+   "english": "spring",
+   "hinglish": "vasant",
+   "example": "Der Frühling ist grün.",
+   "level": "A1",
+   "theme": "Days & Months"
+  },
+  {
+   "id": "der-herbst",
+   "german": "der Herbst",
+   "english": "autumn",
+   "hinglish": "sonth",
+   "example": "Der Herbst ist orange.",
+   "level": "A1",
+   "theme": "Days & Months"
+  },
+  {
+   "id": "der-januar",
+   "german": "der Januar",
+   "english": "January",
+   "hinglish": "January",
+   "example": "Der Januar ist der erste Monat.",
+   "level": "A1",
+   "theme": "Days & Months"
+  },
+  {
+   "id": "der-juli",
+   "german": "der Juli",
+   "english": "July",
+   "hinglish": "July",
+   "example": "Der Juli ist der wärmste Monat.",
+   "level": "A1",
+   "theme": "Days & Months"
+  },
+  {
+   "id": "der-juni",
+   "german": "der Juni",
+   "english": "June",
+   "hinglish": "June",
+   "example": "Der Juni ist sommerlich und warm.",
+   "level": "A1",
+   "theme": "Days & Months"
+  },
+  {
+   "id": "der-mai",
+   "german": "der Mai",
+   "english": "May",
+   "hinglish": "May",
+   "example": "Der Mai hat schöne Blumen.",
+   "level": "A1",
+   "theme": "Days & Months"
+  },
+  {
+   "id": "der-m-rz",
+   "german": "der März",
+   "english": "March",
+   "hinglish": "March",
+   "example": "Der März ist der Frühling.",
+   "level": "A1",
+   "theme": "Days & Months"
+  },
+  {
+   "id": "der-november",
+   "german": "der November",
+   "english": "November",
+   "hinglish": "November",
+   "example": "Der November ist dunkel und nass.",
+   "level": "A1",
+   "theme": "Days & Months"
+  },
+  {
+   "id": "der-oktober",
+   "german": "der Oktober",
+   "english": "October",
+   "hinglish": "October",
+   "example": "Der Oktober ist herbstlich und kühl.",
+   "level": "A1",
+   "theme": "Days & Months"
+  },
+  {
+   "id": "der-september",
+   "german": "der September",
+   "english": "September",
+   "hinglish": "September",
+   "example": "Der September ist Herbstanfang.",
+   "level": "A1",
+   "theme": "Days & Months"
+  },
+  {
+   "id": "der-sommer",
+   "german": "der Sommer",
+   "english": "summer",
+   "hinglish": "garmi",
+   "example": "Der Sommer ist heiß.",
+   "level": "A1",
+   "theme": "Days & Months"
+  },
+  {
+   "id": "der-tag",
+   "german": "der Tag",
+   "english": "day",
+   "hinglish": "din",
+   "example": "Der Tag hat 24 Stunden.",
+   "level": "A1",
+   "theme": "Days & Months"
+  },
+  {
+   "id": "der-winter",
+   "german": "der Winter",
+   "english": "winter",
+   "hinglish": "sardi",
+   "example": "Der Winter ist kalt.",
+   "level": "A1",
+   "theme": "Days & Months"
+  },
+  {
+   "id": "die-jahreszeit",
+   "german": "die Jahreszeit",
+   "english": "season",
+   "hinglish": "ritu",
+   "example": "Die Jahreszeit wechselt.",
+   "level": "A1",
+   "theme": "Days & Months"
+  },
+  {
+   "id": "die-woche",
+   "german": "die Woche",
+   "english": "week",
+   "hinglish": "saptah",
+   "example": "Die Woche hat sieben Tage.",
+   "level": "A1",
+   "theme": "Days & Months"
+  },
+  {
+   "id": "das-jahr",
+   "german": "das Jahr",
+   "english": "year",
+   "hinglish": "saal",
+   "example": "Ein Jahr hat zwölf Monate.",
+   "level": "A1",
+   "theme": "Days & Time"
+  },
+  {
+   "id": "der-abend",
+   "german": "der Abend",
+   "english": "evening",
+   "hinglish": "sham",
+   "example": "Am Abend wird es dunkel.",
+   "level": "A1",
+   "theme": "Days & Time"
+  },
+  {
+   "id": "der-dienstag",
+   "german": "der Dienstag",
+   "english": "Tuesday",
+   "hinglish": "mangalvar",
+   "example": "Dienstag ist der zweite Wochentag.",
+   "level": "A1",
+   "theme": "Days & Time"
+  },
+  {
+   "id": "der-donnerstag",
+   "german": "der Donnerstag",
+   "english": "Thursday",
+   "hinglish": "guruvar",
+   "example": "Donnerstag ist fast schon Wochenende.",
+   "level": "A1",
+   "theme": "Days & Time"
+  },
+  {
+   "id": "der-freitag",
+   "german": "der Freitag",
+   "english": "Friday",
+   "hinglish": "shukrvar",
+   "example": "Am Freitag freuen sich alle auf das Wochenende.",
+   "level": "A1",
+   "theme": "Days & Time"
+  },
+  {
+   "id": "der-mittag",
+   "german": "der Mittag",
+   "english": "noon",
+   "hinglish": "dopahar",
+   "example": "Am Mittag essen wir zu Hause.",
+   "level": "A1",
+   "theme": "Days & Time"
+  },
+  {
+   "id": "der-mittwoch",
+   "german": "der Mittwoch",
+   "english": "Wednesday",
+   "hinglish": "budhvar",
+   "example": "Am Mittwoch haben wir einen wichtigen Termin.",
+   "level": "A1",
+   "theme": "Days & Time"
+  },
+  {
+   "id": "der-monat",
+   "german": "der Monat",
+   "english": "month",
+   "hinglish": "mahina",
+   "example": "Der Monat Januar ist der erste Monat.",
+   "level": "A1",
+   "theme": "Days & Time"
+  },
+  {
+   "id": "der-montag",
+   "german": "der Montag",
+   "english": "Monday",
+   "hinglish": "somvar",
+   "example": "Am Montag beginnt die Arbeitswoche.",
+   "level": "A1",
+   "theme": "Days & Time"
+  },
+  {
+   "id": "der-morgen",
+   "german": "der Morgen",
+   "english": "morning",
+   "hinglish": "subah",
+   "example": "Der Morgen ist die beste Zeit zum Arbeiten.",
+   "level": "A1",
+   "theme": "Days & Time"
+  },
+  {
+   "id": "der-nachmittag",
+   "german": "der Nachmittag",
+   "english": "afternoon",
+   "hinglish": "dopahar baad",
+   "example": "Am Nachmittag ruhen wir uns aus.",
+   "level": "A1",
+   "theme": "Days & Time"
+  },
+  {
+   "id": "der-samstag",
+   "german": "der Samstag",
+   "english": "Saturday",
+   "hinglish": "shanivar",
+   "example": "Am Samstag gehen wir einkaufen.",
+   "level": "A1",
+   "theme": "Days & Time"
+  },
+  {
+   "id": "der-sonntag",
+   "german": "der Sonntag",
+   "english": "Sunday",
+   "hinglish": "ravivar",
+   "example": "Am Sonntag besuchen wir Familie und Freunde.",
+   "level": "A1",
+   "theme": "Days & Time"
+  },
+  {
+   "id": "die-nacht",
+   "german": "die Nacht",
+   "english": "night",
+   "hinglish": "raat",
+   "example": "Die Nacht ist dunkel und ruhig.",
+   "level": "A1",
+   "theme": "Days & Time"
+  },
+  {
+   "id": "die-zeit",
+   "german": "die Zeit",
+   "english": "time",
+   "hinglish": "samay",
+   "example": "Die Zeit vergeht schnell und langsam.",
+   "level": "A1",
+   "theme": "Days & Time"
+  },
+  {
+   "id": "durstig",
+   "german": "durstig",
+   "english": "thirsty",
+   "hinglish": "payasa",
+   "example": "Der Hund ist durstig.",
+   "level": "A1",
+   "theme": "Emotions"
+  },
+  {
+   "id": "gl-cklich",
+   "german": "glücklich",
+   "english": "happy",
+   "hinglish": "khush",
+   "example": "Ich bin sehr glücklich.",
+   "level": "A1",
+   "theme": "Emotions"
+  },
+  {
+   "id": "hungrig",
+   "german": "hungrig",
+   "english": "hungry",
+   "hinglish": "bhukha",
+   "example": "Ich bin hungrig.",
+   "level": "A1",
+   "theme": "Emotions"
+  },
+  {
+   "id": "m-de",
+   "german": "müde",
+   "english": "tired",
+   "hinglish": "thaka hua",
+   "example": "Ich bin sehr müde.",
+   "level": "A1",
+   "theme": "Emotions"
+  },
+  {
+   "id": "ruhig",
+   "german": "ruhig",
+   "english": "calm/peaceful",
+   "hinglish": "shant",
+   "example": "Die Musik ist ruhig.",
+   "level": "A1",
+   "theme": "Emotions"
+  },
+  {
+   "id": "traurig",
+   "german": "traurig",
+   "english": "sad",
+   "hinglish": "udaas",
+   "example": "Ich bin traurig, weil ich allein bin.",
+   "level": "A1",
+   "theme": "Emotions"
+  },
+  {
+   "id": "verliebt",
+   "german": "verliebt",
+   "english": "in love",
+   "hinglish": "ishq mein pagna",
+   "example": "Sie ist verliebt.",
+   "level": "A1",
+   "theme": "Emotions"
+  },
+  {
+   "id": "w-tend",
+   "german": "wütend",
+   "english": "angry",
+   "hinglish": "gussa",
+   "example": "Er ist sehr wütend.",
+   "level": "A1",
+   "theme": "Emotions"
+  },
+  {
+   "id": "ngstlich",
+   "german": "ängstlich",
+   "english": "afraid",
+   "hinglish": "dar",
+   "example": "Das Kind ist ängstlich vor Hunden.",
+   "level": "A1",
+   "theme": "Emotions"
+  },
+  {
+   "id": "berrascht",
+   "german": "überrascht",
+   "english": "surprised",
+   "hinglish": "hairan",
+   "example": "Ich bin überrascht!",
+   "level": "A1",
+   "theme": "Emotions"
+  },
+  {
+   "id": "das-baby",
+   "german": "das Baby",
+   "english": "baby",
+   "hinglish": "shishu",
+   "example": "Das Baby schläft friedlich im Bett.",
+   "level": "A1",
+   "theme": "Family & Relationships"
+  },
+  {
+   "id": "das-kind",
+   "german": "das Kind",
+   "english": "child",
+   "hinglish": "bacha",
+   "example": "Das Kind spielt glücklich im Park.",
+   "level": "A1",
+   "theme": "Family & Relationships"
+  },
+  {
+   "id": "der-bruder",
+   "german": "der Bruder",
+   "english": "brother",
+   "hinglish": "bhai",
+   "example": "Mein Bruder ist älter als ich.",
+   "level": "A1",
+   "theme": "Family & Relationships"
+  },
+  {
+   "id": "der-cousin",
+   "german": "der Cousin",
+   "english": "cousin (male)",
+   "hinglish": "chacha ka beta",
+   "example": "Mein Cousin wohnt in München.",
+   "level": "A1",
+   "theme": "Family & Relationships"
+  },
+  {
+   "id": "der-ehemann",
+   "german": "der Ehemann",
+   "english": "husband",
+   "hinglish": "pati",
+   "example": "Ihr Ehemann ist sehr nett und höflich.",
+   "level": "A1",
+   "theme": "Family & Relationships"
+  },
+  {
+   "id": "der-freund",
+   "german": "der Freund",
+   "english": "male friend",
+   "hinglish": "dost",
+   "example": "Mein Freund kommt aus Deutschland.",
+   "level": "A1",
+   "theme": "Family & Relationships"
+  },
+  {
+   "id": "der-gro-vater",
+   "german": "der Großvater",
+   "english": "grandfather",
+   "hinglish": "dada",
+   "example": "Mein Großvater erzählt immer Geschichten.",
+   "level": "A1",
+   "theme": "Family & Relationships"
+  },
+  {
+   "id": "der-mann",
+   "german": "der Mann",
+   "english": "man",
+   "hinglish": "aadmi",
+   "example": "Der Mann geht schnell zur Arbeit.",
+   "level": "A1",
+   "theme": "Family & Relationships"
+  },
+  {
+   "id": "der-onkel",
+   "german": "der Onkel",
+   "english": "uncle",
+   "hinglish": "chacha",
+   "example": "Mein Onkel ist Arzt.",
+   "level": "A1",
+   "theme": "Family & Relationships"
+  },
+  {
+   "id": "der-opa",
+   "german": "der Opa",
+   "english": "grandpa",
+   "hinglish": "dada",
+   "example": "Opa liest jeden Morgen die Zeitung.",
+   "level": "A1",
+   "theme": "Family & Relationships"
+  },
+  {
+   "id": "der-sohn",
+   "german": "der Sohn",
+   "english": "son",
+   "hinglish": "beta",
+   "example": "Der Sohn ist zehn Jahre alt.",
+   "level": "A1",
+   "theme": "Family & Relationships"
+  },
+  {
+   "id": "der-vater",
+   "german": "der Vater",
+   "english": "father",
+   "hinglish": "baap",
+   "example": "Mein Vater ist Ingenieur von Beruf.",
+   "level": "A1",
+   "theme": "Family & Relationships"
+  },
+  {
+   "id": "die-cousine",
+   "german": "die Cousine",
+   "english": "cousin (female)",
+   "hinglish": "chacha ki beti",
+   "example": "Meine Cousine besucht uns nächsten Monat.",
+   "level": "A1",
+   "theme": "Family & Relationships"
+  },
+  {
+   "id": "die-ehefrau",
+   "german": "die Ehefrau",
+   "english": "wife",
+   "hinglish": "patni",
+   "example": "Seine Ehefrau arbeitet in einem Krankenhaus.",
+   "level": "A1",
+   "theme": "Family & Relationships"
+  },
+  {
+   "id": "die-familie",
+   "german": "die Familie",
+   "english": "family",
+   "hinglish": "parivar",
+   "example": "Meine Familie ist groß und glücklich.",
+   "level": "A1",
+   "theme": "Family & Relationships"
+  },
+  {
+   "id": "die-frau",
+   "german": "die Frau",
+   "english": "woman",
+   "hinglish": "aurrat",
+   "example": "Die Frau kauft Lebensmittel im Supermarkt.",
+   "level": "A1",
+   "theme": "Family & Relationships"
+  },
+  {
+   "id": "die-freundin",
+   "german": "die Freundin",
+   "english": "female friend",
+   "hinglish": "dostni",
+   "example": "Meine Freundin studiert Mathematik an der Universität.",
+   "level": "A1",
+   "theme": "Family & Relationships"
+  },
+  {
+   "id": "die-gro-mutter",
+   "german": "die Großmutter",
+   "english": "grandmother",
+   "hinglish": "dadi",
+   "example": "Meine Großmutter macht leckeres Essen.",
+   "level": "A1",
+   "theme": "Family & Relationships"
+  },
+  {
+   "id": "die-mutter",
+   "german": "die Mutter",
+   "english": "mother",
+   "hinglish": "maa",
+   "example": "Meine Mutter arbeitet als Lehrerin.",
+   "level": "A1",
+   "theme": "Family & Relationships"
+  },
+  {
+   "id": "die-oma",
+   "german": "die Oma",
+   "english": "grandma",
+   "hinglish": "dadi",
+   "example": "Oma passt auf die Kinder auf.",
+   "level": "A1",
+   "theme": "Family & Relationships"
+  },
+  {
+   "id": "die-schwester",
+   "german": "die Schwester",
+   "english": "sister",
+   "hinglish": "bahan",
+   "example": "Meine Schwester spielt gerne Tennis.",
+   "level": "A1",
+   "theme": "Family & Relationships"
+  },
+  {
+   "id": "die-tante",
+   "german": "die Tante",
+   "english": "aunt",
+   "hinglish": "chachi",
+   "example": "Meine Tante lebt in Berlin.",
+   "level": "A1",
+   "theme": "Family & Relationships"
+  },
+  {
+   "id": "die-tochter",
+   "german": "die Tochter",
+   "english": "daughter",
+   "hinglish": "beti",
+   "example": "Die Tochter geht zur Grundschule.",
+   "level": "A1",
+   "theme": "Family & Relationships"
+  },
+  {
+   "id": "der-nachbar",
+   "german": "der Nachbar",
+   "english": "neighbor",
+   "hinglish": "paros",
+   "example": "Der Nachbar ist sehr freundlich.",
+   "level": "A1",
+   "theme": "Family Members"
+  },
+  {
+   "id": "die-nachbarin",
+   "german": "die Nachbarin",
+   "english": "neighbor (f)",
+   "hinglish": "parosin",
+   "example": "Die Nachbarin hat einen Hund.",
+   "level": "A1",
+   "theme": "Family Members"
+  },
+  {
+   "id": "das-brot",
+   "german": "das Brot",
+   "english": "bread",
+   "hinglish": "roti",
+   "example": "Das Brot ist frisch aus der Bäckerei.",
+   "level": "A1",
+   "theme": "Food & Beverages"
+  },
+  {
+   "id": "das-ei",
+   "german": "das Ei",
+   "english": "egg",
+   "hinglish": "anda",
+   "example": "Das Ei ist braun oder weiß.",
+   "level": "A1",
+   "theme": "Food & Beverages"
+  },
+  {
+   "id": "das-fleisch",
+   "german": "das Fleisch",
+   "english": "meat",
+   "hinglish": "gosht",
+   "example": "Das Fleisch ist zart und würzig.",
+   "level": "A1",
+   "theme": "Food & Beverages"
+  },
+  {
+   "id": "das-gem-se",
+   "german": "das Gemüse",
+   "english": "vegetable",
+   "hinglish": "sabzi",
+   "example": "Das Gemüse ist sehr wichtig für die Gesundheit.",
+   "level": "A1",
+   "theme": "Food & Beverages"
+  },
+  {
+   "id": "das-huhn",
+   "german": "das Huhn",
+   "english": "chicken",
+   "hinglish": "murgh",
+   "example": "Das Huhn ist ein beliebtes Fleisch.",
+   "level": "A1",
+   "theme": "Food & Beverages"
+  },
+  {
+   "id": "das-obst",
+   "german": "das Obst",
+   "english": "fruit",
+   "hinglish": "phal",
+   "example": "Das Obst ist gesund und nahrhaft.",
+   "level": "A1",
+   "theme": "Food & Beverages"
+  },
+  {
+   "id": "das-reis",
+   "german": "das Reis",
+   "english": "rice",
+   "hinglish": "chawal",
+   "example": "Das Reis ist weiß oder braun.",
+   "level": "A1",
+   "theme": "Food & Beverages"
+  },
+  {
+   "id": "das-salz",
+   "german": "das Salz",
+   "english": "salt",
+   "hinglish": "namak",
+   "example": "Das Salz macht das Essen schmackhaft.",
+   "level": "A1",
+   "theme": "Food & Beverages"
+  },
+  {
+   "id": "das-wasser",
+   "german": "das Wasser",
+   "english": "water",
+   "hinglish": "pani",
+   "example": "Das Wasser ist klar und rein.",
+   "level": "A1",
+   "theme": "Food & Beverages"
+  },
+  {
+   "id": "das-l",
+   "german": "das Öl",
+   "english": "oil",
+   "hinglish": "tel",
+   "example": "Das Öl ist flüssig und glänzend.",
+   "level": "A1",
+   "theme": "Food & Beverages"
+  },
+  {
+   "id": "der-apfel",
+   "german": "der Apfel",
+   "english": "apple",
+   "hinglish": "seb",
+   "example": "Der Apfel ist rot und saftig.",
+   "level": "A1",
+   "theme": "Food & Beverages"
+  },
+  {
+   "id": "der-fisch",
+   "german": "der Fisch",
+   "english": "fish",
+   "hinglish": "machhli",
+   "example": "Der Fisch schwimmt im klaren Wasser.",
+   "level": "A1",
+   "theme": "Food & Beverages"
+  },
+  {
+   "id": "der-kaffee",
+   "german": "der Kaffee",
+   "english": "coffee",
+   "hinglish": "koffee",
+   "example": "Der Kaffee ist heiß und bitter.",
+   "level": "A1",
+   "theme": "Food & Beverages"
+  },
+  {
+   "id": "der-kuchen",
+   "german": "der Kuchen",
+   "english": "cake",
+   "hinglish": "kek",
+   "example": "Der Kuchen schmeckt sehr lecker und süß.",
+   "level": "A1",
+   "theme": "Food & Beverages"
+  },
+  {
+   "id": "der-k-se",
+   "german": "der Käse",
+   "english": "cheese",
+   "hinglish": "paneer",
+   "example": "Der Käse ist salzig und fest.",
+   "level": "A1",
+   "theme": "Food & Beverages"
+  },
+  {
+   "id": "der-pfeffer",
+   "german": "der Pfeffer",
+   "english": "pepper",
+   "hinglish": "mirch",
+   "example": "Der Pfeffer ist schwarz und scharf.",
+   "level": "A1",
+   "theme": "Food & Beverages"
+  },
+  {
+   "id": "der-tee",
+   "german": "der Tee",
+   "english": "tea",
+   "hinglish": "chai",
+   "example": "Der Tee ist warm und beruhigend.",
+   "level": "A1",
+   "theme": "Food & Beverages"
+  },
+  {
+   "id": "der-zucker",
+   "german": "der Zucker",
+   "english": "sugar",
+   "hinglish": "chini",
+   "example": "Der Zucker ist weiß und süß.",
+   "level": "A1",
+   "theme": "Food & Beverages"
+  },
+  {
+   "id": "die-banane",
+   "german": "die Banane",
+   "english": "banana",
+   "hinglish": "kela",
+   "example": "Die Banane ist gelb und süß.",
+   "level": "A1",
+   "theme": "Food & Beverages"
+  },
+  {
+   "id": "die-butter",
+   "german": "die Butter",
+   "english": "butter",
+   "hinglish": "makkhan",
+   "example": "Die Butter ist gelb und cremig.",
+   "level": "A1",
+   "theme": "Food & Beverages"
+  },
+  {
+   "id": "die-erdbeere",
+   "german": "die Erdbeere",
+   "english": "strawberry",
+   "hinglish": "strawberry",
+   "example": "Die Erdbeere ist rot und köstlich.",
+   "level": "A1",
+   "theme": "Food & Beverages"
+  },
+  {
+   "id": "die-kartoffel",
+   "german": "die Kartoffel",
+   "english": "potato",
+   "hinglish": "aloo",
+   "example": "Die Kartoffel ist braun und nahrhaft.",
+   "level": "A1",
+   "theme": "Food & Beverages"
+  },
+  {
+   "id": "die-milch",
+   "german": "die Milch",
+   "english": "milk",
+   "hinglish": "doodh",
+   "example": "Die Milch ist weiß und nahrhaft.",
+   "level": "A1",
+   "theme": "Food & Beverages"
+  },
+  {
+   "id": "die-orange",
+   "german": "die Orange",
+   "english": "orange",
+   "hinglish": "santara",
+   "example": "Die Orange enthält viel Vitamin C.",
+   "level": "A1",
+   "theme": "Food & Beverages"
+  },
+  {
+   "id": "die-pasta",
+   "german": "die Pasta",
+   "english": "pasta",
+   "hinglish": "macaroni",
+   "example": "Die Pasta schmeckt sehr gut mit Tomaten.",
+   "level": "A1",
+   "theme": "Food & Beverages"
+  },
+  {
+   "id": "das-bier",
+   "german": "das Bier",
+   "english": "beer",
+   "hinglish": "beer",
+   "example": "Das Bier ist kalt und erfrischend.",
+   "level": "A1",
+   "theme": "Foods"
+  },
+  {
+   "id": "das-br-tchen",
+   "german": "das Brötchen",
+   "english": "roll",
+   "hinglish": "roll",
+   "example": "Das Brötchen ist klein und fluffig.",
+   "level": "A1",
+   "theme": "Foods"
+  },
+  {
+   "id": "das-eis",
+   "german": "das Eis",
+   "english": "ice cream",
+   "hinglish": "ice cream",
+   "example": "Das Eis ist kalt und süß im Sommer.",
+   "level": "A1",
+   "theme": "Foods"
+  },
+  {
+   "id": "das-m-sli",
+   "german": "das Müsli",
+   "english": "cereal",
+   "hinglish": "cereals",
+   "example": "Das Müsli ist gesund zum Frühstück.",
+   "level": "A1",
+   "theme": "Foods"
+  },
+  {
+   "id": "das-sandwich",
+   "german": "das Sandwich",
+   "english": "sandwich",
+   "hinglish": "sandwich",
+   "example": "Das Sandwich ist praktisch für unterwegs.",
+   "level": "A1",
+   "theme": "Foods"
+  },
+  {
+   "id": "der-eintopf",
+   "german": "der Eintopf",
+   "english": "stew",
+   "hinglish": "stew",
+   "example": "Der Eintopf ist lecker und sättigend.",
+   "level": "A1",
+   "theme": "Foods"
+  },
+  {
+   "id": "der-honig",
+   "german": "der Honig",
+   "english": "honey",
+   "hinglish": "shahad",
+   "example": "Der Honig ist süß und golden.",
+   "level": "A1",
+   "theme": "Foods"
+  },
+  {
+   "id": "der-joghurt",
+   "german": "der Joghurt",
+   "english": "yogurt",
+   "hinglish": "yogurt",
+   "example": "Der Joghurt ist cremig und lecker.",
+   "level": "A1",
+   "theme": "Foods"
+  },
+  {
+   "id": "der-knoblauch",
+   "german": "der Knoblauch",
+   "english": "garlic",
+   "hinglish": "lehsun",
+   "example": "Der Knoblauch ist würzig und aromatisch.",
+   "level": "A1",
+   "theme": "Foods"
+  },
+  {
+   "id": "der-k-sekuchen",
+   "german": "der Käsekuchen",
+   "english": "cheesecake",
+   "hinglish": "cheesecake",
+   "example": "Der Käsekuchen ist süß und schwer.",
+   "level": "A1",
+   "theme": "Foods"
+  },
+  {
+   "id": "der-salat",
+   "german": "der Salat",
+   "english": "salad",
+   "hinglish": "salad",
+   "example": "Der Salat ist frisch und gesund.",
+   "level": "A1",
+   "theme": "Foods"
+  },
+  {
+   "id": "der-schinken",
+   "german": "der Schinken",
+   "english": "ham",
+   "hinglish": "ham",
+   "example": "Der Schinken ist rosa und salzig.",
+   "level": "A1",
+   "theme": "Foods"
+  },
+  {
+   "id": "der-wein",
+   "german": "der Wein",
+   "english": "wine",
+   "hinglish": "shrab",
+   "example": "Der Wein ist rot oder weiß.",
+   "level": "A1",
+   "theme": "Foods"
+  },
+  {
+   "id": "die-getreide",
+   "german": "die Getreide",
+   "english": "grain",
+   "hinglish": "grain",
+   "example": "Die Getreide ist wichtig für Energie.",
+   "level": "A1",
+   "theme": "Foods"
+  },
+  {
+   "id": "die-gurke",
+   "german": "die Gurke",
+   "english": "cucumber",
+   "hinglish": "khira",
+   "example": "Die Gurke ist grün und erfrischend.",
+   "level": "A1",
+   "theme": "Foods"
+  },
+  {
+   "id": "die-karotte",
+   "german": "die Karotte",
+   "english": "carrot",
+   "hinglish": "gajar",
+   "example": "Die Karotte ist orange und süß.",
+   "level": "A1",
+   "theme": "Foods"
+  },
+  {
+   "id": "die-marmelade",
+   "german": "die Marmelade",
+   "english": "jam",
+   "hinglish": "jam",
+   "example": "Die Marmelade ist süß und fruchtig.",
+   "level": "A1",
+   "theme": "Foods"
+  },
+  {
+   "id": "die-nuss",
+   "german": "die Nuss",
+   "english": "nut",
+   "hinglish": "badaam",
+   "example": "Die Nuss ist hart und nahrhaft.",
+   "level": "A1",
+   "theme": "Foods"
+  },
+  {
+   "id": "die-schokolade",
+   "german": "die Schokolade",
+   "english": "chocolate",
+   "hinglish": "chocolate",
+   "example": "Die Schokolade schmeckt köstlich.",
+   "level": "A1",
+   "theme": "Foods"
+  },
+  {
+   "id": "die-suppe",
+   "german": "die Suppe",
+   "english": "soup",
+   "hinglish": "soup",
+   "example": "Die Suppe ist warm und nahrhaft.",
+   "level": "A1",
+   "theme": "Foods"
+  },
+  {
+   "id": "die-tomate",
+   "german": "die Tomate",
+   "english": "tomato",
+   "hinglish": "tamatar",
+   "example": "Die Tomate ist rot und frisch.",
+   "level": "A1",
+   "theme": "Foods"
+  },
+  {
+   "id": "die-wurst",
+   "german": "die Wurst",
+   "english": "sausage",
+   "hinglish": "sausage",
+   "example": "Die Wurst ist fleischig und würzig.",
+   "level": "A1",
+   "theme": "Foods"
+  },
+  {
+   "id": "die-zwiebel",
+   "german": "die Zwiebel",
+   "english": "onion",
+   "hinglish": "pyaz",
+   "example": "Die Zwiebel macht dich weinen.",
+   "level": "A1",
+   "theme": "Foods"
+  },
+  {
+   "id": "auf-wiedersehen",
+   "german": "Auf Wiedersehen",
+   "english": "Goodbye",
+   "hinglish": "phir milenge",
+   "example": "Auf Wiedersehen, bis bald!",
+   "level": "A1",
+   "theme": "Greetings & Polite Phrases"
+  },
+  {
+   "id": "bitte",
+   "german": "Bitte",
+   "english": "Please",
+   "hinglish": "please",
+   "example": "Bitte, komm herein.",
+   "level": "A1",
+   "theme": "Greetings & Polite Phrases"
+  },
+  {
+   "id": "bitte-sch-n",
+   "german": "Bitte schön",
+   "english": "You're welcome",
+   "hinglish": "swagat hai",
+   "example": "Bitte schön, gerne geschehen.",
+   "level": "A1",
+   "theme": "Greetings & Polite Phrases"
+  },
+  {
+   "id": "danke",
+   "german": "Danke",
+   "english": "Thank you",
+   "hinglish": "shukriya",
+   "example": "Danke für deine Hilfe.",
+   "level": "A1",
+   "theme": "Greetings & Polite Phrases"
+  },
+  {
+   "id": "entschuldigung",
+   "german": "Entschuldigung",
+   "english": "Excuse me",
+   "hinglish": "maafi kijiye",
+   "example": "Entschuldigung, ich bin zu spät.",
+   "level": "A1",
+   "theme": "Greetings & Polite Phrases"
+  },
+  {
+   "id": "es-tut-mir-leid",
+   "german": "Es tut mir leid",
+   "english": "I'm sorry",
+   "hinglish": "mujhe afsos",
+   "example": "Es tut mir leid, das war mein Fehler.",
+   "level": "A1",
+   "theme": "Greetings & Polite Phrases"
+  },
+  {
+   "id": "gute-nacht",
+   "german": "Gute Nacht",
+   "english": "Good night",
+   "hinglish": "good night",
+   "example": "Gute Nacht, schlaf schön.",
+   "level": "A1",
+   "theme": "Greetings & Polite Phrases"
+  },
+  {
+   "id": "guten-abend",
+   "german": "Guten Abend",
+   "english": "Good evening",
+   "hinglish": "good evening",
+   "example": "Guten Abend, schön dich zu sehen.",
+   "level": "A1",
+   "theme": "Greetings & Polite Phrases"
+  },
+  {
+   "id": "guten-morgen",
+   "german": "Guten Morgen",
+   "english": "Good morning",
+   "hinglish": "good morning",
+   "example": "Guten Morgen, wie hast du geschlafen?",
+   "level": "A1",
+   "theme": "Greetings & Polite Phrases"
+  },
+  {
+   "id": "guten-tag",
+   "german": "Guten Tag",
+   "english": "Good day",
+   "hinglish": "good day",
+   "example": "Guten Tag, Herr Schmidt.",
+   "level": "A1",
+   "theme": "Greetings & Polite Phrases"
+  },
+  {
+   "id": "hallo",
+   "german": "Hallo",
+   "english": "Hello",
+   "hinglish": "namaste",
+   "example": "Hallo! Wie geht es dir?",
+   "level": "A1",
+   "theme": "Greetings & Polite Phrases"
+  },
+  {
+   "id": "ich-spreche-nur-ein-bisschen-deutsch",
+   "german": "Ich spreche nur ein bisschen Deutsch",
+   "english": "I speak only a little German",
+   "hinglish": "main thodi si deutsch bolti hoon",
+   "example": "Ich spreche nur ein bisschen Deutsch.",
+   "level": "A1",
+   "theme": "Greetings & Polite Phrases"
+  },
+  {
+   "id": "ich-verstehe-nicht",
+   "german": "Ich verstehe nicht",
+   "english": "I don't understand",
+   "hinglish": "mujhe samajh nahi aaya",
+   "example": "Entschuldigen Sie, ich verstehe nicht.",
+   "level": "A1",
+   "theme": "Greetings & Polite Phrases"
+  },
+  {
+   "id": "k-nnen-sie-das-wiederholen",
+   "german": "Können Sie das wiederholen?",
+   "english": "Can you repeat?",
+   "hinglish": "kya aap dobaara kah sakte ho?",
+   "example": "Können Sie das wiederholen, bitte?",
+   "level": "A1",
+   "theme": "Greetings & Polite Phrases"
+  },
+  {
+   "id": "mir-geht-es-gut",
+   "german": "Mir geht es gut",
+   "english": "I'm fine",
+   "hinglish": "main theek hoon",
+   "example": "Mir geht es gut, danke der Nachfrage.",
+   "level": "A1",
+   "theme": "Greetings & Polite Phrases"
+  },
+  {
+   "id": "sch-n-dich-zu-sehen",
+   "german": "Schön dich zu sehen",
+   "english": "Nice to see you",
+   "hinglish": "tum se mil kar khushi hui",
+   "example": "Schön dich zu sehen, Maria!",
+   "level": "A1",
+   "theme": "Greetings & Polite Phrases"
+  },
+  {
+   "id": "sprechen-sie-englisch",
+   "german": "Sprechen Sie Englisch?",
+   "english": "Do you speak English?",
+   "hinglish": "kya aap angrezi bolte ho?",
+   "example": "Sprechen Sie Englisch oder Deutsch?",
+   "level": "A1",
+   "theme": "Greetings & Polite Phrases"
+  },
+  {
+   "id": "viel-gl-ck",
+   "german": "Viel Glück!",
+   "english": "Good luck!",
+   "hinglish": "shubhkamnaye!",
+   "example": "Viel Glück bei der Prüfung!",
+   "level": "A1",
+   "theme": "Greetings & Polite Phrases"
+  },
+  {
+   "id": "wie-geht-es-dir",
+   "german": "Wie geht es dir?",
+   "english": "How are you?",
+   "hinglish": "tum kaise ho",
+   "example": "Wie geht es dir heute?",
+   "level": "A1",
+   "theme": "Greetings & Polite Phrases"
+  },
+  {
+   "id": "wiedersehen",
+   "german": "Wiedersehen",
+   "english": "See you",
+   "hinglish": "phir milenge",
+   "example": "Wiedersehen, bis Montag!",
+   "level": "A1",
+   "theme": "Greetings & Polite Phrases"
+  },
+  {
+   "id": "das-bad",
+   "german": "das Bad",
+   "english": "bathroom",
+   "hinglish": "bathroom",
+   "example": "Das Bad ist sauber und hell.",
+   "level": "A1",
+   "theme": "House"
+  },
+  {
+   "id": "das-bett",
+   "german": "das Bett",
+   "english": "bed",
+   "hinglish": "bistar",
+   "example": "Das Bett ist bequem und weich.",
+   "level": "A1",
+   "theme": "House"
+  },
+  {
+   "id": "das-dach",
+   "german": "das Dach",
+   "english": "roof",
+   "hinglish": "chhat",
+   "example": "Das Dach ist rot und ziegelgedeckt.",
+   "level": "A1",
+   "theme": "House"
+  },
+  {
+   "id": "das-fenster",
+   "german": "das Fenster",
+   "english": "window",
+   "hinglish": "khirki",
+   "example": "Das Fenster geht zum Garten.",
+   "level": "A1",
+   "theme": "House"
+  },
+  {
+   "id": "das-haus",
+   "german": "das Haus",
+   "english": "house",
+   "hinglish": "ghar",
+   "example": "Das Haus ist groß und schön.",
+   "level": "A1",
+   "theme": "House"
+  },
+  {
+   "id": "das-schlafzimmer",
+   "german": "das Schlafzimmer",
+   "english": "bedroom",
+   "hinglish": "sone ka kamra",
+   "example": "Das Schlafzimmer ist ruhig und dunkel.",
+   "level": "A1",
+   "theme": "House"
+  },
+  {
+   "id": "das-wohnzimmer",
+   "german": "das Wohnzimmer",
+   "english": "living room",
+   "hinglish": "baithak",
+   "example": "Das Wohnzimmer ist gemütlich und warm.",
+   "level": "A1",
+   "theme": "House"
+  },
+  {
+   "id": "das-zimmer",
+   "german": "das Zimmer",
+   "english": "room",
+   "hinglish": "kamra",
+   "example": "Das Zimmer ist hell und geräumig.",
+   "level": "A1",
+   "theme": "House"
+  },
+  {
+   "id": "der-boden",
+   "german": "der Boden",
+   "english": "floor",
+   "hinglish": "farsh",
+   "example": "Der Boden ist aus Fliesen.",
+   "level": "A1",
+   "theme": "House"
+  },
+  {
+   "id": "der-tisch",
+   "german": "der Tisch",
+   "english": "table",
+   "hinglish": "mez",
+   "example": "Der Tisch ist aus Holz und robust.",
+   "level": "A1",
+   "theme": "House"
+  },
+  {
+   "id": "die-k-che",
+   "german": "die Küche",
+   "english": "kitchen",
+   "hinglish": "rasoye",
+   "example": "Die Küche ist modern und praktisch.",
+   "level": "A1",
+   "theme": "House"
+  },
+  {
+   "id": "die-treppe",
+   "german": "die Treppe",
+   "english": "stairs",
+   "hinglish": "sidhi",
+   "example": "Die Treppe führt in den ersten Stock.",
+   "level": "A1",
+   "theme": "House"
+  },
+  {
+   "id": "die-t-r",
+   "german": "die Tür",
+   "english": "door",
+   "hinglish": "darwaza",
+   "example": "Die Tür ist aus Holz und stabil.",
+   "level": "A1",
+   "theme": "House"
+  },
+  {
+   "id": "die-wand",
+   "german": "die Wand",
+   "english": "wall",
+   "hinglish": "diwaar",
+   "example": "Die Wand ist weiß gestrichen.",
+   "level": "A1",
+   "theme": "House"
+  },
+  {
+   "id": "die-wohnung",
+   "german": "die Wohnung",
+   "english": "apartment",
+   "hinglish": "flat",
+   "example": "Die Wohnung ist klein aber gemütlich.",
+   "level": "A1",
+   "theme": "House"
+  },
+  {
+   "id": "das-aquarium",
+   "german": "das Aquarium",
+   "english": "aquarium",
+   "hinglish": "aquarium",
+   "example": "Das Aquarium hat schöne Fische.",
+   "level": "A1",
+   "theme": "House & Furniture"
+  },
+  {
+   "id": "das-bild",
+   "german": "das Bild",
+   "english": "picture",
+   "hinglish": "tasvir",
+   "example": "Das Bild ist schön und farbig.",
+   "level": "A1",
+   "theme": "House & Furniture"
+  },
+  {
+   "id": "das-b-cherregal",
+   "german": "das Bücherregal",
+   "english": "bookshelf",
+   "hinglish": "bookshelf",
+   "example": "Das Bücherregal ist voll mit Büchern.",
+   "level": "A1",
+   "theme": "House & Furniture"
+  },
+  {
+   "id": "das-kissen",
+   "german": "das Kissen",
+   "english": "pillow",
+   "hinglish": "takiya",
+   "example": "Das Kissen ist weich und komfortabel.",
+   "level": "A1",
+   "theme": "House & Furniture"
+  },
+  {
+   "id": "das-regal",
+   "german": "das Regal",
+   "english": "shelf",
+   "hinglish": "shelf",
+   "example": "Das Regal ist stabil und praktisch.",
+   "level": "A1",
+   "theme": "House & Furniture"
+  },
+  {
+   "id": "das-sofa",
+   "german": "das Sofa",
+   "english": "sofa",
+   "hinglish": "sofa",
+   "example": "Das Sofa ist groß und luxuriös.",
+   "level": "A1",
+   "theme": "House & Furniture"
+  },
+  {
+   "id": "der-nachtschrank",
+   "german": "der Nachtschrank",
+   "english": "nightstand",
+   "hinglish": "nightstand",
+   "example": "Der Nachtschrank hat eine Lampe.",
+   "level": "A1",
+   "theme": "House & Furniture"
+  },
+  {
+   "id": "der-papierkorb",
+   "german": "der Papierkorb",
+   "english": "trash bin",
+   "hinglish": "kachra pakad",
+   "example": "Der Papierkorb ist oft voll.",
+   "level": "A1",
+   "theme": "House & Furniture"
+  },
+  {
+   "id": "der-rahmen",
+   "german": "der Rahmen",
+   "english": "frame",
+   "hinglish": "frame",
+   "example": "Der Rahmen ist silber und elegant.",
+   "level": "A1",
+   "theme": "House & Furniture"
+  },
+  {
+   "id": "der-schrank",
+   "german": "der Schrank",
+   "english": "cabinet",
+   "hinglish": "almaari",
+   "example": "Der Schrank ist voll mit Kleidern.",
+   "level": "A1",
+   "theme": "House & Furniture"
+  },
+  {
+   "id": "der-schreibtisch",
+   "german": "der Schreibtisch",
+   "english": "desk",
+   "hinglish": "desk",
+   "example": "Der Schreibtisch ist ordentlich.",
+   "level": "A1",
+   "theme": "House & Furniture"
+  },
+  {
+   "id": "der-sessel",
+   "german": "der Sessel",
+   "english": "armchair",
+   "hinglish": "armchair",
+   "example": "Der Sessel ist ideal zum Lesen.",
+   "level": "A1",
+   "theme": "House & Furniture"
+  },
+  {
+   "id": "der-spiegel",
+   "german": "der Spiegel",
+   "english": "mirror",
+   "hinglish": "aaina",
+   "example": "Der Spiegel ist groß und hell.",
+   "level": "A1",
+   "theme": "House & Furniture"
+  },
+  {
+   "id": "der-stuhl",
+   "german": "der Stuhl",
+   "english": "chair",
+   "hinglish": "kursi",
+   "example": "Der Stuhl ist bequem zum Sitzen.",
+   "level": "A1",
+   "theme": "House & Furniture"
+  },
+  {
+   "id": "der-teppich",
+   "german": "der Teppich",
+   "english": "carpet",
+   "hinglish": "carpet",
+   "example": "Der Teppich ist weich und warm.",
+   "level": "A1",
+   "theme": "House & Furniture"
+  },
+  {
+   "id": "der-vogelk-fig",
+   "german": "der Vogelkäfig",
+   "english": "birdcage",
+   "hinglish": "birdcage",
+   "example": "Der Vogelkäfig ist sauber.",
+   "level": "A1",
+   "theme": "House & Furniture"
+  },
+  {
+   "id": "der-vorhang",
+   "german": "der Vorhang",
+   "english": "curtain",
+   "hinglish": "parda",
+   "example": "Der Vorhang ist blau und lang.",
+   "level": "A1",
+   "theme": "House & Furniture"
+  },
+  {
+   "id": "die-decke",
+   "german": "die Decke",
+   "english": "blanket",
+   "hinglish": "kambal",
+   "example": "Die Decke ist warm und kuschelig.",
+   "level": "A1",
+   "theme": "House & Furniture"
+  },
+  {
+   "id": "die-kerze",
+   "german": "die Kerze",
+   "english": "candle",
+   "hinglish": "mombatti",
+   "example": "Die Kerze riecht angenehm.",
+   "level": "A1",
+   "theme": "House & Furniture"
+  },
+  {
+   "id": "die-kommode",
+   "german": "die Kommode",
+   "english": "dresser",
+   "hinglish": "dresser",
+   "example": "Die Kommode hat viele Schubladen.",
+   "level": "A1",
+   "theme": "House & Furniture"
+  },
+  {
+   "id": "die-lampe",
+   "german": "die Lampe",
+   "english": "lamp",
+   "hinglish": "lamp",
+   "example": "Die Lampe ist hell und warm.",
+   "level": "A1",
+   "theme": "House & Furniture"
+  },
+  {
+   "id": "die-pflanzen",
+   "german": "die Pflanzen",
+   "english": "plants",
+   "hinglish": "podhe",
+   "example": "Die Pflanzen machen die Wohnung grün.",
+   "level": "A1",
+   "theme": "House & Furniture"
+  },
+  {
+   "id": "die-toilette",
+   "german": "die Toilette",
+   "english": "toilet",
+   "hinglish": "toilet",
+   "example": "Die Toilette ist privat und sauber.",
+   "level": "A1",
+   "theme": "House & Furniture"
+  },
+  {
+   "id": "die-uhr",
+   "german": "die Uhr",
+   "english": "clock",
+   "hinglish": "ghadi",
+   "example": "Die Uhr zeigt die richtige Zeit.",
+   "level": "A1",
+   "theme": "House & Furniture"
+  },
+  {
+   "id": "acht",
+   "german": "acht",
+   "english": "eight",
+   "hinglish": "aath",
+   "example": "Die Spinne hat acht Beine.",
+   "level": "A1",
+   "theme": "Numbers"
+  },
+  {
+   "id": "drei",
+   "german": "drei",
+   "english": "three",
+   "hinglish": "teen",
+   "example": "Es gibt drei Stühle im Zimmer.",
+   "level": "A1",
+   "theme": "Numbers"
+  },
+  {
+   "id": "drei-ig",
+   "german": "dreißig",
+   "english": "thirty",
+   "hinglish": "tees",
+   "example": "Der Monat Februar hat dreißig Tage.",
+   "level": "A1",
+   "theme": "Numbers"
+  },
+  {
+   "id": "eins",
+   "german": "eins",
+   "english": "one",
+   "hinglish": "ek",
+   "example": "Ich habe ein Buch gekauft.",
+   "level": "A1",
+   "theme": "Numbers"
+  },
+  {
+   "id": "f-nf",
+   "german": "fünf",
+   "english": "five",
+   "hinglish": "paanch",
+   "example": "Die Hand hat fünf Finger.",
+   "level": "A1",
+   "theme": "Numbers"
+  },
+  {
+   "id": "hundert",
+   "german": "hundert",
+   "english": "hundred",
+   "hinglish": "sau",
+   "example": "Hundert Zentimeter sind ein Meter.",
+   "level": "A1",
+   "theme": "Numbers"
+  },
+  {
+   "id": "neun",
+   "german": "neun",
+   "english": "nine",
+   "hinglish": "nau",
+   "example": "Es gibt neun Planeten im Weltall.",
+   "level": "A1",
+   "theme": "Numbers"
+  },
+  {
+   "id": "null",
+   "german": "null",
+   "english": "zero",
+   "hinglish": "zero",
+   "example": "Null ist die erste Zahl im Zahlensystem.",
+   "level": "A1",
+   "theme": "Numbers"
+  },
+  {
+   "id": "sechs",
+   "german": "sechs",
+   "english": "six",
+   "hinglish": "cheh",
+   "example": "Die Woche hat sechs Wochentage ohne Sonntag.",
+   "level": "A1",
+   "theme": "Numbers"
+  },
+  {
+   "id": "sieben",
+   "german": "sieben",
+   "english": "seven",
+   "hinglish": "saat",
+   "example": "Die Woche hat sieben Tage.",
+   "level": "A1",
+   "theme": "Numbers"
+  },
+  {
+   "id": "tausend",
+   "german": "tausend",
+   "english": "thousand",
+   "hinglish": "hazaar",
+   "example": "Tausend Jahre sind ein Jahrtausend.",
+   "level": "A1",
+   "theme": "Numbers"
+  },
+  {
+   "id": "vier",
+   "german": "vier",
+   "english": "four",
+   "hinglish": "char",
+   "example": "Ein Hund hat vier Pfoten.",
+   "level": "A1",
+   "theme": "Numbers"
+  },
+  {
+   "id": "zehn",
+   "german": "zehn",
+   "english": "ten",
+   "hinglish": "das",
+   "example": "Zehn plus zehn ist zwanzig.",
+   "level": "A1",
+   "theme": "Numbers"
+  },
+  {
+   "id": "zwanzig",
+   "german": "zwanzig",
+   "english": "twenty",
+   "hinglish": "bees",
+   "example": "Ein Erwachsener hat zwanzig Zähne.",
+   "level": "A1",
+   "theme": "Numbers"
+  },
+  {
+   "id": "zwei",
+   "german": "zwei",
+   "english": "two",
+   "hinglish": "do",
+   "example": "Ich habe zwei Augen.",
+   "level": "A1",
+   "theme": "Numbers"
+  },
+  {
+   "id": "achtzehn",
+   "german": "achtzehn",
+   "english": "eighteen",
+   "hinglish": "athrah",
+   "example": "Du bist achtzehn Jahre alt.",
+   "level": "A1",
+   "theme": "Numbers (1-100)"
+  },
+  {
+   "id": "achtzig",
+   "german": "achtzig",
+   "english": "eighty",
+   "hinglish": "assi",
+   "example": "Achtzig ist teilbar durch zehn.",
+   "level": "A1",
+   "theme": "Numbers (1-100)"
+  },
+  {
+   "id": "dreizehn",
+   "german": "dreizehn",
+   "english": "thirteen",
+   "hinglish": "terah",
+   "example": "Ich bin dreizehn Jahre alt.",
+   "level": "A1",
+   "theme": "Numbers (1-100)"
+  },
+  {
+   "id": "elf",
+   "german": "elf",
+   "english": "eleven",
+   "hinglish": "gyarah",
+   "example": "Es ist elf Uhr.",
+   "level": "A1",
+   "theme": "Numbers (1-100)"
+  },
+  {
+   "id": "f-nfzehn",
+   "german": "fünfzehn",
+   "english": "fifteen",
+   "hinglish": "pandrah",
+   "example": "Fünfzehn Minuten sind ein Viertel einer Stunde.",
+   "level": "A1",
+   "theme": "Numbers (1-100)"
+  },
+  {
+   "id": "f-nfzig",
+   "german": "fünfzig",
+   "english": "fifty",
+   "hinglish": "pachas",
+   "example": "Fünfzig Prozent ist die Hälfte.",
+   "level": "A1",
+   "theme": "Numbers (1-100)"
+  },
+  {
+   "id": "million",
+   "german": "Million",
+   "english": "million",
+   "hinglish": "million",
+   "example": "Eine Million ist sehr viel.",
+   "level": "A1",
+   "theme": "Numbers (1-100)"
+  },
+  {
+   "id": "neunzehn",
+   "german": "neunzehn",
+   "english": "nineteen",
+   "hinglish": "unnees",
+   "example": "Neunzehn ist eine ungerade Zahl.",
+   "level": "A1",
+   "theme": "Numbers (1-100)"
+  },
+  {
+   "id": "neunzig",
+   "german": "neunzig",
+   "english": "ninety",
+   "hinglish": "navve",
+   "example": "Neunzig plus zehn ist hundert.",
+   "level": "A1",
+   "theme": "Numbers (1-100)"
+  },
+  {
+   "id": "sechzehn",
+   "german": "sechzehn",
+   "english": "sixteen",
+   "hinglish": "solah",
+   "example": "Ich fahre ein Auto mit sechzehn Jahren.",
+   "level": "A1",
+   "theme": "Numbers (1-100)"
+  },
+  {
+   "id": "sechzig",
+   "german": "sechzig",
+   "english": "sixty",
+   "hinglish": "saath",
+   "example": "Ein Stunde hat sechzig Minuten.",
+   "level": "A1",
+   "theme": "Numbers (1-100)"
+  },
+  {
+   "id": "siebzehn",
+   "german": "siebzehn",
+   "english": "seventeen",
+   "hinglish": "satrah",
+   "example": "Siebzehn ist eine Primzahl.",
+   "level": "A1",
+   "theme": "Numbers (1-100)"
+  },
+  {
+   "id": "siebzig",
+   "german": "siebzig",
+   "english": "seventy",
+   "hinglish": "sattar",
+   "example": "Mein Opa ist siebzig Jahre alt.",
+   "level": "A1",
+   "theme": "Numbers (1-100)"
+  },
+  {
+   "id": "vierzehn",
+   "german": "vierzehn",
+   "english": "fourteen",
+   "hinglish": "chaudah",
+   "example": "Der Monat Februar hat vierzehn Tage.",
+   "level": "A1",
+   "theme": "Numbers (1-100)"
+  },
+  {
+   "id": "vierzig",
+   "german": "vierzig",
+   "english": "forty",
+   "hinglish": "chalis",
+   "example": "Vierzig plus sechzig ist hundert.",
+   "level": "A1",
+   "theme": "Numbers (1-100)"
+  },
+  {
+   "id": "zw-lf",
+   "german": "zwölf",
+   "english": "twelve",
+   "hinglish": "barah",
+   "example": "Der Tag hat zwölf Stunden Licht.",
+   "level": "A1",
+   "theme": "Numbers (1-100)"
+  },
+  {
+   "id": "der-arbeiter",
+   "german": "der Arbeiter",
+   "english": "worker",
+   "hinglish": "mazdoor",
+   "example": "Der Arbeiter arbeitet hart.",
+   "level": "A1",
+   "theme": "Professions"
+  },
+  {
+   "id": "der-arzt",
+   "german": "der Arzt",
+   "english": "doctor",
+   "hinglish": "daktar",
+   "example": "Der Arzt hilft kranken Menschen.",
+   "level": "A1",
+   "theme": "Professions"
+  },
+  {
+   "id": "der-fahrer",
+   "german": "der Fahrer",
+   "english": "driver",
+   "hinglish": "driver",
+   "example": "Der Fahrer steuert das Auto.",
+   "level": "A1",
+   "theme": "Professions"
+  },
+  {
+   "id": "der-farmer",
+   "german": "der Farmer",
+   "english": "farmer",
+   "hinglish": "kisan",
+   "example": "Der Farmer arbeitet auf dem Land.",
+   "level": "A1",
+   "theme": "Professions"
+  },
+  {
+   "id": "der-feuerwehrmann",
+   "german": "der Feuerwehrmann",
+   "english": "firefighter",
+   "hinglish": "firewoman",
+   "example": "Der Feuerwehrmann löscht Feuer.",
+   "level": "A1",
+   "theme": "Professions"
+  },
+  {
+   "id": "der-ingenieur",
+   "german": "der Ingenieur",
+   "english": "engineer",
+   "hinglish": "engineer",
+   "example": "Der Ingenieur baut Brücken und Gebäude.",
+   "level": "A1",
+   "theme": "Professions"
+  },
+  {
+   "id": "der-kellner",
+   "german": "der Kellner",
+   "english": "waiter",
+   "hinglish": "waiter",
+   "example": "Der Kellner bringt das Essen.",
+   "level": "A1",
+   "theme": "Professions"
+  },
+  {
+   "id": "der-koch",
+   "german": "der Koch",
+   "english": "chef",
+   "hinglish": "bavarchi",
+   "example": "Der Koch bereitet leckeres Essen zu.",
+   "level": "A1",
+   "theme": "Professions"
+  },
+  {
+   "id": "der-k-nstler",
+   "german": "der Künstler",
+   "english": "artist",
+   "hinglish": "shilpi",
+   "example": "Der Künstler malt schöne Bilder.",
+   "level": "A1",
+   "theme": "Professions"
+  },
+  {
+   "id": "der-pilot",
+   "german": "der Pilot",
+   "english": "pilot",
+   "hinglish": "pilot",
+   "example": "Der Pilot fliegt das Flugzeug.",
+   "level": "A1",
+   "theme": "Professions"
+  },
+  {
+   "id": "der-polizist",
+   "german": "der Polizist",
+   "english": "police officer",
+   "hinglish": "police",
+   "example": "Der Polizist sorgt für Sicherheit.",
+   "level": "A1",
+   "theme": "Professions"
+  },
+  {
+   "id": "der-rechtsanwalt",
+   "german": "der Rechtsanwalt",
+   "english": "lawyer",
+   "hinglish": "vakil",
+   "example": "Der Rechtsanwalt verteidigt Menschen vor Gericht.",
+   "level": "A1",
+   "theme": "Professions"
+  },
+  {
+   "id": "der-verk-ufer",
+   "german": "der Verkäufer",
+   "english": "salesman",
+   "hinglish": "viक्रेता",
+   "example": "Der Verkäufer verkauft Waren.",
+   "level": "A1",
+   "theme": "Professions"
+  },
+  {
+   "id": "der-zahnarzt",
+   "german": "der Zahnarzt",
+   "english": "dentist",
+   "hinglish": "daant daktar",
+   "example": "Der Zahnarzt kümmert sich um Zähne.",
+   "level": "A1",
+   "theme": "Professions"
+  },
+  {
+   "id": "das-buch",
+   "german": "das Buch",
+   "english": "book",
+   "hinglish": "kitaab",
+   "example": "Das Buch ist interessant und informativ.",
+   "level": "A1",
+   "theme": "School"
+  },
+  {
+   "id": "das-heft",
+   "german": "das Heft",
+   "english": "notebook",
+   "hinglish": "notebook",
+   "example": "Das Heft ist voll mit Notizen.",
+   "level": "A1",
+   "theme": "School"
+  },
+  {
+   "id": "das-klassenzimmer",
+   "german": "das Klassenzimmer",
+   "english": "classroom",
+   "hinglish": "class",
+   "example": "Das Klassenzimmer ist hell und sauber.",
+   "level": "A1",
+   "theme": "School"
+  },
+  {
+   "id": "das-papier",
+   "german": "das Papier",
+   "english": "paper",
+   "hinglish": "kaaaz",
+   "example": "Das Papier ist weiß und dünn.",
+   "level": "A1",
+   "theme": "School"
+  },
+  {
+   "id": "der-bleistift",
+   "german": "der Bleistift",
+   "english": "pencil",
+   "hinglish": "pencil",
+   "example": "Der Bleistift ist spitz und gelb.",
+   "level": "A1",
+   "theme": "School"
+  },
+  {
+   "id": "der-lehrer",
+   "german": "der Lehrer",
+   "english": "teacher (male)",
+   "hinglish": "shikshak",
+   "example": "Der Lehrer erklärt die Lektion sehr gut.",
+   "level": "A1",
+   "theme": "School"
+  },
+  {
+   "id": "der-sch-ler",
+   "german": "der Schüler",
+   "english": "student (male)",
+   "hinglish": "chhatra",
+   "example": "Der Schüler ist fleißig und intelligent.",
+   "level": "A1",
+   "theme": "School"
+  },
+  {
+   "id": "der-stift",
+   "german": "der Stift",
+   "english": "pen",
+   "hinglish": "qalam",
+   "example": "Der Stift schreibt sehr glatt.",
+   "level": "A1",
+   "theme": "School"
+  },
+  {
+   "id": "die-hausaufgabe",
+   "german": "die Hausaufgabe",
+   "english": "homework",
+   "hinglish": "homework",
+   "example": "Die Hausaufgabe ist heute viel.",
+   "level": "A1",
+   "theme": "School"
+  },
+  {
+   "id": "die-lehrerin",
+   "german": "die Lehrerin",
+   "english": "teacher (female)",
+   "hinglish": "shikshaka",
+   "example": "Die Lehrerin gibt uns Hausaufgaben.",
+   "level": "A1",
+   "theme": "School"
+  },
+  {
+   "id": "die-note",
+   "german": "die Note",
+   "english": "grade",
+   "hinglish": "marks",
+   "example": "Die Note ist sehr gut.",
+   "level": "A1",
+   "theme": "School"
+  },
+  {
+   "id": "die-pr-fung",
+   "german": "die Prüfung",
+   "english": "exam",
+   "hinglish": "imtihaan",
+   "example": "Die Prüfung ist schwer aber fair.",
+   "level": "A1",
+   "theme": "School"
+  },
+  {
+   "id": "die-schule",
+   "german": "die Schule",
+   "english": "school",
+   "hinglish": "school",
+   "example": "Die Schule öffnet um 8 Uhr morgens.",
+   "level": "A1",
+   "theme": "School"
+  },
+  {
+   "id": "die-sch-lerin",
+   "german": "die Schülerin",
+   "english": "student (female)",
+   "hinglish": "chhatri",
+   "example": "Die Schülerin macht ihre Hausaufgaben.",
+   "level": "A1",
+   "theme": "School"
+  },
+  {
+   "id": "die-tafel",
+   "german": "die Tafel",
+   "english": "blackboard",
+   "hinglish": "taakti",
+   "example": "Die Tafel ist schwarz und groß.",
+   "level": "A1",
+   "theme": "School"
+  },
+  {
+   "id": "die-studentin",
+   "german": "die Studentin",
+   "english": "female student",
+   "hinglish": "chhatri",
+   "example": "Die Studentin studiert Medizin.",
+   "level": "A1",
+   "theme": "School & Education"
+  },
+  {
+   "id": "die-universit-t",
+   "german": "die Universität",
+   "english": "university",
+   "hinglish": "vishwavidyalaya",
+   "example": "Die Universität ist groß.",
+   "level": "A1",
+   "theme": "School & Education"
+  },
+  {
+   "id": "das-auto",
+   "german": "das Auto",
+   "english": "car",
+   "hinglish": "gaadi",
+   "example": "Das Auto ist schnell.",
+   "level": "A1",
+   "theme": "Travel"
+  },
+  {
+   "id": "das-flugzeug",
+   "german": "das Flugzeug",
+   "english": "airplane",
+   "hinglish": "havaai jahaz",
+   "example": "Das Flugzeug fliegt über die Alpen.",
+   "level": "A1",
+   "theme": "Travel"
+  },
+  {
+   "id": "das-hotel",
+   "german": "das Hotel",
+   "english": "hotel",
+   "hinglish": "hotel",
+   "example": "Das Hotel ist sehr schön.",
+   "level": "A1",
+   "theme": "Travel"
+  },
+  {
+   "id": "das-ticket",
+   "german": "das Ticket",
+   "english": "ticket",
+   "hinglish": "ticket",
+   "example": "Ich kaufe ein Ticket.",
+   "level": "A1",
+   "theme": "Travel"
+  },
+  {
+   "id": "der-hafen",
+   "german": "der Hafen",
+   "english": "port",
+   "hinglish": "bandargah",
+   "example": "Der Hafen ist nahe am Meer.",
+   "level": "A1",
+   "theme": "Travel"
+  },
+  {
+   "id": "der-strand",
+   "german": "der Strand",
+   "english": "beach",
+   "hinglish": "samundar kinara",
+   "example": "Der Strand ist wunderschön.",
+   "level": "A1",
+   "theme": "Travel"
+  },
+  {
+   "id": "der-zug",
+   "german": "der Zug",
+   "english": "train",
+   "hinglish": "rail gaadi",
+   "example": "Der Zug fährt nach Berlin.",
+   "level": "A1",
+   "theme": "Travel"
+  },
+  {
+   "id": "die-karte",
+   "german": "die Karte",
+   "english": "map",
+   "hinglish": "naksha",
+   "example": "Die Karte zeigt den Weg.",
+   "level": "A1",
+   "theme": "Travel"
+  },
+  {
+   "id": "die-reise",
+   "german": "die Reise",
+   "english": "trip/journey",
+   "hinglish": "safar",
+   "example": "Die Reise war wunderbar.",
+   "level": "A1",
+   "theme": "Travel"
+  },
+  {
+   "id": "das-wetter",
+   "german": "das Wetter",
+   "english": "weather",
+   "hinglish": "mausam",
+   "example": "Das Wetter ist heute sehr schön.",
+   "level": "A1",
+   "theme": "Weather"
+  },
+  {
+   "id": "der-blitz",
+   "german": "der Blitz",
+   "english": "lightning",
+   "hinglish": "bijli",
+   "example": "Der Blitz erhellt den dunklen Himmel.",
+   "level": "A1",
+   "theme": "Weather"
+  },
+  {
+   "id": "der-donner",
+   "german": "der Donner",
+   "english": "thunder",
+   "hinglish": "garjan",
+   "example": "Der Donner ist laut und furchtbar.",
+   "level": "A1",
+   "theme": "Weather"
+  },
+  {
+   "id": "der-hagel",
+   "german": "der Hagel",
+   "english": "hail",
+   "hinglish": "ole",
+   "example": "Der Hagel ist hart und klein.",
+   "level": "A1",
+   "theme": "Weather"
+  },
+  {
+   "id": "der-regen",
+   "german": "der Regen",
+   "english": "rain",
+   "hinglish": "barsat",
+   "example": "Der Regen macht die Erde nass.",
+   "level": "A1",
+   "theme": "Weather"
+  },
+  {
+   "id": "der-schnee",
+   "german": "der Schnee",
+   "english": "snow",
+   "hinglish": "barf",
+   "example": "Der Schnee ist weiß und kalt.",
+   "level": "A1",
+   "theme": "Weather"
+  },
+  {
+   "id": "der-wind",
+   "german": "der Wind",
+   "english": "wind",
+   "hinglish": "hawaa",
+   "example": "Der Wind ist kühl und erfris chend.",
+   "level": "A1",
+   "theme": "Weather"
+  },
+  {
+   "id": "die-sonne",
+   "german": "die Sonne",
+   "english": "sun",
+   "hinglish": "suraj",
+   "example": "Die Sonne scheint hell und warm.",
+   "level": "A1",
+   "theme": "Weather"
+  },
+  {
+   "id": "die-wolke",
+   "german": "die Wolke",
+   "english": "cloud",
+   "hinglish": "badal",
+   "example": "Die Wolke ist weiß und flauschig.",
+   "level": "A1",
+   "theme": "Weather"
+  },
+  {
+   "id": "hei",
+   "german": "heiß",
+   "english": "hot",
+   "hinglish": "garam",
+   "example": "Der Tag ist heiß und trocken.",
+   "level": "A1",
+   "theme": "Weather"
+  },
+  {
+   "id": "kalt",
+   "german": "kalt",
+   "english": "cold",
+   "hinglish": "thanda",
+   "example": "Der Winter ist kalt und düster.",
+   "level": "A1",
+   "theme": "Weather"
+  },
+  {
+   "id": "k-hl",
+   "german": "kühl",
+   "english": "cool",
+   "hinglish": "thanda",
+   "example": "Der Herbst ist kühl und trocken.",
+   "level": "A1",
+   "theme": "Weather"
+  },
+  {
+   "id": "nass",
+   "german": "nass",
+   "english": "wet",
+   "hinglish": "geela",
+   "example": "Das Gras ist nach dem Regen nass.",
+   "level": "A1",
+   "theme": "Weather"
+  },
+  {
+   "id": "trocken",
+   "german": "trocken",
+   "english": "dry",
+   "hinglish": "sukha",
+   "example": "Der Sommer ist trocken und sonnig.",
+   "level": "A1",
+   "theme": "Weather"
+  },
+  {
+   "id": "warm",
+   "german": "warm",
+   "english": "warm",
+   "hinglish": "garam",
+   "example": "Der Frühling ist warm und lebendig.",
+   "level": "A1",
+   "theme": "Weather"
+  },
+  {
+   "id": "das-b-ro",
+   "german": "das Büro",
+   "english": "office",
+   "hinglish": "daftar",
+   "example": "Das Büro ist am dritten Stock.",
+   "level": "A1",
+   "theme": "Work"
+  },
+  {
+   "id": "das-gehalt",
+   "german": "das Gehalt",
+   "english": "salary",
+   "hinglish": "tankhwah",
+   "example": "Das Gehalt ist anständig.",
+   "level": "A1",
+   "theme": "Work"
+  },
+  {
+   "id": "der-beruf",
+   "german": "der Beruf",
+   "english": "profession",
+   "hinglish": "pesha",
+   "example": "Mein Beruf ist Ingenieur.",
+   "level": "A1",
+   "theme": "Work"
+  },
+  {
+   "id": "der-kollege",
+   "german": "der Kollege",
+   "english": "colleague",
+   "hinglish": "sathi",
+   "example": "Mein Kollege kommt aus München.",
+   "level": "A1",
+   "theme": "Work"
+  },
+  {
+   "id": "die-arbeit",
+   "german": "die Arbeit",
+   "english": "work",
+   "hinglish": "kaam",
+   "example": "Die Arbeit ist stressig.",
+   "level": "A1",
+   "theme": "Work"
+  },
+  {
+   "id": "die-krankenschwester",
+   "german": "die Krankenschwester",
+   "english": "nurse",
+   "hinglish": "sester",
+   "example": "Die Krankenschwester ist hilfsbereit.",
+   "level": "A1",
+   "theme": "Work"
+  },
+  {
+   "id": "alt",
+   "german": "alt",
+   "english": "old",
+   "hinglish": "prana",
+   "example": "Das Haus ist alt aber stabil.",
+   "level": "A2",
+   "theme": "Adjectives & Descriptors"
+  },
+  {
+   "id": "bitter",
+   "german": "bitter",
+   "english": "bitter",
+   "hinglish": "kadwa",
+   "example": "Der Kaffee ist bitter.",
+   "level": "A2",
+   "theme": "Adjectives & Descriptors"
+  },
+  {
+   "id": "dick",
+   "german": "dick",
+   "english": "thick/fat",
+   "hinglish": "mota",
+   "example": "Der Mann ist dick.",
+   "level": "A2",
+   "theme": "Adjectives & Descriptors"
+  },
+  {
+   "id": "d-nn",
+   "german": "dünn",
+   "english": "thin",
+   "hinglish": "patla",
+   "example": "Das Papier ist dünn.",
+   "level": "A2",
+   "theme": "Adjectives & Descriptors"
+  },
+  {
+   "id": "gro",
+   "german": "groß",
+   "english": "big",
+   "hinglish": "bada",
+   "example": "Der Berg ist sehr groß.",
+   "level": "A2",
+   "theme": "Adjectives & Descriptors"
+  },
+  {
+   "id": "jung",
+   "german": "jung",
+   "english": "young",
+   "hinglish": "naya",
+   "example": "Der Junge ist jung und energisch.",
+   "level": "A2",
+   "theme": "Adjectives & Descriptors"
+  },
+  {
+   "id": "klein",
+   "german": "klein",
+   "english": "small",
+   "hinglish": "chhota",
+   "example": "Das Baby ist klein und süß.",
+   "level": "A2",
+   "theme": "Adjectives & Descriptors"
+  },
+  {
+   "id": "kurz",
+   "german": "kurz",
+   "english": "short",
+   "hinglish": "chhota",
+   "example": "Das Kleid ist kurz.",
+   "level": "A2",
+   "theme": "Adjectives & Descriptors"
+  },
+  {
+   "id": "lang",
+   "german": "lang",
+   "english": "long",
+   "hinglish": "lamba",
+   "example": "Das Seil ist lang.",
+   "level": "A2",
+   "theme": "Adjectives & Descriptors"
+  },
+  {
+   "id": "langsam",
+   "german": "langsam",
+   "english": "slow",
+   "hinglish": "dhima",
+   "example": "Die Schildkröte ist langsam.",
+   "level": "A2",
+   "theme": "Adjectives & Descriptors"
+  },
+  {
+   "id": "sauer",
+   "german": "sauer",
+   "english": "sour",
+   "hinglish": "khatta",
+   "example": "Die Zitrone ist sauer.",
+   "level": "A2",
+   "theme": "Adjectives & Descriptors"
+  },
+  {
+   "id": "schnell",
+   "german": "schnell",
+   "english": "fast",
+   "hinglish": "tez",
+   "example": "Das Auto ist schnell.",
+   "level": "A2",
+   "theme": "Adjectives & Descriptors"
+  },
+  {
+   "id": "schwach",
+   "german": "schwach",
+   "english": "weak",
+   "hinglish": "kamzor",
+   "example": "Das Kind ist noch schwach.",
+   "level": "A2",
+   "theme": "Adjectives & Descriptors"
+  },
+  {
+   "id": "stark",
+   "german": "stark",
+   "english": "strong",
+   "hinglish": "majboot",
+   "example": "Der Mann ist sehr stark.",
+   "level": "A2",
+   "theme": "Adjectives & Descriptors"
+  },
+  {
+   "id": "s",
+   "german": "süß",
+   "english": "sweet",
+   "hinglish": "mittha",
+   "example": "Der Kuchen ist süß.",
+   "level": "A2",
+   "theme": "Adjectives & Descriptors"
+  },
+  {
+   "id": "gut-besser-der-beste",
+   "german": "gut → besser → der beste",
+   "english": "good → better → the best",
+   "hinglish": "achha → behtar → sabse achha",
+   "example": "",
+   "level": "A2",
+   "theme": "Comparisons"
+  },
+  {
+   "id": "schnell-schneller-der-schnellste",
+   "german": "schnell → schneller → der schnellste",
+   "english": "fast → faster → fastest",
+   "hinglish": "tez → zyada tez → sabse tez",
+   "example": "",
+   "level": "A2",
+   "theme": "Comparisons"
+  },
+  {
+   "id": "sch-n-sch-ner-der-sch-nste",
+   "german": "schön → schöner → der schönste",
+   "english": "beautiful → more beautiful → most beautiful",
+   "hinglish": "sundar → zyada sundar → sabse sundar",
+   "example": "",
+   "level": "A2",
+   "theme": "Comparisons"
+  },
+  {
+   "id": "arbeitete",
+   "german": "arbeitete",
+   "english": "worked",
+   "hinglish": "kaam kiya",
+   "example": "Sie arbeitete den ganzen Tag.",
+   "level": "A2",
+   "theme": "Past Tense (Präteritum)"
+  },
+  {
+   "id": "a",
+   "german": "aß",
+   "english": "ate",
+   "hinglish": "khaya",
+   "example": "Wir aßen lecker Essen.",
+   "level": "A2",
+   "theme": "Past Tense (Präteritum)"
+  },
+  {
+   "id": "ging",
+   "german": "ging",
+   "english": "went",
+   "hinglish": "gaya",
+   "example": "Ich ging gestern ins Kino.",
+   "level": "A2",
+   "theme": "Past Tense (Präteritum)"
+  },
+  {
+   "id": "h-rte",
+   "german": "hörte",
+   "english": "heard",
+   "hinglish": "suna",
+   "example": "Wir hörten laute Musik.",
+   "level": "A2",
+   "theme": "Past Tense (Präteritum)"
+  },
+  {
+   "id": "kam",
+   "german": "kam",
+   "english": "came",
+   "hinglish": "aya",
+   "example": "Sie kam spät nach Hause.",
+   "level": "A2",
+   "theme": "Past Tense (Präteritum)"
+  },
+  {
+   "id": "las",
+   "german": "las",
+   "english": "read",
+   "hinglish": "padha",
+   "example": "Ich las ein interessantes Buch.",
+   "level": "A2",
+   "theme": "Past Tense (Präteritum)"
+  },
+  {
+   "id": "lernte",
+   "german": "lernte",
+   "english": "learned",
+   "hinglish": "seekha",
+   "example": "Wir lernten Deutsch.",
+   "level": "A2",
+   "theme": "Past Tense (Präteritum)"
+  },
+  {
+   "id": "sah",
+   "german": "sah",
+   "english": "saw",
+   "hinglish": "dekha",
+   "example": "Ich sah einen Film.",
+   "level": "A2",
+   "theme": "Past Tense (Präteritum)"
+  },
+  {
+   "id": "sang",
+   "german": "sang",
+   "english": "sang",
+   "hinglish": "gaya",
+   "example": "Sie sang ein schönes Lied.",
+   "level": "A2",
+   "theme": "Past Tense (Präteritum)"
+  },
+  {
+   "id": "schlief",
+   "german": "schlief",
+   "english": "slept",
+   "hinglish": "soya",
+   "example": "Das Baby schlief die ganze Nacht.",
+   "level": "A2",
+   "theme": "Past Tense (Präteritum)"
+  },
+  {
+   "id": "schrieb",
+   "german": "schrieb",
+   "english": "wrote",
+   "hinglish": "likha",
+   "example": "Er schrieb einen langen Brief.",
+   "level": "A2",
+   "theme": "Past Tense (Präteritum)"
+  },
+  {
+   "id": "spielte",
+   "german": "spielte",
+   "english": "played",
+   "hinglish": "khel kiya",
+   "example": "Die Kinder spielten draußen.",
+   "level": "A2",
+   "theme": "Past Tense (Präteritum)"
+  },
+  {
+   "id": "sprach",
+   "german": "sprach",
+   "english": "spoke",
+   "hinglish": "bola",
+   "example": "Sie sprach über ihre Träume.",
+   "level": "A2",
+   "theme": "Past Tense (Präteritum)"
+  },
+  {
+   "id": "tanzte",
+   "german": "tanzte",
+   "english": "danced",
+   "hinglish": "nacha",
+   "example": "Sie tanzte mit Freunden.",
+   "level": "A2",
+   "theme": "Past Tense (Präteritum)"
+  },
+  {
+   "id": "trank",
+   "german": "trank",
+   "english": "drank",
+   "hinglish": "piya",
+   "example": "Er trank ein Glas Milch.",
+   "level": "A2",
+   "theme": "Past Tense (Präteritum)"
+  },
+  {
+   "id": "auf",
+   "german": "auf",
+   "english": "on",
+   "hinglish": "par",
+   "example": "Das Buch liegt auf dem Tisch.",
+   "level": "A2",
+   "theme": "Prepositions"
+  },
+  {
+   "id": "bis",
+   "german": "bis",
+   "english": "until",
+   "hinglish": "tak",
+   "example": "Ich arbeite bis 5 Uhr.",
+   "level": "A2",
+   "theme": "Prepositions"
+  },
+  {
+   "id": "durch",
+   "german": "durch",
+   "english": "through",
+   "hinglish": "se guzar kar",
+   "example": "Ich ging durch den Park.",
+   "level": "A2",
+   "theme": "Prepositions"
+  },
+  {
+   "id": "hinter",
+   "german": "hinter",
+   "english": "behind",
+   "hinglish": "peeche",
+   "example": "Der Baum ist hinter dem Haus.",
+   "level": "A2",
+   "theme": "Prepositions"
+  },
+  {
+   "id": "in",
+   "german": "in",
+   "english": "in",
+   "hinglish": "mein",
+   "example": "Das Buch ist in der Tasche.",
+   "level": "A2",
+   "theme": "Prepositions"
+  },
+  {
+   "id": "mit",
+   "german": "mit",
+   "english": "with",
+   "hinglish": "ke saath",
+   "example": "Ich gehe mit meinem Freund.",
+   "level": "A2",
+   "theme": "Prepositions"
+  },
+  {
+   "id": "neben",
+   "german": "neben",
+   "english": "beside",
+   "hinglish": "paas mein",
+   "example": "Ich sitze neben meinem Freund.",
+   "level": "A2",
+   "theme": "Prepositions"
+  },
+  {
+   "id": "seit",
+   "german": "seit",
+   "english": "since",
+   "hinglish": "se",
+   "example": "Ich lerne seit zwei Monaten Deutsch.",
+   "level": "A2",
+   "theme": "Prepositions"
+  },
+  {
+   "id": "unter",
+   "german": "unter",
+   "english": "under",
+   "hinglish": "neeche",
+   "example": "Der Ball ist unter dem Stuhl.",
+   "level": "A2",
+   "theme": "Prepositions"
+  },
+  {
+   "id": "von",
+   "german": "von",
+   "english": "from",
+   "hinglish": "se",
+   "example": "Das Geschenk ist von meinem Vater.",
+   "level": "A2",
+   "theme": "Prepositions"
+  },
+  {
+   "id": "vor",
+   "german": "vor",
+   "english": "in front of",
+   "hinglish": "samnay",
+   "example": "Das Auto steht vor der Tür.",
+   "level": "A2",
+   "theme": "Prepositions"
+  },
+  {
+   "id": "wegen",
+   "german": "wegen",
+   "english": "because of",
+   "hinglish": "ki wajah se",
+   "example": "Wegen des Regens blieb ich zu Hause.",
+   "level": "A2",
+   "theme": "Prepositions"
+  },
+  {
+   "id": "w-hrend",
+   "german": "während",
+   "english": "during",
+   "hinglish": "dauran",
+   "example": "Ich las während der Pause.",
+   "level": "A2",
+   "theme": "Prepositions"
+  },
+  {
+   "id": "zwischen",
+   "german": "zwischen",
+   "english": "between",
+   "hinglish": "beech mein",
+   "example": "Die Tür ist zwischen den Fenstern.",
+   "level": "A2",
+   "theme": "Prepositions"
+  },
+  {
+   "id": "ber",
+   "german": "über",
+   "english": "over/above",
+   "hinglish": "upar",
+   "example": "Das Bild hängt über dem Bett.",
+   "level": "A2",
+   "theme": "Prepositions"
+  },
+  {
+   "id": "essen-habe-gegessen",
+   "german": "essen → habe gegessen",
+   "english": "to eat → have eaten",
+   "hinglish": "khana → khaya hoon",
+   "example": "",
+   "level": "A2",
+   "theme": "Present Perfect"
+  },
+  {
+   "id": "fahren-bin-gefahren",
+   "german": "fahren → bin gefahren",
+   "english": "to drive → have driven",
+   "hinglish": "chalna → chala hoon",
+   "example": "",
+   "level": "A2",
+   "theme": "Present Perfect"
+  },
+  {
+   "id": "schreiben-habe-geschrieben",
+   "german": "schreiben → habe geschrieben",
+   "english": "to write → have written",
+   "hinglish": "likhna → likha hoon",
+   "example": "",
+   "level": "A2",
+   "theme": "Present Perfect"
+  },
+  {
+   "id": "singen-habe-gesungen",
+   "german": "singen → habe gesungen",
+   "english": "to sing → have sung",
+   "hinglish": "gana → gaya hoon",
+   "example": "",
+   "level": "A2",
+   "theme": "Present Perfect"
+  },
+  {
+   "id": "trinken-habe-getrunken",
+   "german": "trinken → habe getrunken",
+   "english": "to drink → have drunk",
+   "hinglish": "peena → piya hoon",
+   "example": "",
+   "level": "A2",
+   "theme": "Present Perfect"
+  },
+  {
+   "id": "bald",
+   "german": "bald",
+   "english": "soon",
+   "hinglish": "jaldi",
+   "example": "Das Wochenende kommt bald.",
+   "level": "A2",
+   "theme": "Time Expressions"
+  },
+  {
+   "id": "endlich",
+   "german": "endlich",
+   "english": "finally",
+   "hinglish": "akhir kaar",
+   "example": "Endlich bin ich zu Hause.",
+   "level": "A2",
+   "theme": "Time Expressions"
+  },
+  {
+   "id": "fr-her",
+   "german": "früher",
+   "english": "earlier",
+   "hinglish": "pehle",
+   "example": "Ich war früher im Park.",
+   "level": "A2",
+   "theme": "Time Expressions"
+  },
+  {
+   "id": "gerade",
+   "german": "gerade",
+   "english": "just now",
+   "hinglish": "abhi",
+   "example": "Er kam gerade an.",
+   "level": "A2",
+   "theme": "Time Expressions"
+  },
+  {
+   "id": "gestern",
+   "german": "gestern",
+   "english": "yesterday",
+   "hinglish": "kal",
+   "example": "Gestern war ein schöner Tag.",
+   "level": "A2",
+   "theme": "Time Expressions"
+  },
+  {
+   "id": "heute",
+   "german": "heute",
+   "english": "today",
+   "hinglish": "aaj",
+   "example": "Heute ist Montag.",
+   "level": "A2",
+   "theme": "Time Expressions"
+  },
+  {
+   "id": "immer",
+   "german": "immer",
+   "english": "always",
+   "hinglish": "hamesha",
+   "example": "Er ist immer pünktlich.",
+   "level": "A2",
+   "theme": "Time Expressions"
+  },
+  {
+   "id": "jetzt",
+   "german": "jetzt",
+   "english": "now",
+   "hinglish": "ab",
+   "example": "Jetzt ist es 3 Uhr.",
+   "level": "A2",
+   "theme": "Time Expressions"
+  },
+  {
+   "id": "manchmal",
+   "german": "manchmal",
+   "english": "sometimes",
+   "hinglish": "kabhi kabhi",
+   "example": "Manchmal regnet es.",
+   "level": "A2",
+   "theme": "Time Expressions"
+  },
+  {
+   "id": "morgen",
+   "german": "morgen",
+   "english": "tomorrow",
+   "hinglish": "kal",
+   "example": "Morgen gehen wir ins Kino.",
+   "level": "A2",
+   "theme": "Time Expressions"
+  },
+  {
+   "id": "nie",
+   "german": "nie",
+   "english": "never",
+   "hinglish": "kabhi nahi",
+   "example": "Ich gehe nie zu spät.",
+   "level": "A2",
+   "theme": "Time Expressions"
+  },
+  {
+   "id": "oft",
+   "german": "oft",
+   "english": "often",
+   "hinglish": "aksar",
+   "example": "Ich gehe oft ins Kino.",
+   "level": "A2",
+   "theme": "Time Expressions"
+  },
+  {
+   "id": "pl-tzlich",
+   "german": "plötzlich",
+   "english": "suddenly",
+   "hinglish": "achanak",
+   "example": "Das Licht ging plötzlich aus.",
+   "level": "A2",
+   "theme": "Time Expressions"
+  },
+  {
+   "id": "selten",
+   "german": "selten",
+   "english": "rarely",
+   "hinglish": "kam hi",
+   "example": "Das passiert selten.",
+   "level": "A2",
+   "theme": "Time Expressions"
+  },
+  {
+   "id": "sp-ter",
+   "german": "später",
+   "english": "later",
+   "hinglish": "baad mein",
+   "example": "Wir treffen uns später.",
+   "level": "A2",
+   "theme": "Time Expressions"
+  },
+  {
+   "id": "antworten",
+   "german": "antworten",
+   "english": "to answer",
+   "hinglish": "jawab dena",
+   "example": "Sie antwortet schnell.",
+   "level": "A2",
+   "theme": "Verbs (Common)"
+  },
+  {
+   "id": "arbeiten",
+   "german": "arbeiten",
+   "english": "to work",
+   "hinglish": "kaam karna",
+   "example": "Er arbeitet in einem Büro.",
+   "level": "A2",
+   "theme": "Verbs (Common)"
+  },
+  {
+   "id": "backen",
+   "german": "backen",
+   "english": "to bake",
+   "hinglish": "tandoor mein pakana",
+   "example": "Sie backt einen Kuchen.",
+   "level": "A2",
+   "theme": "Verbs (Common)"
+  },
+  {
+   "id": "beginn",
+   "german": "beginn",
+   "english": "to begin",
+   "hinglish": "shuru karna",
+   "example": "Die Schule beginnt um 8 Uhr.",
+   "level": "A2",
+   "theme": "Verbs (Common)"
+  },
+  {
+   "id": "brauchen",
+   "german": "brauchen",
+   "english": "to need",
+   "hinglish": "zaroorat",
+   "example": "Ich brauche Hilfe.",
+   "level": "A2",
+   "theme": "Verbs (Common)"
+  },
+  {
+   "id": "denken",
+   "german": "denken",
+   "english": "to think",
+   "hinglish": "sochna",
+   "example": "Ich denke über das Problem.",
+   "level": "A2",
+   "theme": "Verbs (Common)"
+  },
+  {
+   "id": "d-rfen",
+   "german": "dürfen",
+   "english": "may",
+   "hinglish": "ijazat",
+   "example": "Darf ich gehen?",
+   "level": "A2",
+   "theme": "Verbs (Common)"
+  },
+  {
+   "id": "enden",
+   "german": "enden",
+   "english": "to end",
+   "hinglish": "khatm karna",
+   "example": "Der Film endet um 10.",
+   "level": "A2",
+   "theme": "Verbs (Common)"
+  },
+  {
+   "id": "erkl-ren",
+   "german": "erklären",
+   "english": "to explain",
+   "hinglish": "samjhaana",
+   "example": "Er erklärt die Lektion gut.",
+   "level": "A2",
+   "theme": "Verbs (Common)"
+  },
+  {
+   "id": "erz-hlen",
+   "german": "erzählen",
+   "english": "to tell",
+   "hinglish": "kahna",
+   "example": "Ich erzähle eine Geschichte.",
+   "level": "A2",
+   "theme": "Verbs (Common)"
+  },
+  {
+   "id": "essen",
+   "german": "essen",
+   "english": "to eat",
+   "hinglish": "khana",
+   "example": "Wir essen zusammen Mittag.",
+   "level": "A2",
+   "theme": "Verbs (Common)"
+  },
+  {
+   "id": "fragen",
+   "german": "fragen",
+   "english": "to ask",
+   "hinglish": "puchna",
+   "example": "Ich frage dich eine Frage.",
+   "level": "A2",
+   "theme": "Verbs (Common)"
+  },
+  {
+   "id": "f-hlen",
+   "german": "fühlen",
+   "english": "to feel",
+   "hinglish": "mehsoos karna",
+   "example": "Ich fühle mich gut.",
+   "level": "A2",
+   "theme": "Verbs (Common)"
+  },
+  {
+   "id": "geben",
+   "german": "geben",
+   "english": "to give",
+   "hinglish": "dena",
+   "example": "Ich gebe dir ein Geschenk.",
+   "level": "A2",
+   "theme": "Verbs (Common)"
+  },
+  {
+   "id": "gehen",
+   "german": "gehen",
+   "english": "to go",
+   "hinglish": "jana",
+   "example": "Ich gehe jeden Tag zur Schule.",
+   "level": "A2",
+   "theme": "Verbs (Common)"
+  },
+  {
+   "id": "hoffen",
+   "german": "hoffen",
+   "english": "to hope",
+   "hinglish": "asha",
+   "example": "Ich hoffe auf Regen.",
+   "level": "A2",
+   "theme": "Verbs (Common)"
+  },
+  {
+   "id": "holen",
+   "german": "holen",
+   "english": "to fetch",
+   "hinglish": "lana",
+   "example": "Holz mir Wasser.",
+   "level": "A2",
+   "theme": "Verbs (Common)"
+  },
+  {
+   "id": "h-ren",
+   "german": "hören",
+   "english": "to hear",
+   "hinglish": "sunna",
+   "example": "Wir hören Musik.",
+   "level": "A2",
+   "theme": "Verbs (Common)"
+  },
+  {
+   "id": "kaufen",
+   "german": "kaufen",
+   "english": "to buy",
+   "hinglish": "khareedna",
+   "example": "Ich kaufe ein Buch.",
+   "level": "A2",
+   "theme": "Verbs (Common)"
+  },
+  {
+   "id": "kochen",
+   "german": "kochen",
+   "english": "to cook",
+   "hinglish": "pakana",
+   "example": "Meine Mutter kocht Essen.",
+   "level": "A2",
+   "theme": "Verbs (Common)"
+  },
+  {
+   "id": "kommen",
+   "german": "kommen",
+   "english": "to come",
+   "hinglish": "aana",
+   "example": "Mein Freund kommt um 3 Uhr.",
+   "level": "A2",
+   "theme": "Verbs (Common)"
+  },
+  {
+   "id": "k-nnen",
+   "german": "können",
+   "english": "can",
+   "hinglish": "kar sakta",
+   "example": "Ich kann Deutsch sprechen.",
+   "level": "A2",
+   "theme": "Verbs (Common)"
+  },
+  {
+   "id": "lernen",
+   "german": "lernen",
+   "english": "to learn",
+   "hinglish": "seekhna",
+   "example": "Wir lernen Deutsch.",
+   "level": "A2",
+   "theme": "Verbs (Common)"
+  },
+  {
+   "id": "lesen",
+   "german": "lesen",
+   "english": "to read",
+   "hinglish": "parna",
+   "example": "Ich lese gerne Bücher.",
+   "level": "A2",
+   "theme": "Verbs (Common)"
+  },
+  {
+   "id": "machen",
+   "german": "machen",
+   "english": "to make",
+   "hinglish": "banana",
+   "example": "Ich mache Kaffee.",
+   "level": "A2",
+   "theme": "Verbs (Common)"
+  },
+  {
+   "id": "m-gen",
+   "german": "mögen",
+   "english": "to like",
+   "hinglish": "pasand karna",
+   "example": "Ich mag Schokolade.",
+   "level": "A2",
+   "theme": "Verbs (Common)"
+  },
+  {
+   "id": "m-ssen",
+   "german": "müssen",
+   "english": "must",
+   "hinglish": "padega",
+   "example": "Ich muss zur Arbeit gehen.",
+   "level": "A2",
+   "theme": "Verbs (Common)"
+  },
+  {
+   "id": "nehmen",
+   "german": "nehmen",
+   "english": "to take",
+   "hinglish": "lena",
+   "example": "Nimm einen Stuhl.",
+   "level": "A2",
+   "theme": "Verbs (Common)"
+  },
+  {
+   "id": "reinigen",
+   "german": "reinigen",
+   "english": "to clean",
+   "hinglish": "saf karna",
+   "example": "Ich reinige das Zimmer.",
+   "level": "A2",
+   "theme": "Verbs (Common)"
+  },
+  {
+   "id": "rufen",
+   "german": "rufen",
+   "english": "to call",
+   "hinglish": "bulaana",
+   "example": "Ich rufe dich an.",
+   "level": "A2",
+   "theme": "Verbs (Common)"
+  },
+  {
+   "id": "schlafen",
+   "german": "schlafen",
+   "english": "to sleep",
+   "hinglish": "sona",
+   "example": "Ich schlafe acht Stunden.",
+   "level": "A2",
+   "theme": "Verbs (Common)"
+  },
+  {
+   "id": "schreiben",
+   "german": "schreiben",
+   "english": "to write",
+   "hinglish": "likhna",
+   "example": "Sie schreibt einen Brief.",
+   "level": "A2",
+   "theme": "Verbs (Common)"
+  },
+  {
+   "id": "sehen",
+   "german": "sehen",
+   "english": "to see",
+   "hinglish": "dekhna",
+   "example": "Ich sehe den Film.",
+   "level": "A2",
+   "theme": "Verbs (Common)"
+  },
+  {
+   "id": "singen",
+   "german": "singen",
+   "english": "to sing",
+   "hinglish": "gaana",
+   "example": "Der Vogel singt schön.",
+   "level": "A2",
+   "theme": "Verbs (Common)"
+  },
+  {
+   "id": "sollen",
+   "german": "sollen",
+   "english": "should",
+   "hinglish": "chahiye",
+   "example": "Du solltest mehr lernen.",
+   "level": "A2",
+   "theme": "Verbs (Common)"
+  },
+  {
+   "id": "spielen",
+   "german": "spielen",
+   "english": "to play",
+   "hinglish": "khel",
+   "example": "Kinder spielen im Park.",
+   "level": "A2",
+   "theme": "Verbs (Common)"
+  },
+  {
+   "id": "sprechen",
+   "german": "sprechen",
+   "english": "to speak",
+   "hinglish": "bolna",
+   "example": "Er spricht sehr schnell.",
+   "level": "A2",
+   "theme": "Verbs (Common)"
+  },
+  {
+   "id": "tanzen",
+   "german": "tanzen",
+   "english": "to dance",
+   "hinglish": "nachna",
+   "example": "Sie tanzen auf der Party.",
+   "level": "A2",
+   "theme": "Verbs (Common)"
+  },
+  {
+   "id": "tragen",
+   "german": "tragen",
+   "english": "to wear",
+   "hinglish": "pehna",
+   "example": "Ich trage ein Kleid.",
+   "level": "A2",
+   "theme": "Verbs (Common)"
+  },
+  {
+   "id": "trinken",
+   "german": "trinken",
+   "english": "to drink",
+   "hinglish": "peena",
+   "example": "Ich trinke morgens Kaffee.",
+   "level": "A2",
+   "theme": "Verbs (Common)"
+  },
+  {
+   "id": "trocknen",
+   "german": "trocknen",
+   "english": "to dry",
+   "hinglish": "sukha karna",
+   "example": "Das Wäsche trocknet in der Sonne.",
+   "level": "A2",
+   "theme": "Verbs (Common)"
+  },
+  {
+   "id": "verkaufen",
+   "german": "verkaufen",
+   "english": "to sell",
+   "hinglish": "beechna",
+   "example": "Der Laden verkauft Kleidung.",
+   "level": "A2",
+   "theme": "Verbs (Common)"
+  },
+  {
+   "id": "verstehen",
+   "german": "verstehen",
+   "english": "to understand",
+   "hinglish": "samjhna",
+   "example": "Ich verstehe die Frage.",
+   "level": "A2",
+   "theme": "Verbs (Common)"
+  },
+  {
+   "id": "waschen",
+   "german": "waschen",
+   "english": "to wash",
+   "hinglish": "dhona",
+   "example": "Ich wasche die Wäsche.",
+   "level": "A2",
+   "theme": "Verbs (Common)"
+  },
+  {
+   "id": "wissen",
+   "german": "wissen",
+   "english": "to know",
+   "hinglish": "maloom",
+   "example": "Ich weiß die Antwort.",
+   "level": "A2",
+   "theme": "Verbs (Common)"
+  },
+  {
+   "id": "wollen",
+   "german": "wollen",
+   "english": "want",
+   "hinglish": "chahna",
+   "example": "Ich will ins Kino gehen.",
+   "level": "A2",
+   "theme": "Verbs (Common)"
+  },
+  {
+   "id": "w-nschen",
+   "german": "wünschen",
+   "english": "to wish",
+   "hinglish": "chahna",
+   "example": "Ich wünsche mir ein Auto.",
+   "level": "A2",
+   "theme": "Verbs (Common)"
+  },
+  {
+   "id": "zeigen",
+   "german": "zeigen",
+   "english": "to show",
+   "hinglish": "dikhaana",
+   "example": "Zeigen Sie mir die Richtung.",
+   "level": "A2",
+   "theme": "Verbs (Common)"
+  },
+  {
+   "id": "arbeiten-ich-arbeite",
+   "german": "arbeiten → ich arbeite",
+   "english": "to work → I work",
+   "hinglish": "kaam karna → main kaam karta hu",
+   "example": "Er arbeitet in einem Büro.",
+   "level": "A2",
+   "theme": "Verbs (Present Tense)"
+  },
+  {
+   "id": "essen-ich-esse",
+   "german": "essen → ich esse",
+   "english": "to eat → I eat",
+   "hinglish": "khana → main khata hu",
+   "example": "Wir essen zusammen Mittag.",
+   "level": "A2",
+   "theme": "Verbs (Present Tense)"
+  },
+  {
+   "id": "gehen-ich-gehe",
+   "german": "gehen → ich gehe",
+   "english": "to go → I go",
+   "hinglish": "jana → main jata hu",
+   "example": "Ich gehe jeden Tag zur Schule.",
+   "level": "A2",
+   "theme": "Verbs (Present Tense)"
+  },
+  {
+   "id": "h-ren-ich-h-re",
+   "german": "hören → ich höre",
+   "english": "to hear → I hear",
+   "hinglish": "sunna → main sunta hu",
+   "example": "Wir hören Musik.",
+   "level": "A2",
+   "theme": "Verbs (Present Tense)"
+  },
+  {
+   "id": "kommen-ich-komme",
+   "german": "kommen → ich komme",
+   "english": "to come → I come",
+   "hinglish": "aana → main aata hu",
+   "example": "Mein Freund kommt heute zu mir.",
+   "level": "A2",
+   "theme": "Verbs (Present Tense)"
+  },
+  {
+   "id": "lernen-ich-lerne",
+   "german": "lernen → ich lerne",
+   "english": "to learn → I learn",
+   "hinglish": "seekhna → main seekhta hu",
+   "example": "Wir lernen Deutsch.",
+   "level": "A2",
+   "theme": "Verbs (Present Tense)"
+  },
+  {
+   "id": "lesen-ich-lese",
+   "german": "lesen → ich lese",
+   "english": "to read → I read",
+   "hinglish": "parna → main parta hu",
+   "example": "Ich lese gerne Bücher.",
+   "level": "A2",
+   "theme": "Verbs (Present Tense)"
+  },
+  {
+   "id": "schlafen-ich-schlafe",
+   "german": "schlafen → ich schlafe",
+   "english": "to sleep → I sleep",
+   "hinglish": "sona → main sota hu",
+   "example": "Ich schlafe acht Stunden pro Nacht.",
+   "level": "A2",
+   "theme": "Verbs (Present Tense)"
+  },
+  {
+   "id": "schreiben-ich-schreibe",
+   "german": "schreiben → ich schreibe",
+   "english": "to write → I write",
+   "hinglish": "likhna → main likta hu",
+   "example": "Sie schreibt einen Brief.",
+   "level": "A2",
+   "theme": "Verbs (Present Tense)"
+  },
+  {
+   "id": "sehen-ich-sehe",
+   "german": "sehen → ich sehe",
+   "english": "to see → I see",
+   "hinglish": "dekhna → main dekhta hu",
+   "example": "Ich sehe den Film.",
+   "level": "A2",
+   "theme": "Verbs (Present Tense)"
+  },
+  {
+   "id": "singen-ich-singe",
+   "german": "singen → ich singe",
+   "english": "to sing → I sing",
+   "hinglish": "gaana → main gata hu",
+   "example": "Der Vogel singt schön.",
+   "level": "A2",
+   "theme": "Verbs (Present Tense)"
+  },
+  {
+   "id": "spielen-ich-spiele",
+   "german": "spielen → ich spiele",
+   "english": "to play → I play",
+   "hinglish": "khel → main khel ta hu",
+   "example": "Kinder spielen im Park.",
+   "level": "A2",
+   "theme": "Verbs (Present Tense)"
+  },
+  {
+   "id": "sprechen-ich-spreche",
+   "german": "sprechen → ich spreche",
+   "english": "to speak → I speak",
+   "hinglish": "bolna → main bolta hu",
+   "example": "Er spricht sehr schnell.",
+   "level": "A2",
+   "theme": "Verbs (Present Tense)"
+  },
+  {
+   "id": "tanzen-ich-tanze",
+   "german": "tanzen → ich tanze",
+   "english": "to dance → I dance",
+   "hinglish": "naachna → main nachta hu",
+   "example": "Sie tanzen auf der Party.",
+   "level": "A2",
+   "theme": "Verbs (Present Tense)"
+  },
+  {
+   "id": "trinken-ich-trinke",
+   "german": "trinken → ich trinke",
+   "english": "to drink → I drink",
+   "hinglish": "peena → main pita hu",
+   "example": "Ich trinke morgens Kaffee.",
+   "level": "A2",
+   "theme": "Verbs (Present Tense)"
+  },
+  {
+   "id": "der-traum",
+   "german": "der Traum",
+   "english": "dream",
+   "hinglish": "sapna",
+   "example": "",
+   "level": "B1",
+   "theme": "Abstract Concepts"
+  },
+  {
+   "id": "die-angst",
+   "german": "die Angst",
+   "english": "fear",
+   "hinglish": "dar",
+   "example": "",
+   "level": "B1",
+   "theme": "Abstract Concepts"
+  },
+  {
+   "id": "die-hoffnung",
+   "german": "die Hoffnung",
+   "english": "hope",
+   "hinglish": "asha",
+   "example": "",
+   "level": "B1",
+   "theme": "Abstract Concepts"
+  },
+  {
+   "id": "die-liebe",
+   "german": "die Liebe",
+   "english": "love",
+   "hinglish": "pyaar",
+   "example": "",
+   "level": "B1",
+   "theme": "Abstract Concepts"
+  },
+  {
+   "id": "die-biologie",
+   "german": "die Biologie",
+   "english": "biology",
+   "hinglish": "jeev vigyan",
+   "example": "Die Biologie erforscht das Leben.",
+   "level": "B1",
+   "theme": "Advanced Topics"
+  },
+  {
+   "id": "die-chemie",
+   "german": "die Chemie",
+   "english": "chemistry",
+   "hinglish": "rasayan vigyan",
+   "example": "Die Chemie ist experimentell.",
+   "level": "B1",
+   "theme": "Advanced Topics"
+  },
+  {
+   "id": "die-demokratie",
+   "german": "die Demokratie",
+   "english": "democracy",
+   "hinglish": "lokshantra",
+   "example": "Die Demokratie ist wichtig.",
+   "level": "B1",
+   "theme": "Advanced Topics"
+  },
+  {
+   "id": "die-diktatur",
+   "german": "die Diktatur",
+   "english": "dictatorship",
+   "hinglish": "tananashahi",
+   "example": "Die Diktatur ist unterdrückend.",
+   "level": "B1",
+   "theme": "Advanced Topics"
+  },
+  {
+   "id": "die-ethik",
+   "german": "die Ethik",
+   "english": "ethics",
+   "hinglish": "niti shastra",
+   "example": "Die Ethik ist wichtig.",
+   "level": "B1",
+   "theme": "Advanced Topics"
+  },
+  {
+   "id": "die-frauenrechte",
+   "german": "die Frauenrechte",
+   "english": "women's rights",
+   "hinglish": "mahila adhikar",
+   "example": "Frauenrechte sind wichtig.",
+   "level": "B1",
+   "theme": "Advanced Topics"
+  },
+  {
+   "id": "die-freiheit",
+   "german": "die Freiheit",
+   "english": "freedom",
+   "hinglish": "azadi",
+   "example": "Die Freiheit ist wertvoll.",
+   "level": "B1",
+   "theme": "Advanced Topics"
+  },
+  {
+   "id": "die-geographie",
+   "german": "die Geographie",
+   "english": "geography",
+   "hinglish": "bhugol",
+   "example": "Die Geographie ist faszinierend.",
+   "level": "B1",
+   "theme": "Advanced Topics"
+  },
+  {
+   "id": "die-gerechtigkeit",
+   "german": "die Gerechtigkeit",
+   "english": "justice",
+   "hinglish": "nyay",
+   "example": "Die Gerechtigkeit ist wichtig.",
+   "level": "B1",
+   "theme": "Advanced Topics"
+  },
+  {
+   "id": "die-geschichte",
+   "german": "die Geschichte",
+   "english": "history",
+   "hinglish": "itihas",
+   "example": "Die Geschichte ist lehrreich.",
+   "level": "B1",
+   "theme": "Advanced Topics"
+  },
+  {
+   "id": "die-gleichheit",
+   "german": "die Gleichheit",
+   "english": "equality",
+   "hinglish": "baraabar",
+   "example": "Die Gleichheit ist gefordert.",
+   "level": "B1",
+   "theme": "Advanced Topics"
+  },
+  {
+   "id": "die-kinderrechte",
+   "german": "die Kinderrechte",
+   "english": "children's rights",
+   "hinglish": "bachchon ke adhikar",
+   "example": "Kinderrechte schützen Kinder.",
+   "level": "B1",
+   "theme": "Advanced Topics"
+  },
+  {
+   "id": "die-kultur",
+   "german": "die Kultur",
+   "english": "culture",
+   "hinglish": "sanskriti",
+   "example": "Die deutsche Kultur ist vielfältig.",
+   "level": "B1",
+   "theme": "Advanced Topics"
+  },
+  {
+   "id": "die-kunst",
+   "german": "die Kunst",
+   "english": "art",
+   "hinglish": "kala",
+   "example": "Die Kunst ist kreativ.",
+   "level": "B1",
+   "theme": "Advanced Topics"
+  },
+  {
+   "id": "die-literatur",
+   "german": "die Literatur",
+   "english": "literature",
+   "hinglish": "sahitya",
+   "example": "Die Literatur ist inspirierend.",
+   "level": "B1",
+   "theme": "Advanced Topics"
+  },
+  {
+   "id": "die-mathematik",
+   "german": "die Mathematik",
+   "english": "mathematics",
+   "hinglish": "ganit",
+   "example": "Die Mathematik ist präzise.",
+   "level": "B1",
+   "theme": "Advanced Topics"
+  },
+  {
+   "id": "die-menschenrechte",
+   "german": "die Menschenrechte",
+   "english": "human rights",
+   "hinglish": "manav adhikar",
+   "example": "Menschenrechte sind fundamental.",
+   "level": "B1",
+   "theme": "Advanced Topics"
+  },
+  {
+   "id": "die-musik",
+   "german": "die Musik",
+   "english": "music",
+   "hinglish": "sangit",
+   "example": "Die Musik ist schön.",
+   "level": "B1",
+   "theme": "Advanced Topics"
+  },
+  {
+   "id": "die-natur",
+   "german": "die Natur",
+   "english": "nature",
+   "hinglish": "prakriti",
+   "example": "Die Natur ist wunderbar.",
+   "level": "B1",
+   "theme": "Advanced Topics"
+  },
+  {
+   "id": "die-philosophie",
+   "german": "die Philosophie",
+   "english": "philosophy",
+   "hinglish": "darshan",
+   "example": "Die Philosophie ist tiefgründig.",
+   "level": "B1",
+   "theme": "Advanced Topics"
+  },
+  {
+   "id": "die-physik",
+   "german": "die Physik",
+   "english": "physics",
+   "hinglish": "bhautik vigyan",
+   "example": "Die Physik erklärt die Kräfte.",
+   "level": "B1",
+   "theme": "Advanced Topics"
+  },
+  {
+   "id": "die-politik",
+   "german": "die Politik",
+   "english": "politics",
+   "hinglish": "rajniti",
+   "example": "Die Politik ist komplex.",
+   "level": "B1",
+   "theme": "Advanced Topics"
+  },
+  {
+   "id": "die-psychologie",
+   "german": "die Psychologie",
+   "english": "psychology",
+   "hinglish": "mansik vijyan",
+   "example": "Die Psychologie ist interessant.",
+   "level": "B1",
+   "theme": "Advanced Topics"
+  },
+  {
+   "id": "die-religion",
+   "german": "die Religion",
+   "english": "religion",
+   "hinglish": "dharam",
+   "example": "Die Religion prägt die Kultur.",
+   "level": "B1",
+   "theme": "Advanced Topics"
+  },
+  {
+   "id": "die-soziologie",
+   "german": "die Soziologie",
+   "english": "sociology",
+   "hinglish": "samaj vigyan",
+   "example": "Die Soziologie studiert die Gesellschaft.",
+   "level": "B1",
+   "theme": "Advanced Topics"
+  },
+  {
+   "id": "die-technologie",
+   "german": "die Technologie",
+   "english": "technology",
+   "hinglish": "tknoloji",
+   "example": "Die Technologie ändert die Welt.",
+   "level": "B1",
+   "theme": "Advanced Topics"
+  },
+  {
+   "id": "die-tradition",
+   "german": "die Tradition",
+   "english": "tradition",
+   "hinglish": "prampa",
+   "example": "Die Tradition ist wichtig.",
+   "level": "B1",
+   "theme": "Advanced Topics"
+  },
+  {
+   "id": "die-umwelt",
+   "german": "die Umwelt",
+   "english": "environment",
+   "hinglish": "pariprekshya",
+   "example": "Die Umwelt ist in Gefahr.",
+   "level": "B1",
+   "theme": "Advanced Topics"
+  },
+  {
+   "id": "die-wirtschaft",
+   "german": "die Wirtschaft",
+   "english": "economy",
+   "hinglish": "arthvyvastha",
+   "example": "Die Wirtschaft wächst.",
+   "level": "B1",
+   "theme": "Advanced Topics"
+  },
+  {
+   "id": "die-wissenschaft",
+   "german": "die Wissenschaft",
+   "english": "science",
+   "hinglish": "vigyan",
+   "example": "Die Wissenschaft erklärt die Natur.",
+   "level": "B1",
+   "theme": "Advanced Topics"
+  },
+  {
+   "id": "allerdings",
+   "german": "allerdings",
+   "english": "however",
+   "hinglish": "lekin",
+   "example": "Ich ging ins Kino, allerdings war es langweilig.",
+   "level": "B1",
+   "theme": "Complex Sentences"
+  },
+  {
+   "id": "au-erdem",
+   "german": "außerdem",
+   "english": "besides",
+   "hinglish": "iske alawa",
+   "example": "Sie ist klug und außerdem fleißig.",
+   "level": "B1",
+   "theme": "Complex Sentences"
+  },
+  {
+   "id": "bevor",
+   "german": "bevor",
+   "english": "before",
+   "hinglish": "pehle",
+   "example": "Bevor ich zur Schule ging, aß ich.",
+   "level": "B1",
+   "theme": "Complex Sentences"
+  },
+  {
+   "id": "dagegen",
+   "german": "dagegen",
+   "english": "against",
+   "hinglish": "khilaaf",
+   "example": "Ich bin dagegen, dass wir zu spät gehen.",
+   "level": "B1",
+   "theme": "Complex Sentences"
+  },
+  {
+   "id": "damit",
+   "german": "damit",
+   "english": "so that",
+   "hinglish": "taki",
+   "example": "Ich lerne, damit ich gut die Prüfung bestehe.",
+   "level": "B1",
+   "theme": "Complex Sentences"
+  },
+  {
+   "id": "dass",
+   "german": "dass",
+   "english": "that",
+   "hinglish": "ki",
+   "example": "Ich weiß, dass du clever bist.",
+   "level": "B1",
+   "theme": "Complex Sentences"
+  },
+  {
+   "id": "deshalb",
+   "german": "deshalb",
+   "english": "therefore",
+   "hinglish": "isliye",
+   "example": "Es war Regen, deshalb blieb ich zu Hause.",
+   "level": "B1",
+   "theme": "Complex Sentences"
+  },
+  {
+   "id": "falls",
+   "german": "falls",
+   "english": "in case",
+   "hinglish": "agar",
+   "example": "Falls du Zeit hast, komm zu mir.",
+   "level": "B1",
+   "theme": "Complex Sentences"
+  },
+  {
+   "id": "infolgedessen",
+   "german": "infolgedessen",
+   "english": "consequently",
+   "hinglish": "natijon mein",
+   "example": "Es war Unfall, infolgedessen war die Straße blockiert.",
+   "level": "B1",
+   "theme": "Complex Sentences"
+  },
+  {
+   "id": "nachdem",
+   "german": "nachdem",
+   "english": "after",
+   "hinglish": "baad mein",
+   "example": "Nachdem ich aß, ging ich zum Park.",
+   "level": "B1",
+   "theme": "Complex Sentences"
+  },
+  {
+   "id": "obwohl",
+   "german": "obwohl",
+   "english": "although",
+   "hinglish": "hagam",
+   "example": "Obwohl ich müde war, arbeitete ich weiter.",
+   "level": "B1",
+   "theme": "Complex Sentences"
+  },
+  {
+   "id": "trotzdem",
+   "german": "trotzdem",
+   "english": "nevertheless",
+   "hinglish": "phir bhi",
+   "example": "Es war kalt, trotzdem gingen wir spazieren.",
+   "level": "B1",
+   "theme": "Complex Sentences"
+  },
+  {
+   "id": "weil",
+   "german": "weil",
+   "english": "because",
+   "hinglish": "kyunki",
+   "example": "Ich ging nach Hause, weil ich müde war.",
+   "level": "B1",
+   "theme": "Complex Sentences"
+  },
+  {
+   "id": "wenn",
+   "german": "wenn",
+   "english": "if",
+   "hinglish": "agar",
+   "example": "Wenn es regnet, bleibe ich zu Hause.",
+   "level": "B1",
+   "theme": "Complex Sentences"
+  },
+  {
+   "id": "ich-bin-aufgestanden",
+   "german": "ich bin aufgestanden",
+   "english": "I have gotten up",
+   "hinglish": "main uth gaya",
+   "example": "Ich bin um 6 Uhr aufgestanden.",
+   "level": "B1",
+   "theme": "Present Perfect"
+  },
+  {
+   "id": "ich-bin-geblieben",
+   "german": "ich bin geblieben",
+   "english": "I have stayed",
+   "hinglish": "main raha hu",
+   "example": "Ich bin zu Hause geblieben.",
+   "level": "B1",
+   "theme": "Present Perfect"
+  },
+  {
+   "id": "ich-bin-gegangen",
+   "german": "ich bin gegangen",
+   "english": "I have gone",
+   "hinglish": "maine jana hai",
+   "example": "Ich bin ins Kino gegangen.",
+   "level": "B1",
+   "theme": "Present Perfect"
+  },
+  {
+   "id": "ich-bin-gekommen",
+   "german": "ich bin gekommen",
+   "english": "I have come",
+   "hinglish": "main aya hu",
+   "example": "Mein Freund ist gekommen.",
+   "level": "B1",
+   "theme": "Present Perfect"
+  },
+  {
+   "id": "ich-habe-begonnen",
+   "german": "ich habe begonnen",
+   "english": "I have begun",
+   "hinglish": "maine shuru kiya hai",
+   "example": "Ich habe das Projekt begonnen.",
+   "level": "B1",
+   "theme": "Present Perfect"
+  },
+  {
+   "id": "ich-habe-besucht",
+   "german": "ich habe besucht",
+   "english": "I have visited",
+   "hinglish": "maine mila-jula hai",
+   "example": "Ich habe meine Oma besucht.",
+   "level": "B1",
+   "theme": "Present Perfect"
+  },
+  {
+   "id": "ich-habe-gegessen",
+   "german": "ich habe gegessen",
+   "english": "I have eaten",
+   "hinglish": "maine khaya hai",
+   "example": "Ich habe das Essen sehr genossen.",
+   "level": "B1",
+   "theme": "Present Perfect"
+  },
+  {
+   "id": "ich-habe-geholfen",
+   "german": "ich habe geholfen",
+   "english": "I have helped",
+   "hinglish": "maine madad ki hai",
+   "example": "Ich habe meiner Mutter geholfen.",
+   "level": "B1",
+   "theme": "Present Perfect"
+  },
+  {
+   "id": "ich-habe-gekauft",
+   "german": "ich habe gekauft",
+   "english": "I have bought",
+   "hinglish": "maine kharida hai",
+   "example": "Ich habe ein Auto gekauft.",
+   "level": "B1",
+   "theme": "Present Perfect"
+  },
+  {
+   "id": "ich-habe-gelesen",
+   "german": "ich habe gelesen",
+   "english": "I have read",
+   "hinglish": "maine pada hai",
+   "example": "Ich habe das Buch gelesen.",
+   "level": "B1",
+   "theme": "Present Perfect"
+  },
+  {
+   "id": "ich-habe-gemacht",
+   "german": "ich habe gemacht",
+   "english": "I have done",
+   "hinglish": "maine kiya hai",
+   "example": "Ich habe die Hausaufgaben gemacht.",
+   "level": "B1",
+   "theme": "Present Perfect"
+  },
+  {
+   "id": "ich-habe-geschrieben",
+   "german": "ich habe geschrieben",
+   "english": "I have written",
+   "hinglish": "maine likha hai",
+   "example": "Ich habe einen Brief geschrieben.",
+   "level": "B1",
+   "theme": "Present Perfect"
+  },
+  {
+   "id": "ich-habe-gesehen",
+   "german": "ich habe gesehen",
+   "english": "I have seen",
+   "hinglish": "maine dekha hai",
+   "example": "Ich habe den Film gesehen.",
+   "level": "B1",
+   "theme": "Present Perfect"
+  },
+  {
+   "id": "ich-habe-gezeigt",
+   "german": "ich habe gezeigt",
+   "english": "I have shown",
+   "hinglish": "maine dikhaya hai",
+   "example": "Ich habe dir das Foto gezeigt.",
+   "level": "B1",
+   "theme": "Present Perfect"
+  },
+  {
+   "id": "ich-habe-vergessen",
+   "german": "ich habe vergessen",
+   "english": "I have forgotten",
+   "hinglish": "maine bhula diya hai",
+   "example": "Ich habe die Keys vergessen.",
+   "level": "B1",
+   "theme": "Present Perfect"
+  },
+  {
+   "id": "d-rfte",
+   "german": "dürfte",
+   "english": "might",
+   "hinglish": "ho sakta",
+   "example": "Das dürfte richtig sein.",
+   "level": "B1",
+   "theme": "Subjunctive Mood"
+  },
+  {
+   "id": "d-rfte-haben",
+   "german": "dürfte haben",
+   "english": "might have",
+   "hinglish": "ho sakta tha",
+   "example": "Das dürfte richtig gewesen sein.",
+   "level": "B1",
+   "theme": "Subjunctive Mood"
+  },
+  {
+   "id": "h-tte",
+   "german": "hätte",
+   "english": "would have",
+   "hinglish": "hota to",
+   "example": "Hätte ich mehr Zeit, würde ich lernen.",
+   "level": "B1",
+   "theme": "Subjunctive Mood"
+  },
+  {
+   "id": "h-tte-sein",
+   "german": "hätte sein",
+   "english": "might have been",
+   "hinglish": "hota to tha",
+   "example": "Das hätte ein Fehler sein können.",
+   "level": "B1",
+   "theme": "Subjunctive Mood"
+  },
+  {
+   "id": "k-nnte",
+   "german": "könnte",
+   "english": "could",
+   "hinglish": "kar sakta",
+   "example": "Könnte ich dir helfen?",
+   "level": "B1",
+   "theme": "Subjunctive Mood"
+  },
+  {
+   "id": "k-nnte-haben",
+   "german": "könnte haben",
+   "english": "could have",
+   "hinglish": "kar sakta tha",
+   "example": "Ich könnte das Buch gelesen haben.",
+   "level": "B1",
+   "theme": "Subjunctive Mood"
+  },
+  {
+   "id": "m-chte",
+   "german": "möchte",
+   "english": "would like",
+   "hinglish": "chahta hu",
+   "example": "Ich möchte einen Kaffee.",
+   "level": "B1",
+   "theme": "Subjunctive Mood"
+  },
+  {
+   "id": "m-chte-haben",
+   "german": "möchte haben",
+   "english": "would have liked",
+   "hinglish": "chahta tha",
+   "example": "Ich hätte das Buch gerne gelesen.",
+   "level": "B1",
+   "theme": "Subjunctive Mood"
+  },
+  {
+   "id": "m-sste",
+   "german": "müsste",
+   "english": "would have to",
+   "hinglish": "ko padega",
+   "example": "Du müsstest pünktlich kommen.",
+   "level": "B1",
+   "theme": "Subjunctive Mood"
+  },
+  {
+   "id": "m-sste-haben",
+   "german": "müsste haben",
+   "english": "should have to",
+   "hinglish": "ko padega tha",
+   "example": "Er müsste das wissen.",
+   "level": "B1",
+   "theme": "Subjunctive Mood"
+  },
+  {
+   "id": "sollte",
+   "german": "sollte",
+   "english": "should",
+   "hinglish": "chahiye",
+   "example": "Du solltest mehr lernen.",
+   "level": "B1",
+   "theme": "Subjunctive Mood"
+  },
+  {
+   "id": "sollte-haben",
+   "german": "sollte haben",
+   "english": "should have",
+   "hinglish": "chahiye tha",
+   "example": "Du solltest kommen haben.",
+   "level": "B1",
+   "theme": "Subjunctive Mood"
+  },
+  {
+   "id": "w-re",
+   "german": "wäre",
+   "english": "would be",
+   "hinglish": "hota",
+   "example": "Wenn ich reich wäre, würde ich reisen.",
+   "level": "B1",
+   "theme": "Subjunctive Mood"
+  },
+  {
+   "id": "w-rde",
+   "german": "würde",
+   "english": "would",
+   "hinglish": "hota",
+   "example": "Ich würde dir helfen, wenn ich Zeit hätte.",
+   "level": "B1",
+   "theme": "Subjunctive Mood"
+  },
+  {
+   "id": "w-rde-haben",
+   "german": "würde haben",
+   "english": "would have",
+   "hinglish": "hota to",
+   "example": "Ich würde dir geholfen haben.",
+   "level": "B1",
+   "theme": "Subjunctive Mood"
+  },
+  {
+   "id": "aufschlussreich",
+   "german": "aufschlussreich",
+   "english": "revealing",
+   "hinglish": "khulasa",
+   "example": "Das ist sehr aufschlussreich.",
+   "level": "B2",
+   "theme": "Advanced Vocabulary"
+  },
+  {
+   "id": "beachtenswert",
+   "german": "beachtenswert",
+   "english": "noteworthy",
+   "hinglish": "ध्यान देने vala",
+   "example": "Das ist beachtenswert.",
+   "level": "B2",
+   "theme": "Advanced Vocabulary"
+  },
+  {
+   "id": "bedauerlich",
+   "german": "bedauerlich",
+   "english": "regrettable",
+   "hinglish": "afsos ka",
+   "example": "Das ist bedauerlich.",
+   "level": "B2",
+   "theme": "Advanced Vocabulary"
+  },
+  {
+   "id": "bedeutsam",
+   "german": "bedeutsam",
+   "english": "significant",
+   "hinglish": "mahatvpurn",
+   "example": "Das ist ein bedeutsames Ereignis.",
+   "level": "B2",
+   "theme": "Advanced Vocabulary"
+  },
+  {
+   "id": "beispiellos",
+   "german": "beispiellos",
+   "english": "unprecedented",
+   "hinglish": "be misaal",
+   "example": "Das ist ein beispielloses Erfolg.",
+   "level": "B2",
+   "theme": "Advanced Vocabulary"
+  },
+  {
+   "id": "bemerkenswertig",
+   "german": "bemerkenswertig",
+   "english": "remarkable",
+   "hinglish": "qabil e غ ور",
+   "example": "Das ist bemerkenswertig.",
+   "level": "B2",
+   "theme": "Advanced Vocabulary"
+  },
+  {
+   "id": "eigenartig",
+   "german": "eigenartig",
+   "english": "peculiar",
+   "hinglish": "ajib",
+   "example": "Das ist ein eigenartiges Phänomen.",
+   "level": "B2",
+   "theme": "Advanced Vocabulary"
+  },
+  {
+   "id": "erstaunlich",
+   "german": "erstaunlich",
+   "english": "astonishing",
+   "hinglish": "heran kun",
+   "example": "Die Ergebnisse sind erstaunlich gut.",
+   "level": "B2",
+   "theme": "Advanced Vocabulary"
+  },
+  {
+   "id": "gelungen",
+   "german": "gelungen",
+   "english": "successful",
+   "hinglish": "kamyab",
+   "example": "Das Projekt ist gelungen.",
+   "level": "B2",
+   "theme": "Advanced Vocabulary"
+  },
+  {
+   "id": "hervorragend",
+   "german": "hervorragend",
+   "english": "excellent",
+   "hinglish": "shandar",
+   "example": "Das ist eine hervorragende Leistung.",
+   "level": "B2",
+   "theme": "Advanced Vocabulary"
+  },
+  {
+   "id": "schl-sselwort",
+   "german": "schlüsselwort",
+   "english": "keyword",
+   "hinglish": "mukhya shabd",
+   "example": "Das ist das Schlüsselwort.",
+   "level": "B2",
+   "theme": "Advanced Vocabulary"
+  },
+  {
+   "id": "treffend",
+   "german": "treffend",
+   "english": "apt",
+   "hinglish": "sateek",
+   "example": "Das ist eine treffende Beschreibung.",
+   "level": "B2",
+   "theme": "Advanced Vocabulary"
+  },
+  {
+   "id": "ungew-hnlich",
+   "german": "ungewöhnlich",
+   "english": "unusual",
+   "hinglish": "asadharan",
+   "example": "Das ist ungewöhnlich.",
+   "level": "B2",
+   "theme": "Advanced Vocabulary"
+  },
+  {
+   "id": "unvergesslich",
+   "german": "unvergesslich",
+   "english": "unforgettable",
+   "hinglish": "na bhulne vala",
+   "example": "Das war eine unvergessliche Reise.",
+   "level": "B2",
+   "theme": "Advanced Vocabulary"
+  },
+  {
+   "id": "berzeugend",
+   "german": "überzeugend",
+   "english": "convincing",
+   "hinglish": "man mein aaye",
+   "example": "Das ist ein überzeugender Beweis.",
+   "level": "B2",
+   "theme": "Advanced Vocabulary"
+  },
+  {
+   "id": "das-argument",
+   "german": "das Argument",
+   "english": "argument",
+   "hinglish": "tark",
+   "example": "Das Argument ist stark.",
+   "level": "B2",
+   "theme": "Formal & Academic"
+  },
+  {
+   "id": "das-konzept",
+   "german": "das Konzept",
+   "english": "concept",
+   "hinglish": "avdharna",
+   "example": "Das Konzept ist neu.",
+   "level": "B2",
+   "theme": "Formal & Academic"
+  },
+  {
+   "id": "das-paradoxon",
+   "german": "das Paradoxon",
+   "english": "paradox",
+   "hinglish": "viruddha",
+   "example": "Das Paradoxon ist faszinierend.",
+   "level": "B2",
+   "theme": "Formal & Academic"
+  },
+  {
+   "id": "der-beweis",
+   "german": "der Beweis",
+   "english": "proof",
+   "hinglish": "saboot",
+   "example": "Der Beweis ist logisch.",
+   "level": "B2",
+   "theme": "Formal & Academic"
+  },
+  {
+   "id": "der-diskurs",
+   "german": "der Diskurs",
+   "english": "discourse",
+   "hinglish": "vimarsh",
+   "example": "Der Diskurs ist akademisch.",
+   "level": "B2",
+   "theme": "Formal & Academic"
+  },
+  {
+   "id": "die-analyse",
+   "german": "die Analyse",
+   "english": "analysis",
+   "hinglish": "vikleshan",
+   "example": "Die Analyse ist tiefgehend.",
+   "level": "B2",
+   "theme": "Formal & Academic"
+  },
+  {
+   "id": "die-antithese",
+   "german": "die Antithese",
+   "english": "antithesis",
+   "hinglish": "vipreet",
+   "example": "Die Antithese ist klar.",
+   "level": "B2",
+   "theme": "Formal & Academic"
+  },
+  {
+   "id": "die-behauptung",
+   "german": "die Behauptung",
+   "english": "claim",
+   "hinglish": "daava",
+   "example": "Die Behauptung ist unbewiesen.",
+   "level": "B2",
+   "theme": "Formal & Academic"
+  },
+  {
+   "id": "die-deduktion",
+   "german": "die Deduktion",
+   "english": "deduction",
+   "hinglish": "niskharsh",
+   "example": "Die Deduktion ist logisch.",
+   "level": "B2",
+   "theme": "Formal & Academic"
+  },
+  {
+   "id": "die-dichotomie",
+   "german": "die Dichotomie",
+   "english": "dichotomy",
+   "hinglish": "dwai bhag",
+   "example": "Die Dichotomie ist falsch.",
+   "level": "B2",
+   "theme": "Formal & Academic"
+  },
+  {
+   "id": "die-diskontinuit-t",
+   "german": "die Diskontinuität",
+   "english": "discontinuity",
+   "hinglish": "vighn",
+   "example": "Die Diskontinuität ist auffällig.",
+   "level": "B2",
+   "theme": "Formal & Academic"
+  },
+  {
+   "id": "die-diskussion",
+   "german": "die Diskussion",
+   "english": "discussion",
+   "hinglish": "charcha",
+   "example": "Die Diskussion war lebendig.",
+   "level": "B2",
+   "theme": "Formal & Academic"
+  },
+  {
+   "id": "die-gegenargument",
+   "german": "die Gegenargument",
+   "english": "counter-argument",
+   "hinglish": "pratitark",
+   "example": "Das Gegenargument ist valid.",
+   "level": "B2",
+   "theme": "Formal & Academic"
+  },
+  {
+   "id": "die-gegen-ber",
+   "german": "die Gegenüber",
+   "english": "counterpose",
+   "hinglish": "mukabla",
+   "example": "Die Gegenüber ist klar.",
+   "level": "B2",
+   "theme": "Formal & Academic"
+  },
+  {
+   "id": "die-hypothese",
+   "german": "die Hypothese",
+   "english": "hypothesis",
+   "hinglish": "dhaarna",
+   "example": "Die Hypothese ist testbar.",
+   "level": "B2",
+   "theme": "Formal & Academic"
+  },
+  {
+   "id": "die-idee",
+   "german": "die Idee",
+   "english": "idea",
+   "hinglish": "vichar",
+   "example": "Die Idee ist revolutionär.",
+   "level": "B2",
+   "theme": "Formal & Academic"
+  },
+  {
+   "id": "die-induktion",
+   "german": "die Induktion",
+   "english": "induction",
+   "hinglish": "samavayt",
+   "example": "Die Induktion ist empirisch.",
+   "level": "B2",
+   "theme": "Formal & Academic"
+  },
+  {
+   "id": "die-kontinuit-t",
+   "german": "die Kontinuität",
+   "english": "continuity",
+   "hinglish": "jaari",
+   "example": "Die Kontinuität ist wichtig.",
+   "level": "B2",
+   "theme": "Formal & Academic"
+  },
+  {
+   "id": "die-kritik",
+   "german": "die Kritik",
+   "english": "criticism",
+   "hinglish": "aalochna",
+   "example": "Die Kritik ist konstruktiv.",
+   "level": "B2",
+   "theme": "Formal & Academic"
+  },
+  {
+   "id": "die-l-sung",
+   "german": "die Lösung",
+   "english": "solution",
+   "hinglish": "hal",
+   "example": "Die Lösung ist elegant.",
+   "level": "B2",
+   "theme": "Formal & Academic"
+  },
+  {
+   "id": "die-pr-misse",
+   "german": "die Prämisse",
+   "english": "premise",
+   "hinglish": "aadhar",
+   "example": "Die Prämisse ist wahr.",
+   "level": "B2",
+   "theme": "Formal & Academic"
+  },
+  {
+   "id": "die-schlussfolgerung",
+   "german": "die Schlussfolgerung",
+   "english": "conclusion",
+   "hinglish": "niskharsh",
+   "example": "Die Schlussfolgerung ist logisch.",
+   "level": "B2",
+   "theme": "Formal & Academic"
+  },
+  {
+   "id": "die-synthese",
+   "german": "die Synthese",
+   "english": "synthesis",
+   "hinglish": "sanyojan",
+   "example": "Die Synthese bringt Klarheit.",
+   "level": "B2",
+   "theme": "Formal & Academic"
+  },
+  {
+   "id": "die-synthesis",
+   "german": "die Synthesis",
+   "english": "synthesis",
+   "hinglish": "sanyojit",
+   "example": "Die Synthesis löst den Konflikt.",
+   "level": "B2",
+   "theme": "Formal & Academic"
+  },
+  {
+   "id": "die-theorie",
+   "german": "die Theorie",
+   "english": "theory",
+   "hinglish": "siddhant",
+   "example": "Die Theorie ist bekannt.",
+   "level": "B2",
+   "theme": "Formal & Academic"
+  },
+  {
+   "id": "beispielsweise",
+   "german": "beispielsweise",
+   "english": "for example",
+   "hinglish": "misaal ke tor par",
+   "example": "Beispielsweise ist Berlin schön.",
+   "level": "B2",
+   "theme": "Formal Expressions"
+  },
+  {
+   "id": "demzufolge",
+   "german": "demzufolge",
+   "english": "accordingly",
+   "hinglish": "anusar",
+   "example": "Demzufolge muss ich handeln.",
+   "level": "B2",
+   "theme": "Formal Expressions"
+  },
+  {
+   "id": "diesbez-glich",
+   "german": "diesbezüglich",
+   "english": "regarding this",
+   "hinglish": "is vishay mein",
+   "example": "Diesbezüglich habe ich keine Zweifel.",
+   "level": "B2",
+   "theme": "Formal Expressions"
+  },
+  {
+   "id": "fraglos",
+   "german": "fraglos",
+   "english": "undoubtedly",
+   "hinglish": "shak ke baghair",
+   "example": "Das ist fraglos wahr.",
+   "level": "B2",
+   "theme": "Formal Expressions"
+  },
+  {
+   "id": "gegebenenfalls",
+   "german": "gegebenenfalls",
+   "english": "if necessary",
+   "hinglish": "zaroorat padne par",
+   "example": "Gegebenenfalls rufe ich dich an.",
+   "level": "B2",
+   "theme": "Formal Expressions"
+  },
+  {
+   "id": "in-diesem-zusammenhang",
+   "german": "in diesem Zusammenhang",
+   "english": "in this context",
+   "hinglish": "is sambandh mein",
+   "example": "In diesem Zusammenhang möchte ich sagen.",
+   "level": "B2",
+   "theme": "Formal Expressions"
+  },
+  {
+   "id": "indem",
+   "german": "indem",
+   "english": "by",
+   "hinglish": "ke dwara",
+   "example": "Indem ich arbeite, lerne ich.",
+   "level": "B2",
+   "theme": "Formal Expressions"
+  },
+  {
+   "id": "letztendlich",
+   "german": "letztendlich",
+   "english": "ultimately",
+   "hinglish": "akhir mein",
+   "example": "Letztendlich ist das wichtig.",
+   "level": "B2",
+   "theme": "Formal Expressions"
+  },
+  {
+   "id": "meines-erachtens",
+   "german": "meines Erachtens",
+   "english": "in my opinion",
+   "hinglish": "mere khyal mein",
+   "example": "Meines Erachtens ist das richtig.",
+   "level": "B2",
+   "theme": "Formal Expressions"
+  },
+  {
+   "id": "nichtsdestotrotz",
+   "german": "nichtsdestotrotz",
+   "english": "nevertheless",
+   "hinglish": "phir bhi",
+   "example": "Nichtsdestotrotz geht er zur Arbeit.",
+   "level": "B2",
+   "theme": "Formal Expressions"
+  },
+  {
+   "id": "offensichtlich",
+   "german": "offensichtlich",
+   "english": "obviously",
+   "hinglish": "zahir",
+   "example": "Das ist offensichtlich falsch.",
+   "level": "B2",
+   "theme": "Formal Expressions"
+  },
+  {
+   "id": "selbstverst-ndlich",
+   "german": "selbstverständlich",
+   "english": "of course",
+   "hinglish": "bilkul",
+   "example": "Das ist selbstverständlich.",
+   "level": "B2",
+   "theme": "Formal Expressions"
+  },
+  {
+   "id": "somit",
+   "german": "somit",
+   "english": "thus",
+   "hinglish": "isliye",
+   "example": "Somit ist das klar.",
+   "level": "B2",
+   "theme": "Formal Expressions"
+  },
+  {
+   "id": "verst-ndlicherweise",
+   "german": "verständlicherweise",
+   "english": "understandably",
+   "hinglish": "samajhte hue",
+   "example": "Verständlicherweise bin ich müde.",
+   "level": "B2",
+   "theme": "Formal Expressions"
+  },
+  {
+   "id": "zudem",
+   "german": "zudem",
+   "english": "furthermore",
+   "hinglish": "iske alawa",
+   "example": "Zudem muss ich sagen.",
+   "level": "B2",
+   "theme": "Formal Expressions"
+  },
+  {
+   "id": "alsdann",
+   "german": "alsdann",
+   "english": "then",
+   "hinglish": "tab",
+   "example": "Du kommst, alsdann gehen wir.",
+   "level": "C1",
+   "theme": "Advanced Grammar"
+  },
+  {
+   "id": "einerseits-andererseits",
+   "german": "einerseits...andererseits",
+   "english": "on one hand...other hand",
+   "hinglish": "ek taraf...dusri taraf",
+   "example": "Einerseits ist es gut, andererseits ist es schwer.",
+   "level": "C1",
+   "theme": "Advanced Grammar"
+  },
+  {
+   "id": "folglich",
+   "german": "folglich",
+   "english": "consequently",
+   "hinglish": "natijon mein",
+   "example": "Es ist falsch, folglich müssen wir ändern.",
+   "level": "C1",
+   "theme": "Advanced Grammar"
+  },
+  {
+   "id": "insbesondere",
+   "german": "insbesondere",
+   "english": "especially",
+   "hinglish": "khaas kar",
+   "example": "Das ist insbesondere wichtig.",
+   "level": "C1",
+   "theme": "Advanced Grammar"
+  },
+  {
+   "id": "insofern",
+   "german": "insofern",
+   "english": "insofar",
+   "hinglish": "itna tak",
+   "example": "Das ist insofern richtig.",
+   "level": "C1",
+   "theme": "Advanced Grammar"
+  },
+  {
+   "id": "je-desto",
+   "german": "je desto",
+   "english": "the...the",
+   "hinglish": "jitna...utna",
+   "example": "Je mehr du lernst, desto besser wirst du.",
+   "level": "C1",
+   "theme": "Advanced Grammar"
+  },
+  {
+   "id": "mithin",
+   "german": "mithin",
+   "english": "consequently",
+   "hinglish": "natijon mein",
+   "example": "Das ist mithin unwichtig.",
+   "level": "C1",
+   "theme": "Advanced Grammar"
+  },
+  {
+   "id": "nicht-nur-sondern-auch",
+   "german": "nicht nur...sondern auch",
+   "english": "not only...but also",
+   "hinglish": "na sirf...balki",
+   "example": "Das ist nicht nur gut, sondern auch richtig.",
+   "level": "C1",
+   "theme": "Advanced Grammar"
+  },
+  {
+   "id": "n-mlich",
+   "german": "nämlich",
+   "english": "namely",
+   "hinglish": "matlab",
+   "example": "Das ist wichtig, nämlich die Zeit.",
+   "level": "C1",
+   "theme": "Advanced Grammar"
+  },
+  {
+   "id": "schlie-lich",
+   "german": "schließlich",
+   "english": "after all",
+   "hinglish": "akhir",
+   "example": "Das ist schließlich nicht schwer.",
+   "level": "C1",
+   "theme": "Advanced Grammar"
+  },
+  {
+   "id": "sowohl-als-auch",
+   "german": "sowohl...als auch",
+   "english": "both...and",
+   "hinglish": "na sirf...balki",
+   "example": "Sowohl Arbeit als auch Lernen sind wichtig.",
+   "level": "C1",
+   "theme": "Advanced Grammar"
+  },
+  {
+   "id": "teils-teils",
+   "german": "teils...teils",
+   "english": "partly...partly",
+   "hinglish": "kuch...kuch",
+   "example": "Das ist teils wahr, teils falsch.",
+   "level": "C1",
+   "theme": "Advanced Grammar"
+  },
+  {
+   "id": "umso",
+   "german": "umso",
+   "english": "all the more",
+   "hinglish": "utna hi",
+   "example": "Das ist umso wichtiger.",
+   "level": "C1",
+   "theme": "Advanced Grammar"
+  },
+  {
+   "id": "vielmehr",
+   "german": "vielmehr",
+   "english": "rather",
+   "hinglish": "balkay",
+   "example": "Das ist nicht schwer, vielmehr interessant.",
+   "level": "C1",
+   "theme": "Advanced Grammar"
+  },
+  {
+   "id": "zwar-aber",
+   "german": "zwar...aber",
+   "english": "it is true...but",
+   "hinglish": "bilkul...lekin",
+   "example": "Das ist zwar schwer, aber machbar.",
+   "level": "C1",
+   "theme": "Advanced Grammar"
+  },
+  {
+   "id": "allegorie",
+   "german": "allegorie",
+   "english": "allegory",
+   "hinglish": "pratik katha",
+   "example": "Das ist eine Allegorie.",
+   "level": "C1",
+   "theme": "Literary Vocabulary"
+  },
+  {
+   "id": "d-mmerung",
+   "german": "dämmerung",
+   "english": "twilight",
+   "hinglish": "dhun dhlka",
+   "example": "In der Dämmerung ist alles schön.",
+   "level": "C1",
+   "theme": "Literary Vocabulary"
+  },
+  {
+   "id": "entsagung",
+   "german": "entsagung",
+   "english": "renunciation",
+   "hinglish": "tyag",
+   "example": "Die Entsagung war schwer.",
+   "level": "C1",
+   "theme": "Literary Vocabulary"
+  },
+  {
+   "id": "entsetzen",
+   "german": "entsetzen",
+   "english": "to horrify",
+   "hinglish": "dar",
+   "example": "Das entsetzte mich sehr.",
+   "level": "C1",
+   "theme": "Literary Vocabulary"
+  },
+  {
+   "id": "entz-cken",
+   "german": "entzücken",
+   "english": "to delight",
+   "hinglish": "khush",
+   "example": "Das entzückte mich.",
+   "level": "C1",
+   "theme": "Literary Vocabulary"
+  },
+  {
+   "id": "gleichnis",
+   "german": "gleichnis",
+   "english": "parable",
+   "hinglish": "kahani",
+   "example": "Das ist ein altes Gleichnis.",
+   "level": "C1",
+   "theme": "Literary Vocabulary"
+  },
+  {
+   "id": "innbr-nstigkeit",
+   "german": "innbrünstigkeit",
+   "english": "fervor",
+   "hinglish": "josh",
+   "example": "Mit Innbrünstigkeit betete er.",
+   "level": "C1",
+   "theme": "Literary Vocabulary"
+  },
+  {
+   "id": "ironie",
+   "german": "ironie",
+   "english": "irony",
+   "hinglish": "taana",
+   "example": "Das ist Ironie.",
+   "level": "C1",
+   "theme": "Literary Vocabulary"
+  },
+  {
+   "id": "metapher",
+   "german": "metapher",
+   "english": "metaphor",
+   "hinglish": "anuprash",
+   "example": "Das ist eine schöne Metapher.",
+   "level": "C1",
+   "theme": "Literary Vocabulary"
+  },
+  {
+   "id": "paradoxon",
+   "german": "paradoxon",
+   "english": "paradox",
+   "hinglish": "virodhabhas",
+   "example": "Das ist ein Paradoxon.",
+   "level": "C1",
+   "theme": "Literary Vocabulary"
+  },
+  {
+   "id": "schwermut",
+   "german": "schwermut",
+   "english": "melancholy",
+   "hinglish": "udasi",
+   "example": "Eine tiefe Schwermut erfüllte mich.",
+   "level": "C1",
+   "theme": "Literary Vocabulary"
+  },
+  {
+   "id": "sehnen",
+   "german": "sehnen",
+   "english": "to long for",
+   "hinglish": "chaah",
+   "example": "Ich sehne mich nach der Heimat.",
+   "level": "C1",
+   "theme": "Literary Vocabulary"
+  },
+  {
+   "id": "symbolik",
+   "german": "symbolik",
+   "english": "symbolism",
+   "hinglish": "pratik",
+   "example": "Die Symbolik ist tief.",
+   "level": "C1",
+   "theme": "Literary Vocabulary"
+  },
+  {
+   "id": "verzweifeln",
+   "german": "verzweifeln",
+   "english": "to despair",
+   "hinglish": "mayan toorna",
+   "example": "Er verzweifelte an der Situation.",
+   "level": "C1",
+   "theme": "Literary Vocabulary"
+  },
+  {
+   "id": "widerhall",
+   "german": "widerhall",
+   "english": "echo",
+   "hinglish": "goonj",
+   "example": "Der Widerhall hallte durch das Tal.",
+   "level": "C1",
+   "theme": "Literary Vocabulary"
+  },
+  {
+   "id": "algorithmus",
+   "german": "algorithmus",
+   "english": "algorithm",
+   "hinglish": "gadna",
+   "example": "Der Algorithmus ist effizient.",
+   "level": "C2",
+   "theme": "Academic & Professional"
+  },
+  {
+   "id": "analyse",
+   "german": "analyse",
+   "english": "analysis",
+   "hinglish": "vikleshan",
+   "example": "Die Analyse ist komplett.",
+   "level": "C2",
+   "theme": "Academic & Professional"
+  },
+  {
+   "id": "datenbank",
+   "german": "datenbank",
+   "english": "database",
+   "hinglish": "tathya bhandan",
+   "example": "Die Datenbank ist umfangreich.",
+   "level": "C2",
+   "theme": "Academic & Professional"
+  },
+  {
+   "id": "deduktion",
+   "german": "deduktion",
+   "english": "deduction",
+   "hinglish": "niskharsh",
+   "example": "Die Deduktion ist logisch.",
+   "level": "C2",
+   "theme": "Academic & Professional"
+  },
+  {
+   "id": "diskurs",
+   "german": "diskurs",
+   "english": "discourse",
+   "hinglish": "charcha",
+   "example": "Der Diskurs ist interessant.",
+   "level": "C2",
+   "theme": "Academic & Professional"
+  },
+  {
+   "id": "epistemo",
+   "german": "epistemo",
+   "english": "epistemology",
+   "hinglish": "gyan vigyan",
+   "example": "Die Epistemologie ist interessant.",
+   "level": "C2",
+   "theme": "Academic & Professional"
+  },
+  {
+   "id": "hypothese",
+   "german": "hypothese",
+   "english": "hypothesis",
+   "hinglish": "bhavishya vani",
+   "example": "Das ist eine interessante Hypothese.",
+   "level": "C2",
+   "theme": "Academic & Professional"
+  },
+  {
+   "id": "induktion",
+   "german": "induktion",
+   "english": "induction",
+   "hinglish": "samavayt",
+   "example": "Die Induktion ist wissenschaftlich.",
+   "level": "C2",
+   "theme": "Academic & Professional"
+  },
+  {
+   "id": "ontologie",
+   "german": "ontologie",
+   "english": "ontology",
+   "hinglish": "tatva vigyan",
+   "example": "Die Ontologie ist schwer.",
+   "level": "C2",
+   "theme": "Academic & Professional"
+  },
+  {
+   "id": "paradigma",
+   "german": "paradigma",
+   "english": "paradigm",
+   "hinglish": "udaharan",
+   "example": "Das ist ein neues Paradigma.",
+   "level": "C2",
+   "theme": "Academic & Professional"
+  },
+  {
+   "id": "pragmatik",
+   "german": "pragmatik",
+   "english": "pragmatics",
+   "hinglish": "vyavahar vigyan",
+   "example": "Die Pragmatik ist nützlich.",
+   "level": "C2",
+   "theme": "Academic & Professional"
+  },
+  {
+   "id": "protokoll",
+   "german": "protokoll",
+   "english": "protocol",
+   "hinglish": "niyam",
+   "example": "Das Protokoll ist wichtig.",
+   "level": "C2",
+   "theme": "Academic & Professional"
+  },
+  {
+   "id": "semantik",
+   "german": "semantik",
+   "english": "semantics",
+   "hinglish": "arth vijnan",
+   "example": "Die Semantik ist komplex.",
+   "level": "C2",
+   "theme": "Academic & Professional"
+  },
+  {
+   "id": "synthese",
+   "german": "synthese",
+   "english": "synthesis",
+   "hinglish": "sanyojan",
+   "example": "Die Synthese ist klar.",
+   "level": "C2",
+   "theme": "Academic & Professional"
+  },
+  {
+   "id": "terminologie",
+   "german": "terminologie",
+   "english": "terminology",
+   "hinglish": "paribhasha",
+   "example": "Die Terminologie ist präzise.",
+   "level": "C2",
+   "theme": "Academic & Professional"
+  },
+  {
+   "id": "aberwitzig",
+   "german": "aberwitzig",
+   "english": "absurd",
+   "hinglish": "behuddha",
+   "example": "Das ist aberwitzig.",
+   "level": "C2",
+   "theme": "Sophisticated Language"
+  },
+  {
+   "id": "darin-besteht",
+   "german": "darin besteht",
+   "english": "therein lies",
+   "hinglish": "wahi hai",
+   "example": "Darin besteht das Problem.",
+   "level": "C2",
+   "theme": "Sophisticated Language"
+  },
+  {
+   "id": "ehedem",
+   "german": "ehedem",
+   "english": "formerly",
+   "hinglish": "pehle",
+   "example": "Ehedem war das anders.",
+   "level": "C2",
+   "theme": "Sophisticated Language"
+  },
+  {
+   "id": "famosilch",
+   "german": "famosilch",
+   "english": "famous",
+   "hinglish": "mashhur",
+   "example": "Das ist ein famositcher Mann.",
+   "level": "C2",
+   "theme": "Sophisticated Language"
+  },
+  {
+   "id": "gleichwohl",
+   "german": "gleichwohl",
+   "english": "nevertheless",
+   "hinglish": "phir bhi",
+   "example": "Er ist alt, gleichwohl arbeitet er.",
+   "level": "C2",
+   "theme": "Sophisticated Language"
+  },
+  {
+   "id": "immerhin",
+   "german": "immerhin",
+   "english": "after all",
+   "hinglish": "akhir",
+   "example": "Das ist immerhin ein Versuch.",
+   "level": "C2",
+   "theme": "Sophisticated Language"
+  },
+  {
+   "id": "indessen",
+   "german": "indessen",
+   "english": "meanwhile",
+   "hinglish": "isi doran",
+   "example": "Indessen kam er nach Hause.",
+   "level": "C2",
+   "theme": "Sophisticated Language"
+  },
+  {
+   "id": "insgesammt",
+   "german": "insgesammt",
+   "english": "altogether",
+   "hinglish": "kaul mil kar",
+   "example": "Insgesammt sind es hundert Menschen.",
+   "level": "C2",
+   "theme": "Sophisticated Language"
+  },
+  {
+   "id": "jedenfalls",
+   "german": "jedenfalls",
+   "english": "in any case",
+   "hinglish": "bilkul",
+   "example": "Jedenfalls bin ich müde.",
+   "level": "C2",
+   "theme": "Sophisticated Language"
+  },
+  {
+   "id": "mitunter",
+   "german": "mitunter",
+   "english": "sometimes",
+   "hinglish": "kabhi kabhi",
+   "example": "Mitunter geht er spazieren.",
+   "level": "C2",
+   "theme": "Sophisticated Language"
+  },
+  {
+   "id": "unterdessen",
+   "german": "unterdessen",
+   "english": "meanwhile",
+   "hinglish": "isi doran",
+   "example": "Unterdessen arbeitete er.",
+   "level": "C2",
+   "theme": "Sophisticated Language"
+  },
+  {
+   "id": "verwegenheit",
+   "german": "verwegenheit",
+   "english": "audacity",
+   "hinglish": "dhairya",
+   "example": "Seine Verwegenheit war bewundernswert.",
+   "level": "C2",
+   "theme": "Sophisticated Language"
+  },
+  {
+   "id": "wiederum",
+   "german": "wiederum",
+   "english": "again",
+   "hinglish": "phir se",
+   "example": "Wiederum kam er zu spät.",
+   "level": "C2",
+   "theme": "Sophisticated Language"
+  }
+ ]
+}
