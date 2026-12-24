@@ -1,6 +1,16 @@
 /** @type {import('tailwindcss').Config} */
-export default {
-  content: ['./index.html', './src/**/*.{js,jsx}'],
-  theme: { extend: {} },
+module.exports = {
+  content: ["./src/**/*.{ts,tsx}"],
+  theme: {
+    extend: {
+      colors: {
+        ink: "#14161f",
+        paper: "#faf9f6",
+        brand: { DEFAULT: "#e20074", dark: "#b8005d" },
+        bleu: "#2456a6",
+      },
+      fontFamily: { sans: ["Inter", "system-ui", "sans-serif"] },
+    },
+  },
   plugins: [],
-}
+};
