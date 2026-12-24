@@ -29,9 +29,6 @@ export default function Nav() {
         </Link>
         <nav className="flex items-center gap-5">
           <Link className={link} href="/translate">Translator</Link>
-          <Link className={link} href="/learn/lessons">Lessons</Link>
-          <Link className={link} href="/learn/flashcards">Flashcards</Link>
-          <Link className={link} href="/learn/quiz">Quiz</Link>
           {user ? (
             <>
               <Link className={link} href="/dashboard">Dashboard</Link>

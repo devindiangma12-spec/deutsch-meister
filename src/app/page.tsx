@@ -35,30 +35,6 @@ export default async function Home() {
         </p>
       </section>
 
-      <section className="grid gap-5 pb-16 sm:grid-cols-3">
-        {[
-          ["🃏 Flashcards that stick", "Again / Hard / Good / Easy grading schedules each card at the right moment, per user, saved in MongoDB."],
-          ["📚 Structured lessons", `${deLessons} German lessons (A1–C2) and ${frLessons} French starter lessons with examples and rules.`],
-          ["🔁 German ↔ French translator", "Instant dictionary translation between German, French and English — coverage labelled honestly."],
-          ["🏆 XP & streaks", "Every review, quiz and lesson earns XP. Your dashboard shows due reviews and real progress per language."],
-          ["❓ Quizzes", "Multiple-choice quizzes generated from the vocabulary you are learning, graded on the server."],
-          ["🔐 Your account", "Email + password login. Your progress follows you across devices."],
-        ].map(([title, body]) => (
-          <div key={title} className="card">
-            <h3 className="mb-2 font-bold">{title}</h3>
-            <p className="text-sm text-ink/60">{body}</p>
-          </div>
-        ))}
-      </section>
-
-      <section className="card mb-16 flex flex-col items-center gap-4 text-center">
-        <h2 className="text-2xl font-extrabold">Bereit? Prêt ? Ready?</h2>
-        <p className="max-w-xl text-ink/60">
-          Create a free account and do your first 20 cards today. Five minutes
-          a day beats five hours once a month.
-        </p>
-        <Link href="/register" className="btn-primary">Create free account</Link>
-      </section>
     </div>
   );
 }
