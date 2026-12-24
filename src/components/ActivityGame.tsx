@@ -106,6 +106,8 @@ function RoundPlayer({ round, lang, speak, advance, locked }: {
   if (round.kind === "choice") return <ChoiceRound round={round} speak={speak} advance={advance} locked={locked} />;
   if (round.kind === "match") return <MatchRound round={round} advance={advance} />;
   if (round.kind === "flip") return <FlipRound round={round} advance={advance} />;
+  if (round.kind === "speak") return <SpeakRound round={round} lang={lang} speak={speak} advance={advance} locked={locked} />;
+  if (round.kind === "type") return <TypeRound round={round} advance={advance} locked={locked} />;
   return <OrderRound round={round} lang={lang} advance={advance} locked={locked} />;
 }
 
@@ -250,6 +252,72 @@ function OrderRound({ round, lang, advance, locked }: any) {
           Check ✓
         </button>
       )}
+    </div>
+  );
+}
+
+function normSpeech(s: string) {
+  return s.toLowerCase().replace(/ß/g, "ss")
+    .normalize("NFD").replace(/[\u0300-\u036f]/g, "")
+    .replace(/[^a-z0-9' ]/g, " ").replace(/\s+/g, " ").trim();
+}
+function SpeakRound({ round, lang, speak, advance, locked }: any) {
+  const [heard, setHeard] = useState("");
+  const [listening, setListening] = useState(false);
+  const [error, setError] = useState("");
+  function listen() {
+    const SR = (window as any).SpeechRecognition || (window as any).webkitSpeechRecognition;
+    if (!SR) { setError("Mic recognition is not available in this browser — say it out loud, then tap “I said it”."); return; }
+    const rec = new SR();
+    rec.lang = lang === "de" ? "de-DE" : "fr-FR";
+    rec.interimResults = true;
+    setListening(true); setError("");
+    rec.onresult = (e: any) => {
+      const text = Array.from(e.results).map((r: any) => r[0].transcript).join(" ");
+      setHeard(text);
+      if (e.results[e.results.length - 1].isFinal) {
+        setListening(false);
+        const said = new Set(normSpeech(text).split(" "));
+        const want = normSpeech(round.say).split(" ").filter(Boolean);
+        const hits = want.filter((w: string) => said.has(w)).length;
+        advance(hits >= Math.ceil(want.length * 0.6), `Pip heard: “${text}” — target: ${round.say}`);
+      }
+    };
+    rec.onerror = () => { setListening(false); setError("Pip could not hear that — try again, or say it out loud and tap “I said it”."); };
+    rec.onend = () => setListening(false);
+    rec.start();
+  }
+  return (
+    <div className="text-center">
+      <p className="mb-2 text-lg font-bold">{round.prompt}</p>
+      <p className="target text-2xl">{round.say}
+        <button aria-label="Listen" className="ml-2 text-brand" onClick={() => speak(round.say)}>🔊</button>
+      </p>
+      <p className="gloss mt-1">{round.english}</p>
+      {heard && <p className="mt-2 text-sm font-semibold text-ink/55">🎤 Pip heard: “{heard}”</p>}
+      {error && <p className="mt-2 text-sm font-semibold text-red-700">{error}</p>}
+      <div className="mt-4 flex flex-wrap justify-center gap-2">
+        <button className="btn-primary" disabled={locked || listening} onClick={listen}>
+          {listening ? "🔴 Listening…" : "🎤 Hold on — tap & speak"}
+        </button>
+        <button className="btn-ghost" disabled={locked} onClick={() => advance(true, round.say)}>
+          I said it ✓
+        </button>
+      </div>
+    </div>
+  );
+}
+function TypeRound({ round, advance, locked }: any) {
+  const [value, setValue] = useState("");
+  const ok = normSpeech(value) === normSpeech(round.answer);
+  return (
+    <div>
+      <p className="mb-3 text-lg font-bold">{round.prompt}</p>
+      <input className="input" value={value} autoFocus placeholder="Type here…"
+        onChange={(e) => setValue(e.target.value)}
+        onKeyDown={(e) => { if (e.key === "Enter" && value.trim() && !locked) advance(ok, round.why ?? round.answer); }} />
+      <button className="btn-primary mt-3" disabled={locked || !value.trim()}
+        onClick={() => advance(ok, round.why ?? round.answer)}>Check ✓</button>
     </div>
   );
 }

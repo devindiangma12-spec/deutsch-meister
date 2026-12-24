@@ -28,7 +28,7 @@ DeuFra's own palette/mascot/iconography, not a copy. Chunky tactile buttons,
 animated progress bars, micro-animations; `prefers-reduced-motion` respected.
 The menu is a clean professional grouped sheet (avatar chip + animated
 burger → Learn / Practice / Account, icon tiles, subtitles, active states).
-**Fun activities (2026-12-25):** 34 activity nodes per language woven into
+**Fun activities (2026-12-25):** EVERY lesson circle contains its own 24-question mixed activity (speaking, listening, word arranging, matching, choosing, typing) generated only from that lesson's taught material — 102 lessons × 24 = 2,448 questions per language — plus 34 activity nodes per language woven into
 the ramp (2 Pre-A1 + 2 per unit × 16 units, after lessons 3 and 6) — matching
 pairs, tap-the-article race, listen & choose, sentence builder, odd-one-out,
 dialogue completion, memory flip, speed round, word building, picture choice.

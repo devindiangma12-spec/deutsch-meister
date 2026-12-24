@@ -1,7 +1,7 @@
 import { NextResponse } from "next/server";
 import { connectDb, LessonProgress } from "@/lib/db";
 import { currentUser } from "@/lib/auth";
-import { activitiesFor } from "@/lib/activities";
+import { activitiesFor, lessonActivityFor } from "@/lib/activities";
 import type { LangCode } from "@/lib/content";
 
 /** GET /api/activities?lang=de — fun activity nodes for the serial path
@@ -14,6 +14,12 @@ export async function GET(req: Request) {
   if (user) {
     await connectDb();
     done = new Set((await LessonProgress.distinct("slug", { userId: user.id })).filter(Boolean));
+  }
+  const lesson = new URL(req.url).searchParams.get("lesson");
+  if (lesson) {
+    const activity = lessonActivityFor(lang, lesson);
+    if (!activity) return NextResponse.json({ error: "Lesson not found." }, { status: 404 });
+    return NextResponse.json({ activity: { ...activity, completed: done.has(activity.id) } });
   }
   const activities = activitiesFor(lang).map((a) => ({ ...a, completed: done.has(a.id) }));
   return NextResponse.json({ activities, count: activities.length });

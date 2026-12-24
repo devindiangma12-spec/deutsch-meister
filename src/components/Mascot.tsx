@@ -1,13 +1,14 @@
 "use client";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useId, useRef, useState } from "react";
 
 /**
  * Pip — DeuFra's own mascot (Dev, 2026-12-25): a cute round fox with a
- * two-tone scarf (red + light blue, Dev's colours / DE-FR flags). Original SVG, no external
- * assets. Interactive: idle bob + blink + tail wag, tap/click reactions
- * (jump, spin, hearts), speech bubbles in English, moods for
- * celebrate / encourage / think / sleep. Respects prefers-reduced-motion
- * (CSS in globals.css). Never blocks content: pointer events only on Pip.
+ * striped scarf (red + white + light blue, Dev's colours / DE-FR flags).
+ * Original SVG, no external assets. Interactive: idle bob + blink + tail
+ * wag, tap/click reactions (jump, spin, hearts), speech bubbles in
+ * English, moods for celebrate / encourage / think / sleep / listening /
+ * speaking. Respects prefers-reduced-motion (CSS in globals.css).
+ * Never blocks content: pointer events only on Pip.
  */
 export type MascotMood = "idle" | "happy" | "celebrate" | "encourage" | "think" | "sleep" | "listening" | "speaking";
 
@@ -39,6 +40,9 @@ export default function Mascot({
   const [tap, setTap] = useState(0);
   const [bubble, setBubble] = useState<string | null>(message ?? null);
   const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
+  /* Unique gradient/clip ids so several Pips can share one page safely. */
+  const uid = useId().replace(/[^a-zA-Z0-9]/g, "");
+  void lang;
 
   useEffect(() => { setBubble(message ?? null); }, [message]);
   useEffect(() => () => { if (timer.current) clearTimeout(timer.current); }, []);
@@ -54,10 +58,6 @@ export default function Mascot({
 
   const eyesClosed = mood === "sleep" || mood === "celebrate";
   const isTalking = talking || mood === "speaking";
-  const mouth =
-    mood === "celebrate" || mood === "happy" ? "M46 62 Q50 68 54 62" :
-    mood === "encourage" ? "M46 64 Q50 61 54 64" :
-    mood === "think" ? "M47 64 Q50 63 53 64" : "M46 62 Q50 66 54 62";
 
   return (
     <div className={`relative inline-flex flex-col items-center ${className}`} style={{ width: size }}>
@@ -75,73 +75,237 @@ export default function Mascot({
         key={tap}
         style={{ width: size, height: size, background: "none", border: "none", padding: 0, cursor: interactive ? "pointer" : "default" }}
       >
-        <svg viewBox="0 0 100 100" width={size} height={size} aria-hidden="true">
-          {/* tail */}
+        <svg viewBox="0 0 120 120" width={size} height={size} aria-hidden="true">
+          <defs>
+            <radialGradient id={`pip-fur-${uid}`} cx="38%" cy="30%" r="85%">
+              <stop offset="0%" stopColor="#ffc078" />
+              <stop offset="55%" stopColor="#fb923c" />
+              <stop offset="100%" stopColor="#f97316" />
+            </radialGradient>
+            <radialGradient id={`pip-cream-${uid}`} cx="50%" cy="35%" r="80%">
+              <stop offset="0%" stopColor="#ffffff" />
+              <stop offset="100%" stopColor="#ffedd5" />
+            </radialGradient>
+            <linearGradient id={`pip-ear-${uid}`} x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stopColor="#fecdd3" />
+              <stop offset="100%" stopColor="#fda4af" />
+            </linearGradient>
+            <radialGradient id={`pip-eye-${uid}`} cx="42%" cy="32%" r="80%">
+              <stop offset="0%" stopColor="#5b3a1e" />
+              <stop offset="60%" stopColor="#2b1c10" />
+              <stop offset="100%" stopColor="#14161f" />
+            </radialGradient>
+            <clipPath id={`pip-head-clip-${uid}`}>
+              <path d="M60 17 C85 17 100 33 99 56 C98 79 84 97 60 97 C36 97 22 79 21 56 C20 33 35 17 60 17Z" />
+            </clipPath>
+            <clipPath id={`pip-scarf-clip-${uid}`}>
+              <path d="M25 89 Q60 103 95 89 L95 101 Q60 115 25 101Z" />
+            </clipPath>
+            <clipPath id={`pip-scarf-tail-clip-${uid}`}>
+              <path d="M74 98 Q82 94 90 98 L92 114 Q83 118 75 114Z" />
+            </clipPath>
+          </defs>
+
+          {/* soft ground shadow */}
+          <ellipse className="pip-shadow" cx="60" cy="112" rx="30" ry="5.5" fill="#0284c7" opacity="0.16" />
+
+          {/* fluffy tail with a white tip */}
           <g className="pip-tail">
-            <path d="M78 78 Q96 74 94 56 Q92 44 82 48 Q74 52 76 66 Q77 74 78 78Z" fill="#f97316" />
-            <path d="M94 56 Q92 44 82 48 Q86 56 88 62 Q92 60 94 56Z" fill="#fff7ed" />
+            <path
+              d="M80 94 C102 98 117 84 115 60 C114 42 101 32 91 41 C82 49 85 64 79 77 C75 86 75 92 80 94Z"
+              fill={`url(#pip-fur-${uid})`}
+            />
+            <path
+              d="M115 60 C114 42 101 32 91 41 C86 45 85 52 86 58 C92 51 99 56 101 64 C105 57 112 57 115 60Z"
+              fill={`url(#pip-cream-${uid})`}
+            />
+            <path d="M94 79 Q102 75 105 66" stroke="#ea580c" strokeWidth="2.4" fill="none" strokeLinecap="round" opacity="0.45" />
+            <path d="M88 88 Q97 86 103 79" stroke="#ea580c" strokeWidth="2.4" fill="none" strokeLinecap="round" opacity="0.35" />
           </g>
-          {/* ears (perk up while listening) */}
+
+          {/* rounded ears with pink inner ears (perk up while listening) */}
           <g className={mood === "listening" ? "pip-ears-listen" : undefined}>
-          <path d="M24 34 L18 10 L42 22Z" fill="#f97316" />
-          <path d="M76 34 L82 10 L58 22Z" fill="#f97316" />
-          <path d="M26 30 L22 16 L37 23Z" fill="#7c2d12" />
-          <path d="M74 30 L78 16 L63 23Z" fill="#7c2d12" />
+            <path d="M29 44 C18 33 15 13 23 8 C31 3 45 15 49 29 C44 40 36 47 29 44Z" fill={`url(#pip-fur-${uid})`} />
+            <path d="M91 44 C102 33 105 13 97 8 C89 3 75 15 71 29 C76 40 84 47 91 44Z" fill={`url(#pip-fur-${uid})`} />
+            <path d="M30 38 C24 30 22 18 26 14 C31 10 40 18 43 27 C39 34 34 39 30 38Z" fill={`url(#pip-ear-${uid})`} />
+            <path d="M90 38 C96 30 98 18 94 14 C89 10 80 18 77 27 C81 34 86 39 90 38Z" fill={`url(#pip-ear-${uid})`} />
+            <path d="M31 34 Q28 26 30 19" stroke="#fff1f2" strokeWidth="2.6" fill="none" strokeLinecap="round" opacity="0.85" />
+            <path d="M89 34 Q92 26 90 19" stroke="#fff1f2" strokeWidth="2.6" fill="none" strokeLinecap="round" opacity="0.85" />
           </g>
-          {/* head */}
-          <circle cx="50" cy="52" r="34" fill="#fb923c" />
-          {/* cream muzzle / cheeks */}
-          <ellipse cx="50" cy="66" rx="22" ry="16" fill="#fff7ed" />
-          <circle cx="30" cy="60" r="6" fill="#fdba74" opacity="0.8" />
-          <circle cx="70" cy="60" r="6" fill="#fdba74" opacity="0.8" />
-          {/* blush */}
-          <circle cx="31" cy="58" r="4" fill="#fda4af" opacity="0.85" />
-          <circle cx="69" cy="58" r="4" fill="#fda4af" opacity="0.85" />
-          {/* eyes */}
-          {eyesClosed ? (
-            <>
-              <path d="M33 48 Q38 43 43 48" stroke="#14161f" strokeWidth="3" fill="none" strokeLinecap="round" />
-              <path d="M57 48 Q62 43 67 48" stroke="#14161f" strokeWidth="3" fill="none" strokeLinecap="round" />
-            </>
-          ) : (
-            <g className="pip-eyes">
-              <circle cx="38" cy="47" r="4.5" fill="#14161f" />
-              <circle cx="62" cy="47" r="4.5" fill="#14161f" />
-              <circle cx="39.5" cy="45.5" r="1.6" fill="#fff" />
-              <circle cx="63.5" cy="45.5" r="1.6" fill="#fff" />
+
+          {/* big round head, chubby cheeks */}
+          <path
+            d="M60 17 C85 17 100 33 99 56 C98 79 84 97 60 97 C36 97 22 79 21 56 C20 33 35 17 60 17Z"
+            fill={`url(#pip-fur-${uid})`}
+          />
+          <g clipPath={`url(#pip-head-clip-${uid})`}>
+            {/* soft shading + highlight */}
+            <ellipse cx="97" cy="62" rx="20" ry="42" fill="#ea580c" opacity="0.18" />
+            <ellipse cx="40" cy="33" rx="19" ry="11" fill="#ffffff" opacity="0.24" transform="rotate(-18 40 33)" />
+            {/* cheek fluff */}
+            <path d="M19 58 L29 64 L20 70 L30 76 L22 84 C17 76 16 66 19 58Z" fill="#fdba74" opacity="0.9" />
+            <path d="M101 58 L91 64 L100 70 L90 76 L98 84 C103 76 104 66 101 58Z" fill="#fdba74" opacity="0.9" />
+          </g>
+          {/* forehead tuft */}
+          <path
+            d="M47 22 Q49 9 57 18 Q60 6 66 17 Q72 8 75 21 Q62 14 47 22Z"
+            fill="#ffb25e"
+          />
+
+          {/* cream muzzle sweeping up into chubby cheeks */}
+          <path
+            d="M60 63 C50 55 34 58 32 72 C30 87 44 97 60 97 C76 97 90 87 88 72 C86 58 70 55 60 63Z"
+            fill={`url(#pip-cream-${uid})`}
+          />
+
+          {/* blush + freckles */}
+          <ellipse cx="33" cy="70" rx="7.5" ry="4.6" fill="#fda4af" opacity="0.8" transform="rotate(-8 33 70)" />
+          <ellipse cx="87" cy="70" rx="7.5" ry="4.6" fill="#fda4af" opacity="0.8" transform="rotate(8 87 70)" />
+          <g fill="#d97706" opacity="0.55">
+            <circle cx="40" cy="73" r="1.1" /><circle cx="44" cy="75" r="1.1" /><circle cx="42" cy="70" r="1" />
+            <circle cx="80" cy="73" r="1.1" /><circle cx="76" cy="75" r="1.1" /><circle cx="78" cy="70" r="1" />
+          </g>
+
+          {/* brows: gentle, one raised while thinking */}
+          {mood === "think" ? (
+            <g stroke="#9a3412" strokeWidth="2.4" fill="none" strokeLinecap="round" opacity="0.8">
+              <path d="M38 42 Q44 40 50 42" />
+              <path d="M70 39 Q76 36 82 39" />
+            </g>
+          ) : mood !== "sleep" && (
+            <g stroke="#9a3412" strokeWidth="2.4" fill="none" strokeLinecap="round" opacity="0.65">
+              <path d="M38 43 Q44 41 50 43" />
+              <path d="M70 43 Q76 41 82 43" />
             </g>
           )}
-          {/* nose + mouth */}
-          <ellipse cx="50" cy="58" rx="4" ry="3" fill="#14161f" />
-          {isTalking ? (
-            <ellipse cx="50" cy="65" rx="4.6" ry="3.4" fill="#7c2d12" className="pip-mouth-talk" />
+
+          {/* big sparkling eyes */}
+          {eyesClosed ? (
+            <g stroke="#2b1c10" strokeWidth="3.4" fill="none" strokeLinecap="round">
+              {mood === "sleep" ? (
+                <>
+                  <path d="M37 53 Q44 59 51 53" />
+                  <path d="M69 53 Q76 59 83 53" />
+                </>
+              ) : (
+                <>
+                  <path d="M37 56 Q44 48 51 56" />
+                  <path d="M69 56 Q76 48 83 56" />
+                </>
+              )}
+            </g>
           ) : (
-            <path d={mouth} stroke="#14161f" strokeWidth="2.4" fill="none" strokeLinecap="round" />
+            <g className="pip-eyes">
+              <ellipse cx="44" cy="54" rx="6.8" ry="8.6" fill={`url(#pip-eye-${uid})`} />
+              <ellipse cx="76" cy="54" rx="6.8" ry="8.6" fill={`url(#pip-eye-${uid})`} />
+              {/* warm amber glow low in each eye */}
+              <ellipse cx="44" cy="58.5" rx="4" ry="3.4" fill="#b45309" opacity="0.75" />
+              <ellipse cx="76" cy="58.5" rx="4" ry="3.4" fill="#b45309" opacity="0.75" />
+              <ellipse cx="44" cy="55" rx="3.1" ry="4.6" fill="#14161f" />
+              <ellipse cx="76" cy="55" rx="3.1" ry="4.6" fill="#14161f" />
+              {/* sparkle highlights */}
+              <circle cx="41.6" cy="50.4" r="2.5" fill="#ffffff" />
+              <circle cx="73.6" cy="50.4" r="2.5" fill="#ffffff" />
+              <circle cx="46.8" cy="58.6" r="1.3" fill="#ffffff" opacity="0.95" />
+              <circle cx="78.8" cy="58.6" r="1.3" fill="#ffffff" opacity="0.95" />
+              {/* tiny lashes */}
+              <g stroke="#2b1c10" strokeWidth="2.2" strokeLinecap="round">
+                <path d="M37.5 48.5 L34.5 46" />
+                <path d="M82.5 48.5 L85.5 46" />
+              </g>
+            </g>
           )}
-          {/* two-tone scarf: magenta + bleu */}
-          <path d="M28 80 Q50 90 72 80 L72 88 Q50 98 28 88Z" fill="#dc2626" />
-          <path d="M50 85 Q61 88 72 80 L72 88 Q61 93 50 93Z" fill="#0284c7" />
-          <rect x="62" y="86" width="9" height="12" rx="3" fill="#0284c7" transform="rotate(12 66 92)" />
+
+          {/* tiny nose */}
+          <path d="M54.5 69.5 Q60 66.5 65.5 69.5 Q64.5 75.5 60 76.5 Q55.5 75.5 54.5 69.5Z" fill="#3f2a24" />
+          <ellipse cx="57.8" cy="69.8" rx="1.8" ry="1.1" fill="#ffffff" opacity="0.75" transform="rotate(-16 57.8 69.8)" />
+
+          {/* mouth */}
+          {isTalking ? (
+            <g className="pip-mouth-talk">
+              <ellipse cx="60" cy="83" rx="5.2" ry="4.4" fill="#7c2d12" />
+              <ellipse cx="60" cy="85.4" rx="3.2" ry="1.9" fill="#fda4af" />
+            </g>
+          ) : mood === "celebrate" || mood === "happy" ? (
+            <g>
+              <path d="M51 79 Q60 91 69 79 Q60 84.5 51 79Z" fill="#7c2d12" />
+              <path d="M55.5 84.5 Q60 88.5 64.5 84.5 Q60 82.8 55.5 84.5Z" fill="#fda4af" />
+            </g>
+          ) : mood === "encourage" ? (
+            <path d="M53 80 Q60 85.5 67 80" stroke="#3f2a24" strokeWidth="2.6" fill="none" strokeLinecap="round" />
+          ) : mood === "think" ? (
+            <path d="M55 81.5 Q61 84.5 66 81.5" stroke="#3f2a24" strokeWidth="2.6" fill="none" strokeLinecap="round" />
+          ) : mood === "sleep" ? (
+            <ellipse cx="60" cy="82" rx="2.6" ry="3.2" fill="#7c2d12" opacity="0.85" />
+          ) : (
+            /* sweet two-lobed fox smile */
+            <path
+              d="M51.5 79.5 Q55.8 84.5 60 79.8 Q64.2 84.5 68.5 79.5"
+              stroke="#3f2a24" strokeWidth="2.6" fill="none" strokeLinecap="round"
+            />
+          )}
+
+          {/* tiny paws peeking out */}
+          <g>
+            <ellipse cx="36" cy="106" rx="10" ry="7" fill={`url(#pip-cream-${uid})`} />
+            <ellipse cx="84" cy="106" rx="10" ry="7" fill={`url(#pip-cream-${uid})`} />
+            <path d="M32.5 102.5 L32.5 107 M39.5 102.5 L39.5 107" stroke="#fdba74" strokeWidth="2" strokeLinecap="round" />
+            <path d="M80.5 102.5 L80.5 107 M87.5 102.5 L87.5 107" stroke="#fdba74" strokeWidth="2" strokeLinecap="round" />
+          </g>
+
+          {/* striped scarf: red / white / light blue */}
+          <g>
+            <path d="M25 89 Q60 103 95 89 L95 101 Q60 115 25 101Z" fill="#ffffff" />
+            <g clipPath={`url(#pip-scarf-clip-${uid})`}>
+              <path d="M18 84 L34 84 L26 112 L10 112Z" fill="#dc2626" />
+              <path d="M42 84 L58 84 L50 112 L34 112Z" fill="#38bdf8" />
+              <path d="M66 84 L82 84 L74 112 L58 112Z" fill="#dc2626" />
+              <path d="M90 84 L106 84 L98 112 L82 112Z" fill="#38bdf8" />
+              {/* soft top light + chin shadow */}
+              <path d="M25 89 Q60 103 95 89 L95 94 Q60 108 25 94Z" fill="#ffffff" opacity="0.35" />
+              <path d="M25 98 Q60 112 95 98 L95 101 Q60 115 25 101Z" fill="#0284c7" opacity="0.14" />
+            </g>
+            <path d="M25 89 Q60 103 95 89" stroke="#e0f2fe" strokeWidth="2" fill="none" strokeLinecap="round" />
+            {/* hanging scarf end with stripes + fringe */}
+            <path d="M74 98 Q82 94 90 98 L92 114 Q83 118 75 114Z" fill="#ffffff" />
+            <g clipPath={`url(#pip-scarf-tail-clip-${uid})`}>
+              <rect x="72" y="101" width="22" height="4.5" fill="#dc2626" transform="rotate(4 83 103)" />
+              <rect x="72" y="109" width="22" height="4.5" fill="#38bdf8" transform="rotate(4 83 111)" />
+            </g>
+            <path d="M77 115.5 L77 118.5 M82.5 116.5 L82.5 119.5 M88 115.5 L88 118.5" stroke="#bae6fd" strokeWidth="2.2" strokeLinecap="round" />
+            {/* knot */}
+            <ellipse cx="81" cy="97.5" rx="6" ry="4.6" fill="#dc2626" transform="rotate(-14 82 98)" />
+            <ellipse cx="79.5" cy="96" rx="2.6" ry="1.5" fill="#ffffff" opacity="0.55" transform="rotate(-14 79.5 96)" />
+          </g>
+
           {mood === "celebrate" && (
-            <g className="pip-stars" fill="#bae6fd">
-              <path d="M14 44 l2 5 5 1 -4 3 1 5 -4-3 -4 3 1-5 -4-3 5-1Z" />
-              <path d="M84 34 l2 5 5 1 -4 3 1 5 -4-3 -4 3 1-5 -4-3 5-1Z" />
+            <g className="pip-stars">
+              <path d="M14 40 l2.4 6 6 2.4 -6 2.4 -2.4 6 -2.4 -6 -6 -2.4 6 -2.4Z" fill="#38bdf8" />
+              <path d="M103 30 l2 5 5 2 -5 2 -2 5 -2 -5 -5 -2 5 -2Z" fill="#dc2626" />
+              <circle cx="18" cy="66" r="2.6" fill="#f87171" />
+              <circle cx="104" cy="58" r="2.6" fill="#bae6fd" />
             </g>
           )}
           {mood === "sleep" && (
-            <text x="76" y="30" fontSize="13" fontWeight="800" fill="#0284c7" className="pip-zzz">z z</text>
+            <text x="93" y="29" fontSize="14" fontWeight="800" fill="#0284c7" className="pip-zzz">z z</text>
           )}
           {mood === "listening" && (
-            <g className="pip-listen-arcs" stroke="#dc2626" strokeWidth="2.6" fill="none" strokeLinecap="round">
-              <path d="M8 44 Q3 52 8 60" />
-              <path d="M92 44 Q97 52 92 60" />
+            <g className="pip-listen-arcs" fill="none" strokeLinecap="round">
+              <path d="M10 46 Q4 56 10 66" stroke="#dc2626" strokeWidth="3" />
+              <path d="M110 46 Q116 56 110 66" stroke="#dc2626" strokeWidth="3" />
+              <path d="M15 50 Q11 56 15 62" stroke="#38bdf8" strokeWidth="2.6" />
+              <path d="M105 50 Q109 56 105 62" stroke="#38bdf8" strokeWidth="2.6" />
             </g>
           )}
           {mood === "think" && (
-            <text x="74" y="28" fontSize="15" fontWeight="800" fill="#dc2626">?</text>
+            <g className="pip-think-bubble">
+              <circle cx="97" cy="26" r="11" fill="#ffffff" stroke="#bae6fd" strokeWidth="2.5" />
+              <circle cx="88" cy="38" r="3.4" fill="#ffffff" stroke="#bae6fd" strokeWidth="2" />
+              <text x="97" y="32" fontSize="15" fontWeight="800" fill="#dc2626" textAnchor="middle">?</text>
+            </g>
           )}
         </svg>
-        {tap > 0 && <span className="pip-heart" aria-hidden="true">💛</span>}
+        {tap > 0 && <span className="pip-heart" aria-hidden="true">❤️</span>}
       </button>
     </div>
   );

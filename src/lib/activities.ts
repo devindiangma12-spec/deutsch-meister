@@ -13,7 +13,9 @@ export type Round =
   | { kind: "choice"; prompt: string; speak?: string; options: string[]; answer: string; why?: string }
   | { kind: "match"; pairs: [string, string][] }
   | { kind: "order"; prompt: string; words: string[]; answer: string; why?: string }
-  | { kind: "flip"; pairs: [string, string][] };
+  | { kind: "flip"; pairs: [string, string][] }
+  | { kind: "speak"; prompt: string; say: string; english: string }
+  | { kind: "type"; prompt: string; answer: string; why?: string };
 export type Activity = {
   id: string; unitIndex: number; // -1 = Pre-A1, 0..15 = units 1..16
   type: string; icon: string; title: string; trick: string; rounds: Round[];
@@ -218,4 +220,116 @@ export function activitiesFor(lang: LangCode): Activity[] {
     out.push(build(ui * 2 + 1, ui, u, 1));
   });
   return out.filter((a) => a.rounds.length > 0);
+}
+
+/**
+ * EVERY lesson circle contains an activity (Dev, 2026-12-25): each of the
+ * 102 lesson nodes per language (Pre-A1 through A2) opens into teach +
+ * a 24-question mixed activity — speaking, listening, word arranging,
+ * matching, choosing and typing — generated only from that lesson's
+ * taught material (its dialogue/examples/grammar/exercises + the serial
+ * vocabulary share already reached). Role-seeded so each circle differs.
+ */
+export function lessonActivityFor(lang: LangCode, lessonSlug: string): Activity | null {
+  const { preA1, units } = curriculumFor(lang);
+  const words = cardsFor(lang).filter((c) => c.kind === "word");
+  const a1 = words.filter((w) => w.level === "A1");
+  const a2 = words.filter((w) => w.level === "A2");
+  const poolUpTo = (unitIdx: number) =>
+    unitIdx < 0 ? a1.slice(0, 60)
+    : unitIdx < 8 ? a1.slice(0, Math.max(40, Math.ceil((a1.length * (unitIdx + 1)) / 8)))
+    : [...a1, ...a2.slice(0, Math.ceil((a2.length * (unitIdx - 7)) / 8))];
+
+  let unitIdx = -1, roleIdx = 0, unit: any = null, title = "";
+  const pre = (preA1 ?? []).findIndex((l: any) => `${lang}:pre:${l.slug}` === lessonSlug);
+  if (pre >= 0) {
+    roleIdx = pre; unit = { dialogue: [], exercises: [], examples: preA1[pre].examples ?? [], grammar: null };
+    title = preA1[pre].title;
+  } else {
+    const m = lessonSlug.match(/:u(\d+):l(\d+)$/);
+    if (!m) return null;
+    unitIdx = Number(m[1]) - 1; roleIdx = Number(m[2]) - 1;
+    unit = (units ?? [])[unitIdx];
+    if (!unit) return null;
+    title = unit.title;
+  }
+  const pool = poolUpTo(unitIdx);
+  const seed = (unitIdx + 3) * 1000 + roleIdx * 131 + (lang === "fr" ? 7 : 0);
+  const dialogue: any[] = unit.dialogue ?? [];
+  const examples: any[] = [...(unit.examples ?? []), ...(unit.grammar?.examples ?? [])]
+    .map((e: any) => ({ target: e.target || e.german || e.french, english: e.english }))
+    .filter((e: any) => e.target && e.english);
+  const lines = [...dialogue.map((d: any) => ({ target: d.target, english: d.english })), ...examples]
+    .filter((l: any) => l.target && l.english);
+  const exercises: any[] = (unit.exercises ?? []).filter((e: any) => e.options?.length && e.answer);
+  const rounds: Round[] = [];
+  const wrongWords = (w: any, n: number, s: number) =>
+    pick(pool.filter((x) => x.slug !== w.slug), n, s).map((x) => x.word);
+  const wrongEnglish = (w: any, n: number, s: number) =>
+    pick(pool.filter((x) => x.slug !== w.slug), n, s).map((x) => x.english);
+
+  // Listening ×4 — hear it, choose the meaning
+  pick(pool, 4, seed + 1).forEach((w, i) => rounds.push({
+    kind: "choice", prompt: "🎧 Listen — what does it mean?", speak: w.word,
+    options: seeded([w.english, ...wrongEnglish(w, 3, seed + i)], seed + i),
+    answer: w.english, why: `${w.word} = ${w.english}`,
+  }));
+  // Speaking ×4 — say the line out loud (mic check, tolerant)
+  pick(lines.length ? lines : pool.map((w) => ({ target: w.word, english: w.english })), 4, seed + 2)
+    .forEach((l: any) => rounds.push({
+      kind: "speak", prompt: "🎤 Say it out loud:", say: l.target, english: l.english,
+    }));
+  // Word arranging ×4 — build the sentence
+  const sentences = lines.map((l: any) => l.target).filter((t: string) => t.split(/\s+/).length >= 3 && t.split(/\s+/).length <= 9);
+  pick(sentences.length ? sentences : pool.map((w) => w.example).filter(Boolean), 4, seed + 3)
+    .forEach((line: string, i: number) => {
+      const clean = line.replace(/[.!?]+$/, "");
+      rounds.push({ kind: "order", prompt: "🧱 Arrange the words:", words: seeded(clean.split(/\s+/), seed + i), answer: clean, why: line });
+    });
+  // Matching ×2 + memory flip ×1
+  rounds.push({ kind: "match", pairs: pick(pool, 5, seed + 4).map((w) => [w.word, w.english] as [string, string]) });
+  rounds.push({ kind: "match", pairs: pick(pool, 5, seed + 5).map((w) => [w.english, w.word] as [string, string]) });
+  rounds.push({ kind: "flip", pairs: pick(pool, 4, seed + 6).map((w) => [w.word, w.english] as [string, string]) });
+  // Choosing ×4 — meaning both directions
+  pick(pool, 2, seed + 7).forEach((w, i) => rounds.push({
+    kind: "choice", prompt: `What does “${w.word}” mean?`, speak: w.word,
+    options: seeded([w.english, ...wrongEnglish(w, 3, seed + i)], seed + i), answer: w.english, why: `${w.word} = ${w.english}`,
+  }));
+  pick(pool, 2, seed + 8).forEach((w, i) => rounds.push({
+    kind: "choice", prompt: `How do you say “${w.english}”?`,
+    options: seeded([w.word, ...wrongWords(w, 3, seed + i)], seed + i), answer: w.word, why: `${w.word} = ${w.english}`,
+  }));
+  // Grammar / dialogue choice ×3 (unit exercises, else dialogue meaning)
+  if (exercises.length) {
+    pick(exercises, Math.min(3, exercises.length), seed + 9).forEach((e) => rounds.push({
+      kind: "choice", prompt: e.prompt, options: e.options, answer: e.answer, why: e.explanation,
+    }));
+  }
+  while (rounds.length < 21 && lines.length) {
+    const d = pick(lines, 1, seed + rounds.length)[0];
+    const wrong = pick(lines.filter((x: any) => x.target !== d.target), 3, seed + rounds.length).map((x: any) => x.target);
+    if (wrong.length < 3) break;
+    rounds.push({ kind: "choice", prompt: `💬 “${d.english}” — how does Pip say it?`,
+      options: seeded([d.target, ...wrong], seed + rounds.length), answer: d.target });
+  }
+  // Typing ×3 — write the word
+  pick(pool, 3, seed + 10).forEach((w) => rounds.push({
+    kind: "type", prompt: `⌨️ Type it in ${lang === "de" ? "German" : "French"}: “${w.english}”`,
+    answer: w.word, why: `${w.word} = ${w.english}`,
+  }));
+  // Article race top-up to 24
+  const nouns = pool.map((w) => ({ w, a: articleOf(w.word, lang) })).filter((x) => x.a);
+  let ti = 0;
+  while (rounds.length < 24 && nouns.length) {
+    const { w, a } = pick(nouns, 1, seed + 20 + ti)[0]; ti += 1;
+    rounds.push({ kind: "choice", prompt: `🏁 ___ ${a!.noun}  (${w.english})`, speak: w.word,
+      options: lang === "de" ? ["der", "die", "das"] : ["le", "la"], answer: a!.article,
+      why: `It's ${w.word} — noun + article, one chunk.` });
+  }
+  return {
+    id: `${lessonSlug}:act:lesson`, unitIndex: unitIdx, type: "lesson-activity",
+    icon: "🎮", title: `Activity — ${title}`,
+    trick: TRICKS["article-race"][lang],
+    rounds: seeded(rounds, seed).slice(0, 24),
+  };
 }

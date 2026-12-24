@@ -44,6 +44,14 @@ function LessonsInner() {
   const [celebrate, setCelebrate] = useState<string | null>(null);
   const [activities, setActivities] = useState<any[]>([]);
   const [openActivity, setOpenActivity] = useState<string | null>(null);
+  const [lessonActs, setLessonActs] = useState<Record<string, any>>({});
+  // Every lesson circle contains its own 24-question activity (Dev).
+  useEffect(() => {
+    if (!open || lessonActs[open]) return;
+    fetch(`/api/activities?lang=${lang}&lesson=${encodeURIComponent(open)}`)
+      .then((r) => r.json()).then((d) => { if (d.activity) setLessonActs((m) => ({ ...m, [open]: d.activity })); })
+      .catch(() => {});
+  }, [open, lang, lessonActs]);
   // Single-language mode: only the chosen language shows here.
   useEffect(() => {
     fetch("/api/auth/me").then((r) => r.json()).then((d) => {
@@ -219,7 +227,22 @@ function LessonsInner() {
                           {String(answers[key]).trim().toLowerCase() === String(e.answer).trim().toLowerCase() ? "✅ Correct. " : `Answer: ${e.answer}. `}{e.explanation}</p>}
                       </div>); })}
                   </div>}
-                  <button className={l.completed ? "btn-ghost" : "btn-primary"} onClick={() => complete(l.slug)} disabled={!!l.completed}>
+                  <div className="mt-6 rounded-3xl border-2 border-dashed border-brand/30 bg-paper p-4">
+                    <p className="eyebrow">🎮 Activity in this circle · 24 questions</p>
+                    <p className="mt-2 text-sm font-semibold text-ink/60">
+                      Speaking, listening, word arranging, matching, choosing and typing —
+                      only from what this lesson taught. Finish it to complete the lesson.
+                    </p>
+                    <div className="mt-4">
+                      {lessonActs[l.slug] ? (
+                        <ActivityGame activity={lessonActs[l.slug]} lang={lang}
+                          onDone={() => { if (!l.completed) complete(l.slug); }} />
+                      ) : (
+                        <p className="font-display font-bold text-ink/50">Loading your activity… 🦊</p>
+                      )}
+                    </div>
+                  </div>
+                  <button className={l.completed ? "btn-ghost mt-4" : "btn-primary mt-4"} onClick={() => complete(l.slug)} disabled={!!l.completed}>
                     {l.completed ? "Completed ✓" : "Mark complete (+20 XP)"}</button>
                 </div>)}
             </div>
