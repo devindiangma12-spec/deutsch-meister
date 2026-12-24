@@ -1,0 +1,1130 @@
+[
+ {
+  "slug": "de-a2-9-perfekt",
+  "level": "A2",
+  "title": "Yesterday and the weekend",
+  "canDo": "I can talk about yesterday and my weekend: what I did, where I went, and what I have not done yet.",
+  "story": "Monday morning in Berlin. After her weekend trip to her family in Munich, Lena meets Ben in the stairwell and tells him everything she did. Ben stayed in Berlin — and lost his key.",
+  "grammar": {
+   "title": "Perfekt: haben/sein + Partizip II (the spoken past)",
+   "plainEnglish": "In spoken German, the past is mostly the Perfekt: a present-tense helper (haben or sein) in second position, and the Partizip II pushed to the very end, so the two parts wrap around the sentence like a bracket: Ich habe gestern meine Familie besucht. Regular participles are ge- + stem + -t (machen → gemacht, lernen → gelernt, kaufen → gekauft). Many common verbs are irregular with ge- + stem + -en, often with a vowel change (essen → gegessen, trinken → getrunken, sehen → gesehen, fahren → gefahren); learn these with the verb, like a team. Separable verbs put ge- in the middle (einkaufen → eingekauft, aufstehen → aufgestanden), and verbs ending in -ieren take no ge- at all (studieren → studiert, telefonieren → telefoniert). Use sein, not haben, with verbs of movement or change (gehen, fahren, kommen, aufstehen, bleiben): Ich bin nach München gefahren. Everything else takes haben. Useful time words: gestern (yesterday), vorgestern (the day before yesterday), am Wochenende (at the weekend), letzte Woche (last week), schon (already) and noch nicht (not yet): Ich habe noch nicht gegessen.",
+   "examples": [
+    {
+     "target": "Ich habe am Wochenende meine Familie besucht.",
+     "english": "I visited my family at the weekend."
+    },
+    {
+     "target": "Wir haben zusammen gekocht und einen Film gesehen.",
+     "english": "We cooked together and watched a film."
+    },
+    {
+     "target": "Lena ist mit dem Zug nach München gefahren.",
+     "english": "Lena travelled to Munich by train."
+    },
+    {
+     "target": "Am Sonntag bin ich spät aufgestanden.",
+     "english": "On Sunday I got up late."
+    },
+    {
+     "target": "Hast du schon eingekauft?",
+     "english": "Have you already done the shopping?"
+    },
+    {
+     "target": "Nein, ich habe noch nicht gegessen.",
+     "english": "No, I have not eaten yet."
+    }
+   ]
+  },
+  "dialogue": [
+   {
+    "speaker": "Ben",
+    "target": "Hallo Lena! Erzähl mal: Was hast du am Wochenende gemacht?",
+    "spoken": "Hallo Lena! Erzähl mal: Was hast du am Wochenende gemacht?",
+    "english": "Hi Lena! Tell me: what did you do at the weekend?"
+   },
+   {
+    "speaker": "Lena",
+    "target": "Ich bin nach München gefahren und habe meine Familie besucht.",
+    "spoken": "Ich bin nach München gefahren und hab' meine Familie besucht.",
+    "english": "I travelled to Munich and visited my family."
+   },
+   {
+    "speaker": "Ben",
+    "target": "Schön! Und was habt ihr zusammen gemacht?",
+    "spoken": "Schön! Und was habt ihr zusammen gemacht?",
+    "english": "Nice! And what did you do together?"
+   },
+   {
+    "speaker": "Lena",
+    "target": "Wir haben gekocht und einen Film gesehen. Am Sonntag bin ich spät aufgestanden.",
+    "spoken": "Wir ham gekocht und 'n Film gesehen. Am Sonntag bin ich spät aufgestanden.",
+    "english": "We cooked and watched a film. On Sunday I got up late."
+   },
+   {
+    "speaker": "Ben",
+    "target": "Ich habe zu Hause gelernt und bin mit dem Fahrrad gefahren.",
+    "spoken": "Ich hab' zu Hause gelernt und bin mit'm Fahrrad gefahren.",
+    "english": "I studied at home and cycled through Berlin."
+   },
+   {
+    "speaker": "Lena",
+    "target": "Hast du auch eingekauft?",
+    "spoken": "Hast du auch eingekauft?",
+    "english": "Did you do the shopping too?"
+   },
+   {
+    "speaker": "Ben",
+    "target": "Ja, ich habe Brot und Käse gekauft. Aber ich habe meinen Schlüssel vergessen!",
+    "spoken": "Ja, ich hab' Brot und Käse gekauft. Aber ich hab' meinen Schlüssel vergessen!",
+    "english": "Yes, I bought bread and cheese. But I forgot my key!"
+   }
+  ],
+  "vocabThemes": [
+   "weekend and free-time activities in the past",
+   "travel verbs: fahren, kommen, gehen, bleiben",
+   "time words: gestern, vorgestern, letzte Woche, schon, noch nicht",
+   "Partizip II teams: gemacht, gegessen, gesehen, gefahren"
+  ],
+  "mission": "Tell a partner (or record a voice note) about your last weekend in six to eight Perfekt sentences: where you went (sein), what you ate, who you visited, and one thing you have not done yet (noch nicht). Then ask your partner two questions: Was hast du gemacht? Bist du ... gefahren?",
+  "exercises": [
+   {
+    "type": "mcq",
+    "prompt": "Choose the correct helper: Lena ___ mit dem Zug nach München gefahren.",
+    "options": [
+     "hat",
+     "ist",
+     "haben"
+    ],
+    "answer": "ist",
+    "explanation": "fahren is movement, so the Perfekt helper is sein: sie ist gefahren."
+   },
+   {
+    "type": "fill",
+    "prompt": "Complete with the Partizip II: Gestern habe ich Deutsch ___ . (lernen)",
+    "answer": "gelernt",
+    "explanation": "Regular verb: ge- + lern + -t = gelernt, at the end of the sentence."
+   },
+   {
+    "type": "order",
+    "prompt": "Put in order: gesehen / Wir / einen Film / haben",
+    "answer": "Wir haben einen Film gesehen.",
+    "explanation": "Helper haben in second position, Partizip II gesehen at the end."
+   },
+   {
+    "type": "fill",
+    "prompt": "Complete with the Partizip II: Am Samstag habe ich im Supermarkt ___ . (einkaufen)",
+    "answer": "eingekauft",
+    "explanation": "Separable verb: ge- goes in the middle: ein-ge-kauft."
+   },
+   {
+    "type": "nativeChoice",
+    "prompt": "Ben asks: 'Was hast du gestern gemacht?' Which answer sounds natural?",
+    "options": [
+     "Ich habe meine Freunde besucht.",
+     "Ich besuchen meine Freunde gestern.",
+     "Ich bin meine Freunde besucht."
+    ],
+    "answer": "Ich habe meine Freunde besucht.",
+    "explanation": "besuchen takes haben, and the participle besucht goes to the end."
+   },
+   {
+    "type": "mcq",
+    "prompt": "'Ich habe noch nicht gegessen' means:",
+    "options": [
+     "I have already eaten.",
+     "I have not eaten yet.",
+     "I do not like eating."
+    ],
+    "answer": "I have not eaten yet.",
+    "explanation": "noch nicht = not yet; gegessen is the participle of essen."
+   }
+  ]
+ },
+ {
+  "slug": "de-a2-10-past-modals",
+  "level": "A2",
+  "title": "How it was: sein, haben and modals in the past",
+  "canDo": "I can say how things were, what I had, and what I could, had to or wanted to do in the past.",
+  "story": "Ben was not in the course yesterday, and Lena is worried. He was ill at home with a fever, wanted to see a doctor, but could not even get up. Today he feels better and tells her the whole story.",
+  "grammar": {
+   "title": "Präteritum of sein/haben and modal verbs: war, hatte, konnte, musste, wollte",
+   "plainEnglish": "Most verbs use the Perfekt when you speak, but sein, haben and the modal verbs prefer their simple past (Präteritum) even in conversation — saying 'ich bin gewesen' sounds like a book. Learn these five as whole words: sein → war (ich war, du warst, er/sie war, wir waren, ihr wart, sie waren); haben → hatte (ich hatte, du hattest, wir hatten); können → konnte; müssen → musste; wollen → wollte. Notice the modal past drops the umlaut and adds -te: können → konnte, müssen → musste. A modal in the past still sends the main verb to the end as an infinitive: Ich musste im Bett bleiben. Ich konnte nicht aufstehen. Ich wollte zum Arzt gehen. Use war for states and places (Ich war krank. Wir waren in München), hatte for possession and symptoms (Ich hatte Fieber. Sie hatte keine Zeit), and the modal past for ability, duty and wishes that belong to the past. Negation works as before: Ich konnte nicht kommen; Ich hatte keine Zeit.",
+   "examples": [
+    {
+     "target": "Gestern war ich krank und hatte Fieber.",
+     "english": "Yesterday I was ill and had a fever."
+    },
+    {
+     "target": "Wir waren in München und hatten viel Spaß.",
+     "english": "We were in Munich and had a lot of fun."
+    },
+    {
+     "target": "Ich konnte nicht aufstehen.",
+     "english": "I could not get up."
+    },
+    {
+     "target": "Er musste den ganzen Tag im Bett bleiben.",
+     "english": "He had to stay in bed all day."
+    },
+    {
+     "target": "Wir wollten ins Kino gehen, aber wir hatten kein Geld.",
+     "english": "We wanted to go to the cinema, but we had no money."
+    },
+    {
+     "target": "Waren Sie gestern hier?",
+     "english": "Were you here yesterday? (formal)"
+    }
+   ]
+  },
+  "dialogue": [
+   {
+    "speaker": "Lena",
+    "target": "Ben, du warst gestern nicht im Kurs. Warst du krank?",
+    "spoken": "Ben, du warst gestern nich' im Kurs. Warst du krank?",
+    "english": "Ben, you were not in the course yesterday. Were you ill?"
+   },
+   {
+    "speaker": "Ben",
+    "target": "Ja, ich hatte Fieber und musste den ganzen Tag im Bett bleiben.",
+    "spoken": "Ja, ich hatte Fieber und musste den ganzen Tag im Bett bleiben.",
+    "english": "Yes, I had a fever and had to stay in bed all day."
+   },
+   {
+    "speaker": "Lena",
+    "target": "Wolltest du zum Arzt gehen?",
+    "spoken": "Wolltest du zum Arzt gehen?",
+    "english": "Did you want to go to the doctor?"
+   },
+   {
+    "speaker": "Ben",
+    "target": "Ich wollte, aber ich konnte nicht aufstehen.",
+    "spoken": "Ich wollt', aber ich konnt' nich' aufstehn.",
+    "english": "I wanted to, but I could not get up."
+   },
+   {
+    "speaker": "Lena",
+    "target": "Oh nein! Und heute? Geht es dir gut?",
+    "spoken": "Oh nein! Und heute? Geht's dir gut?",
+    "english": "Oh no! And today? Are you feeling well?"
+   },
+   {
+    "speaker": "Ben",
+    "target": "Ja, heute habe ich kein Fieber mehr. Gestern war es wirklich schlimm.",
+    "spoken": "Ja, heute hab' ich kein Fieber mehr. Gestern war's wirklich schlimm.",
+    "english": "Yes, today I have no fever any more. Yesterday it was really bad."
+   },
+   {
+    "speaker": "Lena",
+    "target": "Gut. Ich hatte gestern auch viel Arbeit, aber heute habe ich Zeit für einen Kaffee.",
+    "spoken": "Gut. Ich hatte gestern auch viel Arbeit, aber heute hab' ich Zeit für 'n Kaffee.",
+    "english": "Good. I had a lot of work yesterday too, but today I have time for a coffee."
+   }
+  ],
+  "vocabThemes": [
+   "being ill and feeling better",
+   "war/hatte: states, places and symptoms",
+   "modal past: konnte, musste, wollte",
+   "excuses and explanations: keine Zeit, kein Geld, krank"
+  ],
+  "mission": "Explain a day that went wrong: say where you were (war), what you had (hatte), what you wanted to do (wollte), what you had to do instead (musste) and what you could not do (konnte nicht). Five sentences, spoken aloud twice.",
+  "exercises": [
+   {
+    "type": "fill",
+    "prompt": "Complete: Gestern ___ ich krank und bin zu Hause geblieben. (sein, past)",
+    "answer": "war",
+    "explanation": "sein in the past: ich war. Spoken German prefers war over the Perfekt here."
+   },
+   {
+    "type": "mcq",
+    "prompt": "Choose the correct sentence:",
+    "options": [
+     "Ich hatte gestern keine Zeit.",
+     "Ich habe gestern keine Zeit gehabt war.",
+     "Ich war gestern keine Zeit."
+    ],
+    "answer": "Ich hatte gestern keine Zeit.",
+    "explanation": "haben in the past is hatte: Ich hatte keine Zeit."
+   },
+   {
+    "type": "order",
+    "prompt": "Put in order: bleiben / musste / im Bett / Ben",
+    "answer": "Ben musste im Bett bleiben.",
+    "explanation": "Modal musste in second position, infinitive bleiben at the end."
+   },
+   {
+    "type": "nativeChoice",
+    "prompt": "Your friend asks why you did not come. Which answer sounds natural?",
+    "options": [
+     "Ich konnte nicht kommen, ich war krank.",
+     "Ich kann nicht kommen gestern krank.",
+     "Ich bin nicht kommen gekonnt krank."
+    ],
+    "answer": "Ich konnte nicht kommen, ich war krank.",
+    "explanation": "konnte (past of können) + infinitive, and war for the state."
+   },
+   {
+    "type": "register",
+    "prompt": "Ask your boss politely if she was in the office yesterday:",
+    "options": [
+     "Warst du gestern im Büro?",
+     "Waren Sie gestern im Büro?",
+     "Bist du gestern Büro?"
+    ],
+    "answer": "Waren Sie gestern im Büro?",
+    "explanation": "Formal Sie takes waren, the same form as 'they were'."
+   },
+   {
+    "type": "fill",
+    "prompt": "Complete: Wir ___ ins Kino gehen, aber wir hatten kein Geld. (wollen, past)",
+    "answer": "wollten",
+    "explanation": "wollen in the past: wir wollten; the infinitive gehen goes to the end."
+   }
+  ]
+ },
+ {
+  "slug": "de-a2-11-dative",
+  "level": "A2",
+  "title": "Giving, helping and thanking",
+  "canDo": "I can give things to people, help and thank them, say who something belongs to, and say where I am going to and coming from.",
+  "story": "In the stairwell Lena is carrying a heavy bag for their neighbour Frau Sommer. Ben helps her, and afterwards Lena invites him for coffee at her place to say thank you.",
+  "grammar": {
+   "title": "Dative case: dem/der/den, mir/dir/ihm/ihr, mit/bei/von/zu/nach/aus",
+   "plainEnglish": "The dative answers the question 'to/for whom?' (wem?) — the receiver, not the thing. Articles change: der/das → dem, die → der, and plural die → den plus an -n on the noun if it does not end in -n or -s (den Kindern, den Freunden). Possessives follow the same pattern: meinem Vater, meiner Mutter, meinen Freunden. Pronouns: mir (to me), dir (to you), ihm (to him/it), ihr (to her), uns (to us), euch (to you all), ihnen (to them), Ihnen (to you, formal). Some verbs always take a dative person: helfen (Ich helfe dir), danken (Ich danke Ihnen), gefallen (Das gefällt mir), gehören (Das gehört mir) and gratulieren. With geben/zeigen the person (dative) comes before the thing (accusative): Ich gebe dem Mann das Buch; Ich gebe ihm das Buch. Six prepositions always take the dative: mit (with), bei (at someone's place), von (from/of), zu (to a person or place), nach (to a city/country, after), aus (from/out of): mit dem Bus, bei meiner Schwester, von Ben, zu Frau Sommer, nach Hamburg, aus München. Short forms you will hear constantly: zum (zu dem), zur (zu der), beim (bei dem), vom (von dem).",
+   "examples": [
+    {
+     "target": "Kannst du mir helfen? Die Tasche ist schwer.",
+     "english": "Can you help me? The bag is heavy."
+    },
+    {
+     "target": "Ich helfe dir gern. Wem gehört die Tasche?",
+     "english": "I am happy to help you. Who does the bag belong to?"
+    },
+    {
+     "target": "Sie gehört Frau Sommer. Ich bringe sie ihr.",
+     "english": "It belongs to Mrs Sommer. I am taking it to her."
+    },
+    {
+     "target": "Ich gebe dem Kind einen Apfel.",
+     "english": "I give the child an apple."
+    },
+    {
+     "target": "Ben fährt mit dem Bus zur Arbeit.",
+     "english": "Ben goes to work by bus."
+    },
+    {
+     "target": "Am Wochenende besuchen wir meine Eltern in München und kommen am Sonntag aus München zurück.",
+     "english": "At the weekend we visit my parents in Munich and come back from Munich on Sunday."
+    }
+   ]
+  },
+  "dialogue": [
+   {
+    "speaker": "Lena",
+    "target": "Ben, kannst du mir helfen? Die Tasche ist sehr schwer.",
+    "spoken": "Ben, kannst du mir mal helfen? Die Tasche ist echt schwer.",
+    "english": "Ben, can you help me? The bag is very heavy."
+   },
+   {
+    "speaker": "Ben",
+    "target": "Klar, ich helfe dir. Wem gehört die Tasche?",
+    "spoken": "Klar, ich helfe dir. Wem gehört die Tasche?",
+    "english": "Sure, I'll help you. Who does the bag belong to?"
+   },
+   {
+    "speaker": "Lena",
+    "target": "Sie gehört Frau Sommer. Ich bringe sie ihr nach oben.",
+    "spoken": "Sie gehört Frau Sommer. Ich bring' sie ihr nach oben.",
+    "english": "It belongs to Mrs Sommer. I'm taking it up to her."
+   },
+   {
+    "speaker": "Ben",
+    "target": "Ich komme mit dir zu ihr. Zusammen geht es leicht.",
+    "spoken": "Ich komm' mit dir zu ihr. Zusammen geht's leicht.",
+    "english": "I'll come with you to her place. Together it's easy."
+   },
+   {
+    "speaker": "Lena",
+    "target": "Danke dir! Danach gehen wir zu mir und trinken Kaffee.",
+    "spoken": "Danke dir! Danach gehn wir zu mir und trinken Kaffee.",
+    "english": "Thanks! Afterwards we'll go to my place and drink coffee."
+   },
+   {
+    "speaker": "Ben",
+    "target": "Gern. Bei dir gibt es immer Kuchen, oder?",
+    "spoken": "Gern. Bei dir gibt's immer Kuchen, oder?",
+    "english": "Gladly. At your place there's always cake, right?"
+   },
+   {
+    "speaker": "Lena",
+    "target": "Ja! Ich habe gestern einen Kuchen von meiner Mutter bekommen.",
+    "spoken": "Ja! Ich hab' gestern 'n Kuchen von meiner Mutter bekommen.",
+    "english": "Yes! I got a cake from my mother yesterday."
+   }
+  ],
+  "vocabThemes": [
+   "helping, thanking and giving: helfen, danken, geben, zeigen",
+   "dative pronouns: mir, dir, ihm, ihr, uns, euch, ihnen",
+   "prepositions with dative: mit, bei, von, zu, nach, aus",
+   "at someone's place: bei mir, bei dir, zu mir, zu ihr"
+  ],
+  "mission": "Play a giving scene: give three imaginary things to three people (Ich gebe meiner Mutter ..., Ich gebe ihm ..., Ich gebe dir ...), thank someone (Ich danke dir/Ihnen), and say who three things in your room belong to (Das gehört mir/meiner Schwester).",
+  "exercises": [
+   {
+    "type": "fill",
+    "prompt": "Complete: Ich gebe ___ Kind einen Apfel. (das Kind, dative)",
+    "answer": "dem",
+    "explanation": "The receiver is dative: das → dem. The thing (einen Apfel) stays accusative."
+   },
+   {
+    "type": "mcq",
+    "prompt": "Choose the correct sentence:",
+    "options": [
+     "Ich helfe dich.",
+     "Ich helfe dir.",
+     "Ich helfe du."
+    ],
+    "answer": "Ich helfe dir.",
+    "explanation": "helfen always takes the dative person: dir, not dich."
+   },
+   {
+    "type": "order",
+    "prompt": "Put in order: das Buch / Ich / ihm / gebe",
+    "answer": "Ich gebe ihm das Buch.",
+    "explanation": "Person (dative ihm) before thing (accusative das Buch)."
+   },
+   {
+    "type": "fill",
+    "prompt": "Complete with the short form: Ben fährt mit dem Bus ___ Arbeit. (zu der)",
+    "answer": "zur",
+    "explanation": "zu + der (die Arbeit, dative) contracts to zur."
+   },
+   {
+    "type": "nativeChoice",
+    "prompt": "A friend helped you carry your bag. What do you say?",
+    "options": [
+     "Ich danke dich!",
+     "Danke dir!",
+     "Danke du!"
+    ],
+    "answer": "Danke dir!",
+    "explanation": "danken takes the dative: Danke dir! (formal: Danke Ihnen!)."
+   },
+   {
+    "type": "mcq",
+    "prompt": "'Am Sonntag bin ich bei meiner Schwester' means:",
+    "options": [
+     "On Sunday I am at my sister's place.",
+     "On Sunday I am going to my sister.",
+     "On Sunday my sister is at my place."
+    ],
+    "answer": "On Sunday I am at my sister's place.",
+    "explanation": "bei + dative (meiner Schwester) = at someone's place; zu would be movement towards."
+   }
+  ]
+ },
+ {
+  "slug": "de-a2-12-two-way-prepositions",
+  "level": "A2",
+  "title": "At home: where things are and where they go",
+  "canDo": "I can say where things are in a room and where I am putting them, and describe my home.",
+  "story": "Lena is rearranging her flat before her family visits. Ben helps her move the sofa, the table and a picture — and every sentence needs a decision: is it already there, or is it going there?",
+  "grammar": {
+   "title": "Two-way prepositions in/an/auf: wo? (dative) or wohin? (accusative)",
+   "plainEnglish": "Three prepositions you already know can take two cases, and the case tells the story. Ask wo? (where is it, no movement) and use the dative: Das Buch liegt auf dem Tisch. Das Bild hängt an der Wand. Lena ist in der Küche. Ask wohin? (where to, movement towards a goal) and use the accusative: Ich lege das Buch auf den Tisch. Ich hänge das Bild an die Wand. Ben geht in die Küche. Verb pairs help you: liegen (to lie) vs. legen (to lay/put), stehen (to stand) vs. stellen (to put upright), hängen (to hang, state) vs. hängen (to hang up, movement) — the case after the preposition shows which meaning you want. Learn the short forms: im = in dem (im Garten, im Bett), am = an dem (am Fenster, am Tisch), ins = in das (ins Bett, ins Kino), ans = an das (ans Fenster). The same wo/wohin logic also works for über, unter, vor, hinter, neben and zwischen, which you will meet in descriptions of rooms: Der Stuhl steht neben dem Tisch; Ich stelle den Stuhl neben den Tisch.",
+   "examples": [
+    {
+     "target": "Das Sofa steht am Fenster.",
+     "english": "The sofa is by the window. (wo? → dative)"
+    },
+    {
+     "target": "Ich stelle den Tisch in die Küche.",
+     "english": "I am putting the table into the kitchen. (wohin? → accusative)"
+    },
+    {
+     "target": "Die Lampe steht auf dem Tisch.",
+     "english": "The lamp is on the table."
+    },
+    {
+     "target": "Stell die Lampe bitte auf den Tisch.",
+     "english": "Put the lamp on the table, please."
+    },
+    {
+     "target": "Das Bild hängt an der Wand.",
+     "english": "The picture is hanging on the wall."
+    },
+    {
+     "target": "Häng das Bild bitte hier an die Wand.",
+     "english": "Hang the picture here on the wall, please."
+    }
+   ]
+  },
+  "dialogue": [
+   {
+    "speaker": "Ben",
+    "target": "Wo steht das Sofa jetzt, Lena?",
+    "spoken": "Wo steht'n das Sofa jetzt, Lena?",
+    "english": "Where is the sofa now, Lena?"
+   },
+   {
+    "speaker": "Lena",
+    "target": "Es steht am Fenster. Und den Tisch stellen wir in die Küche.",
+    "spoken": "Es steht am Fenster. Und den Tisch stell'n wir in die Küche.",
+    "english": "It's by the window. And we'll put the table in the kitchen."
+   },
+   {
+    "speaker": "Ben",
+    "target": "Gut. Wo ist die Lampe?",
+    "spoken": "Gut. Wo ist die Lampe?",
+    "english": "Good. Where is the lamp?"
+   },
+   {
+    "speaker": "Lena",
+    "target": "Sie steht noch auf dem Boden. Stell sie bitte auf den Tisch.",
+    "spoken": "Sie steht noch auf'm Boden. Stell sie bitte auf'n Tisch.",
+    "english": "It's still on the floor. Put it on the table, please."
+   },
+   {
+    "speaker": "Ben",
+    "target": "Und das Bild? Es hängt noch an der Wand.",
+    "spoken": "Und das Bild? Es hängt noch an der Wand.",
+    "english": "And the picture? It's still hanging on the wall."
+   },
+   {
+    "speaker": "Lena",
+    "target": "Häng es bitte hier an die Wand, neben das Fenster.",
+    "spoken": "Häng's bitte hier an die Wand, neben's Fenster.",
+    "english": "Hang it here on the wall, please, next to the window."
+   },
+   {
+    "speaker": "Ben",
+    "target": "Fertig! Jetzt ist alles an seinem Platz — und ich brauche einen Kaffee.",
+    "spoken": "Fertig! Jetzt ist alles an seinem Platz — und ich brauch' 'n Kaffee.",
+    "english": "Done! Now everything is in its place — and I need a coffee."
+   }
+  ],
+  "vocabThemes": [
+   "rooms and furniture: Sofa, Tisch, Lampe, Bild, Fenster, Wand",
+   "position verbs: liegen, stehen, hängen",
+   "putting verbs: legen, stellen, hängen",
+   "wo/wohin with in, an, auf and short forms im, am, ins, ans"
+  ],
+  "mission": "Describe your room in eight sentences: say where five things are (wo? + dative: auf dem Tisch, an der Wand, im Regal) and where you put three things when you tidy up (wohin? + accusative: auf den Tisch, in den Schrank).",
+  "exercises": [
+   {
+    "type": "fill",
+    "prompt": "Complete: Das Buch liegt auf ___ Tisch. (der Tisch — wo?)",
+    "answer": "dem",
+    "explanation": "No movement, wo? → dative: auf dem Tisch."
+   },
+   {
+    "type": "fill",
+    "prompt": "Complete: Ich lege das Buch auf ___ Tisch. (der Tisch — wohin?)",
+    "answer": "den",
+    "explanation": "Movement towards a goal, wohin? → accusative: auf den Tisch."
+   },
+   {
+    "type": "mcq",
+    "prompt": "Choose the correct sentence:",
+    "options": [
+     "Ben geht in der Küche.",
+     "Ben geht in die Küche.",
+     "Ben geht in dem Küche."
+    ],
+    "answer": "Ben geht in die Küche.",
+    "explanation": "gehen into a room is wohin? → accusative: in die Küche. In der Küche would mean he is already there."
+   },
+   {
+    "type": "order",
+    "prompt": "Put in order: auf den Tisch / die Lampe / stellt / Lena",
+    "answer": "Lena stellt die Lampe auf den Tisch.",
+    "explanation": "stellen (putting) + wohin? → accusative auf den Tisch."
+   },
+   {
+    "type": "fill",
+    "prompt": "Complete with the short form: Das Sofa steht ___ Fenster. (an dem)",
+    "answer": "am",
+    "explanation": "an + dem contracts to am: am Fenster (wo? → dative)."
+   },
+   {
+    "type": "nativeChoice",
+    "prompt": "You want Ben to hang the picture on the wall. What do you say?",
+    "options": [
+     "Das Bild hängt an der Wand.",
+     "Häng das Bild bitte an die Wand.",
+     "Das Bild ist Wand an."
+    ],
+    "answer": "Häng das Bild bitte an die Wand.",
+    "explanation": "Hanging it up is movement (wohin?) → accusative an die Wand; an der Wand describes where it already hangs."
+   }
+  ]
+ },
+ {
+  "slug": "de-a2-13-adjectives-comparative",
+  "level": "A2",
+  "title": "Describing and comparing",
+  "canDo": "I can describe things with adjectives and compare people, places and prices: bigger than, the biggest, better, most of all.",
+  "story": "Lena needs a new bicycle for a trip with Ben. In the shop they compare colours, sizes and prices — and Ben has strong opinions about which bike is best.",
+  "grammar": {
+   "title": "Adjective endings (intro) and comparative/superlative: größer als, am größten",
+   "plainEnglish": "When an adjective stands directly before a noun, it takes an ending. After ein/eine (nominative): ein großer Mann, eine große Stadt, ein großes Haus — the ending copies the gender signal (großer/große/großes). In the accusative only the masculine changes: einen großen Mann, but eine große Stadt, ein großes Haus. After der/die/das the ending is simply -e in the nominative (der große Mann, die große Stadt, das große Haus) and -en for masculine accusative (den großen Mann). After sein there is no ending at all: Berlin ist groß. To compare, add -er and use als (than): Berlin ist größer als München; Dieses Fahrrad ist billiger als das rote Fahrrad. Many short adjectives add an umlaut: alt → älter, lang → länger, groß → größer. The superlative is am + adjective + -sten: am größten, am billigsten, am schnellsten; before a noun it is der/die/das größte. Three irregulars to memorise: gut → besser → am besten; viel → mehr → am meisten; gern → lieber → am liebsten (Ich fahre lieber mit dem Fahrrad).",
+   "examples": [
+    {
+     "target": "Lena kauft ein neues Fahrrad.",
+     "english": "Lena is buying a new bicycle. (ein + neuter: -es)"
+    },
+    {
+     "target": "Sie sucht einen großen Tisch für die Küche.",
+     "english": "She is looking for a big table for the kitchen. (einen + masculine accusative: -en)"
+    },
+    {
+     "target": "Das ist eine kleine, ruhige Wohnung.",
+     "english": "That is a small, quiet flat. (eine + feminine: -e)"
+    },
+    {
+     "target": "Berlin ist größer als München.",
+     "english": "Berlin is bigger than Munich."
+    },
+    {
+     "target": "Dieses Fahrrad ist am billigsten.",
+     "english": "This bicycle is the cheapest."
+    },
+    {
+     "target": "Ich fahre lieber mit dem Fahrrad als mit dem Bus.",
+     "english": "I prefer cycling to taking the bus."
+    }
+   ]
+  },
+  "dialogue": [
+   {
+    "speaker": "Lena",
+    "target": "Ich brauche ein neues Fahrrad für unsere Reise.",
+    "spoken": "Ich brauch' 'n neues Fahrrad für unsere Reise.",
+    "english": "I need a new bicycle for our trip."
+   },
+   {
+    "speaker": "Ben",
+    "target": "Das rote Fahrrad ist schön, aber es ist teurer als das blaue Fahrrad.",
+    "spoken": "Das rote Fahrrad ist schön, aber es ist teurer als das blaue.",
+    "english": "The red bicycle is nice, but it is more expensive than the blue one."
+   },
+   {
+    "speaker": "Lena",
+    "target": "Das blaue Fahrrad ist kleiner. Ich brauche ein großes Fahrrad.",
+    "spoken": "Das blaue ist kleiner. Ich brauch' 'n großes Fahrrad.",
+    "english": "The blue one is smaller. I need a big bicycle."
+   },
+   {
+    "speaker": "Ben",
+    "target": "Dann nimm das schwarze Fahrrad. Es ist am größten und nicht so teuer.",
+    "spoken": "Dann nimm das schwarze. Es ist am größten und nich' so teuer.",
+    "english": "Then take the black one. It is the biggest and not so expensive."
+   },
+   {
+    "speaker": "Lena",
+    "target": "Ja, und die Farbe gefällt mir am besten.",
+    "spoken": "Ja, und die Farbe gefällt mir am besten.",
+    "english": "Yes, and I like the colour best of all."
+   },
+   {
+    "speaker": "Ben",
+    "target": "Fährst du lieber mit dem Fahrrad oder mit dem Zug nach Hamburg?",
+    "spoken": "Fährst du lieber mit'm Fahrrad oder mit'm Zug nach Hamburg?",
+    "english": "Do you prefer going to Hamburg by bike or by train?"
+   },
+   {
+    "speaker": "Lena",
+    "target": "Mit dem Zug ist es schneller. Aber in Hamburg fahre ich am liebsten mit dem Fahrrad.",
+    "spoken": "Mit'm Zug ist es schneller. Aber in Hamburg fahr' ich am liebsten mit'm Fahrrad.",
+    "english": "By train it's faster. But in Hamburg I like cycling best."
+   }
+  ],
+  "vocabThemes": [
+   "colours and describing things: neu, groß, klein, teuer, billig",
+   "comparing prices and sizes: größer als, billiger als",
+   "superlatives: am größten, am besten, am liebsten",
+   "shopping for a bicycle, clothes and furniture"
+  ],
+  "mission": "Compare three real things — three cities, three phones or three foods. Say which is bigger/better/cheaper than the others (größer als), which is the best (am besten), and which you prefer (lieber / am liebsten). Six sentences minimum.",
+  "exercises": [
+   {
+    "type": "fill",
+    "prompt": "Complete the adjective ending: Lena sucht einen groß___ Tisch. (der Tisch, accusative)",
+    "answer": "en",
+    "explanation": "einen + masculine accusative adjective takes -en: einen großen Tisch."
+   },
+   {
+    "type": "mcq",
+    "prompt": "Choose the correct sentence:",
+    "options": [
+     "Das ist eine kleine Wohnung.",
+     "Das ist ein kleine Wohnung.",
+     "Das ist eine kleiner Wohnung."
+    ],
+    "answer": "Das ist eine kleine Wohnung.",
+    "explanation": "eine + feminine noun (die Wohnung): adjective ending -e, kleine."
+   },
+   {
+    "type": "fill",
+    "prompt": "Complete: Berlin ist ___ als München. (groß, comparative)",
+    "answer": "größer",
+    "explanation": "Comparative of groß is größer (with umlaut), followed by als."
+   },
+   {
+    "type": "mcq",
+    "prompt": "Choose the correct superlative: Dieses Fahrrad ist ___.",
+    "options": [
+     "am billigsten",
+     "am billiger",
+     "der billig als"
+    ],
+    "answer": "am billigsten",
+    "explanation": "Superlative after sein: am + adjective + -sten → am billigsten."
+   },
+   {
+    "type": "order",
+    "prompt": "Put in order: als / schneller / Der Zug / ist / das Fahrrad",
+    "answer": "Der Zug ist schneller als das Fahrrad.",
+    "explanation": "Comparative schneller + als + the thing you compare with."
+   },
+   {
+    "type": "nativeChoice",
+    "prompt": "How do you say you prefer tea to coffee?",
+    "options": [
+     "Ich trinke lieber Tee als Kaffee.",
+     "Ich trinke am lieber Tee Kaffee.",
+     "Ich trinke Tee gernsten als Kaffee."
+    ],
+    "answer": "Ich trinke lieber Tee als Kaffee.",
+    "explanation": "gern → lieber (prefer) → am liebsten (most of all): lieber Tee als Kaffee."
+   }
+  ]
+ },
+ {
+  "slug": "de-a2-14-subordinate-clauses",
+  "level": "A2",
+  "title": "Reasons, opinions and plans",
+  "canDo": "I can give reasons, say my opinion, and talk about plans and conditions with weil, dass, wenn, deshalb and trotzdem.",
+  "story": "Lena and Ben are planning their trip to Hamburg, Ben's home city. Lena explains why she learns German every day, Ben tells her what he thinks of her German, and even rain cannot stop their walk.",
+  "grammar": {
+   "title": "Subordinate clauses weil/dass/wenn (verb-final) + deshalb/trotzdem",
+   "plainEnglish": "weil (because), dass (that) and wenn (when/if) start a subordinate clause, and in that clause the conjugated verb goes to the very end, after a comma: Ich lerne Deutsch, weil ich in Berlin arbeiten möchte. Ich finde, dass dein Deutsch schon sehr gut ist. Wenn ich Zeit habe, übe ich mit dir. With a modal or separable verb, the conjugated part is last: weil ich früh aufstehen muss. In relaxed speech you will often hear weil with normal word order ('weil ich bin müde') — understand it, but in exams and writing always use the verb-final form. deshalb (therefore/that's why) and trotzdem (nevertheless) work the opposite way: they start a main clause, so the verb comes right after them, in second position: Es regnet, trotzdem gehen wir spazieren. Ich bin müde, deshalb gehe ich früh ins Bett. Think of it as two families: weil/dass/wenn push the verb to the end; deshalb/trotzdem pull the verb next to them.",
+   "examples": [
+    {
+     "target": "Ich lerne jeden Tag Deutsch, weil ich in Berlin arbeiten möchte.",
+     "english": "I learn German every day because I want to work in Berlin."
+    },
+    {
+     "target": "Ben bleibt zu Hause, weil er krank ist.",
+     "english": "Ben is staying at home because he is ill."
+    },
+    {
+     "target": "Ich finde, dass Berlin eine schöne Stadt ist.",
+     "english": "I think Berlin is a beautiful city."
+    },
+    {
+     "target": "Wenn ich Zeit habe, übe ich mit dir.",
+     "english": "When I have time, I practise with you."
+    },
+    {
+     "target": "Es regnet heute, trotzdem gehen wir spazieren.",
+     "english": "It is raining today; nevertheless we are going for a walk."
+    },
+    {
+     "target": "Ich bin müde, deshalb gehe ich früh ins Bett.",
+     "english": "I am tired, so I am going to bed early."
+    }
+   ]
+  },
+  "dialogue": [
+   {
+    "speaker": "Ben",
+    "target": "Warum lernst du jeden Tag Deutsch, Lena?",
+    "spoken": "Warum lernst du jeden Tag Deutsch, Lena?",
+    "english": "Why do you learn German every day, Lena?"
+   },
+   {
+    "speaker": "Lena",
+    "target": "Weil ich in Berlin arbeiten möchte. Und weil ich hier wohne!",
+    "spoken": "Weil ich in Berlin arbeiten möchte. Und weil ich hier wohne!",
+    "english": "Because I want to work in Berlin. And because I live here!"
+   },
+   {
+    "speaker": "Ben",
+    "target": "Ich finde, dass dein Deutsch schon sehr gut ist.",
+    "spoken": "Ich finde, dass dein Deutsch schon echt gut ist.",
+    "english": "I think your German is already very good."
+   },
+   {
+    "speaker": "Lena",
+    "target": "Danke! Wenn ich Zeit habe, übe ich jeden Abend.",
+    "spoken": "Danke! Wenn ich Zeit hab', üb' ich jeden Abend.",
+    "english": "Thanks! When I have time, I practise every evening."
+   },
+   {
+    "speaker": "Ben",
+    "target": "Es regnet heute. Gehen wir trotzdem spazieren?",
+    "spoken": "Es regnet heute. Gehn wir trotzdem spazieren?",
+    "english": "It's raining today. Shall we go for a walk anyway?"
+   },
+   {
+    "speaker": "Lena",
+    "target": "Ja! Deshalb nehme ich einen Schirm mit.",
+    "spoken": "Ja! Deshalb nehm' ich 'n Schirm mit.",
+    "english": "Yes! That's why I'm taking an umbrella."
+   },
+   {
+    "speaker": "Ben",
+    "target": "Gut. Und wenn das Wetter besser ist, fahren wir nach Hamburg.",
+    "spoken": "Gut. Und wenn das Wetter besser ist, fahr'n wir nach Hamburg.",
+    "english": "Good. And when the weather is better, we'll go to Hamburg."
+   }
+  ],
+  "vocabThemes": [
+   "reasons and explanations with weil",
+   "opinions: Ich finde/denke/glaube, dass ...",
+   "plans and conditions with wenn",
+   "connectors deshalb (therefore) and trotzdem (nevertheless)"
+  ],
+  "mission": "Give your opinion and your reasons: say three things you think (Ich finde, dass ...), two reasons why you learn German (weil ...), one plan for good weather (Wenn ..., dann ...), and one thing you do despite a problem (trotzdem).",
+  "exercises": [
+   {
+    "type": "order",
+    "prompt": "Put in order: weil / krank / Ben / ist / zu Hause / bleibt / er",
+    "answer": "Ben bleibt zu Hause, weil er krank ist.",
+    "explanation": "After weil the verb goes to the end: weil er krank ist."
+   },
+   {
+    "type": "fill",
+    "prompt": "Complete: Ich finde, ___ Berlin eine schöne Stadt ist.",
+    "answer": "dass",
+    "explanation": "Opinions use dass, and the verb ist goes to the end of the clause."
+   },
+   {
+    "type": "mcq",
+    "prompt": "Choose the correct sentence:",
+    "options": [
+     "Wenn ich habe Zeit, übe ich.",
+     "Wenn ich Zeit habe, übe ich.",
+     "Wenn habe ich Zeit, übe ich."
+    ],
+    "answer": "Wenn ich Zeit habe, übe ich.",
+    "explanation": "In a wenn-clause the verb (habe) is final; the main clause then starts with the verb (übe ich)."
+   },
+   {
+    "type": "fill",
+    "prompt": "Complete with deshalb or trotzdem: Es regnet, ___ gehen wir spazieren.",
+    "answer": "trotzdem",
+    "explanation": "Rain is a problem, but they go anyway: trotzdem (nevertheless), with the verb right after it."
+   },
+   {
+    "type": "nativeChoice",
+    "prompt": "Which is the exam-safe way to give a reason?",
+    "options": [
+     "Ich bleibe zu Hause, weil ich müde bin.",
+     "Ich bleibe zu Hause, weil ich bin müde.",
+     "Ich bleibe zu Hause, weil müde ich bin."
+    ],
+    "answer": "Ich bleibe zu Hause, weil ich müde bin.",
+    "explanation": "You may hear 'weil ich bin müde' in casual speech, but the correct written/exam form puts bin at the end."
+   },
+   {
+    "type": "mcq",
+    "prompt": "'Ich bin müde, deshalb gehe ich früh ins Bett' means:",
+    "options": [
+     "I am tired, so I am going to bed early.",
+     "I am tired, but I am not going to bed.",
+     "I go to bed early when I am not tired."
+    ],
+    "answer": "I am tired, so I am going to bed early.",
+    "explanation": "deshalb = therefore/that's why, and the verb gehe comes directly after it."
+   }
+  ]
+ },
+ {
+  "slug": "de-a2-15-reflexive-verbs",
+  "level": "A2",
+  "title": "Feelings, interests and memories",
+  "canDo": "I can talk about feelings, interests and memories, and use common verb + preposition combinations correctly.",
+  "story": "The Hamburg trip is booked. Lena is looking forward to it, Ben asks about her interests, and she remembers her first day in Berlin — nervous, new, and helped by a friendly neighbour.",
+  "grammar": {
+   "title": "Reflexive verbs (sich freuen, sich interessieren für, sich erinnern an) + verbs with prepositions",
+   "plainEnglish": "Reflexive verbs carry a little pronoun that points back at the subject: ich → mich, du → dich, er/sie/es → sich, wir → uns, ihr → euch, sie/Sie → sich. The pronoun sits right after the conjugated verb: Ich freue mich. Freust du dich? Wir beeilen uns. Many reflexive verbs come with a fixed preposition that you must learn as one team, including its case: sich freuen auf + accusative (looking forward to something in the future), sich freuen über + accusative (happy about something now or past), sich interessieren für + accusative, sich erinnern an + accusative. The same teamwork applies to non-reflexive verbs with prepositions: warten auf + accusative (Ich warte auf den Bus), denken an + accusative, sprechen über + accusative, träumen von + dative. Never translate the preposition from English — learn the whole chunk: 'sich interessieren für Geschichte' is one building block. Useful reflexives for everyday life: sich fühlen (to feel), sich treffen mit + dative (to meet someone), sich beeilen (to hurry), sich setzen (to sit down). When the thing is already known, German often replaces preposition + it with a da-word: Darüber freue ich mich (I am happy about that), Darauf warte ich (I am waiting for that).",
+   "examples": [
+    {
+     "target": "Ich freue mich auf unsere Reise nach Hamburg.",
+     "english": "I am looking forward to our trip to Hamburg. (future → auf)"
+    },
+    {
+     "target": "Lena freut sich über das Geschenk.",
+     "english": "Lena is happy about the present. (now → über)"
+    },
+    {
+     "target": "Interessierst du dich für Geschichte?",
+     "english": "Are you interested in history?"
+    },
+    {
+     "target": "Ich erinnere mich an meinen ersten Tag in Berlin.",
+     "english": "I remember my first day in Berlin."
+    },
+    {
+     "target": "Wir warten auf den Zug.",
+     "english": "We are waiting for the train. (warten auf + accusative)"
+    },
+    {
+     "target": "Ben trifft sich heute mit Lena.",
+     "english": "Ben is meeting Lena today."
+    }
+   ]
+  },
+  "dialogue": [
+   {
+    "speaker": "Lena",
+    "target": "Ich freue mich so auf unsere Reise nach Hamburg!",
+    "spoken": "Ich freu' mich so auf unsere Reise nach Hamburg!",
+    "english": "I'm so looking forward to our trip to Hamburg!"
+   },
+   {
+    "speaker": "Ben",
+    "target": "Ich mich auch! Interessierst du dich für Geschichte?",
+    "spoken": "Ich mich auch! Interessierst du dich für Geschichte?",
+    "english": "Me too! Are you interested in history?"
+   },
+   {
+    "speaker": "Lena",
+    "target": "Ja, sehr. Und ich erinnere mich an meinen ersten Tag in Berlin.",
+    "spoken": "Ja, sehr. Und ich erinner' mich an meinen ersten Tag in Berlin.",
+    "english": "Yes, very much. And I remember my first day in Berlin."
+   },
+   {
+    "speaker": "Ben",
+    "target": "Erzähl mal! Wie hast du dich gefühlt?",
+    "spoken": "Erzähl mal! Wie hast du dich gefühlt?",
+    "english": "Tell me! How did you feel?"
+   },
+   {
+    "speaker": "Lena",
+    "target": "Ich war nervös, aber du hast mir geholfen. Darüber freue ich mich noch heute.",
+    "spoken": "Ich war nervös, aber du hast mir geholfen. Darüber freu' ich mich noch heute.",
+    "english": "I was nervous, but you helped me. I'm still happy about that today."
+   },
+   {
+    "speaker": "Ben",
+    "target": "Und jetzt sprichst du so gut Deutsch. Aber wir müssen uns beeilen!",
+    "spoken": "Und jetzt sprichst du so gut Deutsch. Aber wir müssen uns beeilen!",
+    "english": "And now you speak German so well. But we have to hurry!"
+   },
+   {
+    "speaker": "Lena",
+    "target": "Stimmt, der Zug wartet nicht auf uns. Los geht es!",
+    "spoken": "Stimmt, der Zug wartet nich' auf uns. Los geht's!",
+    "english": "True, the train won't wait for us. Let's go!"
+   }
+  ],
+  "vocabThemes": [
+   "feelings: sich freuen, sich fühlen, nervös, glücklich",
+   "interests and hobbies: sich interessieren für",
+   "memories: sich erinnern an, der erste Tag",
+   "verb + preposition teams: warten auf, sprechen über, träumen von"
+  ],
+  "mission": "Talk about yourself for one minute: one thing you are looking forward to (sich freuen auf), one thing you are happy about (sich freuen über), one interest (sich interessieren für), one memory (sich erinnern an) and one dream (träumen von).",
+  "exercises": [
+   {
+    "type": "fill",
+    "prompt": "Complete: Ich freue ___ auf das Wochenende.",
+    "answer": "mich",
+    "explanation": "Reflexive pronoun for ich is mich: Ich freue mich."
+   },
+   {
+    "type": "mcq",
+    "prompt": "Choose the correct sentence:",
+    "options": [
+     "Interessierst du sich für Musik?",
+     "Interessierst du dich für Musik?",
+     "Interessierst du mir für Musik?"
+    ],
+    "answer": "Interessierst du dich für Musik?",
+    "explanation": "du takes dich, and sich interessieren always teams up with für + accusative."
+   },
+   {
+    "type": "order",
+    "prompt": "Put in order: an meinen ersten Tag / erinnere / Ich / mich",
+    "answer": "Ich erinnere mich an meinen ersten Tag.",
+    "explanation": "Reflexive mich after the verb; sich erinnern an + accusative."
+   },
+   {
+    "type": "fill",
+    "prompt": "Complete with auf or über: Morgen ist mein Geburtstag. Ich freue mich ___ die Party.",
+    "answer": "auf",
+    "explanation": "Looking forward to a future event: sich freuen auf. über is for something now or past."
+   },
+   {
+    "type": "nativeChoice",
+    "prompt": "You are at the station. How do you say you are waiting for the train?",
+    "options": [
+     "Ich warte für den Zug.",
+     "Ich warte auf den Zug.",
+     "Ich warte den Zug."
+    ],
+    "answer": "Ich warte auf den Zug.",
+    "explanation": "warten teams up with auf + accusative — never translate 'for' as für here."
+   },
+   {
+    "type": "mcq",
+    "prompt": "'Wir müssen uns beeilen' means:",
+    "options": [
+     "We have to hurry.",
+     "We have to sit down.",
+     "We have to meet."
+    ],
+    "answer": "We have to hurry.",
+    "explanation": "sich beeilen = to hurry; wir takes the reflexive pronoun uns."
+   }
+  ]
+ },
+ {
+  "slug": "de-a2-16-review",
+  "level": "A2",
+  "title": "A2 review and mock test",
+  "canDo": "I can handle A2 exam-style tasks: understand short announcements and messages, write a short message, and plan something together in speaking.",
+  "story": "On the train to Hamburg, Lena and Ben play exam: Ben reads announcements and messages aloud, Lena answers, writes a message to Frau Sommer, and together they plan their first day in Hamburg. Lena is ready for the real A2 test.",
+  "grammar": {
+   "title": "Review: A2 can-dos and Goethe-style mock tasks",
+   "plainEnglish": "A2 means you can handle everyday life in German, and the Goethe-Zertifikat A2 tests it in four parts. Hören (listening): short announcements, messages and conversations — listen for who, where, when and how much. Lesen (reading): notices, messages, emails and short articles — find the key information, do not translate every word. Schreiben (writing): a short message (SMS) and a short email, about 40 words each, with greeting, three content points and a friendly closing. Sprechen (speaking): ask and answer questions about yourself, talk briefly about a topic, and plan something together with your partner (machen wir ...? / Ich schlage vor, dass ...). Your A2 grammar toolkit: Perfekt for the spoken past, war/hatte/konnte/musste/wollte, dative with helfen/geben and mit/bei/von/zu/nach/aus, wo/wohin with in/an/auf, adjective endings and comparisons (größer als, am größten), weil/dass/wenn with the verb at the end, deshalb/trotzdem, and reflexive verbs with their prepositions. In the mock below, work like in the exam: read or listen once, answer, then check.",
+   "examples": [
+    {
+     "target": "Achtung: Der Zug nach Hamburg fährt heute von Gleis 5 ab.",
+     "english": "Attention: the train to Hamburg departs from platform 5 today. (listening announcement)"
+    },
+    {
+     "target": "Liebe Frau Sommer, vielen Dank für Ihre Hilfe. Ich komme am Sonntag zurück.",
+     "english": "Dear Mrs Sommer, thank you very much for your help. I am coming back on Sunday. (writing)"
+    },
+    {
+     "target": "Ich schlage vor, dass wir zuerst ins Museum gehen.",
+     "english": "I suggest that we go to the museum first. (speaking: planning together)"
+    },
+    {
+     "target": "Gestern sind wir in Hamburg angekommen, weil der Zug pünktlich war.",
+     "english": "Yesterday we arrived in Hamburg because the train was on time."
+    },
+    {
+     "target": "Hamburg ist kleiner als Berlin, aber der Hafen gefällt mir am besten.",
+     "english": "Hamburg is smaller than Berlin, but I like the harbour best."
+    },
+    {
+     "target": "Könnten Sie mir bitte helfen?",
+     "english": "Could you help me, please? (polite formal request)"
+    }
+   ]
+  },
+  "dialogue": [
+   {
+    "speaker": "Ben",
+    "target": "Mock-Test, Lena! Hör zu: Der Zug nach Hamburg fährt von Gleis fünf ab.",
+    "spoken": "Mock-Test, Lena! Hör zu: Der Zug nach Hamburg fährt von Gleis fünf ab.",
+    "english": "Mock test, Lena! Listen: the train to Hamburg departs from platform five."
+   },
+   {
+    "speaker": "Lena",
+    "target": "Gleis fünf, verstanden. Und gestern war der Zug noch auf Gleis drei.",
+    "spoken": "Gleis fünf, verstanden. Und gestern war der Zug noch auf Gleis drei.",
+    "english": "Platform five, understood. And yesterday the train was still on platform three."
+   },
+   {
+    "speaker": "Ben",
+    "target": "Gut. Jetzt schreiben: Schreib Frau Sommer eine kurze Nachricht.",
+    "spoken": "Gut. Jetzt schreiben: Schreib Frau Sommer 'ne kurze Nachricht.",
+    "english": "Good. Now writing: write Mrs Sommer a short message."
+   },
+   {
+    "speaker": "Lena",
+    "target": "Liebe Frau Sommer, ich bin in Hamburg angekommen. Vielen Dank für Ihre Hilfe!",
+    "spoken": "Liebe Frau Sommer, ich bin in Hamburg angekommen. Vielen Dank für Ihre Hilfe!",
+    "english": "Dear Mrs Sommer, I have arrived in Hamburg. Thank you very much for your help!"
+   },
+   {
+    "speaker": "Ben",
+    "target": "Perfekt. Und jetzt planen wir zusammen: Was machen wir morgen?",
+    "spoken": "Perfekt. Und jetzt planen wir zusammen: Was machen wir morgen?",
+    "english": "Perfect. And now we plan together: what shall we do tomorrow?"
+   },
+   {
+    "speaker": "Lena",
+    "target": "Ich schlage vor, dass wir zuerst an den Hafen gehen, weil das Wetter gut ist.",
+    "spoken": "Ich schlage vor, dass wir zuerst an'n Hafen gehen, weil das Wetter gut ist.",
+    "english": "I suggest we go to the harbour first, because the weather is good."
+   },
+   {
+    "speaker": "Ben",
+    "target": "Einverstanden! Lena, du bist bereit für die A2-Prüfung.",
+    "spoken": "Einverstanden! Lena, du bist bereit für die A2-Prüfung.",
+    "english": "Agreed! Lena, you are ready for the A2 exam."
+   }
+  ],
+  "vocabThemes": [
+   "full A2 review: past, dative, comparisons, reasons",
+   "exam listening: announcements, platforms, times, prices",
+   "exam writing: short message and email with greeting and closing",
+   "exam speaking: questions, a topic talk, planning together"
+  ],
+  "mission": "Full mock: (1) Listening — a partner reads three short announcements; note who/where/when. (2) Reading — read a short message and answer three questions. (3) Writing — write a 40-word message: thank a friend, say where you were, suggest a meeting. (4) Speaking — plan a day trip with a partner in two minutes, using weil, deshalb and Ich schlage vor, dass ...",
+  "exercises": [
+   {
+    "type": "mcq",
+    "prompt": "Mock Hören: 'Achtung, der Zug nach Hamburg fährt heute von Gleis 5 ab, nicht von Gleis 3.' From which platform does the train leave?",
+    "options": [
+     "Gleis 3",
+     "Gleis 5",
+     "Gleis 8"
+    ],
+    "answer": "Gleis 5",
+    "explanation": "Listening for the key detail: heute von Gleis 5, nicht von Gleis 3."
+   },
+   {
+    "type": "mcq",
+    "prompt": "Mock Lesen: 'Liebe Lena, ich kann am Samstag nicht kommen, weil ich arbeiten muss. Am Sonntag habe ich Zeit. Ben' — When can Ben meet?",
+    "options": [
+     "On Saturday",
+     "On Sunday",
+     "Never"
+    ],
+    "answer": "On Sunday",
+    "explanation": "Saturday is impossible (weil ich arbeiten muss); Sunday he has time."
+   },
+   {
+    "type": "fill",
+    "prompt": "Mock: Gestern ___ wir in Hamburg angekommen. (sein, Perfekt helper)",
+    "answer": "sind",
+    "explanation": "ankommen is movement/change, so Perfekt with sein: wir sind angekommen."
+   },
+   {
+    "type": "order",
+    "prompt": "Mock order: weil / gut / wir / an den Hafen / gehen / das Wetter / ist",
+    "answer": "Wir gehen an den Hafen, weil das Wetter gut ist.",
+    "explanation": "weil-clause: verb ist at the end; an den Hafen is wohin? accusative."
+   },
+   {
+    "type": "register",
+    "prompt": "Mock Schreiben: end a polite email to Frau Sommer correctly:",
+    "options": [
+     "Tschüss, Lena",
+     "Mit freundlichen Grüßen, Lena",
+     "Bis bald du, Lena"
+    ],
+    "answer": "Mit freundlichen Grüßen, Lena",
+    "explanation": "Formal email closing: Mit freundlichen Grüßen. Tschüss is only for friends."
+   },
+   {
+    "type": "nativeChoice",
+    "prompt": "Mock Sprechen: you want to suggest a plan to your partner. What do you say?",
+    "options": [
+     "Ich schlage vor, dass wir ins Museum gehen.",
+     "Ich schlage, wir Museum gehen vor dass.",
+     "Du musst Museum gehen ich."
+    ],
+    "answer": "Ich schlage vor, dass wir ins Museum gehen.",
+    "explanation": "Planning together: Ich schlage vor, dass ... with the verb gehen at the end."
+   }
+  ]
+ }
+]

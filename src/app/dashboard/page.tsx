@@ -52,7 +52,7 @@ export default function Dashboard() {
           </>
         ) : (
           <p className="rounded-xl bg-green-50 px-4 py-3 text-center font-semibold text-green-800">
-            🎉 All published {name} lessons complete — A2–B2 units are in preparation.
+            🎉 All published {name} lessons complete (A1 + A2) — B1–B2 units are in preparation.
           </p>
         )}
         <div className="mt-4">

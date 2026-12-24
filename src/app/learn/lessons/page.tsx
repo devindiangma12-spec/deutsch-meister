@@ -59,7 +59,7 @@ function LessonsInner() {
         <h1 className="text-3xl font-extrabold">Your serial path</h1>
         {choice !== "de" && choice !== "fr" && <LangToggle lang={lang} setLang={setLang} />}
       </div>
-      <p className="mb-6 text-sm text-ink/50">{doneCount} of {lessons.length} lessons completed · Pre-A1 on-ramp first, then A1 units in order — nothing is tested before it is taught. A2–B2 units are in preparation and will slot into this same path.</p>
+      <p className="mb-6 text-sm text-ink/50">{doneCount} of {lessons.length} lessons completed · Pre-A1 on-ramp first, then A1 units 1–8 and A2 units 9–16 in order — nothing is tested before it is taught. B1–B2 units are in preparation and will slot into this same path.</p>
       <div className="space-y-3">
         {lessons.map((l, idx) => (
           <div key={l.slug}>

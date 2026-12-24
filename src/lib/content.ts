@@ -1,8 +1,14 @@
 import germanVocab from "@/data/german-vocabulary.json";
+import germanA1Extra from "@/data/german-vocabulary-a1-extra.json";
+import germanA2Extra from "@/data/german-vocabulary-a2-extra.json";
 import frenchVocab from "@/data/french-vocabulary.json";
 import frenchExtra from "@/data/french-vocabulary-a1-extra.json";
+import frenchA2Extra from "@/data/french-vocabulary-a2-extra.json";
 import chunksData from "@/data/chunks.json";
+import chunksA2Data from "@/data/chunks-a2.json";
 import curriculum from "@/data/curriculum-a1.json";
+import curriculumA2De from "@/data/curriculum-a2-de.json";
+import curriculumA2Fr from "@/data/curriculum-a2-fr.json";
 
 /**
  * Versioned content served from data files (not DB seed), so production
@@ -25,7 +31,7 @@ function normVocab(rows: any[], lang: LangCode, key: string): Card[] {
 }
 
 const chunkCards: Card[] = (["de", "fr"] as LangCode[]).flatMap((lang) =>
-  ((chunksData as any)[lang] ?? []).map((c: any) => ({
+  [...((chunksData as any)[lang] ?? []), ...((chunksA2Data as any)[lang] ?? [])].map((c: any) => ({
     slug: `${lang}:chunk:${c.id}`, language: lang, word: c.book, spoken: c.spoken ?? c.book,
     english: c.english, example: "", level: c.level ?? "A1", theme: c.theme ?? "Real life",
     register: c.register ?? "neutral", examSafe: c.examSafe ?? true, kind: "chunk" as const,
@@ -34,14 +40,22 @@ const chunkCards: Card[] = (["de", "fr"] as LangCode[]).flatMap((lang) =>
 
 export const ALL_CARDS: Card[] = [
   ...normVocab(germanVocab as any[], "de", "german"),
+  ...normVocab(germanA1Extra as any[], "de", "german"),
+  ...normVocab(germanA2Extra as any[], "de", "german"),
   ...normVocab(frenchVocab as any[], "fr", "french"),
   ...normVocab(frenchExtra as any[], "fr", "french"),
+  ...normVocab(frenchA2Extra as any[], "fr", "french"),
   ...chunkCards,
 ];
 export const cardsFor = (lang: LangCode) => ALL_CARDS.filter((c) => c.language === lang);
 export const cardBySlug = (slug: string) => ALL_CARDS.find((c) => c.slug === slug);
 
-export const CURRICULUM: any = curriculum;
+/** A1 units (1–8) + A2 units (9–16) in one locked serial path per language.
+ *  B1/B2 units are in preparation and slot in after unit 16. */
+export const CURRICULUM: any = {
+  de: { preA1: (curriculum as any).de.preA1, units: [...(curriculum as any).de.units, ...(curriculumA2De as any[])] },
+  fr: { preA1: (curriculum as any).fr.preA1, units: [...(curriculum as any).fr.units, ...(curriculumA2Fr as any[])] },
+};
 export function curriculumFor(lang: LangCode) {
   return CURRICULUM[lang] ?? { preA1: [], units: [] };
 }

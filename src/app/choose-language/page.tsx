@@ -5,7 +5,7 @@ import { AVAILABLE_LANGUAGES, type LanguageChoice } from "@/lib/choice";
 
 const OPTIONS = AVAILABLE_LANGUAGES.map((l) => ({
   choice: l.code, title: `${l.flag} ${l.name}`,
-  detail: `Full serial path in ${l.name}: Pre-A1 on-ramp → A1 → A2 units, native real-life track, flashcards, quizzes and speaking practice.`,
+  detail: `Full serial path in ${l.name}: Pre-A1 on-ramp → A1 units 1–8 → A2 units 9–16, native real-life track, flashcards, quizzes and speaking practice.`,
 }));
 
 /**

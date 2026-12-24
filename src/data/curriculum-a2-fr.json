@@ -1,0 +1,1210 @@
+[
+  {
+    "slug": "fr-a2-9-past-weekend",
+    "level": "A2",
+    "title": "Yesterday and last weekend",
+    "canDo": "I can talk about what I did yesterday and last weekend, and ask others about their weekend.",
+    "story": "Léa and Lucas meet for coffee on Monday morning. Léa tells Lucas about her weekend trip to see a friend, and Lucas explains why he stayed in Lyon and watched football with his friends instead.",
+    "grammar": {
+      "title": "Passé composé: avoir/être + participe passé",
+      "plainEnglish": "The passé composé is the everyday past tense: a helper verb in the present (usually avoir, sometimes être) plus a past participle. Regular participles: -er verbs become -é (parler → parlé, manger → mangé), -ir verbs become -i (finir → fini), and many -re verbs become -u (attendre → attendu). Common irregulars to learn by heart: fait (faire), pris (prendre), vu (voir), lu (lire), bu (boire), eu (avoir), été (être). A small group of movement and change verbs uses être instead of avoir: aller, venir, arriver, partir, entrer, sortir, monter, descendre, rester, tomber, naître, mourir — remember them as 'verbs of coming and going'. With être, the participle agrees with the subject like an adjective: Elle est allée (add -e for a woman), Ils sont partis (add -s for plural), Elles sont parties (-es). With avoir there is normally no agreement: Elle a mangé. Negation wraps around the helper: Je n'ai pas dormi. Useful time words: hier (yesterday), hier soir (last night), samedi dernier (last Saturday), le week-end dernier (last weekend), d'abord (first), puis (then). In spoken French the helper often shrinks: tu as → t'as, je suis → chuis.",
+      "examples": [
+        {
+          "target": "Hier, j'ai travaillé toute la journée.",
+          "english": "Yesterday I worked all day."
+        },
+        {
+          "target": "Samedi dernier, nous avons mangé au restaurant.",
+          "english": "Last Saturday we ate at a restaurant."
+        },
+        {
+          "target": "Léa est allée chez son amie à Grenoble.",
+          "english": "Léa went to her friend's place in Grenoble."
+        },
+        {
+          "target": "Elles sont parties à huit heures.",
+          "english": "They (women) left at eight o'clock."
+        },
+        {
+          "target": "Je n'ai pas dormi, j'ai regardé un film.",
+          "english": "I didn't sleep, I watched a film."
+        },
+        {
+          "target": "Tu as pris le train ?",
+          "english": "Did you take the train?"
+        }
+      ]
+    },
+    "dialogue": [
+      {
+        "speaker": "Lucas",
+        "target": "Salut Léa ! Tu as passé un bon week-end ?",
+        "spoken": "Salut Léa ! T'as passé un bon week-end ?",
+        "english": "Hi Léa! Did you have a good weekend?"
+      },
+      {
+        "speaker": "Léa",
+        "target": "Oui, super ! Samedi, je suis allée à Grenoble chez une amie.",
+        "spoken": "Ouais, super ! Samedi, chuis allée à Grenoble chez une copine.",
+        "english": "Yes, great! On Saturday I went to Grenoble to a friend's."
+      },
+      {
+        "speaker": "Lucas",
+        "target": "Vous avez fait quoi ?",
+        "spoken": "Vous avez fait quoi ?",
+        "english": "What did you do?"
+      },
+      {
+        "speaker": "Léa",
+        "target": "Nous avons visité la vieille ville et nous avons mangé dans un petit restaurant.",
+        "spoken": "On a visité la vieille ville et on a mangé dans un petit resto.",
+        "english": "We visited the old town and ate in a small restaurant."
+      },
+      {
+        "speaker": "Lucas",
+        "target": "Moi, je suis resté à Lyon. J'ai regardé le match avec des amis.",
+        "spoken": "Moi, chuis resté à Lyon. J'ai regardé le match avec des potes.",
+        "english": "Me, I stayed in Lyon. I watched the match with friends."
+      },
+      {
+        "speaker": "Léa",
+        "target": "Et dimanche, tu n'as pas travaillé ?",
+        "spoken": "Et dimanche, t'as pas bossé ?",
+        "english": "And on Sunday, you didn't work?"
+      },
+      {
+        "speaker": "Lucas",
+        "target": "Non, j'ai dormi jusqu'à midi. C'était parfait !",
+        "spoken": "Non, j'ai dormi jusqu'à midi. C'était parfait !",
+        "english": "No, I slept until noon. It was perfect!"
+      }
+    ],
+    "vocabThemes": [
+      "weekend activities: sortir, visiter, regarder un film",
+      "time words: hier, samedi dernier, le week-end dernier",
+      "travel: le train, partir, arriver, rentrer",
+      "past participles: fait, pris, vu, mangé"
+    ],
+    "mission": "Tell a partner (or record one minute) about your last weekend: at least six passé composé sentences, two with être (aller, partir, rester…), one negative (je n'ai pas…), and finish by asking them: Et toi, tu as fait quoi ?",
+    "exercises": [
+      {
+        "type": "mcq",
+        "prompt": "Which is correct for 'She went to Grenoble'?",
+        "options": [
+          "Elle a allé à Grenoble.",
+          "Elle est allée à Grenoble.",
+          "Elle est allé à Grenoble."
+        ],
+        "answer": "Elle est allée à Grenoble.",
+        "explanation": "Aller takes être, and the participle agrees: allée for a woman."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Hier, nous ___ mangé au restaurant. (avoir)",
+        "answer": "avons",
+        "explanation": "Passé composé: nous avons + mangé."
+      },
+      {
+        "type": "mcq",
+        "prompt": "What is the past participle of prendre?",
+        "options": [
+          "prendu",
+          "pris",
+          "prendé"
+        ],
+        "answer": "pris",
+        "explanation": "Irregular: prendre → pris (like faire → fait, voir → vu)."
+      },
+      {
+        "type": "order",
+        "prompt": "Put in order: partis / Ils / huit / sont / à / heures",
+        "options": [
+          "partis",
+          "Ils",
+          "huit",
+          "sont",
+          "à",
+          "heures"
+        ],
+        "answer": "Ils sont partis à huit heures.",
+        "explanation": "Subject + être helper + participle (with -s for plural) + time."
+      },
+      {
+        "type": "nativeChoice",
+        "prompt": "Lucas asks: « T'as fait quoi samedi ? » Natural answer:",
+        "options": [
+          "Je suis allé au marché.",
+          "J'aller au marché.",
+          "Je vais allé au marché."
+        ],
+        "answer": "Je suis allé au marché.",
+        "explanation": "Aller in the past: je suis allé(e)."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete the negative: Je ___ pas dormi hier soir. (avoir, negative)",
+        "answer": "n'ai",
+        "explanation": "Negation wraps the helper: je n'ai pas dormi."
+      }
+    ]
+  },
+  {
+    "slug": "fr-a2-10-childhood-stories",
+    "level": "A2",
+    "title": "Childhood and telling stories",
+    "canDo": "I can describe how things used to be, talk about childhood habits, and tell a short story mixing background and events.",
+    "story": "Rainy evening in Lyon: Léa shows Lucas photos of her childhood in Bordeaux, and Lucas tells her about summers at his grandparents' house near Lille. They compare what they used to do as children.",
+    "grammar": {
+      "title": "Imparfait, and passé composé vs imparfait",
+      "plainEnglish": "The imparfait describes the background: how things were, what used to happen, habits, feelings and weather in the past. Build it from the nous form of the present, drop -ons, and add -ais, -ais, -ait, -ions, -iez, -aient: nous parlons → je parlais, tu parlais, il parlait, nous parlions, vous parliez, ils parlaient. The only irregular stem is être → ét- : j'étais, nous étions. Use the imparfait for descriptions (Il faisait beau, J'étais petit), repeated habits (Chaque été, nous allions chez mes grands-parents — every summer we used to go), and actions in progress. Use the passé composé for finished events that move a story forward: Un jour, je suis tombé. In a story they work together: background in imparfait, sudden event in passé composé — Je marchais dans la rue quand le téléphone a sonné (I was walking down the street when the phone rang). Signal words for imparfait: quand j'étais enfant, chaque jour, souvent, toujours, d'habitude. Signal words for passé composé: un jour, soudain (suddenly), hier, d'abord… puis… enfin.",
+      "examples": [
+        {
+          "target": "Quand j'étais enfant, j'habitais à Bordeaux.",
+          "english": "When I was a child, I lived in Bordeaux."
+        },
+        {
+          "target": "Chaque été, nous allions chez mes grands-parents.",
+          "english": "Every summer, we used to go to my grandparents'."
+        },
+        {
+          "target": "Il faisait beau et les enfants jouaient dehors.",
+          "english": "The weather was fine and the children were playing outside."
+        },
+        {
+          "target": "Je marchais dans la rue quand le téléphone a sonné.",
+          "english": "I was walking down the street when the phone rang."
+        },
+        {
+          "target": "D'habitude, mon père lisait le journal le matin.",
+          "english": "Usually, my father read the newspaper in the morning."
+        },
+        {
+          "target": "Soudain, le chien est entré dans la cuisine.",
+          "english": "Suddenly, the dog came into the kitchen."
+        }
+      ]
+    },
+    "dialogue": [
+      {
+        "speaker": "Léa",
+        "target": "Regarde cette photo ! Quand j'étais petite, j'habitais à Bordeaux.",
+        "spoken": "Regarde cette photo ! Quand j'étais petite, j'habitais à Bordeaux.",
+        "english": "Look at this photo! When I was little, I lived in Bordeaux."
+      },
+      {
+        "speaker": "Lucas",
+        "target": "Tu avais un chien ?",
+        "spoken": "T'avais un chien ?",
+        "english": "Did you have a dog?"
+      },
+      {
+        "speaker": "Léa",
+        "target": "Oui, il s'appelait Milo. Chaque jour, nous jouions dans le jardin.",
+        "spoken": "Ouais, il s'appelait Milo. Tous les jours, on jouait dans le jardin.",
+        "english": "Yes, his name was Milo. Every day we played in the garden."
+      },
+      {
+        "speaker": "Lucas",
+        "target": "Moi, je passais l'été chez mes grands-parents près de Lille.",
+        "spoken": "Moi, je passais l'été chez mes grands-parents près de Lille.",
+        "english": "Me, I used to spend the summer at my grandparents' near Lille."
+      },
+      {
+        "speaker": "Léa",
+        "target": "Et un jour, qu'est-ce qui s'est passé ?",
+        "spoken": "Et un jour, qu'est-ce qui s'est passé ?",
+        "english": "And one day, what happened?"
+      },
+      {
+        "speaker": "Lucas",
+        "target": "Je faisais du vélo quand je suis tombé. J'ai eu très mal !",
+        "spoken": "Je faisais du vélo quand chuis tombé. J'ai eu super mal !",
+        "english": "I was riding my bike when I fell. It really hurt!"
+      },
+      {
+        "speaker": "Léa",
+        "target": "Oh non ! Mais tu n'as pas pleuré, j'espère.",
+        "spoken": "Oh non ! Mais t'as pas pleuré, j'espère.",
+        "english": "Oh no! But you didn't cry, I hope."
+      }
+    ],
+    "vocabThemes": [
+      "childhood: quand j'étais enfant, petit(e), l'école",
+      "habits: chaque jour, souvent, d'habitude, toujours",
+      "story words: un jour, soudain, quand",
+      "family memories: les grands-parents, la maison, le jardin"
+    ],
+    "mission": "Tell a two-minute childhood story: set the scene with three imparfait sentences (where you lived, what you used to do, the weather or feelings), then one sudden passé composé event with soudain or un jour, and how it ended.",
+    "exercises": [
+      {
+        "type": "mcq",
+        "prompt": "Which form is the imparfait of nous parlons → je…?",
+        "options": [
+          "je parlais",
+          "je parlé",
+          "je parlerai"
+        ],
+        "answer": "je parlais",
+        "explanation": "Nous stem parl- + -ais = je parlais."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Quand j'___ enfant, j'habitais à Bordeaux. (être, imparfait)",
+        "answer": "étais",
+        "explanation": "Être is the irregular imparfait stem: ét- → j'étais."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Choose: Chaque été, nous ___ chez mes grands-parents.",
+        "options": [
+          "sommes allés",
+          "allions",
+          "allons hier"
+        ],
+        "answer": "allions",
+        "explanation": "A repeated habit in the past takes the imparfait."
+      },
+      {
+        "type": "order",
+        "prompt": "Put in order: marchais / Je / quand / téléphone / le / a / sonné",
+        "options": [
+          "marchais",
+          "Je",
+          "quand",
+          "téléphone",
+          "le",
+          "a",
+          "sonné"
+        ],
+        "answer": "Je marchais quand le téléphone a sonné.",
+        "explanation": "Background (imparfait) + sudden event (passé composé)."
+      },
+      {
+        "type": "nativeChoice",
+        "prompt": "Which sentence tells a story background, not an event?",
+        "options": [
+          "Il faisait beau et les enfants jouaient dehors.",
+          "Soudain, le chien est entré.",
+          "Hier, j'ai acheté du pain."
+        ],
+        "answer": "Il faisait beau et les enfants jouaient dehors.",
+        "explanation": "Weather and ongoing action = imparfait background."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: D'habitude, mon père ___ le journal le matin. (lire, imparfait)",
+        "answer": "lisait",
+        "explanation": "Nous lisons → lis- + -ait = il lisait."
+      }
+    ]
+  },
+  {
+    "slug": "fr-a2-11-plans-future",
+    "level": "A2",
+    "title": "Plans, weather and promises",
+    "canDo": "I can talk about my plans for tomorrow and next week, understand a simple weather forecast, and make promises.",
+    "story": "Léa and Lucas plan a hiking trip for next weekend. They check the weather forecast on Lucas's phone, decide what to bring, and promise each other who will book the train and who will buy the food.",
+    "grammar": {
+      "title": "Futur proche (aller + infinitive) and futur simple",
+      "plainEnglish": "French has two easy futures. The futur proche — aller in the present + infinitive — is the spoken workhorse for plans and things about to happen: Je vais partir demain (I'm going to leave tomorrow), Il va pleuvoir (It's going to rain). The futur simple is one word: infinitive + -ai, -as, -a, -ons, -ez, -ont (parler → je parlerai, nous parlerons). For -re verbs drop the final -e first: attendre → j'attendrai. A few stems are irregular but very common: être → ser- (je serai), avoir → aur- (j'aurai), aller → ir- (j'irai), faire → fer- (je ferai), venir → viendr- (je viendrai), pleuvoir → il pleuvra. Use the futur simple for promises, predictions and more formal or distant plans: Je t'appellerai ce soir (I'll call you tonight), Demain, il fera beau (Tomorrow the weather will be fine). In everyday speech both often work, but futur proche sounds nearer and more certain. Weather set phrases: il va pleuvoir, il fera beau/chaud/froid, il y aura du soleil / des nuages. Time words: demain (tomorrow), après-demain (the day after tomorrow), la semaine prochaine (next week), bientôt (soon), dans deux jours (in two days).",
+      "examples": [
+        {
+          "target": "Demain, je vais prendre le train à neuf heures.",
+          "english": "Tomorrow I'm going to take the train at nine."
+        },
+        {
+          "target": "Il va pleuvoir cet après-midi.",
+          "english": "It's going to rain this afternoon."
+        },
+        {
+          "target": "La semaine prochaine, nous irons à la montagne.",
+          "english": "Next week we will go to the mountains."
+        },
+        {
+          "target": "Je t'appellerai ce soir, promis.",
+          "english": "I'll call you tonight, promise."
+        },
+        {
+          "target": "Demain, il fera beau et il y aura du soleil.",
+          "english": "Tomorrow it will be fine and sunny."
+        },
+        {
+          "target": "Vous serez prêts à huit heures ?",
+          "english": "Will you be ready at eight o'clock?"
+        }
+      ]
+    },
+    "dialogue": [
+      {
+        "speaker": "Lucas",
+        "target": "Samedi prochain, nous allons faire une randonnée, d'accord ?",
+        "spoken": "Samedi prochain, on va faire une rando, d'accord ?",
+        "english": "Next Saturday we're going to go hiking, okay?"
+      },
+      {
+        "speaker": "Léa",
+        "target": "Oui ! Mais il va pleuvoir, non ?",
+        "spoken": "Ouais ! Mais il va pleuvoir, non ?",
+        "english": "Yes! But it's going to rain, isn't it?"
+      },
+      {
+        "speaker": "Lucas",
+        "target": "Non, regarde : samedi, il fera beau. Il y aura du soleil.",
+        "spoken": "Non, regarde : samedi, il fera beau. Y aura du soleil.",
+        "english": "No, look: Saturday will be fine. It'll be sunny."
+      },
+      {
+        "speaker": "Léa",
+        "target": "Parfait. Je vais acheter le pain et le fromage demain.",
+        "spoken": "Parfait. Je vais acheter le pain et le fromage demain.",
+        "english": "Perfect. I'm going to buy bread and cheese tomorrow."
+      },
+      {
+        "speaker": "Lucas",
+        "target": "Et moi, je réserverai les billets de train ce soir.",
+        "spoken": "Et moi, je réserverai les billets de train ce soir.",
+        "english": "And me, I'll book the train tickets tonight."
+      },
+      {
+        "speaker": "Léa",
+        "target": "Tu n'oublieras pas l'eau, cette fois ?",
+        "spoken": "T'oublieras pas l'eau, cette fois ?",
+        "english": "You won't forget the water this time?"
+      },
+      {
+        "speaker": "Lucas",
+        "target": "Promis ! Nous serons prêts à huit heures.",
+        "spoken": "Promis ! On sera prêts à huit heures.",
+        "english": "Promise! We'll be ready at eight."
+      }
+    ],
+    "vocabThemes": [
+      "plans: demain, la semaine prochaine, bientôt",
+      "weather forecast: il fera beau, il va pleuvoir, du soleil",
+      "outings: une randonnée, réserver, les billets",
+      "promises: promis, je t'appellerai, je n'oublierai pas"
+    ],
+    "mission": "Plan a real outing with a partner: say three things you are going to do (futur proche), check and report tomorrow's weather in French, and make two promises in the futur simple (je réserverai…, je t'appellerai…).",
+    "exercises": [
+      {
+        "type": "mcq",
+        "prompt": "Which is the futur proche for 'I'm going to leave tomorrow'?",
+        "options": [
+          "Je vais partir demain.",
+          "Je partirai hier.",
+          "Je suis parti demain."
+        ],
+        "answer": "Je vais partir demain.",
+        "explanation": "Aller (present) + infinitive = futur proche."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Demain, il ___ beau. (faire, futur simple)",
+        "answer": "fera",
+        "explanation": "Faire has the irregular futur stem fer- : il fera."
+      },
+      {
+        "type": "mcq",
+        "prompt": "What is the futur simple of nous aller?",
+        "options": [
+          "nous allerons",
+          "nous irons",
+          "nous allons aller hier"
+        ],
+        "answer": "nous irons",
+        "explanation": "Aller → ir- : nous irons."
+      },
+      {
+        "type": "order",
+        "prompt": "Put in order: pleuvoir / Il / va / cet / après-midi",
+        "options": [
+          "pleuvoir",
+          "Il",
+          "va",
+          "cet",
+          "après-midi"
+        ],
+        "answer": "Il va pleuvoir cet après-midi.",
+        "explanation": "Il va + infinitive for weather about to happen."
+      },
+      {
+        "type": "nativeChoice",
+        "prompt": "Lucas promises to book tonight. Most natural spoken form:",
+        "options": [
+          "Je vais réserver les billets ce soir.",
+          "Je réservais les billets ce soir.",
+          "Je réserve hier les billets."
+        ],
+        "answer": "Je vais réserver les billets ce soir.",
+        "explanation": "Futur proche is the everyday spoken future for plans."
+      },
+      {
+        "type": "register",
+        "prompt": "A formal email to a hotel. Which closing promise fits best?",
+        "options": [
+          "Je vous appellerai demain pour confirmer.",
+          "Je vais t'appeler demain, promis !",
+          "T'as appelé demain ?"
+        ],
+        "answer": "Je vous appellerai demain pour confirmer.",
+        "explanation": "Formal vous + futur simple suits a polite email."
+      }
+    ]
+  },
+  {
+    "slug": "fr-a2-12-object-pronouns",
+    "level": "A2",
+    "title": "Helping, giving and shopping",
+    "canDo": "I can avoid repeating nouns by using object pronouns, and say who I give, show or buy things for.",
+    "story": "Léa is preparing a birthday surprise for Lucas's sister. At the market and in a bookshop, Léa and Lucas talk about the gift, the cake and the flowers — without repeating every noun ten times.",
+    "grammar": {
+      "title": "Object pronouns: le/la/les, lui/leur, me/te/nous/vous",
+      "plainEnglish": "Object pronouns replace a noun so you don't repeat it. Direct objects (the thing/person directly acted on) use le (masculine), la (feminine), les (plural), and l' before a vowel: Tu vois le gâteau ? — Oui, je le vois. Tu connais Léa ? — Je la connais. Indirect objects (à + person: to/for someone) use lui (to him/her) and leur (to them): Je parle à Lucas → Je lui parle. J'écris à mes parents → Je leur écris. For me/you/us the forms are me, te, nous, vous for both jobs: Il me regarde, Je te téléphone, Elle nous aide. Placement is the key rule: the pronoun goes immediately before the conjugated verb — Je le prends, Elle lui parle — and in the passé composé before the helper: Je l'ai acheté. With a modal or futur proche (vouloir, pouvoir, aller + infinitive) it goes before the infinitive: Je veux l'acheter, Je vais lui téléphoner. Negation wraps around pronoun + verb: Je ne le vois pas. Watch the trap: lui/leur never change for gender, and leur (pronoun, no -s) is different from leurs (their + plural noun).",
+      "examples": [
+        {
+          "target": "Tu vois le gâteau ? — Oui, je le vois.",
+          "english": "Do you see the cake? — Yes, I see it."
+        },
+        {
+          "target": "Je connais cette librairie, je la connais bien.",
+          "english": "I know this bookshop, I know it well."
+        },
+        {
+          "target": "Je parle à Lucas tous les jours, je lui parle le soir.",
+          "english": "I talk to Lucas every day, I talk to him in the evening."
+        },
+        {
+          "target": "Elle écrit à ses parents, elle leur écrit souvent.",
+          "english": "She writes to her parents, she writes to them often."
+        },
+        {
+          "target": "Je veux acheter ce livre, je veux l'acheter demain.",
+          "english": "I want to buy this book, I want to buy it tomorrow."
+        },
+        {
+          "target": "Il ne me regarde pas.",
+          "english": "He isn't looking at me."
+        }
+      ]
+    },
+    "dialogue": [
+      {
+        "speaker": "Léa",
+        "target": "Tu as acheté le cadeau pour ta sœur ?",
+        "spoken": "T'as acheté le cadeau pour ta sœur ?",
+        "english": "Did you buy the present for your sister?"
+      },
+      {
+        "speaker": "Lucas",
+        "target": "Pas encore. Je vais l'acheter demain à la librairie.",
+        "spoken": "Pas encore. Je vais l'acheter demain à la librairie.",
+        "english": "Not yet. I'm going to buy it tomorrow at the bookshop."
+      },
+      {
+        "speaker": "Léa",
+        "target": "Et les fleurs, tu les prends au marché ?",
+        "spoken": "Et les fleurs, tu les prends au marché ?",
+        "english": "And the flowers, are you getting them at the market?"
+      },
+      {
+        "speaker": "Lucas",
+        "target": "Oui, je les prends samedi matin. Tu peux m'aider ?",
+        "spoken": "Ouais, je les prends samedi matin. Tu peux m'aider ?",
+        "english": "Yes, I'll get them Saturday morning. Can you help me?"
+      },
+      {
+        "speaker": "Léa",
+        "target": "Bien sûr ! Et le gâteau, je le commande aujourd'hui.",
+        "spoken": "Bien sûr ! Et le gâteau, je le commande aujourd'hui.",
+        "english": "Of course! And the cake, I'll order it today."
+      },
+      {
+        "speaker": "Lucas",
+        "target": "Super. Je téléphone à ma sœur ce soir, je lui parle de la fête.",
+        "spoken": "Super. Je téléphone à ma sœur ce soir, je lui parle de la fête.",
+        "english": "Great. I'll phone my sister tonight, I'll talk to her about the party."
+      },
+      {
+        "speaker": "Léa",
+        "target": "Mais ne lui dis pas le secret !",
+        "spoken": "Mais lui dis pas le secret !",
+        "english": "But don't tell her the secret!"
+      }
+    ],
+    "vocabThemes": [
+      "gifts and parties: un cadeau, des fleurs, un gâteau",
+      "helping: aider, montrer, donner, téléphoner à",
+      "shopping verbs: acheter, commander, prendre",
+      "people pronouns: me, te, lui, leur"
+    ],
+    "mission": "Go shopping (real or role-play) and describe it afterwards using pronouns: name three things, then say je le/la/les prends, je l'ai acheté, and one sentence with lui or leur about the person the gift is for.",
+    "exercises": [
+      {
+        "type": "mcq",
+        "prompt": "Replace the noun: Tu vois le gâteau ? — Oui, je ___ vois.",
+        "options": [
+          "le",
+          "lui",
+          "la"
+        ],
+        "answer": "le",
+        "explanation": "Le gâteau is masculine direct object → le, before the verb."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Je parle à mes parents, je ___ écris souvent. (to them)",
+        "answer": "leur",
+        "explanation": "À + plural people → leur (no -s as a pronoun)."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Which placement is correct with vouloir + infinitive?",
+        "options": [
+          "Je le veux acheter.",
+          "Je veux l'acheter.",
+          "Je veux acheter le."
+        ],
+        "answer": "Je veux l'acheter.",
+        "explanation": "With two verbs, the pronoun goes before the infinitive."
+      },
+      {
+        "type": "order",
+        "prompt": "Put in order: lui / Je / parle / soir / le",
+        "options": [
+          "lui",
+          "Je",
+          "parle",
+          "soir",
+          "le"
+        ],
+        "answer": "Je lui parle le soir.",
+        "explanation": "Pronoun immediately before the conjugated verb."
+      },
+      {
+        "type": "nativeChoice",
+        "prompt": "« Tu connais Léa ? » Natural answer:",
+        "options": [
+          "Oui, je la connais.",
+          "Oui, je lui connais.",
+          "Oui, je connais la."
+        ],
+        "answer": "Oui, je la connais.",
+        "explanation": "Léa is a direct object here → la."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Tu peux ___ aider ? (help me)",
+        "answer": "m'",
+        "explanation": "Me before a vowel becomes m' : tu peux m'aider."
+      }
+    ]
+  },
+  {
+    "slug": "fr-a2-13-y-en-imperative",
+    "level": "A2",
+    "title": "Directions, quantities and instructions",
+    "canDo": "I can use y and en, give and follow instructions and a simple recipe, and ask for quantities politely.",
+    "story": "Léa cooks a tomato soup for Lucas in her small kitchen. Lucas reads the recipe aloud, Léa gives instructions, and afterwards they plan how to get to a new café across town — and how much bread to buy on the way.",
+    "grammar": {
+      "title": "Pronouns y and en; the imperative (with pronouns)",
+      "plainEnglish": "Two small pronouns do heavy work. Y replaces à + place or thing: Tu vas à Lyon ? — Oui, j'y vais. Tu penses à ton examen ? — J'y pense. En replaces de + noun and quantities: Tu veux du pain ? — Oui, j'en veux. Tu as des frères ? — J'en ai deux. With a number, keep the number: J'en ai trois. The imperative gives instructions: take the tu, nous or vous present form and drop the subject — Parle ! (tu, -er verbs drop the final -s), Parlons !, Parlez !; irregulars: Sois calme !, Aie patience !, Va tout droit ! (but Vas-y ! keeps the -s before y). Pronouns attach after the verb in positive commands with hyphens, and me/te become moi/toi: Donne-le-moi ! (Give it to me), Prends-en ! (Take some), Vas-y ! (Go there / Go ahead). In negative commands everything goes back before the verb: Ne le prends pas !, N'y va pas ! Recipe language loves this: Ajoutez les tomates, mélangez, puis servez chaud. Quantities: un kilo de, une bouteille de, beaucoup de, un peu de — and answer with en: Il en faut combien ?",
+      "examples": [
+        {
+          "target": "Tu vas au marché ? — Oui, j'y vais à dix heures.",
+          "english": "Are you going to the market? — Yes, I'm going there at ten."
+        },
+        {
+          "target": "Tu veux du pain ? — Oui, j'en veux, merci.",
+          "english": "Do you want some bread? — Yes, I want some, thanks."
+        },
+        {
+          "target": "Combien de frères as-tu ? — J'en ai deux.",
+          "english": "How many brothers do you have? — I have two (of them)."
+        },
+        {
+          "target": "Ajoutez les tomates et mélangez doucement.",
+          "english": "Add the tomatoes and stir gently."
+        },
+        {
+          "target": "Donne-le-moi, s'il te plaît !",
+          "english": "Give it to me, please!"
+        },
+        {
+          "target": "Ne prends pas ce train, prends-en un autre.",
+          "english": "Don't take this train, take another one."
+        }
+      ]
+    },
+    "dialogue": [
+      {
+        "speaker": "Lucas",
+        "target": "La soupe sent bon ! Il y a des tomates dedans ?",
+        "spoken": "La soupe sent bon ! Y a des tomates dedans ?",
+        "english": "The soup smells good! Are there tomatoes in it?"
+      },
+      {
+        "speaker": "Léa",
+        "target": "Oui, j'en ai mis six. Goûte-la !",
+        "spoken": "Ouais, j'en ai mis six. Goûte-la !",
+        "english": "Yes, I put six in. Taste it!"
+      },
+      {
+        "speaker": "Lucas",
+        "target": "Mmm, délicieuse. Donne-moi la recette, s'il te plaît.",
+        "spoken": "Mmm, délicieuse. Donne-moi la recette, s'il te plaît.",
+        "english": "Mmm, delicious. Give me the recipe, please."
+      },
+      {
+        "speaker": "Léa",
+        "target": "D'accord, je te l'écris. Après, nous allons au nouveau café ?",
+        "spoken": "D'accord, je te l'écris. Après, on va au nouveau café ?",
+        "english": "Okay, I'll write it for you. Afterwards, shall we go to the new café?"
+      },
+      {
+        "speaker": "Lucas",
+        "target": "Oui, allons-y ! C'est loin ?",
+        "spoken": "Ouais, allons-y ! C'est loin ?",
+        "english": "Yes, let's go! Is it far?"
+      },
+      {
+        "speaker": "Léa",
+        "target": "Non, prends la rue à gauche, puis va tout droit. Tu y es en cinq minutes.",
+        "spoken": "Non, prends la rue à gauche, puis va tout droit. T'y es en cinq minutes.",
+        "english": "No, take the street on the left, then go straight. You're there in five minutes."
+      },
+      {
+        "speaker": "Lucas",
+        "target": "Parfait. Et du pain pour ce soir, j'en achète combien ?",
+        "spoken": "Parfait. Et du pain pour ce soir, j'en achète combien ?",
+        "english": "Perfect. And bread for tonight, how much should I buy?"
+      }
+    ],
+    "vocabThemes": [
+      "quantities: un kilo de, une bouteille de, beaucoup de",
+      "cooking instructions: ajoutez, mélangez, servez",
+      "directions: va tout droit, prends à gauche, allons-y",
+      "market quantities: combien, j'en veux, il en faut"
+    ],
+    "mission": "Write and say a five-step recipe or instruction set in the imperative (vous form), using en once for a quantity (ajoutez-en un peu) and y once for a place (mettez-y le plat). Then give a friend directions with vas-y / prends / va tout droit.",
+    "exercises": [
+      {
+        "type": "mcq",
+        "prompt": "Tu vas à Lyon ? — Oui, je ___ vais.",
+        "options": [
+          "y",
+          "en",
+          "le"
+        ],
+        "answer": "y",
+        "explanation": "Y replaces à + place: j'y vais."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Tu veux du pain ? — Oui, j'___ veux, merci.",
+        "answer": "en",
+        "explanation": "En replaces du pain (de + noun / quantity)."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Which is the correct positive command 'Give it to me!'?",
+        "options": [
+          "Donne-le-moi !",
+          "Me le donne !",
+          "Donne moi le !"
+        ],
+        "answer": "Donne-le-moi !",
+        "explanation": "Positive imperative: pronouns after the verb, me → moi."
+      },
+      {
+        "type": "order",
+        "prompt": "Put in order: pas / Ne / prends / train / ce",
+        "options": [
+          "pas",
+          "Ne",
+          "prends",
+          "train",
+          "ce"
+        ],
+        "answer": "Ne prends pas ce train.",
+        "explanation": "Negative command: ne + verb + pas, pronouns before the verb."
+      },
+      {
+        "type": "nativeChoice",
+        "prompt": "Léa says « Allons-y ! » She means:",
+        "options": [
+          "Let's go (there)!",
+          "Let's eat some!",
+          "Give it to me!"
+        ],
+        "answer": "Let's go (there)!",
+        "explanation": "Allons-y = let's go; y = there."
+      },
+      {
+        "type": "register",
+        "prompt": "A recipe in a cookbook. Which instruction form fits?",
+        "options": [
+          "Ajoutez les tomates.",
+          "Ajoute les tomates, mon pote !",
+          "Tu ajoutes les tomates ?"
+        ],
+        "answer": "Ajoutez les tomates.",
+        "explanation": "Recipes use the vous imperative: ajoutez, mélangez, servez."
+      }
+    ]
+  },
+  {
+    "slug": "fr-a2-14-comparisons",
+    "level": "A2",
+    "title": "Comparing cities and people",
+    "canDo": "I can compare people, places and things, say what is the best or biggest, and describe things with qui and que.",
+    "story": "Léa's cousin visits from Paris and the three compare Lyon, Paris and Bordeaux over dinner — prices, weather, transport — and describe the people and places they love most.",
+    "grammar": {
+      "title": "Comparative, superlative, and relative pronouns qui/que",
+      "plainEnglish": "To compare, use plus… que (more… than), moins… que (less… than) and aussi… que (as… as): Lyon est plus calme que Paris, Ce café est moins cher que l'autre, Lucas est aussi grand que son frère. Adjectives agree as usual: plus grande, plus grandes. Two irregulars matter daily: bon → meilleur (better: Ce restaurant est meilleur), bien → mieux (better, adverb: Elle parle mieux). For 'the most', use le/la/les plus + adjective: C'est la plus belle ville, le plus grand parc; 'the best' is le meilleur / la meilleure. With nouns use plus de / moins de: Il y a plus de monde à Paris. Relative pronouns link sentences: qui is the subject (the person/thing doing the action) — la ville qui est près de la mer, l'ami qui habite à Lyon; que is the object — le livre que je lis, la chanson que tu aimes. The test: if a subject follows, use que (que je lis — je is the subject); if a verb follows directly, use qui. Spoken French keeps these exactly the same — qui/que are already natural.",
+      "examples": [
+        {
+          "target": "Lyon est plus calme que Paris.",
+          "english": "Lyon is calmer than Paris."
+        },
+        {
+          "target": "Ce café est moins cher que l'autre.",
+          "english": "This café is cheaper than the other one."
+        },
+        {
+          "target": "C'est le meilleur restaurant du quartier.",
+          "english": "It's the best restaurant in the neighbourhood."
+        },
+        {
+          "target": "Elle parle français mieux que moi.",
+          "english": "She speaks French better than me."
+        },
+        {
+          "target": "C'est la ville qui est près de la mer.",
+          "english": "It's the town that is near the sea."
+        },
+        {
+          "target": "Le livre que je lis est très intéressant.",
+          "english": "The book (that) I'm reading is very interesting."
+        }
+      ]
+    },
+    "dialogue": [
+      {
+        "speaker": "Léa",
+        "target": "Alors, Paris ou Lyon ? Tu préfères quelle ville ?",
+        "spoken": "Alors, Paris ou Lyon ? Tu préfères quelle ville ?",
+        "english": "So, Paris or Lyon? Which city do you prefer?"
+      },
+      {
+        "speaker": "Lucas",
+        "target": "Lyon est plus calme que Paris, et la vie y est moins chère.",
+        "spoken": "Lyon est plus calme que Paris, et la vie y est moins chère.",
+        "english": "Lyon is calmer than Paris, and life there is cheaper."
+      },
+      {
+        "speaker": "Léa",
+        "target": "C'est vrai. Mais Paris est la plus grande ville de France.",
+        "spoken": "C'est vrai. Mais Paris est la plus grande ville de France.",
+        "english": "That's true. But Paris is the biggest city in France."
+      },
+      {
+        "speaker": "Lucas",
+        "target": "Et Bordeaux, la ville que tu aimes le plus ?",
+        "spoken": "Et Bordeaux, la ville que t'aimes le plus ?",
+        "english": "And Bordeaux, the city you love most?"
+      },
+      {
+        "speaker": "Léa",
+        "target": "Oui ! C'est la ville qui est près de la mer, avec le meilleur vin.",
+        "spoken": "Ouais ! C'est la ville qui est près de la mer, avec le meilleur vin.",
+        "english": "Yes! It's the city near the sea, with the best wine."
+      },
+      {
+        "speaker": "Lucas",
+        "target": "Ton cousin parle français mieux que moi, non ?",
+        "spoken": "Ton cousin parle français mieux que moi, non ?",
+        "english": "Your cousin speaks French better than me, right?"
+      },
+      {
+        "speaker": "Léa",
+        "target": "Un peu, mais tu es aussi drôle que lui !",
+        "spoken": "Un peu, mais t'es aussi drôle que lui !",
+        "english": "A little, but you're as funny as him!"
+      }
+    ],
+    "vocabThemes": [
+      "comparing places: plus calme, moins cher, plus grand",
+      "superlatives: le plus beau, la meilleure, le meilleur",
+      "describing: la ville qui…, le livre que…",
+      "opinions: je préfère, à mon avis, c'est vrai"
+    ],
+    "mission": "Compare your town with another place in six sentences: two with plus… que, one with moins… que, one superlative (le/la plus…), one with meilleur or mieux, and one description with qui or que.",
+    "exercises": [
+      {
+        "type": "mcq",
+        "prompt": "Lyon est ___ calme que Paris. (more)",
+        "options": [
+          "plus",
+          "le plus",
+          "aussi plus"
+        ],
+        "answer": "plus",
+        "explanation": "Comparative: plus + adjective + que."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: C'est le ___ restaurant du quartier. (the best)",
+        "answer": "meilleur",
+        "explanation": "Bon → meilleur; le meilleur = the best."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Elle parle français ___ que moi. (better)",
+        "options": [
+          "meilleur",
+          "mieux",
+          "plus bon"
+        ],
+        "answer": "mieux",
+        "explanation": "Bien → mieux (adverb); meilleur is for bon (adjective/noun)."
+      },
+      {
+        "type": "order",
+        "prompt": "Put in order: que / Lyon / est / plus / calme / Paris",
+        "options": [
+          "que",
+          "Lyon",
+          "est",
+          "plus",
+          "calme",
+          "Paris"
+        ],
+        "answer": "Lyon est plus calme que Paris.",
+        "explanation": "Subject + est + plus + adjective + que + compared thing."
+      },
+      {
+        "type": "nativeChoice",
+        "prompt": "Which uses qui correctly?",
+        "options": [
+          "La ville qui est près de la mer.",
+          "La ville qui je visite.",
+          "Le livre qui je lis."
+        ],
+        "answer": "La ville qui est près de la mer.",
+        "explanation": "Qui = subject, verb follows directly (qui est)."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Le livre ___ je lis est intéressant.",
+        "answer": "que",
+        "explanation": "Que = object; a subject (je) follows it."
+      }
+    ]
+  },
+  {
+    "slug": "fr-a2-15-routine-connectors",
+    "level": "A2",
+    "title": "Daily routine, in order",
+    "canDo": "I can describe my full daily routine in the present and past, and sequence events with d'abord, ensuite, enfin, pendant and depuis.",
+    "story": "Léa has an early exam and Lucas has a new job with early shifts. They compare their mornings, explain how their routines have changed, and Léa describes yesterday step by step.",
+    "grammar": {
+      "title": "Reflexive verbs in present and past; time connectors",
+      "plainEnglish": "Reflexive verbs describe what you do to/for yourself: se lever (to get up), se réveiller (to wake up), se doucher, s'habiller, se coucher, se dépêcher. The small pronoun changes with the person: je me lève, tu te lèves, il/elle se lève, nous nous levons, vous vous levez, ils se lèvent. Note lever changes its stem: je me lève but nous nous levons. In the passé composé, reflexive verbs always take être, and the participle agrees with the subject: Elle s'est levée à six heures, Ils se sont couchés tard. Negation wraps the whole block: Je ne me suis pas levé tôt. Sequencing words make a routine flow: d'abord (first), ensuite / puis (then), après (afterwards), enfin (finally). Pendant + duration says how long something lasted: J'ai dormi pendant huit heures. Depuis + starting point says since when, and with the present tense it means 'have been …ing': J'habite à Lyon depuis deux ans (I've lived in Lyon for two years — still true now). Depuis combien de temps… ? asks 'how long have you…?'. In speech, je me becomes j'me and tu te often shrinks: T'es levé à quelle heure ?",
+      "examples": [
+        {
+          "target": "Je me lève à sept heures tous les jours.",
+          "english": "I get up at seven every day."
+        },
+        {
+          "target": "Elle s'est levée très tôt hier matin.",
+          "english": "She got up very early yesterday morning."
+        },
+        {
+          "target": "D'abord je me douche, ensuite je m'habille, enfin je pars.",
+          "english": "First I shower, then I get dressed, finally I leave."
+        },
+        {
+          "target": "J'ai dormi pendant huit heures.",
+          "english": "I slept for eight hours."
+        },
+        {
+          "target": "J'habite à Lyon depuis deux ans.",
+          "english": "I've lived in Lyon for two years."
+        },
+        {
+          "target": "Ils se sont couchés tard samedi soir.",
+          "english": "They went to bed late on Saturday night."
+        }
+      ]
+    },
+    "dialogue": [
+      {
+        "speaker": "Lucas",
+        "target": "Tu t'es levée à quelle heure hier ?",
+        "spoken": "T'es levée à quelle heure hier ?",
+        "english": "What time did you get up yesterday?"
+      },
+      {
+        "speaker": "Léa",
+        "target": "Je me suis levée à six heures ! D'abord je me suis douchée, ensuite je me suis habillée très vite.",
+        "spoken": "Je me suis levée à six heures ! D'abord je me suis douchée, ensuite je me suis habillée super vite.",
+        "english": "I got up at six! First I showered, then I got dressed very quickly."
+      },
+      {
+        "speaker": "Lucas",
+        "target": "Moi, je me réveille à cinq heures depuis mon nouveau travail.",
+        "spoken": "Moi, je me réveille à cinq heures depuis mon nouveau boulot.",
+        "english": "Me, I wake up at five since my new job."
+      },
+      {
+        "speaker": "Léa",
+        "target": "Tu te couches tôt, alors ?",
+        "spoken": "Tu te couches tôt, alors ?",
+        "english": "You go to bed early, then?"
+      },
+      {
+        "speaker": "Lucas",
+        "target": "Oui, je me couche à dix heures. Je dors pendant sept heures, pas plus.",
+        "spoken": "Ouais, je me couche à dix heures. Je dors pendant sept heures, pas plus.",
+        "english": "Yes, I go to bed at ten. I sleep for seven hours, no more."
+      },
+      {
+        "speaker": "Léa",
+        "target": "Enfin, le week-end, nous nous reposons !",
+        "spoken": "Enfin, le week-end, on se repose !",
+        "english": "Finally, at the weekend, we rest!"
+      },
+      {
+        "speaker": "Lucas",
+        "target": "Oui, samedi je me suis levé à midi. Parfait.",
+        "spoken": "Ouais, samedi je me suis levé à midi. Parfait.",
+        "english": "Yes, Saturday I got up at noon. Perfect."
+      }
+    ],
+    "vocabThemes": [
+      "morning routine: se réveiller, se lever, se doucher",
+      "evening routine: se coucher, se reposer, s'endormir",
+      "sequencing: d'abord, ensuite, puis, enfin",
+      "duration: pendant huit heures, depuis deux ans"
+    ],
+    "mission": "Describe yesterday from waking to sleeping in eight sentences: at least four reflexive verbs in the passé composé (je me suis levé(e)…), sequenced with d'abord, ensuite, enfin, plus one pendant and one depuis sentence about your life now.",
+    "exercises": [
+      {
+        "type": "mcq",
+        "prompt": "Which is correct for 'She got up early'?",
+        "options": [
+          "Elle a levée tôt.",
+          "Elle s'est levée tôt.",
+          "Elle se levée tôt."
+        ],
+        "answer": "Elle s'est levée tôt.",
+        "explanation": "Reflexive past: s'est + participle agreeing (levée)."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Nous ___ levons à sept heures. (se lever)",
+        "answer": "nous",
+        "explanation": "Nous nous levons — the reflexive pronoun matches the subject."
+      },
+      {
+        "type": "mcq",
+        "prompt": "J'habite à Lyon ___ deux ans. (for two years, still true)",
+        "options": [
+          "pendant",
+          "depuis",
+          "ensuite"
+        ],
+        "answer": "depuis",
+        "explanation": "Depuis + present = have been living there for two years."
+      },
+      {
+        "type": "order",
+        "prompt": "Put in order: d'abord / je / me / douche / ensuite / je / m'habille",
+        "options": [
+          "d'abord",
+          "je",
+          "me",
+          "douche",
+          "ensuite",
+          "je",
+          "m'habille"
+        ],
+        "answer": "D'abord je me douche, ensuite je m'habille.",
+        "explanation": "Sequence: d'abord… ensuite… with reflexive pronouns before verbs."
+      },
+      {
+        "type": "nativeChoice",
+        "prompt": "Lucas says « T'es levé à quelle heure ? » He is asking:",
+        "options": [
+          "What time did you get up?",
+          "Where did you sleep?",
+          "How long did you sleep?"
+        ],
+        "answer": "What time did you get up?",
+        "explanation": "Spoken shrink of Tu t'es levé à quelle heure ?"
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: J'ai dormi ___ huit heures. (for a duration)",
+        "answer": "pendant",
+        "explanation": "Pendant + length of time: pendant huit heures."
+      }
+    ]
+  },
+  {
+    "slug": "fr-a2-16-review-mock",
+    "level": "A2",
+    "title": "A2 review and DELF-style mock test",
+    "canDo": "I can handle a full A2 conversation — past, plans, comparisons and routine — and I know how the DELF A2 exam is scored.",
+    "story": "One year after Léa arrived in Lyon, she and Lucas celebrate at their market café. Léa tells the story of her year, compares Lyon with Bordeaux, shares her plans — and books her DELF A2 exam with confidence.",
+    "grammar": {
+      "title": "Review: the whole A2 toolkit, and DELF A2 pass rules",
+      "plainEnglish": "This unit reviews everything: passé composé for events (je suis allée, j'ai mangé), imparfait for background and habits (quand j'étais enfant, il faisait beau), futur proche and futur simple for plans and promises (je vais partir, je t'appellerai), object pronouns le/la/les/lui/leur/me/te (je le vois, je lui parle), y and en (j'y vais, j'en veux deux), the imperative (donne-le-moi, n'y va pas), comparisons (plus calme que, le meilleur, mieux), qui/que (la ville qui…, le livre que…), reflexive verbs present and past (je me lève, elle s'est levée), and connectors d'abord/ensuite/enfin/pendant/depuis. The DELF A2 exam has four parts, each marked out of 25: listening (compréhension orale), reading (compréhension écrite), writing (production écrite — two short texts, e.g. a message and a letter/email), and speaking (production orale — a short interview, a monologue, and a role-play dialogue). Total is out of 100; you pass with 50/100 overall, but you must score at least 5/25 in every part — a zero-ish section fails you even with a good total. Strategy: in listening, read the questions first; in writing, plan connectors (d'abord, ensuite, enfin) before you write; in speaking, keep talking with simple correct sentences rather than stopping for one perfect word.",
+      "examples": [
+        {
+          "target": "Quand je suis arrivée à Lyon, je ne connaissais personne.",
+          "english": "When I arrived in Lyon, I didn't know anyone."
+        },
+        {
+          "target": "Maintenant, je connais la ville et je la trouve plus calme que Paris.",
+          "english": "Now I know the city and I find it calmer than Paris."
+        },
+        {
+          "target": "Demain, je vais m'inscrire à l'examen du DELF.",
+          "english": "Tomorrow I'm going to register for the DELF exam."
+        },
+        {
+          "target": "Je te téléphonerai après l'examen, promis.",
+          "english": "I'll phone you after the exam, promise."
+        },
+        {
+          "target": "D'abord je me lève, ensuite je travaille, enfin je me repose.",
+          "english": "First I get up, then I work, finally I rest."
+        },
+        {
+          "target": "Le café que nous aimons le plus est près du marché.",
+          "english": "The café we love most is near the market."
+        }
+      ]
+    },
+    "dialogue": [
+      {
+        "speaker": "Lucas",
+        "target": "Alors Léa, un an à Lyon déjà ! Tu es contente ?",
+        "spoken": "Alors Léa, un an à Lyon déjà ! T'es contente ?",
+        "english": "So Léa, a year in Lyon already! Are you happy?"
+      },
+      {
+        "speaker": "Léa",
+        "target": "Très contente. Quand je suis arrivée, je ne connaissais personne.",
+        "spoken": "Très contente. Quand chuis arrivée, je connaissais personne.",
+        "english": "Very happy. When I arrived, I didn't know anyone."
+      },
+      {
+        "speaker": "Lucas",
+        "target": "Et maintenant, tu connais la ville mieux que moi !",
+        "spoken": "Et maintenant, tu connais la ville mieux que moi !",
+        "english": "And now you know the city better than me!"
+      },
+      {
+        "speaker": "Léa",
+        "target": "Peut-être. Demain, je vais m'inscrire au DELF A2.",
+        "spoken": "Peut-être. Demain, je vais m'inscrire au DELF A2.",
+        "english": "Maybe. Tomorrow I'm going to register for DELF A2."
+      },
+      {
+        "speaker": "Lucas",
+        "target": "Tu vas réussir, c'est sûr. Tu t'es préparée pendant des mois.",
+        "spoken": "Tu vas réussir, c'est sûr. T'es préparée pendant des mois.",
+        "english": "You'll pass, for sure. You've prepared for months."
+      },
+      {
+        "speaker": "Léa",
+        "target": "Merci ! Après l'examen, nous irons au restaurant, je t'invite.",
+        "spoken": "Merci ! Après l'examen, on ira au resto, je t'invite.",
+        "english": "Thanks! After the exam, we'll go to a restaurant, my treat."
+      },
+      {
+        "speaker": "Lucas",
+        "target": "D'accord, mais le dessert, c'est moi qui l'offre !",
+        "spoken": "D'accord, mais le dessert, c'est moi qui l'offre !",
+        "english": "Okay, but dessert is on me!"
+      }
+    ],
+    "vocabThemes": [
+      "full A2 review: past, future, pronouns, comparisons",
+      "DELF A2: listening, reading, writing, speaking",
+      "exam words: réussir, s'inscrire, un examen, une note",
+      "celebrating progress: un an déjà, très contente"
+    ],
+    "mission": "Mock test: (1) Listening — listen to a two-minute French clip and note five facts. (2) Reading — read a short French text and answer five questions. (3) Writing — write a 60–80 word message about your last weekend and your plans, with d'abord/ensuite/enfin. (4) Speaking — record two minutes: your routine, a childhood memory, a comparison, and one promise. Score each part out of 25; aim for 50+ total with at least 5 in every part.",
+    "exercises": [
+      {
+        "type": "mcq",
+        "prompt": "DELF A2: what do you need to pass?",
+        "options": [
+          "50/100 total, with at least 5/25 in each part",
+          "25/100 total",
+          "100/100, no mistakes allowed"
+        ],
+        "answer": "50/100 total, with at least 5/25 in each part",
+        "explanation": "Four parts × 25 = 100; pass at 50, minimum 5 per part."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Quand je suis arrivée, je ne ___ personne. (connaître, imparfait)",
+        "answer": "connaissais",
+        "explanation": "Background state in the past = imparfait: je connaissais."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Choose the correct pair: Demain, je ___ au marché et je ___ le pain.",
+        "options": [
+          "vais aller / l'achèterai",
+          "suis allée / l'achetais",
+          "allais / acheté"
+        ],
+        "answer": "vais aller / l'achèterai",
+        "explanation": "Futur proche for the plan, futur simple with pronoun l' for the promise."
+      },
+      {
+        "type": "order",
+        "prompt": "Put in order: Elle / s'est / levée / tôt, / ensuite / elle / est / partie",
+        "options": [
+          "Elle",
+          "s'est",
+          "levée",
+          "tôt,",
+          "ensuite",
+          "elle",
+          "est",
+          "partie"
+        ],
+        "answer": "Elle s'est levée tôt, ensuite elle est partie.",
+        "explanation": "Reflexive past (s'est levée) sequenced with ensuite + passé composé (elle est partie)."
+      },
+      {
+        "type": "nativeChoice",
+        "prompt": "« Tu connais ce café ? » — « Oui, je le connais, c'est le meilleur du quartier ! » The speaker means:",
+        "options": [
+          "Yes, I know it, it's the best in the neighbourhood!",
+          "Yes, I knew it yesterday.",
+          "No, I never go there."
+        ],
+        "answer": "Yes, I know it, it's the best in the neighbourhood!",
+        "explanation": "Le replaces ce café; le meilleur = the best."
+      },
+      {
+        "type": "register",
+        "prompt": "Writing part of DELF A2: a formal email to a school. Best opening?",
+        "options": [
+          "Madame, Monsieur, je vous écris pour m'inscrire à l'examen.",
+          "Salut ! Tu vas bien ? Je veux l'examen.",
+          "Hé, donne-moi l'examen !"
+        ],
+        "answer": "Madame, Monsieur, je vous écris pour m'inscrire à l'examen.",
+        "explanation": "Formal writing: Madame, Monsieur + vous form."
+      }
+    ]
+  }
+]

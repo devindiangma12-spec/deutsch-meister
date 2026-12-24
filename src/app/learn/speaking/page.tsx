@@ -123,7 +123,7 @@ function SpeakingInner() {
     fetch("/api/speaking/chat").then((r) => r.json()).then((d) => setAiLive(!!d.ai)).catch(() => setAiLive(false));
     fetch("/api/dashboard").then((r) => r.json()).then((d) => {
       const cefr = String(d?.[lang]?.cefr ?? "");
-      setLevel(cefr.includes("A1 complete") ? "A2" : "A1");
+      setLevel(cefr.includes("A2 complete") ? "B1" : cefr.includes("A1 complete") ? "A2" : "A1");
     }).catch(() => {});
     /* eslint-disable-next-line react-hooks/exhaustive-deps */ }, [lang]);
   useEffect(() => { bottomRef.current?.scrollIntoView({ behavior: "smooth" }); }, [msgs, summary]);

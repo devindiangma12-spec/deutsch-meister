@@ -1,0 +1,4173 @@
+[
+  {
+    "id": "die-erfahrung",
+    "german": "die Erfahrung",
+    "english": "experience",
+    "example": "Für diese Stelle braucht man viel Erfahrung.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "das-unternehmen",
+    "german": "das Unternehmen",
+    "english": "company / enterprise",
+    "example": "Das Unternehmen hat Büros in drei Ländern.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "der-vorgesetzte",
+    "german": "der Vorgesetzte",
+    "english": "superior / boss",
+    "example": "Mein Vorgesetzter ist heute auf Dienstreise.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "die-geschaeftsfuehrerin",
+    "german": "die Geschäftsführerin",
+    "english": "managing director (female)",
+    "example": "Die Geschäftsführerin spricht mit den neuen Mitarbeitern.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "der-mitarbeiter",
+    "german": "der Mitarbeiter",
+    "english": "employee (male)",
+    "example": "Jeder Mitarbeiter bekommt einen eigenen Computer.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "die-mitarbeiterin",
+    "german": "die Mitarbeiterin",
+    "english": "employee (female)",
+    "example": "Die neue Mitarbeiterin fängt am Montag an.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "der-arbeitsplatz",
+    "german": "der Arbeitsplatz",
+    "english": "workplace / job",
+    "example": "Mein Arbeitsplatz ist in der Nähe vom Fenster.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "die-stelle",
+    "german": "die Stelle",
+    "english": "job / position",
+    "example": "Sie hat eine neue Stelle in München gefunden.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "die-bewerbung",
+    "german": "die Bewerbung",
+    "english": "job application",
+    "example": "Ich schicke meine Bewerbung heute per E-Mail.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "sich-bewerben",
+    "german": "sich bewerben",
+    "english": "to apply (for a job)",
+    "example": "Er bewirbt sich um einen Ausbildungsplatz.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "der-lebenslauf",
+    "german": "der Lebenslauf",
+    "english": "CV / résumé",
+    "example": "Im Lebenslauf stehen meine Ausbildung und meine Erfahrung.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "das-vorstellungsgespraech",
+    "german": "das Vorstellungsgespräch",
+    "english": "job interview",
+    "example": "Das Vorstellungsgespräch dauert ungefähr eine Stunde.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "die-ausbildung",
+    "german": "die Ausbildung",
+    "english": "vocational training / apprenticeship",
+    "example": "Die Ausbildung dauert drei Jahre.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "der-vertrag",
+    "german": "der Vertrag",
+    "english": "contract",
+    "example": "Bitte lesen Sie den Vertrag genau.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "kuendigen",
+    "german": "kündigen",
+    "english": "to quit / to give notice",
+    "example": "Sie kündigt, weil sie in eine andere Stadt zieht.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "die-kuendigung",
+    "german": "die Kündigung",
+    "english": "notice / termination",
+    "example": "Die Kündigung muss schriftlich sein.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "die-dienstreise",
+    "german": "die Dienstreise",
+    "english": "business trip",
+    "example": "Nächste Woche bin ich auf Dienstreise in Berlin.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "die-ueberstunde",
+    "german": "die Überstunde",
+    "english": "overtime hour",
+    "example": "Gestern musste ich eine Überstunde machen.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "die-schicht",
+    "german": "die Schicht",
+    "english": "shift",
+    "example": "Diese Woche arbeite ich in der Nachtschicht.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "die-besprechung",
+    "german": "die Besprechung",
+    "english": "meeting",
+    "example": "Die Besprechung beginnt um zehn Uhr.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "die-sitzung",
+    "german": "die Sitzung",
+    "english": "meeting / session",
+    "example": "In der Sitzung sprechen wir über das neue Projekt.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "die-verabredung",
+    "german": "die Verabredung",
+    "english": "appointment / arrangement to meet",
+    "example": "Ich habe eine Verabredung mit einem wichtigen Kunden.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "der-auftrag",
+    "german": "der Auftrag",
+    "english": "assignment / order",
+    "example": "Der neue Auftrag muss bis Freitag fertig sein.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "das-projekt",
+    "german": "das Projekt",
+    "english": "project",
+    "example": "Unser Projekt endet im nächsten Monat.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "der-bericht",
+    "german": "der Bericht",
+    "english": "report",
+    "example": "Sie schreibt einen Bericht über die Reise.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "der-kaeufer",
+    "german": "der Käufer",
+    "english": "buyer (male)",
+    "example": "Der Käufer zahlt den Preis in bar.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "die-kaeuferin",
+    "german": "die Käuferin",
+    "english": "buyer (female)",
+    "example": "Die Käuferin ist mit der Qualität zufrieden.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "das-team",
+    "german": "das Team",
+    "english": "team",
+    "example": "Unser Team arbeitet gut zusammen.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "die-abteilung",
+    "german": "die Abteilung",
+    "english": "department",
+    "example": "Er arbeitet in der Abteilung für Verkauf.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "die-leitung",
+    "german": "die Leitung",
+    "english": "management / line",
+    "example": "Die Leitung hat eine neue Regel beschlossen.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "verdienen",
+    "german": "verdienen",
+    "english": "to earn",
+    "example": "Wie viel verdient ein Lehrer in Deutschland?",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "der-lohn",
+    "german": "der Lohn",
+    "english": "wage",
+    "example": "Der Lohn wird am Ende des Monats bezahlt.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "die-steuer",
+    "german": "die Steuer",
+    "english": "tax",
+    "example": "Jeder Arbeiter zahlt Steuern an den Staat.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "die-versicherung",
+    "german": "die Versicherung",
+    "english": "insurance",
+    "example": "Eine gute Versicherung ist wichtig.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "arbeitslos",
+    "german": "arbeitslos",
+    "english": "unemployed",
+    "example": "Er ist seit drei Monaten arbeitslos.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "die-arbeitslosigkeit",
+    "german": "die Arbeitslosigkeit",
+    "english": "unemployment",
+    "example": "Die Arbeitslosigkeit ist in dieser Stadt hoch.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "der-arbeitgeber",
+    "german": "der Arbeitgeber",
+    "english": "employer",
+    "example": "Mein Arbeitgeber zahlt die Hälfte der Versicherung.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "der-arbeitnehmer",
+    "german": "der Arbeitnehmer",
+    "english": "employee",
+    "example": "Jeder Arbeitnehmer hat Recht auf Urlaub.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "die-mittagspause",
+    "german": "die Mittagspause",
+    "english": "lunch break",
+    "example": "In der Mittagspause gehe ich in die Kantine.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "der-feierabend",
+    "german": "der Feierabend",
+    "english": "end of the working day",
+    "example": "Um sechs Uhr habe ich endlich Feierabend.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "puenktlich",
+    "german": "pünktlich",
+    "english": "punctual / on time",
+    "example": "Der Zug ist heute pünktlich angekommen.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "fleissig",
+    "german": "fleißig",
+    "english": "hardworking",
+    "example": "Sie ist fleißig und lernt jeden Tag.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "zuverlaessig",
+    "german": "zuverlässig",
+    "english": "reliable",
+    "example": "Ein zuverlässiger Mitarbeiter kommt immer pünktlich.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "verantwortlich",
+    "german": "verantwortlich",
+    "english": "responsible",
+    "example": "Er ist für das ganze Projekt verantwortlich.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "die-verantwortung",
+    "german": "die Verantwortung",
+    "english": "responsibility",
+    "example": "Mit Kindern hat man viel Verantwortung.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "entscheiden",
+    "german": "entscheiden",
+    "english": "to decide",
+    "example": "Wir müssen heute entscheiden, was wir machen.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "die-entscheidung",
+    "german": "die Entscheidung",
+    "english": "decision",
+    "example": "Das war eine schwierige Entscheidung.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "schaffen",
+    "german": "schaffen",
+    "english": "to manage / to achieve",
+    "example": "Ich schaffe die Arbeit heute nicht allein.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "erledigen",
+    "german": "erledigen",
+    "english": "to get done / to deal with",
+    "example": "Ich muss noch viele Dinge erledigen.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "unterschreiben",
+    "german": "unterschreiben",
+    "english": "to sign",
+    "example": "Bitte unterschreiben Sie hier unten.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "die-unterschrift",
+    "german": "die Unterschrift",
+    "english": "signature",
+    "example": "Ihre Unterschrift fehlt noch auf dem Formular.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "drucken",
+    "german": "drucken",
+    "english": "to print",
+    "example": "Kannst du den Bericht für mich drucken?",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "der-drucker",
+    "german": "der Drucker",
+    "english": "printer",
+    "example": "Der Drucker ist schon wieder kaputt.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "kopieren",
+    "german": "kopieren",
+    "english": "to copy",
+    "example": "Ich kopiere die Seite für dich.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "die-kopie",
+    "german": "die Kopie",
+    "english": "copy",
+    "example": "Brauchen Sie eine Kopie von meinem Pass?",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "der-ordner",
+    "german": "der Ordner",
+    "english": "folder / file",
+    "example": "Alle Briefe sind in diesem Ordner.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "die-fabrik",
+    "german": "die Fabrik",
+    "english": "factory",
+    "example": "Die Fabrik produziert Autos.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "das-lager",
+    "german": "das Lager",
+    "english": "warehouse / storage",
+    "example": "Die Waren stehen im Lager.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "produzieren",
+    "german": "produzieren",
+    "english": "to produce",
+    "example": "Die Firma produziert Möbel aus Holz.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "das-produkt",
+    "german": "das Produkt",
+    "english": "product",
+    "example": "Dieses Produkt ist in vielen Ländern bekannt.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "der-verkauf",
+    "german": "der Verkauf",
+    "english": "sale / sales",
+    "example": "Der Verkauf beginnt am Montag.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "die-werbung",
+    "german": "die Werbung",
+    "english": "advertising / advertisement",
+    "example": "Die Werbung im Fernsehen nervt mich.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "der-markt",
+    "german": "der Markt",
+    "english": "market",
+    "example": "Auf dem Markt gibt es frisches Obst.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "der-bahnsteig",
+    "german": "der Bahnsteig",
+    "english": "platform",
+    "example": "Der Zug steht schon am Bahnsteig.",
+    "level": "A2",
+    "theme": "Travel & Transport"
+  },
+  {
+    "id": "das-gleis",
+    "german": "das Gleis",
+    "english": "track / platform track",
+    "example": "Der Zug nach Köln fährt von Gleis fünf ab.",
+    "level": "A2",
+    "theme": "Travel & Transport"
+  },
+  {
+    "id": "die-bushaltestelle",
+    "german": "die Bushaltestelle",
+    "english": "bus stop",
+    "example": "An der Bushaltestelle warten viele Leute.",
+    "level": "A2",
+    "theme": "Travel & Transport"
+  },
+  {
+    "id": "die-bahn",
+    "german": "die Bahn",
+    "english": "railway / train",
+    "example": "Die Bahn ist heute leider nicht pünktlich.",
+    "level": "A2",
+    "theme": "Travel & Transport"
+  },
+  {
+    "id": "der-nahverkehr",
+    "german": "der Nahverkehr",
+    "english": "local transport",
+    "example": "Der Nahverkehr in der Stadt ist gut und günstig.",
+    "level": "A2",
+    "theme": "Travel & Transport"
+  },
+  {
+    "id": "das-motorrad",
+    "german": "das Motorrad",
+    "english": "motorcycle",
+    "example": "Er fährt jeden Tag mit dem Motorrad zur Arbeit.",
+    "level": "A2",
+    "theme": "Travel & Transport"
+  },
+  {
+    "id": "das-schiff",
+    "german": "das Schiff",
+    "english": "ship",
+    "example": "Das Schiff fährt über das Meer.",
+    "level": "A2",
+    "theme": "Travel & Transport"
+  },
+  {
+    "id": "der-flug",
+    "german": "der Flug",
+    "english": "flight",
+    "example": "Unser Flug nach Berlin dauert eine Stunde.",
+    "level": "A2",
+    "theme": "Travel & Transport"
+  },
+  {
+    "id": "die-fahrt",
+    "german": "die Fahrt",
+    "english": "journey / ride",
+    "example": "Die Fahrt mit dem Zug war sehr angenehm.",
+    "level": "A2",
+    "theme": "Travel & Transport"
+  },
+  {
+    "id": "die-abfahrt",
+    "german": "die Abfahrt",
+    "english": "departure",
+    "example": "Die Abfahrt ist um acht Uhr fünfzehn.",
+    "level": "A2",
+    "theme": "Travel & Transport"
+  },
+  {
+    "id": "die-ankunft",
+    "german": "die Ankunft",
+    "english": "arrival",
+    "example": "Nach der Ankunft rufen wir dich an.",
+    "level": "A2",
+    "theme": "Travel & Transport"
+  },
+  {
+    "id": "erreichen",
+    "german": "erreichen",
+    "english": "to reach",
+    "example": "Wir erreichen die Stadt am späten Abend.",
+    "level": "A2",
+    "theme": "Travel & Transport"
+  },
+  {
+    "id": "losfahren",
+    "german": "losfahren",
+    "english": "to set off / to leave",
+    "example": "Wir fahren um sieben Uhr los.",
+    "level": "A2",
+    "theme": "Travel & Transport"
+  },
+  {
+    "id": "der-eingang",
+    "german": "der Eingang",
+    "english": "entrance",
+    "example": "Der Eingang zum Museum ist auf der anderen Seite.",
+    "level": "A2",
+    "theme": "Travel & Transport"
+  },
+  {
+    "id": "der-ausgang",
+    "german": "der Ausgang",
+    "english": "exit",
+    "example": "Der Ausgang ist am Ende vom Flur.",
+    "level": "A2",
+    "theme": "Travel & Transport"
+  },
+  {
+    "id": "umsteigen",
+    "german": "umsteigen",
+    "english": "to change (trains/buses)",
+    "example": "In Frankfurt müssen wir umsteigen.",
+    "level": "A2",
+    "theme": "Travel & Transport"
+  },
+  {
+    "id": "die-verspaetung",
+    "german": "die Verspätung",
+    "english": "delay",
+    "example": "Der Zug hat zwanzig Minuten Verspätung.",
+    "level": "A2",
+    "theme": "Travel & Transport"
+  },
+  {
+    "id": "der-fahrplan",
+    "german": "der Fahrplan",
+    "english": "timetable",
+    "example": "Im Fahrplan steht die Abfahrt um neun Uhr.",
+    "level": "A2",
+    "theme": "Travel & Transport"
+  },
+  {
+    "id": "die-fahrkarte",
+    "german": "die Fahrkarte",
+    "english": "ticket (transport)",
+    "example": "Eine Fahrkarte nach Köln, bitte.",
+    "level": "A2",
+    "theme": "Travel & Transport",
+    "spoken": "Ticket",
+    "register": "casual",
+    "examSafe": true
+  },
+  {
+    "id": "reservieren",
+    "german": "reservieren",
+    "english": "to reserve",
+    "example": "Ich möchte einen Tisch für zwei Personen reservieren.",
+    "level": "A2",
+    "theme": "Travel & Transport"
+  },
+  {
+    "id": "die-reservierung",
+    "german": "die Reservierung",
+    "english": "reservation",
+    "example": "Ihre Reservierung ist für Freitagabend.",
+    "level": "A2",
+    "theme": "Travel & Transport"
+  },
+  {
+    "id": "buchen",
+    "german": "buchen",
+    "english": "to book",
+    "example": "Wir buchen das Hotel im Internet.",
+    "level": "A2",
+    "theme": "Travel & Transport"
+  },
+  {
+    "id": "die-buchung",
+    "german": "die Buchung",
+    "english": "booking",
+    "example": "Die Buchung ist schon bezahlt.",
+    "level": "A2",
+    "theme": "Travel & Transport"
+  },
+  {
+    "id": "das-gepaeck",
+    "german": "das Gepäck",
+    "english": "luggage",
+    "example": "Mein Gepäck ist sehr schwer.",
+    "level": "A2",
+    "theme": "Travel & Transport"
+  },
+  {
+    "id": "der-reisepass",
+    "german": "der Reisepass",
+    "english": "passport",
+    "example": "Für die Reise brauchst du deinen Reisepass.",
+    "level": "A2",
+    "theme": "Travel & Transport"
+  },
+  {
+    "id": "das-visum",
+    "german": "das Visum",
+    "english": "visa",
+    "example": "Ohne Visum darf er nicht in das Land reisen.",
+    "level": "A2",
+    "theme": "Travel & Transport"
+  },
+  {
+    "id": "die-grenze",
+    "german": "die Grenze",
+    "english": "border / limit",
+    "example": "An der Grenze müssen wir den Pass zeigen.",
+    "level": "A2",
+    "theme": "Travel & Transport"
+  },
+  {
+    "id": "das-ausland",
+    "german": "das Ausland",
+    "english": "abroad / foreign country",
+    "example": "Sie arbeitet seit einem Jahr im Ausland.",
+    "level": "A2",
+    "theme": "Travel & Transport"
+  },
+  {
+    "id": "die-heimat",
+    "german": "die Heimat",
+    "english": "home country / hometown",
+    "example": "Er denkt oft an seine Heimat.",
+    "level": "A2",
+    "theme": "Travel & Transport"
+  },
+  {
+    "id": "das-ziel",
+    "german": "das Ziel",
+    "english": "destination / goal",
+    "example": "Unser Ziel ist eine kleine Insel im Süden.",
+    "level": "A2",
+    "theme": "Travel & Transport"
+  },
+  {
+    "id": "die-richtung",
+    "german": "die Richtung",
+    "english": "direction",
+    "example": "Der Bus fährt in die falsche Richtung.",
+    "level": "A2",
+    "theme": "Travel & Transport"
+  },
+  {
+    "id": "die-kreuzung",
+    "german": "die Kreuzung",
+    "english": "intersection / crossroads",
+    "example": "An der Kreuzung müssen Sie links abbiegen.",
+    "level": "A2",
+    "theme": "Travel & Transport"
+  },
+  {
+    "id": "die-ampel",
+    "german": "die Ampel",
+    "english": "traffic light",
+    "example": "Bei Rot musst du an der Ampel warten.",
+    "level": "A2",
+    "theme": "Travel & Transport"
+  },
+  {
+    "id": "der-verkehr",
+    "german": "der Verkehr",
+    "english": "traffic",
+    "example": "Am Morgen ist der Verkehr in der Stadt schlimm.",
+    "level": "A2",
+    "theme": "Travel & Transport"
+  },
+  {
+    "id": "der-stau",
+    "german": "der Stau",
+    "english": "traffic jam",
+    "example": "Wegen des Staus kommen wir zu spät.",
+    "level": "A2",
+    "theme": "Travel & Transport"
+  },
+  {
+    "id": "der-tunnel",
+    "german": "der Tunnel",
+    "english": "tunnel",
+    "example": "Der Tunnel geht unter dem Fluss durch.",
+    "level": "A2",
+    "theme": "Travel & Transport"
+  },
+  {
+    "id": "die-autobahn",
+    "german": "die Autobahn",
+    "english": "motorway / highway",
+    "example": "Auf der Autobahn darf man schneller fahren.",
+    "level": "A2",
+    "theme": "Travel & Transport"
+  },
+  {
+    "id": "der-parkplatz",
+    "german": "der Parkplatz",
+    "english": "parking space / car park",
+    "example": "Hier gibt es keinen freien Parkplatz.",
+    "level": "A2",
+    "theme": "Travel & Transport"
+  },
+  {
+    "id": "parken",
+    "german": "parken",
+    "english": "to park",
+    "example": "Du darfst hier nicht parken.",
+    "level": "A2",
+    "theme": "Travel & Transport"
+  },
+  {
+    "id": "tanken",
+    "german": "tanken",
+    "english": "to refuel",
+    "example": "Wir müssen noch tanken, der Tank ist fast leer.",
+    "level": "A2",
+    "theme": "Travel & Transport"
+  },
+  {
+    "id": "das-benzin",
+    "german": "das Benzin",
+    "english": "petrol / gasoline",
+    "example": "Das Benzin ist diese Woche teurer geworden.",
+    "level": "A2",
+    "theme": "Travel & Transport"
+  },
+  {
+    "id": "der-fuehrerschein",
+    "german": "der Führerschein",
+    "english": "driving licence",
+    "example": "Mit achtzehn darf man den Führerschein machen.",
+    "level": "A2",
+    "theme": "Travel & Transport"
+  },
+  {
+    "id": "der-unfall",
+    "german": "der Unfall",
+    "english": "accident",
+    "example": "Nach dem Unfall musste er ins Krankenhaus.",
+    "level": "A2",
+    "theme": "Travel & Transport"
+  },
+  {
+    "id": "die-panne",
+    "german": "die Panne",
+    "english": "breakdown",
+    "example": "Unser Auto hatte eine Panne auf der Autobahn.",
+    "level": "A2",
+    "theme": "Travel & Transport"
+  },
+  {
+    "id": "die-werkstatt",
+    "german": "die Werkstatt",
+    "english": "workshop / garage",
+    "example": "Das Auto steht in der Werkstatt.",
+    "level": "A2",
+    "theme": "Travel & Transport"
+  },
+  {
+    "id": "reparieren",
+    "german": "reparieren",
+    "english": "to repair",
+    "example": "Kannst du mein Fahrrad reparieren?",
+    "level": "A2",
+    "theme": "Travel & Transport"
+  },
+  {
+    "id": "die-reparatur",
+    "german": "die Reparatur",
+    "english": "repair",
+    "example": "Die Reparatur kostet hundert Euro.",
+    "level": "A2",
+    "theme": "Travel & Transport"
+  },
+  {
+    "id": "der-reifen",
+    "german": "der Reifen",
+    "english": "tyre / tire",
+    "example": "Ein Reifen ist kaputt, wir brauchen einen neuen.",
+    "level": "A2",
+    "theme": "Travel & Transport"
+  },
+  {
+    "id": "der-weg",
+    "german": "der Weg",
+    "english": "way / path",
+    "example": "Der Weg zum See ist sehr schön.",
+    "level": "A2",
+    "theme": "Travel & Transport"
+  },
+  {
+    "id": "die-ecke",
+    "german": "die Ecke",
+    "english": "corner",
+    "example": "Die Bäckerei ist an der nächsten Ecke.",
+    "level": "A2",
+    "theme": "Travel & Transport"
+  },
+  {
+    "id": "der-platz",
+    "german": "der Platz",
+    "english": "square / seat / place",
+    "example": "Ist dieser Platz noch frei?",
+    "level": "A2",
+    "theme": "Travel & Transport"
+  },
+  {
+    "id": "das-dorf",
+    "german": "das Dorf",
+    "english": "village",
+    "example": "Meine Großeltern wohnen in einem kleinen Dorf.",
+    "level": "A2",
+    "theme": "Travel & Transport"
+  },
+  {
+    "id": "die-hauptstadt",
+    "german": "die Hauptstadt",
+    "english": "capital city",
+    "example": "Berlin ist die Hauptstadt von Deutschland.",
+    "level": "A2",
+    "theme": "Travel & Transport"
+  },
+  {
+    "id": "die-gegend",
+    "german": "die Gegend",
+    "english": "area / region",
+    "example": "In dieser Gegend gibt es viele Seen.",
+    "level": "A2",
+    "theme": "Travel & Transport"
+  },
+  {
+    "id": "die-insel",
+    "german": "die Insel",
+    "english": "island",
+    "example": "Wir machen Urlaub auf einer Insel.",
+    "level": "A2",
+    "theme": "Travel & Transport"
+  },
+  {
+    "id": "der-berg",
+    "german": "der Berg",
+    "english": "mountain",
+    "example": "Von dem Berg sieht man die ganze Stadt.",
+    "level": "A2",
+    "theme": "Travel & Transport"
+  },
+  {
+    "id": "die-wueste",
+    "german": "die Wüste",
+    "english": "desert",
+    "example": "In der Wüste ist es tagsüber sehr heiß.",
+    "level": "A2",
+    "theme": "Travel & Transport"
+  },
+  {
+    "id": "die-faehre",
+    "german": "die Fähre",
+    "english": "ferry",
+    "example": "Die Fähre bringt uns auf die Insel.",
+    "level": "A2",
+    "theme": "Travel & Transport"
+  },
+  {
+    "id": "der-fluss",
+    "german": "der Fluss",
+    "english": "river",
+    "example": "Der Fluss fließt durch die Stadt.",
+    "level": "A2",
+    "theme": "Travel & Transport"
+  },
+  {
+    "id": "das-tal",
+    "german": "das Tal",
+    "english": "valley",
+    "example": "Das kleine Dorf liegt in einem grünen Tal.",
+    "level": "A2",
+    "theme": "Travel & Transport"
+  },
+  {
+    "id": "die-sehenswuerdigkeit",
+    "german": "die Sehenswürdigkeit",
+    "english": "sight / tourist attraction",
+    "example": "Der Dom ist eine berühmte Sehenswürdigkeit.",
+    "level": "A2",
+    "theme": "Travel & Transport"
+  },
+  {
+    "id": "der-tourist",
+    "german": "der Tourist",
+    "english": "tourist (male)",
+    "example": "Viele Touristen besuchen im Sommer die Stadt.",
+    "level": "A2",
+    "theme": "Travel & Transport"
+  },
+  {
+    "id": "die-fuehrung",
+    "german": "die Führung",
+    "english": "guided tour",
+    "example": "Die Führung durch das Museum dauert eine Stunde.",
+    "level": "A2",
+    "theme": "Travel & Transport"
+  },
+  {
+    "id": "die-unterkunft",
+    "german": "die Unterkunft",
+    "english": "accommodation",
+    "example": "Wir suchen eine günstige Unterkunft in der Nähe.",
+    "level": "A2",
+    "theme": "Travel & Transport"
+  },
+  {
+    "id": "der-hof",
+    "german": "der Hof",
+    "english": "courtyard / yard",
+    "example": "Die Kinder spielen im Hof hinter dem Haus.",
+    "level": "A2",
+    "theme": "Housing & Home"
+  },
+  {
+    "id": "der-dachboden",
+    "german": "der Dachboden",
+    "english": "attic",
+    "example": "Auf dem Dachboden stehen alte Möbel.",
+    "level": "A2",
+    "theme": "Housing & Home"
+  },
+  {
+    "id": "die-terrasse",
+    "german": "die Terrasse",
+    "english": "terrace",
+    "example": "Die Terrasse ist größer als der Balkon.",
+    "level": "A2",
+    "theme": "Housing & Home"
+  },
+  {
+    "id": "der-abstellraum",
+    "german": "der Abstellraum",
+    "english": "storage room",
+    "example": "Im Abstellraum steht der Staubsauger.",
+    "level": "A2",
+    "theme": "Housing & Home"
+  },
+  {
+    "id": "das-erdgeschoss",
+    "german": "das Erdgeschoss",
+    "english": "ground floor",
+    "example": "Die Wohnung im Erdgeschoss hat einen Garten.",
+    "level": "A2",
+    "theme": "Housing & Home"
+  },
+  {
+    "id": "das-stockwerk",
+    "german": "das Stockwerk",
+    "english": "floor / storey",
+    "example": "Unser Büro ist im dritten Stockwerk.",
+    "level": "A2",
+    "theme": "Housing & Home"
+  },
+  {
+    "id": "die-etage",
+    "german": "die Etage",
+    "english": "floor / storey",
+    "example": "Sie wohnt in der zweiten Etage.",
+    "level": "A2",
+    "theme": "Housing & Home"
+  },
+  {
+    "id": "der-flur",
+    "german": "der Flur",
+    "english": "hallway",
+    "example": "Im Flur hängt ein großer Spiegel.",
+    "level": "A2",
+    "theme": "Housing & Home"
+  },
+  {
+    "id": "das-badezimmer",
+    "german": "das Badezimmer",
+    "english": "bathroom",
+    "example": "Das Badezimmer ist klein, aber hell.",
+    "level": "A2",
+    "theme": "Housing & Home"
+  },
+  {
+    "id": "das-waschbecken",
+    "german": "das Waschbecken",
+    "english": "washbasin",
+    "example": "Das Waschbecken im Bad ist aus Porzellan.",
+    "level": "A2",
+    "theme": "Housing & Home"
+  },
+  {
+    "id": "die-badewanne",
+    "german": "die Badewanne",
+    "english": "bathtub",
+    "example": "Die Kinder spielen gern in der Badewanne.",
+    "level": "A2",
+    "theme": "Housing & Home"
+  },
+  {
+    "id": "der-wasserhahn",
+    "german": "der Wasserhahn",
+    "english": "tap / faucet",
+    "example": "Der Wasserhahn tropft die ganze Nacht.",
+    "level": "A2",
+    "theme": "Housing & Home"
+  },
+  {
+    "id": "der-ofen",
+    "german": "der Ofen",
+    "english": "oven / stove",
+    "example": "Der Kuchen ist noch im Ofen.",
+    "level": "A2",
+    "theme": "Housing & Home"
+  },
+  {
+    "id": "die-mikrowelle",
+    "german": "die Mikrowelle",
+    "english": "microwave",
+    "example": "In der Mikrowelle mache ich die Suppe warm.",
+    "level": "A2",
+    "theme": "Housing & Home"
+  },
+  {
+    "id": "der-staubsauger",
+    "german": "der Staubsauger",
+    "english": "vacuum cleaner",
+    "example": "Mit dem Staubsauger putze ich den Teppich.",
+    "level": "A2",
+    "theme": "Housing & Home"
+  },
+  {
+    "id": "der-waeschetrockner",
+    "german": "der Wäschetrockner",
+    "english": "tumble dryer",
+    "example": "Die Handtücher kommen in den Wäschetrockner.",
+    "level": "A2",
+    "theme": "Housing & Home"
+  },
+  {
+    "id": "die-spuelmaschine",
+    "german": "die Spülmaschine",
+    "english": "dishwasher",
+    "example": "Nach dem Essen räumen wir die Spülmaschine ein.",
+    "level": "A2",
+    "theme": "Housing & Home",
+    "spoken": "Geschirrspüler",
+    "register": "neutral",
+    "examSafe": true
+  },
+  {
+    "id": "das-geschirr",
+    "german": "das Geschirr",
+    "english": "dishes / crockery",
+    "example": "Wer wäscht heute das Geschirr ab?",
+    "level": "A2",
+    "theme": "Housing & Home"
+  },
+  {
+    "id": "das-besteck",
+    "german": "das Besteck",
+    "english": "cutlery",
+    "example": "Das Besteck liegt neben dem Teller.",
+    "level": "A2",
+    "theme": "Housing & Home"
+  },
+  {
+    "id": "der-becher",
+    "german": "der Becher",
+    "english": "mug / cup",
+    "example": "Er trinkt seinen Kaffee aus einem großen Becher.",
+    "level": "A2",
+    "theme": "Housing & Home"
+  },
+  {
+    "id": "die-kanne",
+    "german": "die Kanne",
+    "english": "jug / pot",
+    "example": "Die Kanne ist voll mit heißem Tee.",
+    "level": "A2",
+    "theme": "Housing & Home"
+  },
+  {
+    "id": "der-topf",
+    "german": "der Topf",
+    "english": "pot",
+    "example": "Der Topf ist zu klein für die Suppe.",
+    "level": "A2",
+    "theme": "Housing & Home"
+  },
+  {
+    "id": "die-pfanne",
+    "german": "die Pfanne",
+    "english": "pan",
+    "example": "In der Pfanne braten die Eier.",
+    "level": "A2",
+    "theme": "Housing & Home"
+  },
+  {
+    "id": "schneiden",
+    "german": "schneiden",
+    "english": "to cut",
+    "example": "Kannst du das Brot in Scheiben schneiden?",
+    "level": "A2",
+    "theme": "Housing & Home"
+  },
+  {
+    "id": "die-schere",
+    "german": "die Schere",
+    "english": "scissors",
+    "example": "Mit der Schere schneide ich das Papier.",
+    "level": "A2",
+    "theme": "Housing & Home"
+  },
+  {
+    "id": "der-besen",
+    "german": "der Besen",
+    "english": "broom",
+    "example": "Mit dem Besen kehre ich die Küche.",
+    "level": "A2",
+    "theme": "Housing & Home"
+  },
+  {
+    "id": "der-muell",
+    "german": "der Müll",
+    "english": "rubbish / garbage",
+    "example": "Bring bitte den Müll nach draußen.",
+    "level": "A2",
+    "theme": "Housing & Home"
+  },
+  {
+    "id": "die-muelltonne",
+    "german": "die Mülltonne",
+    "english": "rubbish bin",
+    "example": "Die Mülltonne steht hinter dem Haus.",
+    "level": "A2",
+    "theme": "Housing & Home"
+  },
+  {
+    "id": "wischen",
+    "german": "wischen",
+    "english": "to wipe / to mop",
+    "example": "Sie wischt den Boden in der Küche.",
+    "level": "A2",
+    "theme": "Housing & Home"
+  },
+  {
+    "id": "putzen",
+    "german": "putzen",
+    "english": "to clean",
+    "example": "Sie putzt jeden Samstag die Fenster.",
+    "level": "A2",
+    "theme": "Housing & Home"
+  },
+  {
+    "id": "das-handtuch",
+    "german": "das Handtuch",
+    "english": "towel",
+    "example": "Das Handtuch hängt im Badezimmer.",
+    "level": "A2",
+    "theme": "Housing & Home"
+  },
+  {
+    "id": "die-seife",
+    "german": "die Seife",
+    "english": "soap",
+    "example": "Die Seife riecht nach Zitrone.",
+    "level": "A2",
+    "theme": "Housing & Home"
+  },
+  {
+    "id": "die-zahnbuerste",
+    "german": "die Zahnbürste",
+    "english": "toothbrush",
+    "example": "Ich brauche eine neue Zahnbürste.",
+    "level": "A2",
+    "theme": "Housing & Home"
+  },
+  {
+    "id": "die-zahnpasta",
+    "german": "die Zahnpasta",
+    "english": "toothpaste",
+    "example": "Die Zahnpasta ist fast leer.",
+    "level": "A2",
+    "theme": "Housing & Home"
+  },
+  {
+    "id": "die-moebel",
+    "german": "die Möbel",
+    "english": "furniture",
+    "example": "Die Möbel in der Wohnung sind neu.",
+    "level": "A2",
+    "theme": "Housing & Home"
+  },
+  {
+    "id": "die-couch",
+    "german": "die Couch",
+    "english": "couch / sofa",
+    "example": "Abends sitzen wir auf der Couch und sehen fern.",
+    "level": "A2",
+    "theme": "Housing & Home"
+  },
+  {
+    "id": "die-schublade",
+    "german": "die Schublade",
+    "english": "drawer",
+    "example": "Die Schlüssel liegen in der Schublade.",
+    "level": "A2",
+    "theme": "Housing & Home"
+  },
+  {
+    "id": "die-miete",
+    "german": "die Miete",
+    "english": "rent",
+    "example": "Die Miete für die Wohnung ist sehr hoch.",
+    "level": "A2",
+    "theme": "Housing & Home"
+  },
+  {
+    "id": "mieten",
+    "german": "mieten",
+    "english": "to rent",
+    "example": "Wir mieten ein Auto für das Wochenende.",
+    "level": "A2",
+    "theme": "Housing & Home"
+  },
+  {
+    "id": "vermieten",
+    "german": "vermieten",
+    "english": "to rent out",
+    "example": "Sie vermietet ein Zimmer an Studenten.",
+    "level": "A2",
+    "theme": "Housing & Home"
+  },
+  {
+    "id": "der-vermieter",
+    "german": "der Vermieter",
+    "english": "landlord",
+    "example": "Der Vermieter wohnt im selben Haus.",
+    "level": "A2",
+    "theme": "Housing & Home"
+  },
+  {
+    "id": "der-mieter",
+    "german": "der Mieter",
+    "english": "tenant (male)",
+    "example": "Die Mieter müssen die Miete am ersten Tag zahlen.",
+    "level": "A2",
+    "theme": "Housing & Home"
+  },
+  {
+    "id": "der-mietvertrag",
+    "german": "der Mietvertrag",
+    "english": "rental contract",
+    "example": "Im Mietvertrag steht die Höhe der Miete.",
+    "level": "A2",
+    "theme": "Housing & Home"
+  },
+  {
+    "id": "die-nebenkosten",
+    "german": "die Nebenkosten",
+    "english": "additional housing costs",
+    "example": "Zu der Miete kommen noch die Nebenkosten.",
+    "level": "A2",
+    "theme": "Housing & Home"
+  },
+  {
+    "id": "die-kaution",
+    "german": "die Kaution",
+    "english": "deposit (rental)",
+    "example": "Die Kaution ist so hoch wie drei Monatsmieten.",
+    "level": "A2",
+    "theme": "Housing & Home"
+  },
+  {
+    "id": "umziehen",
+    "german": "umziehen",
+    "english": "to move house",
+    "example": "Nächsten Monat ziehen wir in eine größere Wohnung um.",
+    "level": "A2",
+    "theme": "Housing & Home"
+  },
+  {
+    "id": "der-umzug",
+    "german": "der Umzug",
+    "english": "move (house)",
+    "example": "Der Umzug war anstrengend, aber alles ist gut gegangen.",
+    "level": "A2",
+    "theme": "Housing & Home"
+  },
+  {
+    "id": "einziehen",
+    "german": "einziehen",
+    "english": "to move in",
+    "example": "Am Samstag ziehen die neuen Mieter ein.",
+    "level": "A2",
+    "theme": "Housing & Home"
+  },
+  {
+    "id": "ausziehen",
+    "german": "ausziehen",
+    "english": "to move out",
+    "example": "Er zieht aus, weil die Wohnung zu teuer ist.",
+    "level": "A2",
+    "theme": "Housing & Home"
+  },
+  {
+    "id": "der-wohnort",
+    "german": "der Wohnort",
+    "english": "place of residence",
+    "example": "Mein Wohnort steht in meinem Pass.",
+    "level": "A2",
+    "theme": "Housing & Home"
+  },
+  {
+    "id": "die-nachbarschaft",
+    "german": "die Nachbarschaft",
+    "english": "neighbourhood",
+    "example": "In unserer Nachbarschaft ist es sehr ruhig.",
+    "level": "A2",
+    "theme": "Housing & Home"
+  },
+  {
+    "id": "gemuetlich",
+    "german": "gemütlich",
+    "english": "cosy / comfortable",
+    "example": "Das kleine Café ist sehr gemütlich.",
+    "level": "A2",
+    "theme": "Housing & Home"
+  },
+  {
+    "id": "der-hausarzt",
+    "german": "der Hausarzt",
+    "english": "GP / family doctor",
+    "example": "Mein Hausarzt kennt mich seit vielen Jahren.",
+    "level": "A2",
+    "theme": "Health & Body"
+  },
+  {
+    "id": "der-patient",
+    "german": "der Patient",
+    "english": "patient (male)",
+    "example": "Der Patient wartet im Wartezimmer.",
+    "level": "A2",
+    "theme": "Health & Body"
+  },
+  {
+    "id": "die-patientin",
+    "german": "die Patientin",
+    "english": "patient (female)",
+    "example": "Die Patientin muss viel Wasser trinken.",
+    "level": "A2",
+    "theme": "Health & Body"
+  },
+  {
+    "id": "die-klinik",
+    "german": "die Klinik",
+    "english": "clinic / hospital",
+    "example": "Nach der Operation blieb er drei Tage in der Klinik.",
+    "level": "A2",
+    "theme": "Health & Body"
+  },
+  {
+    "id": "die-praxis",
+    "german": "die Praxis",
+    "english": "doctor's practice",
+    "example": "Die Praxis ist von acht bis zwölf geöffnet.",
+    "level": "A2",
+    "theme": "Health & Body"
+  },
+  {
+    "id": "die-notaufnahme",
+    "german": "die Notaufnahme",
+    "english": "emergency department",
+    "example": "Der Krankenwagen bringt den Mann in die Notaufnahme.",
+    "level": "A2",
+    "theme": "Health & Body"
+  },
+  {
+    "id": "die-arznei",
+    "german": "die Arznei",
+    "english": "medicine",
+    "example": "Die Arznei musst du zweimal am Tag nehmen.",
+    "level": "A2",
+    "theme": "Health & Body"
+  },
+  {
+    "id": "die-tablette",
+    "german": "die Tablette",
+    "english": "tablet / pill",
+    "example": "Ich nehme eine Tablette gegen die Schmerzen.",
+    "level": "A2",
+    "theme": "Health & Body"
+  },
+  {
+    "id": "das-rezept",
+    "german": "das Rezept",
+    "english": "prescription / recipe",
+    "example": "Der Arzt gibt mir ein Rezept für die Apotheke.",
+    "level": "A2",
+    "theme": "Health & Body"
+  },
+  {
+    "id": "die-salbe",
+    "german": "die Salbe",
+    "english": "ointment",
+    "example": "Die Salbe hilft gegen den Schmerz im Rücken.",
+    "level": "A2",
+    "theme": "Health & Body"
+  },
+  {
+    "id": "der-verband",
+    "german": "der Verband",
+    "english": "bandage",
+    "example": "Die Krankenschwester wechselt den Verband.",
+    "level": "A2",
+    "theme": "Health & Body"
+  },
+  {
+    "id": "das-pflaster",
+    "german": "das Pflaster",
+    "english": "plaster / band-aid",
+    "example": "Auf die kleine Wunde kommt ein Pflaster.",
+    "level": "A2",
+    "theme": "Health & Body"
+  },
+  {
+    "id": "die-spritze",
+    "german": "die Spritze",
+    "english": "injection / syringe",
+    "example": "Vor der Spritze hatte das Kind Angst.",
+    "level": "A2",
+    "theme": "Health & Body"
+  },
+  {
+    "id": "die-impfung",
+    "german": "die Impfung",
+    "english": "vaccination",
+    "example": "Die Impfung schützt vor der Grippe.",
+    "level": "A2",
+    "theme": "Health & Body"
+  },
+  {
+    "id": "sich-krankmelden",
+    "german": "sich krankmelden",
+    "english": "to report sick",
+    "example": "Ich muss mich heute bei der Arbeit krankmelden.",
+    "level": "A2",
+    "theme": "Health & Body"
+  },
+  {
+    "id": "fit",
+    "german": "fit",
+    "english": "fit",
+    "example": "Nach dem Sport fühle ich mich richtig fit.",
+    "level": "A2",
+    "theme": "Health & Body"
+  },
+  {
+    "id": "die-vorsorge",
+    "german": "die Vorsorge",
+    "english": "preventive care / check-up",
+    "example": "Zur Vorsorge gehe ich einmal im Jahr zum Arzt.",
+    "level": "A2",
+    "theme": "Health & Body"
+  },
+  {
+    "id": "sich-anstecken",
+    "german": "sich anstecken",
+    "english": "to catch an illness / to get infected",
+    "example": "In der Schule hat sich das Kind angesteckt.",
+    "level": "A2",
+    "theme": "Health & Body"
+  },
+  {
+    "id": "das-thermometer",
+    "german": "das Thermometer",
+    "english": "thermometer",
+    "example": "Mit dem Thermometer messe ich die Temperatur.",
+    "level": "A2",
+    "theme": "Health & Body"
+  },
+  {
+    "id": "niesen",
+    "german": "niesen",
+    "english": "to sneeze",
+    "example": "Bei einer Allergie muss ich oft niesen.",
+    "level": "A2",
+    "theme": "Health & Body"
+  },
+  {
+    "id": "das-taschentuch",
+    "german": "das Taschentuch",
+    "english": "tissue / handkerchief",
+    "example": "Hast du ein Taschentuch für mich?",
+    "level": "A2",
+    "theme": "Health & Body"
+  },
+  {
+    "id": "die-infektion",
+    "german": "die Infektion",
+    "english": "infection",
+    "example": "Die Infektion muss der Arzt behandeln.",
+    "level": "A2",
+    "theme": "Health & Body"
+  },
+  {
+    "id": "erkaeltet",
+    "german": "erkältet",
+    "english": "having a cold",
+    "example": "Ich bin erkältet und meine Nase läuft.",
+    "level": "A2",
+    "theme": "Health & Body"
+  },
+  {
+    "id": "der-schnupfen",
+    "german": "der Schnupfen",
+    "english": "runny nose / cold",
+    "example": "Bei Schnupfen brauche ich viele Taschentücher.",
+    "level": "A2",
+    "theme": "Health & Body"
+  },
+  {
+    "id": "die-grippe",
+    "german": "die Grippe",
+    "english": "flu",
+    "example": "Die Grippe ist schlimmer als eine Erkältung.",
+    "level": "A2",
+    "theme": "Health & Body"
+  },
+  {
+    "id": "schmerzhaft",
+    "german": "schmerzhaft",
+    "english": "painful",
+    "example": "Die Behandlung war ein bisschen schmerzhaft.",
+    "level": "A2",
+    "theme": "Health & Body"
+  },
+  {
+    "id": "die-kopfschmerzen",
+    "german": "die Kopfschmerzen",
+    "english": "headache",
+    "example": "Ich habe Kopfschmerzen und brauche Ruhe.",
+    "level": "A2",
+    "theme": "Health & Body"
+  },
+  {
+    "id": "die-bauchschmerzen",
+    "german": "die Bauchschmerzen",
+    "english": "stomach ache",
+    "example": "Nach dem Essen hatte sie Bauchschmerzen.",
+    "level": "A2",
+    "theme": "Health & Body"
+  },
+  {
+    "id": "die-zahnschmerzen",
+    "german": "die Zahnschmerzen",
+    "english": "toothache",
+    "example": "Mit Zahnschmerzen muss man zum Zahnarzt.",
+    "level": "A2",
+    "theme": "Health & Body"
+  },
+  {
+    "id": "die-rueckenschmerzen",
+    "german": "die Rückenschmerzen",
+    "english": "back pain",
+    "example": "Vom langen Sitzen bekommt er Rückenschmerzen.",
+    "level": "A2",
+    "theme": "Health & Body"
+  },
+  {
+    "id": "die-halsschmerzen",
+    "german": "die Halsschmerzen",
+    "english": "sore throat",
+    "example": "Bei Halsschmerzen trinke ich heißen Tee.",
+    "level": "A2",
+    "theme": "Health & Body"
+  },
+  {
+    "id": "wehtun",
+    "german": "wehtun",
+    "english": "to hurt",
+    "example": "Mein Fuß tut nach dem langen Weg weh.",
+    "level": "A2",
+    "theme": "Health & Body"
+  },
+  {
+    "id": "die-verletzung",
+    "german": "die Verletzung",
+    "english": "injury",
+    "example": "Die Verletzung am Knie ist nicht schlimm.",
+    "level": "A2",
+    "theme": "Health & Body"
+  },
+  {
+    "id": "bluten",
+    "german": "bluten",
+    "english": "to bleed",
+    "example": "Die Wunde blutet stark.",
+    "level": "A2",
+    "theme": "Health & Body"
+  },
+  {
+    "id": "das-blut",
+    "german": "das Blut",
+    "english": "blood",
+    "example": "Der Arzt untersucht mein Blut.",
+    "level": "A2",
+    "theme": "Health & Body"
+  },
+  {
+    "id": "der-knochen",
+    "german": "der Knochen",
+    "english": "bone",
+    "example": "Er hat sich einen Knochen im Arm gebrochen.",
+    "level": "A2",
+    "theme": "Health & Body"
+  },
+  {
+    "id": "der-puls",
+    "german": "der Puls",
+    "english": "pulse",
+    "example": "Die Krankenschwester misst meinen Puls.",
+    "level": "A2",
+    "theme": "Health & Body"
+  },
+  {
+    "id": "die-verdauung",
+    "german": "die Verdauung",
+    "english": "digestion",
+    "example": "Viel Wasser ist gut für die Verdauung.",
+    "level": "A2",
+    "theme": "Health & Body"
+  },
+  {
+    "id": "die-haut",
+    "german": "die Haut",
+    "english": "skin",
+    "example": "Im Sommer braucht die Haut viel Schutz.",
+    "level": "A2",
+    "theme": "Health & Body"
+  },
+  {
+    "id": "der-nacken",
+    "german": "der Nacken",
+    "english": "neck",
+    "example": "Vom langen Sitzen tut mir der Nacken weh.",
+    "level": "A2",
+    "theme": "Health & Body"
+  },
+  {
+    "id": "der-ellbogen",
+    "german": "der Ellbogen",
+    "english": "elbow",
+    "example": "Er hat sich den Ellbogen am Tisch gestoßen.",
+    "level": "A2",
+    "theme": "Health & Body"
+  },
+  {
+    "id": "atmen",
+    "german": "atmen",
+    "english": "to breathe",
+    "example": "An der frischen Luft kann man gut atmen.",
+    "level": "A2",
+    "theme": "Health & Body"
+  },
+  {
+    "id": "schwitzen",
+    "german": "schwitzen",
+    "english": "to sweat",
+    "example": "Beim Laufen schwitze ich sehr.",
+    "level": "A2",
+    "theme": "Health & Body"
+  },
+  {
+    "id": "schwindelig",
+    "german": "schwindelig",
+    "english": "dizzy",
+    "example": "Mir ist schwindelig, ich muss mich setzen.",
+    "level": "A2",
+    "theme": "Health & Body"
+  },
+  {
+    "id": "uebel",
+    "german": "übel",
+    "english": "nauseous / sick",
+    "example": "Nach der langen Fahrt war mir übel.",
+    "level": "A2",
+    "theme": "Health & Body"
+  },
+  {
+    "id": "die-allergie",
+    "german": "die Allergie",
+    "english": "allergy",
+    "example": "Er hat eine Allergie gegen Katzen.",
+    "level": "A2",
+    "theme": "Health & Body"
+  },
+  {
+    "id": "der-blutdruck",
+    "german": "der Blutdruck",
+    "english": "blood pressure",
+    "example": "Die Ärztin misst meinen Blutdruck.",
+    "level": "A2",
+    "theme": "Health & Body"
+  },
+  {
+    "id": "die-untersuchung",
+    "german": "die Untersuchung",
+    "english": "examination",
+    "example": "Die Untersuchung beim Arzt dauert nicht lange.",
+    "level": "A2",
+    "theme": "Health & Body"
+  },
+  {
+    "id": "die-behandlung",
+    "german": "die Behandlung",
+    "english": "treatment",
+    "example": "Die Behandlung im Krankenhaus war sehr gut.",
+    "level": "A2",
+    "theme": "Health & Body"
+  },
+  {
+    "id": "heilen",
+    "german": "heilen",
+    "english": "to heal / to cure",
+    "example": "Die Wunde heilt langsam.",
+    "level": "A2",
+    "theme": "Health & Body"
+  },
+  {
+    "id": "sich-erholen",
+    "german": "sich erholen",
+    "english": "to recover / to rest",
+    "example": "Im Urlaub kannst du dich gut erholen.",
+    "level": "A2",
+    "theme": "Health & Body"
+  },
+  {
+    "id": "sich-ausruhen",
+    "german": "sich ausruhen",
+    "english": "to rest",
+    "example": "Nach der Arbeit ruhe ich mich eine Stunde aus.",
+    "level": "A2",
+    "theme": "Health & Body"
+  },
+  {
+    "id": "das-smartphone",
+    "german": "das Smartphone",
+    "english": "smartphone",
+    "example": "Mit dem Smartphone mache ich Fotos und Videos.",
+    "level": "A2",
+    "theme": "Media & Technology"
+  },
+  {
+    "id": "die-vorwahl",
+    "german": "die Vorwahl",
+    "english": "area code",
+    "example": "Die Vorwahl von Berlin ist null drei null.",
+    "level": "A2",
+    "theme": "Media & Technology"
+  },
+  {
+    "id": "der-rueckruf",
+    "german": "der Rückruf",
+    "english": "callback",
+    "example": "Ich warte auf einen Rückruf von der Firma.",
+    "level": "A2",
+    "theme": "Media & Technology"
+  },
+  {
+    "id": "der-anruf",
+    "german": "der Anruf",
+    "english": "phone call",
+    "example": "Ich warte auf einen Anruf von der Firma.",
+    "level": "A2",
+    "theme": "Media & Technology"
+  },
+  {
+    "id": "die-nummer",
+    "german": "die Nummer",
+    "english": "number",
+    "example": "Kannst du mir deine Nummer geben?",
+    "level": "A2",
+    "theme": "Media & Technology"
+  },
+  {
+    "id": "das-gespraech",
+    "german": "das Gespräch",
+    "english": "conversation",
+    "example": "Das Gespräch mit dem Chef war sehr wichtig.",
+    "level": "A2",
+    "theme": "Media & Technology"
+  },
+  {
+    "id": "die-mitteilung",
+    "german": "die Mitteilung",
+    "english": "message / notification",
+    "example": "Die Mitteilung von der Schule kam per E-Mail.",
+    "level": "A2",
+    "theme": "Media & Technology"
+  },
+  {
+    "id": "die-mailbox",
+    "german": "die Mailbox",
+    "english": "voicemail",
+    "example": "Sprich bitte eine Nachricht auf meine Mailbox.",
+    "level": "A2",
+    "theme": "Media & Technology"
+  },
+  {
+    "id": "senden",
+    "german": "senden",
+    "english": "to send",
+    "example": "Ich sende dir die Datei noch heute.",
+    "level": "A2",
+    "theme": "Media & Technology"
+  },
+  {
+    "id": "empfangen",
+    "german": "empfangen",
+    "english": "to receive",
+    "example": "Hast du meine Nachricht empfangen?",
+    "level": "A2",
+    "theme": "Media & Technology"
+  },
+  {
+    "id": "der-rechner",
+    "german": "der Rechner",
+    "english": "computer",
+    "example": "Mein Rechner ist schon fünf Jahre alt.",
+    "level": "A2",
+    "theme": "Media & Technology",
+    "register": "casual",
+    "examSafe": true
+  },
+  {
+    "id": "der-laptop",
+    "german": "der Laptop",
+    "english": "laptop",
+    "example": "Sie arbeitet mit dem Laptop im Café.",
+    "level": "A2",
+    "theme": "Media & Technology"
+  },
+  {
+    "id": "die-tastatur",
+    "german": "die Tastatur",
+    "english": "keyboard",
+    "example": "Die Tastatur von meinem Laptop ist kaputt.",
+    "level": "A2",
+    "theme": "Media & Technology"
+  },
+  {
+    "id": "der-monitor",
+    "german": "der Monitor",
+    "english": "monitor",
+    "example": "Der neue Monitor ist größer als der alte.",
+    "level": "A2",
+    "theme": "Media & Technology"
+  },
+  {
+    "id": "der-bildschirm",
+    "german": "der Bildschirm",
+    "english": "screen",
+    "example": "Der Bildschirm ist groß und hell.",
+    "level": "A2",
+    "theme": "Media & Technology"
+  },
+  {
+    "id": "das-kabel",
+    "german": "das Kabel",
+    "english": "cable",
+    "example": "Das Kabel ist zu kurz für den Tisch.",
+    "level": "A2",
+    "theme": "Media & Technology"
+  },
+  {
+    "id": "der-akku",
+    "german": "der Akku",
+    "english": "rechargeable battery",
+    "example": "Der Akku vom Handy hält nur einen Tag.",
+    "level": "A2",
+    "theme": "Media & Technology"
+  },
+  {
+    "id": "aufladen",
+    "german": "aufladen",
+    "english": "to charge",
+    "example": "Ich muss mein Handy aufladen.",
+    "level": "A2",
+    "theme": "Media & Technology"
+  },
+  {
+    "id": "das-ladegeraet",
+    "german": "das Ladegerät",
+    "english": "charger",
+    "example": "Hast du ein Ladegerät für mich?",
+    "level": "A2",
+    "theme": "Media & Technology"
+  },
+  {
+    "id": "das-internet",
+    "german": "das Internet",
+    "english": "internet",
+    "example": "Ohne Internet kann ich nicht arbeiten.",
+    "level": "A2",
+    "theme": "Media & Technology"
+  },
+  {
+    "id": "die-webseite",
+    "german": "die Webseite",
+    "english": "website",
+    "example": "Auf der Webseite findet man alle Informationen.",
+    "level": "A2",
+    "theme": "Media & Technology"
+  },
+  {
+    "id": "das-passwort",
+    "german": "das Passwort",
+    "english": "password",
+    "example": "Ich habe mein Passwort vergessen.",
+    "level": "A2",
+    "theme": "Media & Technology"
+  },
+  {
+    "id": "der-benutzername",
+    "german": "der Benutzername",
+    "english": "username",
+    "example": "Dein Benutzername steht oben auf der Seite.",
+    "level": "A2",
+    "theme": "Media & Technology"
+  },
+  {
+    "id": "das-konto",
+    "german": "das Konto",
+    "english": "account",
+    "example": "Auf meinem Konto ist kein Geld mehr.",
+    "level": "A2",
+    "theme": "Media & Technology"
+  },
+  {
+    "id": "sich-anmelden",
+    "german": "sich anmelden",
+    "english": "to log in / to register",
+    "example": "Du musst dich zuerst mit deinem Passwort anmelden.",
+    "level": "A2",
+    "theme": "Media & Technology"
+  },
+  {
+    "id": "herunterladen",
+    "german": "herunterladen",
+    "english": "to download",
+    "example": "Ich lade den Film auf meinen Computer herunter.",
+    "level": "A2",
+    "theme": "Media & Technology",
+    "spoken": "runterladen",
+    "register": "casual",
+    "examSafe": false
+  },
+  {
+    "id": "hochladen",
+    "german": "hochladen",
+    "english": "to upload",
+    "example": "Sie lädt die Fotos ins Internet hoch.",
+    "level": "A2",
+    "theme": "Media & Technology"
+  },
+  {
+    "id": "die-datei",
+    "german": "die Datei",
+    "english": "file",
+    "example": "Die Datei ist zu groß für eine E-Mail.",
+    "level": "A2",
+    "theme": "Media & Technology"
+  },
+  {
+    "id": "speichern",
+    "german": "speichern",
+    "english": "to save / to store",
+    "example": "Vergiss nicht, den Text zu speichern.",
+    "level": "A2",
+    "theme": "Media & Technology"
+  },
+  {
+    "id": "loeschen",
+    "german": "löschen",
+    "english": "to delete",
+    "example": "Ich lösche die alten Nachrichten vom Handy.",
+    "level": "A2",
+    "theme": "Media & Technology"
+  },
+  {
+    "id": "das-programm",
+    "german": "das Programm",
+    "english": "programme / program",
+    "example": "Das Programm auf dem Computer startet nicht.",
+    "level": "A2",
+    "theme": "Media & Technology"
+  },
+  {
+    "id": "die-app",
+    "german": "die App",
+    "english": "app",
+    "example": "Mit dieser App lerne ich jeden Tag Deutsch.",
+    "level": "A2",
+    "theme": "Media & Technology"
+  },
+  {
+    "id": "die-software",
+    "german": "die Software",
+    "english": "software",
+    "example": "Die neue Software ist einfacher zu benutzen.",
+    "level": "A2",
+    "theme": "Media & Technology"
+  },
+  {
+    "id": "die-technik",
+    "german": "die Technik",
+    "english": "technology",
+    "example": "Die Technik verändert unser Leben schnell.",
+    "level": "A2",
+    "theme": "Media & Technology"
+  },
+  {
+    "id": "digital",
+    "german": "digital",
+    "english": "digital",
+    "example": "Viele Bücher gibt es heute auch digital.",
+    "level": "A2",
+    "theme": "Media & Technology"
+  },
+  {
+    "id": "das-wlan",
+    "german": "das WLAN",
+    "english": "Wi-Fi",
+    "example": "Im Hotel gibt es kostenloses WLAN.",
+    "level": "A2",
+    "theme": "Media & Technology"
+  },
+  {
+    "id": "die-daten",
+    "german": "die Daten",
+    "english": "data",
+    "example": "Deine Daten sind auf dem Computer gespeichert.",
+    "level": "A2",
+    "theme": "Media & Technology"
+  },
+  {
+    "id": "die-kamera",
+    "german": "die Kamera",
+    "english": "camera",
+    "example": "Mit der Kamera macht er schöne Fotos.",
+    "level": "A2",
+    "theme": "Media & Technology"
+  },
+  {
+    "id": "die-aufnahme",
+    "german": "die Aufnahme",
+    "english": "recording / photo",
+    "example": "Die Aufnahme von dem Konzert ist sehr gut.",
+    "level": "A2",
+    "theme": "Media & Technology"
+  },
+  {
+    "id": "fotografieren",
+    "german": "fotografieren",
+    "english": "to take photos",
+    "example": "Im Urlaub fotografiere ich sehr viel.",
+    "level": "A2",
+    "theme": "Media & Technology"
+  },
+  {
+    "id": "das-video",
+    "german": "das Video",
+    "english": "video",
+    "example": "Das Video dauert nur zwei Minuten.",
+    "level": "A2",
+    "theme": "Media & Technology"
+  },
+  {
+    "id": "der-schauspieler",
+    "german": "der Schauspieler",
+    "english": "actor",
+    "example": "Der Schauspieler ist in vielen Filmen bekannt.",
+    "level": "A2",
+    "theme": "Media & Technology"
+  },
+  {
+    "id": "die-serie",
+    "german": "die Serie",
+    "english": "series",
+    "example": "Jeden Abend sehen wir eine Folge von der Serie.",
+    "level": "A2",
+    "theme": "Media & Technology"
+  },
+  {
+    "id": "die-sendung",
+    "german": "die Sendung",
+    "english": "broadcast / programme",
+    "example": "Die Sendung über Tiere beginnt um acht.",
+    "level": "A2",
+    "theme": "Media & Technology"
+  },
+  {
+    "id": "die-nachrichten",
+    "german": "die Nachrichten",
+    "english": "news",
+    "example": "In den Nachrichten sprechen sie über das Wetter.",
+    "level": "A2",
+    "theme": "Media & Technology"
+  },
+  {
+    "id": "der-journalist",
+    "german": "der Journalist",
+    "english": "journalist (male)",
+    "example": "Der Journalist schreibt für eine große Zeitung.",
+    "level": "A2",
+    "theme": "Media & Technology"
+  },
+  {
+    "id": "die-zeitschrift",
+    "german": "die Zeitschrift",
+    "english": "magazine",
+    "example": "Die Zeitschrift liegt auf dem Tisch im Wartezimmer.",
+    "level": "A2",
+    "theme": "Media & Technology"
+  },
+  {
+    "id": "der-artikel",
+    "german": "der Artikel",
+    "english": "article",
+    "example": "Der Artikel in der Zeitung war sehr interessant.",
+    "level": "A2",
+    "theme": "Media & Technology"
+  },
+  {
+    "id": "der-einkauf",
+    "german": "der Einkauf",
+    "english": "shopping / purchase",
+    "example": "Der Einkauf für die Woche war teuer.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "der-einkaufszettel",
+    "german": "der Einkaufszettel",
+    "english": "shopping list",
+    "example": "Auf dem Einkaufszettel stehen Milch und Brot.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "die-filiale",
+    "german": "die Filiale",
+    "english": "branch (of a shop/bank)",
+    "example": "Die Filiale in unserer Straße schließt um acht.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "der-laden",
+    "german": "der Laden",
+    "english": "shop / store",
+    "example": "Der kleine Laden an der Ecke verkauft Brot.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "der-wochenmarkt",
+    "german": "der Wochenmarkt",
+    "english": "weekly market",
+    "example": "Auf dem Wochenmarkt gibt es frisches Gemüse.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "die-metzgerei",
+    "german": "die Metzgerei",
+    "english": "butcher's shop",
+    "example": "In der Metzgerei kaufe ich Fleisch und Wurst.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "die-buchhandlung",
+    "german": "die Buchhandlung",
+    "english": "bookshop",
+    "example": "In der Buchhandlung finde ich das Buch sofort.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "das-kaufhaus",
+    "german": "das Kaufhaus",
+    "english": "department store",
+    "example": "Im Kaufhaus gibt es Kleidung für die ganze Familie.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "der-preisvergleich",
+    "german": "der Preisvergleich",
+    "english": "price comparison",
+    "example": "Ein Preisvergleich im Internet spart Geld.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "sich-leisten",
+    "german": "sich leisten",
+    "english": "to afford",
+    "example": "Ein neues Auto kann ich mir nicht leisten.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "preiswert",
+    "german": "preiswert",
+    "english": "good value / inexpensive",
+    "example": "Das Essen in dem Restaurant ist preiswert und gut.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "guenstig",
+    "german": "günstig",
+    "english": "cheap / good value",
+    "example": "Dieses Angebot ist wirklich günstig.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "der-sonderpreis",
+    "german": "der Sonderpreis",
+    "english": "special price",
+    "example": "Heute gibt es die Jacken zum Sonderpreis.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "der-rabatt",
+    "german": "der Rabatt",
+    "english": "discount",
+    "example": "Heute gibt es zwanzig Prozent Rabatt.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "das-angebot",
+    "german": "das Angebot",
+    "english": "offer",
+    "example": "Das Angebot gilt nur diese Woche.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "der-ausverkauf",
+    "german": "der Ausverkauf",
+    "english": "sale / clearance",
+    "example": "Im Ausverkauf sind die Jacken viel billiger.",
+    "level": "A2",
+    "theme": "Shopping & Services",
+    "spoken": "Sale",
+    "register": "casual",
+    "examSafe": false
+  },
+  {
+    "id": "die-kasse",
+    "german": "die Kasse",
+    "english": "checkout / till",
+    "example": "An der Kasse steht eine lange Schlange.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "die-bezahlung",
+    "german": "die Bezahlung",
+    "english": "payment",
+    "example": "Die Bezahlung ist mit Karte oder bar möglich.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "das-bargeld",
+    "german": "das Bargeld",
+    "english": "cash",
+    "example": "Ich habe kein Bargeld dabei.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "die-kreditkarte",
+    "german": "die Kreditkarte",
+    "english": "credit card",
+    "example": "Im Hotel bezahlt er mit der Kreditkarte.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "die-bankkarte",
+    "german": "die Bankkarte",
+    "english": "bank card",
+    "example": "Mit der Bankkarte hole ich Geld vom Automaten.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "die-sparkasse",
+    "german": "die Sparkasse",
+    "english": "savings bank",
+    "example": "Mein Konto ist bei der Sparkasse.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "der-geldautomat",
+    "german": "der Geldautomat",
+    "english": "cash machine / ATM",
+    "example": "Der Geldautomat ist vor der Bank.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "abheben",
+    "german": "abheben",
+    "english": "to withdraw (money)",
+    "example": "Ich hebe hundert Euro vom Konto ab.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "ueberweisen",
+    "german": "überweisen",
+    "english": "to transfer (money)",
+    "example": "Sie überweist die Miete am ersten Tag des Monats.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "die-ueberweisung",
+    "german": "die Überweisung",
+    "english": "bank transfer",
+    "example": "Die Überweisung dauert einen Tag.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "der-kassenbon",
+    "german": "der Kassenbon",
+    "english": "receipt",
+    "example": "Den Kassenbon brauche ich für den Umtausch.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "die-quittung",
+    "german": "die Quittung",
+    "english": "receipt",
+    "example": "Brauchen Sie eine Quittung für den Kauf?",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "das-wechselgeld",
+    "german": "das Wechselgeld",
+    "english": "change (money)",
+    "example": "Das Wechselgeld liegt auf dem Tisch.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "der-betrag",
+    "german": "der Betrag",
+    "english": "amount",
+    "example": "Der Betrag steht unten auf der Rechnung.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "sparen",
+    "german": "sparen",
+    "english": "to save (money)",
+    "example": "Wir sparen für ein neues Auto.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "ausgeben",
+    "german": "ausgeben",
+    "english": "to spend",
+    "example": "Er gibt zu viel Geld für Kleidung aus.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "zurueckgeben",
+    "german": "zurückgeben",
+    "english": "to give back / to return",
+    "example": "Ich gebe dir das Buch morgen zurück.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "umtauschen",
+    "german": "umtauschen",
+    "english": "to exchange",
+    "example": "Die Schuhe sind zu klein, ich muss sie umtauschen.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "die-garantie",
+    "german": "die Garantie",
+    "english": "guarantee / warranty",
+    "example": "Auf den Computer gibt es zwei Jahre Garantie.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "die-qualitaet",
+    "german": "die Qualität",
+    "english": "quality",
+    "example": "Die Qualität von diesem Stoff ist sehr gut.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "die-kleidung",
+    "german": "die Kleidung",
+    "english": "clothing",
+    "example": "Warme Kleidung ist im Winter wichtig.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "anprobieren",
+    "german": "anprobieren",
+    "english": "to try on",
+    "example": "Darf ich diese Jacke anprobieren?",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "die-umkleidekabine",
+    "german": "die Umkleidekabine",
+    "english": "fitting room",
+    "example": "Die Umkleidekabine ist hinten im Geschäft.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "passen",
+    "german": "passen",
+    "english": "to fit / to suit",
+    "example": "Die Hose passt mir nicht mehr.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "eng",
+    "german": "eng",
+    "english": "tight / narrow",
+    "example": "Die Straße ist eng, viele Autos stehen hier.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "bestellen",
+    "german": "bestellen",
+    "english": "to order",
+    "example": "Wir bestellen eine Pizza für alle.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "die-bestellung",
+    "german": "die Bestellung",
+    "english": "order",
+    "example": "Ihre Bestellung kommt in dreißig Minuten.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "liefern",
+    "german": "liefern",
+    "english": "to deliver",
+    "example": "Die Firma liefert das Paket morgen.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "die-lieferung",
+    "german": "die Lieferung",
+    "english": "delivery",
+    "example": "Die Lieferung ist für Kunden kostenlos.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "die-auswahl",
+    "german": "die Auswahl",
+    "english": "selection / choice",
+    "example": "Die Auswahl an Kuchen in dem Café ist groß.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "das-gericht",
+    "german": "das Gericht",
+    "english": "dish / meal",
+    "example": "Dieses Gericht kommt aus Italien.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "die-vorspeise",
+    "german": "die Vorspeise",
+    "english": "starter / appetiser",
+    "example": "Als Vorspeise nehmen wir eine Suppe.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "das-hauptgericht",
+    "german": "das Hauptgericht",
+    "english": "main course",
+    "example": "Das Hauptgericht ist Fisch mit Reis.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "der-nachtisch",
+    "german": "der Nachtisch",
+    "english": "dessert",
+    "example": "Zum Nachtisch gibt es Eis mit Erdbeeren.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "die-bedienung",
+    "german": "die Bedienung",
+    "english": "service",
+    "example": "Die Bedienung im Restaurant war sehr freundlich.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "der-regenbogen",
+    "german": "der Regenbogen",
+    "english": "rainbow",
+    "example": "Nach dem Regen sieht man einen Regenbogen.",
+    "level": "A2",
+    "theme": "Nature & Weather"
+  },
+  {
+    "id": "bewoelkt",
+    "german": "bewölkt",
+    "english": "cloudy",
+    "example": "Morgen wird es bewölkt und kälter.",
+    "level": "A2",
+    "theme": "Nature & Weather"
+  },
+  {
+    "id": "sonnig",
+    "german": "sonnig",
+    "english": "sunny",
+    "example": "Am Wochenende wird es sonnig und warm.",
+    "level": "A2",
+    "theme": "Nature & Weather"
+  },
+  {
+    "id": "regnerisch",
+    "german": "regnerisch",
+    "english": "rainy",
+    "example": "Der Herbst war kalt und regnerisch.",
+    "level": "A2",
+    "theme": "Nature & Weather"
+  },
+  {
+    "id": "windig",
+    "german": "windig",
+    "english": "windy",
+    "example": "Am Meer ist es oft windig.",
+    "level": "A2",
+    "theme": "Nature & Weather"
+  },
+  {
+    "id": "stuermisch",
+    "german": "stürmisch",
+    "english": "stormy",
+    "example": "Das Wetter wird stürmisch, bleib zu Hause.",
+    "level": "A2",
+    "theme": "Nature & Weather"
+  },
+  {
+    "id": "der-sturm",
+    "german": "der Sturm",
+    "english": "storm",
+    "example": "Der Sturm hat viele Bäume kaputt gemacht.",
+    "level": "A2",
+    "theme": "Nature & Weather"
+  },
+  {
+    "id": "die-ueberschwemmung",
+    "german": "die Überschwemmung",
+    "english": "flood",
+    "example": "Nach dem starken Regen gab es eine Überschwemmung.",
+    "level": "A2",
+    "theme": "Nature & Weather"
+  },
+  {
+    "id": "die-sicht",
+    "german": "die Sicht",
+    "english": "visibility / view",
+    "example": "Bei Nebel ist die Sicht auf der Straße schlecht.",
+    "level": "A2",
+    "theme": "Nature & Weather"
+  },
+  {
+    "id": "neblig",
+    "german": "neblig",
+    "english": "foggy",
+    "example": "Heute Morgen war es neblig und kalt.",
+    "level": "A2",
+    "theme": "Nature & Weather"
+  },
+  {
+    "id": "der-frost",
+    "german": "der Frost",
+    "english": "frost",
+    "example": "Bei Frost sind die Straßen glatt.",
+    "level": "A2",
+    "theme": "Nature & Weather"
+  },
+  {
+    "id": "glatt",
+    "german": "glatt",
+    "english": "slippery / smooth",
+    "example": "Vorsicht, der Weg ist glatt!",
+    "level": "A2",
+    "theme": "Nature & Weather"
+  },
+  {
+    "id": "die-wettervorhersage",
+    "german": "die Wettervorhersage",
+    "english": "weather forecast",
+    "example": "Die Wettervorhersage sagt für morgen Sonne voraus.",
+    "level": "A2",
+    "theme": "Nature & Weather"
+  },
+  {
+    "id": "der-grad",
+    "german": "der Grad",
+    "english": "degree",
+    "example": "Es sind nur fünf Grad draußen.",
+    "level": "A2",
+    "theme": "Nature & Weather"
+  },
+  {
+    "id": "das-klima",
+    "german": "das Klima",
+    "english": "climate",
+    "example": "Das Klima in diesem Land ist warm und trocken.",
+    "level": "A2",
+    "theme": "Nature & Weather"
+  },
+  {
+    "id": "die-brise",
+    "german": "die Brise",
+    "english": "breeze",
+    "example": "Am Meer weht eine kühle Brise.",
+    "level": "A2",
+    "theme": "Nature & Weather"
+  },
+  {
+    "id": "die-hitze",
+    "german": "die Hitze",
+    "english": "heat",
+    "example": "Bei dieser Hitze trinke ich viel Wasser.",
+    "level": "A2",
+    "theme": "Nature & Weather"
+  },
+  {
+    "id": "die-kaelte",
+    "german": "die Kälte",
+    "english": "cold (noun)",
+    "example": "Die Kälte im Winter macht mir nichts aus.",
+    "level": "A2",
+    "theme": "Nature & Weather"
+  },
+  {
+    "id": "das-blatt",
+    "german": "das Blatt",
+    "english": "leaf / sheet of paper",
+    "example": "Im Herbst fallen die Blätter von den Bäumen.",
+    "level": "A2",
+    "theme": "Nature & Weather"
+  },
+  {
+    "id": "die-wurzel",
+    "german": "die Wurzel",
+    "english": "root",
+    "example": "Die Wurzeln von dem Baum sind sehr lang.",
+    "level": "A2",
+    "theme": "Nature & Weather"
+  },
+  {
+    "id": "wachsen",
+    "german": "wachsen",
+    "english": "to grow",
+    "example": "Die Pflanzen wachsen schnell im Frühling.",
+    "level": "A2",
+    "theme": "Nature & Weather"
+  },
+  {
+    "id": "die-wiese",
+    "german": "die Wiese",
+    "english": "meadow",
+    "example": "Die Kühe stehen auf der grünen Wiese.",
+    "level": "A2",
+    "theme": "Nature & Weather"
+  },
+  {
+    "id": "das-feld",
+    "german": "das Feld",
+    "english": "field",
+    "example": "Auf dem Feld wächst der Mais.",
+    "level": "A2",
+    "theme": "Nature & Weather"
+  },
+  {
+    "id": "die-kueste",
+    "german": "die Küste",
+    "english": "coast",
+    "example": "An der Küste gibt es viele kleine Dörfer.",
+    "level": "A2",
+    "theme": "Nature & Weather"
+  },
+  {
+    "id": "die-welle",
+    "german": "die Welle",
+    "english": "wave",
+    "example": "Die Wellen am Meer sind heute hoch.",
+    "level": "A2",
+    "theme": "Nature & Weather"
+  },
+  {
+    "id": "das-ufer",
+    "german": "das Ufer",
+    "english": "bank / shore",
+    "example": "Wir sitzen am Ufer vom Fluss.",
+    "level": "A2",
+    "theme": "Nature & Weather"
+  },
+  {
+    "id": "die-landschaft",
+    "german": "die Landschaft",
+    "english": "landscape",
+    "example": "Die Landschaft mit den Bergen ist wunderschön.",
+    "level": "A2",
+    "theme": "Nature & Weather"
+  },
+  {
+    "id": "das-tier",
+    "german": "das Tier",
+    "english": "animal",
+    "example": "Der Hund ist ein treues Tier.",
+    "level": "A2",
+    "theme": "Nature & Weather"
+  },
+  {
+    "id": "die-ameise",
+    "german": "die Ameise",
+    "english": "ant",
+    "example": "Die Ameise trägt ein großes Blatt.",
+    "level": "A2",
+    "theme": "Nature & Weather"
+  },
+  {
+    "id": "der-schmetterling",
+    "german": "der Schmetterling",
+    "english": "butterfly",
+    "example": "Ein bunter Schmetterling sitzt auf der Blume.",
+    "level": "A2",
+    "theme": "Nature & Weather"
+  },
+  {
+    "id": "die-spinne",
+    "german": "die Spinne",
+    "english": "spider",
+    "example": "Vor einer Spinne habe ich keine Angst.",
+    "level": "A2",
+    "theme": "Nature & Weather"
+  },
+  {
+    "id": "wild",
+    "german": "wild",
+    "english": "wild",
+    "example": "Im Wald leben viele wilde Tiere.",
+    "level": "A2",
+    "theme": "Nature & Weather"
+  },
+  {
+    "id": "der-umweltschutz",
+    "german": "der Umweltschutz",
+    "english": "environmental protection",
+    "example": "Umweltschutz ist für unsere Zukunft wichtig.",
+    "level": "A2",
+    "theme": "Nature & Weather"
+  },
+  {
+    "id": "recyceln",
+    "german": "recyceln",
+    "english": "to recycle",
+    "example": "Glas und Papier kann man gut recyceln.",
+    "level": "A2",
+    "theme": "Nature & Weather"
+  },
+  {
+    "id": "die-energie",
+    "german": "die Energie",
+    "english": "energy",
+    "example": "Die Sonne gibt uns viel Energie.",
+    "level": "A2",
+    "theme": "Nature & Weather"
+  },
+  {
+    "id": "die-verschmutzung",
+    "german": "die Verschmutzung",
+    "english": "pollution",
+    "example": "Die Verschmutzung der Luft ist ein großes Problem.",
+    "level": "A2",
+    "theme": "Nature & Weather"
+  },
+  {
+    "id": "schuetzen",
+    "german": "schützen",
+    "english": "to protect",
+    "example": "Wir müssen die Natur schützen.",
+    "level": "A2",
+    "theme": "Nature & Weather"
+  },
+  {
+    "id": "der-schutz",
+    "german": "der Schutz",
+    "english": "protection",
+    "example": "Kinder brauchen den Schutz ihrer Eltern.",
+    "level": "A2",
+    "theme": "Nature & Weather"
+  },
+  {
+    "id": "der-planet",
+    "german": "der Planet",
+    "english": "planet",
+    "example": "Die Erde ist unser Planet.",
+    "level": "A2",
+    "theme": "Nature & Weather"
+  },
+  {
+    "id": "der-felsen",
+    "german": "der Felsen",
+    "english": "rock",
+    "example": "Von dem Felsen sieht man das ganze Tal.",
+    "level": "A2",
+    "theme": "Nature & Weather"
+  },
+  {
+    "id": "der-sonnenaufgang",
+    "german": "der Sonnenaufgang",
+    "english": "sunrise",
+    "example": "Der Sonnenaufgang am Meer ist wunderschön.",
+    "level": "A2",
+    "theme": "Nature & Weather"
+  },
+  {
+    "id": "der-sonnenuntergang",
+    "german": "der Sonnenuntergang",
+    "english": "sunset",
+    "example": "Beim Sonnenuntergang wird der Himmel rot.",
+    "level": "A2",
+    "theme": "Nature & Weather"
+  },
+  {
+    "id": "die-freude",
+    "german": "die Freude",
+    "english": "joy",
+    "example": "Die Freude über das Geschenk war groß.",
+    "level": "A2",
+    "theme": "Feelings & Character"
+  },
+  {
+    "id": "sich-freuen",
+    "german": "sich freuen",
+    "english": "to be pleased / to look forward",
+    "example": "Ich freue mich sehr auf den Urlaub.",
+    "level": "A2",
+    "theme": "Feelings & Character"
+  },
+  {
+    "id": "froehlich",
+    "german": "fröhlich",
+    "english": "cheerful",
+    "example": "Die Kinder sind fröhlich und spielen im Garten.",
+    "level": "A2",
+    "theme": "Feelings & Character"
+  },
+  {
+    "id": "die-zufriedenheit",
+    "german": "die Zufriedenheit",
+    "english": "satisfaction / contentment",
+    "example": "Die Zufriedenheit der Kunden ist uns wichtig.",
+    "level": "A2",
+    "theme": "Feelings & Character"
+  },
+  {
+    "id": "unzufrieden",
+    "german": "unzufrieden",
+    "english": "dissatisfied",
+    "example": "Viele Kunden sind mit dem Service unzufrieden.",
+    "level": "A2",
+    "theme": "Feelings & Character"
+  },
+  {
+    "id": "stolz",
+    "german": "stolz",
+    "english": "proud",
+    "example": "Sie ist stolz auf ihre gute Note.",
+    "level": "A2",
+    "theme": "Feelings & Character"
+  },
+  {
+    "id": "nervoes",
+    "german": "nervös",
+    "english": "nervous",
+    "example": "Vor der Prüfung bin ich immer nervös.",
+    "level": "A2",
+    "theme": "Feelings & Character"
+  },
+  {
+    "id": "gestresst",
+    "german": "gestresst",
+    "english": "stressed",
+    "example": "Nach der langen Woche fühle ich mich gestresst.",
+    "level": "A2",
+    "theme": "Feelings & Character"
+  },
+  {
+    "id": "der-stress",
+    "german": "der Stress",
+    "english": "stress",
+    "example": "Zu viel Stress ist schlecht für die Gesundheit.",
+    "level": "A2",
+    "theme": "Feelings & Character"
+  },
+  {
+    "id": "entspannt",
+    "german": "entspannt",
+    "english": "relaxed",
+    "example": "Nach dem Urlaub bin ich total entspannt.",
+    "level": "A2",
+    "theme": "Feelings & Character"
+  },
+  {
+    "id": "sich-entspannen",
+    "german": "sich entspannen",
+    "english": "to relax",
+    "example": "Am Abend entspanne ich mich mit Musik.",
+    "level": "A2",
+    "theme": "Feelings & Character"
+  },
+  {
+    "id": "sich-aergern",
+    "german": "sich ärgern",
+    "english": "to be annoyed",
+    "example": "Er ärgert sich über den lauten Nachbarn.",
+    "level": "A2",
+    "theme": "Feelings & Character"
+  },
+  {
+    "id": "der-aerger",
+    "german": "der Ärger",
+    "english": "trouble / annoyance",
+    "example": "Mit dem alten Auto gibt es nur Ärger.",
+    "level": "A2",
+    "theme": "Feelings & Character"
+  },
+  {
+    "id": "die-sorge",
+    "german": "die Sorge",
+    "english": "worry / concern",
+    "example": "Meine größte Sorge ist die Prüfung nächste Woche.",
+    "level": "A2",
+    "theme": "Feelings & Character"
+  },
+  {
+    "id": "besorgt",
+    "german": "besorgt",
+    "english": "worried / concerned",
+    "example": "Die Mutter ist besorgt, weil das Kind krank ist.",
+    "level": "A2",
+    "theme": "Feelings & Character"
+  },
+  {
+    "id": "eifersuechtig",
+    "german": "eifersüchtig",
+    "english": "jealous",
+    "example": "Er ist eifersüchtig auf den Freund seiner Schwester.",
+    "level": "A2",
+    "theme": "Feelings & Character"
+  },
+  {
+    "id": "einsam",
+    "german": "einsam",
+    "english": "lonely",
+    "example": "In der neuen Stadt fühlte sie sich einsam.",
+    "level": "A2",
+    "theme": "Feelings & Character"
+  },
+  {
+    "id": "allein",
+    "german": "allein",
+    "english": "alone",
+    "example": "Ich wohne allein in einer kleinen Wohnung.",
+    "level": "A2",
+    "theme": "Feelings & Character"
+  },
+  {
+    "id": "gemeinsam",
+    "german": "gemeinsam",
+    "english": "together / joint",
+    "example": "Wir kochen gemeinsam das Abendessen.",
+    "level": "A2",
+    "theme": "Feelings & Character"
+  },
+  {
+    "id": "die-freundschaft",
+    "german": "die Freundschaft",
+    "english": "friendship",
+    "example": "Ihre Freundschaft dauert schon zehn Jahre.",
+    "level": "A2",
+    "theme": "Feelings & Character"
+  },
+  {
+    "id": "sich-verlieben",
+    "german": "sich verlieben",
+    "english": "to fall in love",
+    "example": "Er hat sich in seine Kollegin verliebt.",
+    "level": "A2",
+    "theme": "Feelings & Character"
+  },
+  {
+    "id": "die-beziehung",
+    "german": "die Beziehung",
+    "english": "relationship",
+    "example": "Eine gute Beziehung braucht viel Zeit.",
+    "level": "A2",
+    "theme": "Feelings & Character"
+  },
+  {
+    "id": "die-ehe",
+    "german": "die Ehe",
+    "english": "marriage",
+    "example": "Ihre Ehe dauert schon zwanzig Jahre.",
+    "level": "A2",
+    "theme": "Feelings & Character"
+  },
+  {
+    "id": "die-verlobte",
+    "german": "die Verlobte",
+    "english": "fiancée",
+    "example": "Seine Verlobte kommt aus Spanien.",
+    "level": "A2",
+    "theme": "Feelings & Character"
+  },
+  {
+    "id": "heiraten",
+    "german": "heiraten",
+    "english": "to marry",
+    "example": "Sie heiraten nächsten Sommer in Italien.",
+    "level": "A2",
+    "theme": "Feelings & Character"
+  },
+  {
+    "id": "die-hochzeit",
+    "german": "die Hochzeit",
+    "english": "wedding",
+    "example": "Auf der Hochzeit waren hundert Gäste.",
+    "level": "A2",
+    "theme": "Feelings & Character"
+  },
+  {
+    "id": "verheiratet",
+    "german": "verheiratet",
+    "english": "married",
+    "example": "Er ist verheiratet und hat zwei Kinder.",
+    "level": "A2",
+    "theme": "Feelings & Character"
+  },
+  {
+    "id": "ledig",
+    "german": "ledig",
+    "english": "single / unmarried",
+    "example": "Sie ist ledig und wohnt allein.",
+    "level": "A2",
+    "theme": "Feelings & Character"
+  },
+  {
+    "id": "geschieden",
+    "german": "geschieden",
+    "english": "divorced",
+    "example": "Meine Eltern sind seit fünf Jahren geschieden.",
+    "level": "A2",
+    "theme": "Feelings & Character"
+  },
+  {
+    "id": "sich-trennen",
+    "german": "sich trennen",
+    "english": "to split up / to separate",
+    "example": "Nach drei Jahren haben sie sich getrennt.",
+    "level": "A2",
+    "theme": "Feelings & Character"
+  },
+  {
+    "id": "der-streit",
+    "german": "der Streit",
+    "english": "argument / quarrel",
+    "example": "Der Streit mit meinem Bruder war nicht schlimm.",
+    "level": "A2",
+    "theme": "Feelings & Character"
+  },
+  {
+    "id": "sich-streiten",
+    "german": "sich streiten",
+    "english": "to argue",
+    "example": "Die Kinder streiten sich um das Spielzeug.",
+    "level": "A2",
+    "theme": "Feelings & Character"
+  },
+  {
+    "id": "sich-entschuldigen",
+    "german": "sich entschuldigen",
+    "english": "to apologise",
+    "example": "Er entschuldigt sich für die Verspätung.",
+    "level": "A2",
+    "theme": "Feelings & Character"
+  },
+  {
+    "id": "verzeihen",
+    "german": "verzeihen",
+    "english": "to forgive",
+    "example": "Kannst du mir den Fehler verzeihen?",
+    "level": "A2",
+    "theme": "Feelings & Character"
+  },
+  {
+    "id": "dankbar",
+    "german": "dankbar",
+    "english": "grateful",
+    "example": "Ich bin dir für deine Hilfe sehr dankbar.",
+    "level": "A2",
+    "theme": "Feelings & Character"
+  },
+  {
+    "id": "hoeflich",
+    "german": "höflich",
+    "english": "polite",
+    "example": "Der Kellner war sehr höflich und freundlich.",
+    "level": "A2",
+    "theme": "Feelings & Character"
+  },
+  {
+    "id": "die-freundlichkeit",
+    "german": "die Freundlichkeit",
+    "english": "friendliness",
+    "example": "Ihre Freundlichkeit macht alle glücklich.",
+    "level": "A2",
+    "theme": "Feelings & Character"
+  },
+  {
+    "id": "lieb",
+    "german": "lieb",
+    "english": "dear / kind",
+    "example": "Das ist sehr lieb von dir, vielen Dank.",
+    "level": "A2",
+    "theme": "Feelings & Character"
+  },
+  {
+    "id": "sympathisch",
+    "german": "sympathisch",
+    "english": "likeable",
+    "example": "Der neue Lehrer ist mir sehr sympathisch.",
+    "level": "A2",
+    "theme": "Feelings & Character"
+  },
+  {
+    "id": "ehrlich",
+    "german": "ehrlich",
+    "english": "honest",
+    "example": "Sei ehrlich, hast du das gemacht?",
+    "level": "A2",
+    "theme": "Feelings & Character"
+  },
+  {
+    "id": "luegen",
+    "german": "lügen",
+    "english": "to lie",
+    "example": "Kinder sollen nicht lügen.",
+    "level": "A2",
+    "theme": "Feelings & Character"
+  },
+  {
+    "id": "die-luege",
+    "german": "die Lüge",
+    "english": "lie",
+    "example": "Das ist eine Lüge, das stimmt nicht.",
+    "level": "A2",
+    "theme": "Feelings & Character"
+  },
+  {
+    "id": "mutig",
+    "german": "mutig",
+    "english": "brave",
+    "example": "Es war mutig, allein in ein fremdes Land zu gehen.",
+    "level": "A2",
+    "theme": "Feelings & Character"
+  },
+  {
+    "id": "vorsichtig",
+    "german": "vorsichtig",
+    "english": "careful",
+    "example": "Fahr vorsichtig, die Straße ist glatt.",
+    "level": "A2",
+    "theme": "Feelings & Character"
+  },
+  {
+    "id": "geduldig",
+    "german": "geduldig",
+    "english": "patient",
+    "example": "Ein guter Lehrer muss geduldig sein.",
+    "level": "A2",
+    "theme": "Feelings & Character"
+  },
+  {
+    "id": "hilfsbereit",
+    "german": "hilfsbereit",
+    "english": "helpful",
+    "example": "Unsere Nachbarn sind sehr hilfsbereit.",
+    "level": "A2",
+    "theme": "Feelings & Character"
+  },
+  {
+    "id": "schuechtern",
+    "german": "schüchtern",
+    "english": "shy",
+    "example": "Das schüchterne Mädchen spricht nicht viel.",
+    "level": "A2",
+    "theme": "Feelings & Character"
+  },
+  {
+    "id": "selbstbewusst",
+    "german": "selbstbewusst",
+    "english": "self-confident",
+    "example": "Sie ist selbstbewusst und spricht vor vielen Leuten.",
+    "level": "A2",
+    "theme": "Feelings & Character"
+  },
+  {
+    "id": "der-auszubildende",
+    "german": "der Auszubildende",
+    "english": "trainee / apprentice",
+    "example": "Der Auszubildende lernt in der Firma und in der Berufsschule.",
+    "level": "A2",
+    "theme": "Education & Learning"
+  },
+  {
+    "id": "das-studium",
+    "german": "das Studium",
+    "english": "university studies / degree",
+    "example": "Das Studium dauert vier Jahre.",
+    "level": "A2",
+    "theme": "Education & Learning"
+  },
+  {
+    "id": "sich-einschreiben",
+    "german": "sich einschreiben",
+    "english": "to enrol (at university)",
+    "example": "Sie schreibt sich für den Deutschkurs ein.",
+    "level": "A2",
+    "theme": "Education & Learning"
+  },
+  {
+    "id": "der-unterricht",
+    "german": "der Unterricht",
+    "english": "lessons / teaching",
+    "example": "Der Unterricht beginnt um acht Uhr.",
+    "level": "A2",
+    "theme": "Education & Learning"
+  },
+  {
+    "id": "die-unterrichtsstunde",
+    "german": "die Unterrichtsstunde",
+    "english": "lesson period",
+    "example": "Eine Unterrichtsstunde dauert fünfundvierzig Minuten.",
+    "level": "A2",
+    "theme": "Education & Learning"
+  },
+  {
+    "id": "der-stundenplan",
+    "german": "der Stundenplan",
+    "english": "timetable (school)",
+    "example": "Auf dem Stundenplan steht am Montag Mathematik.",
+    "level": "A2",
+    "theme": "Education & Learning"
+  },
+  {
+    "id": "das-fach",
+    "german": "das Fach",
+    "english": "subject",
+    "example": "Mein liebstes Fach ist Geschichte.",
+    "level": "A2",
+    "theme": "Education & Learning"
+  },
+  {
+    "id": "die-fremdsprache",
+    "german": "die Fremdsprache",
+    "english": "foreign language",
+    "example": "Englisch ist eine wichtige Fremdsprache.",
+    "level": "A2",
+    "theme": "Education & Learning"
+  },
+  {
+    "id": "die-muttersprache",
+    "german": "die Muttersprache",
+    "english": "mother tongue",
+    "example": "Meine Muttersprache ist Hindi.",
+    "level": "A2",
+    "theme": "Education & Learning"
+  },
+  {
+    "id": "der-wortschatz",
+    "german": "der Wortschatz",
+    "english": "vocabulary (range of words)",
+    "example": "Mit viel Lesen wird dein Wortschatz größer.",
+    "level": "A2",
+    "theme": "Education & Learning"
+  },
+  {
+    "id": "der-satz",
+    "german": "der Satz",
+    "english": "sentence",
+    "example": "Der Satz ist zu lang und schwer.",
+    "level": "A2",
+    "theme": "Education & Learning"
+  },
+  {
+    "id": "die-grammatik",
+    "german": "die Grammatik",
+    "english": "grammar",
+    "example": "Die deutsche Grammatik ist nicht einfach.",
+    "level": "A2",
+    "theme": "Education & Learning"
+  },
+  {
+    "id": "die-vokabel",
+    "german": "die Vokabel",
+    "english": "vocabulary word",
+    "example": "Jeden Tag lerne ich zehn neue Vokabeln.",
+    "level": "A2",
+    "theme": "Education & Learning"
+  },
+  {
+    "id": "die-aussprache",
+    "german": "die Aussprache",
+    "english": "pronunciation",
+    "example": "Deine Aussprache wird immer besser.",
+    "level": "A2",
+    "theme": "Education & Learning"
+  },
+  {
+    "id": "aussprechen",
+    "german": "aussprechen",
+    "english": "to pronounce",
+    "example": "Wie spricht man dieses Wort aus?",
+    "level": "A2",
+    "theme": "Education & Learning"
+  },
+  {
+    "id": "die-bedeutung",
+    "german": "die Bedeutung",
+    "english": "meaning",
+    "example": "Die Bedeutung von dem Wort steht im Wörterbuch.",
+    "level": "A2",
+    "theme": "Education & Learning"
+  },
+  {
+    "id": "bedeuten",
+    "german": "bedeuten",
+    "english": "to mean",
+    "example": "Was bedeutet dieses Zeichen?",
+    "level": "A2",
+    "theme": "Education & Learning"
+  },
+  {
+    "id": "uebersetzen",
+    "german": "übersetzen",
+    "english": "to translate",
+    "example": "Kannst du den Satz ins Englische übersetzen?",
+    "level": "A2",
+    "theme": "Education & Learning"
+  },
+  {
+    "id": "die-uebersetzung",
+    "german": "die Übersetzung",
+    "english": "translation",
+    "example": "Die Übersetzung von dem Buch ist sehr gut.",
+    "level": "A2",
+    "theme": "Education & Learning"
+  },
+  {
+    "id": "das-woerterbuch",
+    "german": "das Wörterbuch",
+    "english": "dictionary",
+    "example": "Im Wörterbuch finde ich die Bedeutung.",
+    "level": "A2",
+    "theme": "Education & Learning"
+  },
+  {
+    "id": "korrigieren",
+    "german": "korrigieren",
+    "english": "to correct",
+    "example": "Der Lehrer korrigiert unsere Hausaufgaben.",
+    "level": "A2",
+    "theme": "Education & Learning"
+  },
+  {
+    "id": "verbessern",
+    "german": "verbessern",
+    "english": "to improve",
+    "example": "Ich möchte mein Deutsch jeden Tag verbessern.",
+    "level": "A2",
+    "theme": "Education & Learning"
+  },
+  {
+    "id": "das-arbeitsblatt",
+    "german": "das Arbeitsblatt",
+    "english": "worksheet",
+    "example": "Das Arbeitsblatt hat zehn Aufgaben.",
+    "level": "A2",
+    "theme": "Education & Learning"
+  },
+  {
+    "id": "die-nachhilfe",
+    "german": "die Nachhilfe",
+    "english": "tutoring / private lessons",
+    "example": "Für Mathematik bekommt er Nachhilfe.",
+    "level": "A2",
+    "theme": "Education & Learning"
+  },
+  {
+    "id": "die-wiederholung",
+    "german": "die Wiederholung",
+    "english": "repetition / revision",
+    "example": "Die Wiederholung hilft beim Lernen.",
+    "level": "A2",
+    "theme": "Education & Learning"
+  },
+  {
+    "id": "auswendig",
+    "german": "auswendig",
+    "english": "by heart",
+    "example": "Das Gedicht müssen wir auswendig lernen.",
+    "level": "A2",
+    "theme": "Education & Learning"
+  },
+  {
+    "id": "sich-merken",
+    "german": "sich merken",
+    "english": "to remember / to memorise",
+    "example": "Ich kann mir die Nummer nicht merken.",
+    "level": "A2",
+    "theme": "Education & Learning"
+  },
+  {
+    "id": "die-rueckfrage",
+    "german": "die Rückfrage",
+    "english": "follow-up question",
+    "example": "Ich habe noch eine Rückfrage zu Ihrer E-Mail.",
+    "level": "A2",
+    "theme": "Education & Learning"
+  },
+  {
+    "id": "die-erklaerung",
+    "german": "die Erklärung",
+    "english": "explanation",
+    "example": "Die Erklärung von dem Lehrer war klar.",
+    "level": "A2",
+    "theme": "Education & Learning"
+  },
+  {
+    "id": "das-referat",
+    "german": "das Referat",
+    "english": "presentation / paper",
+    "example": "Morgen halte ich ein Referat über das Klima.",
+    "level": "A2",
+    "theme": "Education & Learning"
+  },
+  {
+    "id": "die-praesentation",
+    "german": "die Präsentation",
+    "english": "presentation",
+    "example": "Die Präsentation dauert fünfzehn Minuten.",
+    "level": "A2",
+    "theme": "Education & Learning"
+  },
+  {
+    "id": "das-zeugnis",
+    "german": "das Zeugnis",
+    "english": "school report / certificate",
+    "example": "Ihr Zeugnis ist dieses Jahr sehr gut.",
+    "level": "A2",
+    "theme": "Education & Learning"
+  },
+  {
+    "id": "der-abschluss",
+    "german": "der Abschluss",
+    "english": "qualification / degree / completion",
+    "example": "Mit einem guten Abschluss findet man leichter Arbeit.",
+    "level": "A2",
+    "theme": "Education & Learning"
+  },
+  {
+    "id": "bestehen",
+    "german": "bestehen",
+    "english": "to pass (an exam)",
+    "example": "Sie hat die Prüfung mit einer guten Note bestanden.",
+    "level": "A2",
+    "theme": "Education & Learning"
+  },
+  {
+    "id": "durchfallen",
+    "german": "durchfallen",
+    "english": "to fail (an exam)",
+    "example": "Er ist durch die Prüfung gefallen und muss sie wiederholen.",
+    "level": "A2",
+    "theme": "Education & Learning"
+  },
+  {
+    "id": "sich-vorbereiten",
+    "german": "sich vorbereiten",
+    "english": "to prepare oneself",
+    "example": "Ich bereite mich auf das Vorstellungsgespräch vor.",
+    "level": "A2",
+    "theme": "Education & Learning"
+  },
+  {
+    "id": "die-vorbereitung",
+    "german": "die Vorbereitung",
+    "english": "preparation",
+    "example": "Die Vorbereitung für die Reise dauert lange.",
+    "level": "A2",
+    "theme": "Education & Learning"
+  },
+  {
+    "id": "die-weiterbildung",
+    "german": "die Weiterbildung",
+    "english": "further training",
+    "example": "Die Weiterbildung hilft mir im Beruf.",
+    "level": "A2",
+    "theme": "Education & Learning"
+  },
+  {
+    "id": "die-klasse",
+    "german": "die Klasse",
+    "english": "class",
+    "example": "In unserer Klasse sind fünfundzwanzig Schüler.",
+    "level": "A2",
+    "theme": "Education & Learning"
+  },
+  {
+    "id": "der-mitschueler",
+    "german": "der Mitschüler",
+    "english": "classmate (male)",
+    "example": "Mein Mitschüler hilft mir bei den Hausaufgaben.",
+    "level": "A2",
+    "theme": "Education & Learning"
+  },
+  {
+    "id": "die-berufsschule",
+    "german": "die Berufsschule",
+    "english": "vocational school",
+    "example": "Während der Ausbildung geht man zur Berufsschule.",
+    "level": "A2",
+    "theme": "Education & Learning"
+  },
+  {
+    "id": "die-bildung",
+    "german": "die Bildung",
+    "english": "education",
+    "example": "Gute Bildung ist wichtig für die Zukunft.",
+    "level": "A2",
+    "theme": "Education & Learning"
+  },
+  {
+    "id": "kuerzlich",
+    "german": "kürzlich",
+    "english": "recently",
+    "example": "Kürzlich habe ich einen alten Freund getroffen.",
+    "level": "A2",
+    "theme": "Time & Connectors"
+  },
+  {
+    "id": "zukuenftig",
+    "german": "zukünftig",
+    "english": "future (adjective)",
+    "example": "Zukünftige Pläne besprechen wir morgen.",
+    "level": "A2",
+    "theme": "Time & Connectors"
+  },
+  {
+    "id": "neulich",
+    "german": "neulich",
+    "english": "recently / the other day",
+    "example": "Neulich habe ich einen alten Freund getroffen.",
+    "level": "A2",
+    "theme": "Time & Connectors",
+    "register": "casual",
+    "examSafe": true
+  },
+  {
+    "id": "damals",
+    "german": "damals",
+    "english": "back then / at that time",
+    "example": "Damals wohnte ich noch bei meinen Eltern.",
+    "level": "A2",
+    "theme": "Time & Connectors"
+  },
+  {
+    "id": "inzwischen",
+    "german": "inzwischen",
+    "english": "meanwhile / in the meantime",
+    "example": "Inzwischen ist das Essen fertig.",
+    "level": "A2",
+    "theme": "Time & Connectors"
+  },
+  {
+    "id": "zuerst",
+    "german": "zuerst",
+    "english": "first",
+    "example": "Zuerst frühstücken wir, dann gehen wir los.",
+    "level": "A2",
+    "theme": "Time & Connectors"
+  },
+  {
+    "id": "dann",
+    "german": "dann",
+    "english": "then",
+    "example": "Erst lerne ich, dann sehe ich einen Film.",
+    "level": "A2",
+    "theme": "Time & Connectors"
+  },
+  {
+    "id": "danach",
+    "german": "danach",
+    "english": "after that / afterwards",
+    "example": "Wir essen zu Abend und gehen danach spazieren.",
+    "level": "A2",
+    "theme": "Time & Connectors"
+  },
+  {
+    "id": "davor",
+    "german": "davor",
+    "english": "before that",
+    "example": "Heute regnet es, davor war es sonnig.",
+    "level": "A2",
+    "theme": "Time & Connectors"
+  },
+  {
+    "id": "gleichzeitig",
+    "german": "gleichzeitig",
+    "english": "at the same time",
+    "example": "Sie kann gleichzeitig kochen und telefonieren.",
+    "level": "A2",
+    "theme": "Time & Connectors"
+  },
+  {
+    "id": "gleich",
+    "german": "gleich",
+    "english": "in a moment / soon",
+    "example": "Ich komme gleich, warte kurz.",
+    "level": "A2",
+    "theme": "Time & Connectors"
+  },
+  {
+    "id": "demnaechst",
+    "german": "demnächst",
+    "english": "soon / shortly",
+    "example": "Demnächst ziehen wir in eine neue Wohnung.",
+    "level": "A2",
+    "theme": "Time & Connectors"
+  },
+  {
+    "id": "rechtzeitig",
+    "german": "rechtzeitig",
+    "english": "in time",
+    "example": "Wir waren rechtzeitig am Bahnhof.",
+    "level": "A2",
+    "theme": "Time & Connectors"
+  },
+  {
+    "id": "der-anfang",
+    "german": "der Anfang",
+    "english": "beginning",
+    "example": "Am Anfang war das Lernen schwer.",
+    "level": "A2",
+    "theme": "Time & Connectors"
+  },
+  {
+    "id": "das-ende",
+    "german": "das Ende",
+    "english": "end",
+    "example": "Am Ende vom Film waren alle glücklich.",
+    "level": "A2",
+    "theme": "Time & Connectors"
+  },
+  {
+    "id": "anfangen",
+    "german": "anfangen",
+    "english": "to begin / to start",
+    "example": "Der Kurs fängt nächste Woche an.",
+    "level": "A2",
+    "theme": "Time & Connectors"
+  },
+  {
+    "id": "aufhoeren",
+    "german": "aufhören",
+    "english": "to stop",
+    "example": "Es hört endlich auf zu regnen.",
+    "level": "A2",
+    "theme": "Time & Connectors"
+  },
+  {
+    "id": "dauern",
+    "german": "dauern",
+    "english": "to last / to take (time)",
+    "example": "Die Fahrt dauert drei Stunden.",
+    "level": "A2",
+    "theme": "Time & Connectors"
+  },
+  {
+    "id": "der-moment",
+    "german": "der Moment",
+    "english": "moment",
+    "example": "Warte einen Moment, ich komme gleich.",
+    "level": "A2",
+    "theme": "Time & Connectors"
+  },
+  {
+    "id": "die-viertelstunde",
+    "german": "die Viertelstunde",
+    "english": "quarter of an hour",
+    "example": "Der Bus kommt in einer Viertelstunde.",
+    "level": "A2",
+    "theme": "Time & Connectors"
+  },
+  {
+    "id": "die-sekunde",
+    "german": "die Sekunde",
+    "english": "second",
+    "example": "In einer Sekunde bin ich fertig.",
+    "level": "A2",
+    "theme": "Time & Connectors"
+  },
+  {
+    "id": "der-alltag",
+    "german": "der Alltag",
+    "english": "everyday life",
+    "example": "Im Alltag habe ich wenig Zeit zum Lesen.",
+    "level": "A2",
+    "theme": "Time & Connectors"
+  },
+  {
+    "id": "woechentlich",
+    "german": "wöchentlich",
+    "english": "weekly",
+    "example": "Der Kurs findet wöchentlich statt.",
+    "level": "A2",
+    "theme": "Time & Connectors"
+  },
+  {
+    "id": "regelmaessig",
+    "german": "regelmäßig",
+    "english": "regularly",
+    "example": "Sie geht regelmäßig ins Fitnessstudio.",
+    "level": "A2",
+    "theme": "Time & Connectors"
+  },
+  {
+    "id": "normalerweise",
+    "german": "normalerweise",
+    "english": "normally / usually",
+    "example": "Normalerweise stehe ich um sieben Uhr auf.",
+    "level": "A2",
+    "theme": "Time & Connectors"
+  },
+  {
+    "id": "meistens",
+    "german": "meistens",
+    "english": "mostly / usually",
+    "example": "Meistens fahre ich mit dem Fahrrad zur Arbeit.",
+    "level": "A2",
+    "theme": "Time & Connectors"
+  },
+  {
+    "id": "haeufig",
+    "german": "häufig",
+    "english": "frequently",
+    "example": "Er ist häufig auf Dienstreisen.",
+    "level": "A2",
+    "theme": "Time & Connectors"
+  },
+  {
+    "id": "deswegen",
+    "german": "deswegen",
+    "english": "therefore / that's why",
+    "example": "Ich bin krank, deswegen bleibe ich zu Hause.",
+    "level": "A2",
+    "theme": "Time & Connectors"
+  },
+  {
+    "id": "darum",
+    "german": "darum",
+    "english": "therefore / that's why",
+    "example": "Es regnet, darum nehmen wir den Bus.",
+    "level": "A2",
+    "theme": "Time & Connectors"
+  },
+  {
+    "id": "sonst",
+    "german": "sonst",
+    "english": "otherwise",
+    "example": "Beeil dich, sonst verpassen wir den Zug.",
+    "level": "A2",
+    "theme": "Time & Connectors"
+  },
+  {
+    "id": "sobald",
+    "german": "sobald",
+    "english": "as soon as",
+    "example": "Sobald ich zu Hause bin, rufe ich dich an.",
+    "level": "A2",
+    "theme": "Time & Connectors"
+  },
+  {
+    "id": "solange",
+    "german": "solange",
+    "english": "as long as",
+    "example": "Solange du lernst, wirst du besser.",
+    "level": "A2",
+    "theme": "Time & Connectors"
+  },
+  {
+    "id": "seitdem",
+    "german": "seitdem",
+    "english": "since then / since",
+    "example": "Seitdem er hier wohnt, sehen wir uns oft.",
+    "level": "A2",
+    "theme": "Time & Connectors"
+  },
+  {
+    "id": "entweder-oder",
+    "german": "entweder ... oder",
+    "english": "either ... or",
+    "example": "Entweder fahren wir mit dem Zug oder mit dem Bus.",
+    "level": "A2",
+    "theme": "Time & Connectors"
+  },
+  {
+    "id": "mehr",
+    "german": "mehr",
+    "english": "more",
+    "example": "Ich brauche mehr Zeit für die Aufgabe.",
+    "level": "A2",
+    "theme": "Comparatives"
+  },
+  {
+    "id": "weniger",
+    "german": "weniger",
+    "english": "less / fewer",
+    "example": "Er trinkt weniger Kaffee als früher.",
+    "level": "A2",
+    "theme": "Comparatives"
+  },
+  {
+    "id": "besser",
+    "german": "besser",
+    "english": "better",
+    "example": "Heute geht es mir schon besser.",
+    "level": "A2",
+    "theme": "Comparatives"
+  },
+  {
+    "id": "am-besten",
+    "german": "am besten",
+    "english": "best",
+    "example": "Am besten fährst du mit dem Zug.",
+    "level": "A2",
+    "theme": "Comparatives"
+  },
+  {
+    "id": "groesser",
+    "german": "größer",
+    "english": "bigger / larger",
+    "example": "Die neue Wohnung ist größer als die alte.",
+    "level": "A2",
+    "theme": "Comparatives"
+  },
+  {
+    "id": "kleiner",
+    "german": "kleiner",
+    "english": "smaller",
+    "example": "Das Dorf ist kleiner als die Stadt.",
+    "level": "A2",
+    "theme": "Comparatives"
+  },
+  {
+    "id": "genauso",
+    "german": "genauso",
+    "english": "just as / equally",
+    "example": "Sie ist genauso groß wie ihr Bruder.",
+    "level": "A2",
+    "theme": "Comparatives"
+  },
+  {
+    "id": "mindestens",
+    "german": "mindestens",
+    "english": "at least",
+    "example": "Die Fahrt dauert mindestens zwei Stunden.",
+    "level": "A2",
+    "theme": "Comparatives"
+  },
+  {
+    "id": "hoechstens",
+    "german": "höchstens",
+    "english": "at most",
+    "example": "Das Ticket kostet höchstens fünfzig Euro.",
+    "level": "A2",
+    "theme": "Comparatives"
+  },
+  {
+    "id": "lieber",
+    "german": "lieber",
+    "english": "rather / preferably",
+    "example": "Ich trinke lieber Tee als Kaffee.",
+    "level": "A2",
+    "theme": "Comparatives"
+  },
+  {
+    "id": "am-liebsten",
+    "german": "am liebsten",
+    "english": "most of all / favourite",
+    "example": "Am liebsten esse ich Pizza.",
+    "level": "A2",
+    "theme": "Comparatives"
+  },
+  {
+    "id": "vergleichen",
+    "german": "vergleichen",
+    "english": "to compare",
+    "example": "Vergleiche die Preise, bevor du kaufst.",
+    "level": "A2",
+    "theme": "Comparatives"
+  },
+  {
+    "id": "sich-beeilen",
+    "german": "sich beeilen",
+    "english": "to hurry",
+    "example": "Beeil dich, der Zug fährt gleich ab!",
+    "level": "A2",
+    "theme": "Daily Life & Leisure",
+    "spoken": "sich sputen",
+    "register": "casual",
+    "examSafe": false
+  },
+  {
+    "id": "sich-anziehen",
+    "german": "sich anziehen",
+    "english": "to get dressed",
+    "example": "Zieh dich warm an, es ist kalt draußen.",
+    "level": "A2",
+    "theme": "Daily Life & Leisure"
+  },
+  {
+    "id": "sich-duschen",
+    "german": "sich duschen",
+    "english": "to take a shower",
+    "example": "Nach dem Sport dusche ich mich.",
+    "level": "A2",
+    "theme": "Daily Life & Leisure"
+  },
+  {
+    "id": "einschalten",
+    "german": "einschalten",
+    "english": "to switch on",
+    "example": "Schalte bitte das Licht ein.",
+    "level": "A2",
+    "theme": "Daily Life & Leisure"
+  },
+  {
+    "id": "ausschalten",
+    "german": "ausschalten",
+    "english": "to switch off",
+    "example": "Vergiss nicht, den Computer auszuschalten.",
+    "level": "A2",
+    "theme": "Daily Life & Leisure"
+  },
+  {
+    "id": "die-suche",
+    "german": "die Suche",
+    "english": "search",
+    "example": "Die Suche nach einer Wohnung dauert lange.",
+    "level": "A2",
+    "theme": "Daily Life & Leisure"
+  },
+  {
+    "id": "entdecken",
+    "german": "entdecken",
+    "english": "to discover",
+    "example": "Auf der Reise haben wir ein schönes Dorf entdeckt.",
+    "level": "A2",
+    "theme": "Daily Life & Leisure"
+  },
+  {
+    "id": "verlieren",
+    "german": "verlieren",
+    "english": "to lose",
+    "example": "Er verliert oft seine Sachen.",
+    "level": "A2",
+    "theme": "Daily Life & Leisure"
+  },
+  {
+    "id": "gewinnen",
+    "german": "gewinnen",
+    "english": "to win",
+    "example": "Unsere Mannschaft hat das Spiel gewonnen.",
+    "level": "A2",
+    "theme": "Daily Life & Leisure"
+  },
+  {
+    "id": "die-entspannung",
+    "german": "die Entspannung",
+    "english": "relaxation",
+    "example": "Musik hören ist für mich Entspannung.",
+    "level": "A2",
+    "theme": "Daily Life & Leisure"
+  },
+  {
+    "id": "der-ausflug",
+    "german": "der Ausflug",
+    "english": "excursion / day trip",
+    "example": "Am Sonntag machen wir einen Ausflug an den See.",
+    "level": "A2",
+    "theme": "Daily Life & Leisure"
+  }
+]

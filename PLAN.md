@@ -149,7 +149,9 @@ scheduling with load caps, mistake repair, daily serial flow, can-do
 portfolio, streak freezes, mixed exercise quiz (vocab MCQ, native-choice,
 register, unit exercises), translator register labels.
 
-Remaining for A2–B2 completion: author units 9–32 per language in the same
+A1+A2 complete 2026-12-25 (units 1–16/language, 102 lessons/language,
+~1,300 A1+A2 words + 300 chunks per language). Remaining for B1–B2:
+author units 17–32 per language in the same
 locked sequence (vocab to ~3,900 productive + 1,500–2,000 receptive lemmas
 per language), cliff-bridge lessons, graded readers/listening, exam mocks
 (Goethe/DELF), pronunciation scoring, native audio review. Content data

@@ -49,7 +49,7 @@ export async function GET() {
       due: progress.filter((p: any) => new Date(p.dueAt) <= new Date()).length,
       mastered: progress.filter((p: any) => p.intervalDays >= 21).length,
       totalLessons: lessons.length, lessonsDone, unitsDone,
-      cefr: unitsDone >= 8 ? "A1 complete" : lessonsDone > 0 ? "A1 in progress" : "Pre-A1 / A1 starting",
+      cefr: unitsDone >= 16 ? "A2 complete" : unitsDone >= 8 ? "A2 in progress (A1 complete)" : lessonsDone > 0 ? "A1 in progress" : "Pre-A1 / A1 starting",
       progressPct: lessons.length ? Math.round((lessonsDone / lessons.length) * 100) : 0,
       counts: contentCounts()[lang],
       // This language's own numbers — never shared with the other language.

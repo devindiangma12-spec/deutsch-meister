@@ -1,0 +1,2306 @@
+[
+  {
+    "id": "sein",
+    "german": "sein",
+    "english": "to be",
+    "example": "Ich möchte Arzt sein.",
+    "level": "A1",
+    "theme": "Verbs (Common)"
+  },
+  {
+    "id": "haben",
+    "german": "haben",
+    "english": "to have",
+    "example": "Ich habe einen Hund.",
+    "level": "A1",
+    "theme": "Verbs (Common)"
+  },
+  {
+    "id": "heissen",
+    "german": "heißen",
+    "english": "to be called",
+    "example": "Ich heiße Anna.",
+    "level": "A1",
+    "theme": "Verbs (Common)"
+  },
+  {
+    "id": "wohnen",
+    "german": "wohnen",
+    "english": "to live / reside",
+    "example": "Ich wohne in Berlin.",
+    "level": "A1",
+    "theme": "Verbs (Common)"
+  },
+  {
+    "id": "leben",
+    "german": "leben",
+    "english": "to live",
+    "example": "Wir leben in einer kleinen Stadt.",
+    "level": "A1",
+    "theme": "Verbs (Common)"
+  },
+  {
+    "id": "bleiben",
+    "german": "bleiben",
+    "english": "to stay",
+    "example": "Ich bleibe heute zu Hause.",
+    "level": "A1",
+    "theme": "Verbs (Common)"
+  },
+  {
+    "id": "sitzen",
+    "german": "sitzen",
+    "english": "to sit",
+    "example": "Die Kinder sitzen am Tisch.",
+    "level": "A1",
+    "theme": "Verbs (Common)"
+  },
+  {
+    "id": "stehen",
+    "german": "stehen",
+    "english": "to stand",
+    "example": "Der Lehrer steht vor der Klasse.",
+    "level": "A1",
+    "theme": "Verbs (Common)"
+  },
+  {
+    "id": "liegen",
+    "german": "liegen",
+    "english": "to lie / be located",
+    "example": "Das Buch liegt auf dem Tisch.",
+    "level": "A1",
+    "theme": "Verbs (Common)"
+  },
+  {
+    "id": "laufen",
+    "german": "laufen",
+    "english": "to run / walk",
+    "example": "Die Kinder laufen im Park.",
+    "level": "A1",
+    "theme": "Verbs (Common)"
+  },
+  {
+    "id": "schwimmen",
+    "german": "schwimmen",
+    "english": "to swim",
+    "example": "Wir schwimmen im See.",
+    "level": "A1",
+    "theme": "Verbs (Common)"
+  },
+  {
+    "id": "reisen",
+    "german": "reisen",
+    "english": "to travel",
+    "example": "Wir reisen im Sommer nach Italien.",
+    "level": "A1",
+    "theme": "Verbs (Common)"
+  },
+  {
+    "id": "besuchen",
+    "german": "besuchen",
+    "english": "to visit",
+    "example": "Ich besuche meine Freundin.",
+    "level": "A1",
+    "theme": "Verbs (Common)"
+  },
+  {
+    "id": "treffen",
+    "german": "treffen",
+    "english": "to meet",
+    "example": "Wir treffen uns um acht Uhr.",
+    "level": "A1",
+    "theme": "Verbs (Common)"
+  },
+  {
+    "id": "helfen",
+    "german": "helfen",
+    "english": "to help",
+    "example": "Ich helfe meiner Mutter.",
+    "level": "A1",
+    "theme": "Verbs (Common)"
+  },
+  {
+    "id": "warten",
+    "german": "warten",
+    "english": "to wait",
+    "example": "Wir warten auf den Bus.",
+    "level": "A1",
+    "theme": "Verbs (Common)"
+  },
+  {
+    "id": "suchen",
+    "german": "suchen",
+    "english": "to search / look for",
+    "example": "Ich suche meinen Schlüssel.",
+    "level": "A1",
+    "theme": "Verbs (Common)"
+  },
+  {
+    "id": "finden",
+    "german": "finden",
+    "english": "to find",
+    "example": "Ich finde das Buch nicht.",
+    "level": "A1",
+    "theme": "Verbs (Common)"
+  },
+  {
+    "id": "oeffnen",
+    "german": "öffnen",
+    "english": "to open",
+    "example": "Ich öffne die Tür.",
+    "level": "A1",
+    "theme": "Verbs (Common)"
+  },
+  {
+    "id": "schliessen",
+    "german": "schließen",
+    "english": "to close",
+    "example": "Ich schließe die Tür.",
+    "level": "A1",
+    "theme": "Verbs (Common)"
+  },
+  {
+    "id": "beginnen",
+    "german": "beginnen",
+    "english": "to begin / start",
+    "example": "Der Kurs beginnt um neun Uhr.",
+    "level": "A1",
+    "theme": "Verbs (Common)"
+  },
+  {
+    "id": "studieren",
+    "german": "studieren",
+    "english": "to study (at university)",
+    "example": "Ich studiere an der Universität.",
+    "level": "A1",
+    "theme": "Verbs (Common)"
+  },
+  {
+    "id": "ueben",
+    "german": "üben",
+    "english": "to practise",
+    "example": "Ich übe jeden Tag Deutsch.",
+    "level": "A1",
+    "theme": "Verbs (Common)"
+  },
+  {
+    "id": "wiederholen",
+    "german": "wiederholen",
+    "english": "to repeat",
+    "example": "Bitte wiederholen Sie den Satz.",
+    "level": "A1",
+    "theme": "Verbs (Common)"
+  },
+  {
+    "id": "telefonieren",
+    "german": "telefonieren",
+    "english": "to talk on the phone",
+    "example": "Ich telefoniere mit meiner Mutter.",
+    "level": "A1",
+    "theme": "Verbs (Common)"
+  },
+  {
+    "id": "anrufen",
+    "german": "anrufen",
+    "english": "to call (on the phone)",
+    "example": "Ich rufe dich morgen an.",
+    "level": "A1",
+    "theme": "Verbs (Common)",
+    "spoken": "Ich ruf dich an.",
+    "register": "casual",
+    "examSafe": false
+  },
+  {
+    "id": "aufstehen",
+    "german": "aufstehen",
+    "english": "to get up",
+    "example": "Ich stehe um sieben Uhr auf.",
+    "level": "A1",
+    "theme": "Verbs (Common)"
+  },
+  {
+    "id": "fruehstuecken",
+    "german": "frühstücken",
+    "english": "to have breakfast",
+    "example": "Wir frühstücken um acht Uhr.",
+    "level": "A1",
+    "theme": "Verbs (Common)"
+  },
+  {
+    "id": "aufraeumen",
+    "german": "aufräumen",
+    "english": "to tidy up",
+    "example": "Ich räume mein Zimmer auf.",
+    "level": "A1",
+    "theme": "Verbs (Common)"
+  },
+  {
+    "id": "einkaufen",
+    "german": "einkaufen",
+    "english": "to shop / go shopping",
+    "example": "Wir kaufen im Supermarkt ein.",
+    "level": "A1",
+    "theme": "Verbs (Common)"
+  },
+  {
+    "id": "bezahlen",
+    "german": "bezahlen",
+    "english": "to pay",
+    "example": "Ich bezahle mit Karte.",
+    "level": "A1",
+    "theme": "Verbs (Common)"
+  },
+  {
+    "id": "kosten",
+    "german": "kosten",
+    "english": "to cost",
+    "example": "Das kostet zehn Euro.",
+    "level": "A1",
+    "theme": "Verbs (Common)"
+  },
+  {
+    "id": "bekommen",
+    "german": "bekommen",
+    "english": "to get / receive",
+    "example": "Ich bekomme eine E-Mail.",
+    "level": "A1",
+    "theme": "Verbs (Common)"
+  },
+  {
+    "id": "bringen",
+    "german": "bringen",
+    "english": "to bring",
+    "example": "Ich bringe dir einen Kaffee.",
+    "level": "A1",
+    "theme": "Verbs (Common)"
+  },
+  {
+    "id": "vergessen",
+    "german": "vergessen",
+    "english": "to forget",
+    "example": "Ich vergesse oft meinen Schlüssel.",
+    "level": "A1",
+    "theme": "Verbs (Common)"
+  },
+  {
+    "id": "ankommen",
+    "german": "ankommen",
+    "english": "to arrive",
+    "example": "Der Zug kommt um zehn Uhr an.",
+    "level": "A1",
+    "theme": "Verbs (Common)"
+  },
+  {
+    "id": "abfahren",
+    "german": "abfahren",
+    "english": "to depart / leave",
+    "example": "Der Bus fährt um acht Uhr ab.",
+    "level": "A1",
+    "theme": "Verbs (Common)"
+  },
+  {
+    "id": "einsteigen",
+    "german": "einsteigen",
+    "english": "to get in / board",
+    "example": "Wir steigen in den Bus ein.",
+    "level": "A1",
+    "theme": "Verbs (Common)"
+  },
+  {
+    "id": "aussteigen",
+    "german": "aussteigen",
+    "english": "to get out / get off",
+    "example": "Ich steige hier aus.",
+    "level": "A1",
+    "theme": "Verbs (Common)"
+  },
+  {
+    "id": "sagen",
+    "german": "sagen",
+    "english": "to say",
+    "example": "Was sagst du?",
+    "level": "A1",
+    "theme": "Verbs (Common)"
+  },
+  {
+    "id": "kennen",
+    "german": "kennen",
+    "english": "to know (a person/place)",
+    "example": "Ich kenne diesen Mann nicht.",
+    "level": "A1",
+    "theme": "Verbs (Common)"
+  },
+  {
+    "id": "einladen",
+    "german": "einladen",
+    "english": "to invite",
+    "example": "Ich lade dich zu meiner Party ein.",
+    "level": "A1",
+    "theme": "Verbs (Common)"
+  },
+  {
+    "id": "gefallen",
+    "german": "gefallen",
+    "english": "to like / please",
+    "example": "Das Kleid gefällt mir.",
+    "level": "A1",
+    "theme": "Verbs (Common)"
+  },
+  {
+    "id": "schmecken",
+    "german": "schmecken",
+    "english": "to taste",
+    "example": "Die Suppe schmeckt gut.",
+    "level": "A1",
+    "theme": "Verbs (Common)"
+  },
+  {
+    "id": "kennenlernen",
+    "german": "kennenlernen",
+    "english": "to get to know",
+    "example": "Ich möchte neue Leute kennenlernen.",
+    "level": "A1",
+    "theme": "Verbs (Common)"
+  },
+  {
+    "id": "sich-vorstellen",
+    "german": "sich vorstellen",
+    "english": "to introduce oneself",
+    "example": "Ich stelle mich kurz vor.",
+    "level": "A1",
+    "theme": "Verbs (Common)"
+  },
+  {
+    "id": "abholen",
+    "german": "abholen",
+    "english": "to pick up / collect",
+    "example": "Ich hole dich am Bahnhof ab.",
+    "level": "A1",
+    "theme": "Verbs (Common)"
+  },
+  {
+    "id": "mitkommen",
+    "german": "mitkommen",
+    "english": "to come along",
+    "example": "Kommst du mit ins Kino?",
+    "level": "A1",
+    "theme": "Verbs (Common)"
+  },
+  {
+    "id": "zufrieden",
+    "german": "zufrieden",
+    "english": "content / satisfied",
+    "example": "Ich bin mit meiner Arbeit zufrieden.",
+    "level": "A1",
+    "theme": "Adjectives & Descriptors"
+  },
+  {
+    "id": "schlecht",
+    "german": "schlecht",
+    "english": "bad",
+    "example": "Das Wetter ist schlecht.",
+    "level": "A1",
+    "theme": "Adjectives & Descriptors"
+  },
+  {
+    "id": "neu",
+    "german": "neu",
+    "english": "new",
+    "example": "Mein Handy ist neu.",
+    "level": "A1",
+    "theme": "Adjectives & Descriptors"
+  },
+  {
+    "id": "teuer",
+    "german": "teuer",
+    "english": "expensive",
+    "example": "Das Auto ist teuer.",
+    "level": "A1",
+    "theme": "Adjectives & Descriptors"
+  },
+  {
+    "id": "billig",
+    "german": "billig",
+    "english": "cheap",
+    "example": "Der Kaffee ist billig.",
+    "level": "A1",
+    "theme": "Adjectives & Descriptors"
+  },
+  {
+    "id": "wichtig",
+    "german": "wichtig",
+    "english": "important",
+    "example": "Deutsch ist wichtig für mich.",
+    "level": "A1",
+    "theme": "Adjectives & Descriptors"
+  },
+  {
+    "id": "richtig",
+    "german": "richtig",
+    "english": "correct / right",
+    "example": "Die Antwort ist richtig.",
+    "level": "A1",
+    "theme": "Adjectives & Descriptors"
+  },
+  {
+    "id": "falsch",
+    "german": "falsch",
+    "english": "wrong",
+    "example": "Die Antwort ist falsch.",
+    "level": "A1",
+    "theme": "Adjectives & Descriptors"
+  },
+  {
+    "id": "leicht",
+    "german": "leicht",
+    "english": "easy / light",
+    "example": "Die Aufgabe ist leicht.",
+    "level": "A1",
+    "theme": "Adjectives & Descriptors"
+  },
+  {
+    "id": "schwer",
+    "german": "schwer",
+    "english": "difficult / heavy",
+    "example": "Der Koffer ist schwer.",
+    "level": "A1",
+    "theme": "Adjectives & Descriptors"
+  },
+  {
+    "id": "einfach",
+    "german": "einfach",
+    "english": "simple / easy",
+    "example": "Die Übung ist einfach.",
+    "level": "A1",
+    "theme": "Adjectives & Descriptors"
+  },
+  {
+    "id": "schwierig",
+    "german": "schwierig",
+    "english": "difficult",
+    "example": "Die Prüfung ist schwierig.",
+    "level": "A1",
+    "theme": "Adjectives & Descriptors"
+  },
+  {
+    "id": "interessant",
+    "german": "interessant",
+    "english": "interesting",
+    "example": "Das Buch ist interessant.",
+    "level": "A1",
+    "theme": "Adjectives & Descriptors"
+  },
+  {
+    "id": "langweilig",
+    "german": "langweilig",
+    "english": "boring",
+    "example": "Der Film ist langweilig.",
+    "level": "A1",
+    "theme": "Adjectives & Descriptors"
+  },
+  {
+    "id": "lustig",
+    "german": "lustig",
+    "english": "funny",
+    "example": "Der Mann ist lustig.",
+    "level": "A1",
+    "theme": "Adjectives & Descriptors"
+  },
+  {
+    "id": "nett",
+    "german": "nett",
+    "english": "nice",
+    "example": "Die Lehrerin ist nett.",
+    "level": "A1",
+    "theme": "Adjectives & Descriptors"
+  },
+  {
+    "id": "freundlich",
+    "german": "freundlich",
+    "english": "friendly",
+    "example": "Der Kellner ist freundlich.",
+    "level": "A1",
+    "theme": "Adjectives & Descriptors"
+  },
+  {
+    "id": "krank",
+    "german": "krank",
+    "english": "ill / sick",
+    "example": "Ich bin heute krank.",
+    "level": "A1",
+    "theme": "Adjectives & Descriptors"
+  },
+  {
+    "id": "gesund",
+    "german": "gesund",
+    "english": "healthy",
+    "example": "Obst ist gesund.",
+    "level": "A1",
+    "theme": "Adjectives & Descriptors"
+  },
+  {
+    "id": "frei",
+    "german": "frei",
+    "english": "free",
+    "example": "Ist der Platz frei?",
+    "level": "A1",
+    "theme": "Adjectives & Descriptors"
+  },
+  {
+    "id": "offen",
+    "german": "offen",
+    "english": "open",
+    "example": "Die Tür ist offen.",
+    "level": "A1",
+    "theme": "Adjectives & Descriptors"
+  },
+  {
+    "id": "voll",
+    "german": "voll",
+    "english": "full",
+    "example": "Der Bus ist voll.",
+    "level": "A1",
+    "theme": "Adjectives & Descriptors"
+  },
+  {
+    "id": "leer",
+    "german": "leer",
+    "english": "empty",
+    "example": "Das Glas ist leer.",
+    "level": "A1",
+    "theme": "Adjectives & Descriptors"
+  },
+  {
+    "id": "hell",
+    "german": "hell",
+    "english": "bright / light",
+    "example": "Das Zimmer ist hell.",
+    "level": "A1",
+    "theme": "Adjectives & Descriptors"
+  },
+  {
+    "id": "dunkel",
+    "german": "dunkel",
+    "english": "dark",
+    "example": "Es ist schon dunkel.",
+    "level": "A1",
+    "theme": "Adjectives & Descriptors"
+  },
+  {
+    "id": "wer",
+    "german": "wer",
+    "english": "who",
+    "example": "Wer ist das?",
+    "level": "A1",
+    "theme": "Question Words"
+  },
+  {
+    "id": "was",
+    "german": "was",
+    "english": "what",
+    "example": "Was ist das?",
+    "level": "A1",
+    "theme": "Question Words"
+  },
+  {
+    "id": "wo",
+    "german": "wo",
+    "english": "where",
+    "example": "Wo wohnst du?",
+    "level": "A1",
+    "theme": "Question Words"
+  },
+  {
+    "id": "wohin",
+    "german": "wohin",
+    "english": "where to",
+    "example": "Wohin gehst du?",
+    "level": "A1",
+    "theme": "Question Words"
+  },
+  {
+    "id": "woher",
+    "german": "woher",
+    "english": "where from",
+    "example": "Woher kommst du?",
+    "level": "A1",
+    "theme": "Question Words"
+  },
+  {
+    "id": "wann",
+    "german": "wann",
+    "english": "when",
+    "example": "Wann beginnt der Kurs?",
+    "level": "A1",
+    "theme": "Question Words"
+  },
+  {
+    "id": "warum",
+    "german": "warum",
+    "english": "why",
+    "example": "Warum lernst du Deutsch?",
+    "level": "A1",
+    "theme": "Question Words"
+  },
+  {
+    "id": "wie",
+    "german": "wie",
+    "english": "how",
+    "example": "Wie heißt du?",
+    "level": "A1",
+    "theme": "Question Words"
+  },
+  {
+    "id": "wie-viel",
+    "german": "wie viel",
+    "english": "how much",
+    "example": "Wie viel kostet das?",
+    "level": "A1",
+    "theme": "Question Words"
+  },
+  {
+    "id": "hier",
+    "german": "hier",
+    "english": "here",
+    "example": "Ich wohne hier.",
+    "level": "A1",
+    "theme": "Adverbs & Function Words"
+  },
+  {
+    "id": "dort",
+    "german": "dort",
+    "english": "there",
+    "example": "Der Bahnhof ist dort.",
+    "level": "A1",
+    "theme": "Adverbs & Function Words"
+  },
+  {
+    "id": "links",
+    "german": "links",
+    "english": "left / on the left",
+    "example": "Das Geschäft ist links.",
+    "level": "A1",
+    "theme": "Adverbs & Function Words"
+  },
+  {
+    "id": "rechts",
+    "german": "rechts",
+    "english": "right / on the right",
+    "example": "Die Apotheke ist rechts.",
+    "level": "A1",
+    "theme": "Adverbs & Function Words"
+  },
+  {
+    "id": "geradeaus",
+    "german": "geradeaus",
+    "english": "straight ahead",
+    "example": "Gehen Sie geradeaus.",
+    "level": "A1",
+    "theme": "Adverbs & Function Words"
+  },
+  {
+    "id": "zusammen",
+    "german": "zusammen",
+    "english": "together",
+    "example": "Wir lernen zusammen.",
+    "level": "A1",
+    "theme": "Adverbs & Function Words"
+  },
+  {
+    "id": "auch",
+    "german": "auch",
+    "english": "also / too",
+    "example": "Ich komme auch.",
+    "level": "A1",
+    "theme": "Adverbs & Function Words"
+  },
+  {
+    "id": "nur",
+    "german": "nur",
+    "english": "only",
+    "example": "Ich habe nur zehn Euro.",
+    "level": "A1",
+    "theme": "Adverbs & Function Words"
+  },
+  {
+    "id": "schon",
+    "german": "schon",
+    "english": "already",
+    "example": "Es ist schon spät.",
+    "level": "A1",
+    "theme": "Adverbs & Function Words"
+  },
+  {
+    "id": "noch",
+    "german": "noch",
+    "english": "still / yet",
+    "example": "Ich habe noch Zeit.",
+    "level": "A1",
+    "theme": "Adverbs & Function Words"
+  },
+  {
+    "id": "sehr",
+    "german": "sehr",
+    "english": "very",
+    "example": "Das ist sehr gut.",
+    "level": "A1",
+    "theme": "Adverbs & Function Words"
+  },
+  {
+    "id": "viel",
+    "german": "viel",
+    "english": "much / a lot",
+    "example": "Ich habe viel Arbeit.",
+    "level": "A1",
+    "theme": "Adverbs & Function Words"
+  },
+  {
+    "id": "wenig",
+    "german": "wenig",
+    "english": "little / few",
+    "example": "Ich habe wenig Zeit.",
+    "level": "A1",
+    "theme": "Adverbs & Function Words"
+  },
+  {
+    "id": "gern",
+    "german": "gern",
+    "english": "gladly / like to",
+    "example": "Ich trinke gern Kaffee.",
+    "level": "A1",
+    "theme": "Adverbs & Function Words",
+    "spoken": "gerne",
+    "register": "neutral",
+    "examSafe": true
+  },
+  {
+    "id": "ja",
+    "german": "ja",
+    "english": "yes",
+    "example": "Ja, das stimmt.",
+    "level": "A1",
+    "theme": "Adverbs & Function Words"
+  },
+  {
+    "id": "nein",
+    "german": "nein",
+    "english": "no",
+    "example": "Nein, danke.",
+    "level": "A1",
+    "theme": "Adverbs & Function Words",
+    "spoken": "nö",
+    "register": "casual",
+    "examSafe": false
+  },
+  {
+    "id": "nicht",
+    "german": "nicht",
+    "english": "not",
+    "example": "Ich verstehe das nicht.",
+    "level": "A1",
+    "theme": "Adverbs & Function Words"
+  },
+  {
+    "id": "und",
+    "german": "und",
+    "english": "and",
+    "example": "Brot und Käse, bitte.",
+    "level": "A1",
+    "theme": "Adverbs & Function Words"
+  },
+  {
+    "id": "oder",
+    "german": "oder",
+    "english": "or",
+    "example": "Kaffee oder Tee?",
+    "level": "A1",
+    "theme": "Adverbs & Function Words"
+  },
+  {
+    "id": "aber",
+    "german": "aber",
+    "english": "but",
+    "example": "Ich bin müde, aber ich lerne weiter.",
+    "level": "A1",
+    "theme": "Adverbs & Function Words"
+  },
+  {
+    "id": "mein",
+    "german": "mein",
+    "english": "my",
+    "example": "Das ist mein Buch.",
+    "level": "A1",
+    "theme": "Adverbs & Function Words"
+  },
+  {
+    "id": "dein",
+    "german": "dein",
+    "english": "your (informal)",
+    "example": "Ist das dein Handy?",
+    "level": "A1",
+    "theme": "Adverbs & Function Words"
+  },
+  {
+    "id": "dieser",
+    "german": "dieser",
+    "english": "this",
+    "example": "Dieser Bus fährt zum Bahnhof.",
+    "level": "A1",
+    "theme": "Adverbs & Function Words"
+  },
+  {
+    "id": "an",
+    "german": "an",
+    "english": "at / on",
+    "example": "Das Bild hängt an der Wand.",
+    "level": "A1",
+    "theme": "Prepositions"
+  },
+  {
+    "id": "aus",
+    "german": "aus",
+    "english": "from / out of",
+    "example": "Der Zug kommt aus Berlin.",
+    "level": "A1",
+    "theme": "Prepositions"
+  },
+  {
+    "id": "bei",
+    "german": "bei",
+    "english": "at / with",
+    "example": "Ich wohne bei meinen Eltern.",
+    "level": "A1",
+    "theme": "Prepositions"
+  },
+  {
+    "id": "fuer",
+    "german": "für",
+    "english": "for",
+    "example": "Das Geschenk ist für dich.",
+    "level": "A1",
+    "theme": "Prepositions"
+  },
+  {
+    "id": "gegen",
+    "german": "gegen",
+    "english": "against",
+    "example": "Das Medikament ist gegen Schmerzen.",
+    "level": "A1",
+    "theme": "Prepositions"
+  },
+  {
+    "id": "ohne",
+    "german": "ohne",
+    "english": "without",
+    "example": "Kaffee ohne Zucker, bitte.",
+    "level": "A1",
+    "theme": "Prepositions"
+  },
+  {
+    "id": "um",
+    "german": "um",
+    "english": "at (time) / around",
+    "example": "Wir treffen uns um acht Uhr.",
+    "level": "A1",
+    "theme": "Prepositions"
+  },
+  {
+    "id": "zu",
+    "german": "zu",
+    "english": "to",
+    "example": "Kommst du zu mir?",
+    "level": "A1",
+    "theme": "Prepositions"
+  },
+  {
+    "id": "nach",
+    "german": "nach",
+    "english": "to / after",
+    "example": "Ich fahre nach Berlin.",
+    "level": "A1",
+    "theme": "Prepositions"
+  },
+  {
+    "id": "einundzwanzig",
+    "german": "einundzwanzig",
+    "english": "twenty-one",
+    "example": "Ich bin einundzwanzig Jahre alt.",
+    "level": "A1",
+    "theme": "Numbers"
+  },
+  {
+    "id": "zweihundert",
+    "german": "zweihundert",
+    "english": "two hundred",
+    "example": "Das Fahrrad kostet zweihundert Euro.",
+    "level": "A1",
+    "theme": "Numbers"
+  },
+  {
+    "id": "fuenfhundert",
+    "german": "fünfhundert",
+    "english": "five hundred",
+    "example": "Fünfhundert Leute sind hier.",
+    "level": "A1",
+    "theme": "Numbers"
+  },
+  {
+    "id": "erste",
+    "german": "erste",
+    "english": "first",
+    "example": "Der erste Tag ist Montag.",
+    "level": "A1",
+    "theme": "Numbers"
+  },
+  {
+    "id": "zweite",
+    "german": "zweite",
+    "english": "second",
+    "example": "Die zweite Frage ist leicht.",
+    "level": "A1",
+    "theme": "Numbers"
+  },
+  {
+    "id": "dritte",
+    "german": "dritte",
+    "english": "third",
+    "example": "Das dritte Kind heißt Paul.",
+    "level": "A1",
+    "theme": "Numbers"
+  },
+  {
+    "id": "vierte",
+    "german": "vierte",
+    "english": "fourth",
+    "example": "Die vierte Stunde beginnt jetzt.",
+    "level": "A1",
+    "theme": "Numbers"
+  },
+  {
+    "id": "fuenfte",
+    "german": "fünfte",
+    "english": "fifth",
+    "example": "Der fünfte Monat ist der Mai.",
+    "level": "A1",
+    "theme": "Numbers"
+  },
+  {
+    "id": "zehnte",
+    "german": "zehnte",
+    "english": "tenth",
+    "example": "Der zehnte Tag ist ein Freitag.",
+    "level": "A1",
+    "theme": "Numbers"
+  },
+  {
+    "id": "einmal",
+    "german": "einmal",
+    "english": "once",
+    "example": "Bitte noch einmal.",
+    "level": "A1",
+    "theme": "Numbers"
+  },
+  {
+    "id": "die-stunde",
+    "german": "die Stunde",
+    "english": "hour",
+    "example": "Eine Stunde hat sechzig Minuten.",
+    "level": "A1",
+    "theme": "Days & Time"
+  },
+  {
+    "id": "die-minute",
+    "german": "die Minute",
+    "english": "minute",
+    "example": "Warte eine Minute, bitte.",
+    "level": "A1",
+    "theme": "Days & Time"
+  },
+  {
+    "id": "der-vormittag",
+    "german": "der Vormittag",
+    "english": "morning (late morning)",
+    "example": "Am Vormittag arbeite ich.",
+    "level": "A1",
+    "theme": "Days & Time"
+  },
+  {
+    "id": "der-geburtstag",
+    "german": "der Geburtstag",
+    "english": "birthday",
+    "example": "Mein Geburtstag ist im August.",
+    "level": "A1",
+    "theme": "Days & Time"
+  },
+  {
+    "id": "der-feiertag",
+    "german": "der Feiertag",
+    "english": "public holiday",
+    "example": "Heute ist ein Feiertag.",
+    "level": "A1",
+    "theme": "Days & Time"
+  },
+  {
+    "id": "der-urlaub",
+    "german": "der Urlaub",
+    "english": "holiday / vacation",
+    "example": "Wir machen Urlaub am Meer.",
+    "level": "A1",
+    "theme": "Days & Time"
+  },
+  {
+    "id": "die-ferien",
+    "german": "die Ferien",
+    "english": "school holidays",
+    "example": "Die Kinder haben Ferien.",
+    "level": "A1",
+    "theme": "Days & Time"
+  },
+  {
+    "id": "der-termin",
+    "german": "der Termin",
+    "english": "appointment",
+    "example": "Ich habe morgen einen Termin beim Arzt.",
+    "level": "A1",
+    "theme": "Days & Time"
+  },
+  {
+    "id": "die-pause",
+    "german": "die Pause",
+    "english": "break / pause",
+    "example": "Wir machen eine kurze Pause.",
+    "level": "A1",
+    "theme": "Days & Time"
+  },
+  {
+    "id": "vorgestern",
+    "german": "vorgestern",
+    "english": "the day before yesterday",
+    "example": "Vorgestern war Sonntag.",
+    "level": "A1",
+    "theme": "Time Expressions"
+  },
+  {
+    "id": "uebermorgen",
+    "german": "übermorgen",
+    "english": "the day after tomorrow",
+    "example": "Übermorgen habe ich frei.",
+    "level": "A1",
+    "theme": "Time Expressions"
+  },
+  {
+    "id": "sofort",
+    "german": "sofort",
+    "english": "immediately / right away",
+    "example": "Ich komme sofort.",
+    "level": "A1",
+    "theme": "Time Expressions"
+  },
+  {
+    "id": "taeglich",
+    "german": "täglich",
+    "english": "daily",
+    "example": "Ich lerne täglich Deutsch.",
+    "level": "A1",
+    "theme": "Time Expressions"
+  },
+  {
+    "id": "morgens",
+    "german": "morgens",
+    "english": "in the morning",
+    "example": "Morgens trinke ich Kaffee.",
+    "level": "A1",
+    "theme": "Time Expressions"
+  },
+  {
+    "id": "abends",
+    "german": "abends",
+    "english": "in the evening",
+    "example": "Abends sehe ich fern.",
+    "level": "A1",
+    "theme": "Time Expressions"
+  },
+  {
+    "id": "nachts",
+    "german": "nachts",
+    "english": "at night",
+    "example": "Nachts ist es dunkel.",
+    "level": "A1",
+    "theme": "Time Expressions"
+  },
+  {
+    "id": "die-eltern",
+    "german": "die Eltern",
+    "english": "parents",
+    "example": "Meine Eltern wohnen auf dem Land.",
+    "level": "A1",
+    "theme": "Family & Relationships"
+  },
+  {
+    "id": "die-geschwister",
+    "german": "die Geschwister",
+    "english": "siblings",
+    "example": "Hast du Geschwister?",
+    "level": "A1",
+    "theme": "Family & Relationships"
+  },
+  {
+    "id": "der-enkel",
+    "german": "der Enkel",
+    "english": "grandson",
+    "example": "Der Enkel besucht seine Oma.",
+    "level": "A1",
+    "theme": "Family & Relationships"
+  },
+  {
+    "id": "die-enkelin",
+    "german": "die Enkelin",
+    "english": "granddaughter",
+    "example": "Die Enkelin ist fünf Jahre alt.",
+    "level": "A1",
+    "theme": "Family & Relationships"
+  },
+  {
+    "id": "der-neffe",
+    "german": "der Neffe",
+    "english": "nephew",
+    "example": "Mein Neffe geht in die Schule.",
+    "level": "A1",
+    "theme": "Family & Relationships"
+  },
+  {
+    "id": "die-nichte",
+    "german": "die Nichte",
+    "english": "niece",
+    "example": "Meine Nichte heißt Sara.",
+    "level": "A1",
+    "theme": "Family & Relationships"
+  },
+  {
+    "id": "der-partner",
+    "german": "der Partner",
+    "english": "partner (male)",
+    "example": "Mein Partner arbeitet in Berlin.",
+    "level": "A1",
+    "theme": "Family & Relationships"
+  },
+  {
+    "id": "die-partnerin",
+    "german": "die Partnerin",
+    "english": "partner (female)",
+    "example": "Seine Partnerin ist Ärztin.",
+    "level": "A1",
+    "theme": "Family & Relationships"
+  },
+  {
+    "id": "das-maedchen",
+    "german": "das Mädchen",
+    "english": "girl",
+    "example": "Das Mädchen spielt im Park.",
+    "level": "A1",
+    "theme": "Family & Relationships"
+  },
+  {
+    "id": "der-junge",
+    "german": "der Junge",
+    "english": "boy",
+    "example": "Der Junge ist zehn Jahre alt.",
+    "level": "A1",
+    "theme": "Family & Relationships"
+  },
+  {
+    "id": "der-herr",
+    "german": "der Herr",
+    "english": "gentleman / Mr",
+    "example": "Der Herr wartet am Bahnhof.",
+    "level": "A1",
+    "theme": "Family & Relationships"
+  },
+  {
+    "id": "die-dame",
+    "german": "die Dame",
+    "english": "lady",
+    "example": "Die Dame trägt ein rotes Kleid.",
+    "level": "A1",
+    "theme": "Family & Relationships"
+  },
+  {
+    "id": "der-mensch",
+    "german": "der Mensch",
+    "english": "person / human being",
+    "example": "Jeder Mensch braucht Wasser.",
+    "level": "A1",
+    "theme": "Family & Relationships"
+  },
+  {
+    "id": "der-gast",
+    "german": "der Gast",
+    "english": "guest",
+    "example": "Unser Gast kommt um sieben Uhr.",
+    "level": "A1",
+    "theme": "Family & Relationships"
+  },
+  {
+    "id": "die-leute",
+    "german": "die Leute",
+    "english": "people",
+    "example": "Viele Leute warten hier.",
+    "level": "A1",
+    "theme": "Family & Relationships"
+  },
+  {
+    "id": "der-balkon",
+    "german": "der Balkon",
+    "english": "balcony",
+    "example": "Wir sitzen auf dem Balkon.",
+    "level": "A1",
+    "theme": "House"
+  },
+  {
+    "id": "der-garten",
+    "german": "der Garten",
+    "english": "garden",
+    "example": "Die Kinder spielen im Garten.",
+    "level": "A1",
+    "theme": "House"
+  },
+  {
+    "id": "die-garage",
+    "german": "die Garage",
+    "english": "garage",
+    "example": "Das Auto steht in der Garage.",
+    "level": "A1",
+    "theme": "House"
+  },
+  {
+    "id": "der-keller",
+    "german": "der Keller",
+    "english": "cellar / basement",
+    "example": "Der Keller ist unter dem Haus.",
+    "level": "A1",
+    "theme": "House"
+  },
+  {
+    "id": "der-aufzug",
+    "german": "der Aufzug",
+    "english": "lift / elevator",
+    "example": "Der Aufzug ist kaputt.",
+    "level": "A1",
+    "theme": "House"
+  },
+  {
+    "id": "die-adresse",
+    "german": "die Adresse",
+    "english": "address",
+    "example": "Wie ist deine Adresse?",
+    "level": "A1",
+    "theme": "House"
+  },
+  {
+    "id": "die-heizung",
+    "german": "die Heizung",
+    "english": "heating",
+    "example": "Die Heizung ist warm.",
+    "level": "A1",
+    "theme": "House & Furniture"
+  },
+  {
+    "id": "der-herd",
+    "german": "der Herd",
+    "english": "stove / cooker",
+    "example": "Der Topf steht auf dem Herd.",
+    "level": "A1",
+    "theme": "House & Furniture"
+  },
+  {
+    "id": "der-kuehlschrank",
+    "german": "der Kühlschrank",
+    "english": "fridge",
+    "example": "Die Milch ist im Kühlschrank.",
+    "level": "A1",
+    "theme": "House & Furniture"
+  },
+  {
+    "id": "die-waschmaschine",
+    "german": "die Waschmaschine",
+    "english": "washing machine",
+    "example": "Die Waschmaschine ist neu.",
+    "level": "A1",
+    "theme": "House & Furniture"
+  },
+  {
+    "id": "der-fernseher",
+    "german": "der Fernseher",
+    "english": "television",
+    "example": "Der Fernseher ist groß.",
+    "level": "A1",
+    "theme": "House & Furniture",
+    "spoken": "der TV",
+    "register": "neutral",
+    "examSafe": true
+  },
+  {
+    "id": "das-telefon",
+    "german": "das Telefon",
+    "english": "telephone",
+    "example": "Das Telefon klingelt.",
+    "level": "A1",
+    "theme": "House & Furniture"
+  },
+  {
+    "id": "das-handy",
+    "german": "das Handy",
+    "english": "mobile phone",
+    "example": "Mein Handy ist kaputt.",
+    "level": "A1",
+    "theme": "House & Furniture"
+  },
+  {
+    "id": "der-computer",
+    "german": "der Computer",
+    "english": "computer",
+    "example": "Der Computer ist langsam.",
+    "level": "A1",
+    "theme": "House & Furniture",
+    "spoken": "der PC",
+    "register": "neutral",
+    "examSafe": true
+  },
+  {
+    "id": "die-dusche",
+    "german": "die Dusche",
+    "english": "shower",
+    "example": "Die Dusche ist im Bad.",
+    "level": "A1",
+    "theme": "House & Furniture"
+  },
+  {
+    "id": "der-schluessel",
+    "german": "der Schlüssel",
+    "english": "key",
+    "example": "Wo ist mein Schlüssel?",
+    "level": "A1",
+    "theme": "House & Furniture"
+  },
+  {
+    "id": "die-birne",
+    "german": "die Birne",
+    "english": "pear",
+    "example": "Die Birne ist süß.",
+    "level": "A1",
+    "theme": "Food & Beverages"
+  },
+  {
+    "id": "die-zitrone",
+    "german": "die Zitrone",
+    "english": "lemon",
+    "example": "Die Zitrone ist sauer.",
+    "level": "A1",
+    "theme": "Food & Beverages"
+  },
+  {
+    "id": "die-kirsche",
+    "german": "die Kirsche",
+    "english": "cherry",
+    "example": "Die Kirsche ist rot.",
+    "level": "A1",
+    "theme": "Food & Beverages"
+  },
+  {
+    "id": "die-nudeln",
+    "german": "die Nudeln",
+    "english": "noodles / pasta",
+    "example": "Heute gibt es Nudeln.",
+    "level": "A1",
+    "theme": "Foods"
+  },
+  {
+    "id": "das-mehl",
+    "german": "das Mehl",
+    "english": "flour",
+    "example": "Für den Kuchen brauche ich Mehl.",
+    "level": "A1",
+    "theme": "Foods"
+  },
+  {
+    "id": "das-haehnchen",
+    "german": "das Hähnchen",
+    "english": "chicken (meat)",
+    "example": "Wir essen Hähnchen mit Reis.",
+    "level": "A1",
+    "theme": "Foods"
+  },
+  {
+    "id": "die-pizza",
+    "german": "die Pizza",
+    "english": "pizza",
+    "example": "Die Pizza schmeckt sehr gut.",
+    "level": "A1",
+    "theme": "Foods"
+  },
+  {
+    "id": "das-fruehstueck",
+    "german": "das Frühstück",
+    "english": "breakfast",
+    "example": "Das Frühstück ist um acht Uhr.",
+    "level": "A1",
+    "theme": "Foods"
+  },
+  {
+    "id": "das-mittagessen",
+    "german": "das Mittagessen",
+    "english": "lunch",
+    "example": "Das Mittagessen ist um zwölf Uhr.",
+    "level": "A1",
+    "theme": "Foods"
+  },
+  {
+    "id": "das-abendessen",
+    "german": "das Abendessen",
+    "english": "dinner / evening meal",
+    "example": "Zum Abendessen gibt es Suppe.",
+    "level": "A1",
+    "theme": "Foods"
+  },
+  {
+    "id": "die-speisekarte",
+    "german": "die Speisekarte",
+    "english": "menu",
+    "example": "Kann ich bitte die Speisekarte haben?",
+    "level": "A1",
+    "theme": "Foods"
+  },
+  {
+    "id": "die-rechnung",
+    "german": "die Rechnung",
+    "english": "bill / check",
+    "example": "Die Rechnung, bitte.",
+    "level": "A1",
+    "theme": "Foods"
+  },
+  {
+    "id": "das-trinkgeld",
+    "german": "das Trinkgeld",
+    "english": "tip (money)",
+    "example": "Das Trinkgeld ist für den Kellner.",
+    "level": "A1",
+    "theme": "Foods"
+  },
+  {
+    "id": "der-hunger",
+    "german": "der Hunger",
+    "english": "hunger",
+    "example": "Ich habe Hunger.",
+    "level": "A1",
+    "theme": "Foods"
+  },
+  {
+    "id": "der-durst",
+    "german": "der Durst",
+    "english": "thirst",
+    "example": "Ich habe Durst.",
+    "level": "A1",
+    "theme": "Foods"
+  },
+  {
+    "id": "die-flasche",
+    "german": "die Flasche",
+    "english": "bottle",
+    "example": "Die Flasche ist leer.",
+    "level": "A1",
+    "theme": "Food & Beverages"
+  },
+  {
+    "id": "das-glas",
+    "german": "das Glas",
+    "english": "glass",
+    "example": "Ein Glas Wasser, bitte.",
+    "level": "A1",
+    "theme": "Food & Beverages"
+  },
+  {
+    "id": "die-tasse",
+    "german": "die Tasse",
+    "english": "cup",
+    "example": "Eine Tasse Kaffee, bitte.",
+    "level": "A1",
+    "theme": "Food & Beverages"
+  },
+  {
+    "id": "der-teller",
+    "german": "der Teller",
+    "english": "plate",
+    "example": "Der Teller steht auf dem Tisch.",
+    "level": "A1",
+    "theme": "Foods"
+  },
+  {
+    "id": "die-gabel",
+    "german": "die Gabel",
+    "english": "fork",
+    "example": "Die Gabel liegt neben dem Teller.",
+    "level": "A1",
+    "theme": "Foods"
+  },
+  {
+    "id": "das-messer",
+    "german": "das Messer",
+    "english": "knife",
+    "example": "Das Messer ist scharf.",
+    "level": "A1",
+    "theme": "Foods"
+  },
+  {
+    "id": "der-loeffel",
+    "german": "der Löffel",
+    "english": "spoon",
+    "example": "Ich brauche einen Löffel.",
+    "level": "A1",
+    "theme": "Foods"
+  },
+  {
+    "id": "die-stadt",
+    "german": "die Stadt",
+    "english": "city / town",
+    "example": "Berlin ist eine große Stadt.",
+    "level": "A1",
+    "theme": "City & Shopping"
+  },
+  {
+    "id": "die-strasse",
+    "german": "die Straße",
+    "english": "street",
+    "example": "Die Straße ist lang.",
+    "level": "A1",
+    "theme": "City & Shopping"
+  },
+  {
+    "id": "das-geschaeft",
+    "german": "das Geschäft",
+    "english": "shop / store",
+    "example": "Das Geschäft ist geschlossen.",
+    "level": "A1",
+    "theme": "City & Shopping"
+  },
+  {
+    "id": "der-supermarkt",
+    "german": "der Supermarkt",
+    "english": "supermarket",
+    "example": "Der Supermarkt ist neben der Schule.",
+    "level": "A1",
+    "theme": "City & Shopping"
+  },
+  {
+    "id": "die-baeckerei",
+    "german": "die Bäckerei",
+    "english": "bakery",
+    "example": "In der Bäckerei kaufe ich Brot.",
+    "level": "A1",
+    "theme": "City & Shopping"
+  },
+  {
+    "id": "die-apotheke",
+    "german": "die Apotheke",
+    "english": "pharmacy",
+    "example": "Die Apotheke ist rechts.",
+    "level": "A1",
+    "theme": "City & Shopping"
+  },
+  {
+    "id": "die-bank",
+    "german": "die Bank",
+    "english": "bank",
+    "example": "Ich brauche Geld von der Bank.",
+    "level": "A1",
+    "theme": "City & Shopping"
+  },
+  {
+    "id": "das-krankenhaus",
+    "german": "das Krankenhaus",
+    "english": "hospital",
+    "example": "Das Krankenhaus ist in der Stadt.",
+    "level": "A1",
+    "theme": "City & Shopping"
+  },
+  {
+    "id": "der-park",
+    "german": "der Park",
+    "english": "park",
+    "example": "Wir gehen in den Park.",
+    "level": "A1",
+    "theme": "City & Shopping"
+  },
+  {
+    "id": "das-geld",
+    "german": "das Geld",
+    "english": "money",
+    "example": "Ich habe kein Geld.",
+    "level": "A1",
+    "theme": "City & Shopping"
+  },
+  {
+    "id": "der-preis",
+    "german": "der Preis",
+    "english": "price",
+    "example": "Der Preis ist zu hoch.",
+    "level": "A1",
+    "theme": "City & Shopping"
+  },
+  {
+    "id": "die-farbe",
+    "german": "die Farbe",
+    "english": "colour",
+    "example": "Welche Farbe hat dein Auto?",
+    "level": "A1",
+    "theme": "City & Shopping"
+  },
+  {
+    "id": "die-bruecke",
+    "german": "die Brücke",
+    "english": "bridge",
+    "example": "Die Brücke ist über dem Fluss.",
+    "level": "A1",
+    "theme": "Travel"
+  },
+  {
+    "id": "der-bahnhof",
+    "german": "der Bahnhof",
+    "english": "train station",
+    "example": "Der Bahnhof ist dort.",
+    "level": "A1",
+    "theme": "Travel"
+  },
+  {
+    "id": "der-flughafen",
+    "german": "der Flughafen",
+    "english": "airport",
+    "example": "Der Flughafen ist weit weg.",
+    "level": "A1",
+    "theme": "Travel"
+  },
+  {
+    "id": "der-bus",
+    "german": "der Bus",
+    "english": "bus",
+    "example": "Der Bus kommt gleich.",
+    "level": "A1",
+    "theme": "Travel"
+  },
+  {
+    "id": "die-u-bahn",
+    "german": "die U-Bahn",
+    "english": "underground / metro",
+    "example": "Ich fahre mit der U-Bahn.",
+    "level": "A1",
+    "theme": "Travel"
+  },
+  {
+    "id": "das-fahrrad",
+    "german": "das Fahrrad",
+    "english": "bicycle",
+    "example": "Mein Fahrrad ist neu.",
+    "level": "A1",
+    "theme": "Travel",
+    "spoken": "das Rad",
+    "register": "casual",
+    "examSafe": true
+  },
+  {
+    "id": "das-taxi",
+    "german": "das Taxi",
+    "english": "taxi",
+    "example": "Wir nehmen ein Taxi.",
+    "level": "A1",
+    "theme": "Travel"
+  },
+  {
+    "id": "die-haltestelle",
+    "german": "die Haltestelle",
+    "english": "stop (bus/tram)",
+    "example": "Die Haltestelle ist hier.",
+    "level": "A1",
+    "theme": "Travel"
+  },
+  {
+    "id": "die-strassenbahn",
+    "german": "die Straßenbahn",
+    "english": "tram",
+    "example": "Die Straßenbahn ist schnell.",
+    "level": "A1",
+    "theme": "Travel",
+    "spoken": "die Tram",
+    "register": "casual",
+    "examSafe": true
+  },
+  {
+    "id": "der-see",
+    "german": "der See",
+    "english": "lake",
+    "example": "Wir schwimmen im See.",
+    "level": "A1",
+    "theme": "Nature"
+  },
+  {
+    "id": "das-meer",
+    "german": "das Meer",
+    "english": "sea",
+    "example": "Wir fahren ans Meer.",
+    "level": "A1",
+    "theme": "Nature"
+  },
+  {
+    "id": "der-wald",
+    "german": "der Wald",
+    "english": "forest",
+    "example": "Der Wald ist grün.",
+    "level": "A1",
+    "theme": "Nature"
+  },
+  {
+    "id": "der-baum",
+    "german": "der Baum",
+    "english": "tree",
+    "example": "Der Baum ist hoch.",
+    "level": "A1",
+    "theme": "Nature"
+  },
+  {
+    "id": "die-blume",
+    "german": "die Blume",
+    "english": "flower",
+    "example": "Die Blume ist schön.",
+    "level": "A1",
+    "theme": "Nature"
+  },
+  {
+    "id": "der-student",
+    "german": "der Student",
+    "english": "student (male)",
+    "example": "Der Student lernt in der Bibliothek.",
+    "level": "A1",
+    "theme": "School"
+  },
+  {
+    "id": "der-kurs",
+    "german": "der Kurs",
+    "english": "course",
+    "example": "Der Kurs beginnt am Montag.",
+    "level": "A1",
+    "theme": "School"
+  },
+  {
+    "id": "die-aufgabe",
+    "german": "die Aufgabe",
+    "english": "task / exercise",
+    "example": "Die Aufgabe ist leicht.",
+    "level": "A1",
+    "theme": "School"
+  },
+  {
+    "id": "die-uebung",
+    "german": "die Übung",
+    "english": "exercise / practice",
+    "example": "Machen Sie bitte die Übung.",
+    "level": "A1",
+    "theme": "School"
+  },
+  {
+    "id": "die-frage",
+    "german": "die Frage",
+    "english": "question",
+    "example": "Ich habe eine Frage.",
+    "level": "A1",
+    "theme": "School"
+  },
+  {
+    "id": "die-antwort",
+    "german": "die Antwort",
+    "english": "answer",
+    "example": "Die Antwort ist richtig.",
+    "level": "A1",
+    "theme": "School"
+  },
+  {
+    "id": "das-wort",
+    "german": "das Wort",
+    "english": "word",
+    "example": "Was bedeutet dieses Wort?",
+    "level": "A1",
+    "theme": "School"
+  },
+  {
+    "id": "die-sprache",
+    "german": "die Sprache",
+    "english": "language",
+    "example": "Deutsch ist eine schöne Sprache.",
+    "level": "A1",
+    "theme": "School"
+  },
+  {
+    "id": "die-bibliothek",
+    "german": "die Bibliothek",
+    "english": "library",
+    "example": "Die Bibliothek ist ruhig.",
+    "level": "A1",
+    "theme": "School"
+  },
+  {
+    "id": "die-firma",
+    "german": "die Firma",
+    "english": "company / firm",
+    "example": "Die Firma ist groß.",
+    "level": "A1",
+    "theme": "Work"
+  },
+  {
+    "id": "der-chef",
+    "german": "der Chef",
+    "english": "boss (male)",
+    "example": "Der Chef ist freundlich.",
+    "level": "A1",
+    "theme": "Work"
+  },
+  {
+    "id": "die-chefin",
+    "german": "die Chefin",
+    "english": "boss (female)",
+    "example": "Die Chefin hat einen Termin.",
+    "level": "A1",
+    "theme": "Work"
+  },
+  {
+    "id": "der-kunde",
+    "german": "der Kunde",
+    "english": "customer (male)",
+    "example": "Der Kunde bezahlt an der Kasse.",
+    "level": "A1",
+    "theme": "Work"
+  },
+  {
+    "id": "die-kundin",
+    "german": "die Kundin",
+    "english": "customer (female)",
+    "example": "Die Kundin sucht ein Kleid.",
+    "level": "A1",
+    "theme": "Work"
+  },
+  {
+    "id": "die-e-mail",
+    "german": "die E-Mail",
+    "english": "e-mail",
+    "example": "Ich schreibe eine E-Mail.",
+    "level": "A1",
+    "theme": "Work",
+    "spoken": "die Mail",
+    "register": "casual",
+    "examSafe": true
+  },
+  {
+    "id": "der-brief",
+    "german": "der Brief",
+    "english": "letter",
+    "example": "Der Brief ist für dich.",
+    "level": "A1",
+    "theme": "Work"
+  },
+  {
+    "id": "die-nachricht",
+    "german": "die Nachricht",
+    "english": "message / news",
+    "example": "Ich habe eine Nachricht für dich.",
+    "level": "A1",
+    "theme": "Work"
+  },
+  {
+    "id": "die-zeitung",
+    "german": "die Zeitung",
+    "english": "newspaper",
+    "example": "Ich lese die Zeitung.",
+    "level": "A1",
+    "theme": "Work"
+  },
+  {
+    "id": "das-kino",
+    "german": "das Kino",
+    "english": "cinema",
+    "example": "Wir gehen ins Kino.",
+    "level": "A1",
+    "theme": "Leisure"
+  },
+  {
+    "id": "der-sport",
+    "german": "der Sport",
+    "english": "sport",
+    "example": "Sport ist gesund.",
+    "level": "A1",
+    "theme": "Leisure"
+  },
+  {
+    "id": "der-fussball",
+    "german": "der Fußball",
+    "english": "football / soccer",
+    "example": "Die Kinder spielen Fußball.",
+    "level": "A1",
+    "theme": "Leisure"
+  },
+  {
+    "id": "das-hobby",
+    "german": "das Hobby",
+    "english": "hobby",
+    "example": "Mein Hobby ist Musik.",
+    "level": "A1",
+    "theme": "Leisure"
+  },
+  {
+    "id": "die-freizeit",
+    "german": "die Freizeit",
+    "english": "free time",
+    "example": "In meiner Freizeit lese ich gern.",
+    "level": "A1",
+    "theme": "Leisure"
+  },
+  {
+    "id": "der-film",
+    "german": "der Film",
+    "english": "film / movie",
+    "example": "Der Film beginnt um acht Uhr.",
+    "level": "A1",
+    "theme": "Leisure"
+  },
+  {
+    "id": "die-party",
+    "german": "die Party",
+    "english": "party",
+    "example": "Die Party ist am Samstag.",
+    "level": "A1",
+    "theme": "Leisure"
+  },
+  {
+    "id": "das-foto",
+    "german": "das Foto",
+    "english": "photo",
+    "example": "Das Foto ist schön.",
+    "level": "A1",
+    "theme": "Leisure"
+  },
+  {
+    "id": "der-ruecken",
+    "german": "der Rücken",
+    "english": "back",
+    "example": "Mein Rücken tut weh.",
+    "level": "A1",
+    "theme": "Body Parts"
+  },
+  {
+    "id": "das-knie",
+    "german": "das Knie",
+    "english": "knee",
+    "example": "Mein Knie tut weh.",
+    "level": "A1",
+    "theme": "Body Parts"
+  },
+  {
+    "id": "die-brust",
+    "german": "die Brust",
+    "english": "chest",
+    "example": "Die Brust tut weh.",
+    "level": "A1",
+    "theme": "Body Parts"
+  },
+  {
+    "id": "das-herz",
+    "german": "das Herz",
+    "english": "heart",
+    "example": "Das Herz ist wichtig.",
+    "level": "A1",
+    "theme": "Body Parts"
+  },
+  {
+    "id": "der-magen",
+    "german": "der Magen",
+    "english": "stomach",
+    "example": "Mein Magen tut weh.",
+    "level": "A1",
+    "theme": "Body Parts"
+  },
+  {
+    "id": "die-gesundheit",
+    "german": "die Gesundheit",
+    "english": "health",
+    "example": "Gesundheit ist wichtig.",
+    "level": "A1",
+    "theme": "Health"
+  },
+  {
+    "id": "die-krankheit",
+    "german": "die Krankheit",
+    "english": "illness / disease",
+    "example": "Die Krankheit ist nicht schlimm.",
+    "level": "A1",
+    "theme": "Health"
+  },
+  {
+    "id": "der-schmerz",
+    "german": "der Schmerz",
+    "english": "pain",
+    "example": "Ich habe Schmerzen im Rücken.",
+    "level": "A1",
+    "theme": "Health"
+  },
+  {
+    "id": "das-fieber",
+    "german": "das Fieber",
+    "english": "fever",
+    "example": "Das Kind hat Fieber.",
+    "level": "A1",
+    "theme": "Health"
+  },
+  {
+    "id": "der-husten",
+    "german": "der Husten",
+    "english": "cough",
+    "example": "Ich habe Husten.",
+    "level": "A1",
+    "theme": "Health"
+  },
+  {
+    "id": "die-erkaeltung",
+    "german": "die Erkältung",
+    "english": "cold (illness)",
+    "example": "Ich habe eine Erkältung.",
+    "level": "A1",
+    "theme": "Health"
+  },
+  {
+    "id": "das-medikament",
+    "german": "das Medikament",
+    "english": "medicine / medication",
+    "example": "Nehmen Sie das Medikament morgens.",
+    "level": "A1",
+    "theme": "Health"
+  },
+  {
+    "id": "der-himmel",
+    "german": "der Himmel",
+    "english": "sky",
+    "example": "Der Himmel ist blau.",
+    "level": "A1",
+    "theme": "Nature"
+  },
+  {
+    "id": "die-erde",
+    "german": "die Erde",
+    "english": "earth / ground",
+    "example": "Die Erde ist rund.",
+    "level": "A1",
+    "theme": "Nature"
+  },
+  {
+    "id": "der-mond",
+    "german": "der Mond",
+    "english": "moon",
+    "example": "Der Mond ist hell.",
+    "level": "A1",
+    "theme": "Nature"
+  },
+  {
+    "id": "der-stern",
+    "german": "der Stern",
+    "english": "star",
+    "example": "Der Stern ist klein.",
+    "level": "A1",
+    "theme": "Nature"
+  },
+  {
+    "id": "die-luft",
+    "german": "die Luft",
+    "english": "air",
+    "example": "Die Luft ist frisch.",
+    "level": "A1",
+    "theme": "Nature"
+  },
+  {
+    "id": "das-feuer",
+    "german": "das Feuer",
+    "english": "fire",
+    "example": "Das Feuer ist heiß.",
+    "level": "A1",
+    "theme": "Nature"
+  },
+  {
+    "id": "das-gewitter",
+    "german": "das Gewitter",
+    "english": "thunderstorm",
+    "example": "Heute Nacht gibt es ein Gewitter.",
+    "level": "A1",
+    "theme": "Nature"
+  },
+  {
+    "id": "der-nebel",
+    "german": "der Nebel",
+    "english": "fog",
+    "example": "Am Morgen ist Nebel.",
+    "level": "A1",
+    "theme": "Nature"
+  },
+  {
+    "id": "die-temperatur",
+    "german": "die Temperatur",
+    "english": "temperature",
+    "example": "Die Temperatur ist zwanzig Grad.",
+    "level": "A1",
+    "theme": "Nature"
+  },
+  {
+    "id": "der-elefant",
+    "german": "der Elefant",
+    "english": "elephant",
+    "example": "Der Elefant ist groß.",
+    "level": "A1",
+    "theme": "Animals"
+  },
+  {
+    "id": "der-affe",
+    "german": "der Affe",
+    "english": "monkey / ape",
+    "example": "Der Affe isst eine Banane.",
+    "level": "A1",
+    "theme": "Animals"
+  },
+  {
+    "id": "die-maus",
+    "german": "die Maus",
+    "english": "mouse",
+    "example": "Die Maus ist klein.",
+    "level": "A1",
+    "theme": "Animals"
+  },
+  {
+    "id": "die-biene",
+    "german": "die Biene",
+    "english": "bee",
+    "example": "Die Biene macht Honig.",
+    "level": "A1",
+    "theme": "Animals"
+  },
+  {
+    "id": "die-jeans",
+    "german": "die Jeans",
+    "english": "jeans",
+    "example": "Die Jeans ist blau.",
+    "level": "A1",
+    "theme": "Clothes"
+  },
+  {
+    "id": "die-unterwaesche",
+    "german": "die Unterwäsche",
+    "english": "underwear",
+    "example": "Die Unterwäsche ist im Schrank.",
+    "level": "A1",
+    "theme": "Clothes"
+  },
+  {
+    "id": "der-turnschuh",
+    "german": "der Turnschuh",
+    "english": "sneaker / trainer",
+    "example": "Der Turnschuh ist neu.",
+    "level": "A1",
+    "theme": "Clothes"
+  },
+  {
+    "id": "die-sandale",
+    "german": "die Sandale",
+    "english": "sandal",
+    "example": "Die Sandale ist bequem.",
+    "level": "A1",
+    "theme": "Clothes"
+  },
+  {
+    "id": "der-regenschirm",
+    "german": "der Regenschirm",
+    "english": "umbrella",
+    "example": "Ich brauche einen Regenschirm.",
+    "level": "A1",
+    "theme": "Clothes"
+  },
+  {
+    "id": "die-uniform",
+    "german": "die Uniform",
+    "english": "uniform",
+    "example": "Der Polizist trägt eine Uniform.",
+    "level": "A1",
+    "theme": "Clothes"
+  },
+  {
+    "id": "die-aerztin",
+    "german": "die Ärztin",
+    "english": "doctor (female)",
+    "example": "Die Ärztin hilft dem Kind.",
+    "level": "A1",
+    "theme": "Professions"
+  },
+  {
+    "id": "die-polizistin",
+    "german": "die Polizistin",
+    "english": "police officer (female)",
+    "example": "Die Polizistin arbeitet in der Stadt.",
+    "level": "A1",
+    "theme": "Professions"
+  },
+  {
+    "id": "die-verkaeuferin",
+    "german": "die Verkäuferin",
+    "english": "saleswoman / shop assistant",
+    "example": "Die Verkäuferin ist freundlich.",
+    "level": "A1",
+    "theme": "Professions"
+  },
+  {
+    "id": "die-kellnerin",
+    "german": "die Kellnerin",
+    "english": "waitress",
+    "example": "Die Kellnerin bringt den Kaffee.",
+    "level": "A1",
+    "theme": "Professions"
+  },
+  {
+    "id": "die-koechin",
+    "german": "die Köchin",
+    "english": "cook / chef (female)",
+    "example": "Die Köchin kocht sehr gut.",
+    "level": "A1",
+    "theme": "Professions"
+  },
+  {
+    "id": "der-baecker",
+    "german": "der Bäcker",
+    "english": "baker",
+    "example": "Der Bäcker macht Brot.",
+    "level": "A1",
+    "theme": "Professions"
+  },
+  {
+    "id": "der-friseur",
+    "german": "der Friseur",
+    "english": "hairdresser",
+    "example": "Der Friseur schneidet meine Haare.",
+    "level": "A1",
+    "theme": "Professions"
+  },
+  {
+    "id": "der-bauer",
+    "german": "der Bauer",
+    "english": "farmer",
+    "example": "Der Bauer arbeitet auf dem Feld.",
+    "level": "A1",
+    "theme": "Professions"
+  },
+  {
+    "id": "die-hausfrau",
+    "german": "die Hausfrau",
+    "english": "housewife / homemaker",
+    "example": "Die Hausfrau kocht für die Familie.",
+    "level": "A1",
+    "theme": "Professions"
+  }
+]

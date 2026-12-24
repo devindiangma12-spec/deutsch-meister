@@ -1,0 +1,5188 @@
+[
+  {
+    "id": "la-valise",
+    "french": "la valise",
+    "english": "suitcase",
+    "example": "Je mets mes vêtements dans la valise.",
+    "level": "A2",
+    "theme": "Travel"
+  },
+  {
+    "id": "le-passeport",
+    "french": "le passeport",
+    "english": "passport",
+    "example": "N'oublie pas ton passeport pour le voyage.",
+    "level": "A2",
+    "theme": "Travel"
+  },
+  {
+    "id": "la-reservation",
+    "french": "la réservation",
+    "english": "booking/reservation",
+    "example": "J'ai une réservation pour deux nuits à l'hôtel.",
+    "level": "A2",
+    "theme": "Travel"
+  },
+  {
+    "id": "le-sejour",
+    "french": "le séjour",
+    "english": "stay",
+    "example": "Notre séjour à Lyon a duré une semaine.",
+    "level": "A2",
+    "theme": "Travel"
+  },
+  {
+    "id": "la-destination",
+    "french": "la destination",
+    "english": "destination",
+    "example": "Quelle est ta destination préférée en été ?",
+    "level": "A2",
+    "theme": "Travel"
+  },
+  {
+    "id": "l-itineraire",
+    "french": "l'itinéraire",
+    "english": "itinerary/route",
+    "example": "Nous avons préparé un itinéraire pour visiter la région.",
+    "level": "A2",
+    "theme": "Travel"
+  },
+  {
+    "id": "le-depart",
+    "french": "le départ",
+    "english": "departure",
+    "example": "Le départ du train est à huit heures.",
+    "level": "A2",
+    "theme": "Travel"
+  },
+  {
+    "id": "l-arrivee",
+    "french": "l'arrivée",
+    "english": "arrival",
+    "example": "À l'arrivée, nous avons pris un taxi.",
+    "level": "A2",
+    "theme": "Travel"
+  },
+  {
+    "id": "le-retour",
+    "french": "le retour",
+    "english": "return",
+    "example": "Le retour à la maison était long.",
+    "level": "A2",
+    "theme": "Travel"
+  },
+  {
+    "id": "l-aller-simple",
+    "french": "l'aller simple",
+    "english": "one-way ticket",
+    "example": "Un aller simple pour Paris, s'il vous plaît.",
+    "level": "A2",
+    "theme": "Travel"
+  },
+  {
+    "id": "l-aller-retour",
+    "french": "l'aller-retour",
+    "english": "return ticket",
+    "example": "Un aller-retour coûte moins cher que deux billets.",
+    "level": "A2",
+    "theme": "Travel"
+  },
+  {
+    "id": "le-quai",
+    "french": "le quai",
+    "english": "platform",
+    "example": "Le train part du quai numéro trois.",
+    "level": "A2",
+    "theme": "Travel"
+  },
+  {
+    "id": "la-correspondance",
+    "french": "la correspondance",
+    "english": "connection (train/plane)",
+    "example": "Nous avons une correspondance à Lyon.",
+    "level": "A2",
+    "theme": "Travel"
+  },
+  {
+    "id": "le-retard",
+    "french": "le retard",
+    "english": "delay",
+    "example": "Le vol a deux heures de retard.",
+    "level": "A2",
+    "theme": "Travel"
+  },
+  {
+    "id": "l-horaire",
+    "french": "l'horaire",
+    "english": "timetable/schedule",
+    "example": "Regarde l'horaire des bus avant de partir.",
+    "level": "A2",
+    "theme": "Travel"
+  },
+  {
+    "id": "le-guichet",
+    "french": "le guichet",
+    "english": "ticket counter",
+    "example": "J'ai acheté mon billet au guichet.",
+    "level": "A2",
+    "theme": "Travel"
+  },
+  {
+    "id": "la-douane",
+    "french": "la douane",
+    "english": "customs",
+    "example": "À la douane, on a contrôlé nos valises.",
+    "level": "A2",
+    "theme": "Travel"
+  },
+  {
+    "id": "la-frontiere",
+    "french": "la frontière",
+    "english": "border",
+    "example": "Nous avons traversé la frontière en train.",
+    "level": "A2",
+    "theme": "Travel"
+  },
+  {
+    "id": "l-etranger",
+    "french": "l'étranger",
+    "english": "abroad/foreigner",
+    "example": "Elle habite à l'étranger depuis deux ans.",
+    "level": "A2",
+    "theme": "Travel"
+  },
+  {
+    "id": "le-touriste",
+    "french": "le touriste",
+    "english": "tourist",
+    "example": "Beaucoup de touristes visitent ce château.",
+    "level": "A2",
+    "theme": "Travel"
+  },
+  {
+    "id": "le-guide-touristique",
+    "french": "le guide touristique",
+    "english": "tour guide/guidebook",
+    "example": "Le guide touristique nous a montré la vieille ville.",
+    "level": "A2",
+    "theme": "Travel"
+  },
+  {
+    "id": "la-visite-guidee",
+    "french": "la visite guidée",
+    "english": "guided tour",
+    "example": "La visite guidée commence à dix heures.",
+    "level": "A2",
+    "theme": "Travel"
+  },
+  {
+    "id": "le-monument",
+    "french": "le monument",
+    "english": "monument/landmark",
+    "example": "Ce monument est très connu dans la région.",
+    "level": "A2",
+    "theme": "Travel"
+  },
+  {
+    "id": "le-chateau",
+    "french": "le château",
+    "english": "castle",
+    "example": "Nous avons visité un château près de la rivière.",
+    "level": "A2",
+    "theme": "Travel"
+  },
+  {
+    "id": "la-cathedrale",
+    "french": "la cathédrale",
+    "english": "cathedral",
+    "example": "La cathédrale se trouve au centre de la ville.",
+    "level": "A2",
+    "theme": "Travel"
+  },
+  {
+    "id": "le-port",
+    "french": "le port",
+    "english": "harbour/port",
+    "example": "Les bateaux rentrent au port le soir.",
+    "level": "A2",
+    "theme": "Travel"
+  },
+  {
+    "id": "la-cote",
+    "french": "la côte",
+    "english": "coast",
+    "example": "Nous passons nos vacances sur la côte.",
+    "level": "A2",
+    "theme": "Travel"
+  },
+  {
+    "id": "l-ocean",
+    "french": "l'océan",
+    "english": "ocean",
+    "example": "L'océan est immense et magnifique.",
+    "level": "A2",
+    "theme": "Travel"
+  },
+  {
+    "id": "la-vallee",
+    "french": "la vallée",
+    "english": "valley",
+    "example": "Le village est dans une vallée verte.",
+    "level": "A2",
+    "theme": "Travel"
+  },
+  {
+    "id": "le-sentier",
+    "french": "le sentier",
+    "english": "path/trail",
+    "example": "Ce sentier monte jusqu'au sommet de la montagne.",
+    "level": "A2",
+    "theme": "Travel"
+  },
+  {
+    "id": "la-randonnee",
+    "french": "la randonnée",
+    "english": "hike",
+    "example": "Dimanche, nous faisons une randonnée en forêt.",
+    "level": "A2",
+    "theme": "Travel",
+    "spoken": "la rando",
+    "register": "casual",
+    "examSafe": false
+  },
+  {
+    "id": "le-camping",
+    "french": "le camping",
+    "english": "campsite/camping",
+    "example": "Nous dormons dans un camping près du lac.",
+    "level": "A2",
+    "theme": "Travel"
+  },
+  {
+    "id": "la-tente",
+    "french": "la tente",
+    "english": "tent",
+    "example": "Ils ont installé leur tente sous les arbres.",
+    "level": "A2",
+    "theme": "Travel"
+  },
+  {
+    "id": "le-sac-a-dos",
+    "french": "le sac à dos",
+    "english": "backpack",
+    "example": "Mets ton sac à dos dans le coffre.",
+    "level": "A2",
+    "theme": "Travel"
+  },
+  {
+    "id": "la-carte-d-embarquement",
+    "french": "la carte d'embarquement",
+    "english": "boarding pass",
+    "example": "Montrez votre carte d'embarquement, s'il vous plaît.",
+    "level": "A2",
+    "theme": "Travel"
+  },
+  {
+    "id": "le-vol",
+    "french": "le vol",
+    "english": "flight",
+    "example": "Notre vol pour Montréal part à midi.",
+    "level": "A2",
+    "theme": "Travel"
+  },
+  {
+    "id": "la-compagnie-aerienne",
+    "french": "la compagnie aérienne",
+    "english": "airline",
+    "example": "Cette compagnie aérienne propose des vols pas chers.",
+    "level": "A2",
+    "theme": "Travel"
+  },
+  {
+    "id": "le-passager",
+    "french": "le passager",
+    "english": "passenger",
+    "example": "Les passagers attendent devant la porte d'embarquement.",
+    "level": "A2",
+    "theme": "Travel"
+  },
+  {
+    "id": "la-ceinture-de-securite",
+    "french": "la ceinture de sécurité",
+    "english": "seat belt",
+    "example": "Attache ta ceinture de sécurité avant le départ.",
+    "level": "A2",
+    "theme": "Travel"
+  },
+  {
+    "id": "le-decollage",
+    "french": "le décollage",
+    "english": "takeoff",
+    "example": "Le décollage a été retardé par la pluie.",
+    "level": "A2",
+    "theme": "Travel"
+  },
+  {
+    "id": "l-atterrissage",
+    "french": "l'atterrissage",
+    "english": "landing",
+    "example": "L'atterrissage à Paris s'est bien passé.",
+    "level": "A2",
+    "theme": "Travel"
+  },
+  {
+    "id": "le-trajet",
+    "french": "le trajet",
+    "english": "journey/route",
+    "example": "Le trajet dure environ trois heures.",
+    "level": "A2",
+    "theme": "Travel"
+  },
+  {
+    "id": "la-route",
+    "french": "la route",
+    "english": "road",
+    "example": "Cette route traverse plusieurs villages.",
+    "level": "A2",
+    "theme": "Travel"
+  },
+  {
+    "id": "l-autoroute",
+    "french": "l'autoroute",
+    "english": "motorway/highway",
+    "example": "Nous prenons l'autoroute pour aller plus vite.",
+    "level": "A2",
+    "theme": "Travel"
+  },
+  {
+    "id": "le-peage",
+    "french": "le péage",
+    "english": "toll",
+    "example": "Il faut payer au péage sur cette autoroute.",
+    "level": "A2",
+    "theme": "Travel"
+  },
+  {
+    "id": "l-essence",
+    "french": "l'essence",
+    "english": "petrol/gasoline",
+    "example": "La voiture n'a presque plus d'essence.",
+    "level": "A2",
+    "theme": "Travel"
+  },
+  {
+    "id": "la-station-service",
+    "french": "la station-service",
+    "english": "petrol station",
+    "example": "Arrête-toi à la station-service pour faire le plein.",
+    "level": "A2",
+    "theme": "Travel"
+  },
+  {
+    "id": "le-parking",
+    "french": "le parking",
+    "english": "car park",
+    "example": "Le parking de l'hôtel est gratuit.",
+    "level": "A2",
+    "theme": "Travel"
+  },
+  {
+    "id": "la-location-de-voiture",
+    "french": "la location de voiture",
+    "english": "car rental",
+    "example": "La location de voiture coûte cinquante euros par jour.",
+    "level": "A2",
+    "theme": "Travel"
+  },
+  {
+    "id": "le-permis-de-conduire",
+    "french": "le permis de conduire",
+    "english": "driving licence",
+    "example": "Il a obtenu son permis de conduire à dix-huit ans.",
+    "level": "A2",
+    "theme": "Travel"
+  },
+  {
+    "id": "la-vitesse",
+    "french": "la vitesse",
+    "english": "speed",
+    "example": "La vitesse est limitée en ville.",
+    "level": "A2",
+    "theme": "Travel"
+  },
+  {
+    "id": "l-embouteillage",
+    "french": "l'embouteillage",
+    "english": "traffic jam",
+    "example": "Nous sommes bloqués dans un embouteillage.",
+    "level": "A2",
+    "theme": "Travel",
+    "spoken": "les bouchons",
+    "register": "casual",
+    "examSafe": false
+  },
+  {
+    "id": "le-car",
+    "french": "le car",
+    "english": "coach",
+    "example": "Le car pour l'aéroport part toutes les heures.",
+    "level": "A2",
+    "theme": "Travel"
+  },
+  {
+    "id": "la-piste-cyclable",
+    "french": "la piste cyclable",
+    "english": "cycle lane",
+    "example": "Les enfants roulent sur la piste cyclable.",
+    "level": "A2",
+    "theme": "Travel"
+  },
+  {
+    "id": "le-pieton",
+    "french": "le piéton",
+    "english": "pedestrian",
+    "example": "Les piétons traversent au feu vert.",
+    "level": "A2",
+    "theme": "Travel"
+  },
+  {
+    "id": "traverser",
+    "french": "traverser",
+    "english": "to cross",
+    "example": "Traverse la rue avec attention.",
+    "level": "A2",
+    "theme": "Travel"
+  },
+  {
+    "id": "reserver",
+    "french": "réserver",
+    "english": "to book/reserve",
+    "example": "Je vais réserver une chambre pour vendredi.",
+    "level": "A2",
+    "theme": "Travel"
+  },
+  {
+    "id": "annuler",
+    "french": "annuler",
+    "english": "to cancel",
+    "example": "Ils ont annulé leur vol à cause du mauvais temps.",
+    "level": "A2",
+    "theme": "Travel"
+  },
+  {
+    "id": "reporter",
+    "french": "reporter",
+    "english": "to postpone",
+    "example": "Nous avons reporté le voyage au mois prochain.",
+    "level": "A2",
+    "theme": "Travel"
+  },
+  {
+    "id": "manquer",
+    "french": "manquer",
+    "english": "to miss (train/bus)",
+    "example": "Dépêche-toi, tu vas manquer ton train !",
+    "level": "A2",
+    "theme": "Travel"
+  },
+  {
+    "id": "embarquer",
+    "french": "embarquer",
+    "english": "to board",
+    "example": "Les passagers embarquent dans dix minutes.",
+    "level": "A2",
+    "theme": "Travel"
+  },
+  {
+    "id": "atterrir",
+    "french": "atterrir",
+    "english": "to land",
+    "example": "L'avion va atterrir dans vingt minutes.",
+    "level": "A2",
+    "theme": "Travel"
+  },
+  {
+    "id": "decoller",
+    "french": "décoller",
+    "english": "to take off",
+    "example": "L'avion décolle malgré le vent.",
+    "level": "A2",
+    "theme": "Travel"
+  },
+  {
+    "id": "se-perdre",
+    "french": "se perdre",
+    "english": "to get lost",
+    "example": "Nous nous sommes perdus dans la vieille ville.",
+    "level": "A2",
+    "theme": "Travel"
+  },
+  {
+    "id": "se-depecher",
+    "french": "se dépêcher",
+    "english": "to hurry",
+    "example": "Dépêche-toi, le bus arrive !",
+    "level": "A2",
+    "theme": "Travel"
+  },
+  {
+    "id": "faire-ses-valises",
+    "french": "faire ses valises",
+    "english": "to pack one's bags",
+    "example": "Elle fait ses valises ce soir pour demain.",
+    "level": "A2",
+    "theme": "Travel"
+  },
+  {
+    "id": "se-garer",
+    "french": "se garer",
+    "english": "to park",
+    "example": "Tu peux te garer devant l'hôtel.",
+    "level": "A2",
+    "theme": "Travel"
+  },
+  {
+    "id": "eviter",
+    "french": "éviter",
+    "english": "to avoid",
+    "example": "Évite le centre-ville à l'heure de pointe.",
+    "level": "A2",
+    "theme": "Travel"
+  },
+  {
+    "id": "decouvrir",
+    "french": "découvrir",
+    "english": "to discover",
+    "example": "Nous avons découvert un petit village charmant.",
+    "level": "A2",
+    "theme": "Travel"
+  },
+  {
+    "id": "explorer",
+    "french": "explorer",
+    "english": "to explore",
+    "example": "Ils explorent la région à vélo.",
+    "level": "A2",
+    "theme": "Travel"
+  },
+  {
+    "id": "photographier",
+    "french": "photographier",
+    "english": "to photograph",
+    "example": "Elle photographie les monuments de la ville.",
+    "level": "A2",
+    "theme": "Travel"
+  },
+  {
+    "id": "en-retard",
+    "french": "en retard",
+    "english": "late",
+    "example": "Le train est en retard de quinze minutes.",
+    "level": "A2",
+    "theme": "Travel"
+  },
+  {
+    "id": "a-l-heure",
+    "french": "à l'heure",
+    "english": "on time",
+    "example": "Malgré la pluie, nous sommes arrivés à l'heure.",
+    "level": "A2",
+    "theme": "Travel"
+  },
+  {
+    "id": "direct",
+    "french": "direct",
+    "english": "direct",
+    "example": "Il y a un train direct pour Bordeaux.",
+    "level": "A2",
+    "theme": "Travel"
+  },
+  {
+    "id": "lointain",
+    "french": "lointain",
+    "english": "distant/faraway",
+    "example": "Il rêve d'un pays lointain.",
+    "level": "A2",
+    "theme": "Travel"
+  },
+  {
+    "id": "touristique",
+    "french": "touristique",
+    "english": "tourist (adjective)",
+    "example": "C'est un quartier très touristique en été.",
+    "level": "A2",
+    "theme": "Travel"
+  },
+  {
+    "id": "pittoresque",
+    "french": "pittoresque",
+    "english": "picturesque",
+    "example": "Ce village pittoresque attire beaucoup de visiteurs.",
+    "level": "A2",
+    "theme": "Travel"
+  },
+  {
+    "id": "anime",
+    "french": "animé",
+    "english": "lively/busy",
+    "example": "Le centre-ville est très animé le samedi.",
+    "level": "A2",
+    "theme": "Travel"
+  },
+  {
+    "id": "la-chambre-d-hotes",
+    "french": "la chambre d'hôtes",
+    "english": "bed and breakfast",
+    "example": "Nous dormons dans une chambre d'hôtes à la campagne.",
+    "level": "A2",
+    "theme": "Travel"
+  },
+  {
+    "id": "le-plan-de-la-ville",
+    "french": "le plan de la ville",
+    "english": "city map",
+    "example": "Prends un plan de la ville à l'office de tourisme.",
+    "level": "A2",
+    "theme": "Travel"
+  },
+  {
+    "id": "le-poste-de-travail",
+    "french": "le poste de travail",
+    "english": "job position/workstation",
+    "example": "Elle a trouvé un poste de travail dans une grande entreprise.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "l-emploi",
+    "french": "l'emploi",
+    "english": "job/employment",
+    "example": "Il cherche un emploi depuis trois mois.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "le-chomage",
+    "french": "le chômage",
+    "english": "unemployment",
+    "example": "Le chômage augmente dans cette région.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "le-chomeur",
+    "french": "le chômeur",
+    "english": "unemployed person",
+    "example": "Il est chômeur depuis la fermeture de l'usine.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "l-entretien-d-embauche",
+    "french": "l'entretien d'embauche",
+    "english": "job interview",
+    "example": "Son entretien d'embauche est demain matin.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "le-cv",
+    "french": "le CV",
+    "english": "CV/resume",
+    "example": "Envoie ton CV avec ta lettre de motivation.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "la-candidature",
+    "french": "la candidature",
+    "english": "application (job)",
+    "example": "J'ai envoyé ma candidature hier soir.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "le-candidat",
+    "french": "le candidat",
+    "english": "candidate/applicant",
+    "example": "Trois candidats passent l'entretien aujourd'hui.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "l-offre-d-emploi",
+    "french": "l'offre d'emploi",
+    "english": "job offer/job advert",
+    "example": "J'ai vu une offre d'emploi intéressante sur Internet.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "l-annonce",
+    "french": "l'annonce",
+    "english": "advertisement/ad",
+    "example": "Elle a lu l'annonce dans le journal.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "le-contrat",
+    "french": "le contrat",
+    "english": "contract",
+    "example": "Il a signé son contrat de travail lundi.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "le-patron",
+    "french": "le patron",
+    "english": "boss",
+    "example": "Mon patron est compréhensif et patient.",
+    "level": "A2",
+    "theme": "Work",
+    "spoken": "le boss",
+    "register": "casual",
+    "examSafe": false
+  },
+  {
+    "id": "la-tache",
+    "french": "la tâche",
+    "english": "task",
+    "example": "Cette tâche doit être finie avant midi.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "le-dossier",
+    "french": "le dossier",
+    "english": "file/folder",
+    "example": "Le dossier est sur le bureau du directeur.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "le-rapport",
+    "french": "le rapport",
+    "english": "report",
+    "example": "Elle prépare un rapport pour la réunion.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "la-presentation",
+    "french": "la présentation",
+    "english": "presentation",
+    "example": "Sa présentation était claire et intéressante.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "l-objectif",
+    "french": "l'objectif",
+    "english": "objective/goal",
+    "example": "Notre objectif est de finir le projet en juin.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "le-delai",
+    "french": "le délai",
+    "english": "deadline/time limit",
+    "example": "Le délai pour envoyer le rapport est vendredi.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "les-heures-supplementaires",
+    "french": "les heures supplémentaires",
+    "english": "overtime",
+    "example": "Il fait souvent des heures supplémentaires le soir.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "le-conge",
+    "french": "le congé",
+    "english": "leave/time off",
+    "example": "Elle prend un congé de deux semaines en août.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "les-conges-payes",
+    "french": "les congés payés",
+    "english": "paid leave",
+    "example": "Les congés payés sont importants pour se reposer.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "la-pause",
+    "french": "la pause",
+    "english": "break",
+    "example": "Nous faisons une pause de quinze minutes.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "la-demission",
+    "french": "la démission",
+    "english": "resignation",
+    "example": "Il a annoncé sa démission à son patron.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "la-retraite",
+    "french": "la retraite",
+    "english": "retirement",
+    "example": "Mon grand-père profite bien de sa retraite.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "le-stagiaire",
+    "french": "le stagiaire",
+    "english": "intern/trainee",
+    "example": "Le stagiaire aide l'équipe pendant l'été.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "le-stage",
+    "french": "le stage",
+    "english": "internship/training course",
+    "example": "Elle fait un stage dans un hôpital.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "la-competence",
+    "french": "la compétence",
+    "english": "skill",
+    "example": "Parler anglais est une compétence utile au travail.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "l-experience",
+    "french": "l'expérience",
+    "english": "experience",
+    "example": "Il a cinq ans d'expérience dans ce métier.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "l-usine",
+    "french": "l'usine",
+    "english": "factory",
+    "example": "L'usine produit des voitures électriques.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "l-atelier",
+    "french": "l'atelier",
+    "english": "workshop",
+    "example": "Les ouvriers travaillent dans un grand atelier.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "le-chantier",
+    "french": "le chantier",
+    "english": "building site",
+    "example": "Le chantier de la nouvelle école a commencé.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "le-commerce",
+    "french": "le commerce",
+    "english": "business/trade/shop",
+    "example": "Le commerce du quartier ferme à dix-neuf heures.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "l-industrie",
+    "french": "l'industrie",
+    "english": "industry",
+    "example": "L'industrie automobile emploie beaucoup de gens.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "la-comptabilite",
+    "french": "la comptabilité",
+    "english": "accounting",
+    "example": "Elle travaille dans la comptabilité depuis dix ans.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "le-marketing",
+    "french": "le marketing",
+    "english": "marketing",
+    "example": "Le service marketing prépare une nouvelle campagne.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "le-service",
+    "french": "le service",
+    "english": "department/service",
+    "example": "Elle travaille au service des ressources humaines.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "embaucher",
+    "french": "embaucher",
+    "english": "to hire",
+    "example": "L'entreprise va embaucher dix personnes.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "licencier",
+    "french": "licencier",
+    "english": "to fire/dismiss",
+    "example": "Ils ont licencié deux employés le mois dernier.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "demissionner",
+    "french": "démissionner",
+    "english": "to resign",
+    "example": "Elle a démissionné pour changer de métier.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "postuler",
+    "french": "postuler",
+    "english": "to apply (for a job)",
+    "example": "Je vais postuler pour ce poste demain.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "signer",
+    "french": "signer",
+    "english": "to sign",
+    "example": "N'oublie pas de signer le contrat.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "organiser",
+    "french": "organiser",
+    "english": "to organise",
+    "example": "Il organise la réunion de lundi.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "preparer",
+    "french": "préparer",
+    "english": "to prepare",
+    "example": "Prépare tes documents pour l'entretien.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "presenter",
+    "french": "présenter",
+    "english": "to present/introduce",
+    "example": "Elle présente le projet à ses collègues.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "expliquer",
+    "french": "expliquer",
+    "english": "to explain",
+    "example": "Le professeur explique la règle lentement.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "decider",
+    "french": "décider",
+    "english": "to decide",
+    "example": "Nous avons décidé de partir plus tôt.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "choisir",
+    "french": "choisir",
+    "english": "to choose",
+    "example": "Choisis le métier qui te plaît vraiment.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "gagner",
+    "french": "gagner",
+    "english": "to earn/win",
+    "example": "Elle gagne bien sa vie comme ingénieure.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "ameliorer",
+    "french": "améliorer",
+    "english": "to improve",
+    "example": "Il veut améliorer son niveau de français.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "developper",
+    "french": "développer",
+    "english": "to develop",
+    "example": "L'entreprise développe une nouvelle application.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "creer",
+    "french": "créer",
+    "english": "to create",
+    "example": "Ils ont créé leur entreprise en 2020.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "produire",
+    "french": "produire",
+    "english": "to produce",
+    "example": "Cette usine produit du fromage.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "diriger",
+    "french": "diriger",
+    "english": "to manage/lead",
+    "example": "Elle dirige une équipe de vingt personnes.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "participer",
+    "french": "participer",
+    "english": "to participate/take part",
+    "example": "Tous les employés participent à la formation.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "assister-a",
+    "french": "assister à",
+    "english": "to attend",
+    "example": "J'assiste à une réunion importante demain.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "s-occuper-de",
+    "french": "s'occuper de",
+    "english": "to take care of/deal with",
+    "example": "Elle s'occupe des clients étrangers.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "se-plaindre",
+    "french": "se plaindre",
+    "english": "to complain",
+    "example": "Les clients se plaignent du retard.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "etre-au-chomage",
+    "french": "être au chômage",
+    "english": "to be unemployed",
+    "example": "Il est au chômage depuis janvier.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "a-temps-plein",
+    "french": "à temps plein",
+    "english": "full-time",
+    "example": "Elle travaille à temps plein dans un bureau.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "a-temps-partiel",
+    "french": "à temps partiel",
+    "english": "part-time",
+    "example": "Je cherche un travail à temps partiel.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "efficace",
+    "french": "efficace",
+    "english": "efficient/effective",
+    "example": "C'est une employée très efficace.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "responsable",
+    "french": "responsable",
+    "english": "responsible",
+    "example": "Il est responsable de la sécurité du bâtiment.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "ponctuel",
+    "french": "ponctuel",
+    "english": "punctual",
+    "example": "Un bon employé est ponctuel chaque matin.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "motive",
+    "french": "motivé",
+    "english": "motivated",
+    "example": "Les étudiants motivés réussissent mieux.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "stresse",
+    "french": "stressé",
+    "english": "stressed",
+    "example": "Elle est stressée avant son entretien.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "independant",
+    "french": "indépendant",
+    "english": "independent/self-employed",
+    "example": "Il est indépendant et travaille de chez lui.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "professionnel",
+    "french": "professionnel",
+    "english": "professional",
+    "example": "Son comportement est très professionnel.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "utile",
+    "french": "utile",
+    "english": "useful",
+    "example": "Ce dictionnaire est très utile pour apprendre.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "necessaire",
+    "french": "nécessaire",
+    "english": "necessary",
+    "example": "Il est nécessaire de réserver à l'avance.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "urgent",
+    "french": "urgent",
+    "english": "urgent",
+    "example": "C'est urgent, réponds à ce courriel tout de suite.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "le-boulot",
+    "french": "le boulot",
+    "english": "job/work (casual)",
+    "example": "Je vais au boulot à huit heures.",
+    "level": "A2",
+    "theme": "Work",
+    "spoken": "le boulot",
+    "register": "casual",
+    "examSafe": false
+  },
+  {
+    "id": "le-salaire-minimum",
+    "french": "le salaire minimum",
+    "english": "minimum wage",
+    "example": "Le salaire minimum augmente chaque année.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "le-teletravail",
+    "french": "le télétravail",
+    "english": "remote work/working from home",
+    "example": "Le télétravail est devenu courant dans son entreprise.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "la-lettre-de-motivation",
+    "french": "la lettre de motivation",
+    "english": "cover letter",
+    "example": "Écris une lettre de motivation courte et claire.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "l-augmentation",
+    "french": "l'augmentation",
+    "english": "raise/increase",
+    "example": "Elle a demandé une augmentation à son patron.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "la-promotion",
+    "french": "la promotion",
+    "english": "promotion (job)",
+    "example": "Après sa promotion, il dirige une grande équipe.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "le-syndicat",
+    "french": "le syndicat",
+    "english": "trade union",
+    "example": "Le syndicat défend les droits des employés.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "la-greve",
+    "french": "la grève",
+    "english": "strike",
+    "example": "Les chauffeurs de bus sont en grève aujourd'hui.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "l-ouvrier",
+    "french": "l'ouvrier",
+    "english": "worker",
+    "example": "Les ouvriers construisent un nouveau pont.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "l-agriculteur",
+    "french": "l'agriculteur",
+    "english": "farmer",
+    "example": "L'agriculteur se lève très tôt le matin.",
+    "level": "A2",
+    "theme": "Work"
+  },
+  {
+    "id": "le-logement",
+    "french": "le logement",
+    "english": "housing/accommodation",
+    "example": "Trouver un logement en ville n'est pas facile.",
+    "level": "A2",
+    "theme": "Housing"
+  },
+  {
+    "id": "le-loyer",
+    "french": "le loyer",
+    "english": "rent",
+    "example": "Le loyer de cet appartement est trop cher.",
+    "level": "A2",
+    "theme": "Housing"
+  },
+  {
+    "id": "le-proprietaire",
+    "french": "le propriétaire",
+    "english": "owner/landlord",
+    "example": "Le propriétaire vient réparer la douche demain.",
+    "level": "A2",
+    "theme": "Housing"
+  },
+  {
+    "id": "le-locataire",
+    "french": "le locataire",
+    "english": "tenant",
+    "example": "Le locataire paie son loyer chaque mois.",
+    "level": "A2",
+    "theme": "Housing"
+  },
+  {
+    "id": "le-bail",
+    "french": "le bail",
+    "english": "lease",
+    "example": "Nous avons signé un bail de trois ans.",
+    "level": "A2",
+    "theme": "Housing"
+  },
+  {
+    "id": "les-charges",
+    "french": "les charges",
+    "english": "service charges/utilities costs",
+    "example": "Le loyer comprend les charges de chauffage.",
+    "level": "A2",
+    "theme": "Housing"
+  },
+  {
+    "id": "la-caution",
+    "french": "la caution",
+    "english": "deposit (rental)",
+    "example": "Il faut payer une caution avant d'emménager.",
+    "level": "A2",
+    "theme": "Housing"
+  },
+  {
+    "id": "le-demenagement",
+    "french": "le déménagement",
+    "english": "house move",
+    "example": "Le déménagement aura lieu samedi prochain.",
+    "level": "A2",
+    "theme": "Housing"
+  },
+  {
+    "id": "l-immeuble",
+    "french": "l'immeuble",
+    "english": "building/block of flats",
+    "example": "Notre immeuble a six étages.",
+    "level": "A2",
+    "theme": "Housing"
+  },
+  {
+    "id": "le-studio",
+    "french": "le studio",
+    "english": "studio flat",
+    "example": "Elle loue un petit studio près de l'université.",
+    "level": "A2",
+    "theme": "Housing"
+  },
+  {
+    "id": "la-colocation",
+    "french": "la colocation",
+    "english": "flatshare",
+    "example": "La colocation coûte moins cher que vivre seul.",
+    "level": "A2",
+    "theme": "Housing",
+    "spoken": "la coloc",
+    "register": "casual",
+    "examSafe": false
+  },
+  {
+    "id": "le-colocataire",
+    "french": "le colocataire",
+    "english": "flatmate",
+    "example": "Mon colocataire cuisine très bien.",
+    "level": "A2",
+    "theme": "Housing",
+    "spoken": "le coloc",
+    "register": "casual",
+    "examSafe": false
+  },
+  {
+    "id": "le-couloir",
+    "french": "le couloir",
+    "english": "corridor/hallway",
+    "example": "La salle de bain est au bout du couloir.",
+    "level": "A2",
+    "theme": "Housing"
+  },
+  {
+    "id": "le-placard",
+    "french": "le placard",
+    "english": "cupboard/closet",
+    "example": "Les serviettes sont dans le placard.",
+    "level": "A2",
+    "theme": "Housing"
+  },
+  {
+    "id": "l-etagere",
+    "french": "l'étagère",
+    "english": "shelf",
+    "example": "Mets les livres sur l'étagère du salon.",
+    "level": "A2",
+    "theme": "Housing"
+  },
+  {
+    "id": "l-oreiller",
+    "french": "l'oreiller",
+    "english": "pillow",
+    "example": "Cet oreiller est trop mou pour moi.",
+    "level": "A2",
+    "theme": "Housing"
+  },
+  {
+    "id": "la-couverture",
+    "french": "la couverture",
+    "english": "blanket",
+    "example": "En hiver, je dors avec une couverture chaude.",
+    "level": "A2",
+    "theme": "Housing"
+  },
+  {
+    "id": "le-drap",
+    "french": "le drap",
+    "english": "sheet",
+    "example": "Elle change les draps chaque semaine.",
+    "level": "A2",
+    "theme": "Housing"
+  },
+  {
+    "id": "le-rideau",
+    "french": "le rideau",
+    "english": "curtain",
+    "example": "Ferme les rideaux, il fait trop clair.",
+    "level": "A2",
+    "theme": "Housing"
+  },
+  {
+    "id": "le-tapis",
+    "french": "le tapis",
+    "english": "carpet/rug",
+    "example": "Le tapis du salon est rouge et bleu.",
+    "level": "A2",
+    "theme": "Housing"
+  },
+  {
+    "id": "le-chauffage",
+    "french": "le chauffage",
+    "english": "heating",
+    "example": "Le chauffage ne marche pas depuis hier.",
+    "level": "A2",
+    "theme": "Housing"
+  },
+  {
+    "id": "la-climatisation",
+    "french": "la climatisation",
+    "english": "air conditioning",
+    "example": "La climatisation rend la chambre plus fraîche.",
+    "level": "A2",
+    "theme": "Housing"
+  },
+  {
+    "id": "l-ascenseur",
+    "french": "l'ascenseur",
+    "english": "lift/elevator",
+    "example": "L'ascenseur est en panne, prenons l'escalier.",
+    "level": "A2",
+    "theme": "Housing"
+  },
+  {
+    "id": "le-rez-de-chaussee",
+    "french": "le rez-de-chaussée",
+    "english": "ground floor",
+    "example": "La cuisine se trouve au rez-de-chaussée.",
+    "level": "A2",
+    "theme": "Housing"
+  },
+  {
+    "id": "la-serrure",
+    "french": "la serrure",
+    "english": "lock",
+    "example": "La serrure de la porte est cassée.",
+    "level": "A2",
+    "theme": "Housing"
+  },
+  {
+    "id": "l-evier",
+    "french": "l'évier",
+    "english": "sink (kitchen)",
+    "example": "Lave les assiettes dans l'évier.",
+    "level": "A2",
+    "theme": "Housing"
+  },
+  {
+    "id": "le-lavabo",
+    "french": "le lavabo",
+    "english": "washbasin",
+    "example": "Le lavabo de la salle de bain est petit.",
+    "level": "A2",
+    "theme": "Housing"
+  },
+  {
+    "id": "la-baignoire",
+    "french": "la baignoire",
+    "english": "bathtub",
+    "example": "Les enfants jouent dans la baignoire.",
+    "level": "A2",
+    "theme": "Housing"
+  },
+  {
+    "id": "le-robinet",
+    "french": "le robinet",
+    "english": "tap/faucet",
+    "example": "Ferme bien le robinet après usage.",
+    "level": "A2",
+    "theme": "Housing"
+  },
+  {
+    "id": "le-four",
+    "french": "le four",
+    "english": "oven",
+    "example": "Le gâteau cuit dans le four.",
+    "level": "A2",
+    "theme": "Housing"
+  },
+  {
+    "id": "le-refrigerateur",
+    "french": "le réfrigérateur",
+    "english": "refrigerator",
+    "example": "Mets le lait dans le réfrigérateur.",
+    "level": "A2",
+    "theme": "Housing",
+    "spoken": "le frigo",
+    "register": "casual",
+    "examSafe": true
+  },
+  {
+    "id": "le-lave-linge",
+    "french": "le lave-linge",
+    "english": "washing machine",
+    "example": "Le lave-linge fait beaucoup de bruit.",
+    "level": "A2",
+    "theme": "Housing"
+  },
+  {
+    "id": "le-lave-vaisselle",
+    "french": "le lave-vaisselle",
+    "english": "dishwasher",
+    "example": "Nous mettons les verres dans le lave-vaisselle.",
+    "level": "A2",
+    "theme": "Housing"
+  },
+  {
+    "id": "l-aspirateur",
+    "french": "l'aspirateur",
+    "english": "vacuum cleaner",
+    "example": "Passe l'aspirateur dans le salon, s'il te plaît.",
+    "level": "A2",
+    "theme": "Housing"
+  },
+  {
+    "id": "le-menage",
+    "french": "le ménage",
+    "english": "housework/cleaning",
+    "example": "Elle fait le ménage le samedi matin.",
+    "level": "A2",
+    "theme": "Housing"
+  },
+  {
+    "id": "la-poubelle",
+    "french": "la poubelle",
+    "english": "bin/trash can",
+    "example": "Sors la poubelle avant de partir.",
+    "level": "A2",
+    "theme": "Housing"
+  },
+  {
+    "id": "le-recyclage",
+    "french": "le recyclage",
+    "english": "recycling",
+    "example": "Le recyclage du verre est facile dans ce quartier.",
+    "level": "A2",
+    "theme": "Housing"
+  },
+  {
+    "id": "demenager",
+    "french": "déménager",
+    "english": "to move house",
+    "example": "Nous déménageons dans un appartement plus grand.",
+    "level": "A2",
+    "theme": "Housing"
+  },
+  {
+    "id": "emmenager",
+    "french": "emménager",
+    "english": "to move in",
+    "example": "Ils emménagent la semaine prochaine.",
+    "level": "A2",
+    "theme": "Housing"
+  },
+  {
+    "id": "louer",
+    "french": "louer",
+    "english": "to rent/hire",
+    "example": "Nous louons une maison près de la mer.",
+    "level": "A2",
+    "theme": "Housing"
+  },
+  {
+    "id": "partager",
+    "french": "partager",
+    "english": "to share",
+    "example": "Je partage mon appartement avec deux amis.",
+    "level": "A2",
+    "theme": "Housing"
+  },
+  {
+    "id": "nettoyer",
+    "french": "nettoyer",
+    "english": "to clean",
+    "example": "Il nettoie la cuisine après le dîner.",
+    "level": "A2",
+    "theme": "Housing"
+  },
+  {
+    "id": "ranger",
+    "french": "ranger",
+    "english": "to tidy/put away",
+    "example": "Range ta chambre avant l'arrivée des invités.",
+    "level": "A2",
+    "theme": "Housing"
+  },
+  {
+    "id": "reparer",
+    "french": "réparer",
+    "english": "to repair/fix",
+    "example": "Le plombier vient réparer le robinet.",
+    "level": "A2",
+    "theme": "Housing"
+  },
+  {
+    "id": "peindre",
+    "french": "peindre",
+    "english": "to paint",
+    "example": "Nous peignons les murs en blanc.",
+    "level": "A2",
+    "theme": "Housing"
+  },
+  {
+    "id": "decorer",
+    "french": "décorer",
+    "english": "to decorate",
+    "example": "Elle décore son salon avec des plantes.",
+    "level": "A2",
+    "theme": "Housing"
+  },
+  {
+    "id": "meubler",
+    "french": "meubler",
+    "english": "to furnish",
+    "example": "Ils meublent leur nouvel appartement.",
+    "level": "A2",
+    "theme": "Housing"
+  },
+  {
+    "id": "chauffer",
+    "french": "chauffer",
+    "english": "to heat",
+    "example": "Ce radiateur chauffe bien la pièce.",
+    "level": "A2",
+    "theme": "Housing"
+  },
+  {
+    "id": "eteindre",
+    "french": "éteindre",
+    "english": "to switch off/extinguish",
+    "example": "Éteins la lumière en sortant.",
+    "level": "A2",
+    "theme": "Housing"
+  },
+  {
+    "id": "allumer",
+    "french": "allumer",
+    "english": "to switch on/light",
+    "example": "Allume la lampe, il fait sombre.",
+    "level": "A2",
+    "theme": "Housing"
+  },
+  {
+    "id": "brancher",
+    "french": "brancher",
+    "english": "to plug in",
+    "example": "Branche ton téléphone pour le charger.",
+    "level": "A2",
+    "theme": "Housing"
+  },
+  {
+    "id": "debrancher",
+    "french": "débrancher",
+    "english": "to unplug",
+    "example": "Débranche l'ordinateur avant l'orage.",
+    "level": "A2",
+    "theme": "Housing"
+  },
+  {
+    "id": "jeter",
+    "french": "jeter",
+    "english": "to throw away",
+    "example": "Ne jette pas les bouteilles en verre ici.",
+    "level": "A2",
+    "theme": "Housing"
+  },
+  {
+    "id": "trier",
+    "french": "trier",
+    "english": "to sort (recycling)",
+    "example": "Nous trions les déchets chaque jour.",
+    "level": "A2",
+    "theme": "Housing"
+  },
+  {
+    "id": "confortable",
+    "french": "confortable",
+    "english": "comfortable",
+    "example": "Ce canapé est très confortable.",
+    "level": "A2",
+    "theme": "Housing"
+  },
+  {
+    "id": "meuble",
+    "french": "meublé",
+    "english": "furnished",
+    "example": "C'est un appartement meublé avec cuisine équipée.",
+    "level": "A2",
+    "theme": "Housing"
+  },
+  {
+    "id": "lumineux",
+    "french": "lumineux",
+    "english": "bright (room)",
+    "example": "Le salon est lumineux grâce aux grandes fenêtres.",
+    "level": "A2",
+    "theme": "Housing"
+  },
+  {
+    "id": "sombre",
+    "french": "sombre",
+    "english": "dark",
+    "example": "Cette pièce est sombre en hiver.",
+    "level": "A2",
+    "theme": "Housing"
+  },
+  {
+    "id": "bruyant",
+    "french": "bruyant",
+    "english": "noisy",
+    "example": "La rue devant l'immeuble est bruyante.",
+    "level": "A2",
+    "theme": "Housing"
+  },
+  {
+    "id": "tranquille",
+    "french": "tranquille",
+    "english": "quiet/peaceful",
+    "example": "Nous cherchons un quartier tranquille.",
+    "level": "A2",
+    "theme": "Housing"
+  },
+  {
+    "id": "spacieux",
+    "french": "spacieux",
+    "english": "spacious",
+    "example": "Leur appartement est spacieux et moderne.",
+    "level": "A2",
+    "theme": "Housing"
+  },
+  {
+    "id": "etroit",
+    "french": "étroit",
+    "english": "narrow",
+    "example": "Le couloir est étroit mais long.",
+    "level": "A2",
+    "theme": "Housing"
+  },
+  {
+    "id": "moderne",
+    "french": "moderne",
+    "english": "modern",
+    "example": "C'est un immeuble moderne avec ascenseur.",
+    "level": "A2",
+    "theme": "Housing"
+  },
+  {
+    "id": "ancien",
+    "french": "ancien",
+    "english": "old/former",
+    "example": "Ils habitent dans une maison ancienne.",
+    "level": "A2",
+    "theme": "Housing"
+  },
+  {
+    "id": "en-panne",
+    "french": "en panne",
+    "english": "broken down/out of order",
+    "example": "L'ascenseur est en panne depuis lundi.",
+    "level": "A2",
+    "theme": "Housing"
+  },
+  {
+    "id": "le-radiateur",
+    "french": "le radiateur",
+    "english": "radiator/heater",
+    "example": "Le radiateur de la chambre est froid.",
+    "level": "A2",
+    "theme": "Housing"
+  },
+  {
+    "id": "le-grenier",
+    "french": "le grenier",
+    "english": "attic",
+    "example": "Les vieilles valises sont au grenier.",
+    "level": "A2",
+    "theme": "Housing"
+  },
+  {
+    "id": "la-cave",
+    "french": "la cave",
+    "english": "cellar/basement",
+    "example": "Le vin est conservé à la cave.",
+    "level": "A2",
+    "theme": "Housing"
+  },
+  {
+    "id": "le-garage",
+    "french": "le garage",
+    "english": "garage",
+    "example": "La voiture est dans le garage.",
+    "level": "A2",
+    "theme": "Housing"
+  },
+  {
+    "id": "la-terrasse",
+    "french": "la terrasse",
+    "english": "terrace",
+    "example": "Nous déjeunons sur la terrasse en été.",
+    "level": "A2",
+    "theme": "Housing"
+  },
+  {
+    "id": "le-symptome",
+    "french": "le symptôme",
+    "english": "symptom",
+    "example": "Quels sont les symptômes de la grippe ?",
+    "level": "A2",
+    "theme": "Health"
+  },
+  {
+    "id": "la-toux",
+    "french": "la toux",
+    "english": "cough",
+    "example": "Sa toux l'empêche de dormir.",
+    "level": "A2",
+    "theme": "Health"
+  },
+  {
+    "id": "le-mal-de-tete",
+    "french": "le mal de tête",
+    "english": "headache",
+    "example": "J'ai un mal de tête depuis ce matin.",
+    "level": "A2",
+    "theme": "Health"
+  },
+  {
+    "id": "le-mal-de-dos",
+    "french": "le mal de dos",
+    "english": "backache",
+    "example": "Il a un mal de dos à cause du travail.",
+    "level": "A2",
+    "theme": "Health"
+  },
+  {
+    "id": "le-mal-de-ventre",
+    "french": "le mal de ventre",
+    "english": "stomach ache",
+    "example": "L'enfant a un mal de ventre après le repas.",
+    "level": "A2",
+    "theme": "Health"
+  },
+  {
+    "id": "la-grippe",
+    "french": "la grippe",
+    "english": "flu",
+    "example": "La grippe l'a obligé à rester au lit.",
+    "level": "A2",
+    "theme": "Health"
+  },
+  {
+    "id": "l-allergie",
+    "french": "l'allergie",
+    "english": "allergy",
+    "example": "Elle a une allergie aux arachides.",
+    "level": "A2",
+    "theme": "Health"
+  },
+  {
+    "id": "la-blessure",
+    "french": "la blessure",
+    "english": "injury",
+    "example": "Sa blessure au genou guérit lentement.",
+    "level": "A2",
+    "theme": "Health"
+  },
+  {
+    "id": "la-fracture",
+    "french": "la fracture",
+    "english": "fracture",
+    "example": "La fracture de son bras demande six semaines de repos.",
+    "level": "A2",
+    "theme": "Health"
+  },
+  {
+    "id": "l-operation",
+    "french": "l'opération",
+    "english": "operation/surgery",
+    "example": "L'opération du genou a bien réussi.",
+    "level": "A2",
+    "theme": "Health"
+  },
+  {
+    "id": "le-traitement",
+    "french": "le traitement",
+    "english": "treatment",
+    "example": "Le traitement dure dix jours.",
+    "level": "A2",
+    "theme": "Health"
+  },
+  {
+    "id": "l-ordonnance",
+    "french": "l'ordonnance",
+    "english": "prescription",
+    "example": "Le médecin m'a donné une ordonnance.",
+    "level": "A2",
+    "theme": "Health"
+  },
+  {
+    "id": "le-comprime",
+    "french": "le comprimé",
+    "english": "tablet/pill",
+    "example": "Prends un comprimé après chaque repas.",
+    "level": "A2",
+    "theme": "Health"
+  },
+  {
+    "id": "le-pansement",
+    "french": "le pansement",
+    "english": "bandage/plaster",
+    "example": "Mets un pansement sur ton doigt.",
+    "level": "A2",
+    "theme": "Health"
+  },
+  {
+    "id": "le-vaccin",
+    "french": "le vaccin",
+    "english": "vaccine",
+    "example": "Ce vaccin protège contre la grippe.",
+    "level": "A2",
+    "theme": "Health"
+  },
+  {
+    "id": "les-urgences",
+    "french": "les urgences",
+    "english": "emergency department",
+    "example": "Après l'accident, il est allé aux urgences.",
+    "level": "A2",
+    "theme": "Health"
+  },
+  {
+    "id": "l-ambulance",
+    "french": "l'ambulance",
+    "english": "ambulance",
+    "example": "L'ambulance est arrivée en dix minutes.",
+    "level": "A2",
+    "theme": "Health"
+  },
+  {
+    "id": "le-patient",
+    "french": "le patient",
+    "english": "patient",
+    "example": "Le patient attend dans la salle d'attente.",
+    "level": "A2",
+    "theme": "Health"
+  },
+  {
+    "id": "le-chirurgien",
+    "french": "le chirurgien",
+    "english": "surgeon",
+    "example": "Le chirurgien opère ce matin à l'hôpital.",
+    "level": "A2",
+    "theme": "Health"
+  },
+  {
+    "id": "le-pharmacien",
+    "french": "le pharmacien",
+    "english": "pharmacist",
+    "example": "Le pharmacien explique comment prendre le médicament.",
+    "level": "A2",
+    "theme": "Health"
+  },
+  {
+    "id": "l-assurance-maladie",
+    "french": "l'assurance maladie",
+    "english": "health insurance",
+    "example": "L'assurance maladie rembourse une partie des soins.",
+    "level": "A2",
+    "theme": "Health"
+  },
+  {
+    "id": "la-carte-vitale",
+    "french": "la carte Vitale",
+    "english": "French health insurance card",
+    "example": "Présentez votre carte Vitale à la pharmacie.",
+    "level": "A2",
+    "theme": "Health"
+  },
+  {
+    "id": "le-regime",
+    "french": "le régime",
+    "english": "diet",
+    "example": "Elle suit un régime sans sucre.",
+    "level": "A2",
+    "theme": "Health"
+  },
+  {
+    "id": "l-activite-physique",
+    "french": "l'activité physique",
+    "english": "physical activity",
+    "example": "L'activité physique régulière est bonne pour le cœur.",
+    "level": "A2",
+    "theme": "Health"
+  },
+  {
+    "id": "le-sommeil",
+    "french": "le sommeil",
+    "english": "sleep",
+    "example": "Le sommeil est essentiel pour la santé.",
+    "level": "A2",
+    "theme": "Health"
+  },
+  {
+    "id": "le-repos",
+    "french": "le repos",
+    "english": "rest",
+    "example": "Après la maladie, il a besoin de repos.",
+    "level": "A2",
+    "theme": "Health"
+  },
+  {
+    "id": "le-stress",
+    "french": "le stress",
+    "english": "stress",
+    "example": "Le stress au travail fatigue beaucoup de gens.",
+    "level": "A2",
+    "theme": "Health"
+  },
+  {
+    "id": "le-poids",
+    "french": "le poids",
+    "english": "weight",
+    "example": "Son poids a diminué après le régime.",
+    "level": "A2",
+    "theme": "Health"
+  },
+  {
+    "id": "la-vue",
+    "french": "la vue",
+    "english": "sight/vision",
+    "example": "Sa vue baisse avec l'âge.",
+    "level": "A2",
+    "theme": "Health"
+  },
+  {
+    "id": "le-sang",
+    "french": "le sang",
+    "english": "blood",
+    "example": "Le médecin analyse son sang au laboratoire.",
+    "level": "A2",
+    "theme": "Health"
+  },
+  {
+    "id": "le-cerveau",
+    "french": "le cerveau",
+    "english": "brain",
+    "example": "Le cerveau contrôle tout le corps.",
+    "level": "A2",
+    "theme": "Health"
+  },
+  {
+    "id": "l-estomac",
+    "french": "l'estomac",
+    "english": "stomach",
+    "example": "Après un gros repas, l'estomac est plein.",
+    "level": "A2",
+    "theme": "Health"
+  },
+  {
+    "id": "le-poumon",
+    "french": "le poumon",
+    "english": "lung",
+    "example": "Fumer abîme les poumons.",
+    "level": "A2",
+    "theme": "Health"
+  },
+  {
+    "id": "la-peau",
+    "french": "la peau",
+    "english": "skin",
+    "example": "Protège ta peau du soleil en été.",
+    "level": "A2",
+    "theme": "Health"
+  },
+  {
+    "id": "l-os",
+    "french": "l'os",
+    "english": "bone",
+    "example": "Il s'est cassé un os du pied.",
+    "level": "A2",
+    "theme": "Health"
+  },
+  {
+    "id": "le-muscle",
+    "french": "le muscle",
+    "english": "muscle",
+    "example": "Ce muscle fait mal après le sport.",
+    "level": "A2",
+    "theme": "Health"
+  },
+  {
+    "id": "tousser",
+    "french": "tousser",
+    "english": "to cough",
+    "example": "Il tousse beaucoup depuis hier.",
+    "level": "A2",
+    "theme": "Health"
+  },
+  {
+    "id": "eternuer",
+    "french": "éternuer",
+    "english": "to sneeze",
+    "example": "Avec le rhume, elle éternue souvent.",
+    "level": "A2",
+    "theme": "Health"
+  },
+  {
+    "id": "vomir",
+    "french": "vomir",
+    "english": "to vomit",
+    "example": "L'enfant a vomi pendant la nuit.",
+    "level": "A2",
+    "theme": "Health"
+  },
+  {
+    "id": "se-blesser",
+    "french": "se blesser",
+    "english": "to injure oneself",
+    "example": "Il s'est blessé en jouant au football.",
+    "level": "A2",
+    "theme": "Health"
+  },
+  {
+    "id": "se-casser-le-bras",
+    "french": "se casser le bras",
+    "english": "to break one's arm",
+    "example": "Elle s'est cassé le bras en tombant de vélo.",
+    "level": "A2",
+    "theme": "Health"
+  },
+  {
+    "id": "guerir",
+    "french": "guérir",
+    "english": "to recover/heal",
+    "example": "Il guérit vite après son opération.",
+    "level": "A2",
+    "theme": "Health"
+  },
+  {
+    "id": "soigner",
+    "french": "soigner",
+    "english": "to treat/care for",
+    "example": "Les infirmiers soignent les patients avec attention.",
+    "level": "A2",
+    "theme": "Health"
+  },
+  {
+    "id": "examiner",
+    "french": "examiner",
+    "english": "to examine",
+    "example": "Le médecin examine le patient lentement.",
+    "level": "A2",
+    "theme": "Health"
+  },
+  {
+    "id": "prescrire",
+    "french": "prescrire",
+    "english": "to prescribe",
+    "example": "Le médecin prescrit un médicament contre la douleur.",
+    "level": "A2",
+    "theme": "Health"
+  },
+  {
+    "id": "prendre-rendez-vous",
+    "french": "prendre rendez-vous",
+    "english": "to make an appointment",
+    "example": "Je dois prendre rendez-vous chez le dentiste.",
+    "level": "A2",
+    "theme": "Health"
+  },
+  {
+    "id": "se-reposer",
+    "french": "se reposer",
+    "english": "to rest",
+    "example": "Repose-toi après cette longue journée.",
+    "level": "A2",
+    "theme": "Health"
+  },
+  {
+    "id": "respirer",
+    "french": "respirer",
+    "english": "to breathe",
+    "example": "Respire profondément pour te calmer.",
+    "level": "A2",
+    "theme": "Health"
+  },
+  {
+    "id": "avoir-de-la-fievre",
+    "french": "avoir de la fièvre",
+    "english": "to have a fever",
+    "example": "L'enfant a de la fièvre depuis hier soir.",
+    "level": "A2",
+    "theme": "Health"
+  },
+  {
+    "id": "avoir-mal-a-la-gorge",
+    "french": "avoir mal à la gorge",
+    "english": "to have a sore throat",
+    "example": "J'ai mal à la gorge, je parle doucement.",
+    "level": "A2",
+    "theme": "Health"
+  },
+  {
+    "id": "etre-en-forme",
+    "french": "être en forme",
+    "english": "to be fit/in shape",
+    "example": "Grâce au sport, elle est en pleine forme.",
+    "level": "A2",
+    "theme": "Health"
+  },
+  {
+    "id": "faire-du-sport",
+    "french": "faire du sport",
+    "english": "to do sport",
+    "example": "Nous faisons du sport trois fois par semaine.",
+    "level": "A2",
+    "theme": "Health"
+  },
+  {
+    "id": "grave",
+    "french": "grave",
+    "english": "serious (illness)",
+    "example": "Sa maladie n'est pas grave.",
+    "level": "A2",
+    "theme": "Health"
+  },
+  {
+    "id": "leger",
+    "french": "léger",
+    "english": "light/mild",
+    "example": "Il a une fièvre légère.",
+    "level": "A2",
+    "theme": "Health"
+  },
+  {
+    "id": "douloureux",
+    "french": "douloureux",
+    "english": "painful",
+    "example": "Sa blessure est encore douloureuse.",
+    "level": "A2",
+    "theme": "Health"
+  },
+  {
+    "id": "allergique",
+    "french": "allergique",
+    "english": "allergic",
+    "example": "Je suis allergique au pollen au printemps.",
+    "level": "A2",
+    "theme": "Health"
+  },
+  {
+    "id": "contagieux",
+    "french": "contagieux",
+    "english": "contagious",
+    "example": "La grippe est une maladie contagieuse.",
+    "level": "A2",
+    "theme": "Health"
+  },
+  {
+    "id": "enceinte",
+    "french": "enceinte",
+    "english": "pregnant",
+    "example": "Elle est enceinte de six mois.",
+    "level": "A2",
+    "theme": "Health"
+  },
+  {
+    "id": "aveugle",
+    "french": "aveugle",
+    "english": "blind",
+    "example": "Son chien aide une personne aveugle.",
+    "level": "A2",
+    "theme": "Health"
+  },
+  {
+    "id": "sourd",
+    "french": "sourd",
+    "english": "deaf",
+    "example": "Il est sourd depuis son enfance.",
+    "level": "A2",
+    "theme": "Health"
+  },
+  {
+    "id": "le-smartphone",
+    "french": "le smartphone",
+    "english": "smartphone",
+    "example": "Elle utilise son smartphone pour travailler.",
+    "level": "A2",
+    "theme": "Media & Phone",
+    "spoken": "le portable",
+    "register": "casual",
+    "examSafe": true
+  },
+  {
+    "id": "le-telephone-portable",
+    "french": "le téléphone portable",
+    "english": "mobile phone",
+    "example": "J'ai oublié mon téléphone portable à la maison.",
+    "level": "A2",
+    "theme": "Media & Phone",
+    "spoken": "le portable",
+    "register": "casual",
+    "examSafe": true
+  },
+  {
+    "id": "l-ecran",
+    "french": "l'écran",
+    "english": "screen",
+    "example": "L'écran de mon ordinateur est cassé.",
+    "level": "A2",
+    "theme": "Media & Phone"
+  },
+  {
+    "id": "le-clavier",
+    "french": "le clavier",
+    "english": "keyboard",
+    "example": "Ce clavier est confortable pour écrire.",
+    "level": "A2",
+    "theme": "Media & Phone"
+  },
+  {
+    "id": "l-imprimante",
+    "french": "l'imprimante",
+    "english": "printer",
+    "example": "L'imprimante du bureau n'a plus de papier.",
+    "level": "A2",
+    "theme": "Media & Phone"
+  },
+  {
+    "id": "l-application",
+    "french": "l'application",
+    "english": "app/application",
+    "example": "Cette application aide à apprendre le français.",
+    "level": "A2",
+    "theme": "Media & Phone",
+    "spoken": "l'appli",
+    "register": "casual",
+    "examSafe": false
+  },
+  {
+    "id": "le-site-web",
+    "french": "le site web",
+    "english": "website",
+    "example": "Le site web de l'école donne les horaires.",
+    "level": "A2",
+    "theme": "Media & Phone"
+  },
+  {
+    "id": "le-lien",
+    "french": "le lien",
+    "english": "link",
+    "example": "Clique sur le lien pour ouvrir le document.",
+    "level": "A2",
+    "theme": "Media & Phone"
+  },
+  {
+    "id": "le-mot-de-passe",
+    "french": "le mot de passe",
+    "english": "password",
+    "example": "Ne partage jamais ton mot de passe.",
+    "level": "A2",
+    "theme": "Media & Phone"
+  },
+  {
+    "id": "le-nom-d-utilisateur",
+    "french": "le nom d'utilisateur",
+    "english": "username",
+    "example": "Entre ton nom d'utilisateur et ton mot de passe.",
+    "level": "A2",
+    "theme": "Media & Phone"
+  },
+  {
+    "id": "les-reseaux-sociaux",
+    "french": "les réseaux sociaux",
+    "english": "social media/networks",
+    "example": "Elle passe trop de temps sur les réseaux sociaux.",
+    "level": "A2",
+    "theme": "Media & Phone"
+  },
+  {
+    "id": "la-publication",
+    "french": "la publication",
+    "english": "post/publication",
+    "example": "Sa publication a reçu beaucoup de commentaires.",
+    "level": "A2",
+    "theme": "Media & Phone"
+  },
+  {
+    "id": "le-commentaire",
+    "french": "le commentaire",
+    "english": "comment",
+    "example": "J'ai lu un commentaire intéressant sous la vidéo.",
+    "level": "A2",
+    "theme": "Media & Phone"
+  },
+  {
+    "id": "l-abonne",
+    "french": "l'abonné",
+    "english": "subscriber/follower",
+    "example": "Cette chaîne a un million d'abonnés.",
+    "level": "A2",
+    "theme": "Media & Phone"
+  },
+  {
+    "id": "le-texto",
+    "french": "le texto",
+    "english": "text message",
+    "example": "Envoie-moi un texto quand tu arrives.",
+    "level": "A2",
+    "theme": "Media & Phone",
+    "spoken": "un SMS",
+    "register": "casual",
+    "examSafe": true
+  },
+  {
+    "id": "la-notification",
+    "french": "la notification",
+    "english": "notification",
+    "example": "Je reçois trop de notifications sur mon téléphone.",
+    "level": "A2",
+    "theme": "Media & Phone"
+  },
+  {
+    "id": "la-batterie",
+    "french": "la batterie",
+    "english": "battery",
+    "example": "La batterie de mon portable est presque vide.",
+    "level": "A2",
+    "theme": "Media & Phone"
+  },
+  {
+    "id": "le-chargeur",
+    "french": "le chargeur",
+    "english": "charger",
+    "example": "Prête-moi ton chargeur, s'il te plaît.",
+    "level": "A2",
+    "theme": "Media & Phone"
+  },
+  {
+    "id": "les-ecouteurs",
+    "french": "les écouteurs",
+    "english": "earphones",
+    "example": "Il écoute de la musique avec ses écouteurs.",
+    "level": "A2",
+    "theme": "Media & Phone"
+  },
+  {
+    "id": "le-casque",
+    "french": "le casque",
+    "english": "headphones",
+    "example": "Avec ce casque, le son est excellent.",
+    "level": "A2",
+    "theme": "Media & Phone"
+  },
+  {
+    "id": "l-appareil-photo",
+    "french": "l'appareil photo",
+    "english": "camera",
+    "example": "Elle prend des photos avec son appareil photo.",
+    "level": "A2",
+    "theme": "Media & Phone"
+  },
+  {
+    "id": "la-video",
+    "french": "la vidéo",
+    "english": "video",
+    "example": "Nous avons regardé une vidéo sur la nature.",
+    "level": "A2",
+    "theme": "Media & Phone"
+  },
+  {
+    "id": "le-podcast",
+    "french": "le podcast",
+    "english": "podcast",
+    "example": "J'écoute un podcast en français chaque matin.",
+    "level": "A2",
+    "theme": "Media & Phone"
+  },
+  {
+    "id": "la-serie",
+    "french": "la série",
+    "english": "TV series",
+    "example": "Cette série raconte la vie d'une famille à Paris.",
+    "level": "A2",
+    "theme": "Media & Phone"
+  },
+  {
+    "id": "le-documentaire",
+    "french": "le documentaire",
+    "english": "documentary",
+    "example": "Le documentaire parle des animaux sauvages.",
+    "level": "A2",
+    "theme": "Media & Phone"
+  },
+  {
+    "id": "les-informations",
+    "french": "les informations",
+    "english": "news",
+    "example": "Les informations commencent à vingt heures.",
+    "level": "A2",
+    "theme": "Media & Phone",
+    "spoken": "les infos",
+    "register": "casual",
+    "examSafe": false
+  },
+  {
+    "id": "l-article",
+    "french": "l'article",
+    "english": "article",
+    "example": "J'ai lu un article sur le climat ce matin.",
+    "level": "A2",
+    "theme": "Media & Phone"
+  },
+  {
+    "id": "la-publicite",
+    "french": "la publicité",
+    "english": "advertising/advert",
+    "example": "Il y a trop de publicité à la télévision.",
+    "level": "A2",
+    "theme": "Media & Phone",
+    "spoken": "la pub",
+    "register": "casual",
+    "examSafe": false
+  },
+  {
+    "id": "la-chaine",
+    "french": "la chaîne",
+    "english": "channel (TV)",
+    "example": "Change de chaîne, le match commence.",
+    "level": "A2",
+    "theme": "Media & Phone"
+  },
+  {
+    "id": "l-emission",
+    "french": "l'émission",
+    "english": "programme/show",
+    "example": "Cette émission parle de cuisine française.",
+    "level": "A2",
+    "theme": "Media & Phone"
+  },
+  {
+    "id": "le-presentateur",
+    "french": "le présentateur",
+    "english": "presenter/host",
+    "example": "Le présentateur pose des questions aux invités.",
+    "level": "A2",
+    "theme": "Media & Phone"
+  },
+  {
+    "id": "le-journaliste",
+    "french": "le journaliste",
+    "english": "journalist",
+    "example": "Le journaliste écrit pour un grand journal.",
+    "level": "A2",
+    "theme": "Media & Phone"
+  },
+  {
+    "id": "l-interview",
+    "french": "l'interview",
+    "english": "interview",
+    "example": "J'ai écouté une interview du chanteur à la radio.",
+    "level": "A2",
+    "theme": "Media & Phone"
+  },
+  {
+    "id": "la-connexion",
+    "french": "la connexion",
+    "english": "connection (internet)",
+    "example": "La connexion Internet est lente aujourd'hui.",
+    "level": "A2",
+    "theme": "Media & Phone"
+  },
+  {
+    "id": "le-wifi",
+    "french": "le wifi",
+    "english": "wifi",
+    "example": "Le wifi de l'hôtel est gratuit.",
+    "level": "A2",
+    "theme": "Media & Phone"
+  },
+  {
+    "id": "internet",
+    "french": "Internet",
+    "english": "internet",
+    "example": "On trouve beaucoup d'informations sur Internet.",
+    "level": "A2",
+    "theme": "Media & Phone"
+  },
+  {
+    "id": "le-telechargement",
+    "french": "le téléchargement",
+    "english": "download",
+    "example": "Le téléchargement du film prend dix minutes.",
+    "level": "A2",
+    "theme": "Media & Phone"
+  },
+  {
+    "id": "le-fichier",
+    "french": "le fichier",
+    "english": "file",
+    "example": "Envoie-moi le fichier par courriel.",
+    "level": "A2",
+    "theme": "Media & Phone"
+  },
+  {
+    "id": "le-logiciel",
+    "french": "le logiciel",
+    "english": "software",
+    "example": "Ce logiciel aide à organiser les photos.",
+    "level": "A2",
+    "theme": "Media & Phone"
+  },
+  {
+    "id": "la-mise-a-jour",
+    "french": "la mise à jour",
+    "english": "update",
+    "example": "La mise à jour du téléphone dure une heure.",
+    "level": "A2",
+    "theme": "Media & Phone"
+  },
+  {
+    "id": "le-virus",
+    "french": "le virus",
+    "english": "virus (computer)",
+    "example": "Un virus a bloqué son ordinateur.",
+    "level": "A2",
+    "theme": "Media & Phone"
+  },
+  {
+    "id": "les-donnees",
+    "french": "les données",
+    "english": "data",
+    "example": "Protège tes données personnelles en ligne.",
+    "level": "A2",
+    "theme": "Media & Phone"
+  },
+  {
+    "id": "telecharger",
+    "french": "télécharger",
+    "english": "to download",
+    "example": "Je télécharge les photos de nos vacances.",
+    "level": "A2",
+    "theme": "Media & Phone"
+  },
+  {
+    "id": "charger",
+    "french": "charger",
+    "english": "to charge/load",
+    "example": "Charge ton téléphone avant le voyage.",
+    "level": "A2",
+    "theme": "Media & Phone"
+  },
+  {
+    "id": "se-connecter",
+    "french": "se connecter",
+    "english": "to log in/connect",
+    "example": "Connecte-toi avec ton adresse électronique.",
+    "level": "A2",
+    "theme": "Media & Phone"
+  },
+  {
+    "id": "se-deconnecter",
+    "french": "se déconnecter",
+    "english": "to log out",
+    "example": "Déconnecte-toi après avoir lu tes messages.",
+    "level": "A2",
+    "theme": "Media & Phone"
+  },
+  {
+    "id": "s-abonner",
+    "french": "s'abonner",
+    "english": "to subscribe/follow",
+    "example": "Je m'abonne à cette chaîne de cuisine.",
+    "level": "A2",
+    "theme": "Media & Phone"
+  },
+  {
+    "id": "publier",
+    "french": "publier",
+    "english": "to publish/post",
+    "example": "Elle publie une photo chaque semaine.",
+    "level": "A2",
+    "theme": "Media & Phone"
+  },
+  {
+    "id": "commenter",
+    "french": "commenter",
+    "english": "to comment",
+    "example": "Les lecteurs commentent l'article en ligne.",
+    "level": "A2",
+    "theme": "Media & Phone"
+  },
+  {
+    "id": "supprimer",
+    "french": "supprimer",
+    "english": "to delete",
+    "example": "Supprime les anciens fichiers pour gagner de la place.",
+    "level": "A2",
+    "theme": "Media & Phone"
+  },
+  {
+    "id": "enregistrer",
+    "french": "enregistrer",
+    "english": "to save/record",
+    "example": "Enregistre ton travail avant de fermer l'ordinateur.",
+    "level": "A2",
+    "theme": "Media & Phone"
+  },
+  {
+    "id": "imprimer",
+    "french": "imprimer",
+    "english": "to print",
+    "example": "Imprime le billet pour le voyage.",
+    "level": "A2",
+    "theme": "Media & Phone"
+  },
+  {
+    "id": "cliquer",
+    "french": "cliquer",
+    "english": "to click",
+    "example": "Clique sur le bouton bleu pour continuer.",
+    "level": "A2",
+    "theme": "Media & Phone"
+  },
+  {
+    "id": "appeler",
+    "french": "appeler",
+    "english": "to call",
+    "example": "Appelle-moi quand tu arrives à la gare.",
+    "level": "A2",
+    "theme": "Media & Phone"
+  },
+  {
+    "id": "rappeler",
+    "french": "rappeler",
+    "english": "to call back",
+    "example": "Je te rappelle après la réunion.",
+    "level": "A2",
+    "theme": "Media & Phone"
+  },
+  {
+    "id": "sonner",
+    "french": "sonner",
+    "english": "to ring",
+    "example": "Le téléphone sonne pendant le dîner.",
+    "level": "A2",
+    "theme": "Media & Phone"
+  },
+  {
+    "id": "en-ligne",
+    "french": "en ligne",
+    "english": "online",
+    "example": "Nous achetons nos billets en ligne.",
+    "level": "A2",
+    "theme": "Media & Phone"
+  },
+  {
+    "id": "numerique",
+    "french": "numérique",
+    "english": "digital",
+    "example": "Les photos numériques remplacent les albums papier.",
+    "level": "A2",
+    "theme": "Media & Phone"
+  },
+  {
+    "id": "prive",
+    "french": "privé",
+    "english": "private",
+    "example": "Ce compte est privé, seuls ses amis le voient.",
+    "level": "A2",
+    "theme": "Media & Phone"
+  },
+  {
+    "id": "public",
+    "french": "public",
+    "english": "public",
+    "example": "C'est un parc public ouvert à tout le monde.",
+    "level": "A2",
+    "theme": "Media & Phone"
+  },
+  {
+    "id": "le-centre-commercial",
+    "french": "le centre commercial",
+    "english": "shopping centre",
+    "example": "Le centre commercial ouvre à dix heures.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "la-boucherie",
+    "french": "la boucherie",
+    "english": "butcher's shop",
+    "example": "La boucherie du quartier vend de la bonne viande.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "la-patisserie",
+    "french": "la pâtisserie",
+    "english": "pastry shop/pastry",
+    "example": "Cette pâtisserie fait d'excellents gâteaux.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "l-epicerie",
+    "french": "l'épicerie",
+    "english": "grocery shop",
+    "example": "L'épicerie du village ferme tard le soir.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "la-librairie",
+    "french": "la librairie",
+    "english": "bookshop",
+    "example": "J'achète mes romans dans cette librairie.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "le-salon-de-coiffure",
+    "french": "le salon de coiffure",
+    "english": "hair salon",
+    "example": "Elle va au salon de coiffure samedi.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "la-blanchisserie",
+    "french": "la blanchisserie",
+    "english": "laundry/laundrette",
+    "example": "La blanchisserie lave les draps de l'hôtel.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "le-pressing",
+    "french": "le pressing",
+    "english": "dry cleaner's",
+    "example": "Mon manteau est au pressing depuis lundi.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "la-mairie",
+    "french": "la mairie",
+    "english": "town hall",
+    "example": "La mairie organise une fête pour les habitants.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "le-commissariat",
+    "french": "le commissariat",
+    "english": "police station",
+    "example": "Il a déclaré le vol au commissariat.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "le-distributeur-automatique",
+    "french": "le distributeur automatique",
+    "english": "cash machine/ATM",
+    "example": "Le distributeur automatique est devant la banque.",
+    "level": "A2",
+    "theme": "Shopping & Services",
+    "spoken": "le distributeur",
+    "register": "casual",
+    "examSafe": true
+  },
+  {
+    "id": "les-especes",
+    "french": "les espèces",
+    "english": "cash",
+    "example": "Je paie en espèces au marché.",
+    "level": "A2",
+    "theme": "Shopping & Services",
+    "spoken": "le liquide",
+    "register": "casual",
+    "examSafe": false
+  },
+  {
+    "id": "le-cheque",
+    "french": "le chèque",
+    "english": "cheque",
+    "example": "Elle paie son loyer par chèque.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "le-recu",
+    "french": "le reçu",
+    "english": "receipt",
+    "example": "Garde le reçu pour échanger l'article.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "la-garantie",
+    "french": "la garantie",
+    "english": "guarantee/warranty",
+    "example": "Ce téléphone a une garantie de deux ans.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "l-echange",
+    "french": "l'échange",
+    "english": "exchange",
+    "example": "L'échange du pantalon est possible avec le reçu.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "le-remboursement",
+    "french": "le remboursement",
+    "english": "refund",
+    "example": "Le remboursement arrive sur ton compte dans trois jours.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "la-livraison",
+    "french": "la livraison",
+    "english": "delivery",
+    "example": "La livraison du colis est prévue demain.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "le-colis",
+    "french": "le colis",
+    "english": "parcel",
+    "example": "Le facteur a livré un colis ce matin.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "la-commande",
+    "french": "la commande",
+    "english": "order",
+    "example": "Votre commande est prête à retirer.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "l-offre-speciale",
+    "french": "l'offre spéciale",
+    "english": "special offer",
+    "example": "Il y a une offre spéciale sur les chaussures cette semaine.",
+    "level": "A2",
+    "theme": "Shopping & Services",
+    "spoken": "la promo",
+    "register": "casual",
+    "examSafe": false
+  },
+  {
+    "id": "la-marque",
+    "french": "la marque",
+    "english": "brand",
+    "example": "Cette marque de vêtements est très connue.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "la-pointure",
+    "french": "la pointure",
+    "english": "shoe size",
+    "example": "Quelle est ta pointure ? Je fais du quarante-deux.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "le-rayon",
+    "french": "le rayon",
+    "english": "department/aisle",
+    "example": "Le rayon des fruits est à l'entrée du magasin.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "le-produit",
+    "french": "le produit",
+    "english": "product",
+    "example": "Ce produit est fabriqué en France.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "le-tarif",
+    "french": "le tarif",
+    "english": "price/rate/fare",
+    "example": "Le tarif du train augmente en été.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "le-budget",
+    "french": "le budget",
+    "english": "budget",
+    "example": "Notre budget pour les vacances est limité.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "la-depense",
+    "french": "la dépense",
+    "english": "expense",
+    "example": "Les dépenses de la famille augmentent chaque mois.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "les-economies",
+    "french": "les économies",
+    "english": "savings",
+    "example": "Elle utilise ses économies pour acheter une voiture.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "la-dette",
+    "french": "la dette",
+    "english": "debt",
+    "example": "Il a remboursé toutes ses dettes.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "le-pret-bancaire",
+    "french": "le prêt bancaire",
+    "english": "bank loan",
+    "example": "La banque lui a accordé un prêt bancaire pour sa maison.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "le-compte-bancaire",
+    "french": "le compte bancaire",
+    "english": "bank account",
+    "example": "Elle a ouvert un compte bancaire pour son salaire.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "l-assurance",
+    "french": "l'assurance",
+    "english": "insurance",
+    "example": "Une assurance protège ta maison et ta voiture.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "le-service-client",
+    "french": "le service client",
+    "english": "customer service",
+    "example": "Le service client répond rapidement aux questions.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "la-reclamation",
+    "french": "la réclamation",
+    "english": "complaint",
+    "example": "J'ai envoyé une réclamation au magasin.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "le-coiffeur",
+    "french": "le coiffeur",
+    "english": "hairdresser",
+    "example": "Le coiffeur coupe les cheveux de mon fils.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "le-plombier",
+    "french": "le plombier",
+    "english": "plumber",
+    "example": "Le plombier répare la fuite dans la cuisine.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "l-electricien",
+    "french": "l'électricien",
+    "english": "electrician",
+    "example": "L'électricien installe de nouvelles lampes.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "le-mecanicien",
+    "french": "le mécanicien",
+    "english": "mechanic",
+    "example": "Le mécanicien vérifie les freins de la voiture.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "le-facteur",
+    "french": "le facteur",
+    "english": "postman",
+    "example": "Le facteur passe chaque matin vers neuf heures.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "le-livreur",
+    "french": "le livreur",
+    "english": "delivery person",
+    "example": "Le livreur apporte les courses à domicile.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "l-artisan",
+    "french": "l'artisan",
+    "english": "craftsman/tradesperson",
+    "example": "Cet artisan fabrique des meubles en bois.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "le-commercant",
+    "french": "le commerçant",
+    "english": "shopkeeper/trader",
+    "example": "Les commerçants du marché sont accueillants.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "commander",
+    "french": "commander",
+    "english": "to order",
+    "example": "Nous commandons une pizza pour ce soir.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "livrer",
+    "french": "livrer",
+    "english": "to deliver",
+    "example": "Le magasin livre les meubles gratuitement.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "echanger",
+    "french": "échanger",
+    "english": "to exchange",
+    "example": "Je veux échanger cette chemise contre une autre taille.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "rembourser",
+    "french": "rembourser",
+    "english": "to refund/repay",
+    "example": "Le magasin rembourse les articles abîmés.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "retourner",
+    "french": "retourner",
+    "english": "to return/go back",
+    "example": "Retourne au magasin avec ton reçu.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "comparer",
+    "french": "comparer",
+    "english": "to compare",
+    "example": "Compare les prix avant d'acheter.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "negocier",
+    "french": "négocier",
+    "english": "to negotiate",
+    "example": "Il négocie le prix de la voiture d'occasion.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "depenser",
+    "french": "dépenser",
+    "english": "to spend (money)",
+    "example": "Elle dépense trop d'argent en vêtements.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "economiser",
+    "french": "économiser",
+    "english": "to save (money)",
+    "example": "Nous économisons pour acheter un appartement.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "emprunter",
+    "french": "emprunter",
+    "english": "to borrow",
+    "example": "Puis-je emprunter ton stylo une minute ?",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "preter",
+    "french": "prêter",
+    "english": "to lend",
+    "example": "Je te prête mon livre jusqu'à vendredi.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "se-faire-couper-les-cheveux",
+    "french": "se faire couper les cheveux",
+    "english": "to get one's hair cut",
+    "example": "Il se fait couper les cheveux chaque mois.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "d-occasion",
+    "french": "d'occasion",
+    "english": "second-hand",
+    "example": "J'ai acheté ce vélo d'occasion pas cher.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "en-promotion",
+    "french": "en promotion",
+    "english": "on special offer",
+    "example": "Ces chaussures sont en promotion cette semaine.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "disponible",
+    "french": "disponible",
+    "english": "available",
+    "example": "Cette taille n'est plus disponible en magasin.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "epuise",
+    "french": "épuisé",
+    "english": "sold out/exhausted",
+    "example": "Le livre est épuisé, il faut attendre la réimpression.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "quotidien",
+    "french": "quotidien",
+    "english": "daily/everyday",
+    "example": "Le pain est un achat quotidien pour beaucoup de familles.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "local",
+    "french": "local",
+    "english": "local",
+    "example": "Nous achetons des produits locaux au marché.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "le-prix-fixe",
+    "french": "le prix fixe",
+    "english": "fixed price",
+    "example": "Dans ce magasin, les prix sont fixes.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "la-caisse-automatique",
+    "french": "la caisse automatique",
+    "english": "self-checkout",
+    "example": "La caisse automatique évite les longues files.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "la-file-d-attente",
+    "french": "la file d'attente",
+    "english": "queue/line",
+    "example": "La file d'attente à la caisse est très longue.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "le-sac-reutilisable",
+    "french": "le sac réutilisable",
+    "english": "reusable bag",
+    "example": "Apporte un sac réutilisable pour tes courses.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "la-carte-de-fidelite",
+    "french": "la carte de fidélité",
+    "english": "loyalty card",
+    "example": "Avec la carte de fidélité, tu gagnes des points.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "la-boutique-en-ligne",
+    "french": "la boutique en ligne",
+    "english": "online shop",
+    "example": "La boutique en ligne propose des réductions le week-end.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "le-retrait-en-magasin",
+    "french": "le retrait en magasin",
+    "english": "in-store pickup",
+    "example": "Le retrait en magasin est gratuit.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "payer-par-carte",
+    "french": "payer par carte",
+    "english": "to pay by card",
+    "example": "Vous pouvez payer par carte ou en espèces.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "faire-les-courses",
+    "french": "faire les courses",
+    "english": "to do the shopping/groceries",
+    "example": "Nous faisons les courses le samedi matin.",
+    "level": "A2",
+    "theme": "Shopping & Services"
+  },
+  {
+    "id": "la-nature",
+    "french": "la nature",
+    "english": "nature",
+    "example": "Nous aimons marcher dans la nature le dimanche.",
+    "level": "A2",
+    "theme": "Nature & Environment"
+  },
+  {
+    "id": "l-environnement",
+    "french": "l'environnement",
+    "english": "environment",
+    "example": "Protéger l'environnement est important pour l'avenir.",
+    "level": "A2",
+    "theme": "Nature & Environment"
+  },
+  {
+    "id": "le-climat",
+    "french": "le climat",
+    "english": "climate",
+    "example": "Le climat de cette région est doux en hiver.",
+    "level": "A2",
+    "theme": "Nature & Environment"
+  },
+  {
+    "id": "la-meteo",
+    "french": "la météo",
+    "english": "weather forecast",
+    "example": "La météo annonce de la pluie demain.",
+    "level": "A2",
+    "theme": "Nature & Environment"
+  },
+  {
+    "id": "l-eclair",
+    "french": "l'éclair",
+    "english": "lightning flash",
+    "example": "Un éclair a illuminé le ciel pendant l'orage.",
+    "level": "A2",
+    "theme": "Nature & Environment"
+  },
+  {
+    "id": "le-tonnerre",
+    "french": "le tonnerre",
+    "english": "thunder",
+    "example": "Le tonnerre fait peur aux enfants.",
+    "level": "A2",
+    "theme": "Nature & Environment"
+  },
+  {
+    "id": "l-arc-en-ciel",
+    "french": "l'arc-en-ciel",
+    "english": "rainbow",
+    "example": "Après la pluie, un arc-en-ciel apparaît dans le ciel.",
+    "level": "A2",
+    "theme": "Nature & Environment"
+  },
+  {
+    "id": "la-tempete",
+    "french": "la tempête",
+    "english": "storm",
+    "example": "La tempête a cassé plusieurs arbres.",
+    "level": "A2",
+    "theme": "Nature & Environment"
+  },
+  {
+    "id": "l-inondation",
+    "french": "l'inondation",
+    "english": "flood",
+    "example": "L'inondation a fermé les routes du village.",
+    "level": "A2",
+    "theme": "Nature & Environment"
+  },
+  {
+    "id": "la-secheresse",
+    "french": "la sécheresse",
+    "english": "drought",
+    "example": "La sécheresse fatigue les agriculteurs cet été.",
+    "level": "A2",
+    "theme": "Nature & Environment"
+  },
+  {
+    "id": "le-tremblement-de-terre",
+    "french": "le tremblement de terre",
+    "english": "earthquake",
+    "example": "Le tremblement de terre a secoué les maisons.",
+    "level": "A2",
+    "theme": "Nature & Environment"
+  },
+  {
+    "id": "le-volcan",
+    "french": "le volcan",
+    "english": "volcano",
+    "example": "Le volcan fume depuis plusieurs jours.",
+    "level": "A2",
+    "theme": "Nature & Environment"
+  },
+  {
+    "id": "la-plante",
+    "french": "la plante",
+    "english": "plant",
+    "example": "Cette plante a besoin de beaucoup de lumière.",
+    "level": "A2",
+    "theme": "Nature & Environment"
+  },
+  {
+    "id": "le-buisson",
+    "french": "le buisson",
+    "english": "bush",
+    "example": "Le chat se cache derrière le buisson.",
+    "level": "A2",
+    "theme": "Nature & Environment"
+  },
+  {
+    "id": "la-racine",
+    "french": "la racine",
+    "english": "root",
+    "example": "Les racines de cet arbre sont profondes.",
+    "level": "A2",
+    "theme": "Nature & Environment"
+  },
+  {
+    "id": "la-branche",
+    "french": "la branche",
+    "english": "branch",
+    "example": "L'oiseau chante sur une branche de l'arbre.",
+    "level": "A2",
+    "theme": "Nature & Environment"
+  },
+  {
+    "id": "le-bois",
+    "french": "le bois",
+    "english": "wood/woods",
+    "example": "Cette table est en bois massif.",
+    "level": "A2",
+    "theme": "Nature & Environment"
+  },
+  {
+    "id": "le-rocher",
+    "french": "le rocher",
+    "english": "rock/boulder",
+    "example": "Nous nous asseyons sur un rocher près de la mer.",
+    "level": "A2",
+    "theme": "Nature & Environment"
+  },
+  {
+    "id": "le-fleuve",
+    "french": "le fleuve",
+    "english": "large river",
+    "example": "Le fleuve traverse plusieurs grandes villes.",
+    "level": "A2",
+    "theme": "Nature & Environment"
+  },
+  {
+    "id": "la-cascade",
+    "french": "la cascade",
+    "english": "waterfall",
+    "example": "La cascade tombe entre les rochers.",
+    "level": "A2",
+    "theme": "Nature & Environment"
+  },
+  {
+    "id": "le-glacier",
+    "french": "le glacier",
+    "english": "glacier",
+    "example": "Le glacier fond lentement à cause du climat.",
+    "level": "A2",
+    "theme": "Nature & Environment"
+  },
+  {
+    "id": "le-paysage",
+    "french": "le paysage",
+    "english": "landscape/scenery",
+    "example": "Le paysage de montagne est magnifique.",
+    "level": "A2",
+    "theme": "Nature & Environment"
+  },
+  {
+    "id": "la-planete",
+    "french": "la planète",
+    "english": "planet",
+    "example": "Nous devons protéger notre planète.",
+    "level": "A2",
+    "theme": "Nature & Environment"
+  },
+  {
+    "id": "l-air",
+    "french": "l'air",
+    "english": "air",
+    "example": "L'air de la montagne est pur et frais.",
+    "level": "A2",
+    "theme": "Nature & Environment"
+  },
+  {
+    "id": "la-pollution",
+    "french": "la pollution",
+    "english": "pollution",
+    "example": "La pollution de l'air augmente en ville.",
+    "level": "A2",
+    "theme": "Nature & Environment"
+  },
+  {
+    "id": "le-dechet",
+    "french": "le déchet",
+    "english": "waste/rubbish",
+    "example": "Ne laisse pas tes déchets dans la forêt.",
+    "level": "A2",
+    "theme": "Nature & Environment"
+  },
+  {
+    "id": "le-plastique",
+    "french": "le plastique",
+    "english": "plastic",
+    "example": "Nous utilisons trop de plastique chaque jour.",
+    "level": "A2",
+    "theme": "Nature & Environment"
+  },
+  {
+    "id": "le-petrole",
+    "french": "le pétrole",
+    "english": "oil (crude)",
+    "example": "Le prix du pétrole augmente souvent.",
+    "level": "A2",
+    "theme": "Nature & Environment"
+  },
+  {
+    "id": "l-electricite",
+    "french": "l'électricité",
+    "english": "electricity",
+    "example": "L'électricité vient aussi du soleil et du vent.",
+    "level": "A2",
+    "theme": "Nature & Environment"
+  },
+  {
+    "id": "l-energie",
+    "french": "l'énergie",
+    "english": "energy",
+    "example": "Économiser l'énergie aide la planète.",
+    "level": "A2",
+    "theme": "Nature & Environment"
+  },
+  {
+    "id": "l-espece",
+    "french": "l'espèce",
+    "english": "species",
+    "example": "Cette espèce d'oiseau devient rare.",
+    "level": "A2",
+    "theme": "Nature & Environment"
+  },
+  {
+    "id": "le-renard",
+    "french": "le renard",
+    "english": "fox",
+    "example": "Le renard chasse la nuit dans les champs.",
+    "level": "A2",
+    "theme": "Nature & Environment"
+  },
+  {
+    "id": "le-cerf",
+    "french": "le cerf",
+    "english": "deer/stag",
+    "example": "Un cerf traverse la route devant la voiture.",
+    "level": "A2",
+    "theme": "Nature & Environment"
+  },
+  {
+    "id": "la-tortue",
+    "french": "la tortue",
+    "english": "turtle/tortoise",
+    "example": "La tortue marche très lentement.",
+    "level": "A2",
+    "theme": "Nature & Environment"
+  },
+  {
+    "id": "le-requin",
+    "french": "le requin",
+    "english": "shark",
+    "example": "Le requin nage loin de la plage.",
+    "level": "A2",
+    "theme": "Nature & Environment"
+  },
+  {
+    "id": "la-baleine",
+    "french": "la baleine",
+    "english": "whale",
+    "example": "La baleine est le plus grand animal de l'océan.",
+    "level": "A2",
+    "theme": "Nature & Environment"
+  },
+  {
+    "id": "le-dauphin",
+    "french": "le dauphin",
+    "english": "dolphin",
+    "example": "Les dauphins sautent près du bateau.",
+    "level": "A2",
+    "theme": "Nature & Environment"
+  },
+  {
+    "id": "proteger",
+    "french": "protéger",
+    "english": "to protect",
+    "example": "Nous protégeons les animaux sauvages.",
+    "level": "A2",
+    "theme": "Nature & Environment"
+  },
+  {
+    "id": "polluer",
+    "french": "polluer",
+    "english": "to pollute",
+    "example": "Les usines polluent parfois les rivières.",
+    "level": "A2",
+    "theme": "Nature & Environment"
+  },
+  {
+    "id": "recycler",
+    "french": "recycler",
+    "english": "to recycle",
+    "example": "Recycle le verre et le papier à la maison.",
+    "level": "A2",
+    "theme": "Nature & Environment"
+  },
+  {
+    "id": "planter",
+    "french": "planter",
+    "english": "to plant",
+    "example": "Ils plantent des arbres dans le parc.",
+    "level": "A2",
+    "theme": "Nature & Environment"
+  },
+  {
+    "id": "arroser",
+    "french": "arroser",
+    "english": "to water (plants)",
+    "example": "Arrose les fleurs pendant les vacances.",
+    "level": "A2",
+    "theme": "Nature & Environment"
+  },
+  {
+    "id": "pousser",
+    "french": "pousser",
+    "english": "to grow/push",
+    "example": "Les légumes poussent vite au printemps.",
+    "level": "A2",
+    "theme": "Nature & Environment"
+  },
+  {
+    "id": "fondre",
+    "french": "fondre",
+    "english": "to melt",
+    "example": "La neige fond sous le soleil.",
+    "level": "A2",
+    "theme": "Nature & Environment"
+  },
+  {
+    "id": "geler",
+    "french": "geler",
+    "english": "to freeze",
+    "example": "En janvier, le lac peut geler.",
+    "level": "A2",
+    "theme": "Nature & Environment"
+  },
+  {
+    "id": "briller",
+    "french": "briller",
+    "english": "to shine",
+    "example": "Le soleil brille après l'orage.",
+    "level": "A2",
+    "theme": "Nature & Environment"
+  },
+  {
+    "id": "souffler",
+    "french": "souffler",
+    "english": "to blow",
+    "example": "Le vent souffle fort sur la côte.",
+    "level": "A2",
+    "theme": "Nature & Environment"
+  },
+  {
+    "id": "pleuvoir",
+    "french": "pleuvoir",
+    "english": "to rain",
+    "example": "Il va pleuvoir toute la journée demain.",
+    "level": "A2",
+    "theme": "Nature & Environment"
+  },
+  {
+    "id": "neiger",
+    "french": "neiger",
+    "english": "to snow",
+    "example": "Il neige souvent en montagne en hiver.",
+    "level": "A2",
+    "theme": "Nature & Environment"
+  },
+  {
+    "id": "naturel",
+    "french": "naturel",
+    "english": "natural",
+    "example": "Ce parc naturel protège les oiseaux rares.",
+    "level": "A2",
+    "theme": "Nature & Environment"
+  },
+  {
+    "id": "sauvage",
+    "french": "sauvage",
+    "english": "wild",
+    "example": "Les animaux sauvages vivent loin des villes.",
+    "level": "A2",
+    "theme": "Nature & Environment"
+  },
+  {
+    "id": "rare",
+    "french": "rare",
+    "english": "rare",
+    "example": "C'est une fleur rare dans cette région.",
+    "level": "A2",
+    "theme": "Nature & Environment"
+  },
+  {
+    "id": "dangereux",
+    "french": "dangereux",
+    "english": "dangerous",
+    "example": "Traverser cette rivière est dangereux.",
+    "level": "A2",
+    "theme": "Nature & Environment"
+  },
+  {
+    "id": "pollue",
+    "french": "pollué",
+    "english": "polluted",
+    "example": "L'air pollué fatigue les habitants des grandes villes.",
+    "level": "A2",
+    "theme": "Nature & Environment"
+  },
+  {
+    "id": "renouvelable",
+    "french": "renouvelable",
+    "english": "renewable",
+    "example": "L'énergie solaire est une énergie renouvelable.",
+    "level": "A2",
+    "theme": "Nature & Environment"
+  },
+  {
+    "id": "ecologique",
+    "french": "écologique",
+    "english": "ecological/environmentally friendly",
+    "example": "Le vélo est un transport écologique.",
+    "level": "A2",
+    "theme": "Nature & Environment"
+  },
+  {
+    "id": "sec",
+    "french": "sec",
+    "english": "dry",
+    "example": "En été, le sol est très sec.",
+    "level": "A2",
+    "theme": "Nature & Environment"
+  },
+  {
+    "id": "humide",
+    "french": "humide",
+    "english": "humid/damp",
+    "example": "L'air est humide après la pluie.",
+    "level": "A2",
+    "theme": "Nature & Environment"
+  },
+  {
+    "id": "frais",
+    "french": "frais",
+    "english": "fresh/cool",
+    "example": "Le vent frais du matin fait du bien.",
+    "level": "A2",
+    "theme": "Nature & Environment"
+  },
+  {
+    "id": "doux",
+    "french": "doux",
+    "english": "soft/mild/gentle",
+    "example": "Le climat est doux près de la mer.",
+    "level": "A2",
+    "theme": "Nature & Environment"
+  },
+  {
+    "id": "la-joie",
+    "french": "la joie",
+    "english": "joy",
+    "example": "Sa réussite lui apporte beaucoup de joie.",
+    "level": "A2",
+    "theme": "Feelings & Personality"
+  },
+  {
+    "id": "le-bonheur",
+    "french": "le bonheur",
+    "english": "happiness",
+    "example": "Le bonheur se partage avec les amis.",
+    "level": "A2",
+    "theme": "Feelings & Personality"
+  },
+  {
+    "id": "la-tristesse",
+    "french": "la tristesse",
+    "english": "sadness",
+    "example": "On voit la tristesse dans ses yeux.",
+    "level": "A2",
+    "theme": "Feelings & Personality"
+  },
+  {
+    "id": "la-colere",
+    "french": "la colère",
+    "english": "anger",
+    "example": "Sa colère disparaît après quelques minutes.",
+    "level": "A2",
+    "theme": "Feelings & Personality"
+  },
+  {
+    "id": "la-peur",
+    "french": "la peur",
+    "english": "fear",
+    "example": "Il a peur des chiens depuis son enfance.",
+    "level": "A2",
+    "theme": "Feelings & Personality"
+  },
+  {
+    "id": "l-inquietude",
+    "french": "l'inquiétude",
+    "english": "worry/anxiety",
+    "example": "L'inquiétude l'empêche de dormir avant l'examen.",
+    "level": "A2",
+    "theme": "Feelings & Personality"
+  },
+  {
+    "id": "le-souci",
+    "french": "le souci",
+    "english": "worry/problem",
+    "example": "Ne te fais pas de souci, tout ira bien.",
+    "level": "A2",
+    "theme": "Feelings & Personality"
+  },
+  {
+    "id": "la-surprise",
+    "french": "la surprise",
+    "english": "surprise",
+    "example": "Quelle belle surprise de te voir ici !",
+    "level": "A2",
+    "theme": "Feelings & Personality"
+  },
+  {
+    "id": "l-amour",
+    "french": "l'amour",
+    "english": "love",
+    "example": "L'amour rend les gens plus patients.",
+    "level": "A2",
+    "theme": "Feelings & Personality"
+  },
+  {
+    "id": "l-amitie",
+    "french": "l'amitié",
+    "english": "friendship",
+    "example": "Leur amitié dure depuis l'école primaire.",
+    "level": "A2",
+    "theme": "Feelings & Personality"
+  },
+  {
+    "id": "la-confiance",
+    "french": "la confiance",
+    "english": "trust/confidence",
+    "example": "J'ai confiance en mon meilleur ami.",
+    "level": "A2",
+    "theme": "Feelings & Personality"
+  },
+  {
+    "id": "le-courage",
+    "french": "le courage",
+    "english": "courage",
+    "example": "Il faut du courage pour parler en public.",
+    "level": "A2",
+    "theme": "Feelings & Personality"
+  },
+  {
+    "id": "la-patience",
+    "french": "la patience",
+    "english": "patience",
+    "example": "Apprendre une langue demande de la patience.",
+    "level": "A2",
+    "theme": "Feelings & Personality"
+  },
+  {
+    "id": "l-humour",
+    "french": "l'humour",
+    "english": "humour",
+    "example": "Son humour fait rire toute la classe.",
+    "level": "A2",
+    "theme": "Feelings & Personality"
+  },
+  {
+    "id": "le-sentiment",
+    "french": "le sentiment",
+    "english": "feeling",
+    "example": "C'est un sentiment difficile à expliquer.",
+    "level": "A2",
+    "theme": "Feelings & Personality"
+  },
+  {
+    "id": "l-humeur",
+    "french": "l'humeur",
+    "english": "mood",
+    "example": "Son humeur change quand il fait beau.",
+    "level": "A2",
+    "theme": "Feelings & Personality"
+  },
+  {
+    "id": "le-caractere",
+    "french": "le caractère",
+    "english": "character/personality",
+    "example": "Elle a un caractère calme et généreux.",
+    "level": "A2",
+    "theme": "Feelings & Personality"
+  },
+  {
+    "id": "le-comportement",
+    "french": "le comportement",
+    "english": "behaviour",
+    "example": "Son comportement en classe s'est amélioré.",
+    "level": "A2",
+    "theme": "Feelings & Personality"
+  },
+  {
+    "id": "l-habitude",
+    "french": "l'habitude",
+    "english": "habit",
+    "example": "Courir le matin est une bonne habitude.",
+    "level": "A2",
+    "theme": "Feelings & Personality"
+  },
+  {
+    "id": "le-reve",
+    "french": "le rêve",
+    "english": "dream",
+    "example": "Son rêve est de voyager autour du monde.",
+    "level": "A2",
+    "theme": "Feelings & Personality"
+  },
+  {
+    "id": "le-souvenir",
+    "french": "le souvenir",
+    "english": "memory/souvenir",
+    "example": "Ce souvenir de vacances me fait sourire.",
+    "level": "A2",
+    "theme": "Feelings & Personality"
+  },
+  {
+    "id": "l-opinion",
+    "french": "l'opinion",
+    "english": "opinion",
+    "example": "Chacun peut donner son opinion calmement.",
+    "level": "A2",
+    "theme": "Feelings & Personality"
+  },
+  {
+    "id": "l-idee",
+    "french": "l'idée",
+    "english": "idea",
+    "example": "C'est une très bonne idée pour le week-end.",
+    "level": "A2",
+    "theme": "Feelings & Personality"
+  },
+  {
+    "id": "la-decision",
+    "french": "la décision",
+    "english": "decision",
+    "example": "Prendre cette décision n'était pas facile.",
+    "level": "A2",
+    "theme": "Feelings & Personality"
+  },
+  {
+    "id": "le-choix",
+    "french": "le choix",
+    "english": "choice",
+    "example": "Le choix du métier est important.",
+    "level": "A2",
+    "theme": "Feelings & Personality"
+  },
+  {
+    "id": "la-raison",
+    "french": "la raison",
+    "english": "reason",
+    "example": "Quelle est la raison de ton retard ?",
+    "level": "A2",
+    "theme": "Feelings & Personality"
+  },
+  {
+    "id": "le-probleme",
+    "french": "le problème",
+    "english": "problem",
+    "example": "Nous cherchons une solution à ce problème.",
+    "level": "A2",
+    "theme": "Feelings & Personality"
+  },
+  {
+    "id": "la-solution",
+    "french": "la solution",
+    "english": "solution",
+    "example": "La solution est plus simple que prévu.",
+    "level": "A2",
+    "theme": "Feelings & Personality"
+  },
+  {
+    "id": "le-succes",
+    "french": "le succès",
+    "english": "success",
+    "example": "Le succès demande du travail régulier.",
+    "level": "A2",
+    "theme": "Feelings & Personality"
+  },
+  {
+    "id": "se-sentir",
+    "french": "se sentir",
+    "english": "to feel",
+    "example": "Je me sens fatigué après le sport.",
+    "level": "A2",
+    "theme": "Feelings & Personality"
+  },
+  {
+    "id": "s-inquieter",
+    "french": "s'inquiéter",
+    "english": "to worry",
+    "example": "Ne t'inquiète pas pour l'examen.",
+    "level": "A2",
+    "theme": "Feelings & Personality",
+    "spoken": "se faire du souci",
+    "register": "casual",
+    "examSafe": true
+  },
+  {
+    "id": "se-facher",
+    "french": "se fâcher",
+    "english": "to get angry",
+    "example": "Il se fâche rarement contre ses enfants.",
+    "level": "A2",
+    "theme": "Feelings & Personality"
+  },
+  {
+    "id": "pleurer",
+    "french": "pleurer",
+    "english": "to cry",
+    "example": "L'enfant pleure parce qu'il a perdu son jouet.",
+    "level": "A2",
+    "theme": "Feelings & Personality"
+  },
+  {
+    "id": "rire",
+    "french": "rire",
+    "english": "to laugh",
+    "example": "Nous rions beaucoup avec nos amis.",
+    "level": "A2",
+    "theme": "Feelings & Personality",
+    "spoken": "rigoler",
+    "register": "casual",
+    "examSafe": false
+  },
+  {
+    "id": "sourire",
+    "french": "sourire",
+    "english": "to smile",
+    "example": "Elle sourit quand elle voit le soleil.",
+    "level": "A2",
+    "theme": "Feelings & Personality"
+  },
+  {
+    "id": "rever",
+    "french": "rêver",
+    "english": "to dream",
+    "example": "Je rêve souvent de la mer.",
+    "level": "A2",
+    "theme": "Feelings & Personality"
+  },
+  {
+    "id": "se-tromper",
+    "french": "se tromper",
+    "english": "to make a mistake/be wrong",
+    "example": "Pardon, je me suis trompé de rue.",
+    "level": "A2",
+    "theme": "Feelings & Personality"
+  },
+  {
+    "id": "avoir-peur",
+    "french": "avoir peur",
+    "english": "to be afraid",
+    "example": "Les enfants ont peur du tonnerre.",
+    "level": "A2",
+    "theme": "Feelings & Personality",
+    "spoken": "flipper",
+    "register": "casual",
+    "examSafe": false
+  },
+  {
+    "id": "avoir-honte",
+    "french": "avoir honte",
+    "english": "to be ashamed",
+    "example": "Il a honte d'arriver toujours en retard.",
+    "level": "A2",
+    "theme": "Feelings & Personality"
+  },
+  {
+    "id": "avoir-confiance",
+    "french": "avoir confiance",
+    "english": "to have trust/confidence",
+    "example": "Aie confiance en toi pendant l'entretien.",
+    "level": "A2",
+    "theme": "Feelings & Personality"
+  },
+  {
+    "id": "joyeux",
+    "french": "joyeux",
+    "english": "joyful/cheerful",
+    "example": "C'est un enfant joyeux et sociable.",
+    "level": "A2",
+    "theme": "Feelings & Personality"
+  },
+  {
+    "id": "inquiet",
+    "french": "inquiet",
+    "english": "worried/anxious",
+    "example": "Elle est inquiète pour son examen demain.",
+    "level": "A2",
+    "theme": "Feelings & Personality"
+  },
+  {
+    "id": "nerveux",
+    "french": "nerveux",
+    "english": "nervous",
+    "example": "Il est nerveux avant de parler en public.",
+    "level": "A2",
+    "theme": "Feelings & Personality"
+  },
+  {
+    "id": "calme",
+    "french": "calme",
+    "english": "calm/quiet",
+    "example": "Reste calme pendant l'entretien.",
+    "level": "A2",
+    "theme": "Feelings & Personality"
+  },
+  {
+    "id": "fache",
+    "french": "fâché",
+    "english": "angry",
+    "example": "Elle est fâchée contre son frère.",
+    "level": "A2",
+    "theme": "Feelings & Personality"
+  },
+  {
+    "id": "decu",
+    "french": "déçu",
+    "english": "disappointed",
+    "example": "Il est déçu par le résultat du match.",
+    "level": "A2",
+    "theme": "Feelings & Personality"
+  },
+  {
+    "id": "surpris",
+    "french": "surpris",
+    "english": "surprised",
+    "example": "Nous sommes surpris par cette nouvelle.",
+    "level": "A2",
+    "theme": "Feelings & Personality"
+  },
+  {
+    "id": "timide",
+    "french": "timide",
+    "english": "shy",
+    "example": "L'enfant timide parle doucement.",
+    "level": "A2",
+    "theme": "Feelings & Personality"
+  },
+  {
+    "id": "sociable",
+    "french": "sociable",
+    "english": "sociable/outgoing",
+    "example": "C'est une personne sociable qui aime les gens.",
+    "level": "A2",
+    "theme": "Feelings & Personality"
+  },
+  {
+    "id": "curieux",
+    "french": "curieux",
+    "english": "curious",
+    "example": "Les enfants curieux posent beaucoup de questions.",
+    "level": "A2",
+    "theme": "Feelings & Personality"
+  },
+  {
+    "id": "poli",
+    "french": "poli",
+    "english": "polite",
+    "example": "Un élève poli écoute son professeur.",
+    "level": "A2",
+    "theme": "Feelings & Personality"
+  },
+  {
+    "id": "impatient",
+    "french": "impatient",
+    "english": "impatient",
+    "example": "Il est impatient de partir en vacances.",
+    "level": "A2",
+    "theme": "Feelings & Personality"
+  },
+  {
+    "id": "genereux",
+    "french": "généreux",
+    "english": "generous",
+    "example": "Elle est généreuse avec son temps et son argent.",
+    "level": "A2",
+    "theme": "Feelings & Personality"
+  },
+  {
+    "id": "honnete",
+    "french": "honnête",
+    "english": "honest",
+    "example": "Sois honnête avec ton professeur.",
+    "level": "A2",
+    "theme": "Feelings & Personality"
+  },
+  {
+    "id": "courageux",
+    "french": "courageux",
+    "english": "brave",
+    "example": "Le pompier courageux entre dans le bâtiment.",
+    "level": "A2",
+    "theme": "Feelings & Personality"
+  },
+  {
+    "id": "paresseux",
+    "french": "paresseux",
+    "english": "lazy",
+    "example": "L'élève paresseux ne fait pas ses devoirs.",
+    "level": "A2",
+    "theme": "Feelings & Personality"
+  },
+  {
+    "id": "travailleur",
+    "french": "travailleur",
+    "english": "hard-working",
+    "example": "C'est un étudiant travailleur et sérieux.",
+    "level": "A2",
+    "theme": "Feelings & Personality"
+  },
+  {
+    "id": "intelligent",
+    "french": "intelligent",
+    "english": "intelligent",
+    "example": "Elle est intelligente et curieuse.",
+    "level": "A2",
+    "theme": "Feelings & Personality"
+  },
+  {
+    "id": "serieux",
+    "french": "sérieux",
+    "english": "serious/reliable",
+    "example": "C'est un employé sérieux et ponctuel.",
+    "level": "A2",
+    "theme": "Feelings & Personality"
+  },
+  {
+    "id": "fier",
+    "french": "fier",
+    "english": "proud",
+    "example": "Elle est fière de son diplôme.",
+    "level": "A2",
+    "theme": "Feelings & Personality"
+  },
+  {
+    "id": "l-education",
+    "french": "l'éducation",
+    "english": "education",
+    "example": "L'éducation des enfants commence à la maison.",
+    "level": "A2",
+    "theme": "Education"
+  },
+  {
+    "id": "l-enseignement",
+    "french": "l'enseignement",
+    "english": "teaching/education",
+    "example": "L'enseignement des langues demande de la patience.",
+    "level": "A2",
+    "theme": "Education"
+  },
+  {
+    "id": "la-formation",
+    "french": "la formation",
+    "english": "training/education",
+    "example": "Elle suit une formation en informatique.",
+    "level": "A2",
+    "theme": "Education"
+  },
+  {
+    "id": "le-controle",
+    "french": "le contrôle",
+    "english": "test/quiz (school)",
+    "example": "Nous avons un contrôle de mathématiques vendredi.",
+    "level": "A2",
+    "theme": "Education"
+  },
+  {
+    "id": "la-note",
+    "french": "la note",
+    "english": "grade/mark",
+    "example": "Elle a obtenu une bonne note en français.",
+    "level": "A2",
+    "theme": "Education"
+  },
+  {
+    "id": "le-bulletin",
+    "french": "le bulletin",
+    "english": "report card",
+    "example": "Le bulletin arrive à la fin du trimestre.",
+    "level": "A2",
+    "theme": "Education"
+  },
+  {
+    "id": "le-diplome",
+    "french": "le diplôme",
+    "english": "diploma/degree",
+    "example": "Il a reçu son diplôme en juin.",
+    "level": "A2",
+    "theme": "Education"
+  },
+  {
+    "id": "le-certificat",
+    "french": "le certificat",
+    "english": "certificate",
+    "example": "Ce certificat prouve ton niveau de français.",
+    "level": "A2",
+    "theme": "Education"
+  },
+  {
+    "id": "la-matiere",
+    "french": "la matière",
+    "english": "subject (school)",
+    "example": "Quelle matière préfères-tu à l'école ?",
+    "level": "A2",
+    "theme": "Education"
+  },
+  {
+    "id": "les-mathematiques",
+    "french": "les mathématiques",
+    "english": "mathematics",
+    "example": "Les mathématiques demandent beaucoup de pratique.",
+    "level": "A2",
+    "theme": "Education",
+    "spoken": "les maths",
+    "register": "casual",
+    "examSafe": false
+  },
+  {
+    "id": "la-physique",
+    "french": "la physique",
+    "english": "physics",
+    "example": "La physique explique le mouvement des objets.",
+    "level": "A2",
+    "theme": "Education"
+  },
+  {
+    "id": "la-chimie",
+    "french": "la chimie",
+    "english": "chemistry",
+    "example": "En chimie, nous faisons des expériences.",
+    "level": "A2",
+    "theme": "Education"
+  },
+  {
+    "id": "la-biologie",
+    "french": "la biologie",
+    "english": "biology",
+    "example": "La biologie étudie les plantes et les animaux.",
+    "level": "A2",
+    "theme": "Education"
+  },
+  {
+    "id": "la-geographie",
+    "french": "la géographie",
+    "english": "geography",
+    "example": "En géographie, nous apprenons les pays d'Europe.",
+    "level": "A2",
+    "theme": "Education"
+  },
+  {
+    "id": "la-litterature",
+    "french": "la littérature",
+    "english": "literature",
+    "example": "Elle aime la littérature française du dix-neuvième siècle.",
+    "level": "A2",
+    "theme": "Education"
+  },
+  {
+    "id": "la-philosophie",
+    "french": "la philosophie",
+    "english": "philosophy",
+    "example": "La philosophie pose des questions sur la vie.",
+    "level": "A2",
+    "theme": "Education"
+  },
+  {
+    "id": "les-sciences",
+    "french": "les sciences",
+    "english": "science",
+    "example": "Les sciences intéressent beaucoup cet élève.",
+    "level": "A2",
+    "theme": "Education"
+  },
+  {
+    "id": "l-informatique",
+    "french": "l'informatique",
+    "english": "computing/IT",
+    "example": "Il étudie l'informatique à l'université.",
+    "level": "A2",
+    "theme": "Education",
+    "spoken": "l'info",
+    "register": "casual",
+    "examSafe": false
+  },
+  {
+    "id": "le-vocabulaire",
+    "french": "le vocabulaire",
+    "english": "vocabulary",
+    "example": "Apprends dix mots de vocabulaire chaque jour.",
+    "level": "A2",
+    "theme": "Education"
+  },
+  {
+    "id": "la-grammaire",
+    "french": "la grammaire",
+    "english": "grammar",
+    "example": "La grammaire française n'est pas toujours facile.",
+    "level": "A2",
+    "theme": "Education"
+  },
+  {
+    "id": "la-prononciation",
+    "french": "la prononciation",
+    "english": "pronunciation",
+    "example": "Sa prononciation s'améliore avec la pratique.",
+    "level": "A2",
+    "theme": "Education"
+  },
+  {
+    "id": "l-orthographe",
+    "french": "l'orthographe",
+    "english": "spelling",
+    "example": "L'orthographe de ce mot est difficile.",
+    "level": "A2",
+    "theme": "Education"
+  },
+  {
+    "id": "la-traduction",
+    "french": "la traduction",
+    "english": "translation",
+    "example": "La traduction de ce texte prend une heure.",
+    "level": "A2",
+    "theme": "Education"
+  },
+  {
+    "id": "le-dictionnaire",
+    "french": "le dictionnaire",
+    "english": "dictionary",
+    "example": "Cherche ce mot dans le dictionnaire.",
+    "level": "A2",
+    "theme": "Education",
+    "spoken": "le dico",
+    "register": "casual",
+    "examSafe": false
+  },
+  {
+    "id": "le-manuel",
+    "french": "le manuel",
+    "english": "textbook",
+    "example": "Ouvrez votre manuel à la page vingt.",
+    "level": "A2",
+    "theme": "Education"
+  },
+  {
+    "id": "l-exercice",
+    "french": "l'exercice",
+    "english": "exercise",
+    "example": "Fais cet exercice avant demain.",
+    "level": "A2",
+    "theme": "Education"
+  },
+  {
+    "id": "le-tableau",
+    "french": "le tableau",
+    "english": "board (classroom)",
+    "example": "Le professeur écrit la phrase au tableau.",
+    "level": "A2",
+    "theme": "Education"
+  },
+  {
+    "id": "la-regle",
+    "french": "la règle",
+    "english": "ruler/rule",
+    "example": "Trace une ligne avec ta règle.",
+    "level": "A2",
+    "theme": "Education"
+  },
+  {
+    "id": "le-cartable",
+    "french": "le cartable",
+    "english": "schoolbag",
+    "example": "Son cartable est plein de livres.",
+    "level": "A2",
+    "theme": "Education"
+  },
+  {
+    "id": "l-enseignant",
+    "french": "l'enseignant",
+    "english": "teacher",
+    "example": "L'enseignant explique la leçon deux fois.",
+    "level": "A2",
+    "theme": "Education"
+  },
+  {
+    "id": "le-camarade-de-classe",
+    "french": "le camarade de classe",
+    "english": "classmate",
+    "example": "Mes camarades de classe viennent de plusieurs pays.",
+    "level": "A2",
+    "theme": "Education"
+  },
+  {
+    "id": "la-cantine",
+    "french": "la cantine",
+    "english": "canteen",
+    "example": "Nous déjeunons à la cantine de l'école.",
+    "level": "A2",
+    "theme": "Education"
+  },
+  {
+    "id": "la-cour-de-recreation",
+    "french": "la cour de récréation",
+    "english": "playground",
+    "example": "Les enfants jouent dans la cour de récréation.",
+    "level": "A2",
+    "theme": "Education"
+  },
+  {
+    "id": "le-trimestre",
+    "french": "le trimestre",
+    "english": "term/quarter",
+    "example": "Le premier trimestre finit en décembre.",
+    "level": "A2",
+    "theme": "Education"
+  },
+  {
+    "id": "le-semestre",
+    "french": "le semestre",
+    "english": "semester",
+    "example": "Ce semestre, nous étudions la biologie.",
+    "level": "A2",
+    "theme": "Education"
+  },
+  {
+    "id": "l-emploi-du-temps",
+    "french": "l'emploi du temps",
+    "english": "timetable/schedule",
+    "example": "Mon emploi du temps change chaque semaine.",
+    "level": "A2",
+    "theme": "Education"
+  },
+  {
+    "id": "la-rentree",
+    "french": "la rentrée",
+    "english": "start of the school year",
+    "example": "La rentrée a lieu au début du mois de septembre.",
+    "level": "A2",
+    "theme": "Education"
+  },
+  {
+    "id": "reviser",
+    "french": "réviser",
+    "english": "to revise/review",
+    "example": "Je révise mes leçons chaque soir.",
+    "level": "A2",
+    "theme": "Education"
+  },
+  {
+    "id": "memoriser",
+    "french": "mémoriser",
+    "english": "to memorise",
+    "example": "Mémorise ces phrases pour l'examen oral.",
+    "level": "A2",
+    "theme": "Education"
+  },
+  {
+    "id": "repeter",
+    "french": "répéter",
+    "english": "to repeat",
+    "example": "Répétez la phrase après moi.",
+    "level": "A2",
+    "theme": "Education"
+  },
+  {
+    "id": "corriger",
+    "french": "corriger",
+    "english": "to correct",
+    "example": "Le professeur corrige nos devoirs le soir.",
+    "level": "A2",
+    "theme": "Education"
+  },
+  {
+    "id": "traduire",
+    "french": "traduire",
+    "english": "to translate",
+    "example": "Traduis cette phrase en français.",
+    "level": "A2",
+    "theme": "Education"
+  },
+  {
+    "id": "prononcer",
+    "french": "prononcer",
+    "english": "to pronounce",
+    "example": "Comment prononce-t-on ce mot ?",
+    "level": "A2",
+    "theme": "Education"
+  },
+  {
+    "id": "epeler",
+    "french": "épeler",
+    "english": "to spell",
+    "example": "Épelez votre nom, s'il vous plaît.",
+    "level": "A2",
+    "theme": "Education"
+  },
+  {
+    "id": "poser-une-question",
+    "french": "poser une question",
+    "english": "to ask a question",
+    "example": "Pose une question si tu ne comprends pas.",
+    "level": "A2",
+    "theme": "Education"
+  },
+  {
+    "id": "reussir",
+    "french": "réussir",
+    "english": "to succeed/pass",
+    "example": "Elle a réussi son examen de français.",
+    "level": "A2",
+    "theme": "Education"
+  },
+  {
+    "id": "echouer",
+    "french": "échouer",
+    "english": "to fail",
+    "example": "Il a échoué au contrôle mais il réessaiera.",
+    "level": "A2",
+    "theme": "Education"
+  },
+  {
+    "id": "s-inscrire",
+    "french": "s'inscrire",
+    "english": "to enrol/register",
+    "example": "Je m'inscris au cours de français en ligne.",
+    "level": "A2",
+    "theme": "Education"
+  },
+  {
+    "id": "absent",
+    "french": "absent",
+    "english": "absent",
+    "example": "Deux élèves sont absents aujourd'hui.",
+    "level": "A2",
+    "theme": "Education"
+  },
+  {
+    "id": "doue",
+    "french": "doué",
+    "english": "gifted/talented",
+    "example": "C'est un élève doué en musique.",
+    "level": "A2",
+    "theme": "Education"
+  },
+  {
+    "id": "parce-que",
+    "french": "parce que",
+    "english": "because",
+    "example": "Je reste à la maison parce que je suis malade.",
+    "level": "A2",
+    "theme": "Time & Connectors"
+  },
+  {
+    "id": "donc",
+    "french": "donc",
+    "english": "so/therefore",
+    "example": "Il pleut, donc nous prenons le bus.",
+    "level": "A2",
+    "theme": "Time & Connectors"
+  },
+  {
+    "id": "mais",
+    "french": "mais",
+    "english": "but",
+    "example": "Je veux sortir, mais je dois travailler.",
+    "level": "A2",
+    "theme": "Time & Connectors"
+  },
+  {
+    "id": "alors",
+    "french": "alors",
+    "english": "so/then",
+    "example": "Tu es fatigué, alors repose-toi un peu.",
+    "level": "A2",
+    "theme": "Time & Connectors"
+  },
+  {
+    "id": "ensuite",
+    "french": "ensuite",
+    "english": "then/next",
+    "example": "D'abord nous mangeons, ensuite nous sortons.",
+    "level": "A2",
+    "theme": "Time & Connectors"
+  },
+  {
+    "id": "d-abord",
+    "french": "d'abord",
+    "english": "first of all",
+    "example": "D'abord, lis la question lentement.",
+    "level": "A2",
+    "theme": "Time & Connectors"
+  },
+  {
+    "id": "enfin",
+    "french": "enfin",
+    "english": "finally",
+    "example": "Enfin, le train arrive à la gare !",
+    "level": "A2",
+    "theme": "Time & Connectors"
+  },
+  {
+    "id": "finalement",
+    "french": "finalement",
+    "english": "finally/in the end",
+    "example": "Finalement, nous avons choisi l'hôtel près de la mer.",
+    "level": "A2",
+    "theme": "Time & Connectors"
+  },
+  {
+    "id": "pourtant",
+    "french": "pourtant",
+    "english": "however/yet",
+    "example": "Il est fatigué, pourtant il continue de travailler.",
+    "level": "A2",
+    "theme": "Time & Connectors"
+  },
+  {
+    "id": "par-contre",
+    "french": "par contre",
+    "english": "on the other hand",
+    "example": "J'aime le thé, par contre je déteste le café.",
+    "level": "A2",
+    "theme": "Time & Connectors"
+  },
+  {
+    "id": "si",
+    "french": "si",
+    "english": "if",
+    "example": "Si tu étudies chaque jour, tu progresseras.",
+    "level": "A2",
+    "theme": "Time & Connectors"
+  },
+  {
+    "id": "pendant-que",
+    "french": "pendant que",
+    "english": "while",
+    "example": "Pendant que je cuisine, écoute la radio.",
+    "level": "A2",
+    "theme": "Time & Connectors"
+  },
+  {
+    "id": "avant-de",
+    "french": "avant de",
+    "english": "before (+ infinitive)",
+    "example": "Lave-toi les mains avant de manger.",
+    "level": "A2",
+    "theme": "Time & Connectors"
+  },
+  {
+    "id": "des-que",
+    "french": "dès que",
+    "english": "as soon as",
+    "example": "Appelle-moi dès que tu arrives.",
+    "level": "A2",
+    "theme": "Time & Connectors"
+  },
+  {
+    "id": "meme-si",
+    "french": "même si",
+    "english": "even if",
+    "example": "Même si c'est difficile, continue d'essayer.",
+    "level": "A2",
+    "theme": "Time & Connectors"
+  },
+  {
+    "id": "pour-que",
+    "french": "pour que",
+    "english": "so that",
+    "example": "Parle lentement pour que je comprenne.",
+    "level": "A2",
+    "theme": "Time & Connectors"
+  },
+  {
+    "id": "grace-a",
+    "french": "grâce à",
+    "english": "thanks to",
+    "example": "Grâce à ton aide, j'ai fini à temps.",
+    "level": "A2",
+    "theme": "Time & Connectors"
+  },
+  {
+    "id": "a-cause-de",
+    "french": "à cause de",
+    "english": "because of",
+    "example": "Le vol est annulé à cause de la tempête.",
+    "level": "A2",
+    "theme": "Time & Connectors"
+  },
+  {
+    "id": "par-exemple",
+    "french": "par exemple",
+    "english": "for example",
+    "example": "J'aime les fruits, par exemple les pommes.",
+    "level": "A2",
+    "theme": "Time & Connectors"
+  },
+  {
+    "id": "c-est-a-dire",
+    "french": "c'est-à-dire",
+    "english": "that is to say",
+    "example": "Il est bilingue, c'est-à-dire qu'il parle deux langues.",
+    "level": "A2",
+    "theme": "Time & Connectors"
+  },
+  {
+    "id": "en-fait",
+    "french": "en fait",
+    "english": "actually/in fact",
+    "example": "En fait, je préfère rester à la maison.",
+    "level": "A2",
+    "theme": "Time & Connectors"
+  },
+  {
+    "id": "de-plus",
+    "french": "de plus",
+    "english": "moreover/in addition",
+    "example": "De plus, le prix comprend le petit-déjeuner.",
+    "level": "A2",
+    "theme": "Time & Connectors"
+  },
+  {
+    "id": "aussi",
+    "french": "aussi",
+    "english": "also/too",
+    "example": "Elle parle français et aussi anglais.",
+    "level": "A2",
+    "theme": "Time & Connectors"
+  },
+  {
+    "id": "seulement",
+    "french": "seulement",
+    "english": "only",
+    "example": "Il reste seulement deux places dans le bus.",
+    "level": "A2",
+    "theme": "Time & Connectors"
+  },
+  {
+    "id": "surtout",
+    "french": "surtout",
+    "english": "especially",
+    "example": "J'aime surtout les légumes frais du marché.",
+    "level": "A2",
+    "theme": "Time & Connectors"
+  },
+  {
+    "id": "presque",
+    "french": "presque",
+    "english": "almost",
+    "example": "Nous sommes presque arrivés à la maison.",
+    "level": "A2",
+    "theme": "Time & Connectors"
+  },
+  {
+    "id": "rarement",
+    "french": "rarement",
+    "english": "rarely",
+    "example": "Il mange rarement de la viande.",
+    "level": "A2",
+    "theme": "Time & Connectors"
+  },
+  {
+    "id": "habituellement",
+    "french": "habituellement",
+    "english": "usually",
+    "example": "Habituellement, je me lève à sept heures.",
+    "level": "A2",
+    "theme": "Time & Connectors"
+  },
+  {
+    "id": "recemment",
+    "french": "récemment",
+    "english": "recently",
+    "example": "Récemment, elle a changé de travail.",
+    "level": "A2",
+    "theme": "Time & Connectors"
+  },
+  {
+    "id": "autrefois",
+    "french": "autrefois",
+    "english": "in the past/formerly",
+    "example": "Autrefois, les gens écrivaient des lettres.",
+    "level": "A2",
+    "theme": "Time & Connectors"
+  },
+  {
+    "id": "en-avance",
+    "french": "en avance",
+    "english": "early/ahead of time",
+    "example": "Arrive en avance pour ton entretien.",
+    "level": "A2",
+    "theme": "Time & Connectors"
+  },
+  {
+    "id": "a-temps",
+    "french": "à temps",
+    "english": "in time",
+    "example": "Nous sommes arrivés à temps pour le film.",
+    "level": "A2",
+    "theme": "Time & Connectors"
+  },
+  {
+    "id": "tout-de-suite",
+    "french": "tout de suite",
+    "english": "right away",
+    "example": "Réponds à ce message tout de suite.",
+    "level": "A2",
+    "theme": "Time & Connectors"
+  },
+  {
+    "id": "soudain",
+    "french": "soudain",
+    "english": "suddenly",
+    "example": "Soudain, la lumière s'est éteinte.",
+    "level": "A2",
+    "theme": "Time & Connectors"
+  },
+  {
+    "id": "peu-a-peu",
+    "french": "peu à peu",
+    "english": "little by little",
+    "example": "Peu à peu, son français s'améliore.",
+    "level": "A2",
+    "theme": "Time & Connectors"
+  },
+  {
+    "id": "de-temps-en-temps",
+    "french": "de temps en temps",
+    "english": "from time to time",
+    "example": "De temps en temps, nous allons au cinéma.",
+    "level": "A2",
+    "theme": "Time & Connectors"
+  },
+  {
+    "id": "la-veille",
+    "french": "la veille",
+    "english": "the day before",
+    "example": "La veille du voyage, elle prépare sa valise.",
+    "level": "A2",
+    "theme": "Time & Connectors"
+  },
+  {
+    "id": "le-lendemain",
+    "french": "le lendemain",
+    "english": "the next day",
+    "example": "Le lendemain, nous avons visité le château.",
+    "level": "A2",
+    "theme": "Time & Connectors"
+  },
+  {
+    "id": "la-duree",
+    "french": "la durée",
+    "english": "duration",
+    "example": "La durée du vol est de deux heures.",
+    "level": "A2",
+    "theme": "Time & Connectors"
+  },
+  {
+    "id": "le-moment",
+    "french": "le moment",
+    "english": "moment",
+    "example": "C'est le bon moment pour poser ta question.",
+    "level": "A2",
+    "theme": "Time & Connectors"
+  },
+  {
+    "id": "le-passe",
+    "french": "le passé",
+    "english": "past",
+    "example": "Dans le passé, il habitait à Lyon.",
+    "level": "A2",
+    "theme": "Time & Connectors"
+  },
+  {
+    "id": "le-present",
+    "french": "le présent",
+    "english": "present (time)",
+    "example": "Vis dans le présent et profite de chaque jour.",
+    "level": "A2",
+    "theme": "Time & Connectors"
+  },
+  {
+    "id": "l-avenir",
+    "french": "l'avenir",
+    "english": "future",
+    "example": "Elle prépare son avenir avec soin.",
+    "level": "A2",
+    "theme": "Time & Connectors"
+  },
+  {
+    "id": "le-debut",
+    "french": "le début",
+    "english": "beginning/start",
+    "example": "Au début du cours, le professeur pose des questions.",
+    "level": "A2",
+    "theme": "Time & Connectors"
+  },
+  {
+    "id": "la-fin",
+    "french": "la fin",
+    "english": "end",
+    "example": "À la fin du film, tout le monde applaudit.",
+    "level": "A2",
+    "theme": "Time & Connectors"
+  },
+  {
+    "id": "la-fois",
+    "french": "la fois",
+    "english": "time/occasion",
+    "example": "La première fois, c'était difficile.",
+    "level": "A2",
+    "theme": "Time & Connectors"
+  },
+  {
+    "id": "la-journee",
+    "french": "la journée",
+    "english": "day (duration)",
+    "example": "Nous passons la journée à la plage.",
+    "level": "A2",
+    "theme": "Time & Connectors"
+  },
+  {
+    "id": "l-apres-midi",
+    "french": "l'après-midi",
+    "english": "afternoon",
+    "example": "Nous visitons le musée cet après-midi.",
+    "level": "A2",
+    "theme": "Time & Connectors"
+  },
+  {
+    "id": "le-coucher-du-soleil",
+    "french": "le coucher du soleil",
+    "english": "sunset",
+    "example": "Le coucher du soleil sur la mer est magnifique.",
+    "level": "A2",
+    "theme": "Time & Connectors"
+  },
+  {
+    "id": "le-lever-du-soleil",
+    "french": "le lever du soleil",
+    "english": "sunrise",
+    "example": "Nous nous levons tôt pour voir le lever du soleil.",
+    "level": "A2",
+    "theme": "Time & Connectors"
+  }
+]

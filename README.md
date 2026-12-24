@@ -31,21 +31,28 @@ to their most recently active language. Serial path, nothing tested before it is
   identity → family → home/routine → food/shopping → city/transport →
   leisure/weather/time → health → A1 review/mock. Continuing story cast,
   can-do goal per unit, real-life mission, 12-step lesson structure.
+- **A2 complete** (units 9–16 × 6 roles = 48 more lessons per language,
+  102 lessons/language total): German Perfekt → past modals → dative →
+  two-way prepositions → adjective endings/comparative → weil/dass/wenn →
+  reflexive verbs → Goethe-A2-style mock; French passé composé →
+  imparfait → futur → object pronouns → y/en + imperative →
+  comparative/qui-que → reflexive + connectors → DELF-A2-style mock.
 - **Dual-track native layer**: book/exam form + how natives really talk,
   with register label (formal/neutral/casual/slang) and exam-safe flag.
-  132 real-life chunks per language (particles/fillers, café, shopping,
-  transport, phone, texting — slang is recognise-first).
+  300 real-life chunks per language (132 A1 + 168 A2; particles/fillers,
+  café, shopping, transport, phone, texting — slang is recognise-first).
 - **FSRS-style scheduling** (90% target retention) replacing SM-2, daily
   new-card load caps (A1 ≤8, A2 ≤10, B1 ≤12, B2 ≤15), review backlog cap,
   mistake-repair loop, serial daily flow (revision → mistake repair → new
   lesson → input → speaking → wrap-up), can-do portfolio, 5/15/30/60-minute
   sessions, streak freezes (a missed day never resets progress).
-- **Honest content counts**: German 819 cards (687 words across A1–C2 from
-  the original content + 132 A1 chunks; A1 words 365) and French 792 cards
-  (660 A1 words + 132 A1 chunks); 54 lessons per language. **A2–B2 units are
-  in preparation** — the data model slots them into the same serial path;
-  the app does not claim levels that are not built. B2 honestly takes
-  ~450–650 guided hours.
+- **Honest content counts**: German 1,791 cards (1,491 words: A1 650 +
+  A2 650 + 191 B1–C2 from the original content; 300 chunks) and French
+  1,600 cards (1,300 words: A1 660 + A2 640; 300 chunks); 102 lessons per
+  language (Pre-A1 6 + A1 48 + A2 48). **A1 and A2 are complete for both
+  languages; B1–B2 units are in preparation** — the data model slots them
+  into the same serial path; the app does not claim levels that are not
+  built. B2 honestly takes ~450–650 guided hours.
 - **Menu after login**: Switch language · Lessons progress (how many done,
   what is done, per language) · Reading (level-wise jokes, stories, fun
   facts with English help) · **World news** (the world's trending/top

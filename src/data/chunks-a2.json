@@ -1,0 +1,3366 @@
+{
+ "de": [
+  {
+   "id": "de-a2-001",
+   "book": "Ist das dein Ernst?",
+   "spoken": "Ehrlich jetzt?",
+   "english": "Are you serious?",
+   "register": "casual",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "reactions"
+  },
+  {
+   "id": "de-a2-002",
+   "book": "Das kann doch nicht wahr sein!",
+   "spoken": "Das kann doch nich' wahr sein!",
+   "english": "That can't be true!",
+   "register": "casual",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "reactions"
+  },
+  {
+   "id": "de-a2-003",
+   "book": "Ach, komm schon!",
+   "spoken": "Ach komm schon!",
+   "english": "Oh, come on!",
+   "register": "casual",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "reactions"
+  },
+  {
+   "id": "de-a2-004",
+   "book": "Das ist ja toll!",
+   "spoken": "Na toll...",
+   "english": "Great, just great... (ironic)",
+   "register": "casual",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "reactions"
+  },
+  {
+   "id": "de-a2-005",
+   "book": "Zum Glück ist nichts passiert.",
+   "spoken": "Zum Glück is' nix passiert.",
+   "english": "Luckily nothing happened.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "reactions"
+  },
+  {
+   "id": "de-a2-006",
+   "book": "Das hätte ich nicht gedacht.",
+   "spoken": "Hätt' ich nich' gedacht.",
+   "english": "I wouldn't have thought that.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "reactions"
+  },
+  {
+   "id": "de-a2-007",
+   "book": "Da hast du völlig recht.",
+   "spoken": "Da haste völlig recht.",
+   "english": "You're completely right about that.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "reactions"
+  },
+  {
+   "id": "de-a2-008",
+   "book": "Das ist unglaublich!",
+   "spoken": "Das is' krass!",
+   "english": "That's incredible! / That's crazy!",
+   "register": "slang",
+   "examSafe": false,
+   "level": "A2",
+   "theme": "reactions"
+  },
+  {
+   "id": "de-a2-009",
+   "book": "Keine Sorge, das klappt schon.",
+   "spoken": "Keine Sorge, das klappt schon.",
+   "english": "Don't worry, it'll work out.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "reactions"
+  },
+  {
+   "id": "de-a2-010",
+   "book": "Oh nein, nicht schon wieder!",
+   "spoken": "Oh nein, nich' schon wieder!",
+   "english": "Oh no, not again!",
+   "register": "casual",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "reactions"
+  },
+  {
+   "id": "de-a2-011",
+   "book": "Das ist ja der Wahnsinn!",
+   "spoken": "Is' ja der Wahnsinn!",
+   "english": "That's amazing! / That's insane!",
+   "register": "slang",
+   "examSafe": false,
+   "level": "A2",
+   "theme": "reactions"
+  },
+  {
+   "id": "de-a2-012",
+   "book": "Ich drücke dir die Daumen.",
+   "spoken": "Ich drück' dir die Daumen.",
+   "english": "I'll keep my fingers crossed for you.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "reactions"
+  },
+  {
+   "id": "de-a2-013",
+   "book": "Komm doch einfach mit!",
+   "spoken": "Komm doch einfach mit!",
+   "english": "Just come along!",
+   "register": "casual",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "fillers/particles"
+  },
+  {
+   "id": "de-a2-014",
+   "book": "Das weißt du doch.",
+   "spoken": "Das weißte doch.",
+   "english": "You know that, don't you.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "fillers/particles"
+  },
+  {
+   "id": "de-a2-015",
+   "book": "Warte mal kurz.",
+   "spoken": "Warte mal kurz.",
+   "english": "Wait a moment.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "fillers/particles"
+  },
+  {
+   "id": "de-a2-016",
+   "book": "Schau mal, da ist er.",
+   "spoken": "Guck mal, da is' er.",
+   "english": "Look, there he is.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "fillers/particles"
+  },
+  {
+   "id": "de-a2-017",
+   "book": "Das ist halt so.",
+   "spoken": "Is' halt so.",
+   "english": "That's just how it is.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "fillers/particles"
+  },
+  {
+   "id": "de-a2-018",
+   "book": "Dann machen wir es eben morgen.",
+   "spoken": "Dann machen wir's eben morgen.",
+   "english": "Then we'll just do it tomorrow.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "fillers/particles"
+  },
+  {
+   "id": "de-a2-019",
+   "book": "Das wird schon wieder.",
+   "spoken": "Das wird schon.",
+   "english": "It'll be all right again.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "fillers/particles"
+  },
+  {
+   "id": "de-a2-020",
+   "book": "Eigentlich wollte ich zu Hause bleiben.",
+   "spoken": "Eigentlich wollt' ich zu Hause bleiben.",
+   "english": "Actually, I wanted to stay at home.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "fillers/particles"
+  },
+  {
+   "id": "de-a2-021",
+   "book": "Er kommt wohl später.",
+   "spoken": "Er kommt wohl später.",
+   "english": "He's probably coming later.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "fillers/particles"
+  },
+  {
+   "id": "de-a2-022",
+   "book": "Du bist ja schon da!",
+   "spoken": "Du bist ja schon da!",
+   "english": "Oh, you're already here!",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "fillers/particles"
+  },
+  {
+   "id": "de-a2-023",
+   "book": "Hör mal zu!",
+   "spoken": "Hör mal zu!",
+   "english": "Listen!",
+   "register": "casual",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "fillers/particles"
+  },
+  {
+   "id": "de-a2-024",
+   "book": "Na ja, es geht so.",
+   "spoken": "Na ja, geht so.",
+   "english": "Well, so-so.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "fillers/particles"
+  },
+  {
+   "id": "de-a2-025",
+   "book": "Hätten Sie einen Tisch am Fenster?",
+   "spoken": "Hätten Sie 'nen Tisch am Fenster?",
+   "english": "Would you have a table by the window?",
+   "register": "formal",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "café/restaurant"
+  },
+  {
+   "id": "de-a2-026",
+   "book": "Ich hätte gern die Speisekarte.",
+   "spoken": "Ich hätt' gern die Karte.",
+   "english": "I'd like the menu, please.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "café/restaurant"
+  },
+  {
+   "id": "de-a2-027",
+   "book": "Was können Sie uns empfehlen?",
+   "spoken": "Was können Sie empfehlen?",
+   "english": "What can you recommend to us?",
+   "register": "formal",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "café/restaurant"
+  },
+  {
+   "id": "de-a2-028",
+   "book": "Für mich bitte dasselbe.",
+   "spoken": "Für mich dasselbe, bitte.",
+   "english": "The same for me, please.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "café/restaurant"
+  },
+  {
+   "id": "de-a2-029",
+   "book": "Ohne Zucker, bitte.",
+   "spoken": "Ohne Zucker, bitte.",
+   "english": "Without sugar, please.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "café/restaurant"
+  },
+  {
+   "id": "de-a2-030",
+   "book": "Könnte ich noch etwas Wasser bekommen?",
+   "spoken": "Kann ich noch Wasser haben?",
+   "english": "Could I have some more water?",
+   "register": "formal",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "café/restaurant"
+  },
+  {
+   "id": "de-a2-031",
+   "book": "Das Essen war wirklich lecker.",
+   "spoken": "Das war echt lecker.",
+   "english": "The food was really tasty.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "café/restaurant"
+  },
+  {
+   "id": "de-a2-032",
+   "book": "Ich bin satt, danke.",
+   "spoken": "Ich bin satt, danke.",
+   "english": "I'm full, thanks.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "café/restaurant"
+  },
+  {
+   "id": "de-a2-033",
+   "book": "Wir möchten gern zahlen.",
+   "spoken": "Wir würden gern zahlen.",
+   "english": "We'd like to pay.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "café/restaurant"
+  },
+  {
+   "id": "de-a2-034",
+   "book": "Stimmt so.",
+   "spoken": "Stimmt so.",
+   "english": "Keep the change.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "café/restaurant"
+  },
+  {
+   "id": "de-a2-035",
+   "book": "Können wir getrennt zahlen?",
+   "spoken": "Geht getrennt zahlen?",
+   "english": "Can we pay separately?",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "café/restaurant"
+  },
+  {
+   "id": "de-a2-036",
+   "book": "Einen Kaffee zum Mitnehmen, bitte.",
+   "spoken": "'Nen Kaffee zum Mitnehmen, bitte.",
+   "english": "A coffee to take away, please.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "café/restaurant"
+  },
+  {
+   "id": "de-a2-037",
+   "book": "Ich suche eine Jacke in Größe M.",
+   "spoken": "Ich such' 'ne Jacke in M.",
+   "english": "I'm looking for a jacket in size M.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "shopping"
+  },
+  {
+   "id": "de-a2-038",
+   "book": "Kann ich das anprobieren?",
+   "spoken": "Kann ich das mal anprobieren?",
+   "english": "Can I try this on?",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "shopping"
+  },
+  {
+   "id": "de-a2-039",
+   "book": "Wo sind die Umkleidekabinen?",
+   "spoken": "Wo sind die Kabinen?",
+   "english": "Where are the changing rooms?",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "shopping"
+  },
+  {
+   "id": "de-a2-040",
+   "book": "Das ist mir ein bisschen zu eng.",
+   "spoken": "Das is' mir 'n bisschen zu eng.",
+   "english": "It's a bit too tight for me.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "shopping"
+  },
+  {
+   "id": "de-a2-041",
+   "book": "Haben Sie das auch in Schwarz?",
+   "spoken": "Gibt's das auch in Schwarz?",
+   "english": "Do you have this in black too?",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "shopping"
+  },
+  {
+   "id": "de-a2-042",
+   "book": "Das steht dir wirklich gut.",
+   "spoken": "Das steht dir echt gut.",
+   "english": "That really suits you.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "shopping"
+  },
+  {
+   "id": "de-a2-043",
+   "book": "Ich überlege es mir noch.",
+   "spoken": "Ich überleg's mir noch.",
+   "english": "I'll think about it some more.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "shopping"
+  },
+  {
+   "id": "de-a2-044",
+   "book": "Ist das im Angebot?",
+   "spoken": "Is' das im Angebot?",
+   "english": "Is that on offer?",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "shopping"
+  },
+  {
+   "id": "de-a2-045",
+   "book": "Ich habe nur einen Fünfzig-Euro-Schein.",
+   "spoken": "Ich hab' nur 'nen Fuffi.",
+   "english": "I only have a fifty-euro note.",
+   "register": "slang",
+   "examSafe": false,
+   "level": "A2",
+   "theme": "shopping"
+  },
+  {
+   "id": "de-a2-046",
+   "book": "Ich habe nicht genug Geld dabei.",
+   "spoken": "Ich hab' nich' genug Kohle dabei.",
+   "english": "I don't have enough money with me.",
+   "register": "slang",
+   "examSafe": false,
+   "level": "A2",
+   "theme": "shopping"
+  },
+  {
+   "id": "de-a2-047",
+   "book": "Kann ich das umtauschen?",
+   "spoken": "Kann ich das umtauschen?",
+   "english": "Can I exchange this?",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "shopping"
+  },
+  {
+   "id": "de-a2-048",
+   "book": "Ich brauche noch Brot und Milch.",
+   "spoken": "Ich brauch' noch Brot und Milch.",
+   "english": "I still need bread and milk.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "shopping"
+  },
+  {
+   "id": "de-a2-049",
+   "book": "Entschuldigung, fährt dieser Zug nach Köln?",
+   "spoken": "Entschuldigung, fährt der nach Köln?",
+   "english": "Excuse me, does this train go to Cologne?",
+   "register": "formal",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "transport"
+  },
+  {
+   "id": "de-a2-050",
+   "book": "Ich muss in München umsteigen.",
+   "spoken": "Ich muss in München umsteigen.",
+   "english": "I have to change trains in Munich.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "transport"
+  },
+  {
+   "id": "de-a2-051",
+   "book": "Der Anschlusszug ist schon weg.",
+   "spoken": "Mein Anschluss is' schon weg.",
+   "english": "My connecting train has already left.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "transport"
+  },
+  {
+   "id": "de-a2-052",
+   "book": "Wie viele Haltestellen sind es noch?",
+   "spoken": "Wie viele Haltestellen noch?",
+   "english": "How many stops are there left?",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "transport"
+  },
+  {
+   "id": "de-a2-053",
+   "book": "Mein Fahrrad hat einen Platten.",
+   "spoken": "Mein Rad hat 'nen Platten.",
+   "english": "My bike has a flat tyre.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "transport"
+  },
+  {
+   "id": "de-a2-054",
+   "book": "Wir stehen schon seit einer halben Stunde im Stau.",
+   "spoken": "Wir stehen seit 'ner halben Stunde im Stau.",
+   "english": "We've been stuck in traffic for half an hour.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "transport"
+  },
+  {
+   "id": "de-a2-055",
+   "book": "Kannst du mich am Bahnhof abholen?",
+   "spoken": "Kannste mich am Bahnhof abholen?",
+   "english": "Can you pick me up at the station?",
+   "register": "casual",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "transport"
+  },
+  {
+   "id": "de-a2-056",
+   "book": "Ich komme ungefähr zehn Minuten später an.",
+   "spoken": "Ich komm' so zehn Minuten später an.",
+   "english": "I'll arrive about ten minutes late.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "transport"
+  },
+  {
+   "id": "de-a2-057",
+   "book": "Der Bus ist mir vor der Nase weggefahren.",
+   "spoken": "Der Bus is' mir vor der Nase weggefahren.",
+   "english": "The bus left right in front of me.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "transport"
+  },
+  {
+   "id": "de-a2-058",
+   "book": "Wo kann ich hier parken?",
+   "spoken": "Wo kann man hier parken?",
+   "english": "Where can I park here?",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "transport"
+  },
+  {
+   "id": "de-a2-059",
+   "book": "Ich habe mein Ticket zu Hause vergessen.",
+   "spoken": "Ich hab' mein Ticket zu Hause vergessen.",
+   "english": "I forgot my ticket at home.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "transport"
+  },
+  {
+   "id": "de-a2-060",
+   "book": "Lass uns lieber zu Fuß gehen.",
+   "spoken": "Lass uns lieber laufen.",
+   "english": "Let's walk instead.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "transport"
+  },
+  {
+   "id": "de-a2-061",
+   "book": "Ich brauche einen Termin beim Arzt.",
+   "spoken": "Ich brauch' 'nen Arzttermin.",
+   "english": "I need an appointment with the doctor.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "doctor/health"
+  },
+  {
+   "id": "de-a2-062",
+   "book": "Seit gestern habe ich Halsschmerzen.",
+   "spoken": "Seit gestern tut mir der Hals weh.",
+   "english": "I've had a sore throat since yesterday.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "doctor/health"
+  },
+  {
+   "id": "de-a2-063",
+   "book": "Mir tut der Bauch weh.",
+   "spoken": "Mir tut der Bauch weh.",
+   "english": "My stomach hurts.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "doctor/health"
+  },
+  {
+   "id": "de-a2-064",
+   "book": "Ich kann nachts nicht gut schlafen.",
+   "spoken": "Ich kann nachts nich' gut schlafen.",
+   "english": "I can't sleep well at night.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "doctor/health"
+  },
+  {
+   "id": "de-a2-065",
+   "book": "Ich bin gegen Nüsse allergisch.",
+   "spoken": "Ich bin allergisch gegen Nüsse.",
+   "english": "I'm allergic to nuts.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "doctor/health"
+  },
+  {
+   "id": "de-a2-066",
+   "book": "Wie oft muss ich die Tabletten nehmen?",
+   "spoken": "Wie oft muss ich die nehmen?",
+   "english": "How often do I have to take the tablets?",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "doctor/health"
+  },
+  {
+   "id": "de-a2-067",
+   "book": "Ich fühle mich schon viel besser.",
+   "spoken": "Mir geht's schon viel besser.",
+   "english": "I already feel much better.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "doctor/health"
+  },
+  {
+   "id": "de-a2-068",
+   "book": "Soll ich noch einmal zur Kontrolle kommen?",
+   "spoken": "Soll ich noch mal zur Kontrolle kommen?",
+   "english": "Should I come back for a check-up?",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "doctor/health"
+  },
+  {
+   "id": "de-a2-069",
+   "book": "Ich habe mir den Fuß verstaucht.",
+   "spoken": "Ich hab' mir den Fuß verstaucht.",
+   "english": "I sprained my foot.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "doctor/health"
+  },
+  {
+   "id": "de-a2-070",
+   "book": "Mein Kind hat seit heute Morgen Husten.",
+   "spoken": "Mein Kind hustet seit heute Morgen.",
+   "english": "My child has had a cough since this morning.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "doctor/health"
+  },
+  {
+   "id": "de-a2-071",
+   "book": "Ich brauche ein Rezept für dieses Medikament.",
+   "spoken": "Ich brauch' ein Rezept dafür.",
+   "english": "I need a prescription for this medicine.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "doctor/health"
+  },
+  {
+   "id": "de-a2-072",
+   "book": "Trinken Sie viel Wasser und ruhen Sie sich aus.",
+   "spoken": "Viel trinken und ausruhen, okay?",
+   "english": "Drink plenty of water and rest.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "doctor/health"
+  },
+  {
+   "id": "de-a2-073",
+   "book": "Die Heizung funktioniert nicht richtig.",
+   "spoken": "Die Heizung geht nich' richtig.",
+   "english": "The heating isn't working properly.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "landlord/home"
+  },
+  {
+   "id": "de-a2-074",
+   "book": "In der Küche tropft der Wasserhahn.",
+   "spoken": "In der Küche tropft der Hahn.",
+   "english": "The kitchen tap is dripping.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "landlord/home"
+  },
+  {
+   "id": "de-a2-075",
+   "book": "Könnten Sie bitte einen Handwerker schicken?",
+   "spoken": "Könnten Sie 'nen Handwerker schicken?",
+   "english": "Could you please send a tradesperson?",
+   "register": "formal",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "landlord/home"
+  },
+  {
+   "id": "de-a2-076",
+   "book": "Die Miete ist diesen Monat schon überwiesen.",
+   "spoken": "Die Miete hab' ich schon überwiesen.",
+   "english": "This month's rent has already been transferred.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "landlord/home"
+  },
+  {
+   "id": "de-a2-077",
+   "book": "Wann bekommen wir die Nebenkostenabrechnung?",
+   "spoken": "Wann kommt die Nebenkostenabrechnung?",
+   "english": "When will we get the utility bill statement?",
+   "register": "formal",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "landlord/home"
+  },
+  {
+   "id": "de-a2-078",
+   "book": "Der Nachbar ist nachts sehr laut.",
+   "spoken": "Der Nachbar is' nachts total laut.",
+   "english": "The neighbour is very loud at night.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "landlord/home"
+  },
+  {
+   "id": "de-a2-079",
+   "book": "Ich habe mich aus der Wohnung ausgesperrt.",
+   "spoken": "Ich hab' mich ausgesperrt.",
+   "english": "I've locked myself out of the flat.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "landlord/home"
+  },
+  {
+   "id": "de-a2-080",
+   "book": "Das Bad muss dringend geputzt werden.",
+   "spoken": "Das Bad muss dringend geputzt werden.",
+   "english": "The bathroom urgently needs cleaning.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "landlord/home"
+  },
+  {
+   "id": "de-a2-081",
+   "book": "Kannst du den Müll rausbringen?",
+   "spoken": "Kannste den Müll rausbringen?",
+   "english": "Can you take the rubbish out?",
+   "register": "casual",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "landlord/home"
+  },
+  {
+   "id": "de-a2-082",
+   "book": "Wir brauchen neue Glühbirnen für den Flur.",
+   "spoken": "Wir brauchen neue Birnen für den Flur.",
+   "english": "We need new light bulbs for the hallway.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "landlord/home"
+  },
+  {
+   "id": "de-a2-083",
+   "book": "Die Waschmaschine ist kaputtgegangen.",
+   "spoken": "Die Waschmaschine is' kaputt.",
+   "english": "The washing machine has broken down.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "landlord/home"
+  },
+  {
+   "id": "de-a2-084",
+   "book": "Ab wann ist die Wohnung frei?",
+   "spoken": "Ab wann is' die Wohnung frei?",
+   "english": "From when is the flat available?",
+   "register": "formal",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "landlord/home"
+  },
+  {
+   "id": "de-a2-085",
+   "book": "Ich muss heute länger im Büro bleiben.",
+   "spoken": "Ich muss heute länger bleiben.",
+   "english": "I have to stay at the office longer today.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "work"
+  },
+  {
+   "id": "de-a2-086",
+   "book": "Kannst du mir kurz helfen?",
+   "spoken": "Kannste mir mal kurz helfen?",
+   "english": "Can you help me for a moment?",
+   "register": "casual",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "work"
+  },
+  {
+   "id": "de-a2-087",
+   "book": "Die Besprechung wurde auf morgen verschoben.",
+   "spoken": "Das Meeting wurde auf morgen verschoben.",
+   "english": "The meeting was postponed until tomorrow.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "work"
+  },
+  {
+   "id": "de-a2-088",
+   "book": "Ich habe dir die Datei per E-Mail geschickt.",
+   "spoken": "Ich hab' dir die Datei geschickt.",
+   "english": "I sent you the file by email.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "work"
+  },
+  {
+   "id": "de-a2-089",
+   "book": "Bis wann muss das fertig sein?",
+   "spoken": "Bis wann muss das fertig sein?",
+   "english": "By when does this have to be finished?",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "work"
+  },
+  {
+   "id": "de-a2-090",
+   "book": "Ich schaffe das heute leider nicht mehr.",
+   "spoken": "Das schaff' ich heute nich' mehr.",
+   "english": "Unfortunately I won't manage it today.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "work"
+  },
+  {
+   "id": "de-a2-091",
+   "book": "Könnten wir kurz darüber sprechen?",
+   "spoken": "Können wir kurz drüber sprechen?",
+   "english": "Could we talk about it briefly?",
+   "register": "formal",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "work"
+  },
+  {
+   "id": "de-a2-092",
+   "book": "Mein Computer ist gerade abgestürzt.",
+   "spoken": "Mein Rechner is' gerade abgestürzt.",
+   "english": "My computer just crashed.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "work"
+  },
+  {
+   "id": "de-a2-093",
+   "book": "Ich bin nächste Woche im Urlaub.",
+   "spoken": "Ich bin nächste Woche im Urlaub.",
+   "english": "I'm on holiday next week.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "work"
+  },
+  {
+   "id": "de-a2-094",
+   "book": "Das mache ich gleich nach der Pause.",
+   "spoken": "Mach' ich gleich nach der Pause.",
+   "english": "I'll do that right after the break.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "work"
+  },
+  {
+   "id": "de-a2-095",
+   "book": "Ich habe heute wirklich viel zu tun.",
+   "spoken": "Ich hab' heute echt viel zu tun.",
+   "english": "I really have a lot to do today.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "work"
+  },
+  {
+   "id": "de-a2-096",
+   "book": "Gute Arbeit, weiter so!",
+   "spoken": "Stark, weiter so!",
+   "english": "Good work, keep it up!",
+   "register": "slang",
+   "examSafe": false,
+   "level": "A2",
+   "theme": "work"
+  },
+  {
+   "id": "de-a2-097",
+   "book": "Ich rufe wegen des Termins an.",
+   "spoken": "Ich ruf' wegen des Termins an.",
+   "english": "I'm calling about the appointment.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "phone"
+  },
+  {
+   "id": "de-a2-098",
+   "book": "Könnten Sie mich bitte mit Frau Weber verbinden?",
+   "spoken": "Können Sie mich mit Frau Weber verbinden?",
+   "english": "Could you put me through to Mrs Weber, please?",
+   "register": "formal",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "phone"
+  },
+  {
+   "id": "de-a2-099",
+   "book": "Sie ist gerade nicht am Platz.",
+   "spoken": "Sie is' gerade nich' da.",
+   "english": "She's not at her desk right now.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "phone"
+  },
+  {
+   "id": "de-a2-100",
+   "book": "Ich hinterlasse eine Nachricht.",
+   "spoken": "Ich hinterlass' 'ne Nachricht.",
+   "english": "I'll leave a message.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "phone"
+  },
+  {
+   "id": "de-a2-101",
+   "book": "Du kannst mich auf dem Handy erreichen.",
+   "spoken": "Erreichst mich am besten auf dem Handy.",
+   "english": "You can reach me on my mobile.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "phone"
+  },
+  {
+   "id": "de-a2-102",
+   "book": "Ich höre dich nur ganz schlecht.",
+   "spoken": "Ich hör' dich kaum.",
+   "english": "I can hardly hear you.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "phone"
+  },
+  {
+   "id": "de-a2-103",
+   "book": "Warte, ich stelle dich auf Lautsprecher.",
+   "spoken": "Warte, ich mach' Lautsprecher an.",
+   "english": "Wait, I'll put you on speaker.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "phone"
+  },
+  {
+   "id": "de-a2-104",
+   "book": "Mein Handy ist ins Wasser gefallen.",
+   "spoken": "Mein Handy is' ins Wasser gefallen.",
+   "english": "My phone fell in the water.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "phone"
+  },
+  {
+   "id": "de-a2-105",
+   "book": "Schick mir bitte deine Nummer.",
+   "spoken": "Schick mir mal deine Nummer.",
+   "english": "Send me your number, please.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "phone"
+  },
+  {
+   "id": "de-a2-106",
+   "book": "Wir haben uns gerade verpasst.",
+   "spoken": "Wir haben uns gerade verpasst.",
+   "english": "We just missed each other's calls.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "phone"
+  },
+  {
+   "id": "de-a2-107",
+   "book": "Ich melde mich, sobald ich zu Hause bin.",
+   "spoken": "Ich meld' mich, sobald ich zu Hause bin.",
+   "english": "I'll get in touch as soon as I'm home.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "phone"
+  },
+  {
+   "id": "de-a2-108",
+   "book": "Leg nicht auf, ich bin gleich wieder da.",
+   "spoken": "Leg nich' auf, bin gleich wieder da.",
+   "english": "Don't hang up, I'll be right back.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "phone"
+  },
+  {
+   "id": "de-a2-109",
+   "book": "Was hast du am Wochenende gemacht?",
+   "spoken": "Und, was haste am Wochenende gemacht?",
+   "english": "What did you do at the weekend?",
+   "register": "casual",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "small talk"
+  },
+  {
+   "id": "de-a2-110",
+   "book": "Kennen wir uns nicht von irgendwoher?",
+   "spoken": "Kennen wir uns nich' irgendwoher?",
+   "english": "Don't we know each other from somewhere?",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "small talk"
+  },
+  {
+   "id": "de-a2-111",
+   "book": "Wie lange wohnst du schon hier?",
+   "spoken": "Wie lange wohnste schon hier?",
+   "english": "How long have you lived here?",
+   "register": "casual",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "small talk"
+  },
+  {
+   "id": "de-a2-112",
+   "book": "Das Wetter wird langsam besser.",
+   "spoken": "Das Wetter wird langsam besser.",
+   "english": "The weather is slowly getting better.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "small talk"
+  },
+  {
+   "id": "de-a2-113",
+   "book": "Ich freue mich schon auf den Urlaub.",
+   "spoken": "Ich freu' mich schon auf'n Urlaub.",
+   "english": "I'm already looking forward to the holiday.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "small talk"
+  },
+  {
+   "id": "de-a2-114",
+   "book": "Hast du gut geschlafen?",
+   "spoken": "Gut geschlafen?",
+   "english": "Did you sleep well?",
+   "register": "casual",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "small talk"
+  },
+  {
+   "id": "de-a2-115",
+   "book": "Wie läuft es bei dir?",
+   "spoken": "Wie läuft's bei dir?",
+   "english": "How are things going for you?",
+   "register": "casual",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "small talk"
+  },
+  {
+   "id": "de-a2-116",
+   "book": "Wir haben lange miteinander geredet.",
+   "spoken": "Wir haben ewig gequatscht.",
+   "english": "We chatted for ages.",
+   "register": "slang",
+   "examSafe": false,
+   "level": "A2",
+   "theme": "small talk"
+  },
+  {
+   "id": "de-a2-117",
+   "book": "Kommst du oft hierher?",
+   "spoken": "Kommste oft hierher?",
+   "english": "Do you come here often?",
+   "register": "casual",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "small talk"
+  },
+  {
+   "id": "de-a2-118",
+   "book": "Das ist aber ein schöner Hund!",
+   "spoken": "Was für'n schöner Hund!",
+   "english": "What a lovely dog!",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "small talk"
+  },
+  {
+   "id": "de-a2-119",
+   "book": "Ich muss leider los, mein Bus kommt.",
+   "spoken": "Ich muss los, mein Bus kommt.",
+   "english": "I have to go, my bus is coming.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "small talk"
+  },
+  {
+   "id": "de-a2-120",
+   "book": "Wir sollten uns bald wieder treffen.",
+   "spoken": "Wir sollten uns bald mal wieder treffen.",
+   "english": "We should meet up again soon.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "small talk"
+  },
+  {
+   "id": "de-a2-121",
+   "book": "Das ist leider nicht in Ordnung.",
+   "spoken": "Das geht so nich'.",
+   "english": "That's not acceptable, I'm afraid.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "complaints"
+  },
+  {
+   "id": "de-a2-122",
+   "book": "Ich warte schon seit zwanzig Minuten.",
+   "spoken": "Ich warte schon seit zwanzig Minuten!",
+   "english": "I've been waiting for twenty minutes already.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "complaints"
+  },
+  {
+   "id": "de-a2-123",
+   "book": "Das Zimmer war nicht sauber.",
+   "spoken": "Das Zimmer war nich' sauber.",
+   "english": "The room wasn't clean.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "complaints"
+  },
+  {
+   "id": "de-a2-124",
+   "book": "Hier ist es viel zu laut.",
+   "spoken": "Hier is' es viel zu laut.",
+   "english": "It's far too loud here.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "complaints"
+  },
+  {
+   "id": "de-a2-125",
+   "book": "Das Essen war kalt, als es kam.",
+   "spoken": "Das Essen war kalt.",
+   "english": "The food was cold when it arrived.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "complaints"
+  },
+  {
+   "id": "de-a2-126",
+   "book": "Ich möchte mich über den Service beschweren.",
+   "spoken": "Ich möchte mich über den Service beschweren.",
+   "english": "I'd like to complain about the service.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "complaints"
+  },
+  {
+   "id": "de-a2-127",
+   "book": "So geht das wirklich nicht weiter.",
+   "spoken": "So geht das nich' weiter.",
+   "english": "This really can't go on like this.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "complaints"
+  },
+  {
+   "id": "de-a2-128",
+   "book": "Niemand hat mir Bescheid gesagt.",
+   "spoken": "Mir hat keiner Bescheid gesagt.",
+   "english": "Nobody told me.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "complaints"
+  },
+  {
+   "id": "de-a2-129",
+   "book": "Das ist jetzt schon das dritte Mal.",
+   "spoken": "Das is' jetzt schon das dritte Mal.",
+   "english": "This is the third time now.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "complaints"
+  },
+  {
+   "id": "de-a2-130",
+   "book": "Können Sie das bitte sofort klären?",
+   "spoken": "Können Sie das bitte sofort klären?",
+   "english": "Can you please sort this out immediately?",
+   "register": "formal",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "complaints"
+  },
+  {
+   "id": "de-a2-131",
+   "book": "Ich bin damit überhaupt nicht zufrieden.",
+   "spoken": "Damit bin ich gar nich' zufrieden.",
+   "english": "I'm not at all happy with that.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "complaints"
+  },
+  {
+   "id": "de-a2-132",
+   "book": "Das ärgert mich sehr.",
+   "spoken": "Das nervt total.",
+   "english": "That really annoys me.",
+   "register": "slang",
+   "examSafe": false,
+   "level": "A2",
+   "theme": "complaints"
+  },
+  {
+   "id": "de-a2-133",
+   "book": "Hast du am Samstag schon etwas vor?",
+   "spoken": "Haste Samstag schon was vor?",
+   "english": "Do you already have plans on Saturday?",
+   "register": "casual",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "plans"
+  },
+  {
+   "id": "de-a2-134",
+   "book": "Wollen wir uns um sieben treffen?",
+   "spoken": "Treffen wir uns um sieben?",
+   "english": "Shall we meet at seven?",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "plans"
+  },
+  {
+   "id": "de-a2-135",
+   "book": "Ich schlage vor, dass wir früher losfahren.",
+   "spoken": "Ich würd' sagen, wir fahren früher los.",
+   "english": "I suggest we leave earlier.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "plans"
+  },
+  {
+   "id": "de-a2-136",
+   "book": "Wenn es regnet, bleiben wir zu Hause.",
+   "spoken": "Wenn's regnet, bleiben wir zu Hause.",
+   "english": "If it rains, we'll stay at home.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "plans"
+  },
+  {
+   "id": "de-a2-137",
+   "book": "Ich muss erst noch einkaufen gehen.",
+   "spoken": "Ich muss erst noch einkaufen.",
+   "english": "I still have to go shopping first.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "plans"
+  },
+  {
+   "id": "de-a2-138",
+   "book": "Lass uns nächste Woche zusammen kochen.",
+   "spoken": "Lass uns nächste Woche zusammen kochen.",
+   "english": "Let's cook together next week.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "plans"
+  },
+  {
+   "id": "de-a2-139",
+   "book": "Ich habe vor, mehr Sport zu machen.",
+   "spoken": "Ich hab' vor, mehr Sport zu machen.",
+   "english": "I plan to do more sport.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "plans"
+  },
+  {
+   "id": "de-a2-140",
+   "book": "Hast du Lust, am Freitag etwas zu machen?",
+   "spoken": "Haste Bock, Freitag was zu machen?",
+   "english": "Do you feel like doing something on Friday?",
+   "register": "slang",
+   "examSafe": false,
+   "level": "A2",
+   "theme": "plans"
+  },
+  {
+   "id": "de-a2-141",
+   "book": "Wir könnten ins Kino gehen.",
+   "spoken": "Wir könnten ins Kino gehen.",
+   "english": "We could go to the cinema.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "plans"
+  },
+  {
+   "id": "de-a2-142",
+   "book": "Ich buche die Tickets noch heute.",
+   "spoken": "Ich buch' die Tickets heute noch.",
+   "english": "I'll book the tickets today.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "plans"
+  },
+  {
+   "id": "de-a2-143",
+   "book": "Sag mir Bescheid, wenn du da bist.",
+   "spoken": "Sag Bescheid, wenn du da bist.",
+   "english": "Let me know when you're there.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "plans"
+  },
+  {
+   "id": "de-a2-144",
+   "book": "Am liebsten würde ich ans Meer fahren.",
+   "spoken": "Am liebsten würd' ich ans Meer fahren.",
+   "english": "Most of all I'd like to go to the sea.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "plans"
+  },
+  {
+   "id": "de-a2-145",
+   "book": "Gestern bin ich früh aufgestanden.",
+   "spoken": "Gestern bin ich früh aufgestanden.",
+   "english": "Yesterday I got up early.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "past stories"
+  },
+  {
+   "id": "de-a2-146",
+   "book": "Wir haben den ganzen Tag am See verbracht.",
+   "spoken": "Wir waren den ganzen Tag am See.",
+   "english": "We spent the whole day at the lake.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "past stories"
+  },
+  {
+   "id": "de-a2-147",
+   "book": "Plötzlich hat es angefangen zu regnen.",
+   "spoken": "Plötzlich hat's angefangen zu regnen.",
+   "english": "Suddenly it started to rain.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "past stories"
+  },
+  {
+   "id": "de-a2-148",
+   "book": "Ich habe meinen Schlüssel verloren.",
+   "spoken": "Ich hab' meinen Schlüssel verloren.",
+   "english": "I lost my key.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "past stories"
+  },
+  {
+   "id": "de-a2-149",
+   "book": "Er hat mir gestern alles erzählt.",
+   "spoken": "Er hat mir gestern alles erzählt.",
+   "english": "He told me everything yesterday.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "past stories"
+  },
+  {
+   "id": "de-a2-150",
+   "book": "Früher habe ich in einer kleinen Stadt gewohnt.",
+   "spoken": "Früher hab' ich in 'ner kleinen Stadt gewohnt.",
+   "english": "I used to live in a small town.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "past stories"
+  },
+  {
+   "id": "de-a2-151",
+   "book": "Als Kind bin ich oft Fahrrad gefahren.",
+   "spoken": "Als Kind bin ich oft Rad gefahren.",
+   "english": "As a child I often rode my bike.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "past stories"
+  },
+  {
+   "id": "de-a2-152",
+   "book": "Wir sind erst spät nach Hause gekommen.",
+   "spoken": "Wir sind erst spät heimgekommen.",
+   "english": "We only got home late.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "past stories"
+  },
+  {
+   "id": "de-a2-153",
+   "book": "Das Konzert hat mir sehr gefallen.",
+   "spoken": "Das Konzert war mega.",
+   "english": "I really enjoyed the concert.",
+   "register": "slang",
+   "examSafe": false,
+   "level": "A2",
+   "theme": "past stories"
+  },
+  {
+   "id": "de-a2-154",
+   "book": "Ich habe ihn zufällig im Supermarkt getroffen.",
+   "spoken": "Ich hab' ihn zufällig im Supermarkt getroffen.",
+   "english": "I met him by chance in the supermarket.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "past stories"
+  },
+  {
+   "id": "de-a2-155",
+   "book": "Zuerst haben wir gegessen, dann sind wir spazieren gegangen.",
+   "spoken": "Erst gegessen, dann spazieren gegangen.",
+   "english": "First we ate, then we went for a walk.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "past stories"
+  },
+  {
+   "id": "de-a2-156",
+   "book": "Am Ende war alles gut.",
+   "spoken": "Am Ende war alles gut.",
+   "english": "In the end everything was fine.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "past stories"
+  },
+  {
+   "id": "de-a2-157",
+   "book": "Ich finde, das ist eine gute Idee.",
+   "spoken": "Ich find', das is' 'ne gute Idee.",
+   "english": "I think that's a good idea.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "opinions"
+  },
+  {
+   "id": "de-a2-158",
+   "book": "Meiner Meinung nach ist das zu teuer.",
+   "spoken": "Meiner Meinung nach is' das zu teuer.",
+   "english": "In my opinion that's too expensive.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "opinions"
+  },
+  {
+   "id": "de-a2-159",
+   "book": "Ich bin dagegen, weil es zu lange dauert.",
+   "spoken": "Ich bin dagegen, das dauert zu lange.",
+   "english": "I'm against it because it takes too long.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "opinions"
+  },
+  {
+   "id": "de-a2-160",
+   "book": "Einerseits stimmt das, andererseits ist es kompliziert.",
+   "spoken": "Einerseits ja, andererseits is' es kompliziert.",
+   "english": "On the one hand that's true, on the other it's complicated.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "opinions"
+  },
+  {
+   "id": "de-a2-161",
+   "book": "Ich glaube, wir sollten noch warten.",
+   "spoken": "Ich glaub', wir sollten noch warten.",
+   "english": "I think we should wait a bit longer.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "opinions"
+  },
+  {
+   "id": "de-a2-162",
+   "book": "Das sehe ich anders.",
+   "spoken": "Das seh' ich anders.",
+   "english": "I see that differently.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "opinions"
+  },
+  {
+   "id": "de-a2-163",
+   "book": "Für mich ist das am wichtigsten.",
+   "spoken": "Für mich is' das am wichtigsten.",
+   "english": "For me that's the most important thing.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "opinions"
+  },
+  {
+   "id": "de-a2-164",
+   "book": "Ich bin mir nicht sicher, ob das klappt.",
+   "spoken": "Ich bin mir nich' sicher, ob das klappt.",
+   "english": "I'm not sure whether that will work.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "opinions"
+  },
+  {
+   "id": "de-a2-165",
+   "book": "Es kommt darauf an.",
+   "spoken": "Kommt drauf an.",
+   "english": "It depends.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "opinions"
+  },
+  {
+   "id": "de-a2-166",
+   "book": "Das ist Geschmackssache.",
+   "spoken": "Is' Geschmackssache.",
+   "english": "That's a matter of taste.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "opinions"
+  },
+  {
+   "id": "de-a2-167",
+   "book": "Das gefällt mir sehr gut.",
+   "spoken": "Ich feier das voll.",
+   "english": "I really like that.",
+   "register": "slang",
+   "examSafe": false,
+   "level": "A2",
+   "theme": "opinions"
+  },
+  {
+   "id": "de-a2-168",
+   "book": "Ganz ehrlich, das gefällt mir nicht.",
+   "spoken": "Ganz ehrlich, das gefällt mir nich'.",
+   "english": "Honestly, I don't like that.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "opinions"
+  }
+ ],
+ "fr": [
+  {
+   "id": "fr-a2-001",
+   "book": "Tu es sérieux ?",
+   "spoken": "T'es sérieux ?",
+   "english": "Are you serious?",
+   "register": "casual",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "reactions"
+  },
+  {
+   "id": "fr-a2-002",
+   "book": "Ce n'est pas possible !",
+   "spoken": "C'est pas possible !",
+   "english": "That can't be true!",
+   "register": "casual",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "reactions"
+  },
+  {
+   "id": "fr-a2-003",
+   "book": "Allez, s'il te plaît !",
+   "spoken": "Allez, s'te plaît !",
+   "english": "Come on, please!",
+   "register": "casual",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "reactions"
+  },
+  {
+   "id": "fr-a2-004",
+   "book": "C'est vraiment super...",
+   "spoken": "Super... vraiment super.",
+   "english": "Great, just great... (ironic)",
+   "register": "casual",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "reactions"
+  },
+  {
+   "id": "fr-a2-005",
+   "book": "Heureusement, il ne s'est rien passé.",
+   "spoken": "Heureusement, il s'est rien passé.",
+   "english": "Luckily nothing happened.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "reactions"
+  },
+  {
+   "id": "fr-a2-006",
+   "book": "Je ne m'y attendais pas.",
+   "spoken": "Je m'y attendais pas.",
+   "english": "I wasn't expecting that.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "reactions"
+  },
+  {
+   "id": "fr-a2-007",
+   "book": "Tu as tout à fait raison.",
+   "spoken": "T'as tout à fait raison.",
+   "english": "You're absolutely right.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "reactions"
+  },
+  {
+   "id": "fr-a2-008",
+   "book": "C'est incroyable !",
+   "spoken": "C'est ouf !",
+   "english": "That's amazing! / That's crazy!",
+   "register": "slang",
+   "examSafe": false,
+   "level": "A2",
+   "theme": "reactions"
+  },
+  {
+   "id": "fr-a2-009",
+   "book": "Ne t'inquiète pas, ça va aller.",
+   "spoken": "T'inquiète, ça va aller.",
+   "english": "Don't worry, it'll be fine.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "reactions"
+  },
+  {
+   "id": "fr-a2-010",
+   "book": "Oh non, pas encore !",
+   "spoken": "Oh non, pas encore !",
+   "english": "Oh no, not again!",
+   "register": "casual",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "reactions"
+  },
+  {
+   "id": "fr-a2-011",
+   "book": "C'est génial !",
+   "spoken": "C'est canon !",
+   "english": "That's brilliant!",
+   "register": "slang",
+   "examSafe": false,
+   "level": "A2",
+   "theme": "reactions"
+  },
+  {
+   "id": "fr-a2-012",
+   "book": "Je croise les doigts pour toi.",
+   "spoken": "Je croise les doigts !",
+   "english": "I'll keep my fingers crossed for you.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "reactions"
+  },
+  {
+   "id": "fr-a2-013",
+   "book": "Bon, on commence ?",
+   "spoken": "Bon, on commence ?",
+   "english": "Right, shall we start?",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "fillers/particles"
+  },
+  {
+   "id": "fr-a2-014",
+   "book": "Alors, tu viens ou pas ?",
+   "spoken": "Alors, tu viens ou pas ?",
+   "english": "So, are you coming or not?",
+   "register": "casual",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "fillers/particles"
+  },
+  {
+   "id": "fr-a2-015",
+   "book": "Eh bien, je ne sais pas trop.",
+   "spoken": "Ben, je sais pas trop.",
+   "english": "Well, I don't really know.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "fillers/particles"
+  },
+  {
+   "id": "fr-a2-016",
+   "book": "Donc, on fait quoi ?",
+   "spoken": "Du coup, on fait quoi ?",
+   "english": "So, what shall we do?",
+   "register": "casual",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "fillers/particles"
+  },
+  {
+   "id": "fr-a2-017",
+   "book": "En fait, je suis déjà là.",
+   "spoken": "En fait, je suis déjà là.",
+   "english": "Actually, I'm already here.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "fillers/particles"
+  },
+  {
+   "id": "fr-a2-018",
+   "book": "C'est vrai, quoi.",
+   "spoken": "C'est vrai, quoi.",
+   "english": "It's true, you know.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "fillers/particles"
+  },
+  {
+   "id": "fr-a2-019",
+   "book": "Tu viens, hein ?",
+   "spoken": "Tu viens, hein ?",
+   "english": "You're coming, right?",
+   "register": "casual",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "fillers/particles"
+  },
+  {
+   "id": "fr-a2-020",
+   "book": "Oui, évidemment.",
+   "spoken": "Bah oui, évidemment.",
+   "english": "Well yes, obviously.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "fillers/particles"
+  },
+  {
+   "id": "fr-a2-021",
+   "book": "Enfin, ce n'est pas grave.",
+   "spoken": "Enfin, c'est pas grave.",
+   "english": "Anyway, it doesn't matter.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "fillers/particles"
+  },
+  {
+   "id": "fr-a2-022",
+   "book": "Écoute, je vais t'expliquer.",
+   "spoken": "Écoute, je vais t'expliquer.",
+   "english": "Listen, I'll explain it to you.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "fillers/particles"
+  },
+  {
+   "id": "fr-a2-023",
+   "book": "Dis donc, c'est nouveau, ça !",
+   "spoken": "Dis donc, c'est nouveau, ça !",
+   "english": "Hey, that's new!",
+   "register": "casual",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "fillers/particles"
+  },
+  {
+   "id": "fr-a2-024",
+   "book": "Voilà, c'est exactement ça.",
+   "spoken": "Voilà, c'est ça.",
+   "english": "There you go, that's exactly it.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "fillers/particles"
+  },
+  {
+   "id": "fr-a2-025",
+   "book": "Vous auriez une table près de la fenêtre ?",
+   "spoken": "Vous auriez une table près de la fenêtre ?",
+   "english": "Would you have a table near the window?",
+   "register": "formal",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "café/restaurant"
+  },
+  {
+   "id": "fr-a2-026",
+   "book": "Je pourrais avoir la carte, s'il vous plaît ?",
+   "spoken": "Je peux avoir la carte, s'il vous plaît ?",
+   "english": "Could I have the menu, please?",
+   "register": "formal",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "café/restaurant"
+  },
+  {
+   "id": "fr-a2-027",
+   "book": "Qu'est-ce que vous nous conseillez ?",
+   "spoken": "Vous nous conseillez quoi ?",
+   "english": "What do you recommend to us?",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "café/restaurant"
+  },
+  {
+   "id": "fr-a2-028",
+   "book": "Pour moi, ce sera la même chose.",
+   "spoken": "Pour moi, la même chose.",
+   "english": "The same for me.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "café/restaurant"
+  },
+  {
+   "id": "fr-a2-029",
+   "book": "Sans sucre, s'il vous plaît.",
+   "spoken": "Sans sucre, merci.",
+   "english": "Without sugar, please.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "café/restaurant"
+  },
+  {
+   "id": "fr-a2-030",
+   "book": "Je pourrais avoir encore de l'eau ?",
+   "spoken": "Je peux avoir encore de l'eau ?",
+   "english": "Could I have some more water?",
+   "register": "formal",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "café/restaurant"
+  },
+  {
+   "id": "fr-a2-031",
+   "book": "C'était vraiment très bon.",
+   "spoken": "C'était trop bon.",
+   "english": "It was really good.",
+   "register": "slang",
+   "examSafe": false,
+   "level": "A2",
+   "theme": "café/restaurant"
+  },
+  {
+   "id": "fr-a2-032",
+   "book": "Je n'ai plus faim, merci.",
+   "spoken": "J'ai plus faim, merci.",
+   "english": "I'm full, thanks. (literally: I'm not hungry anymore)",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "café/restaurant"
+  },
+  {
+   "id": "fr-a2-033",
+   "book": "On voudrait payer, s'il vous plaît.",
+   "spoken": "On voudrait payer, s'il vous plaît.",
+   "english": "We'd like to pay, please.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "café/restaurant"
+  },
+  {
+   "id": "fr-a2-034",
+   "book": "Gardez la monnaie.",
+   "spoken": "Gardez la monnaie.",
+   "english": "Keep the change.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "café/restaurant"
+  },
+  {
+   "id": "fr-a2-035",
+   "book": "On peut payer séparément ?",
+   "spoken": "On peut payer séparément ?",
+   "english": "Can we pay separately?",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "café/restaurant"
+  },
+  {
+   "id": "fr-a2-036",
+   "book": "Un café à emporter, s'il vous plaît.",
+   "spoken": "Un café à emporter, s'il vous plaît.",
+   "english": "A coffee to take away, please.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "café/restaurant"
+  },
+  {
+   "id": "fr-a2-037",
+   "book": "Je cherche une veste en taille M.",
+   "spoken": "Je cherche une veste en M.",
+   "english": "I'm looking for a jacket in size M.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "shopping"
+  },
+  {
+   "id": "fr-a2-038",
+   "book": "Je peux l'essayer ?",
+   "spoken": "Je peux l'essayer ?",
+   "english": "Can I try it on?",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "shopping"
+  },
+  {
+   "id": "fr-a2-039",
+   "book": "Où sont les cabines d'essayage ?",
+   "spoken": "Elles sont où, les cabines ?",
+   "english": "Where are the changing rooms?",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "shopping"
+  },
+  {
+   "id": "fr-a2-040",
+   "book": "C'est un peu trop serré pour moi.",
+   "spoken": "C'est un peu serré.",
+   "english": "It's a bit too tight for me.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "shopping"
+  },
+  {
+   "id": "fr-a2-041",
+   "book": "Vous l'avez aussi en noir ?",
+   "spoken": "Vous l'avez en noir aussi ?",
+   "english": "Do you have it in black too?",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "shopping"
+  },
+  {
+   "id": "fr-a2-042",
+   "book": "Ça te va vraiment bien.",
+   "spoken": "Ça te va super bien.",
+   "english": "That really suits you.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "shopping"
+  },
+  {
+   "id": "fr-a2-043",
+   "book": "Je vais encore réfléchir.",
+   "spoken": "Je vais réfléchir encore un peu.",
+   "english": "I'll think about it a bit more.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "shopping"
+  },
+  {
+   "id": "fr-a2-044",
+   "book": "C'est en promotion ?",
+   "spoken": "C'est en promo ?",
+   "english": "Is it on special offer?",
+   "register": "casual",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "shopping"
+  },
+  {
+   "id": "fr-a2-045",
+   "book": "Je n'ai qu'un billet de cinquante euros.",
+   "spoken": "J'ai qu'un billet de cinquante.",
+   "english": "I only have a fifty-euro note.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "shopping"
+  },
+  {
+   "id": "fr-a2-046",
+   "book": "Il y a beaucoup de monde à la caisse.",
+   "spoken": "Y a un monde de ouf à la caisse.",
+   "english": "There are loads of people at the till.",
+   "register": "slang",
+   "examSafe": false,
+   "level": "A2",
+   "theme": "shopping"
+  },
+  {
+   "id": "fr-a2-047",
+   "book": "Je peux l'échanger ?",
+   "spoken": "Je peux l'échanger ?",
+   "english": "Can I exchange it?",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "shopping"
+  },
+  {
+   "id": "fr-a2-048",
+   "book": "Il me faut encore du pain et du lait.",
+   "spoken": "Il me faut encore du pain et du lait.",
+   "english": "I still need bread and milk.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "shopping"
+  },
+  {
+   "id": "fr-a2-049",
+   "book": "Excusez-moi, ce train va bien à Lyon ?",
+   "spoken": "Excusez-moi, ce train va à Lyon ?",
+   "english": "Excuse me, does this train go to Lyon?",
+   "register": "formal",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "transport"
+  },
+  {
+   "id": "fr-a2-050",
+   "book": "Je dois changer à Marseille.",
+   "spoken": "Je dois changer à Marseille.",
+   "english": "I have to change in Marseille.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "transport"
+  },
+  {
+   "id": "fr-a2-051",
+   "book": "J'ai manqué ma correspondance.",
+   "spoken": "J'ai raté ma correspondance.",
+   "english": "I missed my connection.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "transport"
+  },
+  {
+   "id": "fr-a2-052",
+   "book": "Il reste combien d'arrêts ?",
+   "spoken": "Il reste combien d'arrêts ?",
+   "english": "How many stops are left?",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "transport"
+  },
+  {
+   "id": "fr-a2-053",
+   "book": "Mon vélo a un pneu crevé.",
+   "spoken": "J'ai un pneu crevé.",
+   "english": "My bike has a flat tyre.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "transport"
+  },
+  {
+   "id": "fr-a2-054",
+   "book": "On est dans les embouteillages depuis une demi-heure.",
+   "spoken": "On est coincés dans les bouchons depuis une demi-heure.",
+   "english": "We've been stuck in traffic for half an hour.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "transport"
+  },
+  {
+   "id": "fr-a2-055",
+   "book": "Tu peux venir me chercher à la gare ?",
+   "spoken": "Tu peux venir me chercher à la gare ?",
+   "english": "Can you come and pick me up at the station?",
+   "register": "casual",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "transport"
+  },
+  {
+   "id": "fr-a2-056",
+   "book": "J'arriverai avec environ dix minutes de retard.",
+   "spoken": "J'aurai genre dix minutes de retard.",
+   "english": "I'll arrive about ten minutes late.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "transport"
+  },
+  {
+   "id": "fr-a2-057",
+   "book": "Le bus est parti juste devant moi.",
+   "spoken": "Le bus m'est passé sous le nez.",
+   "english": "The bus left right in front of me.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "transport"
+  },
+  {
+   "id": "fr-a2-058",
+   "book": "Où est-ce que je peux me garer ici ?",
+   "spoken": "Je peux me garer où, ici ?",
+   "english": "Where can I park here?",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "transport"
+  },
+  {
+   "id": "fr-a2-059",
+   "book": "J'ai oublié mon billet à la maison.",
+   "spoken": "J'ai oublié mon billet à la maison.",
+   "english": "I forgot my ticket at home.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "transport"
+  },
+  {
+   "id": "fr-a2-060",
+   "book": "Allons-y à pied, ce sera plus simple.",
+   "spoken": "On y va à pied, ce sera plus simple.",
+   "english": "Let's walk, it'll be simpler.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "transport"
+  },
+  {
+   "id": "fr-a2-061",
+   "book": "Je voudrais prendre rendez-vous chez le médecin.",
+   "spoken": "Je voudrais un rendez-vous chez le médecin.",
+   "english": "I'd like to make an appointment with the doctor.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "doctor/health"
+  },
+  {
+   "id": "fr-a2-062",
+   "book": "J'ai mal à la gorge depuis hier.",
+   "spoken": "J'ai mal à la gorge depuis hier.",
+   "english": "I've had a sore throat since yesterday.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "doctor/health"
+  },
+  {
+   "id": "fr-a2-063",
+   "book": "J'ai mal au ventre.",
+   "spoken": "J'ai mal au ventre.",
+   "english": "My stomach hurts.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "doctor/health"
+  },
+  {
+   "id": "fr-a2-064",
+   "book": "Je dors mal la nuit en ce moment.",
+   "spoken": "Je dors mal en ce moment.",
+   "english": "I'm sleeping badly at night at the moment.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "doctor/health"
+  },
+  {
+   "id": "fr-a2-065",
+   "book": "Je suis allergique aux noix.",
+   "spoken": "Je suis allergique aux noix.",
+   "english": "I'm allergic to nuts.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "doctor/health"
+  },
+  {
+   "id": "fr-a2-066",
+   "book": "Combien de fois par jour dois-je prendre ces comprimés ?",
+   "spoken": "Je les prends combien de fois par jour ?",
+   "english": "How many times a day should I take these tablets?",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "doctor/health"
+  },
+  {
+   "id": "fr-a2-067",
+   "book": "Je me sens déjà beaucoup mieux.",
+   "spoken": "Ça va déjà beaucoup mieux.",
+   "english": "I already feel much better.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "doctor/health"
+  },
+  {
+   "id": "fr-a2-068",
+   "book": "Est-ce que je dois revenir pour un contrôle ?",
+   "spoken": "Je dois revenir pour un contrôle ?",
+   "english": "Do I need to come back for a check-up?",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "doctor/health"
+  },
+  {
+   "id": "fr-a2-069",
+   "book": "Je me suis tordu la cheville.",
+   "spoken": "Je me suis tordu la cheville.",
+   "english": "I twisted my ankle.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "doctor/health"
+  },
+  {
+   "id": "fr-a2-070",
+   "book": "Mon enfant tousse depuis ce matin.",
+   "spoken": "Mon enfant tousse depuis ce matin.",
+   "english": "My child has been coughing since this morning.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "doctor/health"
+  },
+  {
+   "id": "fr-a2-071",
+   "book": "Il me faut une ordonnance pour ce médicament.",
+   "spoken": "Il me faut une ordonnance pour ça.",
+   "english": "I need a prescription for this medicine.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "doctor/health"
+  },
+  {
+   "id": "fr-a2-072",
+   "book": "Buvez beaucoup d'eau et reposez-vous.",
+   "spoken": "Buvez beaucoup d'eau et reposez-vous.",
+   "english": "Drink plenty of water and rest.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "doctor/health"
+  },
+  {
+   "id": "fr-a2-073",
+   "book": "Le chauffage ne fonctionne pas bien.",
+   "spoken": "Le chauffage marche pas bien.",
+   "english": "The heating isn't working well.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "landlord/home"
+  },
+  {
+   "id": "fr-a2-074",
+   "book": "Le robinet de la cuisine fuit.",
+   "spoken": "Le robinet de la cuisine fuit.",
+   "english": "The kitchen tap is leaking.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "landlord/home"
+  },
+  {
+   "id": "fr-a2-075",
+   "book": "Pourriez-vous envoyer un artisan, s'il vous plaît ?",
+   "spoken": "Vous pouvez envoyer quelqu'un pour réparer ?",
+   "english": "Could you send a tradesperson, please?",
+   "register": "formal",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "landlord/home"
+  },
+  {
+   "id": "fr-a2-076",
+   "book": "J'ai déjà payé le loyer ce mois-ci.",
+   "spoken": "Le loyer, je l'ai déjà payé.",
+   "english": "I've already paid this month's rent.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "landlord/home"
+  },
+  {
+   "id": "fr-a2-077",
+   "book": "Quand vais-je recevoir le décompte des charges ?",
+   "spoken": "On les reçoit quand, les charges ?",
+   "english": "When will I receive the service-charge statement?",
+   "register": "formal",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "landlord/home"
+  },
+  {
+   "id": "fr-a2-078",
+   "book": "Le voisin fait beaucoup de bruit la nuit.",
+   "spoken": "Le voisin fait un boucan d'enfer la nuit.",
+   "english": "The neighbour makes a lot of noise at night.",
+   "register": "slang",
+   "examSafe": false,
+   "level": "A2",
+   "theme": "landlord/home"
+  },
+  {
+   "id": "fr-a2-079",
+   "book": "Je suis enfermé dehors sans mes clés.",
+   "spoken": "Je me suis enfermé dehors.",
+   "english": "I'm locked out without my keys.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "landlord/home"
+  },
+  {
+   "id": "fr-a2-080",
+   "book": "Il faut nettoyer la salle de bain d'urgence.",
+   "spoken": "Faut vraiment nettoyer la salle de bain.",
+   "english": "The bathroom urgently needs cleaning.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "landlord/home"
+  },
+  {
+   "id": "fr-a2-081",
+   "book": "Tu peux sortir la poubelle ?",
+   "spoken": "Tu peux sortir la poubelle ?",
+   "english": "Can you take the rubbish out?",
+   "register": "casual",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "landlord/home"
+  },
+  {
+   "id": "fr-a2-082",
+   "book": "Il nous faut de nouvelles ampoules pour le couloir.",
+   "spoken": "Il nous faut des ampoules pour le couloir.",
+   "english": "We need new light bulbs for the hallway.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "landlord/home"
+  },
+  {
+   "id": "fr-a2-083",
+   "book": "La machine à laver est tombée en panne.",
+   "spoken": "La machine à laver est en panne.",
+   "english": "The washing machine has broken down.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "landlord/home"
+  },
+  {
+   "id": "fr-a2-084",
+   "book": "À partir de quand l'appartement est-il libre ?",
+   "spoken": "Il est libre à partir de quand, l'appartement ?",
+   "english": "From when is the flat available?",
+   "register": "formal",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "landlord/home"
+  },
+  {
+   "id": "fr-a2-085",
+   "book": "Je dois rester plus tard au bureau aujourd'hui.",
+   "spoken": "Je dois rester plus tard aujourd'hui.",
+   "english": "I have to stay later at the office today.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "work"
+  },
+  {
+   "id": "fr-a2-086",
+   "book": "Tu peux m'aider une minute ?",
+   "spoken": "Tu peux m'aider deux minutes ?",
+   "english": "Can you help me for a minute?",
+   "register": "casual",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "work"
+  },
+  {
+   "id": "fr-a2-087",
+   "book": "La réunion a été reportée à demain.",
+   "spoken": "La réunion est reportée à demain.",
+   "english": "The meeting has been postponed until tomorrow.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "work"
+  },
+  {
+   "id": "fr-a2-088",
+   "book": "Je t'ai envoyé le fichier par e-mail.",
+   "spoken": "Je t'ai envoyé le fichier.",
+   "english": "I sent you the file by email.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "work"
+  },
+  {
+   "id": "fr-a2-089",
+   "book": "Pour quand est-ce que ce doit être prêt ?",
+   "spoken": "Ça doit être prêt pour quand ?",
+   "english": "By when does this have to be ready?",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "work"
+  },
+  {
+   "id": "fr-a2-090",
+   "book": "Je ne pourrai malheureusement pas finir aujourd'hui.",
+   "spoken": "Je pourrai pas finir aujourd'hui, désolé.",
+   "english": "Unfortunately I won't be able to finish today.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "work"
+  },
+  {
+   "id": "fr-a2-091",
+   "book": "Pourrions-nous en parler brièvement ?",
+   "spoken": "On peut en parler deux minutes ?",
+   "english": "Could we talk about it briefly?",
+   "register": "formal",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "work"
+  },
+  {
+   "id": "fr-a2-092",
+   "book": "Mon ordinateur vient de planter.",
+   "spoken": "Mon ordi vient de planter.",
+   "english": "My computer just crashed.",
+   "register": "slang",
+   "examSafe": false,
+   "level": "A2",
+   "theme": "work"
+  },
+  {
+   "id": "fr-a2-093",
+   "book": "Je serai en vacances la semaine prochaine.",
+   "spoken": "Je suis en vacances la semaine prochaine.",
+   "english": "I'll be on holiday next week.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "work"
+  },
+  {
+   "id": "fr-a2-094",
+   "book": "Je m'en occupe juste après la pause.",
+   "spoken": "Je m'en occupe après la pause.",
+   "english": "I'll take care of it right after the break.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "work"
+  },
+  {
+   "id": "fr-a2-095",
+   "book": "J'ai vraiment beaucoup de travail aujourd'hui.",
+   "spoken": "J'ai un boulot fou aujourd'hui.",
+   "english": "I really have a lot of work today.",
+   "register": "slang",
+   "examSafe": false,
+   "level": "A2",
+   "theme": "work"
+  },
+  {
+   "id": "fr-a2-096",
+   "book": "Beau travail, continue comme ça !",
+   "spoken": "Beau boulot, continue comme ça !",
+   "english": "Great work, keep it up!",
+   "register": "slang",
+   "examSafe": false,
+   "level": "A2",
+   "theme": "work"
+  },
+  {
+   "id": "fr-a2-097",
+   "book": "Je vous appelle au sujet du rendez-vous.",
+   "spoken": "Je vous appelle pour le rendez-vous.",
+   "english": "I'm calling about the appointment.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "phone"
+  },
+  {
+   "id": "fr-a2-098",
+   "book": "Pourriez-vous me passer Madame Martin, s'il vous plaît ?",
+   "spoken": "Vous pouvez me passer Madame Martin ?",
+   "english": "Could you put me through to Mrs Martin, please?",
+   "register": "formal",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "phone"
+  },
+  {
+   "id": "fr-a2-099",
+   "book": "Elle n'est pas à son bureau pour le moment.",
+   "spoken": "Elle est pas là pour le moment.",
+   "english": "She's not at her desk at the moment.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "phone"
+  },
+  {
+   "id": "fr-a2-100",
+   "book": "Je vais laisser un message.",
+   "spoken": "Je vais laisser un message.",
+   "english": "I'll leave a message.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "phone"
+  },
+  {
+   "id": "fr-a2-101",
+   "book": "Tu peux me joindre sur mon portable.",
+   "spoken": "Appelle-moi sur mon tel.",
+   "english": "You can reach me on my mobile.",
+   "register": "slang",
+   "examSafe": false,
+   "level": "A2",
+   "theme": "phone"
+  },
+  {
+   "id": "fr-a2-102",
+   "book": "Je t'entends très mal.",
+   "spoken": "Je t'entends super mal.",
+   "english": "I can hardly hear you.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "phone"
+  },
+  {
+   "id": "fr-a2-103",
+   "book": "Attends, je mets le haut-parleur.",
+   "spoken": "Attends, je mets le haut-parleur.",
+   "english": "Wait, I'll put you on speaker.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "phone"
+  },
+  {
+   "id": "fr-a2-104",
+   "book": "Mon téléphone est tombé dans l'eau.",
+   "spoken": "Mon téléphone est tombé dans l'eau.",
+   "english": "My phone fell in the water.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "phone"
+  },
+  {
+   "id": "fr-a2-105",
+   "book": "Envoie-moi ton numéro, s'il te plaît.",
+   "spoken": "Envoie-moi ton numéro.",
+   "english": "Send me your number, please.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "phone"
+  },
+  {
+   "id": "fr-a2-106",
+   "book": "On s'est appelés au même moment.",
+   "spoken": "On s'est appelés en même temps.",
+   "english": "We called each other at the same time.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "phone"
+  },
+  {
+   "id": "fr-a2-107",
+   "book": "Je te préviens dès que je suis à la maison.",
+   "spoken": "Je te préviens dès que je rentre.",
+   "english": "I'll let you know as soon as I'm home.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "phone"
+  },
+  {
+   "id": "fr-a2-108",
+   "book": "Ne raccroche pas, je reviens tout de suite.",
+   "spoken": "Raccroche pas, je reviens.",
+   "english": "Don't hang up, I'll be right back.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "phone"
+  },
+  {
+   "id": "fr-a2-109",
+   "book": "Qu'est-ce que tu as fait ce week-end ?",
+   "spoken": "T'as fait quoi ce week-end ?",
+   "english": "What did you do this weekend?",
+   "register": "casual",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "small talk"
+  },
+  {
+   "id": "fr-a2-110",
+   "book": "On ne se connaît pas déjà ?",
+   "spoken": "On se connaît pas déjà ?",
+   "english": "Don't we already know each other?",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "small talk"
+  },
+  {
+   "id": "fr-a2-111",
+   "book": "Depuis combien de temps habites-tu ici ?",
+   "spoken": "Ça fait combien de temps que t'habites ici ?",
+   "english": "How long have you lived here?",
+   "register": "casual",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "small talk"
+  },
+  {
+   "id": "fr-a2-112",
+   "book": "Le temps s'améliore doucement.",
+   "spoken": "Le temps s'améliore doucement.",
+   "english": "The weather is slowly improving.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "small talk"
+  },
+  {
+   "id": "fr-a2-113",
+   "book": "J'ai hâte d'être en vacances.",
+   "spoken": "J'ai trop hâte d'être en vacances.",
+   "english": "I can't wait to be on holiday.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "small talk"
+  },
+  {
+   "id": "fr-a2-114",
+   "book": "Tu as bien dormi ?",
+   "spoken": "T'as bien dormi ?",
+   "english": "Did you sleep well?",
+   "register": "casual",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "small talk"
+  },
+  {
+   "id": "fr-a2-115",
+   "book": "Comment ça se passe pour toi ?",
+   "spoken": "Ça se passe comment pour toi ?",
+   "english": "How are things going for you?",
+   "register": "casual",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "small talk"
+  },
+  {
+   "id": "fr-a2-116",
+   "book": "Hier, je suis sorti avec des amis.",
+   "spoken": "Hier, je suis sorti avec des potes.",
+   "english": "Yesterday I went out with friends.",
+   "register": "slang",
+   "examSafe": false,
+   "level": "A2",
+   "theme": "small talk"
+  },
+  {
+   "id": "fr-a2-117",
+   "book": "Tu viens souvent ici ?",
+   "spoken": "Tu viens souvent ici ?",
+   "english": "Do you come here often?",
+   "register": "casual",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "small talk"
+  },
+  {
+   "id": "fr-a2-118",
+   "book": "Quel beau chien !",
+   "spoken": "Il est canon, ton chien !",
+   "english": "What a lovely dog!",
+   "register": "slang",
+   "examSafe": false,
+   "level": "A2",
+   "theme": "small talk"
+  },
+  {
+   "id": "fr-a2-119",
+   "book": "Je dois y aller, mon bus arrive.",
+   "spoken": "Faut que j'y aille, mon bus arrive.",
+   "english": "I have to go, my bus is coming.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "small talk"
+  },
+  {
+   "id": "fr-a2-120",
+   "book": "On devrait se revoir bientôt.",
+   "spoken": "Faudrait se revoir bientôt.",
+   "english": "We should see each other again soon.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "small talk"
+  },
+  {
+   "id": "fr-a2-121",
+   "book": "Ce n'est malheureusement pas acceptable.",
+   "spoken": "Ça, c'est pas acceptable.",
+   "english": "That's not acceptable, I'm afraid.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "complaints"
+  },
+  {
+   "id": "fr-a2-122",
+   "book": "J'attends depuis vingt minutes déjà.",
+   "spoken": "Ça fait vingt minutes que j'attends !",
+   "english": "I've been waiting for twenty minutes already.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "complaints"
+  },
+  {
+   "id": "fr-a2-123",
+   "book": "La chambre n'était pas propre.",
+   "spoken": "La chambre était pas propre.",
+   "english": "The room wasn't clean.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "complaints"
+  },
+  {
+   "id": "fr-a2-124",
+   "book": "Il y a beaucoup trop de bruit ici.",
+   "spoken": "Y a beaucoup trop de bruit ici.",
+   "english": "There's far too much noise here.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "complaints"
+  },
+  {
+   "id": "fr-a2-125",
+   "book": "Le repas était froid quand il est arrivé.",
+   "spoken": "Le repas était froid.",
+   "english": "The meal was cold when it arrived.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "complaints"
+  },
+  {
+   "id": "fr-a2-126",
+   "book": "Je voudrais me plaindre du service.",
+   "spoken": "Je voudrais me plaindre du service.",
+   "english": "I'd like to complain about the service.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "complaints"
+  },
+  {
+   "id": "fr-a2-127",
+   "book": "Ça ne peut pas continuer comme ça.",
+   "spoken": "Ça peut pas continuer comme ça.",
+   "english": "This can't go on like this.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "complaints"
+  },
+  {
+   "id": "fr-a2-128",
+   "book": "Personne ne m'a prévenu.",
+   "spoken": "Personne m'a prévenu.",
+   "english": "Nobody warned me. / Nobody told me.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "complaints"
+  },
+  {
+   "id": "fr-a2-129",
+   "book": "C'est déjà la troisième fois.",
+   "spoken": "C'est déjà la troisième fois.",
+   "english": "This is already the third time.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "complaints"
+  },
+  {
+   "id": "fr-a2-130",
+   "book": "Pourriez-vous régler cela tout de suite ?",
+   "spoken": "Vous pouvez régler ça tout de suite ?",
+   "english": "Could you sort this out right away?",
+   "register": "formal",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "complaints"
+  },
+  {
+   "id": "fr-a2-131",
+   "book": "Je ne suis pas du tout satisfait de cela.",
+   "spoken": "J'en suis pas du tout satisfait.",
+   "english": "I'm not at all satisfied with that.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "complaints"
+  },
+  {
+   "id": "fr-a2-132",
+   "book": "Ça m'énerve vraiment.",
+   "spoken": "Ça me gonfle.",
+   "english": "That really annoys me.",
+   "register": "slang",
+   "examSafe": false,
+   "level": "A2",
+   "theme": "complaints"
+  },
+  {
+   "id": "fr-a2-133",
+   "book": "Tu as déjà quelque chose de prévu samedi ?",
+   "spoken": "T'as déjà un truc samedi ?",
+   "english": "Do you already have something planned on Saturday?",
+   "register": "casual",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "plans"
+  },
+  {
+   "id": "fr-a2-134",
+   "book": "On se retrouve à sept heures ?",
+   "spoken": "On se retrouve à sept heures ?",
+   "english": "Shall we meet at seven?",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "plans"
+  },
+  {
+   "id": "fr-a2-135",
+   "book": "Je propose qu'on parte plus tôt.",
+   "spoken": "Je propose qu'on parte plus tôt.",
+   "english": "I suggest we leave earlier.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "plans"
+  },
+  {
+   "id": "fr-a2-136",
+   "book": "S'il pleut, on restera à la maison.",
+   "spoken": "S'il pleut, on reste à la maison.",
+   "english": "If it rains, we'll stay at home.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "plans"
+  },
+  {
+   "id": "fr-a2-137",
+   "book": "Je dois d'abord faire les courses.",
+   "spoken": "Faut d'abord que je fasse les courses.",
+   "english": "I have to do the shopping first.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "plans"
+  },
+  {
+   "id": "fr-a2-138",
+   "book": "Et si on cuisinait ensemble la semaine prochaine ?",
+   "spoken": "Et si on cuisinait ensemble la semaine prochaine ?",
+   "english": "How about cooking together next week?",
+   "register": "casual",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "plans"
+  },
+  {
+   "id": "fr-a2-139",
+   "book": "J'ai l'intention de faire plus de sport.",
+   "spoken": "Je compte faire plus de sport.",
+   "english": "I intend to do more sport.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "plans"
+  },
+  {
+   "id": "fr-a2-140",
+   "book": "Vendredi soir, ça te convient ?",
+   "spoken": "Vendredi soir, ça te va ?",
+   "english": "Does Friday evening suit you?",
+   "register": "casual",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "plans"
+  },
+  {
+   "id": "fr-a2-141",
+   "book": "On pourrait aller au cinéma.",
+   "spoken": "On pourrait aller au ciné.",
+   "english": "We could go to the cinema.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "plans"
+  },
+  {
+   "id": "fr-a2-142",
+   "book": "Je réserve les billets dès aujourd'hui.",
+   "spoken": "Je réserve les billets aujourd'hui.",
+   "english": "I'll book the tickets today.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "plans"
+  },
+  {
+   "id": "fr-a2-143",
+   "book": "Préviens-moi quand tu seras là.",
+   "spoken": "Préviens-moi quand t'es là.",
+   "english": "Let me know when you're there.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "plans"
+  },
+  {
+   "id": "fr-a2-144",
+   "book": "J'aimerais surtout aller à la mer.",
+   "spoken": "J'aimerais surtout aller à la mer.",
+   "english": "Most of all I'd like to go to the sea.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "plans"
+  },
+  {
+   "id": "fr-a2-145",
+   "book": "Hier, je me suis levé tôt.",
+   "spoken": "Hier, je me suis levé tôt.",
+   "english": "Yesterday I got up early.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "past stories"
+  },
+  {
+   "id": "fr-a2-146",
+   "book": "On a passé toute la journée au bord du lac.",
+   "spoken": "On s'est éclatés au lac toute la journée.",
+   "english": "We spent the whole day by the lake.",
+   "register": "slang",
+   "examSafe": false,
+   "level": "A2",
+   "theme": "past stories"
+  },
+  {
+   "id": "fr-a2-147",
+   "book": "Soudain, il s'est mis à pleuvoir.",
+   "spoken": "D'un coup, il s'est mis à pleuvoir.",
+   "english": "Suddenly it started to rain.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "past stories"
+  },
+  {
+   "id": "fr-a2-148",
+   "book": "J'ai perdu mes clés.",
+   "spoken": "J'ai perdu mes clés.",
+   "english": "I lost my keys.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "past stories"
+  },
+  {
+   "id": "fr-a2-149",
+   "book": "Il m'a tout raconté hier.",
+   "spoken": "Il m'a tout raconté hier.",
+   "english": "He told me everything yesterday.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "past stories"
+  },
+  {
+   "id": "fr-a2-150",
+   "book": "Avant, j'habitais dans une petite ville.",
+   "spoken": "Avant, j'habitais dans une petite ville.",
+   "english": "I used to live in a small town.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "past stories"
+  },
+  {
+   "id": "fr-a2-151",
+   "book": "Quand j'étais enfant, je faisais souvent du vélo.",
+   "spoken": "Petit, je faisais souvent du vélo.",
+   "english": "When I was a child, I often rode my bike.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "past stories"
+  },
+  {
+   "id": "fr-a2-152",
+   "book": "On est rentrés très tard à la maison.",
+   "spoken": "On est rentrés super tard.",
+   "english": "We got home very late.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "past stories"
+  },
+  {
+   "id": "fr-a2-153",
+   "book": "Le concert m'a beaucoup plu.",
+   "spoken": "J'ai adoré le concert.",
+   "english": "I really enjoyed the concert.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "past stories"
+  },
+  {
+   "id": "fr-a2-154",
+   "book": "Je l'ai croisé par hasard au supermarché.",
+   "spoken": "Je l'ai croisé par hasard au supermarché.",
+   "english": "I ran into him by chance at the supermarket.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "past stories"
+  },
+  {
+   "id": "fr-a2-155",
+   "book": "D'abord on a mangé, ensuite on s'est promenés.",
+   "spoken": "D'abord on a mangé, après on s'est baladés.",
+   "english": "First we ate, then we went for a walk.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "past stories"
+  },
+  {
+   "id": "fr-a2-156",
+   "book": "À la fin, tout s'est bien passé.",
+   "spoken": "À la fin, tout s'est bien passé.",
+   "english": "In the end, everything went well.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "past stories"
+  },
+  {
+   "id": "fr-a2-157",
+   "book": "Je trouve que c'est une bonne idée.",
+   "spoken": "Je trouve que c'est une bonne idée.",
+   "english": "I think that's a good idea.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "opinions"
+  },
+  {
+   "id": "fr-a2-158",
+   "book": "À mon avis, c'est trop cher.",
+   "spoken": "À mon avis, c'est trop cher.",
+   "english": "In my opinion, it's too expensive.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "opinions"
+  },
+  {
+   "id": "fr-a2-159",
+   "book": "Je suis contre, parce que ça prend trop de temps.",
+   "spoken": "Je suis contre, ça prend trop de temps.",
+   "english": "I'm against it because it takes too much time.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "opinions"
+  },
+  {
+   "id": "fr-a2-160",
+   "book": "D'un côté c'est vrai, de l'autre c'est compliqué.",
+   "spoken": "D'un côté oui, de l'autre c'est compliqué.",
+   "english": "On the one hand it's true, on the other it's complicated.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "opinions"
+  },
+  {
+   "id": "fr-a2-161",
+   "book": "Je pense qu'on devrait encore attendre.",
+   "spoken": "Je pense qu'on devrait attendre encore.",
+   "english": "I think we should wait a bit longer.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "opinions"
+  },
+  {
+   "id": "fr-a2-162",
+   "book": "Je ne vois pas les choses comme ça.",
+   "spoken": "Moi, je vois pas ça comme ça.",
+   "english": "I don't see things that way.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "opinions"
+  },
+  {
+   "id": "fr-a2-163",
+   "book": "Pour moi, c'est le plus important.",
+   "spoken": "Pour moi, c'est le plus important.",
+   "english": "For me, that's the most important thing.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "opinions"
+  },
+  {
+   "id": "fr-a2-164",
+   "book": "Je ne suis pas sûr que ça marche.",
+   "spoken": "Je suis pas sûr que ça marche.",
+   "english": "I'm not sure that will work.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "opinions"
+  },
+  {
+   "id": "fr-a2-165",
+   "book": "Ça dépend.",
+   "spoken": "Ça dépend.",
+   "english": "It depends.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "opinions"
+  },
+  {
+   "id": "fr-a2-166",
+   "book": "C'est une question de goût.",
+   "spoken": "C'est une question de goût.",
+   "english": "It's a matter of taste.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "opinions"
+  },
+  {
+   "id": "fr-a2-167",
+   "book": "J'aime beaucoup cela.",
+   "spoken": "Je kiffe ça.",
+   "english": "I really like that.",
+   "register": "slang",
+   "examSafe": false,
+   "level": "A2",
+   "theme": "opinions"
+  },
+  {
+   "id": "fr-a2-168",
+   "book": "Franchement, ça ne me plaît pas.",
+   "spoken": "Franchement, ça me plaît pas.",
+   "english": "Honestly, I don't like that.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "A2",
+   "theme": "opinions"
+  }
+ ]
+}

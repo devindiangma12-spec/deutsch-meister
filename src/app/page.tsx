@@ -25,7 +25,7 @@ export default async function Home() {
           Learn German and French, <span className="text-brand">one honest lesson</span> at a time.
         </h1>
         <p className="mx-auto mt-6 max-w-2xl text-lg text-ink/60">
-          A serial A1 course for German and French taught through English —
+          A serial A1 + A2 course for German and French taught through English —
           book form and how natives really talk, side by side. Flashcards, lessons, quizzes and a translator — with progress that is saved to your account
           and numbers that come from the real content, not marketing.
         </p>
@@ -34,7 +34,7 @@ export default async function Home() {
           <Link href="/translate" className="btn-ghost">Try the translator</Link>
         </div>
         <p className="mt-6 text-sm text-ink/50">
-          {deCards} German cards · {frCards} French cards · {deLessons + frLessons} lessons — real content, counted from the course data — A1 path complete for both languages, A2–B2 in preparation.
+          {deCards} German cards · {frCards} French cards · {deLessons + frLessons} lessons — real content, counted from the course data — A1 and A2 paths complete for both languages, B1–B2 in preparation.
         </p>
       </section>
 

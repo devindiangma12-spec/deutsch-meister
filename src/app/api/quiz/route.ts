@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { connectDb, QuizResult, Mistake, awardXp } from "@/lib/db";
+import { connectDb, QuizResult, Mistake, LessonProgress, awardXp } from "@/lib/db";
 import { currentUser } from "@/lib/auth";
 import { cardsFor, curriculumFor, type LangCode } from "@/lib/content";
 
@@ -17,7 +17,13 @@ export async function GET(req: Request) {
   const url = new URL(req.url);
   const lang: LangCode = url.searchParams.get("lang") === "fr" ? "fr" : "de";
   const count = Math.min(20, Math.max(3, Number(url.searchParams.get("count")) || 10));
-  const cards = cardsFor(lang);
+  // Nothing tested before it is taught: A2 material enters the quiz only
+  // after the learner completes the A1 units (8 unit-review lessons).
+  await connectDb();
+  const doneSlugs = await LessonProgress.distinct("slug", { userId: user.id });
+  const unitsDone = doneSlugs.filter((s: string) => s?.startsWith(`${lang}:u`) && s.endsWith(":l6")).length;
+  const allowed = unitsDone >= 8 ? ["A1", "A2"] : ["A1"];
+  const cards = cardsFor(lang).filter((c) => allowed.includes(c.level));
   const words = cards.filter((c) => c.kind === "word");
   const chunks = cards.filter((c) => c.kind === "chunk" && c.spoken !== c.word);
   const questions: any[] = [];
@@ -32,7 +38,7 @@ export async function GET(req: Request) {
       prompt: `A native speaker wants to say: “${c.english}”. What do they actually say?`,
       options: shuffle([c.spoken, c.word, ...shuffle(chunks.filter((x) => x.slug !== c.slug)).slice(0, 2).map((x) => x.spoken)]) });
   }
-  const unitExercises = (curriculumFor(lang).units ?? []).flatMap((u: any) => u.exercises ?? []);
+  const unitExercises = (curriculumFor(lang).units ?? []).filter((u: any) => allowed.includes(u.level ?? "A1")).flatMap((u: any) => u.exercises ?? []);
   for (const e of shuffle([...unitExercises]).slice(0, count)) {
     if (questions.length >= count) break;
     questions.push({ id: `unit:${Math.random().toString(36).slice(2)}:${e.prompt.slice(0, 40)}`,
