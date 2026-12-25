@@ -1,0 +1,1504 @@
+{
+ "fr": [
+  {
+   "id": "fr-b2-001",
+   "book": "Certes, la voiture est pratique, mais elle pollue le centre-ville.",
+   "spoken": "Certes, la voiture est pratique, mais elle pollue le centre-ville, en fait.",
+   "english": "Admittedly, the car is practical, but it pollutes the city centre.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "opinions"
+  },
+  {
+   "id": "fr-b2-002",
+   "book": "À mon avis, cette réforme arrive trop tard.",
+   "spoken": "À mon avis, cette réforme arrive trop tard, du coup.",
+   "english": "In my opinion, this reform comes too late.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "opinions"
+  },
+  {
+   "id": "fr-b2-003",
+   "book": "Je suis convaincu que le télétravail va se généraliser.",
+   "spoken": "Je suis convaincu que le télétravail va se généraliser, bref.",
+   "english": "I am convinced remote work will become widespread.",
+   "register": "neutral",
+   "examSafe": false,
+   "level": "B2",
+   "theme": "opinions"
+  },
+  {
+   "id": "fr-b2-004",
+   "book": "Il me semble que nous oublions l'essentiel.",
+   "spoken": "Il me semble que nous oublions l'essentiel, en fait.",
+   "english": "It seems to me we are forgetting the essential.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "opinions"
+  },
+  {
+   "id": "fr-b2-005",
+   "book": "Personnellement, je pencherais plutôt pour la seconde option.",
+   "spoken": "Personnellement, je pencherais plutôt pour la seconde option, du coup.",
+   "english": "Personally, I would lean towards the second option.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "opinions"
+  },
+  {
+   "id": "fr-b2-006",
+   "book": "On ne peut pas nier que les prix ont augmenté.",
+   "spoken": "On peut pas nier que les prix ont augmenté.",
+   "english": "One cannot deny prices have risen.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "opinions"
+  },
+  {
+   "id": "fr-b2-007",
+   "book": "Je doute que cette mesure suffise à elle seule.",
+   "spoken": "Je doute que cette mesure suffise à elle seule, en fait.",
+   "english": "I doubt this measure alone will suffice.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "opinions"
+  },
+  {
+   "id": "fr-b2-008",
+   "book": "Il est évident que la situation exige une réponse rapide.",
+   "spoken": "Il est évident que la situation exige une réponse rapide, du coup.",
+   "english": "It is obvious the situation requires a quick response.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "opinions"
+  },
+  {
+   "id": "fr-b2-009",
+   "book": "Je reconnais que ton argument est solide.",
+   "spoken": "Je reconnais que ton argument est solide, bref.",
+   "english": "I admit your argument is solid.",
+   "register": "neutral",
+   "examSafe": false,
+   "level": "B2",
+   "theme": "opinions"
+  },
+  {
+   "id": "fr-b2-010",
+   "book": "Cela dit, je maintiens ma position initiale.",
+   "spoken": "Ça dit, je maintiens ma position initiale.",
+   "english": "That said, I maintain my initial position.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "opinions"
+  },
+  {
+   "id": "fr-b2-011",
+   "book": "En revanche, les jeunes générations voient les choses autrement.",
+   "spoken": "En revanche, les jeunes générations voient les choses autrement, du coup.",
+   "english": "On the other hand, younger generations see things differently.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "opinions"
+  },
+  {
+   "id": "fr-b2-012",
+   "book": "À vrai dire, je n'avais pas envisagé ce point de vue.",
+   "spoken": "À vrai dire, je avais pas envisagé ce point de vue.",
+   "english": "To tell the truth, I had not considered this viewpoint.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "opinions"
+  },
+  {
+   "id": "fr-b2-013",
+   "book": "Je suis plutôt favorable à une interdiction progressive.",
+   "spoken": "Je suis plutôt favorable à une interdiction progressive, en fait.",
+   "english": "I am rather in favour of a gradual ban.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "opinions"
+  },
+  {
+   "id": "fr-b2-014",
+   "book": "Il serait naïf de croire que tout va changer demain.",
+   "spoken": "Il serait naïf de croire que tout va changer demain, du coup.",
+   "english": "It would be naive to believe everything will change tomorrow.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "opinions"
+  },
+  {
+   "id": "fr-b2-015",
+   "book": "En somme, nous sommes presque d'accord.",
+   "spoken": "En somme, on est presque d'accord.",
+   "english": "In short, we almost agree.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "opinions"
+  },
+  {
+   "id": "fr-b2-016",
+   "book": "Je suis ravie que le client ait signé le contrat hier.",
+   "spoken": "Je suis ravie que le client ait signé le contrat hier, en fait.",
+   "english": "I am delighted the client signed the contract yesterday.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "work"
+  },
+  {
+   "id": "fr-b2-017",
+   "book": "Tu aurais dû prévenir ton manager plus tôt.",
+   "spoken": "Tu aurais dû prévenir ton manager plus tôt, du coup.",
+   "english": "You should have warned your manager earlier.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "work"
+  },
+  {
+   "id": "fr-b2-018",
+   "book": "Si nous avions réservé plus tôt, nous aurions eu de meilleures places.",
+   "spoken": "Si nous avions réservé plus tôt, nous aurions eu de meilleures places, bref.",
+   "english": "If we had booked earlier, we would have had better seats.",
+   "register": "neutral",
+   "examSafe": false,
+   "level": "B2",
+   "theme": "work"
+  },
+  {
+   "id": "fr-b2-019",
+   "book": "Le manager a annoncé que le client avait changé d'avis la veille.",
+   "spoken": "Le manager a annoncé que le client avait changé d'avis la veille, en fait.",
+   "english": "The manager announced the client had changed their mind the day before.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "work"
+  },
+  {
+   "id": "fr-b2-020",
+   "book": "La décision de l'équipe a été annoncée ce matin.",
+   "spoken": "La décision de l'équipe a été annoncée ce matin, du coup.",
+   "english": "The team's decision was announced this morning.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "work"
+  },
+  {
+   "id": "fr-b2-021",
+   "book": "Suite à votre demande, nous procéderons à une vérification.",
+   "spoken": "Suite à votre demande, nous procéderons à une vérification.",
+   "english": "Following your request, we will carry out a check.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "work"
+  },
+  {
+   "id": "fr-b2-022",
+   "book": "Nous devons respecter l'échéance, coûte que coûte.",
+   "spoken": "On doit respecter l'échéance, coûte que coûte.",
+   "english": "We must meet the deadline, whatever it costs.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "work"
+  },
+  {
+   "id": "fr-b2-023",
+   "book": "Je vous prie de bien vouloir excuser ce retard.",
+   "spoken": "Je vous prie de bien vouloir excuser ce retard.",
+   "english": "I kindly ask you to excuse this delay.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "work"
+  },
+  {
+   "id": "fr-b2-024",
+   "book": "On se tutoie ? Ce sera plus simple pour travailler.",
+   "spoken": "On se tutoie ? Ce sera plus simple pour travailler, bref.",
+   "english": "Shall we use tu? It will be simpler for working.",
+   "register": "casual",
+   "examSafe": false,
+   "level": "B2",
+   "theme": "work"
+  },
+  {
+   "id": "fr-b2-025",
+   "book": "Je suis à la bourre, je te rappelle après la réunion.",
+   "spoken": "Je suis à la bourre, je te rappelle après la réunion, en fait.",
+   "english": "I am running late, I will call you back after the meeting.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "work"
+  },
+  {
+   "id": "fr-b2-026",
+   "book": "Le rapport est presque terminé, il ne reste que la conclusion.",
+   "spoken": "Le rapport est presque terminé, il ne reste que la conclusion, du coup.",
+   "english": "The report is almost finished, only the conclusion remains.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "work"
+  },
+  {
+   "id": "fr-b2-027",
+   "book": "Bien que nous soyons arrivés tôt, il restait des erreurs.",
+   "spoken": "Bien que nous soyons arrivés tôt, il restait des erreurs, bref.",
+   "english": "Although we arrived early, there were still mistakes.",
+   "register": "neutral",
+   "examSafe": false,
+   "level": "B2",
+   "theme": "work"
+  },
+  {
+   "id": "fr-b2-028",
+   "book": "J'aurais aimé accepter ce poste, mais le salaire était trop bas.",
+   "spoken": "J'aurais aimé accepter ce poste, mais le salaire était trop bas, en fait.",
+   "english": "I would have liked to accept this job, but the salary was too low.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "work"
+  },
+  {
+   "id": "fr-b2-029",
+   "book": "Il aurait fallu vérifier les chiffres avant l'envoi.",
+   "spoken": "Il aurait fallu vérifier les chiffres avant l'envoi, du coup.",
+   "english": "The figures should have been checked before sending.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "work"
+  },
+  {
+   "id": "fr-b2-030",
+   "book": "Veuillez trouver ci-joint le document demandé.",
+   "spoken": "Veuillez trouver ci-joint le document demandé.",
+   "english": "Please find attached the requested document.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "work"
+  },
+  {
+   "id": "fr-b2-031",
+   "book": "Dans quelle mesure la ville peut-elle se passer de la voiture ?",
+   "spoken": "Dans quelle mesure la ville peut-elle se passer de la voiture , en fait?",
+   "english": "To what extent can the city do without the car?",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "debate"
+  },
+  {
+   "id": "fr-b2-032",
+   "book": "Étant donné que les bus sont rares, beaucoup d'habitants conduisent.",
+   "spoken": "Étant donné que les bus sont rares, beaucoup d'habitants conduisent, du coup.",
+   "english": "Given that buses are rare, many residents drive.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "debate"
+  },
+  {
+   "id": "fr-b2-033",
+   "book": "La ville a fermé la rue, si bien que les piétons respirent mieux.",
+   "spoken": "La ville a fermé la rue, si bien que les piétons respirent mieux, bref.",
+   "english": "The city closed the street, so pedestrians breathe better.",
+   "register": "neutral",
+   "examSafe": false,
+   "level": "B2",
+   "theme": "debate"
+  },
+  {
+   "id": "fr-b2-034",
+   "book": "Bien que le projet coûte cher, il reste nécessaire.",
+   "spoken": "Bien que le projet coûte cher, il reste nécessaire, en fait.",
+   "english": "Although the project is expensive, it remains necessary.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "debate"
+  },
+  {
+   "id": "fr-b2-035",
+   "book": "C'est pourquoi nous proposons un tramway supplémentaire.",
+   "spoken": "C'est pourquoi nous proposons un tramway supplémentaire, du coup.",
+   "english": "That is why we propose an additional tram line.",
+   "register": "neutral",
+   "examSafe": false,
+   "level": "B2",
+   "theme": "debate"
+  },
+  {
+   "id": "fr-b2-036",
+   "book": "Autrement dit, il faut choisir entre confort et santé.",
+   "spoken": "Autrement dit, il faut choisir entre confort et santé, bref.",
+   "english": "In other words, we must choose between comfort and health.",
+   "register": "neutral",
+   "examSafe": false,
+   "level": "B2",
+   "theme": "debate"
+  },
+  {
+   "id": "fr-b2-037",
+   "book": "Malgré la pluie, la manifestation a rassemblé mille personnes.",
+   "spoken": "Malgré la pluie, la manifestation a rassemblé mille personnes, en fait.",
+   "english": "Despite the rain, the demonstration gathered a thousand people.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "debate"
+  },
+  {
+   "id": "fr-b2-038",
+   "book": "Les prix ont augmenté, d'où la colère des habitants.",
+   "spoken": "Les prix ont augmenté, d'où la colère des habitants, du coup.",
+   "english": "Prices have risen, hence the residents' anger.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "debate"
+  },
+  {
+   "id": "fr-b2-039",
+   "book": "Par conséquent, la ville devrait développer les transports en commun.",
+   "spoken": "Par conséquent, la ville devrait développer les transports en commun, bref.",
+   "english": "Consequently, the city should develop public transport.",
+   "register": "neutral",
+   "examSafe": false,
+   "level": "B2",
+   "theme": "debate"
+  },
+  {
+   "id": "fr-b2-040",
+   "book": "En effet, les données confirment cette tendance depuis trois ans.",
+   "spoken": "En effet, les données confirment cette tendance depuis trois ans, en fait.",
+   "english": "Indeed, the data have confirmed this trend for three years.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "debate"
+  },
+  {
+   "id": "fr-b2-041",
+   "book": "D'ailleurs, d'autres villes européennes ont déjà fait ce choix.",
+   "spoken": "D'ailleurs, d'autres villes européennes ont déjà fait ce choix, du coup.",
+   "english": "Moreover, other European cities have already made this choice.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "debate"
+  },
+  {
+   "id": "fr-b2-042",
+   "book": "Tandis que le centre se piétonnise, la périphérie reste isolée.",
+   "spoken": "Tandis que le centre se piétonnise, la périphérie reste isolée, bref.",
+   "english": "While the centre becomes pedestrian, the outskirts remain isolated.",
+   "register": "neutral",
+   "examSafe": false,
+   "level": "B2",
+   "theme": "debate"
+  },
+  {
+   "id": "fr-b2-043",
+   "book": "À condition que les habitants soient consultés, le projet peut réussir.",
+   "spoken": "À condition que les habitants soient consultés, le projet peut réussir, en fait.",
+   "english": "Provided residents are consulted, the project can succeed.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "debate"
+  },
+  {
+   "id": "fr-b2-044",
+   "book": "Sans le soutien des commerçants, la réforme échouera.",
+   "spoken": "Sans le soutien des commerçants, la réforme échouera, du coup.",
+   "english": "Without shopkeepers' support, the reform will fail.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "debate"
+  },
+  {
+   "id": "fr-b2-045",
+   "book": "Au fond, la question est celle de la confiance.",
+   "spoken": "Au fond, la question est celle de la confiance, bref.",
+   "english": "Deep down, the question is one of trust.",
+   "register": "neutral",
+   "examSafe": false,
+   "level": "B2",
+   "theme": "debate"
+  },
+  {
+   "id": "fr-b2-046",
+   "book": "La mise en place du nouveau système prendra deux mois.",
+   "spoken": "La mise en place du nouveau système prendra deux mois.",
+   "english": "Setting up the new system will take two months.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "formal writing"
+  },
+  {
+   "id": "fr-b2-047",
+   "book": "En vue de réduire les coûts, la direction a annoncé des mesures.",
+   "spoken": "En vue de réduire les coûts, la direction a annoncé des mesures.",
+   "english": "With a view to reducing costs, management announced measures.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "formal writing"
+  },
+  {
+   "id": "fr-b2-048",
+   "book": "Nous vous prions de bien vouloir confirmer votre participation.",
+   "spoken": "Nous vous prions de bien vouloir confirmer votre participation.",
+   "english": "We kindly ask you to confirm your participation.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "formal writing"
+  },
+  {
+   "id": "fr-b2-049",
+   "book": "L'augmentation des prix inquiète les ménages.",
+   "spoken": "L'augmentation des prix inquiète les ménages.",
+   "english": "The rise in prices worries households.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "formal writing"
+  },
+  {
+   "id": "fr-b2-050",
+   "book": "La réussite du projet dépend de la coopération des équipes.",
+   "spoken": "La réussite du projet dépend de la coopération des équipes.",
+   "english": "The project's success depends on teams' cooperation.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "formal writing"
+  },
+  {
+   "id": "fr-b2-051",
+   "book": "L'échec des négociations a déçu les syndicats.",
+   "spoken": "L'échec des négociations a déçu les syndicats.",
+   "english": "The failure of negotiations disappointed the unions.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "formal writing"
+  },
+  {
+   "id": "fr-b2-052",
+   "book": "Conformément à la réglementation en vigueur, le dossier est complet.",
+   "spoken": "Conformément à la réglementation en vigueur, le dossier est complet.",
+   "english": "In accordance with regulations in force, the file is complete.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "formal writing"
+  },
+  {
+   "id": "fr-b2-053",
+   "book": "Dans le cadre de ce programme, trois actions sont prévues.",
+   "spoken": "Dans le cadre de ce programme, trois actions sont prévues.",
+   "english": "Within this programme, three actions are planned.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "formal writing"
+  },
+  {
+   "id": "fr-b2-054",
+   "book": "Il convient de vérifier les chiffres avant publication.",
+   "spoken": "Il convient de vérifier les chiffres avant publication.",
+   "english": "It is advisable to check figures before publication.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "formal writing"
+  },
+  {
+   "id": "fr-b2-055",
+   "book": "Néanmoins, le projet mérite d'être défendu.",
+   "spoken": "Néanmoins, le projet mérite d'être défendu.",
+   "english": "Nevertheless, the project deserves to be defended.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "formal writing"
+  },
+  {
+   "id": "fr-b2-056",
+   "book": "Ainsi avons-nous décidé de reporter la réunion.",
+   "spoken": "Ainsi avons-nous décidé de reporter la réunion.",
+   "english": "Thus we have decided to postpone the meeting.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "formal writing"
+  },
+  {
+   "id": "fr-b2-057",
+   "book": "Peut-être le conseil acceptera-t-il notre proposition.",
+   "spoken": "Peut-être le conseil acceptera-t-il notre proposition.",
+   "english": "Perhaps the council will accept our proposal.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "formal writing"
+  },
+  {
+   "id": "fr-b2-058",
+   "book": "Je crains qu'il ne soit trop tard pour changer le programme.",
+   "spoken": "Je crains qu'il ne soit trop tard pour changer le programme.",
+   "english": "I fear it may be too late to change the programme.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "formal writing"
+  },
+  {
+   "id": "fr-b2-059",
+   "book": "Somme toute, le bilan reste positif.",
+   "spoken": "Somme toute, le bilan reste positif.",
+   "english": "All in all, the assessment remains positive.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "formal writing"
+  },
+  {
+   "id": "fr-b2-060",
+   "book": "Je vous remercie de votre attention et reste à votre disposition.",
+   "spoken": "Je vous remercie de votre attention et reste à votre disposition.",
+   "english": "Thank you for your attention; I remain at your disposal.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "formal writing"
+  },
+  {
+   "id": "fr-b2-061",
+   "book": "Je suis content que tu aies pu consulter un médecin rapidement.",
+   "spoken": "Je suis content que tu aies pu consulter un médecin rapidement, en fait.",
+   "english": "I am glad you were able to see a doctor quickly.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "health"
+  },
+  {
+   "id": "fr-b2-062",
+   "book": "Tu aurais dû te reposer au lieu de travailler malade.",
+   "spoken": "Tu aurais dû te reposer au lieu de travailler malade, du coup.",
+   "english": "You should have rested instead of working sick.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "health"
+  },
+  {
+   "id": "fr-b2-063",
+   "book": "Il faut que tu prennes ce traitement jusqu'au bout.",
+   "spoken": "Il faut que tu prennes ce traitement jusqu'au bout, bref.",
+   "english": "You must take this treatment to the end.",
+   "register": "neutral",
+   "examSafe": false,
+   "level": "B2",
+   "theme": "health"
+  },
+  {
+   "id": "fr-b2-064",
+   "book": "Bien qu'elle soit fatiguée, elle continue à travailler.",
+   "spoken": "Bien qu'elle soit fatiguée, elle continue à travailler, en fait.",
+   "english": "Although she is tired, she keeps working.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "health"
+  },
+  {
+   "id": "fr-b2-065",
+   "book": "Le médecin m'a dit de ne pas forcer sur la cheville.",
+   "spoken": "Le médecin m'a dit de ne pas forcer sur la cheville, du coup.",
+   "english": "The doctor told me not to strain my ankle.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "health"
+  },
+  {
+   "id": "fr-b2-066",
+   "book": "Je n'en peux plus de ce mal de dos.",
+   "spoken": "Je n'en peux plus de ce mal de dos, bref.",
+   "english": "I cannot stand this back pain any more.",
+   "register": "neutral",
+   "examSafe": false,
+   "level": "B2",
+   "theme": "health"
+  },
+  {
+   "id": "fr-b2-067",
+   "book": "Elle s'est habituée à courir chaque matin.",
+   "spoken": "Elle s'est habituée à courir chaque matin, en fait.",
+   "english": "She got used to running every morning.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "health"
+  },
+  {
+   "id": "fr-b2-068",
+   "book": "Tu penses à arrêter de fumer depuis longtemps ?",
+   "spoken": "Tu penses à arrêter de fumer depuis longtemps , du coup?",
+   "english": "Have you been thinking of stopping smoking for long?",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "health"
+  },
+  {
+   "id": "fr-b2-069",
+   "book": "J'y pense, mais je n'en suis pas encore capable.",
+   "spoken": "J'y pense, mais je n'en suis pas encore capable, bref.",
+   "english": "I think about it, but I am not yet capable of it.",
+   "register": "neutral",
+   "examSafe": false,
+   "level": "B2",
+   "theme": "health"
+  },
+  {
+   "id": "fr-b2-070",
+   "book": "Il doit être épuisé après ce voyage.",
+   "spoken": "Il doit être épuisé après ce voyage, en fait.",
+   "english": "He must be exhausted after that trip.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "health"
+  },
+  {
+   "id": "fr-b2-071",
+   "book": "Ce rapport n'est pas mal, pour un premier essai.",
+   "spoken": "Ce rapport n'est pas mal, pour un premier essai, du coup.",
+   "english": "This report is not bad, for a first attempt.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "health"
+  },
+  {
+   "id": "fr-b2-072",
+   "book": "Elle a beau travailler, le projet n'avance pas.",
+   "spoken": "Elle a beau travailler, le projet n'avance pas, bref.",
+   "english": "However hard she works, the project does not move forward.",
+   "register": "neutral",
+   "examSafe": false,
+   "level": "B2",
+   "theme": "health"
+  },
+  {
+   "id": "fr-b2-073",
+   "book": "Je te remercie pour ton aide précieuse, dit-il en ramassant tout seul.",
+   "spoken": "Je te remercie pour ton aide précieuse, dit-il en ramassant tout seul, en fait.",
+   "english": "Thank you for your precious help, he said, picking everything up alone.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "health"
+  },
+  {
+   "id": "fr-b2-074",
+   "book": "On m'a posé un lapin hier soir au café.",
+   "spoken": "On m'a posé un lapin hier soir au café, du coup.",
+   "english": "I was stood up last night at the café.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "health"
+  },
+  {
+   "id": "fr-b2-075",
+   "book": "J'ai un chat dans la gorge, je ne peux pas chanter.",
+   "spoken": "J'ai un chat dans la gorge, je peux pas chanter.",
+   "english": "I have a frog in my throat; I cannot sing.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "health"
+  },
+  {
+   "id": "fr-b2-076",
+   "book": "Si j'avais accepté ce poste, je vivrais à Paris aujourd'hui.",
+   "spoken": "Si j'avais accepté ce poste, je vivrais à Paris aujourd'hui, en fait.",
+   "english": "If I had accepted this job, I would live in Paris today.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "housing and city"
+  },
+  {
+   "id": "fr-b2-077",
+   "book": "Même si le loyer avait été moins cher, le quartier ne me plaisait pas.",
+   "spoken": "Même si le loyer avait été moins cher, le quartier ne me plaisait pas, du coup.",
+   "english": "Even if rent had been cheaper, I did not like the neighbourhood.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "housing and city"
+  },
+  {
+   "id": "fr-b2-078",
+   "book": "La nouvelle résidence me plaît, je m'y suis habituée.",
+   "spoken": "La nouvelle résidence me plaît, je m'y suis habituée, bref.",
+   "english": "I like the new residence; I got used to it.",
+   "register": "neutral",
+   "examSafe": false,
+   "level": "B2",
+   "theme": "housing and city"
+  },
+  {
+   "id": "fr-b2-079",
+   "book": "Tu as des cartons en trop ? Donne-m'en deux.",
+   "spoken": "T'as des cartons en trop ? Donne-m'en deux.",
+   "english": "Do you have spare boxes? Give me two of them.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "housing and city"
+  },
+  {
+   "id": "fr-b2-080",
+   "book": "C'est la raison pour laquelle je reste à Lyon.",
+   "spoken": "C'est la raison pour laquelle je reste à Lyon, du coup.",
+   "english": "That is the reason why I stay in Lyon.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "housing and city"
+  },
+  {
+   "id": "fr-b2-081",
+   "book": "Le projet sur lequel nous travaillons avance bien.",
+   "spoken": "Le projet sur lequel nous travaillons avance bien, bref.",
+   "english": "The project we are working on is progressing well.",
+   "register": "neutral",
+   "examSafe": false,
+   "level": "B2",
+   "theme": "housing and city"
+  },
+  {
+   "id": "fr-b2-082",
+   "book": "Ce dont nous avons besoin, c'est de temps.",
+   "spoken": "Ce dont on a besoin, c'est de temps.",
+   "english": "What we need is time.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "housing and city"
+  },
+  {
+   "id": "fr-b2-083",
+   "book": "Ce à quoi je pense, c'est à un changement de poste.",
+   "spoken": "Ce à quoi je pense, c'est à un changement de poste, du coup.",
+   "english": "What I am thinking about is a change of job.",
+   "register": "neutral",
+   "examSafe": false,
+   "level": "B2",
+   "theme": "housing and city"
+  },
+  {
+   "id": "fr-b2-084",
+   "book": "Les habitants du quartier se sont mobilisés contre le projet.",
+   "spoken": "Les habitants du quartier se sont mobilisés contre le projet, bref.",
+   "english": "Neighbourhood residents mobilised against the project.",
+   "register": "neutral",
+   "examSafe": false,
+   "level": "B2",
+   "theme": "housing and city"
+  },
+  {
+   "id": "fr-b2-085",
+   "book": "La mairie a promis de consulter les riverains avant les travaux.",
+   "spoken": "La mairie a promis de consulter les riverains avant les travaux, en fait.",
+   "english": "The town hall promised to consult local residents before works.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "housing and city"
+  },
+  {
+   "id": "fr-b2-086",
+   "book": "Bien que l'immeuble soit ancien, il est bien entretenu.",
+   "spoken": "Bien que l'immeuble soit ancien, il est bien entretenu, du coup.",
+   "english": "Although the building is old, it is well maintained.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "housing and city"
+  },
+  {
+   "id": "fr-b2-087",
+   "book": "Je regrette que personne ne m'ait prévenue des travaux.",
+   "spoken": "Je regrette que personne ne m'ait prévenue des travaux, bref.",
+   "english": "I regret nobody warned me about the works.",
+   "register": "neutral",
+   "examSafe": false,
+   "level": "B2",
+   "theme": "housing and city"
+  },
+  {
+   "id": "fr-b2-088",
+   "book": "Sans le soutien des voisins, je n'aurais pas tenu.",
+   "spoken": "Sans le soutien des voisins, je aurais pas tenu.",
+   "english": "Without neighbours' support, I would not have held on.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "housing and city"
+  },
+  {
+   "id": "fr-b2-089",
+   "book": "Au cas où tu changerais d'avis, écris-moi.",
+   "spoken": "Au cas où tu changerais d'avis, écris-moi, du coup.",
+   "english": "In case you change your mind, write to me.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "housing and city"
+  },
+  {
+   "id": "fr-b2-090",
+   "book": "La vie de quartier crée des liens que l'écran ne remplace pas.",
+   "spoken": "La vie de quartier crée des liens que l'écran ne remplace pas, bref.",
+   "english": "Neighbourhood life creates bonds the screen does not replace.",
+   "register": "neutral",
+   "examSafe": false,
+   "level": "B2",
+   "theme": "housing and city"
+  },
+  {
+   "id": "fr-b2-091",
+   "book": "Étant donné que les émissions augmentent, il faut agir vite.",
+   "spoken": "Étant donné que les émissions augmentent, il faut agir vite, en fait.",
+   "english": "Given emissions are rising, we must act fast.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "environment"
+  },
+  {
+   "id": "fr-b2-092",
+   "book": "Bien que le projet soit coûteux, il réduira la pollution.",
+   "spoken": "Bien que le projet soit coûteux, il réduira la pollution, du coup.",
+   "english": "Although the project is costly, it will reduce pollution.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "environment"
+  },
+  {
+   "id": "fr-b2-093",
+   "book": "Si nous avions investi plus tôt, nous aurions évité cette crise.",
+   "spoken": "Si nous avions investi plus tôt, nous aurions évité cette crise, bref.",
+   "english": "If we had invested earlier, we would have avoided this crisis.",
+   "register": "neutral",
+   "examSafe": false,
+   "level": "B2",
+   "theme": "environment"
+  },
+  {
+   "id": "fr-b2-094",
+   "book": "La fonte des glaciers s'accélère, d'où l'inquiétude des scientifiques.",
+   "spoken": "La fonte des glaciers s'accélère, d'où l'inquiétude des scientifiques, en fait.",
+   "english": "Glacier melt is accelerating, hence scientists' worry.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "environment"
+  },
+  {
+   "id": "fr-b2-095",
+   "book": "En revanche, les énergies renouvelables progressent chaque année.",
+   "spoken": "En revanche, les énergies renouvelables progressent chaque année, du coup.",
+   "english": "On the other hand, renewable energies progress every year.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "environment"
+  },
+  {
+   "id": "fr-b2-096",
+   "book": "C'est pourquoi la ville plante des arbres dans chaque rue.",
+   "spoken": "C'est pourquoi la ville plante des arbres dans chaque rue, bref.",
+   "english": "That is why the city plants trees in every street.",
+   "register": "neutral",
+   "examSafe": false,
+   "level": "B2",
+   "theme": "environment"
+  },
+  {
+   "id": "fr-b2-097",
+   "book": "Malgré les efforts, la qualité de l'air reste mauvaise.",
+   "spoken": "Malgré les efforts, la qualité de l'air reste mauvaise, en fait.",
+   "english": "Despite efforts, air quality remains poor.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "environment"
+  },
+  {
+   "id": "fr-b2-098",
+   "book": "Autrement dit, il faut changer nos habitudes de transport.",
+   "spoken": "Autrement dit, il faut changer nos habitudes de transport, du coup.",
+   "english": "In other words, we must change our transport habits.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "environment"
+  },
+  {
+   "id": "fr-b2-099",
+   "book": "Les déchets sont triés chaque semaine dans le quartier.",
+   "spoken": "Les déchets sont triés chaque semaine dans le quartier, bref.",
+   "english": "Waste is sorted every week in the neighbourhood.",
+   "register": "neutral",
+   "examSafe": false,
+   "level": "B2",
+   "theme": "environment"
+  },
+  {
+   "id": "fr-b2-100",
+   "book": "On ne peut pas protéger la biodiversité sans protéger les habitats.",
+   "spoken": "On peut pas protéger la biodiversité sans protéger les habitats.",
+   "english": "One cannot protect biodiversity without protecting habitats.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "environment"
+  },
+  {
+   "id": "fr-b2-101",
+   "book": "Il est possible que nous ayons sous-estimé le problème.",
+   "spoken": "Il est possible que nous ayons sous-estimé le problème, du coup.",
+   "english": "It is possible we underestimated the problem.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "environment"
+  },
+  {
+   "id": "fr-b2-102",
+   "book": "Je doute que les mesures actuelles suffisent.",
+   "spoken": "Je doute que les mesures actuelles suffisent, bref.",
+   "english": "I doubt current measures suffice.",
+   "register": "neutral",
+   "examSafe": false,
+   "level": "B2",
+   "theme": "environment"
+  },
+  {
+   "id": "fr-b2-103",
+   "book": "Certes, la transition coûte cher, mais l'inaction coûtera plus cher.",
+   "spoken": "Certes, la transition coûte cher, mais l'inaction coûtera plus cher, en fait.",
+   "english": "Admittedly transition is expensive, but inaction will cost more.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "environment"
+  },
+  {
+   "id": "fr-b2-104",
+   "book": "Par conséquent, chaque geste compte, même petit.",
+   "spoken": "Par conséquent, chaque geste compte, même petit, du coup.",
+   "english": "Consequently, every gesture counts, even small.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "environment"
+  },
+  {
+   "id": "fr-b2-105",
+   "book": "En somme, la question est celle de notre avenir commun.",
+   "spoken": "En somme, la question est celle de notre avenir commun, bref.",
+   "english": "In short, the question is that of our common future.",
+   "register": "neutral",
+   "examSafe": false,
+   "level": "B2",
+   "theme": "environment"
+  },
+  {
+   "id": "fr-b2-106",
+   "book": "Si nous avions économisé, nous aurions acheté l'appartement.",
+   "spoken": "Si nous avions économisé, nous aurions acheté l'appartement, en fait.",
+   "english": "If we had saved, we would have bought the flat.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "money"
+  },
+  {
+   "id": "fr-b2-107",
+   "book": "Tu aurais dû comparer les offres avant de signer.",
+   "spoken": "Tu aurais dû comparer les offres avant de signer, du coup.",
+   "english": "You should have compared offers before signing.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "money"
+  },
+  {
+   "id": "fr-b2-108",
+   "book": "Le directeur aurait déjà pris sa décision, paraît-il.",
+   "spoken": "Le directeur aurait déjà pris sa décision, paraît-il, bref.",
+   "english": "The director has reportedly already made his decision.",
+   "register": "neutral",
+   "examSafe": false,
+   "level": "B2",
+   "theme": "money"
+  },
+  {
+   "id": "fr-b2-109",
+   "book": "J'aurais préféré un prêt à taux fixe.",
+   "spoken": "J'aurais préféré un prêt à taux fixe, en fait.",
+   "english": "I would have preferred a fixed-rate loan.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "money"
+  },
+  {
+   "id": "fr-b2-110",
+   "book": "Il aurait fallu lire les petites lignes du contrat.",
+   "spoken": "Il aurait fallu lire les petites lignes du contrat, du coup.",
+   "english": "The small print of the contract should have been read.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "money"
+  },
+  {
+   "id": "fr-b2-111",
+   "book": "Bien que les prix aient augmenté, la demande reste forte.",
+   "spoken": "Bien que les prix aient augmenté, la demande reste forte, bref.",
+   "english": "Although prices rose, demand remains strong.",
+   "register": "neutral",
+   "examSafe": false,
+   "level": "B2",
+   "theme": "money"
+  },
+  {
+   "id": "fr-b2-112",
+   "book": "Je suis surpris que la banque ait accepté aussi vite.",
+   "spoken": "Je suis surpris que la banque ait accepté aussi vite, en fait.",
+   "english": "I am surprised the bank accepted so quickly.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "money"
+  },
+  {
+   "id": "fr-b2-113",
+   "book": "On parle beaucoup de l'inflation dans la presse.",
+   "spoken": "On parle beaucoup de l'inflation dans la presse, du coup.",
+   "english": "Inflation is much talked about in the press.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "money"
+  },
+  {
+   "id": "fr-b2-114",
+   "book": "Le pouvoir d'achat des ménages a baissé cette année.",
+   "spoken": "Le pouvoir d'achat des ménages a baissé cette année, bref.",
+   "english": "Household purchasing power fell this year.",
+   "register": "neutral",
+   "examSafe": false,
+   "level": "B2",
+   "theme": "money"
+  },
+  {
+   "id": "fr-b2-115",
+   "book": "Certes, l'épargne rapporte peu, mais elle sécurise l'avenir.",
+   "spoken": "Certes, l'épargne rapporte peu, mais elle sécurise l'avenir, en fait.",
+   "english": "Admittedly savings yield little, but they secure the future.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "money"
+  },
+  {
+   "id": "fr-b2-116",
+   "book": "En revanche, l'investissement comporte des risques réels.",
+   "spoken": "En revanche, l'investissement comporte des risques réels, du coup.",
+   "english": "On the other hand, investment carries real risks.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "money"
+  },
+  {
+   "id": "fr-b2-117",
+   "book": "C'est pourquoi il faut diversifier ses placements.",
+   "spoken": "C'est pourquoi il faut diversifier ses placements, bref.",
+   "english": "That is why one must diversify investments.",
+   "register": "neutral",
+   "examSafe": false,
+   "level": "B2",
+   "theme": "money"
+  },
+  {
+   "id": "fr-b2-118",
+   "book": "Donne-m'en un peu, je te rembourserai demain.",
+   "spoken": "Donne-m'en un peu, je te rembourserai demain, en fait.",
+   "english": "Give me some of it; I will repay you tomorrow.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "money"
+  },
+  {
+   "id": "fr-b2-119",
+   "book": "Je n'ai pas un rond ce mois-ci, je suis fauché.",
+   "spoken": "J'ai pas un rond ce mois-ci, je suis fauché.",
+   "english": "I do not have a penny this month; I am broke.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "money"
+  },
+  {
+   "id": "fr-b2-120",
+   "book": "Ce voyage nous a coûté les yeux de la tête.",
+   "spoken": "Ce voyage nous a coûté les yeux de la tête, bref.",
+   "english": "This trip cost us a fortune.",
+   "register": "casual",
+   "examSafe": false,
+   "level": "B2",
+   "theme": "money"
+  },
+  {
+   "id": "fr-b2-121",
+   "book": "Je suis ravie que tu aies réussi ton examen du premier coup.",
+   "spoken": "Je suis ravie que tu aies réussi ton examen du premier coup, en fait.",
+   "english": "I am delighted you passed your exam first time.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "education"
+  },
+  {
+   "id": "fr-b2-122",
+   "book": "Si j'avais révisé davantage, j'aurais eu une meilleure note.",
+   "spoken": "Si j'avais révisé davantage, j'aurais eu une meilleure note, du coup.",
+   "english": "If I had revised more, I would have had a better grade.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "education"
+  },
+  {
+   "id": "fr-b2-123",
+   "book": "Le professeur a dit que les résultats seraient publiés vendredi.",
+   "spoken": "Le professeur a dit que les résultats seraient publiés vendredi, bref.",
+   "english": "The teacher said results would be published Friday.",
+   "register": "neutral",
+   "examSafe": false,
+   "level": "B2",
+   "theme": "education"
+  },
+  {
+   "id": "fr-b2-124",
+   "book": "Elle a demandé ce que nous avions compris du cours.",
+   "spoken": "Elle a demandé ce que nous avions compris du cours, en fait.",
+   "english": "She asked what we had understood from the lesson.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "education"
+  },
+  {
+   "id": "fr-b2-125",
+   "book": "Bien que le sujet soit difficile, les étudiants progressent.",
+   "spoken": "Bien que le sujet soit difficile, les étudiants progressent, du coup.",
+   "english": "Although the subject is difficult, students progress.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "education"
+  },
+  {
+   "id": "fr-b2-126",
+   "book": "Il faut que chacun rende son devoir avant lundi.",
+   "spoken": "Il faut que chacun rende son devoir avant lundi, bref.",
+   "english": "Everyone must hand in homework before Monday.",
+   "register": "neutral",
+   "examSafe": false,
+   "level": "B2",
+   "theme": "education"
+  },
+  {
+   "id": "fr-b2-127",
+   "book": "J'aurais aimé étudier à l'étranger pendant un an.",
+   "spoken": "J'aurais aimé étudier à l'étranger pendant un an, en fait.",
+   "english": "I would have liked to study abroad for a year.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "education"
+  },
+  {
+   "id": "fr-b2-128",
+   "book": "Tu aurais pu demander de l'aide au lieu d'abandonner.",
+   "spoken": "Tu aurais pu demander de l'aide au lieu d'abandonner, du coup.",
+   "english": "You could have asked for help instead of giving up.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "education"
+  },
+  {
+   "id": "fr-b2-129",
+   "book": "Petit à petit, l'oiseau fait son nid.",
+   "spoken": "Petit à petit, l'oiseau fait son nid, bref.",
+   "english": "Little by little, the bird builds its nest.",
+   "register": "neutral",
+   "examSafe": false,
+   "level": "B2",
+   "theme": "education"
+  },
+  {
+   "id": "fr-b2-130",
+   "book": "Nous avons du pain sur la planche cette semaine.",
+   "spoken": "On a du pain sur la planche cette semaine.",
+   "english": "We have a lot on our plate this week.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "education"
+  },
+  {
+   "id": "fr-b2-131",
+   "book": "Je me suis cassé la tête sur ce problème toute la nuit.",
+   "spoken": "Je me suis cassé la tête sur ce problème toute la nuit, du coup.",
+   "english": "I racked my brains over this problem all night.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "education"
+  },
+  {
+   "id": "fr-b2-132",
+   "book": "Elle a tiré son épingle du jeu dans cette négociation.",
+   "spoken": "Elle a tiré son épingle du jeu dans cette négociation, bref.",
+   "english": "She came out of this negotiation well.",
+   "register": "neutral",
+   "examSafe": false,
+   "level": "B2",
+   "theme": "education"
+  },
+  {
+   "id": "fr-b2-133",
+   "book": "Quand les poules auront des dents, les examens seront faciles.",
+   "spoken": "Quand les poules auront des dents, les examens seront faciles, en fait.",
+   "english": "When pigs fly, exams will be easy.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "education"
+  },
+  {
+   "id": "fr-b2-134",
+   "book": "À titre d'exemple, prenons le cas d'un étudiant lyonnais.",
+   "spoken": "À titre d'exemple, prenons le cas d'un étudiant lyonnais, du coup.",
+   "english": "By way of example, let us take the case of a Lyon student.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "education"
+  },
+  {
+   "id": "fr-b2-135",
+   "book": "En définitive, apprendre une langue demande de la régularité.",
+   "spoken": "En définitive, apprendre une langue demande de la régularité, bref.",
+   "english": "Ultimately, learning a language requires regularity.",
+   "register": "neutral",
+   "examSafe": false,
+   "level": "B2",
+   "theme": "education"
+  },
+  {
+   "id": "fr-b2-136",
+   "book": "Je crains que ce délai ne soit difficile à tenir.",
+   "spoken": "Je crains que ce délai ne soit difficile à tenir.",
+   "english": "I fear this deadline may be difficult to meet.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "negotiation"
+  },
+  {
+   "id": "fr-b2-137",
+   "book": "Il serait peut-être envisageable de revoir le calendrier.",
+   "spoken": "Il serait peut-être envisageable de revoir le calendrier.",
+   "english": "It might perhaps be possible to review the timetable.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "negotiation"
+  },
+  {
+   "id": "fr-b2-138",
+   "book": "À ce stade, nous ne sommes pas en mesure d'accepter.",
+   "spoken": "À ce stade, nous ne sommes pas en mesure d'accepter.",
+   "english": "At this stage, we are not in a position to accept.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "negotiation"
+  },
+  {
+   "id": "fr-b2-139",
+   "book": "En contrepartie, nous pourrions prolonger le contrat.",
+   "spoken": "En contrepartie, nous pourrions prolonger le contrat, en fait.",
+   "english": "In return, we could extend the contract.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "negotiation"
+  },
+  {
+   "id": "fr-b2-140",
+   "book": "Sans préjuger de la décision finale, la marge existe.",
+   "spoken": "Sans préjuger de la décision finale, la marge existe.",
+   "english": "Without prejudging the final decision, room exists.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "negotiation"
+  },
+  {
+   "id": "fr-b2-141",
+   "book": "Je dois en référer à ma direction avant de m'engager.",
+   "spoken": "Je dois en référer à ma direction avant de m'engager.",
+   "english": "I must refer it to my management before committing.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "negotiation"
+  },
+  {
+   "id": "fr-b2-142",
+   "book": "Si je résume, nous convenons de poursuivre les échanges.",
+   "spoken": "Si je résume, nous convenons de poursuivre les échanges, en fait.",
+   "english": "If I summarise, we agree to continue discussions.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "negotiation"
+  },
+  {
+   "id": "fr-b2-143",
+   "book": "Ce n'est pas impossible, moyennant un ajustement.",
+   "spoken": "C'est pas impossible, moyennant un ajustement.",
+   "english": "It is not impossible, subject to an adjustment.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "negotiation"
+  },
+  {
+   "id": "fr-b2-144",
+   "book": "Les parties conviennent de se revoir en temps utile.",
+   "spoken": "Les parties conviennent de se revoir en temps utile.",
+   "english": "The parties agree to meet again in due course.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "negotiation"
+  },
+  {
+   "id": "fr-b2-145",
+   "book": "Je vous remercie de la qualité de nos échanges.",
+   "spoken": "Je vous remercie de la qualité de nos échanges.",
+   "english": "Thank you for the quality of our discussions.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "negotiation"
+  },
+  {
+   "id": "fr-b2-146",
+   "book": "Bien que votre proposition soit intéressante, elle reste coûteuse.",
+   "spoken": "Bien que votre proposition soit intéressante, elle reste coûteuse, du coup.",
+   "english": "Although your proposal is interesting, it remains costly.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "negotiation"
+  },
+  {
+   "id": "fr-b2-147",
+   "book": "Si vous acceptiez ce délai, nous serions en mesure de signer.",
+   "spoken": "Si vous acceptiez ce délai, nous serions en mesure de signer, bref.",
+   "english": "If you accepted this deadline, we would be able to sign.",
+   "register": "neutral",
+   "examSafe": false,
+   "level": "B2",
+   "theme": "negotiation"
+  },
+  {
+   "id": "fr-b2-148",
+   "book": "Autrement dit, nous cherchons un compromis acceptable.",
+   "spoken": "Autrement dit, nous cherchons un compromis acceptable, en fait.",
+   "english": "In other words, we seek an acceptable compromise.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "negotiation"
+  },
+  {
+   "id": "fr-b2-149",
+   "book": "Certes, nous avons des désaccords, mais le dialogue continue.",
+   "spoken": "Certes, on a des désaccords, mais le dialogue continue.",
+   "english": "Admittedly we have disagreements, but dialogue continues.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "negotiation"
+  },
+  {
+   "id": "fr-b2-150",
+   "book": "En somme, personne ne veut rompre les négociations.",
+   "spoken": "En somme, personne ne veut rompre les négociations, bref.",
+   "english": "In short, nobody wants to break off negotiations.",
+   "register": "neutral",
+   "examSafe": false,
+   "level": "B2",
+   "theme": "negotiation"
+  }
+ ]
+}

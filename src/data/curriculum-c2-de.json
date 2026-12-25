@@ -1,0 +1,1874 @@
+[
+  {
+    "slug": "de-c2-41-stilistik",
+    "level": "C2",
+    "title": "Style as choice: Stilistik and rhetoric",
+    "canDo": "I can analyse and produce stylistic effects: parallelism, antithesis, rhetorical questions, ellipsis, inversion and register breaks, and explain why a text sounds powerful, ironic or bureaucratic.",
+    "story": "Lena now edits texts for a Berlin magazine. She and Ben compare three versions of the same paragraph — official, journalistic, literary — and hunt for the exact sentence where style becomes meaning.",
+    "grammar": {
+      "title": "Stilistik: rhetorical figures, sentence rhythm, marked word order",
+      "plainEnglish": "At C2 grammar serves style. Marked word order creates focus: Nicht der Preis ist das Problem, sondern die Qualität (fronted negation); Gekommen ist er nie (fronted participle); Kaum war er da, ging er schon wieder. Parallelism and antithesis structure speeches: Wir fordern nicht weniger Arbeit, sondern bessere Arbeit; Je länger wir warten, desto teurer wird es. Rhetorical questions engage: Wollen wir wirklich so leben? Ellipsis compresses: Viel versprochen, wenig gehalten. Tricolon builds climax: schnell, sicher, bezahlbar. Register break creates irony or closeness: a formal paragraph ending with 'Und dann war da noch der Kaffee.' Nominal density vs verbal lightness is a stylistic dial: 'Die Durchführung der Maßnahme erfolgte zeitnah' (bureaucratic) vs 'Wir haben es schnell gemacht' (plain). The cliff bridge: English style relies on word choice; German adds word order as an instrument — moving one element to the front changes emphasis without changing facts. C2 reading asks not only what a text says, but how its form argues.",
+      "examples": [
+        {
+          "target": "Nicht der Preis ist das Problem, sondern die Qualität.",
+          "english": "It is not the price that is the problem, but the quality."
+        },
+        {
+          "target": "Gekommen ist er nie, obwohl er es versprochen hatte.",
+          "english": "Come he never did, although he had promised it."
+        },
+        {
+          "target": "Wir fordern nicht weniger Arbeit, sondern bessere Arbeit.",
+          "english": "We demand not less work, but better work."
+        },
+        {
+          "target": "Wollen wir wirklich so weiterleben wie bisher?",
+          "english": "Do we really want to go on living as before?"
+        },
+        {
+          "target": "Viel versprochen, wenig gehalten — das ist die Bilanz.",
+          "english": "Much promised, little kept — that is the balance sheet."
+        },
+        {
+          "target": "Je länger wir warten, desto teurer wird die Lösung.",
+          "english": "The longer we wait, the more expensive the solution becomes."
+        },
+        {
+          "target": "Schnell, sicher, bezahlbar: So muss der Nahverkehr sein.",
+          "english": "Fast, safe, affordable: that is how local transport must be."
+        },
+        {
+          "target": "Kaum war die Sitzung beendet, begann schon die nächste.",
+          "english": "Hardly had the meeting ended when the next one began."
+        },
+        {
+          "target": "Die Durchführung der Maßnahme erfolgte zeitnah.",
+          "english": "The implementation of the measure took place promptly (bureaucratic)."
+        },
+        {
+          "target": "Und dann war da noch der Kaffee, ohne den hier nichts läuft.",
+          "english": "And then there was the coffee, without which nothing works here."
+        }
+      ]
+    },
+    "dialogue": [
+      {
+        "speaker": "Lena",
+        "target": "Drei Versionen, ein Inhalt. Die amtliche klingt wie ein Formular.",
+        "spoken": "Drei Versionen, ein Inhalt. Die amtliche klingt wie ein Formular.",
+        "english": "Three versions, one content. The official one sounds like a form.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "„Die Durchführung der Maßnahme erfolgte zeitnah.“ Kein Mensch spricht so.",
+        "spoken": "„Die Durchführung der Maßnahme erfolgte zeitnah.“ Kein Mensch spricht so.",
+        "english": "'The implementation of the measure took place promptly.' No human speaks like that.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Aber die journalistische Version hat Rhythmus: kurz, klar, konkret.",
+        "spoken": "Aber die journalistische Version hat Rhythmus: kurz, klar, konkret.",
+        "english": "But the journalistic version has rhythm: short, clear, concrete.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Ein Trikolon. Und die literarische fängt mit einer Umstellung an.",
+        "spoken": "Ein Trikolon. Und die literarische fängt mit 'ner Umstellung an.",
+        "english": "A tricolon. And the literary one begins with an inversion.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "„Gekommen ist er nie.“ Das Partizip vorne macht den Vorwurf.",
+        "spoken": "„Gekommen ist er nie.“ Das Partizip vorne macht den Vorwurf.",
+        "english": "'Come he never did.' The participle at the front makes the reproach.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Nicht die Grammatik ist das Problem, sondern die Wirkung.",
+        "spoken": "Nicht die Grammatik ist das Problem, sondern die Wirkung.",
+        "english": "It is not the grammar that is the problem, but the effect.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Genau die Antithese aus dem Text. Du lernst schnell, Ben.",
+        "spoken": "Genau die Antithese aus dem Text. Du lernst schnell, Ben.",
+        "english": "Exactly the antithesis from the text. You learn fast, Ben.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Viel gelernt, wenig vergessen — hoffentlich.",
+        "spoken": "Viel gelernt, wenig vergessen — hoffentlich.",
+        "english": "Much learned, little forgotten — hopefully.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Wollen wir wirklich so weitermachen? Ja, aber mit Kaffee.",
+        "spoken": "Wollen wir wirklich so weitermachen? Ja, aber mit Kaffee.",
+        "english": "Do we really want to go on like this? Yes, but with coffee.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Je mehr Kaffee, desto besser die Stilistik. Das ist mein Gesetz.",
+        "spoken": "Je mehr Kaffee, desto besser die Stilistik. Das ist mein Gesetz.",
+        "english": "The more coffee, the better the stylistics. That is my law.",
+        "register": "casual",
+        "examSafe": true
+      }
+    ],
+    "vocabThemes": [
+      "marked word order: fronted negation, participle, kaum … schon",
+      "rhetorical figures: parallelism, antithesis, tricolon, rhetorical question, ellipsis",
+      "register dial: bureaucratic nominal density vs plain verbal style",
+      "form as argument: how rhythm and order create emphasis"
+    ],
+    "mission": "Rewrite one paragraph three ways — bureaucratic, journalistic, literary — using one antithesis, one tricolon and one marked word order. Annotate each stylistic choice and its effect in one sentence.",
+    "exercises": [
+      {
+        "type": "mcq",
+        "prompt": "'Gekommen ist er nie' — the fronted participle creates:",
+        "options": [
+          "a question",
+          "emphasis/reproach",
+          "past tense only"
+        ],
+        "answer": "emphasis/reproach",
+        "explanation": "Marked order = focus."
+      },
+      {
+        "type": "mcq",
+        "prompt": "'Schnell, sicher, bezahlbar' is a:",
+        "options": [
+          "tricolon",
+          "ellipsis",
+          "antithesis"
+        ],
+        "answer": "tricolon",
+        "explanation": "Three parallel elements."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Nicht der Preis ist das Problem, ___ die Qualität.",
+        "answer": "sondern",
+        "explanation": "nicht … sondern antithesis."
+      },
+      {
+        "type": "mcq",
+        "prompt": "'Viel versprochen, wenig gehalten' uses:",
+        "options": [
+          "ellipsis",
+          "Konjunktiv I",
+          "passive"
+        ],
+        "answer": "ellipsis",
+        "explanation": "Verb omitted for compression."
+      },
+      {
+        "type": "order",
+        "prompt": "Put in order: länger / Je / wir / warten / , / teurer / desto / wird / es",
+        "answer": "Je länger wir warten, desto teurer wird es.",
+        "explanation": "je … desto comparative frame."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Bureaucratic style marker:",
+        "options": [
+          "Wir haben es schnell gemacht.",
+          "Die Durchführung erfolgte zeitnah.",
+          "Das ging fix, ne."
+        ],
+        "answer": "Die Durchführung erfolgte zeitnah.",
+        "explanation": "Nominal density + erfolgte."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Kaum war die Sitzung beendet, ___ schon die nächste. (beginnen)",
+        "answer": "begann",
+        "explanation": "kaum … schon sequence."
+      },
+      {
+        "type": "nativeChoice",
+        "prompt": "Rhetorical question in a speech:",
+        "options": [
+          "Wollen wir wirklich so weiterleben?",
+          "Wollen wir um acht Uhr essen?",
+          "Wo ist der Ausgang?"
+        ],
+        "answer": "Wollen wir wirklich so weiterleben?",
+        "explanation": "No answer expected; engages audience."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Parallelism example:",
+        "options": [
+          "Wir fordern nicht weniger Arbeit, sondern bessere Arbeit.",
+          "Arbeit ist wichtig und Kaffee auch.",
+          "Gestern war es kalt."
+        ],
+        "answer": "Wir fordern nicht weniger Arbeit, sondern bessere Arbeit.",
+        "explanation": "Parallel structure, antithetical content."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Je mehr Kaffee, ___ besser die Stilistik.",
+        "answer": "desto",
+        "explanation": "je … desto frame."
+      }
+    ]
+  },
+  {
+    "slug": "de-c2-42-ironie-humor",
+    "level": "C2",
+    "title": "Reading between the lines: Ironie, Humor and understatement",
+    "canDo": "I can recognise and produce irony, sarcasm, understatement and German humour, and judge when a joke lands, when it wounds, and when it must stay unsaid.",
+    "story": "Ben tries Berlin irony on Lena's colleagues and nearly starts a small war. Lena teaches him the signals: exaggerated praise, deadpan understatement, and the smile that must travel with the words.",
+    "grammar": {
+      "title": "Ironie und Humor: signals, understatement, Wortspiel, register of jokes",
+      "plainEnglish": "Irony says the opposite of what is meant, and German signals it precisely: exaggerated praise (Na, das hast du ja toll gemacht! after a mistake), understatement (Das war nicht ganz optimal for a disaster; ein bisschen teuer for outrageous), deadpan particles (ja, wohl, schon: Das wird wohl nichts), rhetorical questions (Geht's noch?), and set phrases: Na toll!, Großartig!, Wie überraschend!, Das hat mir gerade noch gefehlt. Wortspiele exploit compounds and double meanings: 'Ich bin ein Berliner' jokes, bank/Bank, Schloss (castle/lock). Humour registers: Wortwitz (wordplay, safe), Selbstironie (self-deprecation, likeable), Schadenfreude (joy at others' mishaps, handle with care), Galgenhumor (gallows humour in hard times). The cliff bridge: German irony is often drier and less signalled than English — no rising intonation, sometimes no smile; context and exaggeration carry it. In professional settings, irony upward (to a boss) is risky; self-irony is almost always safe. C2 skill: hear the second meaning, name it, and choose whether to answer the words or the meaning.",
+      "examples": [
+        {
+          "target": "Na, das hast du ja toll gemacht!",
+          "english": "Well, you did that brilliantly! (ironic, after a mistake)"
+        },
+        {
+          "target": "Das war nicht ganz optimal, würde ich sagen.",
+          "english": "That was not entirely optimal, I would say. (understatement)"
+        },
+        {
+          "target": "Das hat mir gerade noch gefehlt.",
+          "english": "That is just what I needed. (ironic)"
+        },
+        {
+          "target": "Wie überraschend, der Zug hat Verspätung.",
+          "english": "How surprising, the train is delayed. (ironic)"
+        },
+        {
+          "target": "Ein bisschen teuer ist das schon, oder?",
+          "english": "That is a bit expensive, isn't it? (understatement)"
+        },
+        {
+          "target": "Geht's noch? Das ist mein Parkplatz.",
+          "english": "Excuse me? That is my parking space."
+        },
+        {
+          "target": "Mit Selbstironie gewinnt man fast jedes Publikum.",
+          "english": "With self-deprecation you win almost any audience."
+        },
+        {
+          "target": "Schadenfreude ist die ehrlichste Freude, sagt man scherzhaft.",
+          "english": "Schadenfreude is the most honest joy, people say jokingly."
+        },
+        {
+          "target": "Na toll, jetzt regnet es auch noch.",
+          "english": "Great, now it is raining as well. (ironic)"
+        },
+        {
+          "target": "Er ist ein Schloss: Er öffnet sich nie und wirkt alt.",
+          "english": "He is a Schloss: he never opens up and looks old. (wordplay: castle/lock)"
+        }
+      ]
+    },
+    "dialogue": [
+      {
+        "speaker": "Ben",
+        "target": "Ich habe zum Chef gesagt: Na, das war ja eine tolle Sitzung. Er war nicht amüsiert.",
+        "spoken": "Ich hab' zum Chef gesagt: Na, das war ja 'ne tolle Sitzung. Er war nicht amüsiert.",
+        "english": "I said to the boss: well, that was a great meeting. He was not amused.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Ironie nach oben ist gefährlich, Ben. Selbstironie ist sicher.",
+        "spoken": "Ironie nach oben ist gefährlich, Ben. Selbstironie ist sicher.",
+        "english": "Irony upward is dangerous, Ben. Self-deprecation is safe.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Also lieber: Ich stand mal wieder auf dem Schlauch.",
+        "spoken": "Also lieber: Ich stand mal wieder auf dem Schlauch.",
+        "english": "So rather: I was slow on the uptake again.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Genau. Und Untertreibung ist die Berliner Königsdisziplin.",
+        "spoken": "Genau. Und Untertreibung ist die Berliner Königsdisziplin.",
+        "english": "Exactly. And understatement is the Berlin supreme discipline.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "„Nicht ganz optimal“, wenn alles schiefgeht. Verstanden.",
+        "spoken": "„Nicht ganz optimal“, wenn alles schiefgeht. Verstanden.",
+        "english": "'Not entirely optimal' when everything goes wrong. Understood.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Und „Das hat mir gerade noch gefehlt“ heißt das Gegenteil.",
+        "spoken": "Und „Das hat mir gerade noch gefehlt“ heißt das Gegenteil.",
+        "english": "And 'that is just what I needed' means the opposite.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Wie überraschend, der Zug ist zu spät. Das darf ich sagen, oder?",
+        "spoken": "Wie überraschend, der Zug ist zu spät. Das darf ich sagen, oder?",
+        "english": "How surprising, the train is late. I may say that, right?",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Zum Zug ja, zum Chef nein. Kontext ist alles.",
+        "spoken": "Zum Zug ja, zum Chef nein. Kontext ist alles.",
+        "english": "To the train yes, to the boss no. Context is everything.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Na toll. Dann übe ich Wortspiele: Die Bank ist besetzt, auf der Bank.",
+        "spoken": "Na toll. Dann üb' ich Wortspiele: Die Bank ist besetzt, auf der Bank.",
+        "english": "Great. Then I will practise wordplay: the bank is occupied, on the bench.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Der war gar nicht schlecht. Das meine ich jetzt ohne Ironie.",
+        "spoken": "Der war gar nicht schlecht. Das mein' ich jetzt ohne Ironie.",
+        "english": "That was not bad at all. I mean that now without irony.",
+        "register": "neutral",
+        "examSafe": true
+      }
+    ],
+    "vocabThemes": [
+      "irony signals: exaggerated praise, na toll, wie überraschend, das hat mir gerade noch gefehlt",
+      "understatement: nicht ganz optimal, ein bisschen teuer, gar nicht schlecht",
+      "Wortspiel with double meanings: Bank, Schloss; compounds",
+      "humour registers: Selbstironie safe, irony upward risky, Schadenfreude, Galgenhumor"
+    ],
+    "mission": "Collect five ironic or understated sentences from real life or media. For each, write the literal meaning, the intended meaning and the signal. Then produce two safe self-ironic sentences about your own German learning.",
+    "exercises": [
+      {
+        "type": "mcq",
+        "prompt": "After a mistake, 'Na, das hast du ja toll gemacht!' is:",
+        "options": [
+          "genuine praise",
+          "irony",
+          "a question"
+        ],
+        "answer": "irony",
+        "explanation": "Exaggerated praise signals the opposite."
+      },
+      {
+        "type": "mcq",
+        "prompt": "'Das war nicht ganz optimal' after a disaster is:",
+        "options": [
+          "understatement",
+          "a compliment",
+          "a technical term"
+        ],
+        "answer": "understatement",
+        "explanation": "Deliberately weaker than reality."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete (ironic): Das hat mir gerade noch ___ .",
+        "answer": "gefehlt",
+        "explanation": "Set ironic phrase."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Safest humour at work:",
+        "options": [
+          "irony toward the boss",
+          "self-deprecation",
+          "Schadenfreude at colleagues"
+        ],
+        "answer": "self-deprecation",
+        "explanation": "Selbstironie is likeable and safe."
+      },
+      {
+        "type": "order",
+        "prompt": "Put in order: überraschend / Wie / , / Verspätung / der Zug / hat",
+        "answer": "Wie überraschend, der Zug hat Verspätung.",
+        "explanation": "Ironic exclamation + fact."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Wortspiel 'die Bank / die Bank' uses:",
+        "options": [
+          "two meanings of one word",
+          "Konjunktiv",
+          "a compound"
+        ],
+        "answer": "two meanings of one word",
+        "explanation": "Bank = bank/bench."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Na ___ , jetzt regnet es auch noch. (ironic)",
+        "answer": "toll",
+        "explanation": "Na toll = great (ironic)."
+      },
+      {
+        "type": "nativeChoice",
+        "prompt": "Dry Berlin understatement:",
+        "options": [
+          "Das ist ein bisschen teuer, oder?",
+          "Das ist extrem teuer!!!",
+          "Teuer teuer teuer."
+        ],
+        "answer": "Das ist ein bisschen teuer, oder?",
+        "explanation": "ein bisschen + oder softens the judgement."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Schadenfreude means:",
+        "options": [
+          "joy at others' mishaps",
+          "fear of damage",
+          "joy in work"
+        ],
+        "answer": "joy at others' mishaps",
+        "explanation": "Schaden + Freude."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Geht's ___ ? Das ist mein Parkplatz.",
+        "answer": "noch",
+        "explanation": "Geht's noch? = excuse me?!"
+      }
+    ]
+  },
+  {
+    "slug": "de-c2-43-dialekt",
+    "level": "C2",
+    "title": "Germany speaks in many voices: Dialekt recognition",
+    "canDo": "I can recognise major German dialect features (Bavarian, Swabian, Saxon, Berlin, Cologne, Swiss and Austrian German), understand everyday dialect words, and respond in standard German appropriately.",
+    "story": "On a work trip from Berlin to Munich, Stuttgart, Dresden and Cologne, Lena and Ben collect dialect words like souvenirs: Servus, Grüß Gott, Buletten, Frikadellen — and learn that understanding is the skill, imitation is optional.",
+    "grammar": {
+      "title": "Dialekt recognition: regions, sound shifts, everyday dialect vocabulary",
+      "plainEnglish": "Standard German (Hochdeutsch) is the written and exam norm, but daily life speaks dialect. Recognition map: Bavarian/Austrian — Servus, Grüß Gott, Semmel (Brötchen), Erdapfel (Kartoffel, Austria), Jänner (Januar, Austria), heuer (this year); Swabian — Grüß Gott, schaffen (arbeiten), Kehrwoche, Mädle; Saxon — nu (ja), Bemme (Butterbrot), soft consonants; Berlin — ick (ich), wat (was), dit (das), keene (keine), Bulette (Frikadelle), Pfannkuchen (Berliner pastry); Cologne/Rhineland — Alaaf, Bützchen, dat/wat; Northern — Moin (greeting all day), schnacken (chat), lütt (small). Sound clues: southern p/t/k softening, -le/-erl diminutives (Mädle, Häusle), northern clear consonants. Swiss German is its own world in speech (Grüezi, Merci, Velo = Fahrrad) while Swiss writing stays standard with ss instead of ß. The cliff bridge: never mock or imitate a dialect badly; natives switch to standard for you if you answer in clear Hochdeutsch and ask freundlich: 'Wie sagt man das auf Hochdeutsch?' Understanding dialects is C2 listening; producing one is a lifetime project.",
+      "examples": [
+        {
+          "target": "Servus! Wie geht es dir?",
+          "english": "Hello! How are you? (Bavarian/Austrian greeting)"
+        },
+        {
+          "target": "In Wien sagt man Erdapfel statt Kartoffel.",
+          "english": "In Vienna people say Erdapfel instead of Kartoffel."
+        },
+        {
+          "target": "Ick hab keene Zeit, sagt der Berliner scherzhaft.",
+          "english": "I have no time, the Berliner says jokingly (dialect)."
+        },
+        {
+          "target": "Moin! Alles klar bei euch im Norden?",
+          "english": "Hello! Everything all right with you in the north?"
+        },
+        {
+          "target": "In Stuttgart gehört die Kehrwoche zum Alltag.",
+          "english": "In Stuttgart the Kehrwoche (stair-cleaning rota) is part of everyday life."
+        },
+        {
+          "target": "Ein Velo ist in der Schweiz ein Fahrrad.",
+          "english": "A Velo is a bicycle in Switzerland."
+        },
+        {
+          "target": "Nu, das stimmt schon, sagt man in Sachsen.",
+          "english": "Yes, that is true, people say in Saxony (nu = ja)."
+        },
+        {
+          "target": "Die Semmel heißt in Berlin Schrippe.",
+          "english": "The bread roll is called Semmel in the south, Schrippe in Berlin."
+        },
+        {
+          "target": "Grüezi mitenand, sagt man in Zürich.",
+          "english": "Hello everyone, people say in Zurich (Swiss German)."
+        },
+        {
+          "target": "Heuer fahren wir im Jänner nach Österreich.",
+          "english": "This year we are travelling to Austria in January (Austrian words)."
+        }
+      ]
+    },
+    "dialogue": [
+      {
+        "speaker": "Lena",
+        "target": "In München hat mich die Kellnerin mit Servus begrüßt.",
+        "spoken": "In München hat mich die Kellnerin mit Servus begrüßt.",
+        "english": "In Munich the waitress greeted me with Servus.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Und in Wien gab es Erdapfelsalat statt Kartoffelsalat.",
+        "spoken": "Und in Wien gab's Erdapfelsalat statt Kartoffelsalat.",
+        "english": "And in Vienna there was Erdapfel salad instead of potato salad.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "In Stuttgart musste ich die Kehrwoche erklären lassen.",
+        "spoken": "In Stuttgart musste ich mir die Kehrwoche erklären lassen.",
+        "english": "In Stuttgart I had to have the Kehrwoche explained to me.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "In Dresden sagte der Kollege nur: Nu. Das heißt ja.",
+        "spoken": "In Dresden sagte der Kollege nur: Nu. Das heißt ja.",
+        "english": "In Dresden the colleague just said: Nu. That means yes.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Und in Hamburg heißt es den ganzen Tag Moin.",
+        "spoken": "Und in Hamburg heißt es den ganzen Tag Moin.",
+        "english": "And in Hamburg it is Moin all day long.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Zu Hause in Berlin sage ich Bulette, in Köln Frikadelle.",
+        "spoken": "Zu Hause in Berlin sag' ich Bulette, in Köln Frikadelle.",
+        "english": "At home in Berlin I say Bulette, in Cologne Frikadelle.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Verstehen ist die Kunst, Nachmachen ist optional.",
+        "spoken": "Verstehen ist die Kunst, Nachmachen ist optional.",
+        "english": "Understanding is the art, imitation is optional.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Ick hab keene Zeit zum Üben, sagt der Berliner in mir.",
+        "spoken": "Ick hab keene Zeit zum Üben, sagt der Berliner in mir.",
+        "english": "I have no time to practise, says the Berliner in me.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Antworte einfach auf Hochdeutsch, dann wechseln alle mit.",
+        "spoken": "Antworte einfach auf Hochdeutsch, dann wechseln alle mit.",
+        "english": "Simply answer in standard German, then everyone switches with you.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Servus, Moin, Grüezi — Deutschland grüßt in vielen Stimmen.",
+        "spoken": "Servus, Moin, Grüezi — Deutschland grüßt in vielen Stimmen.",
+        "english": "Servus, Moin, Grüezi — Germany greets in many voices.",
+        "register": "casual",
+        "examSafe": true
+      }
+    ],
+    "vocabThemes": [
+      "south: Servus, Grüß Gott, Semmel, Erdapfel, Jänner, heuer; Swabian Kehrwoche, schaffen",
+      "Berlin: ick, wat, dit, keene, Bulette, Schrippe; Saxon nu, Bemme",
+      "north: Moin, schnacken; Rhineland Alaaf, dat/wat; Swiss Grüezi, Velo, ss for ß",
+      "strategy: understand dialect, answer in Hochdeutsch, never mock or fake it"
+    ],
+    "mission": "Listen to or read short dialect samples from three regions. Note five words per region with standard equivalents, and write a polite standard-German reply to each speaker that keeps the conversation flowing.",
+    "exercises": [
+      {
+        "type": "mcq",
+        "prompt": "Servus is a greeting in:",
+        "options": [
+          "Hamburg",
+          "Bavaria/Austria",
+          "Saxony"
+        ],
+        "answer": "Bavaria/Austria",
+        "explanation": "Southern greeting for hello/goodbye."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Erdapfel in Austria means:",
+        "options": [
+          "apple",
+          "potato",
+          "pear"
+        ],
+        "answer": "potato",
+        "explanation": "Austrian word for Kartoffel."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: In Hamburg sagt man den ganzen Tag ___ .",
+        "answer": "Moin",
+        "explanation": "Northern greeting, all day."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Berliner 'ick hab keene Zeit' in standard German:",
+        "options": [
+          "Ich habe keine Zeit.",
+          "Ich habe kleine Zeit.",
+          "Ich habe eine Zeit."
+        ],
+        "answer": "Ich habe keine Zeit.",
+        "explanation": "ick = ich, keene = keine."
+      },
+      {
+        "type": "order",
+        "prompt": "Put in order: Schweiz / Ein Velo / ist / in der / ein Fahrrad",
+        "answer": "Ein Velo ist in der Schweiz ein Fahrrad.",
+        "explanation": "Swiss Velo = Fahrrad."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Saxon 'nu' means:",
+        "options": [
+          "no",
+          "yes",
+          "now only"
+        ],
+        "answer": "yes",
+        "explanation": "nu = ja in Saxony."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Die Semmel heißt in Berlin ___ .",
+        "answer": "Schrippe",
+        "explanation": "Regional bread-roll words."
+      },
+      {
+        "type": "nativeChoice",
+        "prompt": "Polite reaction to strong dialect:",
+        "options": [
+          "Wie sagt man das auf Hochdeutsch?",
+          "Sprechen Sie gefälligst normal!",
+          "Ich verstehe kein Wort, tschüss."
+        ],
+        "answer": "Wie sagt man das auf Hochdeutsch?",
+        "explanation": "Ask friendly; answer in standard German."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Swiss written German uses instead of ß:",
+        "options": [
+          "sz",
+          "ss",
+          "ßß"
+        ],
+        "answer": "ss",
+        "explanation": "Switzerland writes ss."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Grüezi ___ , sagt man in Zürich. (everyone)",
+        "answer": "mitenand",
+        "explanation": "Grüezi mitenand = hello everyone."
+      }
+    ]
+  },
+  {
+    "slug": "de-c2-44-fachsprache",
+    "level": "C2",
+    "title": "Expert German: Fachsprache Arbeit, Recht, Wissenschaft",
+    "canDo": "I can read and use specialist language of work, law and science: contract clauses, academic abstracts, technical reports, with their fixed formulas and term systems.",
+    "story": "Lena reviews a contract, Ben reads a scientific abstract about batteries, and both decode a Berlin court notice. Three Fachsprachen, one skill: terms are precise, formulas are fixed, and guessing is dangerous.",
+    "grammar": {
+      "title": "Fachsprache: legal, academic and technical registers and term systems",
+      "plainEnglish": "Specialist language values precision over beauty. Recht (law): der Vertrag, die Klausel, die Haftung, der Schadensersatz, die Kündigung, die Frist, gemäß § 3, im Sinne des Gesetzes, unbeschadet, hiermit, der Kläger/die Beklagte, das Urteil, die Berufung; formulas: Hiermit kündige ich … fristgerecht zum …; Die Haftung ist ausgeschlossen, soweit gesetzlich zulässig. Wissenschaft (science): die Hypothese, die Methode, die Stichprobe, die Variable, signifikant, die Korrelation, die Schlussfolgerung, es lässt sich feststellen, die Ergebnisse deuten darauf hin, dass …; abstracts move Ziel → Methode → Ergebnis → Schlussfolgerung. Arbeit/Technik: die Schnittstelle, die Wartung, die Inbetriebnahme, der Grenzwert, die Vorschrift, die Abnahme, die Gewährleistung. Term systems matter: Kündigung (termination) vs Rücktritt (withdrawal) vs Widerruf (revocation) are not synonyms. The cliff bridge: in Fachsprache, near-synonyms are traps; the exam and the contract punish approximate words. Strategy: learn terms with their fixed partners (eine Frist einhalten, Haftung übernehmen, eine Hypothese aufstellen/widerlegen) and never translate a legal term by feel.",
+      "examples": [
+        {
+          "target": "Hiermit kündige ich den Vertrag fristgerecht zum Monatsende.",
+          "english": "I hereby terminate the contract in due time at the end of the month."
+        },
+        {
+          "target": "Die Haftung für leichte Fahrlässigkeit ist ausgeschlossen.",
+          "english": "Liability for slight negligence is excluded."
+        },
+        {
+          "target": "Gemäß § 3 des Vertrages gilt eine Frist von vierzehn Tagen.",
+          "english": "According to § 3 of the contract, a period of fourteen days applies."
+        },
+        {
+          "target": "Die Ergebnisse deuten darauf hin, dass die Methode wirksam ist.",
+          "english": "The results suggest that the method is effective."
+        },
+        {
+          "target": "Die Hypothese konnte durch die Daten nicht widerlegt werden.",
+          "english": "The hypothesis could not be refuted by the data."
+        },
+        {
+          "target": "Die Stichprobe umfasste zweihundert Teilnehmer.",
+          "english": "The sample comprised two hundred participants."
+        },
+        {
+          "target": "Nach der Inbetriebnahme erfolgt die technische Abnahme.",
+          "english": "After commissioning, the technical acceptance takes place."
+        },
+        {
+          "target": "Der Kläger legte gegen das Urteil Berufung ein.",
+          "english": "The plaintiff appealed against the judgment."
+        },
+        {
+          "target": "Die Korrelation ist statistisch signifikant.",
+          "english": "The correlation is statistically significant."
+        },
+        {
+          "target": "Unbeschadet anderer Rechte bleibt die Gewährleistung bestehen.",
+          "english": "Without prejudice to other rights, the warranty remains in force."
+        }
+      ]
+    },
+    "dialogue": [
+      {
+        "speaker": "Lena",
+        "target": "Im Vertrag steht: Die Haftung ist ausgeschlossen, soweit gesetzlich zulässig.",
+        "spoken": "Im Vertrag steht: Die Haftung ist ausgeschlossen, soweit gesetzlich zulässig.",
+        "english": "The contract says: liability is excluded insofar as legally permissible.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Jedes Wort zählt. Kündigung, Rücktritt und Widerruf sind drei verschiedene Dinge.",
+        "spoken": "Jedes Wort zählt. Kündigung, Rücktritt und Widerruf sind drei verschiedene Dinge.",
+        "english": "Every word counts. Termination, withdrawal and revocation are three different things.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Genau. Und gemäß Paragraf drei gilt eine Frist von vierzehn Tagen.",
+        "spoken": "Genau. Und gemäß Paragraf drei gilt eine Frist von vierzehn Tagen.",
+        "english": "Exactly. And according to section three, a period of fourteen days applies.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Mein Abstract ist einfacher: Ziel, Methode, Ergebnis, Schlussfolgerung.",
+        "spoken": "Mein Abstract ist einfacher: Ziel, Methode, Ergebnis, Schlussfolgerung.",
+        "english": "My abstract is simpler: aim, method, result, conclusion.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Die Ergebnisse deuten darauf hin, dass … ist die vorsichtige Formel.",
+        "spoken": "Die Ergebnisse deuten darauf hin, dass … ist die vorsichtige Formel.",
+        "english": "The results suggest that … is the cautious formula.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Wissenschaft sagt nie: bewiesen. Sie sagt: nicht widerlegt.",
+        "spoken": "Wissenschaft sagt nie: bewiesen. Sie sagt: nicht widerlegt.",
+        "english": "Science never says: proven. It says: not refuted.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Und in der Technik: Inbetriebnahme, Abnahme, Gewährleistung. Feste Paare.",
+        "spoken": "Und in der Technik: Inbetriebnahme, Abnahme, Gewährleistung. Feste Paare.",
+        "english": "And in technology: commissioning, acceptance, warranty. Fixed pairs.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Eine Frist einhalten, Haftung übernehmen, eine Hypothese aufstellen.",
+        "spoken": "Eine Frist einhalten, Haftung übernehmen, eine Hypothese aufstellen.",
+        "english": "To meet a deadline, assume liability, formulate a hypothesis.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Termini lernt man mit ihren Partnern, nie allein.",
+        "spoken": "Termini lernt man mit ihren Partnern, nie allein.",
+        "english": "Terms are learned with their partners, never alone.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Unbeschadet meiner Müdigkeit: Ich habe heute viel gelernt.",
+        "spoken": "Unbeschadet meiner Müdigkeit: Ich hab' heute viel gelernt.",
+        "english": "Without prejudice to my tiredness: I learned a lot today.",
+        "register": "casual",
+        "examSafe": true
+      }
+    ],
+    "vocabThemes": [
+      "Recht: Vertrag, Klausel, Haftung, Schadensersatz, Kündigung vs Rücktritt vs Widerruf",
+      "Wissenschaft: Hypothese, Stichprobe, Variable, signifikant, Korrelation, deuten darauf hin",
+      "Arbeit/Technik: Schnittstelle, Wartung, Inbetriebnahme, Abnahme, Gewährleistung, Grenzwert",
+      "fixed partners: Frist einhalten, Haftung übernehmen, Hypothese aufstellen/widerlegen"
+    ],
+    "mission": "Take one contract clause and one scientific abstract. Underline ten terms with their fixed partners, explain Kündigung/Rücktritt/Widerruf in your own words, and rewrite the abstract's conclusion with the cautious formula deuten darauf hin.",
+    "exercises": [
+      {
+        "type": "mcq",
+        "prompt": "'Hiermit kündige ich …' is a formula for:",
+        "options": [
+          "a greeting",
+          "formal termination",
+          "a question"
+        ],
+        "answer": "formal termination",
+        "explanation": "hiermit + kündigen = hereby terminate."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Widerruf vs Kündigung:",
+        "options": [
+          "identical",
+          "revocation vs termination — different legal acts",
+          "both mean holiday"
+        ],
+        "answer": "revocation vs termination — different legal acts",
+        "explanation": "Near-synonyms are traps in law."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Gemäß § 3 gilt eine ___ von vierzehn Tagen.",
+        "answer": "Frist",
+        "explanation": "eine Frist gilt / einhalten."
+      },
+      {
+        "type": "mcq",
+        "prompt": "'Die Ergebnisse deuten darauf hin, dass …' is:",
+        "options": [
+          "a cautious scientific formula",
+          "a legal clause",
+          "irony"
+        ],
+        "answer": "a cautious scientific formula",
+        "explanation": "Science hedges its claims."
+      },
+      {
+        "type": "order",
+        "prompt": "Put in order: konnte / Die Hypothese / nicht / widerlegt / werden",
+        "answer": "Die Hypothese konnte nicht widerlegt werden.",
+        "explanation": "Passive with modal, formal order."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Die Stichprobe is:",
+        "options": [
+          "the sample",
+          "the stitch",
+          "the proof"
+        ],
+        "answer": "the sample",
+        "explanation": "Stichprobe = sample in studies."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Der Kläger legte gegen das Urteil ___ ein.",
+        "answer": "Berufung",
+        "explanation": "Berufung einlegen = to appeal."
+      },
+      {
+        "type": "nativeChoice",
+        "prompt": "Precise technical sentence:",
+        "options": [
+          "Nach der Inbetriebnahme erfolgt die Abnahme.",
+          "Nach dem Start guckt man halt.",
+          "Die Maschine läuft und so."
+        ],
+        "answer": "Nach der Inbetriebnahme erfolgt die Abnahme.",
+        "explanation": "Fixed technical terms in sequence."
+      },
+      {
+        "type": "mcq",
+        "prompt": "'Unbeschadet anderer Rechte' means:",
+        "options": [
+          "without prejudice to other rights",
+          "without rights",
+          "despite the law"
+        ],
+        "answer": "without prejudice to other rights",
+        "explanation": "Legal formula unbeschadet + Genitiv."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Eine Hypothese ___ man auf und versucht, sie zu widerlegen.",
+        "answer": "stellt",
+        "explanation": "eine Hypothese aufstellen."
+      }
+    ]
+  },
+  {
+    "slug": "de-c2-45-literarische-sprache",
+    "level": "C2",
+    "title": "The language of literature: literarische Sprache",
+    "canDo": "I can read literary German: archaic forms, poetic word order, metaphor and symbol, narrative perspective and free indirect style, and discuss a text's effect precisely.",
+    "story": "Lena and Ben join a Berlin reading circle. One evening with a classic short story teaches them more about German than a month of emails: old forms, images, and sentences that breathe differently.",
+    "grammar": {
+      "title": "Literarische Sprache: archaic forms, metaphor, Erzählperspektive, erlebte Rede",
+      "plainEnglish": "Literary German keeps older layers alive: Präteritum as narrative tense (er ging, sie sah), archaic endings and words (ward, gen, obgleich, alsbald, dergestalt), genitive attributes, and poetic inversion (Still lag der See). Images carry meaning: Metapher (das Meer der Zeit), Vergleich with wie (still wie ein Bild), Symbol (der Schlüssel als Zeichen des Anfangs), Personifikation (die Stadt schlief). Narrative perspective shapes truth: Ich-Erzähler (limited, personal), auktorialer Erzähler (knows everything), personaler Erzähler (through one figure's eyes). Erlebte Rede (free indirect style) blends narrator and figure without quotation marks: Morgen würde er endlich gehen. Das war sicher. — whose voice is that? The cliff bridge: in literature, deviation is information; when word order, tense or register breaks the norm, ask what effect the break creates. C2 discussion language: Der Text wirkt …; Die Metapher verdeutlicht …; Der Erzähler bleibt unzuverlässig, weil …; Das Motiv kehrt wieder.",
+      "examples": [
+        {
+          "target": "Still lag der See unter dem grauen Himmel.",
+          "english": "Still lay the lake beneath the grey sky. (poetic inversion)"
+        },
+        {
+          "target": "Er ging durch die Stadt, als suchte er etwas Verlorenes.",
+          "english": "He walked through the city as if searching for something lost."
+        },
+        {
+          "target": "Das Meer der Zeit trägt alle Schiffe fort.",
+          "english": "The sea of time carries all ships away. (metaphor)"
+        },
+        {
+          "target": "Morgen würde er endlich gehen. Das war sicher.",
+          "english": "Tomorrow he would finally go. That was certain. (free indirect style)"
+        },
+        {
+          "target": "Die Stadt schlief, nur ein Fenster war noch hell.",
+          "english": "The city slept; only one window was still lit. (personification)"
+        },
+        {
+          "target": "Alsbald erreichte er das alte Haus am Fluss.",
+          "english": "Soon he reached the old house by the river. (archaic alsbald)"
+        },
+        {
+          "target": "Der Schlüssel in ihrer Tasche wurde zum Symbol des Anfangs.",
+          "english": "The key in her pocket became a symbol of the beginning."
+        },
+        {
+          "target": "Sie schwieg, und ihr Schweigen sagte mehr als Worte.",
+          "english": "She was silent, and her silence said more than words."
+        },
+        {
+          "target": "Obgleich er müde war, las er bis Mitternacht weiter.",
+          "english": "Although he was tired, he read on until midnight."
+        },
+        {
+          "target": "Das Motiv des Fensters kehrt im ganzen Roman wieder.",
+          "english": "The motif of the window recurs throughout the novel."
+        }
+      ]
+    },
+    "dialogue": [
+      {
+        "speaker": "Lena",
+        "target": "„Still lag der See.“ Die Wortstellung allein macht die Ruhe.",
+        "spoken": "„Still lag der See.“ Die Wortstellung allein macht die Ruhe.",
+        "english": "'Still lay the lake.' The word order alone creates the calm.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Und „Morgen würde er gehen. Das war sicher.“ Wessen Stimme ist das?",
+        "spoken": "Und „Morgen würde er gehen. Das war sicher.“ Wessen Stimme ist das?",
+        "english": "And 'Tomorrow he would go. That was certain.' Whose voice is that?",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Erlebte Rede: Erzähler und Figur in einem Satz, ohne Anführungszeichen.",
+        "spoken": "Erlebte Rede: Erzähler und Figur in einem Satz, ohne Anführungszeichen.",
+        "english": "Free indirect style: narrator and figure in one sentence, without quotation marks.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Die Stadt schlief, nur ein Fenster war hell. Das sehe ich sofort.",
+        "spoken": "Die Stadt schlief, nur ein Fenster war hell. Das seh' ich sofort.",
+        "english": "The city slept, only one window was lit. I see that immediately.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Personifikation. Und der Schlüssel wird zum Symbol des Anfangs.",
+        "spoken": "Personifikation. Und der Schlüssel wird zum Symbol des Anfangs.",
+        "english": "Personification. And the key becomes a symbol of the beginning.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Alsbald, obgleich, ward — die alten Wörter klingen wie Musik.",
+        "spoken": "Alsbald, obgleich, ward — die alten Wörter klingen wie Musik.",
+        "english": "Alsbald, obgleich, ward — the old words sound like music.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "In der Prüfung musst du sie erkennen, nicht selbst so schreiben.",
+        "spoken": "In der Prüfung musst du sie erkennen, nicht selbst so schreiben.",
+        "english": "In the exam you must recognise them, not write like that yourself.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Das Motiv des Fensters kehrt wieder. Ich klinge schon wie ein Kritiker.",
+        "spoken": "Das Motiv des Fensters kehrt wieder. Ich klinge schon wie ein Kritiker.",
+        "english": "The motif of the window recurs. I already sound like a critic.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Der Erzähler bleibt unzuverlässig, weil er mehr behauptet als zeigt.",
+        "spoken": "Der Erzähler bleibt unzuverlässig, weil er mehr behauptet als zeigt.",
+        "english": "The narrator remains unreliable because he claims more than he shows.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Sie schwieg, und ihr Schweigen sagte alles. Schöner Schluss für heute.",
+        "spoken": "Sie schwieg, und ihr Schweigen sagte alles. Schöner Schluss für heute.",
+        "english": "She was silent, and her silence said everything. A beautiful ending for today.",
+        "register": "casual",
+        "examSafe": true
+      }
+    ],
+    "vocabThemes": [
+      "archaic/literary forms: alsbald, obgleich, ward, poetic inversion Still lag der See",
+      "images: Metapher, Vergleich, Symbol, Personifikation, Motiv",
+      "Erzählperspektive: Ich-Erzähler, auktorial, personal; unzuverlässiger Erzähler",
+      "erlebte Rede (free indirect style) and discussion formulas Der Text wirkt …"
+    ],
+    "mission": "Read a short literary text. Mark one metaphor, one symbol, one archaic form and one passage of erlebte Rede; write a 150-word interpretation using Der Text wirkt …, Die Metapher verdeutlicht … and Das Motiv kehrt wieder.",
+    "exercises": [
+      {
+        "type": "mcq",
+        "prompt": "'Still lag der See' is an example of:",
+        "options": [
+          "poetic inversion",
+          "passive",
+          "Konjunktiv I"
+        ],
+        "answer": "poetic inversion",
+        "explanation": "Adverb fronted for atmosphere."
+      },
+      {
+        "type": "mcq",
+        "prompt": "'Das Meer der Zeit' is a:",
+        "options": [
+          "comparison with wie",
+          "metaphor",
+          "rhyme"
+        ],
+        "answer": "metaphor",
+        "explanation": "Image without wie."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Die Stadt ___ , nur ein Fenster war hell. (schlafen, personification)",
+        "answer": "schlief",
+        "explanation": "Personification in Präteritum."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Erlebte Rede blends:",
+        "options": [
+          "two dialogues",
+          "narrator and figure voice without quotes",
+          "letter and essay"
+        ],
+        "answer": "narrator and figure voice without quotes",
+        "explanation": "Free indirect style."
+      },
+      {
+        "type": "order",
+        "prompt": "Put in order: kehrt / Das Motiv / wieder / im Roman",
+        "answer": "Das Motiv kehrt im Roman wieder.",
+        "explanation": "Motif recurrence formula."
+      },
+      {
+        "type": "mcq",
+        "prompt": "An unzuverlässiger Erzähler is one who:",
+        "options": [
+          "is always late",
+          "claims more than he shows / cannot be trusted",
+          "speaks dialect"
+        ],
+        "answer": "claims more than he shows / cannot be trusted",
+        "explanation": "Unreliable narrator."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete (archaic): ___ erreichte er das alte Haus. (soon)",
+        "answer": "Alsbald",
+        "explanation": "alsbald = soon, literary."
+      },
+      {
+        "type": "nativeChoice",
+        "prompt": "Precise interpretation sentence:",
+        "options": [
+          "Die Metapher verdeutlicht die Vergänglichkeit der Zeit.",
+          "Die Metapher ist halt schön, ne.",
+          "Metapher und so, ja."
+        ],
+        "answer": "Die Metapher verdeutlicht die Vergänglichkeit der Zeit.",
+        "explanation": "Discussion formula with abstract noun."
+      },
+      {
+        "type": "mcq",
+        "prompt": "A Symbol differs from a Metapher because it:",
+        "options": [
+          "recurs and carries meaning beyond the scene",
+          "is always funny",
+          "uses wie"
+        ],
+        "answer": "recurs and carries meaning beyond the scene",
+        "explanation": "Symbol = recurring meaningful object."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Obgleich er müde war, ___ er weiter. (lesen, Präteritum)",
+        "answer": "las",
+        "explanation": "Narrative Präteritum las."
+      }
+    ]
+  },
+  {
+    "slug": "de-c2-46-nuancen",
+    "level": "C2",
+    "title": "Fine distinctions: Nuancen of meaning and tone",
+    "canDo": "I can distinguish near-synonyms by connotation, choose verbs and adjectives with precision, and grade certainty, politeness and emotional colour deliberately.",
+    "story": "Lena edits a Berlin author's manuscript where every synonym matters: sagen, behaupten, gestehen, einräumen. Ben learns that C2 is not more words, but the right word.",
+    "grammar": {
+      "title": "Nuancen: connotation, verb precision, grading certainty and politeness",
+      "plainEnglish": "C2 vocabulary is a system of fine differences. Reporting verbs: sagen (neutral), behaupten (claim), gestehen (confess), einräumen (concede), bestreiten (deny), beteuern (protest earnestly). Knowing verbs: wissen (fact), kennen (familiarity), erkennen (recognise/realise), anerkennen (acknowledge). Adjective grading: gut → beachtlich → hervorragend → herausragend; schlecht → mangelhaft → miserabel → katastrophal. Certainty scale: zweifellos, mit Sicherheit, aller Wahrscheinlichkeit nach, vermutlich, möglicherweise, kaum anzunehmen. Politeness scale: Gib mir … → Könntest du …? → Wärst du so freundlich, …? → Ich wäre dir sehr verbunden, wenn … Emotional colour: dünn (neutral) vs mager (negative) vs schlank (positive); billig (cheap, often negative) vs preiswert/günstig (positive); stur (stubborn, negative) vs beharrlich (persistent, positive). The cliff bridge: dictionaries give one English word for five German ones; the difference is connotation and collocation. Learn each word with its typical partner and its emotional sign: + / 0 / −.",
+      "examples": [
+        {
+          "target": "Er gestand, den Fehler gemacht zu haben.",
+          "english": "He confessed to having made the mistake."
+        },
+        {
+          "target": "Sie räumte ein, dass ihre Schätzung zu optimistisch war.",
+          "english": "She conceded that her estimate had been too optimistic."
+        },
+        {
+          "target": "Das Ergebnis ist beachtlich, aber nicht herausragend.",
+          "english": "The result is considerable, but not outstanding."
+        },
+        {
+          "target": "Aller Wahrscheinlichkeit nach wird der Plan gelingen.",
+          "english": "In all probability the plan will succeed."
+        },
+        {
+          "target": "Sie ist schlank und sportlich, nicht mager.",
+          "english": "She is slim and athletic, not skinny."
+        },
+        {
+          "target": "Das Hotel war preiswert und sauber, nicht billig.",
+          "english": "The hotel was good value and clean, not cheap-looking."
+        },
+        {
+          "target": "Er ist beharrlich, aber nicht stur.",
+          "english": "He is persistent, but not stubborn."
+        },
+        {
+          "target": "Ich wäre Ihnen sehr verbunden, wenn Sie mir helfen könnten.",
+          "english": "I would be greatly obliged if you could help me."
+        },
+        {
+          "target": "Sie bestritt, von dem Plan gewusst zu haben.",
+          "english": "She denied having known about the plan."
+        },
+        {
+          "target": "Kaum anzunehmen, dass er das ernst meint.",
+          "english": "It is hardly to be assumed that he means that seriously."
+        }
+      ]
+    },
+    "dialogue": [
+      {
+        "speaker": "Lena",
+        "target": "Sagen, behaupten, gestehen, einräumen — vier Verben, vier Haltungen.",
+        "spoken": "Sagen, behaupten, gestehen, einräumen — vier Verben, vier Haltungen.",
+        "english": "Say, claim, confess, concede — four verbs, four stances.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Und billig klingt negativ, preiswert klingt positiv. Gleicher Preis.",
+        "spoken": "Und billig klingt negativ, preiswert klingt positiv. Gleicher Preis.",
+        "english": "And billig sounds negative, preiswert sounds positive. Same price.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Genau. Schlank ist ein Kompliment, mager ist eine Sorge.",
+        "spoken": "Genau. Schlank ist ein Kompliment, mager ist eine Sorge.",
+        "english": "Exactly. Schlank is a compliment, mager is a worry.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Beharrlich bewundere ich, stur nervt mich. Dieselbe Eigenschaft.",
+        "spoken": "Beharrlich bewundere ich, stur nervt mich. Dieselbe Eigenschaft.",
+        "english": "Persistent I admire, stubborn annoys me. The same trait.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Und Sicherheit hat eine Skala: zweifellos, vermutlich, möglicherweise.",
+        "spoken": "Und Sicherheit hat eine Skala: zweifellos, vermutlich, möglicherweise.",
+        "english": "And certainty has a scale: undoubtedly, presumably, possibly.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Aller Wahrscheinlichkeit nach schaffe ich die C2-Prüfung.",
+        "spoken": "Aller Wahrscheinlichkeit nach schaff' ich die C2-Prüfung.",
+        "english": "In all probability I will pass the C2 exam.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Das Ergebnis wäre beachtlich. Herausragend wäre es mit Übung.",
+        "spoken": "Das Ergebnis wäre beachtlich. Herausragend wäre es mit Übung.",
+        "english": "The result would be considerable. Outstanding it would be with practice.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Ich wäre dir sehr verbunden, wenn du weiter mit mir übst.",
+        "spoken": "Ich wäre dir sehr verbunden, wenn du weiter mit mir übst.",
+        "english": "I would be greatly obliged if you keep practising with me.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Kaum anzunehmen, dass ich damit aufhöre, Ben.",
+        "spoken": "Kaum anzunehmen, dass ich damit aufhöre, Ben.",
+        "english": "Hardly to be assumed that I will stop, Ben.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Das bestreite ich nicht. Ich gestehe: Deutsch macht mir Spaß.",
+        "spoken": "Das bestreite ich nicht. Ich gestehe: Deutsch macht mir Spaß.",
+        "english": "I do not deny that. I confess: German is fun for me.",
+        "register": "casual",
+        "examSafe": true
+      }
+    ],
+    "vocabThemes": [
+      "reporting verbs by stance: sagen, behaupten, gestehen, einräumen, bestreiten, beteuern",
+      "connotation pairs: billig/preiswert, mager/schlank, stur/beharrlich (+/0/−)",
+      "certainty scale: zweifellos, aller Wahrscheinlichkeit nach, vermutlich, kaum anzunehmen",
+      "politeness scale up to Ich wäre Ihnen sehr verbunden, wenn …"
+    ],
+    "mission": "Build five connotation triples (negative/neutral/positive) for traits or things you describe often. Then rewrite one paragraph replacing every vague verb (sagen, machen, gut) with a precise C2 choice and justify each.",
+    "exercises": [
+      {
+        "type": "mcq",
+        "prompt": "'Er gestand den Fehler' — gestehen implies:",
+        "options": [
+          "confession of guilt",
+          "neutral saying",
+          "denial"
+        ],
+        "answer": "confession of guilt",
+        "explanation": "gestehen = confess."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Positive word for a slim person:",
+        "options": [
+          "mager",
+          "schlank",
+          "dürr"
+        ],
+        "answer": "schlank",
+        "explanation": "schlank +; mager/dürr −."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Aller ___ nach wird der Plan gelingen.",
+        "answer": "Wahrscheinlichkeit",
+        "explanation": "aller Wahrscheinlichkeit nach."
+      },
+      {
+        "type": "mcq",
+        "prompt": "preiswert vs billig:",
+        "options": [
+          "preiswert positive, billig often negative",
+          "identical",
+          "billig formal"
+        ],
+        "answer": "preiswert positive, billig often negative",
+        "explanation": "Connotation differs."
+      },
+      {
+        "type": "order",
+        "prompt": "Put in order: ein / Sie / räumte / , / war / dass / ihre Schätzung / zu optimistisch",
+        "answer": "Sie räumte ein, dass ihre Schätzung zu optimistisch war.",
+        "explanation": "einräumen, dass + verb-final."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Strongest certainty:",
+        "options": [
+          "vermutlich",
+          "möglicherweise",
+          "zweifellos"
+        ],
+        "answer": "zweifellos",
+        "explanation": "Certainty scale top."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Ich wäre Ihnen sehr ___ , wenn Sie helfen könnten.",
+        "answer": "verbunden",
+        "explanation": "Politeness formula verbunden."
+      },
+      {
+        "type": "nativeChoice",
+        "prompt": "Precise praise:",
+        "options": [
+          "Das Ergebnis ist herausragend.",
+          "Das Ergebnis ist gut und so.",
+          "Ergebnis okay, ne."
+        ],
+        "answer": "Das Ergebnis ist herausragend.",
+        "explanation": "Graded adjective choice."
+      },
+      {
+        "type": "mcq",
+        "prompt": "'Sie bestritt, davon gewusst zu haben' means she:",
+        "options": [
+          "admitted knowing",
+          "denied knowing",
+          "forgot knowing"
+        ],
+        "answer": "denied knowing",
+        "explanation": "bestreiten = deny."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Er ist beharrlich, aber nicht ___ . (stubborn, negative)",
+        "answer": "stur",
+        "explanation": "beharrlich + vs stur −."
+      }
+    ]
+  },
+  {
+    "slug": "de-c2-47-verhandlung-debatte",
+    "level": "C2",
+    "title": "Mastering the floor: Verhandlung and Debatte at C2",
+    "canDo": "I can lead negotiations and debates: frame issues, interrupt politely, refute precisely, build coalitions, and close with binding formulations.",
+    "story": "Lena chairs a Berlin citizens' debate on housing; Ben represents the tenants. Interruptions, refutations, a compromise at midnight — C2 German under pressure, with manners intact.",
+    "grammar": {
+      "title": "Advanced debate: framing, refutation, polite interruption, closing formulas",
+      "plainEnglish": "C2 debate is choreography. Framing: Die eigentliche Frage lautet doch …; Lassen Sie uns die Debatte auf den Kern zurückführen. Polite interruption: Darf ich an dieser Stelle kurz einhaken?; Verzeihen Sie die Unterbrechung, aber … Refutation: Dieser Einwand greift zu kurz, weil …; Das Argument verkennt, dass …; Die Zahlen belegen das Gegenteil. Concession as strategy: In einem Punkt gebe ich Ihnen recht, doch … Coalition building: Hier sind wir uns einig; Darauf können wir aufbauen. Hedging under pressure: Das möchte ich so nicht stehen lassen; Lassen Sie mich das präzisieren. Closing with binding force: Wir halten fest, dass …; Damit ist beschlossen …; Ich fasse zusammen und bitte um Zustimmung. The cliff bridge: German debate culture rewards Sachlichkeit (objectivity) — attack the argument, name the evidence, concede the true point; personal sharpness loses the room. Volume is weakness; structure is strength: These, Beleg, Folgerung.",
+      "examples": [
+        {
+          "target": "Die eigentliche Frage lautet doch, wer die Kosten trägt.",
+          "english": "The real question is who bears the costs."
+        },
+        {
+          "target": "Darf ich an dieser Stelle kurz einhaken?",
+          "english": "May I briefly interject at this point?"
+        },
+        {
+          "target": "Dieser Einwand greift zu kurz, weil er die Folgekosten übersieht.",
+          "english": "This objection falls short because it overlooks the follow-up costs."
+        },
+        {
+          "target": "In einem Punkt gebe ich Ihnen recht, doch die Schlussfolgerung teile ich nicht.",
+          "english": "On one point I agree with you, but I do not share the conclusion."
+        },
+        {
+          "target": "Das möchte ich so nicht stehen lassen.",
+          "english": "I would not like to leave that standing as it is."
+        },
+        {
+          "target": "Lassen Sie mich das präzisieren: Es geht um drei Stadtteile.",
+          "english": "Let me specify that: it concerns three districts."
+        },
+        {
+          "target": "Die Zahlen belegen das Gegenteil Ihrer Behauptung.",
+          "english": "The figures prove the opposite of your claim."
+        },
+        {
+          "target": "Hier sind wir uns einig; darauf können wir aufbauen.",
+          "english": "Here we agree; we can build on that."
+        },
+        {
+          "target": "Wir halten fest, dass der Plan bis März geprüft wird.",
+          "english": "We record that the plan will be examined by March."
+        },
+        {
+          "target": "Ich fasse zusammen und bitte um Ihre Zustimmung.",
+          "english": "I will summarise and ask for your agreement."
+        }
+      ]
+    },
+    "dialogue": [
+      {
+        "speaker": "Lena",
+        "target": "Die eigentliche Frage lautet doch, wer die Kosten trägt.",
+        "spoken": "Die eigentliche Frage lautet doch, wer die Kosten trägt.",
+        "english": "The real question is who bears the costs.",
+        "register": "formal",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Darf ich an dieser Stelle kurz einhaken, Frau Vorsitzende?",
+        "spoken": "Darf ich an dieser Stelle kurz einhaken, Frau Vorsitzende?",
+        "english": "May I briefly interject at this point, Madam Chair?",
+        "register": "formal",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Bitte. Aber lassen Sie uns die Debatte auf den Kern zurückführen.",
+        "spoken": "Bitte. Aber lassen Sie uns die Debatte auf den Kern zurückführen.",
+        "english": "Please do. But let us bring the debate back to the core.",
+        "register": "formal",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Dieser Einwand greift zu kurz, weil er die Folgekosten übersieht.",
+        "spoken": "Dieser Einwand greift zu kurz, weil er die Folgekosten übersieht.",
+        "english": "This objection falls short because it overlooks the follow-up costs.",
+        "register": "formal",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "In einem Punkt gebe ich Ihnen recht, doch die Zahlen belegen mehr.",
+        "spoken": "In einem Punkt gebe ich Ihnen recht, doch die Zahlen belegen mehr.",
+        "english": "On one point I agree with you, but the figures prove more.",
+        "register": "formal",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Das möchte ich so nicht stehen lassen. Lassen Sie mich das präzisieren.",
+        "spoken": "Das möchte ich so nicht stehen lassen. Lassen Sie mich das präzisieren.",
+        "english": "I would not like to leave that standing. Let me specify it.",
+        "register": "formal",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Hier sind wir uns einig; darauf können wir aufbauen.",
+        "spoken": "Hier sind wir uns einig; darauf können wir aufbauen.",
+        "english": "Here we agree; we can build on that.",
+        "register": "formal",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Dann halten wir fest, dass der Plan bis März geprüft wird.",
+        "spoken": "Dann halten wir fest, dass der Plan bis März geprüft wird.",
+        "english": "Then we record that the plan will be examined by March.",
+        "register": "formal",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Ich fasse zusammen und bitte um Ihre Zustimmung.",
+        "spoken": "Ich fasse zusammen und bitte um Ihre Zustimmung.",
+        "english": "I will summarise and ask for your agreement.",
+        "register": "formal",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Zustimmung erteilt. Sachlich, strukturiert, ohne ein böses Wort.",
+        "spoken": "Zustimmung erteilt. Sachlich, strukturiert, ohne ein böses Wort.",
+        "english": "Agreement granted. Objective, structured, without a harsh word.",
+        "register": "formal",
+        "examSafe": true
+      }
+    ],
+    "vocabThemes": [
+      "framing: Die eigentliche Frage lautet …; auf den Kern zurückführen",
+      "polite interruption: Darf ich kurz einhaken?; Verzeihen Sie die Unterbrechung",
+      "refutation: Dieser Einwand greift zu kurz; Die Zahlen belegen das Gegenteil",
+      "closing: Wir halten fest, dass …; Ich fasse zusammen und bitte um Zustimmung"
+    ],
+    "mission": "Debate a controversial topic for six minutes with a partner: frame the question, interrupt politely once, refute with evidence, concede one point, and close with Wir halten fest, dass … plus a summary.",
+    "exercises": [
+      {
+        "type": "mcq",
+        "prompt": "Polite interruption:",
+        "options": [
+          "Halt, stopp, ich rede jetzt!",
+          "Darf ich an dieser Stelle kurz einhaken?",
+          "Ruhe bitte, ich bin dran."
+        ],
+        "answer": "Darf ich an dieser Stelle kurz einhaken?",
+        "explanation": "einhaken = interject politely."
+      },
+      {
+        "type": "mcq",
+        "prompt": "'Dieser Einwand greift zu kurz' means the objection:",
+        "options": [
+          "is too short in words",
+          "falls short / misses the point",
+          "is rude"
+        ],
+        "answer": "falls short / misses the point",
+        "explanation": "zu kurz greifen = fall short."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Die eigentliche ___ lautet, wer die Kosten trägt.",
+        "answer": "Frage",
+        "explanation": "Framing formula."
+      },
+      {
+        "type": "mcq",
+        "prompt": "'Das möchte ich so nicht stehen lassen' signals:",
+        "options": [
+          "agreement",
+          "polite but firm disagreement",
+          "a break"
+        ],
+        "answer": "polite but firm disagreement",
+        "explanation": "Refutation formula."
+      },
+      {
+        "type": "order",
+        "prompt": "Put in order: fest / Wir / halten / , / geprüft / dass / der Plan / wird",
+        "answer": "Wir halten fest, dass der Plan geprüft wird.",
+        "explanation": "Binding closing formula."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Sachlichkeit in German debate means:",
+        "options": [
+          "loudness",
+          "objectivity: attack arguments, not people",
+          "speed"
+        ],
+        "answer": "objectivity: attack arguments, not people",
+        "explanation": "Structure over volume."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: In einem Punkt gebe ich Ihnen ___ , doch …",
+        "answer": "recht",
+        "explanation": "Concession before refutation."
+      },
+      {
+        "type": "nativeChoice",
+        "prompt": "Strong refutation with evidence:",
+        "options": [
+          "Die Zahlen belegen das Gegenteil Ihrer Behauptung.",
+          "Das stimmt halt nicht, ne.",
+          "Sie liegen falsch, Punkt."
+        ],
+        "answer": "Die Zahlen belegen das Gegenteil Ihrer Behauptung.",
+        "explanation": "Evidence-based refutation."
+      },
+      {
+        "type": "mcq",
+        "prompt": "'Darauf können wir aufbauen' builds:",
+        "options": [
+          "a house",
+          "coalition on agreement",
+          "a wall"
+        ],
+        "answer": "coalition on agreement",
+        "explanation": "Coalition-building formula."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Ich fasse ___ und bitte um Zustimmung.",
+        "answer": "zusammen",
+        "explanation": "zusammenfassen closing move."
+      }
+    ]
+  },
+  {
+    "slug": "de-c2-48-review-mock",
+    "level": "C2",
+    "title": "C2 review and Goethe C2 mock preparation",
+    "canDo": "I can handle Goethe C2 tasks: analyse demanding texts, write essays and reports with stylistic control, present complex topics and debate nuances like an educated native speaker.",
+    "story": "Lena registers for the Goethe C2 in Berlin — the summit. Ben stages the final mock weekend: text analysis, essay, presentation, debate. Afterwards, only the certificate stands between Lena and the top of the mountain.",
+    "grammar": {
+      "title": "C2 review: style, irony, dialect, Fachsprache, literature, nuance, debate",
+      "plainEnglish": "C2 is educated native range. Style as choice: antithesis, tricolon, ellipsis, marked word order, register dial from bureaucratic to literary. Irony and understatement recognised and dosed; dialect understood, answered in Hochdeutsch. Fachsprache precise: Kündigung/Rücktritt/Widerruf, Hypothese/Stichprobe/signifikant, fixed partners everywhere. Literature read with tools: metaphor, symbol, motif, erlebte Rede, unreliable narrator. Nuance as system: gestehen/einräumen/bestreiten, billig/preiswert, certainty and politeness scales. Debate choreography: framing, polite interruption, evidence refutation, binding close. Goethe C2 (Großes Deutsches Sprachdiplom) tests Lesen/Hören with demanding authentic texts, Schreiben as essay/report, Sprechen as presentation plus discussion. The cliff bridge at the summit: there is no new grammar left — only choice. Every sentence asks: which register, which connotation, which structure, for this reader, in this moment? That question, answered well, is C2.",
+      "examples": [
+        {
+          "target": "Nicht die Menge der Wörter entscheidet, sondern ihre Wahl.",
+          "english": "It is not the quantity of words that decides, but their choice."
+        },
+        {
+          "target": "Der Text wirkt zunächst sachlich, entpuppt sich jedoch als ironisch.",
+          "english": "The text seems objective at first, but turns out to be ironic."
+        },
+        {
+          "target": "Zusammenfassend ist festzuhalten, dass beide Positionen berechtigt sind.",
+          "english": "In summary it must be recorded that both positions are justified."
+        },
+        {
+          "target": "Die Autorin räumt ein, dass ihre These umstritten ist.",
+          "english": "The author concedes that her thesis is controversial."
+        },
+        {
+          "target": "Aller Wahrscheinlichkeit nach wird die Debatte weitergehen.",
+          "english": "In all probability the debate will continue."
+        },
+        {
+          "target": "Das Motiv des Fensters verdeutlicht die Sehnsucht der Figur.",
+          "english": "The motif of the window illustrates the figure's longing."
+        },
+        {
+          "target": "Dieser Einwand greift zu kurz, weil er den Kontext ausblendet.",
+          "english": "This objection falls short because it ignores the context."
+        },
+        {
+          "target": "Gemäß den vorliegenden Daten ist der Effekt signifikant.",
+          "english": "According to the available data, the effect is significant."
+        },
+        {
+          "target": "Wie überraschend: Auch am Gipfel gibt es Kaffee.",
+          "english": "How surprising: there is coffee at the summit too. (ironic)"
+        },
+        {
+          "target": "Wir halten fest, dass Lena bereit ist.",
+          "english": "We record that Lena is ready."
+        }
+      ]
+    },
+    "dialogue": [
+      {
+        "speaker": "Lena",
+        "target": "Goethe C2, Ben. Der Gipfel. Textanalyse, Essay, Vortrag, Debatte.",
+        "spoken": "Goethe C2, Ben. Der Gipfel. Textanalyse, Essay, Vortrag, Debatte.",
+        "english": "Goethe C2, Ben. The summit. Text analysis, essay, presentation, debate.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Nicht die Menge der Wörter entscheidet, sondern ihre Wahl.",
+        "spoken": "Nicht die Menge der Wörter entscheidet, sondern ihre Wahl.",
+        "english": "It is not the quantity of words that decides, but their choice.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Im Essay: Antithese, Ketten, Nuancen. In der Debatte: Struktur und Sachlichkeit.",
+        "spoken": "Im Essay: Antithese, Ketten, Nuancen. In der Debatte: Struktur und Sachlichkeit.",
+        "english": "In the essay: antithesis, chains, nuances. In the debate: structure and objectivity.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Und Ironie nur dosiert. Selbstironie geht immer.",
+        "spoken": "Und Ironie nur dosiert. Selbstironie geht immer.",
+        "english": "And irony only in doses. Self-deprecation always works.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Der Text wirkt sachlich, entpuppt sich aber als ironisch — so analysiere ich.",
+        "spoken": "Der Text wirkt sachlich, entpuppt sich aber als ironisch — so analysiere ich.",
+        "english": "The text seems objective but turns out ironic — that is how I analyse.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Aller Wahrscheinlichkeit nach bestehst du mit Auszeichnung.",
+        "spoken": "Aller Wahrscheinlichkeit nach bestehst du mit Auszeichnung.",
+        "english": "In all probability you will pass with distinction.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Das räume ich als Möglichkeit ein, mehr nicht.",
+        "spoken": "Das räume ich als Möglichkeit ein, mehr nicht.",
+        "english": "I concede that as a possibility, nothing more.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Wir halten fest, dass Lena bereit ist. Protokolliert und besiegelt.",
+        "spoken": "Wir halten fest, dass Lena bereit ist. Protokolliert und besiegelt.",
+        "english": "We record that Lena is ready. Minuted and sealed.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Vom ersten Schlüssel in Berlin bis hierher. Was für ein Weg.",
+        "spoken": "Vom ersten Schlüssel in Berlin bis hierher. Was für ein Weg.",
+        "english": "From the first key in Berlin to here. What a journey.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Wie überraschend: Am Gipfel gibt es Kaffee. Ich drücke dir die Daumen.",
+        "spoken": "Wie überraschend: Am Gipfel gibt's Kaffee. Ich drück' dir die Daumen.",
+        "english": "How surprising: there is coffee at the summit. I am keeping my fingers crossed.",
+        "register": "casual",
+        "examSafe": true
+      }
+    ],
+    "vocabThemes": [
+      "exam: demanding Lesen/Hören, essay/report Schreiben, presentation + discussion Sprechen",
+      "choice as skill: register, connotation, structure for this reader and moment",
+      "toolkit: style figures, irony dosage, Fachsprache precision, literary analysis, debate moves",
+      "safe summit structures: antithesis, concession, evidence refutation, binding close"
+    ],
+    "mission": "Full C2 mock: analyse a demanding text (style, stance, one irony), write a 300-word essay with antithesis and nuance scales, present for five minutes and debate with framing, concession and binding close.",
+    "exercises": [
+      {
+        "type": "mcq",
+        "prompt": "Choose: Nicht die Menge entscheidet, ___ die Wahl.",
+        "options": [
+          "sondern",
+          "aber auch",
+          "denn"
+        ],
+        "answer": "sondern",
+        "explanation": "nicht … sondern antithesis."
+      },
+      {
+        "type": "mcq",
+        "prompt": "'Der Text entpuppt sich als ironisch' means it:",
+        "options": [
+          "seems ironic at first",
+          "turns out to be ironic",
+          "is a butterfly"
+        ],
+        "answer": "turns out to be ironic",
+        "explanation": "sich entpuppen als = turn out to be."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Zusammenfassend ist ___ , dass beide Positionen berechtigt sind. (festhalten)",
+        "answer": "festzuhalten",
+        "explanation": "Formal summary formula."
+      },
+      {
+        "type": "mcq",
+        "prompt": "At C2 the core skill is:",
+        "options": [
+          "new grammar",
+          "deliberate choice of register/connotation/structure",
+          "speed"
+        ],
+        "answer": "deliberate choice of register/connotation/structure",
+        "explanation": "Choice, not new rules."
+      },
+      {
+        "type": "order",
+        "prompt": "Put in order: fest / Wir / halten / , / bereit / dass / Lena / ist",
+        "answer": "Wir halten fest, dass Lena bereit ist.",
+        "explanation": "Binding close."
+      },
+      {
+        "type": "mcq",
+        "prompt": "'Aller Wahrscheinlichkeit nach' grades:",
+        "options": [
+          "certainty",
+          "politeness",
+          "irony"
+        ],
+        "answer": "certainty",
+        "explanation": "Certainty scale."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Das Motiv verdeutlicht die ___ der Figur. (longing)",
+        "answer": "Sehnsucht",
+        "explanation": "Literary analysis vocabulary."
+      },
+      {
+        "type": "nativeChoice",
+        "prompt": "C2 essay thesis sentence:",
+        "options": [
+          "Nicht die Technik verändert uns, sondern unser Umgang mit ihr.",
+          "Technik ist halt wichtig, ne.",
+          "Man nutzt Technik und so weiter."
+        ],
+        "answer": "Nicht die Technik verändert uns, sondern unser Umgang mit ihr.",
+        "explanation": "Antithesis thesis."
+      },
+      {
+        "type": "mcq",
+        "prompt": "'Gemäß den Daten ist der Effekt signifikant' belongs to:",
+        "options": [
+          "Fachsprache Wissenschaft",
+          "dialect",
+          "irony"
+        ],
+        "answer": "Fachsprache Wissenschaft",
+        "explanation": "gemäß + signifikant = academic."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Dieser Einwand greift zu ___ .",
+        "answer": "kurz",
+        "explanation": "Refutation formula."
+      }
+    ]
+  }
+]

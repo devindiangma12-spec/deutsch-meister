@@ -1,0 +1,1504 @@
+{
+ "de": [
+  {
+   "id": "de-c2-001",
+   "book": "Die These lässt sich empirisch nicht halten.",
+   "spoken": "Die These lässt sich empirisch nich' halten.",
+   "english": "The thesis cannot be sustained empirically.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "debate"
+  },
+  {
+   "id": "de-c2-002",
+   "book": "Die Stichprobe ist nicht repräsentativ.",
+   "spoken": "Die Stichprobe is' nich' repräsentativ.",
+   "english": "The sample is not representative.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "debate"
+  },
+  {
+   "id": "de-c2-003",
+   "book": "Einzelfälle taugen nicht als Beweis.",
+   "spoken": "Einzelfälle taugen nich' als Beweis.",
+   "english": "Individual cases do not serve as proof.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "debate"
+  },
+  {
+   "id": "de-c2-004",
+   "book": "Eindeutigkeit ist eine Illusion.",
+   "spoken": "Eindeutigkeit is' 'ne Illusion.",
+   "english": "Unambiguity is an illusion.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "debate"
+  },
+  {
+   "id": "de-c2-005",
+   "book": "Darüber lässt sich trefflich streiten.",
+   "spoken": "Darüber lässt sich trefflich streiten.",
+   "english": "That is eminently debatable.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "debate"
+  },
+  {
+   "id": "de-c2-006",
+   "book": "Man muss die Ambivalenz aushalten.",
+   "spoken": "Man muss ja die Ambivalenz aushalten.",
+   "english": "One must endure ambivalence.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "debate"
+  },
+  {
+   "id": "de-c2-007",
+   "book": "Im Kern geht es um Macht.",
+   "spoken": "Im Kern geht halt's um Macht.",
+   "english": "At its core it is about power.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "debate"
+  },
+  {
+   "id": "de-c2-008",
+   "book": "Es bedarf einer differenzierten Betrachtung.",
+   "spoken": "Es bedarf einer differenzierten Betrachtung.",
+   "english": "A differentiated consideration is required.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "debate"
+  },
+  {
+   "id": "de-c2-009",
+   "book": "Man sieht nur, was man kennt.",
+   "spoken": "Man sieht nur, was man kennt.",
+   "english": "You only see what you know.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "debate"
+  },
+  {
+   "id": "de-c2-010",
+   "book": "Das ist eine Frage der Definition.",
+   "spoken": "Das is' 'ne Frage der Definition.",
+   "english": "That is a question of definition.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "debate"
+  },
+  {
+   "id": "de-c2-011",
+   "book": "Sowohl-als-auch ist oft die bessere Antwort.",
+   "spoken": "Sowohl-als-auch is' oft die bessere Antwort.",
+   "english": "Both-and is often the better answer.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "debate"
+  },
+  {
+   "id": "de-c2-012",
+   "book": "Das Gegenteil lässt sich ebenso gut begründen.",
+   "spoken": "Das Gegenteil lässt sich ebenso gut begründen.",
+   "english": "The opposite can be justified just as well.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "debate"
+  },
+  {
+   "id": "de-c2-013",
+   "book": "Entweder-oder-Denken führt selten weiter.",
+   "spoken": "Entweder-oder-Denken führt doch selten weiter.",
+   "english": "Either-or thinking rarely gets you anywhere.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "debate"
+  },
+  {
+   "id": "de-c2-014",
+   "book": "Die Ausnahme bestätigt die Regel.",
+   "spoken": "Die Ausnahme bestätigt die Regel.",
+   "english": "The exception proves the rule.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "debate"
+  },
+  {
+   "id": "de-c2-015",
+   "book": "Es kommt auf den Blickwinkel an.",
+   "spoken": "Es kommt halt auf den Blickwinkel an.",
+   "english": "It depends on the point of view.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "debate"
+  },
+  {
+   "id": "de-c2-016",
+   "book": "Wahrheit ist selten schwarz oder weiß.",
+   "spoken": "Wahrheit is' selten schwarz oder weiß.",
+   "english": "Truth is rarely black or white.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "debate"
+  },
+  {
+   "id": "de-c2-017",
+   "book": "Das bleibt eine bloße Behauptung.",
+   "spoken": "Das bleibt eben 'ne bloße Behauptung.",
+   "english": "That remains a mere assertion.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "debate"
+  },
+  {
+   "id": "de-c2-018",
+   "book": "Die Datenlage ist dünn.",
+   "spoken": "Die Datenlage is' dünn.",
+   "english": "The data situation is thin.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "debate"
+  },
+  {
+   "id": "de-c2-019",
+   "book": "Das Argument ist in sich schlüssig.",
+   "spoken": "Das Argument is' in sich schlüssig.",
+   "english": "The argument is internally consistent.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "debate"
+  },
+  {
+   "id": "de-c2-020",
+   "book": "Die Grauzonen sind das Interessante.",
+   "spoken": "Die Grauzonen sind ja das Interessante.",
+   "english": "The grey areas are the interesting part.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "debate"
+  },
+  {
+   "id": "de-c2-021",
+   "book": "Hier klafft eine Begründungslücke.",
+   "spoken": "Hier klafft 'ne Begründungslücke.",
+   "english": "There is a gap in the reasoning here.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "debate"
+  },
+  {
+   "id": "de-c2-022",
+   "book": "Es gibt keine wertfreie Wissenschaft.",
+   "spoken": "Es gibt halt keine wertfreie Wissenschaft.",
+   "english": "There is no value-free science.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "debate"
+  },
+  {
+   "id": "de-c2-023",
+   "book": "Hier werden Ursache und Wirkung verwechselt.",
+   "spoken": "Hier werden doch Ursache und Wirkung verwechselt.",
+   "english": "Cause and effect are being confused here.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "debate"
+  },
+  {
+   "id": "de-c2-024",
+   "book": "Die Schlussfolgerung ist nicht zwingend.",
+   "spoken": "Die Schlussfolgerung is' nich' zwingend.",
+   "english": "The conclusion is not compelling.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "debate"
+  },
+  {
+   "id": "de-c2-025",
+   "book": "Man muss die Begriffe erst einmal klären.",
+   "spoken": "Man muss die Begriffe erst mal klären.",
+   "english": "One must first clarify the terms.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "debate"
+  },
+  {
+   "id": "de-c2-026",
+   "book": "Die Angelegenheit wird derzeit geprüft.",
+   "spoken": "Die Angelegenheit wird derzeit geprüft.",
+   "english": "The matter is currently being examined.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "formal"
+  },
+  {
+   "id": "de-c2-027",
+   "book": "Die weitere Entwicklung bleibt abzuwarten.",
+   "spoken": "Die weitere Entwicklung bleibt abzuwarten.",
+   "english": "Further developments remain to be seen.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "formal"
+  },
+  {
+   "id": "de-c2-028",
+   "book": "In Anbetracht der Umstände erscheint dies geboten.",
+   "spoken": "In Anbetracht der Umstände erscheint dies geboten.",
+   "english": "In view of the circumstances, this seems advisable.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "formal"
+  },
+  {
+   "id": "de-c2-029",
+   "book": "Es wird darauf hingewiesen, dass",
+   "spoken": "Es wird darauf hingewiesen, dass",
+   "english": "It is pointed out that",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "formal"
+  },
+  {
+   "id": "de-c2-030",
+   "book": "Bei Zuwiderhandlung droht eine Geldbuße.",
+   "spoken": "Bei Zuwiderhandlung droht eine Geldbuße.",
+   "english": "Violation may result in a fine.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "formal"
+  },
+  {
+   "id": "de-c2-031",
+   "book": "Wir kommen unaufgefordert auf Sie zu.",
+   "spoken": "Wir kommen unaufgefordert auf Sie zu.",
+   "english": "We will contact you without being asked.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "formal"
+  },
+  {
+   "id": "de-c2-032",
+   "book": "Die Kosten des Verfahrens trägt der Antragsteller.",
+   "spoken": "Die Kosten des Verfahrens trägt der Antragsteller.",
+   "english": "The applicant bears the costs of the proceedings.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "formal"
+  },
+  {
+   "id": "de-c2-033",
+   "book": "Irrtum vorbehalten.",
+   "spoken": "Irrtum vorbehalten.",
+   "english": "Errors excepted.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "formal"
+  },
+  {
+   "id": "de-c2-034",
+   "book": "Änderungen bedürfen der Schriftform.",
+   "spoken": "Änderungen bedürfen der Schriftform.",
+   "english": "Amendments require written form.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "formal"
+  },
+  {
+   "id": "de-c2-035",
+   "book": "Mündliche Nebenabreden bestehen nicht.",
+   "spoken": "Mündliche Nebenabreden bestehen nicht.",
+   "english": "No oral ancillary agreements exist.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "formal"
+  },
+  {
+   "id": "de-c2-036",
+   "book": "Änderungen vorbehalten.",
+   "spoken": "Änderungen vorbehalten.",
+   "english": "Subject to change.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "formal"
+  },
+  {
+   "id": "de-c2-037",
+   "book": "Gerichtsstand ist Berlin.",
+   "spoken": "Gerichtsstand ist Berlin.",
+   "english": "The place of jurisdiction is Berlin.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "formal"
+  },
+  {
+   "id": "de-c2-038",
+   "book": "Zuwiderhandlungen werden verfolgt.",
+   "spoken": "Zuwiderhandlungen werden verfolgt.",
+   "english": "Violations will be prosecuted.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "formal"
+  },
+  {
+   "id": "de-c2-039",
+   "book": "Die Entscheidung ergeht ohne mündliche Verhandlung.",
+   "spoken": "Die Entscheidung ergeht ohne mündliche Verhandlung.",
+   "english": "The decision is issued without oral hearing.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "formal"
+  },
+  {
+   "id": "de-c2-040",
+   "book": "Es bleibt abzuwarten, wie sich die Lage entwickelt.",
+   "spoken": "Es bleibt abzuwarten, wie sich die Lage entwickelt.",
+   "english": "It remains to be seen how the situation develops.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "formal"
+  },
+  {
+   "id": "de-c2-041",
+   "book": "Sollte eine Bestimmung unwirksam sein, bleibt der Vertrag im Übrigen wirksam.",
+   "spoken": "Sollte eine Bestimmung unwirksam sein, bleibt der Vertrag im Übrigen wirksam.",
+   "english": "Should a provision be invalid, the contract remains otherwise effective.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "formal"
+  },
+  {
+   "id": "de-c2-042",
+   "book": "Gegen diese Entscheidung ist kein Rechtsmittel gegeben.",
+   "spoken": "Gegen diese Entscheidung ist kein Rechtsmittel gegeben.",
+   "english": "No legal remedy is available against this decision.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "formal"
+  },
+  {
+   "id": "de-c2-043",
+   "book": "Eine abschließende Beurteilung ist derzeit nicht möglich.",
+   "spoken": "Eine abschließende Beurteilung ist derzeit nicht möglich.",
+   "english": "A final assessment is currently not possible.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "formal"
+  },
+  {
+   "id": "de-c2-044",
+   "book": "Es gilt deutsches Recht.",
+   "spoken": "Es gilt deutsches Recht.",
+   "english": "German law applies.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "formal"
+  },
+  {
+   "id": "de-c2-045",
+   "book": "Die Angaben erfolgen ohne Gewähr.",
+   "spoken": "Die Angaben erfolgen ohne Gewähr.",
+   "english": "The information is provided without guarantee.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "formal"
+  },
+  {
+   "id": "de-c2-046",
+   "book": "Von Rückfragen bitten wir abzusehen.",
+   "spoken": "Von Rückfragen bitten wir abzusehen.",
+   "english": "Please refrain from enquiries.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "formal"
+  },
+  {
+   "id": "de-c2-047",
+   "book": "Ungeachtet dessen bleibt festzuhalten, dass",
+   "spoken": "Ungeachtet dessen bleibt festzuhalten, dass",
+   "english": "Regardless of that, it should be noted that",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "formal"
+  },
+  {
+   "id": "de-c2-048",
+   "book": "Hiervon unberührt bleiben die übrigen Bestimmungen.",
+   "spoken": "Hiervon unberührt bleiben die übrigen Bestimmungen.",
+   "english": "The other provisions remain unaffected by this.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "formal"
+  },
+  {
+   "id": "de-c2-049",
+   "book": "Alle Angaben ohne Gewähr.",
+   "spoken": "Alle Angaben ohne Gewähr.",
+   "english": "All information without guarantee.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "formal"
+  },
+  {
+   "id": "de-c2-050",
+   "book": "Die Parteien verpflichten sich zu Stillschweigen.",
+   "spoken": "Die Parteien verpflichten sich zu Stillschweigen.",
+   "english": "The parties undertake to maintain silence.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "formal"
+  },
+  {
+   "id": "de-c2-051",
+   "book": "Eile mit Weile.",
+   "spoken": "Eile mit Weile.",
+   "english": "More haste, less speed.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "idioms"
+  },
+  {
+   "id": "de-c2-052",
+   "book": "Das ist ein zweischneidiges Schwert.",
+   "spoken": "Das is' ein zweischneidiges Schwert.",
+   "english": "That is a double-edged sword.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "idioms"
+  },
+  {
+   "id": "de-c2-053",
+   "book": "Die Wogen glätten sich langsam.",
+   "spoken": "Die Wogen glätten sich langsam.",
+   "english": "The waves are slowly smoothing.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "idioms"
+  },
+  {
+   "id": "de-c2-054",
+   "book": "Ohne Fleiß kein Preis.",
+   "spoken": "Ohne Fleiß kein Preis.",
+   "english": "No pain, no gain.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "idioms"
+  },
+  {
+   "id": "de-c2-055",
+   "book": "Von nichts kommt nichts.",
+   "spoken": "Von nix kommt eben nix.",
+   "english": "Nothing comes from nothing.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "idioms"
+  },
+  {
+   "id": "de-c2-056",
+   "book": "Hier wird der Bock zum Gärtner gemacht.",
+   "spoken": "Hier wird ja der Bock zum Gärtner gemacht.",
+   "english": "The fox is being put in charge of the henhouse.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "idioms"
+  },
+  {
+   "id": "de-c2-057",
+   "book": "Gut Ding will Weile haben.",
+   "spoken": "Gut Ding will Weile haben halt.",
+   "english": "Good things take time.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "idioms"
+  },
+  {
+   "id": "de-c2-058",
+   "book": "Wer rastet, der rostet.",
+   "spoken": "Wer rastet, der rostet.",
+   "english": "Who rests, rusts.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "idioms"
+  },
+  {
+   "id": "de-c2-059",
+   "book": "Das Pferd wird von hinten aufgezäumt.",
+   "spoken": "Das Pferd wird doch von hinten aufgezäumt.",
+   "english": "The cart is being put before the horse.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "idioms"
+  },
+  {
+   "id": "de-c2-060",
+   "book": "Man muss das Eisen schmieden, solange es heiß ist.",
+   "spoken": "Man muss eben das Eisen schmieden, solange es heiß is'.",
+   "english": "Strike while the iron is hot.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "idioms"
+  },
+  {
+   "id": "de-c2-061",
+   "book": "Jeder ist seines Glückes Schmied.",
+   "spoken": "Jeder is' seines Glückes Schmied.",
+   "english": "Everyone is the architect of their own fortune.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "idioms"
+  },
+  {
+   "id": "de-c2-062",
+   "book": "Man sollte das Kind nicht mit dem Bade ausschütten.",
+   "spoken": "Man sollte ja das Kind nich' mit dem Bade ausschütten.",
+   "english": "One should not throw the baby out with the bathwater.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "idioms"
+  },
+  {
+   "id": "de-c2-063",
+   "book": "In der Ruhe liegt die Kraft.",
+   "spoken": "In der Ruhe liegt halt die Kraft.",
+   "english": "Strength lies in calmness.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "idioms"
+  },
+  {
+   "id": "de-c2-064",
+   "book": "Das ist nur die Spitze des Eisbergs.",
+   "spoken": "Das is' nur die Spitze des Eisbergs.",
+   "english": "That is only the tip of the iceberg.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "idioms"
+  },
+  {
+   "id": "de-c2-065",
+   "book": "Die Zeichen stehen auf Sturm.",
+   "spoken": "Die Zeichen stehen auf Sturm.",
+   "english": "The signs point to storm.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "idioms"
+  },
+  {
+   "id": "de-c2-066",
+   "book": "Damit gießt man Öl ins Feuer.",
+   "spoken": "Damit gießt man Öl ins Feuer.",
+   "english": "That pours oil on the fire.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "idioms"
+  },
+  {
+   "id": "de-c2-067",
+   "book": "Es herrscht Ruhe vor dem Sturm.",
+   "spoken": "Es herrscht Ruhe vor dem Sturm.",
+   "english": "There is calm before the storm.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "idioms"
+  },
+  {
+   "id": "de-c2-068",
+   "book": "Es weht ein anderer Wind.",
+   "spoken": "Es weht ein anderer Wind.",
+   "english": "A different wind is blowing.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "idioms"
+  },
+  {
+   "id": "de-c2-069",
+   "book": "Übung macht den Meister.",
+   "spoken": "Übung macht doch den Meister.",
+   "english": "Practice makes perfect.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "idioms"
+  },
+  {
+   "id": "de-c2-070",
+   "book": "Glück ist, wenn Vorbereitung auf Gelegenheit trifft.",
+   "spoken": "Glück is', wenn Vorbereitung auf Gelegenheit trifft.",
+   "english": "Luck is when preparation meets opportunity.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "idioms"
+  },
+  {
+   "id": "de-c2-071",
+   "book": "Das Blatt hat sich gewendet.",
+   "spoken": "Das Blatt hat eben sich gewendet.",
+   "english": "The tide has turned.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "idioms"
+  },
+  {
+   "id": "de-c2-072",
+   "book": "Der Wind dreht sich.",
+   "spoken": "Der Wind dreht sich.",
+   "english": "The wind is turning.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "idioms"
+  },
+  {
+   "id": "de-c2-073",
+   "book": "Alle Zeichen stehen auf Wachstum.",
+   "spoken": "Alle Zeichen stehen auf Wachstum.",
+   "english": "All signs point to growth.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "idioms"
+  },
+  {
+   "id": "de-c2-074",
+   "book": "Wer zu spät kommt, den bestraft das Leben.",
+   "spoken": "Wer zu spät kommt ja, den bestraft das Leben.",
+   "english": "Life punishes those who come too late.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "idioms"
+  },
+  {
+   "id": "de-c2-075",
+   "book": "Aller Anfang ist schwer.",
+   "spoken": "Aller Anfang is' schwer.",
+   "english": "Every beginning is difficult.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "idioms"
+  },
+  {
+   "id": "de-c2-076",
+   "book": "Sicherheit und Freiheit sind kein Widerspruch.",
+   "spoken": "Sicherheit und Freiheit sind halt kein Widerspruch.",
+   "english": "Security and freedom are not a contradiction.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "society"
+  },
+  {
+   "id": "de-c2-077",
+   "book": "Zusammenhalt ist wichtiger denn je.",
+   "spoken": "Zusammenhalt is' wichtiger denn je.",
+   "english": "Cohesion is more important than ever.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "society"
+  },
+  {
+   "id": "de-c2-078",
+   "book": "Wehret den Anfängen.",
+   "spoken": "Wehret den Anfängen.",
+   "english": "Resist the beginnings.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "society"
+  },
+  {
+   "id": "de-c2-079",
+   "book": "Der Staat ist für die Menschen da, nicht umgekehrt.",
+   "spoken": "Der Staat is' für die Menschen da, nich' umgekehrt.",
+   "english": "The state is there for the people, not vice versa.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "society"
+  },
+  {
+   "id": "de-c2-080",
+   "book": "Nie wieder ist jetzt.",
+   "spoken": "Nie wieder is' jetzt.",
+   "english": "Never again is now.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "society"
+  },
+  {
+   "id": "de-c2-081",
+   "book": "Demokratie ist kein Selbstläufer.",
+   "spoken": "Demokratie is' kein Selbstläufer.",
+   "english": "Democracy is not a sure-fire success.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "society"
+  },
+  {
+   "id": "de-c2-082",
+   "book": "Die Würde des Menschen ist unantastbar.",
+   "spoken": "Die Würde des Menschen is' unantastbar.",
+   "english": "Human dignity is inviolable.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "society"
+  },
+  {
+   "id": "de-c2-083",
+   "book": "Erinnerung ist Verantwortung.",
+   "spoken": "Erinnerung is' Verantwortung.",
+   "english": "Remembrance is responsibility.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "society"
+  },
+  {
+   "id": "de-c2-084",
+   "book": "Die Demokratie muss sich wehrhaft zeigen.",
+   "spoken": "Die Demokratie muss sich wehrhaft zeigen.",
+   "english": "Democracy must show itself capable of defending itself.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "society"
+  },
+  {
+   "id": "de-c2-085",
+   "book": "Die Geschichte wiederholt sich nicht, aber sie reimt sich.",
+   "spoken": "Die Geschichte wiederholt sich nich', aber sie reimt sich.",
+   "english": "History does not repeat itself, but it rhymes.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "society"
+  },
+  {
+   "id": "de-c2-086",
+   "book": "Wer Mauern baut, erntet Mauern.",
+   "spoken": "Wer Mauern baut, erntet Mauern.",
+   "english": "Who builds walls harvests walls.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "society"
+  },
+  {
+   "id": "de-c2-087",
+   "book": "Wer die Vergangenheit nicht kennt, ist verurteilt, sie zu wiederholen.",
+   "spoken": "Wer die Vergangenheit nich' kennt, is' verurteilt, sie zu wiederholen.",
+   "english": "Those who do not know the past are condemned to repeat it.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "society"
+  },
+  {
+   "id": "de-c2-088",
+   "book": "Gewalt ist kein Mittel der Politik.",
+   "spoken": "Gewalt is' kein Mittel der Politik.",
+   "english": "Violence is not a means of politics.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "society"
+  },
+  {
+   "id": "de-c2-089",
+   "book": "Rechtsstaatlichkeit ist nicht verhandelbar.",
+   "spoken": "Rechtsstaatlichkeit is' nich' verhandelbar.",
+   "english": "The rule of law is non-negotiable.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "society"
+  },
+  {
+   "id": "de-c2-090",
+   "book": "Brücken bauen statt Mauern.",
+   "spoken": "Brücken bauen statt Mauern.",
+   "english": "Build bridges instead of walls.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "society"
+  },
+  {
+   "id": "de-c2-091",
+   "book": "Eigentum verpflichtet.",
+   "spoken": "Eigentum verpflichtet.",
+   "english": "Property entails obligations.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "society"
+  },
+  {
+   "id": "de-c2-092",
+   "book": "Alle Menschen sind vor dem Gesetz gleich.",
+   "spoken": "Alle Menschen sind vor dem Gesetz gleich.",
+   "english": "All people are equal before the law.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "society"
+  },
+  {
+   "id": "de-c2-093",
+   "book": "Freiheit braucht Verantwortung.",
+   "spoken": "Freiheit braucht doch Verantwortung.",
+   "english": "Freedom needs responsibility.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "society"
+  },
+  {
+   "id": "de-c2-094",
+   "book": "Solidarität ist keine Einbahnstraße.",
+   "spoken": "Solidarität is' keine Einbahnstraße.",
+   "english": "Solidarity is not a one-way street.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "society"
+  },
+  {
+   "id": "de-c2-095",
+   "book": "Meinungsfreiheit ist kein Freibrief für Hetze.",
+   "spoken": "Meinungsfreiheit is' kein Freibrief für Hetze.",
+   "english": "Freedom of opinion is no licence for hate speech.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "society"
+  },
+  {
+   "id": "de-c2-096",
+   "book": "Dialog ist der einzige Weg.",
+   "spoken": "Dialog is' der einzige Weg.",
+   "english": "Dialogue is the only way.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "society"
+  },
+  {
+   "id": "de-c2-097",
+   "book": "Demokratie lebt vom Mitmachen.",
+   "spoken": "Demokratie lebt eben vom Mitmachen.",
+   "english": "Democracy lives from participation.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "society"
+  },
+  {
+   "id": "de-c2-098",
+   "book": "Vielfalt ist eine Stärke.",
+   "spoken": "Vielfalt is' 'ne Stärke.",
+   "english": "Diversity is a strength.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "society"
+  },
+  {
+   "id": "de-c2-099",
+   "book": "Gerechtigkeit braucht einen langen Atem.",
+   "spoken": "Gerechtigkeit braucht ja 'nen langen Atem.",
+   "english": "Justice needs staying power.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "society"
+  },
+  {
+   "id": "de-c2-100",
+   "book": "Die Freiheit des Einzelnen endet, wo die des anderen beginnt.",
+   "spoken": "Die Freiheit des Einzelnen endet, wo die des anderen beginnt.",
+   "english": "One person's freedom ends where another's begins.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "society"
+  },
+  {
+   "id": "de-c2-101",
+   "book": "Nur die Ruhe bewahren.",
+   "spoken": "Nur die Ruhe bewahren.",
+   "english": "Just keep calm.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "particles"
+  },
+  {
+   "id": "de-c2-102",
+   "book": "Kopf hoch und durch.",
+   "spoken": "Kopf hoch und durch.",
+   "english": "Head up and through.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "particles"
+  },
+  {
+   "id": "de-c2-103",
+   "book": "Das gehört dazu.",
+   "spoken": "Das gehört dazu.",
+   "english": "That's part of it.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "particles"
+  },
+  {
+   "id": "de-c2-104",
+   "book": "Da muss man durch.",
+   "spoken": "Da muss halt man durch.",
+   "english": "You have to go through that.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "particles"
+  },
+  {
+   "id": "de-c2-105",
+   "book": "Zähne zusammenbeißen und durch.",
+   "spoken": "Zähne zusammenbeißen und durch.",
+   "english": "Grit your teeth and get through it.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "particles"
+  },
+  {
+   "id": "de-c2-106",
+   "book": "Jetzt mal langsam.",
+   "spoken": "Jetzt mal langsam.",
+   "english": "Now slow down.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "particles"
+  },
+  {
+   "id": "de-c2-107",
+   "book": "Reden ist Silber, Schweigen ist Gold.",
+   "spoken": "Reden is' Silber, Schweigen is' Gold.",
+   "english": "Speech is silver, silence is golden.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "particles"
+  },
+  {
+   "id": "de-c2-108",
+   "book": "Halb so wild.",
+   "spoken": "Halb so wild.",
+   "english": "Not that bad.",
+   "register": "casual",
+   "examSafe": false,
+   "level": "C2",
+   "theme": "particles"
+  },
+  {
+   "id": "de-c2-109",
+   "book": "Na, das ist ja was.",
+   "spoken": "Na, das is' ja was.",
+   "english": "Well, that's something.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "particles"
+  },
+  {
+   "id": "de-c2-110",
+   "book": "Das wollen wir doch mal sehen.",
+   "spoken": "Das wollen wir doch mal sehen.",
+   "english": "We'll see about that.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "particles"
+  },
+  {
+   "id": "de-c2-111",
+   "book": "Das wäre ja gelacht.",
+   "spoken": "Das wäre ja gelacht.",
+   "english": "That would be a laugh.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "particles"
+  },
+  {
+   "id": "de-c2-112",
+   "book": "In der Kürze liegt die Würze.",
+   "spoken": "In der Kürze liegt doch die Würze.",
+   "english": "Brevity is the soul of wit.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "particles"
+  },
+  {
+   "id": "de-c2-113",
+   "book": "Immer mit der Ruhe.",
+   "spoken": "Immer mit der Ruhe.",
+   "english": "Keep calm.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "particles"
+  },
+  {
+   "id": "de-c2-114",
+   "book": "Hunde, die bellen, beißen nicht.",
+   "spoken": "Hunde, die bellen, beißen nich'.",
+   "english": "Dogs that bark don't bite.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "particles"
+  },
+  {
+   "id": "de-c2-115",
+   "book": "Bellende Hunde beißen nicht.",
+   "spoken": "Bellende Hunde beißen nich'.",
+   "english": "Barking dogs don't bite.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "particles"
+  },
+  {
+   "id": "de-c2-116",
+   "book": "Wollen wir doch mal sehen.",
+   "spoken": "Wollen wir doch mal sehen.",
+   "english": "Let's just see.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "particles"
+  },
+  {
+   "id": "de-c2-117",
+   "book": "Das Leben ist kein Ponyhof.",
+   "spoken": "Das Leben is' kein Ponyhof.",
+   "english": "Life is not a pony farm.",
+   "register": "casual",
+   "examSafe": false,
+   "level": "C2",
+   "theme": "particles"
+  },
+  {
+   "id": "de-c2-118",
+   "book": "Stille Wasser sind tief.",
+   "spoken": "Stille Wasser sind eben tief.",
+   "english": "Still waters run deep.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "particles"
+  },
+  {
+   "id": "de-c2-119",
+   "book": "Das ist ja allerhand.",
+   "spoken": "Das is' ja allerhand.",
+   "english": "That's quite something.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "particles"
+  },
+  {
+   "id": "de-c2-120",
+   "book": "Alles halb so schlimm.",
+   "spoken": "Alles halb so schlimm.",
+   "english": "All not that bad.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "particles"
+  },
+  {
+   "id": "de-c2-121",
+   "book": "Wird schon wieder.",
+   "spoken": "Wird schon wieder.",
+   "english": "It'll be alright again.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "particles"
+  },
+  {
+   "id": "de-c2-122",
+   "book": "Wer schweigt, stimmt zu.",
+   "spoken": "Wer schweigt, stimmt zu.",
+   "english": "Silence gives consent.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "particles"
+  },
+  {
+   "id": "de-c2-123",
+   "book": "Augen zu und durch.",
+   "spoken": "Augen zu und durch.",
+   "english": "Close your eyes and get through it.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "particles"
+  },
+  {
+   "id": "de-c2-124",
+   "book": "Man kann nicht alles haben.",
+   "spoken": "Man kann ja nich' alles haben.",
+   "english": "You can't have everything.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "particles"
+  },
+  {
+   "id": "de-c2-125",
+   "book": "So ist das Leben eben.",
+   "spoken": "So is' das Leben eben.",
+   "english": "That's life.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "particles"
+  },
+  {
+   "id": "de-c2-126",
+   "book": "Geschrieben steht viel.",
+   "spoken": "Geschrieben steht halt viel.",
+   "english": "Much is written.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "culture"
+  },
+  {
+   "id": "de-c2-127",
+   "book": "Der Ball ist rund.",
+   "spoken": "Der Ball is' rund.",
+   "english": "The ball is round.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "culture"
+  },
+  {
+   "id": "de-c2-128",
+   "book": "Jeder nach seiner Fasson.",
+   "spoken": "Jeder nach seiner Fasson.",
+   "english": "Everyone in their own way.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "culture"
+  },
+  {
+   "id": "de-c2-129",
+   "book": "Ohne Musik wäre das Leben ein Irrtum.",
+   "spoken": "Ohne Musik wäre das Leben ein Irrtum.",
+   "english": "Without music life would be a mistake.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "culture"
+  },
+  {
+   "id": "de-c2-130",
+   "book": "Über Geschmack lässt sich nicht streiten.",
+   "spoken": "Über Geschmack lässt sich nich' streiten.",
+   "english": "There is no accounting for taste.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "culture"
+  },
+  {
+   "id": "de-c2-131",
+   "book": "Musik ist die Sprache der Seele.",
+   "spoken": "Musik is' die Sprache der Seele.",
+   "english": "Music is the language of the soul.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "culture"
+  },
+  {
+   "id": "de-c2-132",
+   "book": "Die Welt ist eine Bühne.",
+   "spoken": "Die Welt is' 'ne Bühne.",
+   "english": "The world is a stage.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "culture"
+  },
+  {
+   "id": "de-c2-133",
+   "book": "Alles nur Theater.",
+   "spoken": "Alles nur Theater.",
+   "english": "It's all just theatre.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "culture"
+  },
+  {
+   "id": "de-c2-134",
+   "book": "Papier ist geduldig.",
+   "spoken": "Papier is' geduldig.",
+   "english": "Paper is patient.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "culture"
+  },
+  {
+   "id": "de-c2-135",
+   "book": "Bücher sind fliegende Teppiche ins Reich der Fantasie.",
+   "spoken": "Bücher sind doch fliegende Teppiche ins Reich der Fantasie.",
+   "english": "Books are flying carpets into the realm of imagination.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "culture"
+  },
+  {
+   "id": "de-c2-136",
+   "book": "Kunst ist, was man daraus macht.",
+   "spoken": "Kunst is', was man draus macht eben.",
+   "english": "Art is what you make of it.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "culture"
+  },
+  {
+   "id": "de-c2-137",
+   "book": "Wo man singt, da lass dich ruhig nieder.",
+   "spoken": "Wo man singt, da lass dich ruhig nieder.",
+   "english": "Where people sing, settle down calmly.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "culture"
+  },
+  {
+   "id": "de-c2-138",
+   "book": "Das Runde muss ins Eckige.",
+   "spoken": "Das Runde muss ja ins Eckige.",
+   "english": "The round thing must go into the square thing.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "culture"
+  },
+  {
+   "id": "de-c2-139",
+   "book": "Das ist Geschmackssache.",
+   "spoken": "Das is' Geschmackssache.",
+   "english": "That is a matter of taste.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "culture"
+  },
+  {
+   "id": "de-c2-140",
+   "book": "Wer schreibt, der bleibt.",
+   "spoken": "Wer schreibt, der bleibt halt.",
+   "english": "Who writes, remains.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "culture"
+  },
+  {
+   "id": "de-c2-141",
+   "book": "Leben und leben lassen.",
+   "spoken": "Leben und leben lassen.",
+   "english": "Live and let live.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "culture"
+  },
+  {
+   "id": "de-c2-142",
+   "book": "Über Geschmack lässt sich bekanntlich streiten.",
+   "spoken": "Über Geschmack lässt sich bekanntlich streiten.",
+   "english": "Taste is famously debatable.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "culture"
+  },
+  {
+   "id": "de-c2-143",
+   "book": "Vorhang auf.",
+   "spoken": "Vorhang auf.",
+   "english": "Curtain up.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "culture"
+  },
+  {
+   "id": "de-c2-144",
+   "book": "Man muss die Feste feiern, wie sie fallen.",
+   "spoken": "Man muss doch die Feste feiern, wie sie fallen.",
+   "english": "You must celebrate festivals as they come.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "culture"
+  },
+  {
+   "id": "de-c2-145",
+   "book": "Ganz großes Kino.",
+   "spoken": "Ganz großes Kino.",
+   "english": "Really great cinema.",
+   "register": "casual",
+   "examSafe": false,
+   "level": "C2",
+   "theme": "culture"
+  },
+  {
+   "id": "de-c2-146",
+   "book": "Entscheidend ist auf dem Platz.",
+   "spoken": "Entscheidend is' auf dem Platz.",
+   "english": "What matters is on the pitch.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "culture"
+  },
+  {
+   "id": "de-c2-147",
+   "book": "Film ab.",
+   "spoken": "Film ab.",
+   "english": "Roll film.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "culture"
+  },
+  {
+   "id": "de-c2-148",
+   "book": "Theater ist die Welt im Kleinen.",
+   "spoken": "Theater is' die Welt im Kleinen.",
+   "english": "Theatre is the world in miniature.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "culture"
+  },
+  {
+   "id": "de-c2-149",
+   "book": "Vorhang zu, alle Fragen offen.",
+   "spoken": "Vorhang zu, alle Fragen offen.",
+   "english": "Curtain down, all questions open.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "culture"
+  },
+  {
+   "id": "de-c2-150",
+   "book": "Das war großes Kino.",
+   "spoken": "Das war eben großes Kino.",
+   "english": "That was great cinema.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C2",
+   "theme": "culture"
+  }
+ ]
+}

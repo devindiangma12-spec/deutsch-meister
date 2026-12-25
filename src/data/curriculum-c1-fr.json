@@ -1,0 +1,1943 @@
+[
+ {
+  "slug": "fr-c1-33-literary-subjunctive",
+  "level": "C1",
+  "title": "Reading the classics: the literary subjunctive",
+  "canDo": "I can recognise imperfect and pluperfect subjunctive in literature and formal writing, and know when modern French replaces them.",
+  "story": "In a Lyon bookshop, Léa finds a nineteenth-century novel. Lucas laughs at the strange verb forms, until Léa shows him they are simply the subjunctive in literary dress.",
+  "grammar": {
+   "title": "Subjonctif imparfait et plus-que-parfait (reconnaissance)",
+   "plainEnglish": "Classical French applied strict tense agreement: after a past main verb, the subjunctive also stepped back. Present subjunctive became imperfect subjunctive: Je veux qu'il vienne → Je voulais qu'il vînt. Past subjunctive became pluperfect subjunctive: Je suis content qu'il soit venu → J'étais content qu'il fût venu. Recognition forms: être — que je fusse, que tu fusses, qu'il fût, que nous fussions; avoir — que j'eusse, qu'il eût; regular -er verbs show -asse/-ât (qu'il parlât), -ir verbs -isse/-ît (qu'il finît), -re verbs -usse/-ût (qu'il vendît). The third person singular with its circumflex is the form you will actually meet: bien qu'il fût tard, avant qu'elle partît, pour qu'on le sût. The pluperfect subjunctive also served as a literary conditional past in si-clauses: S'il eût su, il fût venu (= s'il avait su, il serait venu). Cliff bridge 1: you need recognition, not production — modern speech and even most formal writing use present/past subjunctive after past verbs: Je voulais qu'il vienne. Using qu'il vînt in conversation sounds theatrical or ironic. Cliff bridge 2: the circumflex distinguishes subjunctive fût/eût from passé simple fut/eut — one accent carries the mood. Cliff bridge 3: fixed survivals remain: coûte que coûte, vaille que vaille, soit dit en passant, ne fût-ce que (if only).",
+   "examples": [
+    {
+     "target": "Bien qu'il fût tard, elle continua à lire.",
+     "english": "Although it was late, she kept reading. (literary)"
+    },
+    {
+     "target": "Je voulais qu'il vînt nous voir.",
+     "english": "I wanted him to come and see us. (literary)"
+    },
+    {
+     "target": "Avant qu'elle partît, il lui remit la lettre.",
+     "english": "Before she left, he handed her the letter. (literary)"
+    },
+    {
+     "target": "J'étais heureux qu'il fût venu.",
+     "english": "I was happy that he had come. (literary)"
+    },
+    {
+     "target": "S'il eût su la vérité, il eût agi autrement.",
+     "english": "Had he known the truth, he would have acted otherwise. (literary)"
+    },
+    {
+     "target": "Pour qu'on le sût, il répéta son nom.",
+     "english": "So that it would be known, he repeated his name. (literary)"
+    },
+    {
+     "target": "Ne fût-ce que pour une heure, restez.",
+     "english": "If only for an hour, stay."
+    },
+    {
+     "target": "Coûte que coûte, il terminerait son livre.",
+     "english": "Whatever it cost, he would finish his book."
+    },
+    {
+     "target": "Je voulais qu'il vienne nous voir.",
+     "english": "I wanted him to come and see us. (modern)"
+    },
+    {
+     "target": "Bien qu'il soit tard, elle continue à lire.",
+     "english": "Although it is late, she keeps reading. (modern)"
+    }
+   ]
+  },
+  "dialogue": [
+   {
+    "speaker": "Lucas",
+    "target": "Ce roman du dix-neuvième siècle est plein de formes bizarres.",
+    "spoken": "Ce roman du dix-neuvième, il est plein de formes bizarres, en fait.",
+    "english": "This nineteenth-century novel is full of strange forms.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Léa",
+    "target": "Ce n'est pas bizarre, c'est le subjonctif imparfait : 'bien qu'il fût tard'.",
+    "spoken": "C'est pas bizarre, c'est le subjonctif imparfait : « bien qu'il fût tard ».",
+    "english": "It's not strange, it's the imperfect subjunctive: 'although it was late'.",
+    "register": "casual",
+    "examSafe": false
+   },
+   {
+    "speaker": "Lucas",
+    "target": "Donc 'je voulais qu'il vînt' remplace 'je voulais qu'il vienne' ?",
+    "spoken": "Donc « je voulais qu'il vînt », ça remplace « je voulais qu'il vienne », du coup ?",
+    "english": "So 'I wanted him to come' in literary form replaces the modern one?",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Léa",
+    "target": "Exactement. Aujourd'hui, on garde le subjonctif présent, même après un passé.",
+    "spoken": "Exactement. Aujourd'hui, on garde le subjonctif présent, même après un passé, bref.",
+    "english": "Exactly. Today we keep the present subjunctive, even after a past tense.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Lucas",
+    "target": "Et 's'il eût su', c'est comme 's'il avait su' ?",
+    "spoken": "Et « s'il eût su », c'est comme « s'il avait su », quoi ?",
+    "english": "And 'had he known' is like the modern pluperfect?",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Léa",
+    "target": "Oui, avec un conditionnel passé littéraire ensuite : 'il fût venu'.",
+    "spoken": "Ouais, avec un conditionnel passé littéraire ensuite : « il fût venu ».",
+    "english": "Yes, with a literary conditional past after it: 'he would have come'.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Lucas",
+    "target": "Je reconnais les formes, mais je ne les utiliserai pas au bureau.",
+    "spoken": "Je reconnais les formes, mais je les utiliserai pas au bureau.",
+    "english": "I recognise the forms, but I won't use them at the office.",
+    "register": "casual",
+    "examSafe": false
+   },
+   {
+    "speaker": "Léa",
+    "target": "Sauf 'ne fût-ce que' et 'coûte que coûte', qui vivent encore.",
+    "spoken": "Sauf « ne fût-ce que » et « coûte que coûte », qui vivent encore.",
+    "english": "Except 'if only' and 'whatever it costs', which still live.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Lucas",
+    "target": "L'accent circonflexe change tout : 'fut' contre 'fût'.",
+    "spoken": "L'accent circonflexe, il change tout : « fut » contre « fût ».",
+    "english": "The circumflex changes everything: passé simple vs subjunctive.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Léa",
+    "target": "Voilà. Tu lis déjà comme un C1, Lucas.",
+    "spoken": "Voilà. Tu lis déjà comme un C1, Lucas.",
+    "english": "There you go. You already read like a C1, Lucas.",
+    "register": "casual",
+    "examSafe": true
+   }
+  ],
+  "vocabThemes": [
+   "recognition: qu'il fût, qu'il eût, qu'il parlât, qu'il finît, qu'elle partît",
+   "modern replacement: je voulais qu'il vienne, bien qu'il soit tard",
+   "literary conditional: s'il eût su, il fût venu",
+   "survivals: ne fût-ce que, coûte que coûte, vaille que vaille, soit dit en passant",
+   "reading: un roman, le dix-neuvième siècle, un accent circonflexe"
+  ],
+  "mission": "Read a page of a classic novel aloud: underline every literary subjunctive, rewrite each sentence in modern French, and explain one fixed survival (ne fût-ce que / coûte que coûte) in your own words.",
+  "exercises": [
+   {
+    "type": "mcq",
+    "prompt": "'Bien qu'il fût tard' in modern French =",
+    "options": [
+     "Bien qu'il soit tard.",
+     "Bien qu'il était tard hier demain.",
+     "Bien qu'il sera tard."
+    ],
+    "answer": "Bien qu'il soit tard.",
+    "explanation": "Imperfect subjunctive → present subjunctive today."
+   },
+   {
+    "type": "fill",
+    "prompt": "Complete the literary form: Je voulais qu'il ___ nous voir. (venir, subjonctif imparfait)",
+    "answer": "vînt",
+    "explanation": "Venir: qu'il vînt."
+   },
+   {
+    "type": "mcq",
+    "prompt": "'S'il eût su' means:",
+    "options": [
+     "If he knows now",
+     "Had he known",
+     "He will know"
+    ],
+    "answer": "Had he known",
+    "explanation": "Pluperfect subjunctive = literary si + plus-que-parfait."
+   },
+   {
+    "type": "fill",
+    "prompt": "Complete: Ne ___-ce que pour une heure, restez. (être)",
+    "answer": "fût",
+    "explanation": "Fixed phrase: ne fût-ce que."
+   },
+   {
+    "type": "order",
+    "prompt": "Put in order: tard / fût / qu'il / bien",
+    "options": [
+     "tard",
+     "fût",
+     "qu'il",
+     "bien"
+    ],
+    "answer": "Bien qu'il fût tard.",
+    "explanation": "Bien que + subject + fût."
+   },
+   {
+    "type": "nativeChoice",
+    "prompt": "Léa says: « C'est pas bizarre, c'est littéraire. » She means:",
+    "options": [
+     "It is a mistake.",
+     "It is not strange; it is literary style.",
+     "It is modern slang."
+    ],
+    "answer": "It is not strange; it is literary style.",
+    "explanation": "Ne-drop in speech; literary form in the book."
+   },
+   {
+    "type": "mcq",
+    "prompt": "Which form is passé simple, not subjunctive?",
+    "options": [
+     "qu'il fût",
+     "il fut",
+     "qu'il eût"
+    ],
+    "answer": "il fut",
+    "explanation": "Fut without circumflex = passé simple."
+   },
+   {
+    "type": "fill",
+    "prompt": "Complete modern style: Je voulais qu'il ___ . (venir, subjonctif présent)",
+    "answer": "vienne",
+    "explanation": "Modern French keeps present subjunctive."
+   },
+   {
+    "type": "register",
+    "prompt": "Which sentence fits modern formal writing?",
+    "options": [
+     "Je voulais qu'il vînt au bureau.",
+     "Je voulais qu'il vienne au bureau.",
+     "Je voulais, bref, qu'il vienne, quoi."
+    ],
+    "answer": "Je voulais qu'il vienne au bureau.",
+    "explanation": "Literary subjunctive is recognition only."
+   },
+   {
+    "type": "mcq",
+    "prompt": "Coûte que coûte means:",
+    "options": [
+     "cheaply",
+     "whatever it costs",
+     "cost by cost"
+    ],
+    "answer": "whatever it costs",
+    "explanation": "Fixed survival of the old subjunctive."
+   }
+  ]
+ },
+ {
+  "slug": "fr-c1-34-passe-simple",
+  "level": "C1",
+  "title": "The novelist's past: passé simple",
+  "canDo": "I can read passé simple fluently in narrative, distinguish it from imparfait, and recognise its use in history and journalism.",
+  "story": "Léa lends Lucas a historical novel set in old Lyon. Every action lands like a drumbeat — il entra, elle regarda, ils partirent — while the background stays in imparfait.",
+  "grammar": {
+   "title": "Passé simple: reconnaissance et narration littéraire",
+   "plainEnglish": "The passé simple is the written narrative past: complete, detached, closed events in sequence. Recognition endings: -er verbs — je parlai, tu parlas, il parla, nous parlâmes, vous parlâtes, ils parlèrent; -ir/-re verbs in -i: je finis, il finit, ils finirent, je vendis; -u group: je fus, j'eus, je pus, je sus, je voulus, il vint/ils vinrent, il tint, il fit/ils firent, il dit, il vit, il mit, il prit, il écrivit, il lut, il mourut, il naquit, il vécut. In a novel it alternates with imparfait exactly as passé composé does in speech: Il pleuvait (background) quand elle entra (event); soudain, la porte s'ouvrit. The passé antérieur (quand il eut fini, il partit) marks the just-before event in literary style, replacing plus-que-parfait after quand/lorsque/dès que. Cliff bridge 1: never use passé simple in conversation — 'hier, je fus au marché' sounds like a costume; say je suis allé. Its living territory is novels, history, fairy tales, and sometimes formal journalism (Le ministre annonça...). Cliff bridge 2: je fus/j'eus/je vins are the forms to memorise first; third persons carry 90% of reading. Cliff bridge 3: accent traps — il parla (passé simple) vs qu'il parlât (subjunctive), nous parlâmes with circumflex. Reading strategy: translate passé simple as simple past, imparfait as was/-ing background, and keep moving.",
+   "examples": [
+    {
+     "target": "Il entra dans la pièce et regarda autour de lui.",
+     "english": "He entered the room and looked around him."
+    },
+    {
+     "target": "Elle naquit à Lyon en 1820.",
+     "english": "She was born in Lyon in 1820."
+    },
+    {
+     "target": "Quand il eut fini sa lettre, il la relut lentement.",
+     "english": "When he had finished his letter, he reread it slowly."
+    },
+    {
+     "target": "La pluie tombait lorsque le train arriva.",
+     "english": "Rain was falling when the train arrived."
+    },
+    {
+     "target": "Ils partirent à l'aube et marchèrent toute la journée.",
+     "english": "They left at dawn and walked all day."
+    },
+    {
+     "target": "Le roi mourut sans héritier.",
+     "english": "The king died without an heir."
+    },
+    {
+     "target": "Elle prit le livre, l'ouvrit et sourit.",
+     "english": "She took the book, opened it and smiled."
+    },
+    {
+     "target": "Nous visitâmes la vieille ville en silence.",
+     "english": "We visited the old town in silence. (literary)"
+    },
+    {
+     "target": "Il fut surpris par la nouvelle.",
+     "english": "He was surprised by the news."
+    },
+    {
+     "target": "Soudain, la porte s'ouvrit.",
+     "english": "Suddenly, the door opened."
+    }
+   ]
+  },
+  "dialogue": [
+   {
+    "speaker": "Lucas",
+    "target": "Dans ce roman, tout est au passé simple : 'il entra, elle regarda'.",
+    "spoken": "Dans ce roman, tout est au passé simple : « il entra, elle regarda », en fait.",
+    "english": "In this novel, everything is in passé simple: 'he entered, she looked'.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Léa",
+    "target": "C'est le passé de la narration écrite, pas de la conversation.",
+    "spoken": "C'est le passé de la narration écrite, pas de la conversation, du coup.",
+    "english": "It's the past of written narration, not conversation.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Lucas",
+    "target": "Et l'imparfait reste pour le décor : 'il pleuvait quand elle entra'.",
+    "spoken": "Et l'imparfait reste pour le décor : « il pleuvait quand elle entra ».",
+    "english": "And imparfait stays for the setting: 'it was raining when she entered'.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Léa",
+    "target": "Exactement, comme le passé composé à l'oral.",
+    "spoken": "Exactement, comme le passé composé à l'oral, bref.",
+    "english": "Exactly, like passé composé in speech.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Lucas",
+    "target": "Je ne dirai jamais 'hier, je fus au marché', promis.",
+    "spoken": "Je dirai jamais « hier, je fus au marché », promis.",
+    "english": "I'll never say 'yesterday I was at the market' in passé simple, promise.",
+    "register": "casual",
+    "examSafe": false
+   },
+   {
+    "speaker": "Léa",
+    "target": "Sauf pour faire rire. Les contes commencent par 'il était une fois', puis le passé simple arrive.",
+    "spoken": "Sauf pour faire rire. Les contes commencent par « il était une fois », puis le passé simple arrive.",
+    "english": "Except for comic effect. Tales begin 'once upon a time', then passé simple arrives.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Lucas",
+    "target": "'Quand il eut fini' — c'est le passé antérieur, c'est ça ?",
+    "spoken": "« Quand il eut fini », c'est le passé antérieur, c'est ça ?",
+    "english": "'When he had finished' — that's the passé antérieur, right?",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Léa",
+    "target": "Oui, l'événement juste avant, en style littéraire.",
+    "spoken": "Ouais, l'événement juste avant, en style littéraire.",
+    "english": "Yes, the just-before event, in literary style.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Lucas",
+    "target": "Je lis les troisièmes personnes et je continue sans traduire chaque verbe.",
+    "spoken": "Je lis les troisièmes personnes et je continue sans traduire chaque verbe, quoi.",
+    "english": "I read the third persons and keep going without translating every verb.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Léa",
+    "target": "C'est la bonne stratégie de lecture C1.",
+    "spoken": "C'est la bonne stratégie de lecture C1.",
+    "english": "That's the right C1 reading strategy.",
+    "register": "casual",
+    "examSafe": true
+   }
+  ],
+  "vocabThemes": [
+   "-er endings: je parlai, il parla, nous parlâmes, ils parlèrent",
+   "key irregulars: il fut, il eut, il vint, il fit, il dit, il vit, il prit, il mourut, il naquit",
+   "background vs event: il pleuvait / elle entra",
+   "passé antérieur: quand il eut fini, il partit",
+   "territory: romans, contes, histoire, journalisme formel"
+  ],
+  "mission": "Read two pages of a novel or tale: highlight passé simple events and imparfait background in two colours, retell the passage orally in passé composé, and note five irregular third-person forms.",
+  "exercises": [
+   {
+    "type": "mcq",
+    "prompt": "'Il entra' in spoken French =",
+    "options": [
+     "Il est entré.",
+     "Il entrera hier.",
+     "Il entre hier."
+    ],
+    "answer": "Il est entré.",
+    "explanation": "Passé simple → passé composé in speech."
+   },
+   {
+    "type": "fill",
+    "prompt": "Complete: Elle ___ à Lyon en 1820. (naître, passé simple)",
+    "answer": "naquit",
+    "explanation": "Naître: elle naquit."
+   },
+   {
+    "type": "mcq",
+    "prompt": "Background in a novel: Il ___ quand elle entra.",
+    "options": [
+     "pleuvait",
+     "plut demain",
+     "pleuvra"
+    ],
+    "answer": "pleuvait",
+    "explanation": "Imparfait background, passé simple event."
+   },
+   {
+    "type": "fill",
+    "prompt": "Complete: Quand il ___ fini, il partit. (avoir, passé antérieur)",
+    "answer": "eut",
+    "explanation": "Passé antérieur: il eut fini."
+   },
+   {
+    "type": "order",
+    "prompt": "Put in order: porte / soudain / s'ouvrit / la",
+    "options": [
+     "porte",
+     "soudain",
+     "s'ouvrit",
+     "la"
+    ],
+    "answer": "Soudain, la porte s'ouvrit.",
+    "explanation": "Soudain + subject + passé simple."
+   },
+   {
+    "type": "nativeChoice",
+    "prompt": "Lucas says: « Je dirai jamais 'je fus au marché'. » He means:",
+    "options": [
+     "He will say it daily.",
+     "He will never use passé simple in conversation.",
+     "He hates markets."
+    ],
+    "answer": "He will never use passé simple in conversation.",
+    "explanation": "Ne-drop; passé simple is written narration."
+   },
+   {
+    "type": "mcq",
+    "prompt": "Ils ___ à l'aube. (partir, passé simple)",
+    "options": [
+     "partirent",
+     "partaient demain",
+     "partiront hier"
+    ],
+    "answer": "partirent",
+    "explanation": "Partir: ils partirent."
+   },
+   {
+    "type": "fill",
+    "prompt": "Complete: Le roi ___ sans héritier. (mourir, passé simple)",
+    "answer": "mourut",
+    "explanation": "Mourir: il mourut."
+   },
+   {
+    "type": "register",
+    "prompt": "Which sentence fits conversation?",
+    "options": [
+     "Hier, je fus au marché.",
+     "Hier, je suis allé au marché.",
+     "Hier, je fusse au marché."
+    ],
+    "answer": "Hier, je suis allé au marché.",
+    "explanation": "Passé composé in speech."
+   },
+   {
+    "type": "mcq",
+    "prompt": "Il parla vs qu'il parlât: the circumflex marks:",
+    "options": [
+     "future",
+     "subjunctive",
+     "plural"
+    ],
+    "answer": "subjunctive",
+    "explanation": "Parlât with circumflex = imperfect subjunctive."
+   }
+  ]
+ },
+ {
+  "slug": "fr-c1-35-formal-style",
+  "level": "C1",
+  "title": "Elevated style: inversion, expletive ne and formal syntax",
+  "canDo": "I can write in a sustained formal register and recognise inversion, expletive ne, and literary connectors without overusing them.",
+  "story": "Léa drafts a formal letter to a Lyon cultural foundation. Lucas compares it with his casual message and discovers a whole second grammar of politeness.",
+  "grammar": {
+   "title": "Style soutenu: inversion, ne explétif, connecteurs littéraires",
+   "plainEnglish": "Formal French rearranges the sentence. Inversion after fronted adverbs: Ainsi avons-nous décidé..., Peut-être viendra-t-il, Sans doute faut-il agir, À peine était-il arrivé que...; also in relative and reported clauses: la décision qu'a prise le conseil, dit-elle. The ne explétif appears after verbs of fearing, doubt in formal style, avant que, à moins que, de peur que: Je crains qu'il ne soit trop tard; Pars avant qu'il ne pleuve — this ne does not negate; real negation adds pas/plus/jamais. Literary connectors replace everyday ones: néanmoins (however), toutefois, or (now, introducing a new fact in an argument), en outre, par ailleurs, dès lors, de ce fait, en définitive, somme toute. Formal verb choices: effectuer, procéder à, s'avérer, il convient de, il importe de, veiller à, se voir contraint de. Pronoun and article precision: ledit, ladite (the said), celui-ci/celui-là for the latter/former. Cliff bridge 1: sustained style is a register, not 'better French' — in a café it sounds ironic; match it to letters, essays, speeches. Cliff bridge 2: peut-être que + normal order is spoken; peut-être + inversion is written. Cliff bridge 3: ne explétif after avant que is optional in modern usage but expected in DALF-level writing; never add pas after it unless you mean real negation. Euphonic -t- appears in inversion: viendra-t-il, a-t-elle dit.",
+   "examples": [
+    {
+     "target": "Ainsi avons-nous décidé de reporter la réunion.",
+     "english": "Thus we have decided to postpone the meeting."
+    },
+    {
+     "target": "Peut-être le conseil acceptera-t-il notre proposition.",
+     "english": "Perhaps the council will accept our proposal."
+    },
+    {
+     "target": "Je crains qu'il ne soit trop tard.",
+     "english": "I fear it may be too late. (expletive ne)"
+    },
+    {
+     "target": "Partez avant qu'il ne pleuve.",
+     "english": "Leave before it rains. (expletive ne)"
+    },
+    {
+     "target": "Néanmoins, le projet mérite d'être défendu.",
+     "english": "Nevertheless, the project deserves to be defended."
+    },
+    {
+     "target": "Il convient de vérifier les chiffres avant publication.",
+     "english": "It is advisable to check the figures before publication."
+    },
+    {
+     "target": "La décision qu'a prise le conseil surprend les habitants.",
+     "english": "The decision the council took surprises residents."
+    },
+    {
+     "target": "Or, les faits contredisent cette version.",
+     "english": "Now, the facts contradict this version."
+    },
+    {
+     "target": "Elle s'est vue contrainte de démissionner.",
+     "english": "She found herself forced to resign."
+    },
+    {
+     "target": "Somme toute, le bilan reste positif.",
+     "english": "All in all, the assessment remains positive."
+    }
+   ]
+  },
+  "dialogue": [
+   {
+    "speaker": "Lucas",
+    "target": "Ta lettre à la fondation sonne très différente de mon message.",
+    "spoken": "Ta lettre à la fondation, elle sonne très différente de mon message, en fait.",
+    "english": "Your letter to the foundation sounds very different from my message.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Léa",
+    "target": "C'est le style soutenu : inversion, connecteurs littéraires, verbes précis.",
+    "spoken": "C'est le style soutenu : inversion, connecteurs littéraires, verbes précis, du coup.",
+    "english": "It's elevated style: inversion, literary connectors, precise verbs.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Lucas",
+    "target": "'Ainsi avons-nous décidé' — je n'écrirais jamais ça à un ami.",
+    "spoken": "« Ainsi avons-nous décidé », j'écrirais jamais ça à un ami.",
+    "english": "'Thus have we decided' — I'd never write that to a friend.",
+    "register": "casual",
+    "examSafe": false
+   },
+   {
+    "speaker": "Léa",
+    "target": "Et 'je crains qu'il ne soit trop tard' contient un ne qui ne nie pas.",
+    "spoken": "Et « je crains qu'il ne soit trop tard » contient un ne qui nie pas.",
+    "english": "And 'I fear it may be too late' contains a ne that doesn't negate.",
+    "register": "casual",
+    "examSafe": false
+   },
+   {
+    "speaker": "Lucas",
+    "target": "Le ne explétif, après craindre et avant que.",
+    "spoken": "Le ne explétif, après craindre et avant que, bref.",
+    "english": "Expletive ne, after fearing and before.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Léa",
+    "target": "Exactement. Néanmoins, il faut l'utiliser avec mesure.",
+    "spoken": "Exactement. Néanmoins, il faut l'utiliser avec mesure, quoi.",
+    "english": "Exactly. Nevertheless, it must be used with restraint.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Lucas",
+    "target": "Sinon, on sonne comme un discours du dix-neuvième siècle.",
+    "spoken": "Sinon, on sonne comme un discours du dix-neuvième siècle.",
+    "english": "Otherwise we sound like a nineteenth-century speech.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Léa",
+    "target": "Il convient de choisir le registre selon le destinataire.",
+    "spoken": "Il convient de choisir le registre selon le destinataire.",
+    "english": "One should choose the register according to the recipient.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Lucas",
+    "target": "À la fondation, soutenu ; entre nous, naturel.",
+    "spoken": "À la fondation, soutenu ; entre nous, naturel.",
+    "english": "To the foundation, formal; between us, natural.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Léa",
+    "target": "Somme toute, tu as compris l'essentiel du C1.",
+    "spoken": "Somme toute, t'as compris l'essentiel du C1.",
+    "english": "All in all, you've understood the essence of C1.",
+    "register": "casual",
+    "examSafe": true
+   }
+  ],
+  "vocabThemes": [
+   "inversion: ainsi avons-nous, peut-être viendra-t-il, dit-elle",
+   "ne explétif: je crains qu'il ne..., avant qu'il ne..., de peur que",
+   "connectors: néanmoins, toutefois, or, dès lors, en définitive, somme toute",
+   "formal verbs: il convient de, il importe de, s'avérer, se voir contraint de",
+   "precision: ledit/ladite, celui-ci/celui-là"
+  ],
+  "mission": "Write the same request twice: a casual message to a friend and a formal letter with one inversion, one néanmoins/or, one il convient de and one expletive ne. Read both aloud and name every register change.",
+  "exercises": [
+   {
+    "type": "mcq",
+    "prompt": "Formal inversion: Ainsi ___ décidé.",
+    "options": [
+     "nous avons",
+     "avons-nous",
+     "nous déciderons hier"
+    ],
+    "answer": "avons-nous",
+    "explanation": "Ainsi + inversion in formal style."
+   },
+   {
+    "type": "fill",
+    "prompt": "Complete: Je crains qu'il ___ soit trop tard. (expletive ne)",
+    "answer": "ne",
+    "explanation": "Expletive ne after craindre que."
+   },
+   {
+    "type": "mcq",
+    "prompt": "Néanmoins means:",
+    "options": [
+     "therefore",
+     "nevertheless",
+     "in other words"
+    ],
+    "answer": "nevertheless",
+    "explanation": "Literary connector of opposition."
+   },
+   {
+    "type": "fill",
+    "prompt": "Complete: Peut-être viendra-___-il demain ? (euphonic letter)",
+    "answer": "t",
+    "explanation": "Euphonic -t-: viendra-t-il."
+   },
+   {
+    "type": "order",
+    "prompt": "Put in order: de / convient / il / vérifier / chiffres / les",
+    "options": [
+     "de",
+     "convient",
+     "il",
+     "vérifier",
+     "chiffres",
+     "les"
+    ],
+    "answer": "Il convient de vérifier les chiffres.",
+    "explanation": "Il convient de + infinitive."
+   },
+   {
+    "type": "nativeChoice",
+    "prompt": "Lucas says: « J'écrirais jamais ça à un ami. » He means:",
+    "options": [
+     "He writes it daily.",
+     "He would never write that to a friend.",
+     "He has no friends."
+    ],
+    "answer": "He would never write that to a friend.",
+    "explanation": "Ne-drop; register awareness."
+   },
+   {
+    "type": "mcq",
+    "prompt": "Or, les faits contredisent... Or introduces:",
+    "options": [
+     "a new fact in the argument",
+     "a negation",
+     "a question"
+    ],
+    "answer": "a new fact in the argument",
+    "explanation": "Or = now/yet, argumentative pivot."
+   },
+   {
+    "type": "fill",
+    "prompt": "Complete: Elle s'est vue ___ de démissionner. (contraint, feminine)",
+    "answer": "contrainte",
+    "explanation": "Se voir contraint(e) de + infinitive."
+   },
+   {
+    "type": "register",
+    "prompt": "Which sentence fits a formal letter?",
+    "options": [
+     "Du coup, on reporte, quoi.",
+     "Ainsi avons-nous décidé de reporter la réunion.",
+     "Bref, on verra."
+    ],
+    "answer": "Ainsi avons-nous décidé de reporter la réunion.",
+    "explanation": "Inversion and formal lexicon."
+   },
+   {
+    "type": "mcq",
+    "prompt": "Expletive ne appears after:",
+    "options": [
+     "parce que",
+     "avant que",
+     "donc"
+    ],
+    "answer": "avant que",
+    "explanation": "Avant que + (ne) + subjunctive."
+   }
+  ]
+ },
+ {
+  "slug": "fr-c1-36-advanced-argumentation",
+  "level": "C1",
+  "title": "Advanced argumentation: thesis, refutation, synthesis",
+  "canDo": "I can build a dialectical argument, refute objections fairly, qualify claims, and synthesise opposing sources.",
+  "story": "Léa prepares a DALF-style essay on artificial intelligence at work in Lyon offices. Lucas plays devil's advocate so every objection gets answered.",
+  "grammar": {
+   "title": "Argumentation avancée: thèse, antithèse, synthèse, réfutation",
+   "plainEnglish": "C1 argumentation is dialectical: present a thesis, confront it with a serious antithesis, then synthesise rather than merely conclude. Moves: problématiser (Dans quelle mesure...? — to what extent), annoncer le plan (Nous verrons d'abord... avant d'examiner...), concéder sans céder (S'il est vrai que..., il n'en demeure pas moins que...), réfuter (Cet argument ne tient pas compte de...; Encore faut-il prouver que...), nuancer (dans une certaine mesure, à condition de, sous réserve de, sauf à considérer que), illustrer (À titre d'exemple, prenons le cas de...), généraliser prudemment (Il semble que + subjunctive for doubt vs Il semble que + indicative for likelihood — a famous nuance: Il semble qu'il vienne = maybe; Il semble qu'il vient = evidence suggests). Hedging verbs: tendre à, risquer de, être susceptible de, paraître. Rhetorical questions and reformulation guide the reader: Autrement dit, la question n'est pas de savoir si..., mais comment... Cliff bridge 1: a concession is not a surrender — certes... mais must land on your side. Cliff bridge 2: examples prove nothing alone; link each example back to the claim (Ce cas montre que...). Cliff bridge 3: synthesis is a new position, not a summary: Ni rejet ni adoption aveugle: un encadrement. In speech the same moves shrink: c'est vrai que... sauf que... au fond...",
+   "examples": [
+    {
+     "target": "Dans quelle mesure l'intelligence artificielle transforme-t-elle le travail ?",
+     "english": "To what extent is artificial intelligence transforming work?"
+    },
+    {
+     "target": "S'il est vrai que les tâches répétitives disparaissent, il n'en demeure pas moins que de nouveaux métiers émergent.",
+     "english": "While repetitive tasks are disappearing, new jobs are nonetheless emerging."
+    },
+    {
+     "target": "Cet argument ne tient pas compte des petites entreprises.",
+     "english": "This argument does not take small businesses into account."
+    },
+    {
+     "target": "Encore faut-il prouver que ces gains profitent à tous.",
+     "english": "It still remains to be proved that these gains benefit everyone."
+    },
+    {
+     "target": "À titre d'exemple, prenons le cas d'un cabinet lyonnais.",
+     "english": "By way of example, let us take the case of a Lyon firm."
+    },
+    {
+     "target": "Il semble qu'il vienne demain, mais rien n'est certain.",
+     "english": "It seems he may come tomorrow, but nothing is certain. (subjunctive = doubt)"
+    },
+    {
+     "target": "Il semble qu'il vient, car sa voiture est là.",
+     "english": "It seems he is coming, because his car is there. (indicative = evidence)"
+    },
+    {
+     "target": "La question n'est pas de savoir si l'outil s'imposera, mais comment l'encadrer.",
+     "english": "The question is not whether the tool will prevail, but how to frame it."
+    },
+    {
+     "target": "Ni rejet ni adoption aveugle : un encadrement s'impose.",
+     "english": "Neither rejection nor blind adoption: a framework is needed."
+    },
+    {
+     "target": "Dans une certaine mesure, la crainte des salariés est légitime.",
+     "english": "To a certain extent, employees' fear is legitimate."
+    }
+   ]
+  },
+  "dialogue": [
+   {
+    "speaker": "Lucas",
+    "target": "Pour ton essai, je joue l'avocat du diable : l'IA va détruire tous les emplois.",
+    "spoken": "Pour ton essai, je joue l'avocat du diable : l'IA va détruire tous les emplois, en fait.",
+    "english": "For your essay, I'll play devil's advocate: AI will destroy all jobs.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Léa",
+    "target": "S'il est vrai que certaines tâches disparaissent, de nouveaux métiers émergent.",
+    "spoken": "S'il est vrai que certaines tâches disparaissent, de nouveaux métiers émergent, du coup.",
+    "english": "While some tasks disappear, new jobs emerge.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Lucas",
+    "target": "Encore faut-il prouver que ces métiers seront accessibles à tous.",
+    "spoken": "Encore faut-il prouver que ces métiers seront accessibles à tous, bref.",
+    "english": "It still remains to be proved those jobs will be accessible to everyone.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Léa",
+    "target": "Ton objection est juste, mais elle ne tient pas compte de la formation.",
+    "spoken": "Ton objection est juste, mais elle tient pas compte de la formation.",
+    "english": "Your objection is fair, but it ignores training.",
+    "register": "casual",
+    "examSafe": false
+   },
+   {
+    "speaker": "Lucas",
+    "target": "Dans quelle mesure les entreprises lyonnaises formeront-elles leurs salariés ?",
+    "spoken": "Dans quelle mesure les boîtes lyonnaises formeront leurs salariés, quoi ?",
+    "english": "To what extent will Lyon companies train their employees?",
+    "register": "casual",
+    "examSafe": false
+   },
+   {
+    "speaker": "Léa",
+    "target": "À titre d'exemple, mon cabinet a formé toute l'équipe en trois mois.",
+    "spoken": "À titre d'exemple, mon cabinet a formé toute l'équipe en trois mois.",
+    "english": "By way of example, my firm trained the whole team in three months.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Lucas",
+    "target": "Un exemple ne prouve pas tout, tu le sais.",
+    "spoken": "Un exemple prouve pas tout, tu le sais.",
+    "english": "One example doesn't prove everything, you know.",
+    "register": "casual",
+    "examSafe": false
+   },
+   {
+    "speaker": "Léa",
+    "target": "Bien sûr. Ce cas montre seulement qu'une transition est possible.",
+    "spoken": "Bien sûr. Ce cas montre seulement qu'une transition est possible.",
+    "english": "Of course. This case only shows a transition is possible.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Lucas",
+    "target": "Donc ni rejet ni adoption aveugle ?",
+    "spoken": "Donc ni rejet ni adoption aveugle ?",
+    "english": "So neither rejection nor blind adoption?",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Léa",
+    "target": "Exactement : un encadrement, dans une certaine mesure négocié.",
+    "spoken": "Exactement : un encadrement, dans une certaine mesure négocié.",
+    "english": "Exactly: a framework, negotiated to a certain extent.",
+    "register": "casual",
+    "examSafe": true
+   }
+  ],
+  "vocabThemes": [
+   "problematising: dans quelle mesure, la question n'est pas de savoir si... mais comment",
+   "concession: s'il est vrai que..., il n'en demeure pas moins que",
+   "refutation: ne pas tenir compte de, encore faut-il prouver que",
+   "hedging: dans une certaine mesure, tendre à, être susceptible de, sous réserve de",
+   "il semble que + subjonctif (doute) / indicatif (indice)"
+  ],
+  "mission": "Write a 300-word dialectical essay: problematise with dans quelle mesure, concede with s'il est vrai que, refute one objection, illustrate with à titre d'exemple linked back to the claim, and synthesise with ni... ni...",
+  "exercises": [
+   {
+    "type": "mcq",
+    "prompt": "Dans quelle mesure...? asks:",
+    "options": [
+     "where",
+     "to what extent",
+     "when"
+    ],
+    "answer": "to what extent",
+    "explanation": "Problematising question."
+   },
+   {
+    "type": "fill",
+    "prompt": "Complete: S'il est vrai que les tâches disparaissent, il n'en demeure pas ___ que des métiers émergent.",
+    "answer": "moins",
+    "explanation": "Fixed: il n'en demeure pas moins que."
+   },
+   {
+    "type": "mcq",
+    "prompt": "Il semble qu'il vienne (subjunctive) signals:",
+    "options": [
+     "certainty",
+     "doubt",
+     "past"
+    ],
+    "answer": "doubt",
+    "explanation": "Subjunctive after il semble que = uncertainty."
+   },
+   {
+    "type": "fill",
+    "prompt": "Complete: Encore faut-il ___ que ces gains profitent à tous. (prouver)",
+    "answer": "prouver",
+    "explanation": "Encore faut-il + infinitive."
+   },
+   {
+    "type": "order",
+    "prompt": "Put in order: rejet / ni / adoption / ni / aveugle",
+    "options": [
+     "rejet",
+     "ni",
+     "adoption",
+     "ni",
+     "aveugle"
+    ],
+    "answer": "Ni rejet ni adoption aveugle.",
+    "explanation": "Ni... ni... synthesis frame."
+   },
+   {
+    "type": "nativeChoice",
+    "prompt": "Lucas says: « Un exemple prouve pas tout. » He means:",
+    "options": [
+     "Examples prove everything.",
+     "One example does not prove everything.",
+     "He hates examples."
+    ],
+    "answer": "One example does not prove everything.",
+    "explanation": "Ne-drop in speech."
+   },
+   {
+    "type": "mcq",
+    "prompt": "Cet argument ne tient pas compte de... means it:",
+    "options": [
+     "ignores something",
+     "counts carefully",
+     "wins"
+    ],
+    "answer": "ignores something",
+    "explanation": "Refutation move."
+   },
+   {
+    "type": "fill",
+    "prompt": "Complete: À titre d'___, prenons un cabinet lyonnais.",
+    "answer": "exemple",
+    "explanation": "À titre d'exemple."
+   },
+   {
+    "type": "register",
+    "prompt": "Which sentence fits a DALF essay?",
+    "options": [
+     "Du coup, l'IA, c'est nul, quoi.",
+     "Dans une certaine mesure, cette crainte est légitime.",
+     "Bref, on verra bien."
+    ],
+    "answer": "Dans une certaine mesure, cette crainte est légitime.",
+    "explanation": "Hedged, formal claim."
+   },
+   {
+    "type": "mcq",
+    "prompt": "A synthesis is:",
+    "options": [
+     "a summary",
+     "a new position beyond thesis/antithesis",
+     "a list of examples"
+    ],
+    "answer": "a new position beyond thesis/antithesis",
+    "explanation": "Dialectical synthesis."
+   }
+  ]
+ },
+ {
+  "slug": "fr-c1-37-implicit-meaning",
+  "level": "C1",
+  "title": "Reading between the lines: implicit meaning",
+  "canDo": "I can identify presupposition, understatement, irony markers and what a speaker implies without saying.",
+  "story": "At a Lyon dinner, Léa's manager praises a report 'for a first attempt'. Lucas hears the compliment; Léa hears everything underneath it.",
+  "grammar": {
+   "title": "Implicite: présupposition, sous-entendu, litote, euphémisme",
+   "plainEnglish": "C1 comprehension is largely implicit. Presupposition: a sentence smuggles facts — Il a encore oublié le dossier presupposes he forgot before; Elle a cessé de fumer presupposes she smoked; C'est Marie qui a appelé presupposes someone called. Understatement (litote): Ce n'est pas mal = it is quite good; Il n'est pas bête = he is clever; Je ne suis pas mécontent = I am pleased. Euphemism softens reality: un demandeur d'emploi, une personne âgée, restructuration for layoffs, il nous a quittés for he died. Implied criticism hides in praise: Pour un débutant, c'est remarquable; C'est un travail... intéressant; Tu as fait de ton mieux. Discourse markers steer interpretation: quand même (protest/concession), au fond, en réalité, soi-disant (allegedly — speaker doubts), prétendument, paraît-il, à en croire... Modal nuance: devoir for probability (Il doit être fatigué = he is probably tired), pouvoir for possibility, avoir beau + infinitive (Il a beau travailler, il n'avance pas = however hard he works). Cliff bridge 1: French politeness often negates the opposite (pas mal, pas faux) where English affirms directly — translate the force, not the words. Cliff bridge 2: soi-disant + noun questions the label itself: un soi-disant expert. Cliff bridge 3: intonation and context decide irony; in writing, quotation marks and adverbs like évidemment, bien sûr can flip meaning.",
+   "examples": [
+    {
+     "target": "Il a encore oublié le dossier.",
+     "english": "He forgot the file again. (presupposes: before too)"
+    },
+    {
+     "target": "Pour un premier essai, ce rapport n'est pas mal.",
+     "english": "For a first attempt, this report is not bad. (litote: quite good)"
+    },
+    {
+     "target": "L'entreprise annonce une restructuration.",
+     "english": "The company announces a restructuring. (euphemism)"
+    },
+    {
+     "target": "Un soi-disant expert a promis des résultats rapides.",
+     "english": "A so-called expert promised quick results."
+    },
+    {
+     "target": "Il doit être épuisé après ce voyage.",
+     "english": "He must be exhausted after that trip. (probability)"
+    },
+    {
+     "target": "Elle a beau travailler, le projet n'avance pas.",
+     "english": "However hard she works, the project does not move forward."
+    },
+    {
+     "target": "C'est un travail... intéressant.",
+     "english": "It is an... interesting piece of work. (implied criticism)"
+    },
+    {
+     "target": "Tu as fait de ton mieux, c'est l'essentiel.",
+     "english": "You did your best, that is what matters. (implied: not enough)"
+    },
+    {
+     "target": "À en croire la presse, l'accord est imminent.",
+     "english": "If the press is to be believed, the deal is imminent."
+    },
+    {
+     "target": "Il n'est pas bête, ton collègue.",
+     "english": "Your colleague is no fool. (litote: clever)"
+    }
+   ]
+  },
+  "dialogue": [
+   {
+    "speaker": "Lucas",
+    "target": "Ton manager a dit que ton rapport n'était pas mal, c'est un compliment, non ?",
+    "spoken": "Ton manager a dit que ton rapport était pas mal, c'est un compliment, non ?",
+    "english": "Your manager said your report wasn't bad — that's a compliment, right?",
+    "register": "casual",
+    "examSafe": false
+   },
+   {
+    "speaker": "Léa",
+    "target": "Pour un premier essai, a-t-il ajouté. Tout est dans le sous-entendu.",
+    "spoken": "« Pour un premier essai », il a ajouté. Tout est dans le sous-entendu, en fait.",
+    "english": "'For a first attempt,' he added. Everything is in the implication.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Lucas",
+    "target": "Ah, la litote plus la restriction... il attendait mieux.",
+    "spoken": "Ah, la litote plus la restriction... il attendait mieux, du coup.",
+    "english": "Ah, understatement plus the restriction... he expected better.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Léa",
+    "target": "Il a encore repoussé la décision, soi-disant par prudence.",
+    "spoken": "Il a encore repoussé la décision, soi-disant par prudence.",
+    "english": "He postponed the decision again, supposedly out of caution.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Lucas",
+    "target": "'Encore' suppose qu'il l'a déjà fait, et 'soi-disant' marque ton doute.",
+    "spoken": "« Encore » suppose qu'il l'a déjà fait, et « soi-disant » marque ton doute, bref.",
+    "english": "'Again' presupposes he did it before, and 'so-called' marks your doubt.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Léa",
+    "target": "Tu lis entre les lignes, maintenant. Il doit être sous pression.",
+    "spoken": "Tu lis entre les lignes, maintenant. Il doit être sous pression.",
+    "english": "You read between the lines now. He must be under pressure.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Lucas",
+    "target": "J'ai beau écouter, je rate parfois l'ironie.",
+    "spoken": "J'ai beau écouter, je rate parfois l'ironie, quoi.",
+    "english": "However hard I listen, I sometimes miss the irony.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Léa",
+    "target": "L'intonation aide. 'Évidemment' peut vouloir dire le contraire.",
+    "spoken": "L'intonation aide. « Évidemment » peut vouloir dire le contraire.",
+    "english": "Intonation helps. 'Obviously' can mean the opposite.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Lucas",
+    "target": "Et 'restructuration' pour ne pas dire licenciements.",
+    "spoken": "Et « restructuration » pour pas dire licenciements.",
+    "english": "And 'restructuring' to avoid saying layoffs.",
+    "register": "casual",
+    "examSafe": false
+   },
+   {
+    "speaker": "Léa",
+    "target": "Voilà l'euphémisme. Le C1, c'est entendre ce qui n'est pas dit.",
+    "spoken": "Voilà l'euphémisme. Le C1, c'est entendre ce qui est pas dit.",
+    "english": "That's euphemism. C1 is hearing what is not said.",
+    "register": "casual",
+    "examSafe": false
+   }
+  ],
+  "vocabThemes": [
+   "presupposition: encore, cesser de, c'est X qui, déjà",
+   "litote: pas mal, pas bête, je ne suis pas mécontent",
+   "euphemism: restructuration, demandeur d'emploi, il nous a quittés",
+   "doubt markers: soi-disant, prétendument, paraît-il, à en croire",
+   "modals: il doit être (probability), avoir beau + infinitif"
+  ],
+  "mission": "Analyse five sentences from news or work: name the presupposition, litote, euphemism or doubt marker in each, and rewrite what the speaker really implies in plain French.",
+  "exercises": [
+   {
+    "type": "mcq",
+    "prompt": "'Il a encore oublié' presupposes:",
+    "options": [
+     "he never forgot",
+     "he forgot before",
+     "he will forget"
+    ],
+    "answer": "he forgot before",
+    "explanation": "Encore smuggles a previous occurrence."
+   },
+   {
+    "type": "fill",
+    "prompt": "Complete the litote: Ce rapport n'est pas ___. (= quite good)",
+    "answer": "mal",
+    "explanation": "Pas mal = quite good."
+   },
+   {
+    "type": "mcq",
+    "prompt": "Soi-disant expert signals:",
+    "options": [
+     "speaker doubts the label",
+     "certified expert",
+     "former expert"
+    ],
+    "answer": "speaker doubts the label",
+    "explanation": "Soi-disant questions the noun."
+   },
+   {
+    "type": "fill",
+    "prompt": "Complete: Elle a ___ travailler, rien n'avance. (however hard)",
+    "answer": "beau",
+    "explanation": "Avoir beau + infinitive."
+   },
+   {
+    "type": "order",
+    "prompt": "Put in order: mal / pas / n'est / ce / rapport",
+    "options": [
+     "mal",
+     "pas",
+     "n'est",
+     "ce",
+     "rapport"
+    ],
+    "answer": "Ce rapport n'est pas mal.",
+    "explanation": "Litote structure."
+   },
+   {
+    "type": "nativeChoice",
+    "prompt": "Léa says: « Tout est dans le sous-entendu. » She means:",
+    "options": [
+     "Everything is explicit.",
+     "The meaning is implied, not said.",
+     "She heard nothing."
+    ],
+    "answer": "The meaning is implied, not said.",
+    "explanation": "Sous-entendu = implication."
+   },
+   {
+    "type": "mcq",
+    "prompt": "Il doit être fatigué most likely means:",
+    "options": [
+     "he has a duty to be tired",
+     "he is probably tired",
+     "he was tired yesterday"
+    ],
+    "answer": "he is probably tired",
+    "explanation": "Devoir = probability."
+   },
+   {
+    "type": "fill",
+    "prompt": "Complete: À en ___ la presse, l'accord est proche. (croire)",
+    "answer": "croire",
+    "explanation": "À en croire = if X is to be believed."
+   },
+   {
+    "type": "register",
+    "prompt": "Which is a euphemism for layoffs?",
+    "options": [
+     "licenciements massifs",
+     "restructuration",
+     "renvois secs"
+    ],
+    "answer": "restructuration",
+    "explanation": "Euphemism softens reality."
+   },
+   {
+    "type": "mcq",
+    "prompt": "'Pour un débutant, c'est remarquable' implies:",
+    "options": [
+     "pure praise",
+     "praise limited by low expectations",
+     "an insult about age"
+    ],
+    "answer": "praise limited by low expectations",
+    "explanation": "Restriction frames the compliment."
+   }
+  ]
+ },
+ {
+  "slug": "fr-c1-38-registers",
+  "level": "C1",
+  "title": "Registers and variation: saying it three ways",
+  "canDo": "I can shift between formal, neutral and familiar registers, and judge tu/vous, slang and regional colouring appropriately.",
+  "story": "Léa must announce the same delay to a client, a colleague and Lucas. Three audiences, three French languages.",
+  "grammar": {
+   "title": "Registres de langue: soutenu, courant, familier; tu et vous",
+   "plainEnglish": "French speakers constantly code-switch. The same message: Soutenu — Je vous prie de bien vouloir excuser ce retard indépendant de notre volonté. Courant — Excusez-moi pour ce retard, ce n'était pas prévu. Familier — Désolé, j'suis à la bourre, c'est pas ma faute. Lexicon shifts: domicile/chez moi/baraque, véhicule/voiture/bagnole, argent/fric, travailler/bosser, manger/bouffer, enfant/gosse, chaussures/godasses. Syntax shifts: inversion and full negation (soutenu), standard order (courant), ne-drop, dislocation and fillers (familier: Moi, ce retard, j'y suis pour rien, quoi). Tu/vous is social grammar: vous for clients, hierarchy, first meetings, and as respectful distance; tu signals solidarity, youth, creative and tech workplaces, or deliberate rudeness to a stranger. Verbs tutoier/vouvoyer name the choice; on se tutoie ? negotiates it. Regional and generational colouring: Lyonnais expressions, verlan among youth, anglicisms in business (un meeting, le deadline) that formal writing replaces (une réunion, l'échéance). Cliff bridge 1: familiar is not incorrect — it is correct for its audience; the error is mismatch. Cliff bridge 2: DALF writing rewards courant-soutenu; familiar forms in an essay are penalised as register faults, while in listening they must be understood. Cliff bridge 3: irony often borrows the wrong register on purpose — soutenu to a friend for comic effect.",
+   "examples": [
+    {
+     "target": "Je vous prie de bien vouloir excuser ce retard.",
+     "english": "I kindly ask you to excuse this delay. (formal)"
+    },
+    {
+     "target": "Excusez-moi pour ce retard, ce n'était pas prévu.",
+     "english": "Sorry for this delay, it was not planned. (neutral)"
+    },
+    {
+     "target": "Désolé, je suis à la bourre.",
+     "english": "Sorry, I'm running late. (familiar)"
+    },
+    {
+     "target": "On se tutoie ? Ce sera plus simple.",
+     "english": "Shall we use tu? It will be simpler."
+    },
+    {
+     "target": "Il habite dans une petite baraque près de Lyon.",
+     "english": "He lives in a little house near Lyon. (familiar)"
+    },
+    {
+     "target": "Son domicile se trouve près de Lyon.",
+     "english": "His home is near Lyon. (formal)"
+    },
+    {
+     "target": "Elle bosse dans une start-up lyonnaise.",
+     "english": "She works in a Lyon start-up. (familiar)"
+    },
+    {
+     "target": "Veuillez trouver ci-joint le document demandé.",
+     "english": "Please find attached the requested document. (formal)"
+    },
+    {
+     "target": "Je te joins le doc, regarde-le vite.",
+     "english": "I'm attaching the doc, look at it quickly. (familiar)"
+    },
+    {
+     "target": "Ce retard, j'y suis pour rien, moi.",
+     "english": "This delay, it's nothing to do with me. (familiar dislocation)"
+    }
+   ]
+  },
+  "dialogue": [
+   {
+    "speaker": "Lucas",
+    "target": "Tu annonces le retard comment, au client ?",
+    "spoken": "Tu annonces le retard comment, au client, du coup ?",
+    "english": "How do you announce the delay to the client?",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Léa",
+    "target": "Formel : 'Je vous prie de bien vouloir excuser ce retard.'",
+    "spoken": "Formel : « Je vous prie de bien vouloir excuser ce retard. »",
+    "english": "Formal: 'I kindly ask you to excuse this delay.'",
+    "register": "formal",
+    "examSafe": true
+   },
+   {
+    "speaker": "Lucas",
+    "target": "À un collègue, plutôt 'excuse-moi, ce n'était pas prévu'.",
+    "spoken": "À un collègue, plutôt « excuse-moi, c'était pas prévu ».",
+    "english": "To a colleague, more like 'sorry, it wasn't planned'.",
+    "register": "casual",
+    "examSafe": false
+   },
+   {
+    "speaker": "Léa",
+    "target": "Et à toi : 'désolé, je suis à la bourre'.",
+    "spoken": "Et à toi : « désolé, je suis à la bourre », bref.",
+    "english": "And to you: 'sorry, I'm running late'.",
+    "register": "casual",
+    "examSafe": false
+   },
+   {
+    "speaker": "Lucas",
+    "target": "Trois publics, trois registres. Le familier n'est pas une faute.",
+    "spoken": "Trois publics, trois registres. Le familier, c'est pas une faute.",
+    "english": "Three audiences, three registers. Familiar is not a mistake.",
+    "register": "casual",
+    "examSafe": false
+   },
+   {
+    "speaker": "Léa",
+    "target": "La faute, c'est le mauvais registre au mauvais endroit.",
+    "spoken": "La faute, c'est le mauvais registre au mauvais endroit, quoi.",
+    "english": "The mistake is the wrong register in the wrong place.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Lucas",
+    "target": "Au bureau, on se tutoie tous, même avec la directrice.",
+    "spoken": "Au bureau, on se tutoie tous, même avec la directrice.",
+    "english": "At the office we all use tu, even with the director.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Léa",
+    "target": "Dans mon cabinet, on vouvoie les clients, toujours.",
+    "spoken": "Dans mon cabinet, on vouvoie les clients, toujours, en fait.",
+    "english": "In my firm, we always use vous with clients.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Lucas",
+    "target": "Et 'bosser', 'fric', 'baraque', je les garde pour les amis.",
+    "spoken": "Et « bosser », « fric », « baraque », je les garde pour les amis.",
+    "english": "And 'work', 'money', 'house' in slang, I keep for friends.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Léa",
+    "target": "Exactement. Au DALF, écris courant-soutenu, mais comprends tout.",
+    "spoken": "Exactement. Au DALF, écris courant-soutenu, mais comprends tout.",
+    "english": "Exactly. In the DALF, write neutral-formal, but understand everything.",
+    "register": "casual",
+    "examSafe": true
+   }
+  ],
+  "vocabThemes": [
+   "soutenu: je vous prie de, veuillez trouver ci-joint, domicile, véhicule",
+   "courant: excusez-moi, chez moi, voiture, travailler",
+   "familier: à la bourre, bosser, fric, baraque, bagnole, gosse",
+   "tu/vous: tutoier, vouvoyer, on se tutoie ?",
+   "syntax: inversion / ordre standard / ne-drop et dislocation"
+  ],
+  "mission": "Say one message (a delay, a refusal, a request) in three registers for three audiences, then explain each lexical and syntactic change and your tu/vous choice.",
+  "exercises": [
+   {
+    "type": "mcq",
+    "prompt": "'Je suis à la bourre' is:",
+    "options": [
+     "formal",
+     "neutral",
+     "familiar"
+    ],
+    "answer": "familiar",
+    "explanation": "Familiar expression for running late."
+   },
+   {
+    "type": "fill",
+    "prompt": "Complete formal: Veuillez trouver ci-___ le document.",
+    "answer": "joint",
+    "explanation": "Fixed formal phrase: ci-joint."
+   },
+   {
+    "type": "mcq",
+    "prompt": "Bosser means:",
+    "options": [
+     "to sleep",
+     "to work (familiar)",
+     "to boss around"
+    ],
+    "answer": "to work (familiar)",
+    "explanation": "Familiar lexicon."
+   },
+   {
+    "type": "fill",
+    "prompt": "Complete: On se ___ ? Ce sera plus simple. (use tu)",
+    "answer": "tutoie",
+    "explanation": "Tutoier = to use tu."
+   },
+   {
+    "type": "order",
+    "prompt": "Put in order: prie / vous / je / excuser / retard / ce / de / bien / vouloir",
+    "options": [
+     "prie",
+     "vous",
+     "je",
+     "excuser",
+     "retard",
+     "ce",
+     "de",
+     "bien",
+     "vouloir"
+    ],
+    "answer": "Je vous prie de bien vouloir excuser ce retard.",
+    "explanation": "Formal apology formula."
+   },
+   {
+    "type": "nativeChoice",
+    "prompt": "Lucas says: « Le familier, c'est pas une faute. » He means:",
+    "options": [
+     "Familiar register is always wrong.",
+     "Familiar register is not a mistake in itself.",
+     "He never uses it."
+    ],
+    "answer": "Familiar register is not a mistake in itself.",
+    "explanation": "Register mismatch is the error."
+   },
+   {
+    "type": "mcq",
+    "prompt": "Domicile belongs to which register?",
+    "options": [
+     "familiar",
+     "formal/administrative",
+     "slang"
+    ],
+    "answer": "formal/administrative",
+    "explanation": "Administrative lexicon."
+   },
+   {
+    "type": "fill",
+    "prompt": "Complete: Ce retard, j'y suis pour ___, moi. (nothing to do with me)",
+    "answer": "rien",
+    "explanation": "Y être pour rien."
+   },
+   {
+    "type": "register",
+    "prompt": "Which sentence fits a client email?",
+    "options": [
+     "Désolé, j'suis à la bourre.",
+     "Je vous prie d'excuser ce retard.",
+     "Bref, c'est pas ma faute, quoi."
+    ],
+    "answer": "Je vous prie d'excuser ce retard.",
+    "explanation": "Formal register for a client."
+   },
+   {
+    "type": "mcq",
+    "prompt": "Vouvoyer means:",
+    "options": [
+     "to use tu",
+     "to use vous",
+     "to shout"
+    ],
+    "answer": "to use vous",
+    "explanation": "Social grammar verb."
+   }
+  ]
+ },
+ {
+  "slug": "fr-c1-39-idioms",
+  "level": "C1",
+  "title": "Idioms and metaphors: French in images",
+  "canDo": "I can understand and use common idioms, animal and body metaphors, and proverbs without translating word for word.",
+  "story": "Lucas keeps translating idioms literally and imagining cats in throats. Léa teaches him to hear the image and the meaning together.",
+  "grammar": {
+   "title": "Expressions idiomatiques, métaphores et proverbes",
+   "plainEnglish": "Idioms are vocabulary, not puzzles. Body: avoir le cœur sur la main (generous), se casser la tête (rack one's brains), avoir la tête ailleurs, coûter les yeux de la tête (cost a fortune), mettre la main à la pâte (pitch in), prendre ses jambes à son cou (run off). Animals: avoir un chat dans la gorge (hoarse), poser un lapin à quelqu'un (stand someone up), être comme un poisson dans l'eau, avoir d'autres chats à fouetter (have other fish to fry), quand les poules auront des dents (when pigs fly). Work and life: mettre les pieds dans le plat (put one's foot in it), tirer son épingle du jeu (come out well), jeter l'éponge (throw in the towel), avoir du pain sur la planche (have a lot on one's plate), ne pas être dans son assiette (feel off), raconter des salades (tell fibs). Proverbs carry argument weight: Petit à petit, l'oiseau fait son nid; Il ne faut pas vendre la peau de l'ours avant de l'avoir tué; L'habit ne fait pas le moine; Mieux vaut tard que jamais. Cliff bridge 1: idioms resist substitution — on pose un lapin, never 'un lièvre' in this sense; learn the whole chunk with its prepositions. Cliff bridge 2: register varies — raconter des salades is familiar, tirer son épingle du jeu suits an essay. Cliff bridge 3: metaphors structure abstract talk: le temps, c'est de l'argent; une montagne de travail; un océan de doutes — C1 writing uses them sparingly, one strong image per paragraph.",
+   "examples": [
+    {
+     "target": "Elle a le cœur sur la main, elle aide tout le monde.",
+     "english": "She is generous-hearted; she helps everyone."
+    },
+    {
+     "target": "Ce voyage nous a coûté les yeux de la tête.",
+     "english": "This trip cost us a fortune."
+    },
+    {
+     "target": "Il m'a posé un lapin hier soir.",
+     "english": "He stood me up last night."
+    },
+    {
+     "target": "J'ai un chat dans la gorge, je ne peux pas chanter.",
+     "english": "I have a frog in my throat; I cannot sing."
+    },
+    {
+     "target": "Nous avons du pain sur la planche cette semaine.",
+     "english": "We have a lot on our plate this week."
+    },
+    {
+     "target": "Il a mis les pieds dans le plat avec sa remarque.",
+     "english": "He put his foot in it with his remark."
+    },
+    {
+     "target": "Petit à petit, l'oiseau fait son nid.",
+     "english": "Little by little, the bird builds its nest. (proverb)"
+    },
+    {
+     "target": "Quand les poules auront des dents !",
+     "english": "When pigs fly!"
+    },
+    {
+     "target": "Elle a tiré son épingle du jeu dans cette négociation.",
+     "english": "She came out of this negotiation well."
+    },
+    {
+     "target": "Je ne suis pas dans mon assiette aujourd'hui.",
+     "english": "I feel off today."
+    }
+   ]
+  },
+  "dialogue": [
+   {
+    "speaker": "Lucas",
+    "target": "Hier, on m'a posé un lapin. J'ai attendu une heure au café.",
+    "spoken": "Hier, on m'a posé un lapin. J'ai attendu une heure au café, en fait.",
+    "english": "Yesterday I was stood up. I waited an hour at the café.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Léa",
+    "target": "Aïe. Et ce matin, tu as un chat dans la gorge, on dirait.",
+    "spoken": "Aïe. Et ce matin, t'as un chat dans la gorge, on dirait.",
+    "english": "Ouch. And this morning you sound hoarse.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Lucas",
+    "target": "Je me suis cassé la tête sur ce dossier toute la nuit.",
+    "spoken": "Je me suis cassé la tête sur ce dossier toute la nuit, du coup.",
+    "english": "I racked my brains over this file all night.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Léa",
+    "target": "Tu as du pain sur la planche, mais petit à petit, l'oiseau fait son nid.",
+    "spoken": "T'as du pain sur la planche, mais petit à petit, l'oiseau fait son nid.",
+    "english": "You have a lot on your plate, but little by little does it.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Lucas",
+    "target": "Mon manager, lui, a mis les pieds dans le plat en réunion.",
+    "spoken": "Mon manager, lui, a mis les pieds dans le plat en réunion, bref.",
+    "english": "My manager put his foot in it in the meeting.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Léa",
+    "target": "Il raconte parfois des salades pour se justifier.",
+    "spoken": "Il raconte parfois des salades pour se justifier, quoi.",
+    "english": "He sometimes tells fibs to justify himself.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Lucas",
+    "target": "Moi, je préfère mettre la main à la pâte et avancer.",
+    "spoken": "Moi, je préfère mettre la main à la pâte et avancer.",
+    "english": "I prefer to pitch in and move forward.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Léa",
+    "target": "C'est pour ça que tu tires ton épingle du jeu à chaque projet.",
+    "spoken": "C'est pour ça que tu tires ton épingle du jeu à chaque projet.",
+    "english": "That's why you come out well in every project.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Lucas",
+    "target": "Ce nouveau logiciel nous coûte les yeux de la tête, quand même.",
+    "spoken": "Ce nouveau logiciel nous coûte les yeux de la tête, quand même.",
+    "english": "This new software costs us a fortune, though.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Léa",
+    "target": "Quand les poules auront des dents, il sera gratuit.",
+    "spoken": "Quand les poules auront des dents, il sera gratuit.",
+    "english": "When pigs fly, it will be free.",
+    "register": "casual",
+    "examSafe": true
+   }
+  ],
+  "vocabThemes": [
+   "body: le cœur sur la main, se casser la tête, les yeux de la tête, la main à la pâte",
+   "animals: un chat dans la gorge, poser un lapin, d'autres chats à fouetter",
+   "life: les pieds dans le plat, du pain sur la planche, jeter l'éponge",
+   "proverbs: petit à petit..., mieux vaut tard que jamais, l'habit ne fait pas le moine",
+   "register: raconter des salades (familier), tirer son épingle du jeu (essai)"
+  ],
+  "mission": "Tell a two-minute anecdote using five idioms correctly with their prepositions, then explain one proverb and when you would use it in an essay versus with friends.",
+  "exercises": [
+   {
+    "type": "mcq",
+    "prompt": "Poser un lapin à quelqu'un means:",
+    "options": [
+     "give a rabbit",
+     "stand someone up",
+     "cook rabbit"
+    ],
+    "answer": "stand someone up",
+    "explanation": "Fixed idiom, no substitution."
+   },
+   {
+    "type": "fill",
+    "prompt": "Complete: Ce voyage nous a coûté les ___ de la tête.",
+    "answer": "yeux",
+    "explanation": "Coûter les yeux de la tête."
+   },
+   {
+    "type": "mcq",
+    "prompt": "Avoir du pain sur la planche means:",
+    "options": [
+     "bake bread",
+     "have a lot to do",
+     "be hungry"
+    ],
+    "answer": "have a lot to do",
+    "explanation": "Work metaphor."
+   },
+   {
+    "type": "fill",
+    "prompt": "Complete: Petit à petit, l'oiseau fait son ___.",
+    "answer": "nid",
+    "explanation": "Proverb."
+   },
+   {
+    "type": "order",
+    "prompt": "Put in order: plat / pieds / les / dans / mis / il / a",
+    "options": [
+     "plat",
+     "pieds",
+     "les",
+     "dans",
+     "mis",
+     "il",
+     "a"
+    ],
+    "answer": "Il a mis les pieds dans le plat.",
+    "explanation": "Mettre les pieds dans le plat."
+   },
+   {
+    "type": "nativeChoice",
+    "prompt": "Lucas says: « On m'a posé un lapin. » He means:",
+    "options": [
+     "Someone gave him a pet.",
+     "Someone stood him up.",
+     "He cooked dinner."
+    ],
+    "answer": "Someone stood him up.",
+    "explanation": "Idiom in context."
+   },
+   {
+    "type": "mcq",
+    "prompt": "Raconter des salades is:",
+    "options": [
+     "familiar: tell fibs",
+     "formal: report",
+     "cook"
+    ],
+    "answer": "familiar: tell fibs",
+    "explanation": "Register matters."
+   },
+   {
+    "type": "fill",
+    "prompt": "Complete: Quand les poules auront des ___ !",
+    "answer": "dents",
+    "explanation": "When pigs fly."
+   },
+   {
+    "type": "register",
+    "prompt": "Which idiom suits an essay?",
+    "options": [
+     "raconter des salades",
+     "tirer son épingle du jeu",
+     "bouffer un lapin"
+    ],
+    "answer": "tirer son épingle du jeu",
+    "explanation": "Neutral-formal idiom."
+   },
+   {
+    "type": "mcq",
+    "prompt": "Avoir le cœur sur la main means:",
+    "options": [
+     "be generous",
+     "be ill",
+     "be in love with a hand"
+    ],
+    "answer": "be generous",
+    "explanation": "Body metaphor."
+   }
+  ]
+ },
+ {
+  "slug": "fr-c1-40-dalf-c1-review",
+  "level": "C1",
+  "title": "DALF C1 rehearsal: synthesis and structured essay",
+  "canDo": "I can synthesise several documents, write a structured C1 essay, and defend a position orally with nuance.",
+  "story": "Léa and Lucas simulate the DALF C1 in Lyon: synthesis of three texts on urban mobility, then an oral defence with interruptions.",
+  "grammar": {
+   "title": "Révision C1: synthèse, essai structuré, exposé oral",
+   "plainEnglish": "The DALF C1 tests academic control. Synthesis: reformulate several documents in your own words, organised by ideas not by text order, with no personal opinion and no copying — connectors of comparison do the work (alors que le premier texte souligne..., le second insiste au contraire sur...; les deux s'accordent à reconnaître que...). Essay: problematise, announce a plan, develop thesis/antithesis/synthesis with hedged claims and linked examples. Oral: present a document, state a position, defend it against interruptions using concession and refutation moves. Language targets at C1: nominalisation, sustained connectors (néanmoins, dès lors, en définitive), precise lexicon, implicit meaning in listening, register control, and recognition of literary forms in reading. Cliff bridge 1: synthesis is not summary — cross the sources idea by idea. Cliff bridge 2: personal opinion belongs in the essay and oral, never in the synthesis. Cliff bridge 3: length discipline — synthesis and essay around 250 words each in the exam format; a tight structure beats a long drift. Scoring: 50/100 overall, at least 5/25 per part, as at B2, but the texts are longer, denser and more implicit.",
+   "examples": [
+    {
+     "target": "Alors que le premier texte souligne les bénéfices, le second insiste sur les risques.",
+     "english": "While the first text stresses the benefits, the second insists on the risks."
+    },
+    {
+     "target": "Les deux auteurs s'accordent à reconnaître l'urgence d'agir.",
+     "english": "Both authors agree on the urgency of acting."
+    },
+    {
+     "target": "En définitive, la mobilité urbaine exige un arbitrage.",
+     "english": "Ultimately, urban mobility requires a trade-off."
+    },
+    {
+     "target": "Dès lors, la question devient politique autant que technique.",
+     "english": "From then on, the question becomes political as much as technical."
+    },
+    {
+     "target": "Néanmoins, ces données méritent d'être nuancées.",
+     "english": "Nevertheless, these data deserve to be qualified."
+    },
+    {
+     "target": "Dans quelle mesure la ville peut-elle se passer de la voiture ?",
+     "english": "To what extent can the city do without the car?"
+    },
+    {
+     "target": "S'il est vrai que le tramway progresse, il n'en demeure pas moins que la périphérie reste isolée.",
+     "english": "While the tram is progressing, the outskirts nonetheless remain isolated."
+    },
+    {
+     "target": "À titre d'exemple, le quartier de la Confluence illustre cette tension.",
+     "english": "By way of example, the Confluence district illustrates this tension."
+    },
+    {
+     "target": "En somme, les sources convergent sur le diagnostic, divergent sur les remèdes.",
+     "english": "In short, the sources converge on the diagnosis, diverge on the remedies."
+    },
+    {
+     "target": "Je défendrai l'idée d'une transition négociée plutôt qu'imposée.",
+     "english": "I will defend the idea of a negotiated rather than imposed transition."
+    }
+   ]
+  },
+  "dialogue": [
+   {
+    "speaker": "Lucas",
+    "target": "Pour la synthèse, je croise les textes par idées, pas par ordre.",
+    "spoken": "Pour la synthèse, je croise les textes par idées, pas par ordre, en fait.",
+    "english": "For the synthesis, I cross the texts by ideas, not in order.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Léa",
+    "target": "Exactement, et sans opinion personnelle. L'essai, lui, prend position.",
+    "spoken": "Exactement, et sans opinion perso. L'essai, lui, prend position.",
+    "english": "Exactly, and without personal opinion. The essay takes a position.",
+    "register": "casual",
+    "examSafe": false
+   },
+   {
+    "speaker": "Lucas",
+    "target": "Alors que le premier texte souligne les bénéfices, le second insiste sur les risques.",
+    "spoken": "Alors que le premier texte souligne les bénéfices, le second insiste sur les risques, du coup.",
+    "english": "While the first text stresses benefits, the second insists on risks.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Léa",
+    "target": "Néanmoins, les deux s'accordent sur l'urgence d'agir.",
+    "spoken": "Néanmoins, les deux s'accordent sur l'urgence d'agir, bref.",
+    "english": "Nevertheless, both agree on the urgency of acting.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Lucas",
+    "target": "À l'oral, je concède, je réfute, je nuance.",
+    "spoken": "À l'oral, je concède, je réfute, je nuance, quoi.",
+    "english": "Orally, I concede, refute, qualify.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Léa",
+    "target": "Et tu gardes le registre soutenu, sans sonner comme un robot.",
+    "spoken": "Et tu gardes le registre soutenu, sans sonner comme un robot.",
+    "english": "And you keep the formal register without sounding like a robot.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Lucas",
+    "target": "Je ne copie aucune phrase des documents, promis.",
+    "spoken": "Je copie aucune phrase des documents, promis.",
+    "english": "I won't copy any sentence from the documents, promise.",
+    "register": "casual",
+    "examSafe": false
+   },
+   {
+    "speaker": "Léa",
+    "target": "Dès lors, ta synthèse montrera ta compréhension, pas ta mémoire.",
+    "spoken": "Dès lors, ta synthèse montrera ta compréhension, pas ta mémoire.",
+    "english": "Then your synthesis will show understanding, not memory.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Lucas",
+    "target": "En définitive, le C1, c'est penser en français structuré.",
+    "spoken": "En définitive, le C1, c'est penser en français structuré.",
+    "english": "Ultimately, C1 is thinking in structured French.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Léa",
+    "target": "En somme, tu es prêt pour la simulation de samedi.",
+    "spoken": "En somme, t'es prêt pour la simulation de samedi.",
+    "english": "In short, you're ready for Saturday's simulation.",
+    "register": "casual",
+    "examSafe": true
+   }
+  ],
+  "vocabThemes": [
+   "synthesis: alors que..., les deux s'accordent à..., convergent/divergent",
+   "essay: problématiser, thèse/antithèse/synthèse, nuancer",
+   "oral: concéder, réfuter, défendre une position",
+   "connectors: néanmoins, dès lors, en définitive, en somme",
+   "exam discipline: reformuler, ne pas copier, ~250 mots, 50/100, 5/25 minimum"
+  ],
+  "mission": "DALF C1 mock: (1) Listening — note implicit positions in a debate. (2) Reading + synthesis — cross three texts by ideas in about 250 words, no opinion. (3) Essay — problematised, dialectical, hedged. (4) Oral — present, defend, answer interruptions. Score each part out of 25; pass 50/100, minimum 5/25 per part.",
+  "exercises": [
+   {
+    "type": "mcq",
+    "prompt": "In a synthesis, personal opinion is:",
+    "options": [
+     "required",
+     "forbidden",
+     "optional in conclusion"
+    ],
+    "answer": "forbidden",
+    "explanation": "Synthesis reformulates sources only."
+   },
+   {
+    "type": "fill",
+    "prompt": "Complete: Les deux auteurs s'accordent à ___ l'urgence d'agir. (reconnaître)",
+    "answer": "reconnaître",
+    "explanation": "S'accorder à reconnaître."
+   },
+   {
+    "type": "mcq",
+    "prompt": "Alors que in synthesis marks:",
+    "options": [
+     "contrast between sources",
+     "cause",
+     "time only"
+    ],
+    "answer": "contrast between sources",
+    "explanation": "Comparison connector."
+   },
+   {
+    "type": "fill",
+    "prompt": "Complete: En ___, la mobilité exige un arbitrage. (ultimately)",
+    "answer": "définitive",
+    "explanation": "En définitive."
+   },
+   {
+    "type": "order",
+    "prompt": "Put in order: somme / en / convergent / sources / les",
+    "options": [
+     "somme",
+     "en",
+     "convergent",
+     "sources",
+     "les"
+    ],
+    "answer": "En somme, les sources convergent.",
+    "explanation": "Conclusion frame."
+   },
+   {
+    "type": "nativeChoice",
+    "prompt": "Lucas says: « Je copie aucune phrase. » He means:",
+    "options": [
+     "He copies everything.",
+     "He copies no sentence.",
+     "He writes nothing."
+    ],
+    "answer": "He copies no sentence.",
+    "explanation": "Ne-drop: je ne copie aucune phrase."
+   },
+   {
+    "type": "mcq",
+    "prompt": "Synthesis organisation should be by:",
+    "options": [
+     "text order",
+     "ideas across texts",
+     "author age"
+    ],
+    "answer": "ideas across texts",
+    "explanation": "Cross sources by ideas."
+   },
+   {
+    "type": "fill",
+    "prompt": "Complete: Dès ___, la question devient politique. (from then on)",
+    "answer": "lors",
+    "explanation": "Dès lors."
+   },
+   {
+    "type": "register",
+    "prompt": "Which sentence fits a C1 synthesis?",
+    "options": [
+     "Du coup, les textes disent pareil, quoi.",
+     "Les sources convergent sur le diagnostic.",
+     "Bref, c'est compliqué."
+    ],
+    "answer": "Les sources convergent sur le diagnostic.",
+    "explanation": "Precise, formal reformulation."
+   },
+   {
+    "type": "mcq",
+    "prompt": "DALF pass mark is:",
+    "options": [
+     "50/100 with 5/25 minimum per part",
+     "80/100",
+     "25/25 everywhere"
+    ],
+    "answer": "50/100 with 5/25 minimum per part",
+    "explanation": "Same threshold logic as DELF."
+   }
+  ]
+ }
+]

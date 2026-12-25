@@ -1,0 +1,1504 @@
+{
+ "fr": [
+  {
+   "id": "fr-c1-001",
+   "book": "Dans quelle mesure l'intelligence artificielle transforme-t-elle le travail ?",
+   "spoken": "Dans quelle mesure l'intelligence artificielle transforme-t-elle le travail , en fait?",
+   "english": "To what extent is artificial intelligence transforming work?",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "argumentation"
+  },
+  {
+   "id": "fr-c1-002",
+   "book": "S'il est vrai que les tâches répétitives disparaissent, il n'en demeure pas moins que de nouveaux métiers émergent.",
+   "spoken": "S'il est vrai que les tâches répétitives disparaissent, il n'en demeure pas moins que de nouveaux métiers émergent, du coup.",
+   "english": "While repetitive tasks disappear, new jobs nonetheless emerge.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "argumentation"
+  },
+  {
+   "id": "fr-c1-003",
+   "book": "Cet argument ne tient pas compte des petites entreprises.",
+   "spoken": "Cet argument ne tient pas compte des petites entreprises, bref.",
+   "english": "This argument does not take small businesses into account.",
+   "register": "neutral",
+   "examSafe": false,
+   "level": "C1",
+   "theme": "argumentation"
+  },
+  {
+   "id": "fr-c1-004",
+   "book": "Encore faut-il prouver que ces gains profitent à tous.",
+   "spoken": "Encore faut-il prouver que ces gains profitent à tous, en fait.",
+   "english": "It still remains to be proved these gains benefit everyone.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "argumentation"
+  },
+  {
+   "id": "fr-c1-005",
+   "book": "À titre d'exemple, prenons le cas d'un cabinet lyonnais.",
+   "spoken": "À titre d'exemple, prenons le cas d'un cabinet lyonnais, du coup.",
+   "english": "By way of example, let us take the case of a Lyon firm.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "argumentation"
+  },
+  {
+   "id": "fr-c1-006",
+   "book": "La question n'est pas de savoir si l'outil s'imposera, mais comment l'encadrer.",
+   "spoken": "La question n'est pas de savoir si l'outil s'imposera, mais comment l'encadrer, bref.",
+   "english": "The question is not whether the tool will prevail, but how to frame it.",
+   "register": "neutral",
+   "examSafe": false,
+   "level": "C1",
+   "theme": "argumentation"
+  },
+  {
+   "id": "fr-c1-007",
+   "book": "Ni rejet ni adoption aveugle : un encadrement s'impose.",
+   "spoken": "Ni rejet ni adoption aveugle : un encadrement s'impose, en fait.",
+   "english": "Neither rejection nor blind adoption: a framework is needed.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "argumentation"
+  },
+  {
+   "id": "fr-c1-008",
+   "book": "Dans une certaine mesure, la crainte des salariés est légitime.",
+   "spoken": "Dans une certaine mesure, la crainte des salariés est légitime, du coup.",
+   "english": "To a certain extent, employees' fear is legitimate.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "argumentation"
+  },
+  {
+   "id": "fr-c1-009",
+   "book": "Il semble qu'il vienne demain, mais rien n'est certain.",
+   "spoken": "Il semble qu'il vienne demain, mais rien n'est certain, bref.",
+   "english": "It seems he may come tomorrow, but nothing is certain.",
+   "register": "neutral",
+   "examSafe": false,
+   "level": "C1",
+   "theme": "argumentation"
+  },
+  {
+   "id": "fr-c1-010",
+   "book": "Il semble qu'il vient, car sa voiture est là.",
+   "spoken": "Il semble qu'il vient, car sa voiture est là, en fait.",
+   "english": "It seems he is coming, because his car is there.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "argumentation"
+  },
+  {
+   "id": "fr-c1-011",
+   "book": "Nous verrons d'abord les bénéfices, avant d'examiner les risques.",
+   "spoken": "Nous verrons d'abord les bénéfices, avant d'examiner les risques, du coup.",
+   "english": "We will first see benefits, before examining risks.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "argumentation"
+  },
+  {
+   "id": "fr-c1-012",
+   "book": "Ce cas montre seulement qu'une transition est possible.",
+   "spoken": "Ce cas montre seulement qu'une transition est possible, bref.",
+   "english": "This case only shows a transition is possible.",
+   "register": "neutral",
+   "examSafe": false,
+   "level": "C1",
+   "theme": "argumentation"
+  },
+  {
+   "id": "fr-c1-013",
+   "book": "Un exemple ne prouve pas tout, tu le sais bien.",
+   "spoken": "Un exemple ne prouve pas tout, tu le sais bien, en fait.",
+   "english": "One example does not prove everything, you know that well.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "argumentation"
+  },
+  {
+   "id": "fr-c1-014",
+   "book": "Au fond, le débat oppose deux visions de la société.",
+   "spoken": "Au fond, le débat oppose deux visions de la société, du coup.",
+   "english": "Deep down, the debate pits two visions of society.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "argumentation"
+  },
+  {
+   "id": "fr-c1-015",
+   "book": "En définitive, la prudence s'impose sans immobilisme.",
+   "spoken": "En définitive, la prudence s'impose sans immobilisme, bref.",
+   "english": "Ultimately, prudence is needed without immobility.",
+   "register": "neutral",
+   "examSafe": false,
+   "level": "C1",
+   "theme": "argumentation"
+  },
+  {
+   "id": "fr-c1-016",
+   "book": "Alors que le premier texte souligne les bénéfices, le second insiste sur les risques.",
+   "spoken": "Alors que le premier texte souligne les bénéfices, le second insiste sur les risques, en fait.",
+   "english": "While the first text stresses benefits, the second insists on risks.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "synthesis"
+  },
+  {
+   "id": "fr-c1-017",
+   "book": "Les deux auteurs s'accordent à reconnaître l'urgence d'agir.",
+   "spoken": "Les deux auteurs s'accordent à reconnaître l'urgence d'agir, du coup.",
+   "english": "Both authors agree on the urgency of acting.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "synthesis"
+  },
+  {
+   "id": "fr-c1-018",
+   "book": "En définitive, la mobilité urbaine exige un arbitrage.",
+   "spoken": "En définitive, la mobilité urbaine exige un arbitrage, bref.",
+   "english": "Ultimately, urban mobility requires a trade-off.",
+   "register": "neutral",
+   "examSafe": false,
+   "level": "C1",
+   "theme": "synthesis"
+  },
+  {
+   "id": "fr-c1-019",
+   "book": "Dès lors, la question devient politique autant que technique.",
+   "spoken": "Dès lors, la question devient politique autant que technique, en fait.",
+   "english": "From then on, the question becomes political as much as technical.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "synthesis"
+  },
+  {
+   "id": "fr-c1-020",
+   "book": "Néanmoins, ces données méritent d'être nuancées.",
+   "spoken": "Néanmoins, ces données méritent d'être nuancées, du coup.",
+   "english": "Nevertheless, these data deserve to be qualified.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "synthesis"
+  },
+  {
+   "id": "fr-c1-021",
+   "book": "En somme, les sources convergent sur le diagnostic, divergent sur les remèdes.",
+   "spoken": "En somme, les sources convergent sur le diagnostic, divergent sur les remèdes, bref.",
+   "english": "In short, sources converge on diagnosis, diverge on remedies.",
+   "register": "neutral",
+   "examSafe": false,
+   "level": "C1",
+   "theme": "synthesis"
+  },
+  {
+   "id": "fr-c1-022",
+   "book": "Je croise les textes par idées, pas par ordre d'apparition.",
+   "spoken": "Je croise les textes par idées, pas par ordre d'apparition, en fait.",
+   "english": "I cross texts by ideas, not by order of appearance.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "synthesis"
+  },
+  {
+   "id": "fr-c1-023",
+   "book": "Sans opinion personnelle, la synthèse reformule les sources.",
+   "spoken": "Sans opinion personnelle, la synthèse reformule les sources, du coup.",
+   "english": "Without personal opinion, synthesis reformulates sources.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "synthesis"
+  },
+  {
+   "id": "fr-c1-024",
+   "book": "Je ne copie aucune phrase des documents, promis.",
+   "spoken": "Je ne copie aucune phrase des documents, promis, bref.",
+   "english": "I copy no sentence from documents, promise.",
+   "register": "neutral",
+   "examSafe": false,
+   "level": "C1",
+   "theme": "synthesis"
+  },
+  {
+   "id": "fr-c1-025",
+   "book": "Dès lors, ta synthèse montrera ta compréhension, pas ta mémoire.",
+   "spoken": "Dès lors, ta synthèse montrera ta compréhension, pas ta mémoire, en fait.",
+   "english": "Then your synthesis will show understanding, not memory.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "synthesis"
+  },
+  {
+   "id": "fr-c1-026",
+   "book": "Les auteurs divergent sur les causes, convergent sur les effets.",
+   "spoken": "Les auteurs divergent sur les causes, convergent sur les effets, du coup.",
+   "english": "Authors diverge on causes, converge on effects.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "synthesis"
+  },
+  {
+   "id": "fr-c1-027",
+   "book": "Le premier document relativise ce que le second affirme.",
+   "spoken": "Le premier document relativise ce que le second affirme, bref.",
+   "english": "The first document qualifies what the second asserts.",
+   "register": "neutral",
+   "examSafe": false,
+   "level": "C1",
+   "theme": "synthesis"
+  },
+  {
+   "id": "fr-c1-028",
+   "book": "On retiendra surtout la tension entre urgence et faisabilité.",
+   "spoken": "On retiendra surtout la tension entre urgence et faisabilité, en fait.",
+   "english": "One will retain above all tension between urgency and feasibility.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "synthesis"
+  },
+  {
+   "id": "fr-c1-029",
+   "book": "Ces documents, lus ensemble, dessinent une tension féconde.",
+   "spoken": "Ces documents, lus ensemble, dessinent une tension féconde, du coup.",
+   "english": "These documents, read together, outline a fruitful tension.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "synthesis"
+  },
+  {
+   "id": "fr-c1-030",
+   "book": "Il convient de distinguer le fait, son interprétation et son usage politique.",
+   "spoken": "Il convient de distinguer le fait, son interprétation et son usage politique, bref.",
+   "english": "One should distinguish fact, its interpretation and its political use.",
+   "register": "neutral",
+   "examSafe": false,
+   "level": "C1",
+   "theme": "synthesis"
+  },
+  {
+   "id": "fr-c1-031",
+   "book": "Ainsi avons-nous décidé de reporter la réunion.",
+   "spoken": "Ainsi avons-nous décidé de reporter la réunion.",
+   "english": "Thus we have decided to postpone the meeting.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "formal style"
+  },
+  {
+   "id": "fr-c1-032",
+   "book": "Peut-être le conseil acceptera-t-il notre proposition.",
+   "spoken": "Peut-être le conseil acceptera-t-il notre proposition.",
+   "english": "Perhaps the council will accept our proposal.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "formal style"
+  },
+  {
+   "id": "fr-c1-033",
+   "book": "Je crains qu'il ne soit trop tard.",
+   "spoken": "Je crains qu'il ne soit trop tard.",
+   "english": "I fear it may be too late.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "formal style"
+  },
+  {
+   "id": "fr-c1-034",
+   "book": "Partez avant qu'il ne pleuve.",
+   "spoken": "Partez avant qu'il ne pleuve.",
+   "english": "Leave before it rains.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "formal style"
+  },
+  {
+   "id": "fr-c1-035",
+   "book": "Néanmoins, le projet mérite d'être défendu.",
+   "spoken": "Néanmoins, le projet mérite d'être défendu.",
+   "english": "Nevertheless, the project deserves to be defended.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "formal style"
+  },
+  {
+   "id": "fr-c1-036",
+   "book": "Il convient de vérifier les chiffres avant publication.",
+   "spoken": "Il convient de vérifier les chiffres avant publication.",
+   "english": "It is advisable to check figures before publication.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "formal style"
+  },
+  {
+   "id": "fr-c1-037",
+   "book": "La décision qu'a prise le conseil surprend les habitants.",
+   "spoken": "La décision qu'a prise le conseil surprend les habitants.",
+   "english": "The decision the council took surprises residents.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "formal style"
+  },
+  {
+   "id": "fr-c1-038",
+   "book": "Or, les faits contredisent cette version.",
+   "spoken": "Or, les faits contredisent cette version.",
+   "english": "Now, the facts contradict this version.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "formal style"
+  },
+  {
+   "id": "fr-c1-039",
+   "book": "Elle s'est vue contrainte de démissionner.",
+   "spoken": "Elle s'est vue contrainte de démissionner.",
+   "english": "She found herself forced to resign.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "formal style"
+  },
+  {
+   "id": "fr-c1-040",
+   "book": "Somme toute, le bilan reste positif.",
+   "spoken": "Somme toute, le bilan reste positif.",
+   "english": "All in all, the assessment remains positive.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "formal style"
+  },
+  {
+   "id": "fr-c1-041",
+   "book": "À peine était-il arrivé que la réunion commençait.",
+   "spoken": "À peine était-il arrivé que la réunion commençait.",
+   "english": "Hardly had he arrived when the meeting began.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "formal style"
+  },
+  {
+   "id": "fr-c1-042",
+   "book": "Sans doute faut-il agir sans attendre.",
+   "spoken": "Sans doute faut-il agir sans attendre.",
+   "english": "Doubtless one must act without waiting.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "formal style"
+  },
+  {
+   "id": "fr-c1-043",
+   "book": "Il importe de veiller à la cohérence du propos.",
+   "spoken": "Il importe de veiller à la cohérence du propos.",
+   "english": "It matters to ensure coherence of statement.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "formal style"
+  },
+  {
+   "id": "fr-c1-044",
+   "book": "Ledit rapport sera transmis aux parties concernées.",
+   "spoken": "Ledit rapport sera transmis aux parties concernées.",
+   "english": "The said report will be transmitted to parties concerned.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "formal style"
+  },
+  {
+   "id": "fr-c1-045",
+   "book": "Celui-ci a refusé, celui-là a accepté sans hésiter.",
+   "spoken": "Celui-ci a refusé, celui-là a accepté sans hésiter.",
+   "english": "The latter refused, the former accepted without hesitating.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "formal style"
+  },
+  {
+   "id": "fr-c1-046",
+   "book": "Il a encore oublié le dossier.",
+   "spoken": "Il a encore oublié le dossier, en fait.",
+   "english": "He forgot the file again.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "implicit meaning"
+  },
+  {
+   "id": "fr-c1-047",
+   "book": "Pour un premier essai, ce rapport n'est pas mal.",
+   "spoken": "Pour un premier essai, ce rapport n'est pas mal, du coup.",
+   "english": "For a first attempt, this report is not bad.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "implicit meaning"
+  },
+  {
+   "id": "fr-c1-048",
+   "book": "L'entreprise annonce une restructuration.",
+   "spoken": "L'entreprise annonce une restructuration, bref.",
+   "english": "The company announces a restructuring.",
+   "register": "neutral",
+   "examSafe": false,
+   "level": "C1",
+   "theme": "implicit meaning"
+  },
+  {
+   "id": "fr-c1-049",
+   "book": "Un soi-disant expert a promis des résultats rapides.",
+   "spoken": "Un soi-disant expert a promis des résultats rapides, en fait.",
+   "english": "A so-called expert promised quick results.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "implicit meaning"
+  },
+  {
+   "id": "fr-c1-050",
+   "book": "Il doit être épuisé après ce voyage.",
+   "spoken": "Il doit être épuisé après ce voyage, du coup.",
+   "english": "He must be exhausted after that trip.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "implicit meaning"
+  },
+  {
+   "id": "fr-c1-051",
+   "book": "Elle a beau travailler, le projet n'avance pas.",
+   "spoken": "Elle a beau travailler, le projet n'avance pas, bref.",
+   "english": "However hard she works, the project does not move forward.",
+   "register": "neutral",
+   "examSafe": false,
+   "level": "C1",
+   "theme": "implicit meaning"
+  },
+  {
+   "id": "fr-c1-052",
+   "book": "C'est un travail... intéressant.",
+   "spoken": "C'est un travail... intéressant, en fait.",
+   "english": "It is an... interesting piece of work.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "implicit meaning"
+  },
+  {
+   "id": "fr-c1-053",
+   "book": "Tu as fait de ton mieux, c'est l'essentiel.",
+   "spoken": "T'as fait de ton mieux, c'est l'essentiel.",
+   "english": "You did your best, that is what matters.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "implicit meaning"
+  },
+  {
+   "id": "fr-c1-054",
+   "book": "À en croire la presse, l'accord est imminent.",
+   "spoken": "À en croire la presse, l'accord est imminent, bref.",
+   "english": "If the press is to be believed, the deal is imminent.",
+   "register": "neutral",
+   "examSafe": false,
+   "level": "C1",
+   "theme": "implicit meaning"
+  },
+  {
+   "id": "fr-c1-055",
+   "book": "Il n'est pas bête, ton collègue.",
+   "spoken": "Il est pas bête, ton collègue.",
+   "english": "Your colleague is no fool.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "implicit meaning"
+  },
+  {
+   "id": "fr-c1-056",
+   "book": "Tout est dans le sous-entendu, tu l'as compris.",
+   "spoken": "Tout est dans le sous-entendu, tu l'as compris, du coup.",
+   "english": "Everything is in the implication, you understood it.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "implicit meaning"
+  },
+  {
+   "id": "fr-c1-057",
+   "book": "Évidemment peut vouloir dire le contraire, selon l'intonation.",
+   "spoken": "Évidemment peut vouloir dire le contraire, selon l'intonation, bref.",
+   "english": "Obviously can mean the opposite, depending on intonation.",
+   "register": "neutral",
+   "examSafe": false,
+   "level": "C1",
+   "theme": "implicit meaning"
+  },
+  {
+   "id": "fr-c1-058",
+   "book": "Elle a cessé de fumer l'an dernier.",
+   "spoken": "Elle a cessé de fumer l'an dernier, en fait.",
+   "english": "She stopped smoking last year.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "implicit meaning"
+  },
+  {
+   "id": "fr-c1-059",
+   "book": "C'est Marie qui a appelé, pas Lucas.",
+   "spoken": "C'est Marie qui a appelé, pas Lucas, du coup.",
+   "english": "It was Marie who called, not Lucas.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "implicit meaning"
+  },
+  {
+   "id": "fr-c1-060",
+   "book": "Il prétend n'avoir rien reçu, paraît-il.",
+   "spoken": "Il prétend n'avoir rien reçu, paraît-il, bref.",
+   "english": "He claims to have received nothing, apparently.",
+   "register": "neutral",
+   "examSafe": false,
+   "level": "C1",
+   "theme": "implicit meaning"
+  },
+  {
+   "id": "fr-c1-061",
+   "book": "Je vous prie de bien vouloir excuser ce retard.",
+   "spoken": "Je vous prie de bien vouloir excuser ce retard.",
+   "english": "I kindly ask you to excuse this delay.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "registers"
+  },
+  {
+   "id": "fr-c1-062",
+   "book": "Excusez-moi pour ce retard, ce n'était pas prévu.",
+   "spoken": "Excusez-moi pour ce retard, ce n'était pas prévu, du coup.",
+   "english": "Sorry for this delay, it was not planned.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "registers"
+  },
+  {
+   "id": "fr-c1-063",
+   "book": "Désolé, je suis à la bourre.",
+   "spoken": "Désolé, je suis à la bourre, bref.",
+   "english": "Sorry, I am running late.",
+   "register": "casual",
+   "examSafe": false,
+   "level": "C1",
+   "theme": "registers"
+  },
+  {
+   "id": "fr-c1-064",
+   "book": "On se tutoie ? Ce sera plus simple.",
+   "spoken": "On se tutoie ? Ce sera plus simple, en fait.",
+   "english": "Shall we use tu? It will be simpler.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "registers"
+  },
+  {
+   "id": "fr-c1-065",
+   "book": "Il habite dans une petite baraque près de Lyon.",
+   "spoken": "Il habite dans une petite baraque près de Lyon, du coup.",
+   "english": "He lives in a little house near Lyon.",
+   "register": "casual",
+   "examSafe": false,
+   "level": "C1",
+   "theme": "registers"
+  },
+  {
+   "id": "fr-c1-066",
+   "book": "Son domicile se trouve près de Lyon.",
+   "spoken": "Son domicile se trouve près de Lyon.",
+   "english": "His home is near Lyon.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "registers"
+  },
+  {
+   "id": "fr-c1-067",
+   "book": "Elle bosse dans une start-up lyonnaise.",
+   "spoken": "Elle bosse dans une start-up lyonnaise, en fait.",
+   "english": "She works in a Lyon start-up.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "registers"
+  },
+  {
+   "id": "fr-c1-068",
+   "book": "Veuillez trouver ci-joint le document demandé.",
+   "spoken": "Veuillez trouver ci-joint le document demandé.",
+   "english": "Please find attached the requested document.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "registers"
+  },
+  {
+   "id": "fr-c1-069",
+   "book": "Je te joins le doc, regarde-le vite.",
+   "spoken": "Je te joins le doc, regarde-le vite, bref.",
+   "english": "I am attaching the doc, look at it quickly.",
+   "register": "casual",
+   "examSafe": false,
+   "level": "C1",
+   "theme": "registers"
+  },
+  {
+   "id": "fr-c1-070",
+   "book": "Ce retard, j'y suis pour rien, moi.",
+   "spoken": "Ce retard, j'y suis pour rien, moi, en fait.",
+   "english": "This delay, it is nothing to do with me.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "registers"
+  },
+  {
+   "id": "fr-c1-071",
+   "book": "Dans mon cabinet, on vouvoie les clients, toujours.",
+   "spoken": "Dans mon cabinet, on vouvoie les clients, toujours, du coup.",
+   "english": "In my firm, we always use vous with clients.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "registers"
+  },
+  {
+   "id": "fr-c1-072",
+   "book": "Au bureau, on se tutoie tous, même avec la directrice.",
+   "spoken": "Au bureau, on se tutoie tous, même avec la directrice, bref.",
+   "english": "At the office we all use tu, even with the director.",
+   "register": "neutral",
+   "examSafe": false,
+   "level": "C1",
+   "theme": "registers"
+  },
+  {
+   "id": "fr-c1-073",
+   "book": "Le familier n'est pas une faute en soi.",
+   "spoken": "Le familier n'est pas une faute en soi, en fait.",
+   "english": "Familiar register is not a mistake in itself.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "registers"
+  },
+  {
+   "id": "fr-c1-074",
+   "book": "La faute, c'est le mauvais registre au mauvais endroit.",
+   "spoken": "La faute, c'est le mauvais registre au mauvais endroit, du coup.",
+   "english": "The mistake is wrong register in wrong place.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "registers"
+  },
+  {
+   "id": "fr-c1-075",
+   "book": "Écris courant-soutenu, mais comprends tout.",
+   "spoken": "Écris courant-soutenu, mais comprends tout, bref.",
+   "english": "Write neutral-formal, but understand everything.",
+   "register": "neutral",
+   "examSafe": false,
+   "level": "C1",
+   "theme": "registers"
+  },
+  {
+   "id": "fr-c1-076",
+   "book": "Elle a le cœur sur la main, elle aide tout le monde.",
+   "spoken": "Elle a le cœur sur la main, elle aide tout le monde, en fait.",
+   "english": "She is generous-hearted; she helps everyone.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "idioms"
+  },
+  {
+   "id": "fr-c1-077",
+   "book": "Ce voyage nous a coûté les yeux de la tête.",
+   "spoken": "Ce voyage nous a coûté les yeux de la tête, du coup.",
+   "english": "This trip cost us a fortune.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "idioms"
+  },
+  {
+   "id": "fr-c1-078",
+   "book": "Il m'a posé un lapin hier soir.",
+   "spoken": "Il m'a posé un lapin hier soir, bref.",
+   "english": "He stood me up last night.",
+   "register": "casual",
+   "examSafe": false,
+   "level": "C1",
+   "theme": "idioms"
+  },
+  {
+   "id": "fr-c1-079",
+   "book": "J'ai un chat dans la gorge, je ne peux pas chanter.",
+   "spoken": "J'ai un chat dans la gorge, je peux pas chanter.",
+   "english": "I have a frog in my throat; I cannot sing.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "idioms"
+  },
+  {
+   "id": "fr-c1-080",
+   "book": "Nous avons du pain sur la planche cette semaine.",
+   "spoken": "On a du pain sur la planche cette semaine.",
+   "english": "We have a lot on our plate this week.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "idioms"
+  },
+  {
+   "id": "fr-c1-081",
+   "book": "Il a mis les pieds dans le plat avec sa remarque.",
+   "spoken": "Il a mis les pieds dans le plat avec sa remarque, bref.",
+   "english": "He put his foot in it with his remark.",
+   "register": "neutral",
+   "examSafe": false,
+   "level": "C1",
+   "theme": "idioms"
+  },
+  {
+   "id": "fr-c1-082",
+   "book": "Petit à petit, l'oiseau fait son nid.",
+   "spoken": "Petit à petit, l'oiseau fait son nid, en fait.",
+   "english": "Little by little, the bird builds its nest.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "idioms"
+  },
+  {
+   "id": "fr-c1-083",
+   "book": "Quand les poules auront des dents !",
+   "spoken": "Quand les poules auront des dents , du coup!",
+   "english": "When pigs fly!",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "idioms"
+  },
+  {
+   "id": "fr-c1-084",
+   "book": "Elle a tiré son épingle du jeu dans cette négociation.",
+   "spoken": "Elle a tiré son épingle du jeu dans cette négociation, bref.",
+   "english": "She came out of this negotiation well.",
+   "register": "neutral",
+   "examSafe": false,
+   "level": "C1",
+   "theme": "idioms"
+  },
+  {
+   "id": "fr-c1-085",
+   "book": "Je ne suis pas dans mon assiette aujourd'hui.",
+   "spoken": "Je suis pas dans mon assiette aujourd'hui.",
+   "english": "I feel off today.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "idioms"
+  },
+  {
+   "id": "fr-c1-086",
+   "book": "Je me suis cassé la tête sur ce dossier toute la nuit.",
+   "spoken": "Je me suis cassé la tête sur ce dossier toute la nuit, du coup.",
+   "english": "I racked my brains over this file all night.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "idioms"
+  },
+  {
+   "id": "fr-c1-087",
+   "book": "Il raconte parfois des salades pour se justifier.",
+   "spoken": "Il raconte parfois des salades pour se justifier, bref.",
+   "english": "He sometimes tells fibs to justify himself.",
+   "register": "casual",
+   "examSafe": false,
+   "level": "C1",
+   "theme": "idioms"
+  },
+  {
+   "id": "fr-c1-088",
+   "book": "Je préfère mettre la main à la pâte et avancer.",
+   "spoken": "Je préfère mettre la main à la pâte et avancer, en fait.",
+   "english": "I prefer to pitch in and move forward.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "idioms"
+  },
+  {
+   "id": "fr-c1-089",
+   "book": "Mieux vaut tard que jamais, comme on dit.",
+   "spoken": "Mieux vaut tard que jamais, comme on dit, du coup.",
+   "english": "Better late than never, as they say.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "idioms"
+  },
+  {
+   "id": "fr-c1-090",
+   "book": "L'habit ne fait pas le moine.",
+   "spoken": "L'habit ne fait pas le moine, bref.",
+   "english": "Clothes do not make the man.",
+   "register": "neutral",
+   "examSafe": false,
+   "level": "C1",
+   "theme": "idioms"
+  },
+  {
+   "id": "fr-c1-091",
+   "book": "Notre problématique porte sur l'effet du télétravail sur la cohésion d'équipe.",
+   "spoken": "Notre problématique porte sur l'effet du télétravail sur la cohésion d'équipe.",
+   "english": "Our research question concerns effect of remote work on team cohesion.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "academia"
+  },
+  {
+   "id": "fr-c1-092",
+   "book": "L'état de l'art révèle un manque de données longitudinales.",
+   "spoken": "L'état de l'art révèle un manque de données longitudinales.",
+   "english": "The literature review reveals lack of longitudinal data.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "academia"
+  },
+  {
+   "id": "fr-c1-093",
+   "book": "Nous avons mené des entretiens auprès d'un échantillon de quarante salariés.",
+   "spoken": "On a mené des entretiens auprès d'un échantillon de quarante salariés.",
+   "english": "We conducted interviews with sample of forty employees.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "academia"
+  },
+  {
+   "id": "fr-c1-094",
+   "book": "Ces résultats suggèrent une corrélation, sans démontrer une causalité.",
+   "spoken": "Ces résultats suggèrent une corrélation, sans démontrer une causalité.",
+   "english": "These results suggest correlation, without demonstrating causality.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "academia"
+  },
+  {
+   "id": "fr-c1-095",
+   "book": "Comme le souligne Martin, le contexte organisationnel compte.",
+   "spoken": "Comme le souligne Martin, le contexte organisationnel compte.",
+   "english": "As Martin emphasises, organisational context matters.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "academia"
+  },
+  {
+   "id": "fr-c1-096",
+   "book": "Dans la limite de notre échantillon, l'hypothèse se trouve corroborée.",
+   "spoken": "Dans la limite de notre échantillon, l'hypothèse se trouve corroborée.",
+   "english": "Within limits of our sample, hypothesis is corroborated.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "academia"
+  },
+  {
+   "id": "fr-c1-097",
+   "book": "Il a été procédé à une analyse thématique des verbatims.",
+   "spoken": "Il a été procédé à une analyse thématique des verbatims.",
+   "english": "A thematic analysis of transcripts was carried out.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "academia"
+  },
+  {
+   "id": "fr-c1-098",
+   "book": "Ces limites ouvrent des pistes pour des recherches ultérieures.",
+   "spoken": "Ces limites ouvrent des pistes pour des recherches ultérieures, du coup.",
+   "english": "These limitations open avenues for further research.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "academia"
+  },
+  {
+   "id": "fr-c1-099",
+   "book": "Je me tiens à votre disposition pour vos questions.",
+   "spoken": "Je me tiens à votre disposition pour vos questions.",
+   "english": "I am at your disposal for your questions.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "academia"
+  },
+  {
+   "id": "fr-c1-100",
+   "book": "À première vue, les données contredisent notre hypothèse initiale.",
+   "spoken": "À première vue, les données contredisent notre hypothèse initiale, en fait.",
+   "english": "At first sight, data contradict our initial hypothesis.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "academia"
+  },
+  {
+   "id": "fr-c1-101",
+   "book": "Sans citation, ce n'est plus de la recherche.",
+   "spoken": "Sans citation, ce n'est plus de la recherche, du coup.",
+   "english": "Without citation, it is no longer research.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "academia"
+  },
+  {
+   "id": "fr-c1-102",
+   "book": "On revendique ce que les données portent, rien de plus.",
+   "spoken": "On revendique ce que les données portent, rien de plus, bref.",
+   "english": "One claims what data bear, nothing more.",
+   "register": "neutral",
+   "examSafe": false,
+   "level": "C1",
+   "theme": "academia"
+  },
+  {
+   "id": "fr-c1-103",
+   "book": "Je ne confondrai plus corrélation et causalité.",
+   "spoken": "Je confondrai plus corrélation et causalité.",
+   "english": "I will no longer confuse correlation and causality.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "academia"
+  },
+  {
+   "id": "fr-c1-104",
+   "book": "Ton échantillon est petit, tu annonces ses limites.",
+   "spoken": "Ton échantillon est petit, tu annonces ses limites, du coup.",
+   "english": "Your sample is small; you state its limits.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "academia"
+  },
+  {
+   "id": "fr-c1-105",
+   "book": "L'honnêteté scientifique commence par les limites.",
+   "spoken": "L'honnêteté scientifique commence par les limites, bref.",
+   "english": "Scientific honesty begins with limitations.",
+   "register": "neutral",
+   "examSafe": false,
+   "level": "C1",
+   "theme": "academia"
+  },
+  {
+   "id": "fr-c1-106",
+   "book": "Aux termes de l'article 5, le locataire est tenu de payer le loyer.",
+   "spoken": "Aux termes de l'article 5, le locataire est tenu de payer le loyer.",
+   "english": "Under article 5, tenant is required to pay rent.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "law and administration"
+  },
+  {
+   "id": "fr-c1-107",
+   "book": "Le présent contrat peut être résilié avec un préavis de trois mois.",
+   "spoken": "Le présent contrat peut être résilié avec un préavis de trois mois.",
+   "english": "This contract may be terminated with three months' notice.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "law and administration"
+  },
+  {
+   "id": "fr-c1-108",
+   "book": "À défaut de paiement, une mise en demeure sera envoyée.",
+   "spoken": "À défaut de paiement, une mise en demeure sera envoyée.",
+   "english": "Failing payment, formal notice will be sent.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "law and administration"
+  },
+  {
+   "id": "fr-c1-109",
+   "book": "Le cas échéant, une indemnité sera versée.",
+   "spoken": "Le cas échéant, une indemnité sera versée.",
+   "english": "If applicable, compensation will be paid.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "law and administration"
+  },
+  {
+   "id": "fr-c1-110",
+   "book": "Conformément à la réglementation en vigueur, le dossier est complet.",
+   "spoken": "Conformément à la réglementation en vigueur, le dossier est complet.",
+   "english": "In accordance with regulations in force, file is complete.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "law and administration"
+  },
+  {
+   "id": "fr-c1-111",
+   "book": "Ci-après dénommé le bailleur, Monsieur Martin signe le bail.",
+   "spoken": "Ci-après dénommé le bailleur, Monsieur Martin signe le bail.",
+   "english": "Hereinafter called the landlord, Mr Martin signs lease.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "law and administration"
+  },
+  {
+   "id": "fr-c1-112",
+   "book": "Nonobstant cette clause, les parties peuvent négocier un avenant.",
+   "spoken": "Nonobstant cette clause, les parties peuvent négocier un avenant.",
+   "english": "Notwithstanding this clause, parties may negotiate amendment.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "law and administration"
+  },
+  {
+   "id": "fr-c1-113",
+   "book": "Lu et approuvé, fait à Lyon le 3 mars.",
+   "spoken": "Lu et approuvé, fait à Lyon le 3 mars.",
+   "english": "Read and approved, done in Lyon on 3 March.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "law and administration"
+  },
+  {
+   "id": "fr-c1-114",
+   "book": "Il incombe au preneur d'assurer les locaux.",
+   "spoken": "Il incombe au preneur d'assurer les locaux.",
+   "english": "It is incumbent on tenant to insure premises.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "law and administration"
+  },
+  {
+   "id": "fr-c1-115",
+   "book": "Tout litige relèvera du tribunal compétent.",
+   "spoken": "Tout litige relèvera du tribunal compétent.",
+   "english": "Any dispute will fall under competent court.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "law and administration"
+  },
+  {
+   "id": "fr-c1-116",
+   "book": "Qui doit faire quoi, avant quand, sous quelle peine ?",
+   "spoken": "Qui doit faire quoi, avant quand, sous quelle peine , du coup?",
+   "english": "Who must do what, by when, under what penalty?",
+   "register": "neutral",
+   "examSafe": false,
+   "level": "C1",
+   "theme": "law and administration"
+  },
+  {
+   "id": "fr-c1-117",
+   "book": "Je ne confondrai plus délai et retard.",
+   "spoken": "Je confondrai plus délai et retard.",
+   "english": "I will no longer confuse deadline and delay.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "law and administration"
+  },
+  {
+   "id": "fr-c1-118",
+   "book": "Ni résilier un contrat et démissionner d'un poste.",
+   "spoken": "Ni résilier un contrat et démissionner d'un poste, en fait.",
+   "english": "Nor terminating a contract and resigning from a job.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "law and administration"
+  },
+  {
+   "id": "fr-c1-119",
+   "book": "Je signe en connaissance de cause, après relecture.",
+   "spoken": "Je signe en connaissance de cause, après relecture, du coup.",
+   "english": "I sign with full knowledge, after rereading.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "law and administration"
+  },
+  {
+   "id": "fr-c1-120",
+   "book": "Le droit cherche la précision, pas l'élégance.",
+   "spoken": "Le droit cherche la précision, pas l'élégance, bref.",
+   "english": "Law seeks precision, not elegance.",
+   "register": "neutral",
+   "examSafe": false,
+   "level": "C1",
+   "theme": "law and administration"
+  },
+  {
+   "id": "fr-c1-121",
+   "book": "Selon le rapport, les ventes augmentent.",
+   "spoken": "Selon le rapport, les ventes augmentent, en fait.",
+   "english": "According to the report, sales are increasing.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "media"
+  },
+  {
+   "id": "fr-c1-122",
+   "book": "Le ministre aurait démissionné, selon la presse.",
+   "spoken": "Le ministre aurait démissionné, selon la presse, du coup.",
+   "english": "The minister reportedly resigned, according to press.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "media"
+  },
+  {
+   "id": "fr-c1-123",
+   "book": "Un soi-disant expert a promis des résultats rapides.",
+   "spoken": "Un soi-disant expert a promis des résultats rapides, bref.",
+   "english": "A so-called expert promised quick results.",
+   "register": "neutral",
+   "examSafe": false,
+   "level": "C1",
+   "theme": "media"
+  },
+  {
+   "id": "fr-c1-124",
+   "book": "À en croire les réseaux sociaux, tout va mal.",
+   "spoken": "À en croire les réseaux sociaux, tout va mal, en fait.",
+   "english": "If social networks are to be believed, everything is going badly.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "media"
+  },
+  {
+   "id": "fr-c1-125",
+   "book": "La fausse information circule plus vite que la vraie.",
+   "spoken": "La fausse information circule plus vite que la vraie, du coup.",
+   "english": "Fake news circulates faster than real news.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "media"
+  },
+  {
+   "id": "fr-c1-126",
+   "book": "Il faut vérifier la source avant de partager.",
+   "spoken": "Il faut vérifier la source avant de partager, bref.",
+   "english": "One must check source before sharing.",
+   "register": "neutral",
+   "examSafe": false,
+   "level": "C1",
+   "theme": "media"
+  },
+  {
+   "id": "fr-c1-127",
+   "book": "Le titre accrocheur ne dit pas tout l'article.",
+   "spoken": "Le titre accrocheur ne dit pas tout l'article, en fait.",
+   "english": "The catchy headline does not say whole article.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "media"
+  },
+  {
+   "id": "fr-c1-128",
+   "book": "L'algorithme recommande ce qui nous conforte.",
+   "spoken": "L'algorithme recommande ce qui nous conforte, du coup.",
+   "english": "The algorithm recommends what comforts us.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "media"
+  },
+  {
+   "id": "fr-c1-129",
+   "book": "La bulle de filtres enferme chacun dans ses opinions.",
+   "spoken": "La bulle de filtres enferme chacun dans ses opinions, bref.",
+   "english": "The filter bubble locks everyone in their opinions.",
+   "register": "neutral",
+   "examSafe": false,
+   "level": "C1",
+   "theme": "media"
+  },
+  {
+   "id": "fr-c1-130",
+   "book": "Le débat public mérite mieux que des slogans.",
+   "spoken": "Le débat public mérite mieux que des slogans, en fait.",
+   "english": "Public debate deserves better than slogans.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "media"
+  },
+  {
+   "id": "fr-c1-131",
+   "book": "Bien qu'il fût tard, elle continua à lire le journal.",
+   "spoken": "Bien qu'il fût tard, elle continua à lire le journal, du coup.",
+   "english": "Although it was late, she kept reading newspaper.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "media"
+  },
+  {
+   "id": "fr-c1-132",
+   "book": "Il entra dans la pièce et regarda autour de lui.",
+   "spoken": "Il entra dans la pièce et regarda autour de lui, bref.",
+   "english": "He entered room and looked around him.",
+   "register": "neutral",
+   "examSafe": false,
+   "level": "C1",
+   "theme": "media"
+  },
+  {
+   "id": "fr-c1-133",
+   "book": "La pluie tombait lorsque le train arriva.",
+   "spoken": "La pluie tombait lorsque le train arriva, en fait.",
+   "english": "Rain was falling when train arrived.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "media"
+  },
+  {
+   "id": "fr-c1-134",
+   "book": "Soudain, la porte s'ouvrit sur le plateau.",
+   "spoken": "Soudain, la porte s'ouvrit sur le plateau, du coup.",
+   "english": "Suddenly, door opened onto set.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "media"
+  },
+  {
+   "id": "fr-c1-135",
+   "book": "Je reconnais les formes littéraires, je ne les utilise pas au bureau.",
+   "spoken": "Je reconnais les formes littéraires, je ne les utilise pas au bureau, bref.",
+   "english": "I recognise literary forms; I do not use them at office.",
+   "register": "neutral",
+   "examSafe": false,
+   "level": "C1",
+   "theme": "media"
+  },
+  {
+   "id": "fr-c1-136",
+   "book": "Le patrimoine lyonnais mérite d'être protégé.",
+   "spoken": "Le patrimoine lyonnais mérite d'être protégé, en fait.",
+   "english": "Lyon heritage deserves to be protected.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "culture"
+  },
+  {
+   "id": "fr-c1-137",
+   "book": "Cette métaphore de la mer renvoie à la liberté.",
+   "spoken": "Cette métaphore de la mer renvoie à la liberté, du coup.",
+   "english": "This sea metaphor refers to freedom.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "culture"
+  },
+  {
+   "id": "fr-c1-138",
+   "book": "L'incipit plonge le lecteur dans une ville en guerre.",
+   "spoken": "L'incipit plonge le lecteur dans une ville en guerre, bref.",
+   "english": "The opening plunges reader into city at war.",
+   "register": "neutral",
+   "examSafe": false,
+   "level": "C1",
+   "theme": "culture"
+  },
+  {
+   "id": "fr-c1-139",
+   "book": "On peut y voir une critique du pouvoir.",
+   "spoken": "On peut y voir une critique du pouvoir, en fait.",
+   "english": "One can see in it a critique of power.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "culture"
+  },
+  {
+   "id": "fr-c1-140",
+   "book": "La chute renverse tout ce que le lecteur croyait.",
+   "spoken": "La chute renverse tout ce que le lecteur croyait, du coup.",
+   "english": "The ending overturns everything reader believed.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "culture"
+  },
+  {
+   "id": "fr-c1-141",
+   "book": "Il convient de noter l'ironie du titre.",
+   "spoken": "Il convient de noter l'ironie du titre.",
+   "english": "It is worth noting irony of title.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "culture"
+  },
+  {
+   "id": "fr-c1-142",
+   "book": "Chaque observation, une preuve textuelle, un effet.",
+   "spoken": "Chaque observation, une preuve textuelle, un effet, en fait.",
+   "english": "Each observation, textual proof, an effect.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "culture"
+  },
+  {
+   "id": "fr-c1-143",
+   "book": "Je ne résumerai plus l'intrigue en guise d'analyse.",
+   "spoken": "Je résumerai plus l'intrigue en guise d'analyse.",
+   "english": "I will no longer summarise plot as analysis.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "culture"
+  },
+  {
+   "id": "fr-c1-144",
+   "book": "Lire lentement, voir loin, c'est le plaisir du C1.",
+   "spoken": "Lire lentement, voir loin, c'est le plaisir du C1, bref.",
+   "english": "Read slowly, see far: that is C1 pleasure.",
+   "register": "neutral",
+   "examSafe": false,
+   "level": "C1",
+   "theme": "culture"
+  },
+  {
+   "id": "fr-c1-145",
+   "book": "La voix du personnage traverse la grammaire du narrateur.",
+   "spoken": "La voix du personnage traverse la grammaire du narrateur, en fait.",
+   "english": "Character's voice crosses narrator's grammar.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "culture"
+  },
+  {
+   "id": "fr-c1-146",
+   "book": "Sans guillemets, le discours indirect libre nous piège.",
+   "spoken": "Sans guillemets, le discours indirect libre nous piège, du coup.",
+   "english": "Without quotation marks, free indirect style traps us.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "culture"
+  },
+  {
+   "id": "fr-c1-147",
+   "book": "Le conte commence par il était une fois.",
+   "spoken": "Le conte commence par il était une fois, bref.",
+   "english": "The tale begins with once upon a time.",
+   "register": "neutral",
+   "examSafe": false,
+   "level": "C1",
+   "theme": "culture"
+  },
+  {
+   "id": "fr-c1-148",
+   "book": "Ne fût-ce que pour une heure, restez.",
+   "spoken": "Ne fût-ce que pour une heure, restez, en fait.",
+   "english": "If only for an hour, stay.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "culture"
+  },
+  {
+   "id": "fr-c1-149",
+   "book": "Coûte que coûte, il terminerait son livre.",
+   "spoken": "Coûte que coûte, il terminerait son livre, du coup.",
+   "english": "Whatever it cost, he would finish his book.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "culture"
+  },
+  {
+   "id": "fr-c1-150",
+   "book": "L'accent circonflexe change tout, fut contre fût.",
+   "spoken": "L'accent circonflexe change tout, fut contre fût, bref.",
+   "english": "The circumflex changes everything, passé simple against subjunctive.",
+   "register": "neutral",
+   "examSafe": false,
+   "level": "C1",
+   "theme": "culture"
+  }
+ ]
+}

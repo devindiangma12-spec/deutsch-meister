@@ -1,0 +1,1874 @@
+[
+  {
+    "slug": "de-c1-33-konjunktiv1-voll",
+    "level": "C1",
+    "title": "Reporting with distance: Konjunktiv I in full",
+    "canDo": "I can report statements, claims and demands with full Konjunktiv I, mark my distance or agreement, and handle press, academic and legal reporting accurately.",
+    "story": "Lena now writes summaries for a Berlin policy institute. Every sentence must show who claims what — and whether Lena believes it. Ben, reading her drafts, learns how much meaning hides in sei, habe and werde.",
+    "grammar": {
+      "title": "Konjunktiv I full system: present, perfect, future, passive, modal",
+      "plainEnglish": "C1 reporting is a complete system. Present: er mache, sie komme, es sei, er habe, sie werde, er könne/müsse/wolle/dürfe. Perfect: er habe gemacht, sie sei gekommen (habe/sei + Partizip II). Future: er werde kommen; future perfect: er werde gekommen sein. Passive: das werde geprüft; perfect passive: das sei geprüft worden. Where Konjunktiv I equals the indicative (ich/wir/sie-plural mache/machen), switch to Konjunktiv II: sie hätten, wir kämen, sie würden arbeiten. The mood itself signals distance: 'Er sagt, er sei unschuldig' reports neutrally; indicative 'dass er unschuldig ist' sounds like you agree; Konjunktiv II 'er wäre unschuldig' hints you doubt it. Reporting verbs grade your stance: feststellen (fact), erklären, betonen, behaupten (claim, possibly false), vorgeben (pretend), einräumen (concede). Demands use möge/solle: Der Ausschuss fordert, die Regierung möge handeln. The cliff bridge: English uses 'reportedly/allegedly' adverbs; German builds the distance into the verb itself — one letter, sei instead of ist, carries the whole stance.",
+      "examples": [
+        {
+          "target": "Der Zeuge sagte aus, er habe den Mann nicht gesehen.",
+          "english": "The witness testified that he had not seen the man."
+        },
+        {
+          "target": "Die Firma gab bekannt, sie werde die Preise nicht erhöhen.",
+          "english": "The company announced it would not raise prices."
+        },
+        {
+          "target": "Es heißt, der Vertrag sei bereits unterschrieben worden.",
+          "english": "It is said the contract has already been signed."
+        },
+        {
+          "target": "Sie behauptete, sie wisse von nichts.",
+          "english": "She claimed she knew nothing about it."
+        },
+        {
+          "target": "Der Ausschuss fordert, die Regierung möge sofort handeln.",
+          "english": "The committee demands that the government act immediately."
+        },
+        {
+          "target": "Man räumte ein, Fehler gemacht zu haben.",
+          "english": "It was conceded that mistakes had been made."
+        },
+        {
+          "target": "Er gab vor, krank zu sein, obwohl er im Urlaub war.",
+          "english": "He pretended to be ill although he was on holiday."
+        },
+        {
+          "target": "Laut Studie hätten viele Teilnehmer die Fragen missverstanden.",
+          "english": "According to the study, many participants had misunderstood the questions."
+        },
+        {
+          "target": "Die Ministerin betonte, es werde keine Kürzungen geben.",
+          "english": "The minister emphasised there would be no cuts."
+        },
+        {
+          "target": "Er stellte fest, die Lage sei ernst, aber nicht hoffnungslos.",
+          "english": "He stated that the situation was serious but not hopeless."
+        }
+      ]
+    },
+    "dialogue": [
+      {
+        "speaker": "Lena",
+        "target": "Der Bericht sagt, die Kosten seien stärker gestiegen als erwartet.",
+        "spoken": "Der Bericht sagt, die Kosten seien stärker gestiegen als erwartet.",
+        "english": "The report says costs have risen more strongly than expected.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Und die Firma behauptet, sie habe davon nichts gewusst.",
+        "spoken": "Und die Firma behauptet, sie habe davon nichts gewusst, klar.",
+        "english": "And the company claims it knew nothing about it.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Genau dieses 'behauptet' zeigt Distanz. Ich glaube es nicht ganz.",
+        "spoken": "Genau dieses 'behauptet' zeigt Distanz. Ich glaub' es nicht ganz.",
+        "english": "Exactly that 'claims' shows distance. I do not quite believe it.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Und wenn du 'feststellt' schreibst, klingt es wie eine Tatsache.",
+        "spoken": "Und wenn du 'feststellt' schreibst, klingt es wie 'ne Tatsache.",
+        "english": "And if you write 'states', it sounds like a fact.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Richtig. Der Ausschuss fordert übrigens, die Regierung möge handeln.",
+        "spoken": "Richtig. Der Ausschuss fordert übrigens, die Regierung möge handeln.",
+        "english": "Right. The committee, by the way, demands that the government act.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Möge klingt wie ein Wunsch aus einem alten Brief.",
+        "spoken": "Möge klingt wie ein Wunsch aus 'nem alten Brief, ehrlich.",
+        "english": "Möge sounds like a wish from an old letter.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "In der Presse ist es normal: Er möge sich äußern, heißt es dann.",
+        "spoken": "In der Presse ist es normal: Er möge sich äußern, heißt es dann.",
+        "english": "In the press it is normal: he is requested to comment, as they say.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Es heißt auch, der Vertrag sei schon unterschrieben worden.",
+        "spoken": "Es heißt auch, der Vertrag sei schon unterschrieben worden.",
+        "english": "It is also said the contract has already been signed.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Das schreibe ich so, solange niemand es offiziell bestätigt.",
+        "spoken": "Das schreib' ich so, solange niemand es offiziell bestätigt.",
+        "english": "I write it that way as long as nobody confirms it officially.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Ein Buchstabe Abstand: sei statt ist. Das ist schon elegant.",
+        "spoken": "Ein Buchstabe Abstand: sei statt ist. Das ist schon elegant.",
+        "english": "One letter of distance: sei instead of ist. That is elegant.",
+        "register": "casual",
+        "examSafe": true
+      }
+    ],
+    "vocabThemes": [
+      "Konjunktiv I forms: sei, habe, werde, könne, müsse, wisse; perfect habe gemacht/sei gekommen",
+      "passive reporting: werde geprüft, sei geprüft worden; demands with möge/solle",
+      "stance verbs: feststellen, einräumen, behaupten, vorgeben, betonen",
+      "distance signal: indicative = agreement, Konjunktiv I = neutral, Konjunktiv II = doubt"
+    ],
+    "mission": "Take a news article. Rewrite five statements as reported speech with Konjunktiv I, choosing reporting verbs that show your stance (feststellen vs behaupten), including one perfect passive (sei … worden) and one demand with möge.",
+    "exercises": [
+      {
+        "type": "mcq",
+        "prompt": "Choose: Es heißt, der Vertrag ___ unterschrieben worden.",
+        "options": [
+          "sei",
+          "ist gewesen",
+          "wäre gewesen"
+        ],
+        "answer": "sei",
+        "explanation": "Reported perfect passive: sei … worden."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Which verb signals most distance/doubt?",
+        "options": [
+          "feststellen",
+          "behaupten",
+          "bestätigen"
+        ],
+        "answer": "behaupten",
+        "explanation": "behaupten = claim, possibly untrue."
+      },
+      {
+        "type": "fill",
+        "prompt": "Konjunktiv I of wissen: Sie sagte, sie ___ von nichts.",
+        "answer": "wisse",
+        "explanation": "wissen → sie wisse."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Demand form: Der Ausschuss fordert, die Regierung ___ handeln.",
+        "options": [
+          "möge",
+          "mag",
+          "möchte gern"
+        ],
+        "answer": "möge",
+        "explanation": "Formal demand: möge + infinitive."
+      },
+      {
+        "type": "order",
+        "prompt": "Put in order: habe / Er / sagte / , / er / den Mann / nicht / gesehen",
+        "answer": "Er sagte, er habe den Mann nicht gesehen.",
+        "explanation": "habe + Partizip II at the end."
+      },
+      {
+        "type": "mcq",
+        "prompt": "'Sie hätten die Fragen missverstanden' (laut Studie) uses Konjunktiv II because:",
+        "options": [
+          "it is a wish",
+          "Konjunktiv I plural looks like indicative",
+          "it is future"
+        ],
+        "answer": "Konjunktiv I plural looks like indicative",
+        "explanation": "sie haben = indicative form, so hätten."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Die Firma gab bekannt, sie ___ die Preise nicht erhöhen. (werden)",
+        "answer": "werde",
+        "explanation": "Future reporting: sie werde … erhöhen."
+      },
+      {
+        "type": "nativeChoice",
+        "prompt": "Neutral press reporting:",
+        "options": [
+          "Der Minister ist unschuldig, sagt er.",
+          "Der Minister sagte, er sei unschuldig.",
+          "Der Minister wäre unschuldig, sagt er so."
+        ],
+        "answer": "Der Minister sagte, er sei unschuldig.",
+        "explanation": "Konjunktiv I sei = neutral report."
+      },
+      {
+        "type": "mcq",
+        "prompt": "'Er gab vor, krank zu sein' means:",
+        "options": [
+          "He was really ill.",
+          "He pretended to be ill.",
+          "He reported his illness."
+        ],
+        "answer": "He pretended to be ill.",
+        "explanation": "vorgeben = to pretend."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Man räumte ein, Fehler ___ zu haben. (machen)",
+        "answer": "gemacht",
+        "explanation": "einräumen + Partizip II + zu haben."
+      }
+    ]
+  },
+  {
+    "slug": "de-c1-34-nominalisierung",
+    "level": "C1",
+    "title": "Academic density: Nominalisierung and Funktionsverbgefüge",
+    "canDo": "I can write academic and official German with nominalisations and function-verb constructions, and unpack dense sentences into clear clauses when speaking.",
+    "story": "Lena drafts a funding application for her Berlin institute. Her supervisor returns it covered in red: 'Mehr Nominalstil, bitte — aber verständlich!' Ben helps her find the balance between dense and readable.",
+    "grammar": {
+      "title": "Nominalisierung advanced + Funktionsverbgefüge (in Anspruch nehmen, zur Verfügung stehen)",
+      "plainEnglish": "Academic German turns verbs and adjectives into nouns and lets light 'function verbs' carry the grammar: entscheiden → eine Entscheidung treffen; prüfen → einer Prüfung unterziehen; helfen → Hilfe leisten; beachten → Beachtung finden; anwenden → zur Anwendung kommen; berücksichtigen → in Betracht ziehen; benutzen → in Anspruch nehmen / Gebrauch machen von; verfügbar sein → zur Verfügung stehen; sich verändern → eine Veränderung erfahren. The noun carries the meaning, the verb only the tense and person — that is the Funktionsverbgefüge. Nominalisation also chains Genitiv attributes: die Prüfung der eingereichten Unterlagen durch die zuständige Abteilung. Prepositional frames replace clauses: im Hinblick auf, unter Berücksichtigung von, in Anbetracht der Lage, zwecks, mangels, hinsichtlich. The cliff bridge: English academic style also nominalises ('the implementation of the decision'), so the instinct transfers; the German trap is overdoing it until no human verb remains. C1 skill is dosage: dense in the application, unpacked in the presentation — 'Wir haben entschieden' spoken, 'Die Entscheidung wurde getroffen' written.",
+      "examples": [
+        {
+          "target": "Die Entscheidung wurde nach langer Diskussion getroffen.",
+          "english": "The decision was made after a long discussion."
+        },
+        {
+          "target": "Das neue Verfahren kommt ab Januar zur Anwendung.",
+          "english": "The new procedure will be applied from January."
+        },
+        {
+          "target": "Bitte nehmen Sie unsere Beratung in Anspruch.",
+          "english": "Please make use of our advice."
+        },
+        {
+          "target": "Die Daten stehen allen Forschern zur Verfügung.",
+          "english": "The data are available to all researchers."
+        },
+        {
+          "target": "Unter Berücksichtigung der Kosten ist der Plan realistisch.",
+          "english": "Taking the costs into account, the plan is realistic."
+        },
+        {
+          "target": "Seine Kritik fand in der Sitzung große Beachtung.",
+          "english": "His criticism received great attention in the meeting."
+        },
+        {
+          "target": "Die Stadt leistet den Familien finanzielle Hilfe.",
+          "english": "The city provides the families with financial help."
+        },
+        {
+          "target": "Im Hinblick auf die Zukunft müssen wir jetzt handeln.",
+          "english": "With regard to the future we must act now."
+        },
+        {
+          "target": "Die Lage hat eine deutliche Veränderung erfahren.",
+          "english": "The situation has undergone a clear change."
+        },
+        {
+          "target": "Mangels Beweisen wurde das Verfahren eingestellt.",
+          "english": "For lack of evidence the proceedings were discontinued."
+        }
+      ]
+    },
+    "dialogue": [
+      {
+        "speaker": "Lena",
+        "target": "Mein Chef will mehr Nominalstil: nicht 'wir entscheiden', sondern 'eine Entscheidung treffen'.",
+        "spoken": "Mein Chef will mehr Nominalstil: nicht 'wir entscheiden', sondern 'eine Entscheidung treffen'.",
+        "english": "My boss wants more nominal style: not 'we decide' but 'make a decision'.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Und 'helfen' wird zu 'Hilfe leisten'. Klingt gleich offizieller.",
+        "spoken": "Und 'helfen' wird zu 'Hilfe leisten'. Klingt gleich offizieller.",
+        "english": "And 'help' becomes 'provide help'. Sounds more official immediately.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Genau. Die Daten stehen zur Verfügung, statt: Die Daten sind da.",
+        "spoken": "Genau. Die Daten stehen zur Verfügung, statt: Die Daten sind da.",
+        "english": "Exactly. The data are available, instead of: the data are there.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Aber wenn du das so präsentierst, schlafen alle ein.",
+        "spoken": "Aber wenn du das so präsentierst, schlafen alle ein, ehrlich.",
+        "english": "But if you present it like that, everyone falls asleep.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Deshalb: schriftlich dicht, mündlich klar. Das ist die C1-Dosierung.",
+        "spoken": "Deshalb: schriftlich dicht, mündlich klar. Das ist die C1-Dosierung.",
+        "english": "That is why: dense in writing, clear in speech. That is the C1 dosage.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Unter Berücksichtigung meiner Müdigkeit brauche ich jetzt Kaffee.",
+        "spoken": "Unter Berücksichtigung meiner Müdigkeit brauch' ich jetzt Kaffee.",
+        "english": "Taking my tiredness into account, I need coffee now.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Dein Antrag auf Kaffee findet hiermit Beachtung.",
+        "spoken": "Dein Antrag auf Kaffee findet hiermit Beachtung.",
+        "english": "Your application for coffee hereby receives attention.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Und wird hoffentlich zur Anwendung gebracht. Also: gekocht.",
+        "spoken": "Und wird hoffentlich zur Anwendung gebracht. Also: gekocht.",
+        "english": "And will hopefully be put into application. That is: brewed.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Im Hinblick auf unsere Freundschaft: Ich koche ihn.",
+        "spoken": "Im Hinblick auf unsere Freundschaft: Ich koch' ihn.",
+        "english": "With regard to our friendship: I will make it.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Diese Entscheidung wurde einstimmig getroffen. Von mir.",
+        "spoken": "Diese Entscheidung wurde einstimmig getroffen. Von mir.",
+        "english": "This decision was made unanimously. By me.",
+        "register": "casual",
+        "examSafe": true
+      }
+    ],
+    "vocabThemes": [
+      "Funktionsverbgefüge: eine Entscheidung treffen, Hilfe leisten, Beachtung finden",
+      "zur Anwendung kommen, in Anspruch nehmen, zur Verfügung stehen, in Betracht ziehen",
+      "Genitiv chains: die Prüfung der Unterlagen durch die Abteilung",
+      "formal frames: im Hinblick auf, unter Berücksichtigung, mangels, hinsichtlich + Genitiv"
+    ],
+    "mission": "Rewrite a plain paragraph twice: once in dense academic style with five Funktionsverbgefüge and two Genitiv chains, once as a clear spoken version. Compare: what does each version gain and lose?",
+    "exercises": [
+      {
+        "type": "mcq",
+        "prompt": "'Eine Entscheidung treffen' means:",
+        "options": [
+          "to meet a decision",
+          "to make a decision",
+          "to hit a decision"
+        ],
+        "answer": "to make a decision",
+        "explanation": "treffen is the function verb for Entscheidung."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Choose: Die Daten stehen allen ___ Verfügung.",
+        "options": [
+          "zur",
+          "in der",
+          "bei"
+        ],
+        "answer": "zur",
+        "explanation": "zur Verfügung stehen = to be available."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Bitte nehmen Sie unsere Beratung in ___ .",
+        "answer": "Anspruch",
+        "explanation": "in Anspruch nehmen = to make use of."
+      },
+      {
+        "type": "mcq",
+        "prompt": "'Mangels Beweisen' means:",
+        "options": [
+          "with many proofs",
+          "for lack of evidence",
+          "despite evidence"
+        ],
+        "answer": "for lack of evidence",
+        "explanation": "mangels + Genitiv = for lack of."
+      },
+      {
+        "type": "order",
+        "prompt": "Put in order: Anwendung / Das Verfahren / kommt / zur / ab Januar",
+        "answer": "Das Verfahren kommt ab Januar zur Anwendung.",
+        "explanation": "zur Anwendung kommen."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Which is the spoken, unpacked version?",
+        "options": [
+          "Die Lage erfuhr eine Veränderung.",
+          "Die Lage hat sich verändert.",
+          "Eine Veränderung der Lage erfolgte."
+        ],
+        "answer": "Die Lage hat sich verändert.",
+        "explanation": "Speech prefers the plain verb."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Unter ___ der Kosten ist der Plan realistisch. (berücksichtigen → noun)",
+        "answer": "Berücksichtigung",
+        "explanation": "unter Berücksichtigung + Genitiv."
+      },
+      {
+        "type": "nativeChoice",
+        "prompt": "Academic sentence for a funding application:",
+        "options": [
+          "Wir gucken uns die Kosten an und so.",
+          "Unter Berücksichtigung der Kosten ist das Vorhaben realistisch.",
+          "Kosten sind halt wichtig, ne."
+        ],
+        "answer": "Unter Berücksichtigung der Kosten ist das Vorhaben realistisch.",
+        "explanation": "Nominal frame + Genitiv = academic register."
+      },
+      {
+        "type": "mcq",
+        "prompt": "'Seine Kritik fand Beachtung' means:",
+        "options": [
+          "His criticism was ignored.",
+          "His criticism received attention.",
+          "He found criticism."
+        ],
+        "answer": "His criticism received attention.",
+        "explanation": "Beachtung finden = to receive attention."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Die Stadt leistet den Familien finanzielle ___ .",
+        "answer": "Hilfe",
+        "explanation": "Hilfe leisten = to provide help."
+      }
+    ]
+  },
+  {
+    "slug": "de-c1-35-partizipialkonstruktionen",
+    "level": "C1",
+    "title": "Compressed clauses: Partizipialkonstruktionen",
+    "canDo": "I can read and build extended participle constructions, gerundives and participle clauses that compress whole sentences in formal and literary German.",
+    "story": "Lena reads a Berlin novel where one sentence carries three participle constructions. She and Ben dissect it on the U-Bahn, then try writing their own — first badly, then beautifully.",
+    "grammar": {
+      "title": "Partizipialkonstruktionen: extended attributes, participle clauses, Gerundivum",
+      "plainEnglish": "C1 German compresses clauses into participles. Extended attribute: die von der Stadt im vergangenen Jahr beschlossenen Maßnahmen (the measures decided by the city last year) — everything between article and noun is one attribute; read the noun first, then unpack. Partizip I is active and simultaneous: der lachende Mann, die steigenden Preise; Partizip II is passive or completed: der geschriebene Brief, die gestiegene Zahl. Participle clauses replace adverbial clauses in written style: In Berlin angekommen, rief sie sofort an (= Als sie in Berlin angekommen war …); Von der Arbeit erschöpft, ging er früh ins Bett; Das Problem erkennend, handelte die Chefin schnell. The Gerundivum (zu + Partizip I) expresses necessity or possibility: die zu erledigenden Aufgaben, ein nicht zu unterschätzendes Risiko. Nominalised participles name people: der Vorsitzende, die Studierenden, die Verletzten — declined like adjectives. The cliff bridge: English '-ing' clauses ('Arriving in Berlin, she called') exist but are rarer; German formal prose uses them constantly, and the exam reading text will test whether you can unpack them without a dictionary.",
+      "examples": [
+        {
+          "target": "Die von der Stadt beschlossenen Maßnahmen treten im Januar in Kraft.",
+          "english": "The measures decided by the city come into force in January."
+        },
+        {
+          "target": "In Berlin angekommen, rief sie sofort ihre Mutter an.",
+          "english": "Having arrived in Berlin, she immediately called her mother."
+        },
+        {
+          "target": "Von der langen Reise erschöpft, ging er früh ins Bett.",
+          "english": "Exhausted by the long journey, he went to bed early."
+        },
+        {
+          "target": "Die steigenden Mieten belasten viele Familien.",
+          "english": "Rising rents burden many families."
+        },
+        {
+          "target": "Das ist ein nicht zu unterschätzendes Risiko.",
+          "english": "That is a risk not to be underestimated."
+        },
+        {
+          "target": "Die zu erledigenden Aufgaben stehen auf der Liste.",
+          "english": "The tasks to be done are on the list."
+        },
+        {
+          "target": "Der Vorsitzende eröffnete die Sitzung um neun Uhr.",
+          "english": "The chairperson opened the meeting at nine o'clock."
+        },
+        {
+          "target": "Das Problem erkennend, handelte die Chefin sofort.",
+          "english": "Recognising the problem, the boss acted immediately."
+        },
+        {
+          "target": "Die im letzten Jahr gestiegenen Preise sinken nun langsam.",
+          "english": "Prices, which rose last year, are now slowly falling."
+        },
+        {
+          "target": "Die Verletzten wurden ins Krankenhaus gebracht.",
+          "english": "The injured were taken to hospital."
+        }
+      ]
+    },
+    "dialogue": [
+      {
+        "speaker": "Lena",
+        "target": "Hör mal: „Die von der Stadt im vergangenen Jahr beschlossenen Maßnahmen …“",
+        "spoken": "Hör mal: „Die von der Stadt im vergangenen Jahr beschlossenen Maßnahmen …“",
+        "english": "Listen: 'The measures decided by the city in the past year …'",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Ein Satz im Satz. Das Nomen kommt erst am Ende: Maßnahmen.",
+        "spoken": "Ein Satz im Satz. Das Nomen kommt erst am Ende: Maßnahmen.",
+        "english": "A sentence within a sentence. The noun comes only at the end: measures.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Genau, man liest rückwärts: Maßnahmen, beschlossen, von der Stadt, letztes Jahr.",
+        "spoken": "Genau, man liest rückwärts: Maßnahmen, beschlossen, von der Stadt, letztes Jahr.",
+        "english": "Exactly, you read backwards: measures, decided, by the city, last year.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Und „In Berlin angekommen, rief sie an“ heißt: Als sie angekommen war.",
+        "spoken": "Und „In Berlin angekommen, rief sie an“ heißt: Als sie angekommen war.",
+        "english": "And 'Arrived in Berlin, she called' means: when she had arrived.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Richtig. Schriftlich elegant, mündlich würde man es auspacken.",
+        "spoken": "Richtig. Schriftlich elegant, mündlich würd' man es auspacken.",
+        "english": "Right. Elegant in writing; in speech you would unpack it.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Von der Grammatik erschöpft, bestelle ich jetzt einen Kaffee.",
+        "spoken": "Von der Grammatik erschöpft, bestell' ich jetzt einen Kaffee.",
+        "english": "Exhausted by grammar, I am now ordering a coffee.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Der Kaffee trinkende Ben ist mein Lieblings-Ben.",
+        "spoken": "Der Kaffee trinkende Ben ist mein Lieblings-Ben.",
+        "english": "Coffee-drinking Ben is my favourite Ben.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Und die zu erledigenden Aufgaben warten leider trotzdem.",
+        "spoken": "Und die zu erledigenden Aufgaben warten leider trotzdem.",
+        "english": "And the tasks to be done are unfortunately still waiting.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Ein nicht zu unterschätzendes Problem, aber lösbar.",
+        "spoken": "Ein nicht zu unterschätzendes Problem, aber lösbar.",
+        "english": "A problem not to be underestimated, but solvable.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Die Studierenden in diesem Café würden dir zustimmen.",
+        "spoken": "Die Studierenden in diesem Café würden dir zustimmen, echt.",
+        "english": "The students in this café would agree with you.",
+        "register": "casual",
+        "examSafe": true
+      }
+    ],
+    "vocabThemes": [
+      "extended attribute: die von der Stadt beschlossenen Maßnahmen — noun first, unpack backwards",
+      "Partizip I active/simultaneous vs Partizip II passive/completed",
+      "participle clauses: In Berlin angekommen, … / Von der Arbeit erschöpft, …",
+      "Gerundivum zu + Partizip I; nominalised participles der Vorsitzende, die Studierenden"
+    ],
+    "mission": "Take a formal text paragraph. Unpack three participle constructions into full clauses, then compress three of your own sentences into participle attributes or clauses. Read both versions aloud and note the register difference.",
+    "exercises": [
+      {
+        "type": "mcq",
+        "prompt": "'Die steigenden Mieten' = rents that:",
+        "options": [
+          "have risen and stopped",
+          "are rising",
+          "were raised by someone"
+        ],
+        "answer": "are rising",
+        "explanation": "Partizip I = active, simultaneous."
+      },
+      {
+        "type": "mcq",
+        "prompt": "'In Berlin angekommen, rief sie an' unpacks to:",
+        "options": [
+          "Als sie in Berlin angekommen war, rief sie an.",
+          "Weil Berlin ankam, rief sie an.",
+          "Damit sie ankommt, rief sie an."
+        ],
+        "answer": "Als sie in Berlin angekommen war, rief sie an.",
+        "explanation": "Participle clause replaces als-clause."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Die zu ___ Aufgaben stehen auf der Liste. (erledigen)",
+        "answer": "erledigenden",
+        "explanation": "Gerundivum: zu erledigenden Aufgaben."
+      },
+      {
+        "type": "mcq",
+        "prompt": "In 'die von der Stadt beschlossenen Maßnahmen' the head noun is:",
+        "options": [
+          "Stadt",
+          "beschlossenen",
+          "Maßnahmen"
+        ],
+        "answer": "Maßnahmen",
+        "explanation": "Head noun stands at the end of the attribute."
+      },
+      {
+        "type": "order",
+        "prompt": "Put in order: erschöpft / Von der Reise / , / ging / er / früh ins Bett",
+        "answer": "Von der Reise erschöpft, ging er früh ins Bett.",
+        "explanation": "Participle clause first, verb-second main clause."
+      },
+      {
+        "type": "mcq",
+        "prompt": "'Ein nicht zu unterschätzendes Risiko' means a risk that:",
+        "options": [
+          "must not be underestimated",
+          "was underestimated",
+          "is small"
+        ],
+        "answer": "must not be underestimated",
+        "explanation": "nicht zu + Partizip I = not to be …"
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Der ___ eröffnete die Sitzung. (vorsitzen → nominalised participle)",
+        "answer": "Vorsitzende",
+        "explanation": "der Vorsitzende = the chairperson."
+      },
+      {
+        "type": "nativeChoice",
+        "prompt": "Elegant written sentence:",
+        "options": [
+          "Die im letzten Jahr gestiegenen Preise sinken nun.",
+          "Die Preise sind letztes Jahr gestiegen und sinken nun halt.",
+          "Preise gestiegen letztes Jahr, sinken nun, ne."
+        ],
+        "answer": "Die im letzten Jahr gestiegenen Preise sinken nun.",
+        "explanation": "Extended Partizip II attribute = written register."
+      },
+      {
+        "type": "mcq",
+        "prompt": "'Die Verletzten wurden gebracht' — die Verletzten are:",
+        "options": [
+          "the injurers",
+          "the injured people",
+          "the injuries"
+        ],
+        "answer": "the injured people",
+        "explanation": "Nominalised Partizip II = people affected."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Das Problem ___ , handelte die Chefin sofort. (erkennen, Partizip I)",
+        "answer": "erkennend",
+        "explanation": "Partizip I clause: Das Problem erkennend, …"
+      }
+    ]
+  },
+  {
+    "slug": "de-c1-36-modalpartikeln-register",
+    "level": "C1",
+    "title": "The music of German: Modalpartikeln and Registerwechsel",
+    "canDo": "I can use modal particles (ja, doch, halt, eben, mal, wohl, schon, denn) with their real nuances, and switch register deliberately between casual, neutral and formal German.",
+    "story": "Ben's Berlin colleagues say he sounds 'like a textbook'. Lena records a day of real conversations — café, office, authority — and they analyse the little words that carry tone: ja, doch, halt, eben, mal.",
+    "grammar": {
+      "title": "Modalpartikeln nuance + Registerwechsel (casual / neutral / formal)",
+      "plainEnglish": "Modal particles carry attitude, not facts — and they are where textbook German becomes native German. ja = shared knowledge / mild surprise: Das ist ja toll!; Du weißt ja, wie es ist. doch = contradiction of a negative assumption, or soft insistence: Komm doch mit!; Das stimmt doch gar nicht. halt/eben = resigned acceptance, 'that's just how it is': Dann warten wir halt; Es ist eben so (eben slightly more formal). mal softens requests: Gib mir mal das Salz; Schau mal! wohl = assumption: Er ist wohl krank. schon = reassurance or concession: Das wird schon; Schon gut, aber … denn in questions shows friendly interest: Was machst du denn hier? eigentlich softens or shifts topic. Registerwechsel is the C1 master skill: same content, three costumes. Casual: 'Kannst du mir mal kurz helfen?' Neutral: 'Könnten Sie mir bitte kurz helfen?' Formal: 'Ich wäre Ihnen dankbar, wenn Sie mir behilflich sein könnten.' The cliff bridge: particles are untranslatable word-for-word — never insert them into exam writing (except quoted speech), but in speaking they are the difference between correct and native. ExamSafe rule: particles in Sprechen yes, in Schreiben no.",
+      "examples": [
+        {
+          "target": "Das ist ja eine Überraschung!",
+          "english": "Well, that is a surprise!"
+        },
+        {
+          "target": "Komm doch einfach mit, das wird schön.",
+          "english": "Just come along, it will be nice."
+        },
+        {
+          "target": "Dann warten wir halt noch zehn Minuten.",
+          "english": "Then we will just wait another ten minutes."
+        },
+        {
+          "target": "Gib mir mal bitte das Salz.",
+          "english": "Pass me the salt, please (softened)."
+        },
+        {
+          "target": "Er ist wohl noch im Büro.",
+          "english": "He is probably still at the office."
+        },
+        {
+          "target": "Das wird schon werden, keine Sorge.",
+          "english": "It will be fine, do not worry."
+        },
+        {
+          "target": "Was machst du denn hier in Berlin?",
+          "english": "What are you doing here in Berlin then?"
+        },
+        {
+          "target": "Du weißt ja, wie das Wetter hier ist.",
+          "english": "You know how the weather is here, after all."
+        },
+        {
+          "target": "Es ist eben nicht immer einfach.",
+          "english": "It is just not always easy."
+        },
+        {
+          "target": "Schau mal, da drüben ist noch ein Platz frei.",
+          "english": "Look, there is still a free seat over there."
+        }
+      ]
+    },
+    "dialogue": [
+      {
+        "speaker": "Ben",
+        "target": "Meine Kollegen sagen, ich klinge wie ein Lehrbuch. Das ist ja nett.",
+        "spoken": "Meine Kollegen sagen, ich klinge wie ein Lehrbuch. Das ist ja nett.",
+        "english": "My colleagues say I sound like a textbook. That is nice, isn't it.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Dir fehlen die kleinen Wörter. Sag doch mal: Gib mir mal den Kaffee.",
+        "spoken": "Dir fehlen die kleinen Wörter. Sag doch mal: Gib mir mal den Kaffee.",
+        "english": "You are missing the little words. Just say: pass me the coffee.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Gib mir mal den Kaffee. Klingt gleich freundlicher.",
+        "spoken": "Gib mir mal den Kaffee. Klingt gleich freundlicher, echt.",
+        "english": "Pass me the coffee. Sounds friendlier straight away.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Und wenn der Zug zu spät ist, sagen Berliner: Dann warten wir halt.",
+        "spoken": "Und wenn der Zug zu spät ist, sagen Berliner: Dann warten wir halt.",
+        "english": "And when the train is late, Berliners say: then we just wait.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Halt heißt also: Es ist eben so, kein Drama.",
+        "spoken": "Halt heißt also: Es ist eben so, kein Drama.",
+        "english": "So halt means: that is just how it is, no drama.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Genau. Und 'wohl' ist eine Vermutung: Er ist wohl noch im Büro.",
+        "spoken": "Genau. Und 'wohl' ist eine Vermutung: Er ist wohl noch im Büro.",
+        "english": "Exactly. And wohl is an assumption: he is probably still at the office.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Was machst du denn eigentlich hier? Das klingt neugierig, nicht streng.",
+        "spoken": "Was machst du denn eigentlich hier? Das klingt neugierig, nicht streng.",
+        "english": "What are you actually doing here? That sounds curious, not strict.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Perfekt. Aber in der Prüfung schreibst du das nicht, nur im Sprechen.",
+        "spoken": "Perfekt. Aber in der Prüfung schreibst du das nicht, nur im Sprechen.",
+        "english": "Perfect. But in the exam you do not write that, only in speaking.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Verstanden: Schreiben förmlich, Sprechen mit Musik.",
+        "spoken": "Verstanden: Schreiben förmlich, Sprechen mit Musik.",
+        "english": "Understood: writing formal, speaking with music.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Das wird schon, Ben. Du klingst schon viel weniger nach Lehrbuch.",
+        "spoken": "Das wird schon, Ben. Du klingst schon viel weniger nach Lehrbuch.",
+        "english": "It will be fine, Ben. You already sound much less like a textbook.",
+        "register": "neutral",
+        "examSafe": true
+      }
+    ],
+    "vocabThemes": [
+      "ja shared knowledge/surprise; doch insistence/contradiction; halt/eben resignation",
+      "mal softens requests; wohl assumption; schon reassurance; denn friendly interest",
+      "Registerwechsel: casual / neutral / formal versions of the same request",
+      "exam rule: particles in speaking, not in formal writing"
+    ],
+    "mission": "Record or script the same request three ways — casual with mal/doch, neutral polite, formal with Konjunktiv — then hold a 3-minute conversation using ja, doch, halt, mal and wohl each once, naturally.",
+    "exercises": [
+      {
+        "type": "mcq",
+        "prompt": "'Das ist ja toll!' — ja expresses:",
+        "options": [
+          "a question",
+          "surprise/shared knowledge",
+          "a command"
+        ],
+        "answer": "surprise/shared knowledge",
+        "explanation": "ja marks surprise or known facts."
+      },
+      {
+        "type": "mcq",
+        "prompt": "'Gib mir mal das Salz' — mal makes the request:",
+        "options": [
+          "ruder",
+          "softer",
+          "formal"
+        ],
+        "answer": "softer",
+        "explanation": "mal softens imperatives."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete (resignation): Dann warten wir ___ noch zehn Minuten.",
+        "answer": "halt",
+        "explanation": "halt/eben = resigned acceptance."
+      },
+      {
+        "type": "mcq",
+        "prompt": "'Er ist wohl krank' means:",
+        "options": [
+          "He is certainly ill.",
+          "He is probably ill.",
+          "He wants to be ill."
+        ],
+        "answer": "He is probably ill.",
+        "explanation": "wohl = assumption."
+      },
+      {
+        "type": "order",
+        "prompt": "Put in order: doch / Komm / einfach / mit",
+        "answer": "Komm doch einfach mit.",
+        "explanation": "doch softens/insists in invitations."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Where do modal particles belong in the exam?",
+        "options": [
+          "in formal writing",
+          "in speaking",
+          "nowhere"
+        ],
+        "answer": "in speaking",
+        "explanation": "Particles are spoken register; keep writing clean."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete (reassurance): Das wird ___ werden, keine Sorge.",
+        "answer": "schon",
+        "explanation": "schon reassures: it will be fine."
+      },
+      {
+        "type": "nativeChoice",
+        "prompt": "Most native casual request:",
+        "options": [
+          "Gib mir mal kurz den Stift.",
+          "Gib mir den Stift sofort.",
+          "Du gibst mir den Stift, ja?"
+        ],
+        "answer": "Gib mir mal kurz den Stift.",
+        "explanation": "mal + kurz = natural softened request."
+      },
+      {
+        "type": "mcq",
+        "prompt": "'Was machst du denn hier?' — denn shows:",
+        "options": [
+          "anger",
+          "friendly interest",
+          "past tense"
+        ],
+        "answer": "friendly interest",
+        "explanation": "denn in questions = friendly curiosity."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Du weißt ___ , wie das Wetter hier ist. (shared knowledge)",
+        "answer": "ja",
+        "explanation": "ja = as you know."
+      }
+    ]
+  },
+  {
+    "slug": "de-c1-37-textkohaesion",
+    "level": "C1",
+    "title": "Texts that flow: Textkohäsion and argument structure",
+    "canDo": "I can write coherent academic and journalistic texts: topic sentences, pronoun and synonym chains, connectors for concession, consequence and exemplification, and a clear conclusion.",
+    "story": "Lena writes an essay for a Berlin journal about remote work. Her first draft is correct but choppy. Together with Ben she rebuilds it: one idea per paragraph, every sentence hooked to the previous one.",
+    "grammar": {
+      "title": "Textkohäsion: reference chains, connector system, paragraph architecture",
+      "plainEnglish": "Cohesion is the invisible glue examiners reward. Reference chains avoid repetition: die Maßnahme → sie → diese Regelung → die genannte Vorschrift; use demonstratives (dieser, jener, derjenige), pronouns and synonyms instead of repeating the noun. Connector system by function: addition (darüber hinaus, zudem, ferner), contrast (hingegen, demgegenüber, wohingegen), concession (zwar … aber, wenngleich, obgleich, allerdings), consequence (folglich, infolgedessen, somit, daher), exemplification (beispielsweise, etwa, so etwa), summary (zusammenfassend, insgesamt, abschließend). Zwar … aber is the classic C1 concession frame: Zwar spart Homeoffice Zeit, aber der Austausch leidet. Wohingegen and während (contrast) take verb-final clauses; hingegen is verb-second. Paragraph architecture: topic sentence, evidence/example, mini-conclusion; the last sentence of a paragraph hooks into the next (Diese Entwicklung wirft jedoch die Frage auf, …). The cliff bridge: English 'however' at sentence start maps to jedoch/allerdings with verb-second order — Allerdings ist zu bedenken, dass … — never 'Allerdings es ist …'. One connector per sentence is enough; cohesion is chains, not confetti.",
+      "examples": [
+        {
+          "target": "Zwar spart Homeoffice Zeit, aber der Austausch im Team leidet darunter.",
+          "english": "Admittedly home office saves time, but exchange within the team suffers from it."
+        },
+        {
+          "target": "Die Maßnahme wurde beschlossen. Diese Regelung tritt im Januar in Kraft.",
+          "english": "The measure was decided. This regulation comes into force in January."
+        },
+        {
+          "target": "Wohingegen die Mieten in Berlin steigen, sinken sie auf dem Land.",
+          "english": "Whereas rents in Berlin are rising, they are falling in the countryside."
+        },
+        {
+          "target": "Infolgedessen mussten viele Familien umziehen.",
+          "english": "As a result, many families had to move."
+        },
+        {
+          "target": "Beispielsweise zeigt eine Studie aus dem Jahr 2024 deutliche Effekte.",
+          "english": "For example, a study from 2024 shows clear effects."
+        },
+        {
+          "target": "Allerdings ist zu bedenken, dass die Kosten weiter steigen.",
+          "english": "However, it must be borne in mind that costs continue to rise."
+        },
+        {
+          "target": "Zusammenfassend lässt sich sagen, dass beide Seiten Argumente haben.",
+          "english": "In summary, it can be said that both sides have arguments."
+        },
+        {
+          "target": "Die Stadt baut neue Wohnungen. Darüber hinaus fördert sie den Nahverkehr.",
+          "english": "The city is building new flats. Moreover it promotes local transport."
+        },
+        {
+          "target": "Hingegen bleibt die Lage auf dem Arbeitsmarkt angespannt.",
+          "english": "By contrast, the situation on the labour market remains tense."
+        },
+        {
+          "target": "Diese Entwicklung wirft jedoch eine wichtige Frage auf.",
+          "english": "This development, however, raises an important question."
+        }
+      ]
+    },
+    "dialogue": [
+      {
+        "speaker": "Lena",
+        "target": "Mein Essay ist korrekt, aber er springt. Jeder Satz steht allein.",
+        "spoken": "Mein Essay ist korrekt, aber er springt. Jeder Satz steht allein.",
+        "english": "My essay is correct, but it jumps. Every sentence stands alone.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Du brauchst Ketten: die Maßnahme, diese Regelung, sie. Nicht immer dasselbe Wort.",
+        "spoken": "Du brauchst Ketten: die Maßnahme, diese Regelung, sie. Nicht immer dasselbe Wort.",
+        "english": "You need chains: the measure, this regulation, it. Not always the same word.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Und zwar … aber für das Zugeständnis: Zwar spart Homeoffice Zeit, aber …",
+        "spoken": "Und zwar … aber für das Zugeständnis: Zwar spart Homeoffice Zeit, aber …",
+        "english": "And zwar … aber for the concession: admittedly home office saves time, but …",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Genau. Wohingegen für den Gegensatz, infolgedessen für die Folge.",
+        "spoken": "Genau. Wohingegen für den Gegensatz, infolgedessen für die Folge.",
+        "english": "Exactly. Wohingegen for contrast, infolgedessen for consequence.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Allerdings ist zu bedenken, dass ein Konnektor pro Satz reicht.",
+        "spoken": "Allerdings ist zu bedenken, dass ein Konnektor pro Satz reicht.",
+        "english": "However, it must be borne in mind that one connector per sentence is enough.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Kein Konfetti, nur Ketten. Das merke ich mir.",
+        "spoken": "Kein Konfetti, nur Ketten. Das merk' ich mir.",
+        "english": "No confetti, only chains. I will remember that.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Jeder Absatz: Thema, Beispiel, kleine Schlussfolgerung.",
+        "spoken": "Jeder Absatz: Thema, Beispiel, kleine Schlussfolgerung.",
+        "english": "Every paragraph: topic, example, small conclusion.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Und der letzte Satz hakt in den nächsten ein. Wie ein Reißverschluss.",
+        "spoken": "Und der letzte Satz hakt in den nächsten ein. Wie ein Reißverschluss.",
+        "english": "And the last sentence hooks into the next. Like a zip.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Zusammenfassend lässt sich sagen: Der Text fließt jetzt.",
+        "spoken": "Zusammenfassend lässt sich sagen: Der Text fließt jetzt.",
+        "english": "In summary it can be said: the text flows now.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Darüber hinaus hast du einen sehr geduldigen Lektor. Mich.",
+        "spoken": "Darüber hinaus hast du einen sehr geduldigen Lektor. Mich.",
+        "english": "Moreover you have a very patient editor. Me.",
+        "register": "casual",
+        "examSafe": true
+      }
+    ],
+    "vocabThemes": [
+      "reference chains: noun → pronoun → demonstrative → synonym (diese Regelung)",
+      "connector functions: zudem, hingegen, wohingegen, infolgedessen, beispielsweise",
+      "concession frame zwar … aber; allerdings ist zu bedenken, dass …",
+      "paragraph architecture: topic sentence, evidence, hook into next paragraph"
+    ],
+    "mission": "Write a 250-word essay paragraph chain on remote work: three paragraphs, each with topic sentence and hook, using zwar…aber, wohingegen, infolgedessen, beispielsweise and zusammenfassend, with no noun repeated three times in a row.",
+    "exercises": [
+      {
+        "type": "mcq",
+        "prompt": "Choose: Zwar ist der Plan gut, ___ er ist zu teuer.",
+        "options": [
+          "aber",
+          "denn",
+          "weil"
+        ],
+        "answer": "aber",
+        "explanation": "zwar … aber concession frame."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Wohingegen introduces:",
+        "options": [
+          "a consequence",
+          "a contrast (verb-final)",
+          "an example"
+        ],
+        "answer": "a contrast (verb-final)",
+        "explanation": "wohingegen = whereas, verb at the end."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: ___ lässt sich sagen, dass beide Seiten Argumente haben. (summary)",
+        "answer": "Zusammenfassend",
+        "explanation": "zusammenfassend = in summary."
+      },
+      {
+        "type": "mcq",
+        "prompt": "'Infolgedessen mussten viele umziehen' — infolgedessen shows:",
+        "options": [
+          "consequence",
+          "contrast",
+          "purpose"
+        ],
+        "answer": "consequence",
+        "explanation": "infolgedessen = as a result."
+      },
+      {
+        "type": "order",
+        "prompt": "Put in order: ist / Allerdings / zu bedenken / , / steigen / dass / die Kosten",
+        "answer": "Allerdings ist zu bedenken, dass die Kosten steigen.",
+        "explanation": "allerdings + verb-second; dass-clause verb-final."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Best reference chain:",
+        "options": [
+          "die Maßnahme … die Maßnahme … die Maßnahme",
+          "die Maßnahme … diese Regelung … sie",
+          "Maßnahme Maßnahme Maßnahme"
+        ],
+        "answer": "die Maßnahme … diese Regelung … sie",
+        "explanation": "Pronoun/synonym chains create cohesion."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Die Stadt baut Wohnungen. Darüber ___ fördert sie den Nahverkehr.",
+        "answer": "hinaus",
+        "explanation": "darüber hinaus = moreover."
+      },
+      {
+        "type": "nativeChoice",
+        "prompt": "Academic topic sentence:",
+        "options": [
+          "Homeoffice verändert die Arbeitswelt grundlegend.",
+          "Homeoffice ist halt so ein Ding, ne.",
+          "Man arbeitet jetzt zu Hause und so weiter."
+        ],
+        "answer": "Homeoffice verändert die Arbeitswelt grundlegend.",
+        "explanation": "Clear topic sentence opens the paragraph."
+      },
+      {
+        "type": "mcq",
+        "prompt": "'Hingegen bleibt die Lage angespannt' — hingegen word order:",
+        "options": [
+          "verb-final",
+          "verb-second",
+          "no verb"
+        ],
+        "answer": "verb-second",
+        "explanation": "hingegen is a verb-second adverb."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: ___ zeigt eine Studie deutliche Effekte. (for example)",
+        "answer": "Beispielsweise",
+        "explanation": "beispielsweise = for example."
+      }
+    ]
+  },
+  {
+    "slug": "de-c1-38-idiomatik",
+    "level": "C1",
+    "title": "Saying it like a native: Idiomatik and fixed expressions",
+    "canDo": "I can understand and use common idioms, collocations and fixed expressions in professional and everyday contexts, and recognise when an idiom would be too informal.",
+    "story": "At a Berlin office party Lena hears 'Das ist nicht mein Bier', 'Wir sitzen alle in einem Boot', 'Kopf hoch!'. Ben collects idioms for a week; Lena sorts them by register — office-safe or friends-only.",
+    "grammar": {
+      "title": "Idiomatik: idioms, collocations, fixed verb-noun combinations",
+      "plainEnglish": "Idioms are meaning packages you cannot build word by word: Das ist nicht mein Bier (not my problem), Wir sitzen alle in einem Boot (we are all in the same boat), Kopf hoch! (chin up), Daumen drücken (keep fingers crossed), ins Fettnäpfchen treten (put your foot in it), auf dem Schlauch stehen (to be slow on the uptake), die Nase voll haben (to be fed up), um den heißen Brei herumreden (beat about the bush), den Nagel auf den Kopf treffen (hit the nail on the head), zwei Fliegen mit einer Klappe schlagen (kill two birds with one stone). Collocations are the quieter C1 test: eine Entscheidung treffen (not machen), einen Antrag stellen, Kritik üben, eine Rolle spielen, in Frage kommen, zur Sprache kommen, einen Vortrag halten, Verantwortung übernehmen. Register decides: 'Das ist nicht mein Bier' among friends, 'Dafür bin ich nicht zuständig' to a client. The cliff bridge: many idioms have English cousins (same boat, nail on the head) but the image often differs (Daumen drücken = press thumbs, not cross fingers) — learn the German picture, not a translation. In the exam, one well-placed idiom in speaking charms; three in a formal letter sink it.",
+      "examples": [
+        {
+          "target": "Wir sitzen alle in einem Boot, also helfen wir uns gegenseitig.",
+          "english": "We are all in the same boat, so we help each other."
+        },
+        {
+          "target": "Ich drücke dir für die Prüfung die Daumen.",
+          "english": "I am keeping my fingers crossed for your exam."
+        },
+        {
+          "target": "Er redet immer um den heißen Brei herum.",
+          "english": "He always beats about the bush."
+        },
+        {
+          "target": "Damit hast du den Nagel auf den Kopf getroffen.",
+          "english": "With that you hit the nail on the head."
+        },
+        {
+          "target": "Sie hat die Nase voll von den ständigen Überstunden.",
+          "english": "She is fed up with the constant overtime."
+        },
+        {
+          "target": "Entschuldigung, da stand ich wohl auf dem Schlauch.",
+          "english": "Sorry, I was a bit slow on the uptake there."
+        },
+        {
+          "target": "Mit dem neuen Plan schlagen wir zwei Fliegen mit einer Klappe.",
+          "english": "With the new plan we kill two birds with one stone."
+        },
+        {
+          "target": "Kopf hoch, morgen sieht alles besser aus.",
+          "english": "Chin up, tomorrow everything will look better."
+        },
+        {
+          "target": "Er ist ins Fettnäpfchen getreten und hat den Chef geduzt.",
+          "english": "He put his foot in it and addressed the boss informally."
+        },
+        {
+          "target": "Dieses Thema kommt heute noch zur Sprache.",
+          "english": "This topic will still come up today."
+        }
+      ]
+    },
+    "dialogue": [
+      {
+        "speaker": "Ben",
+        "target": "Auf der Feier hat jemand gesagt: Das ist nicht mein Bier.",
+        "spoken": "Auf der Feier hat jemand gesagt: Das ist nicht mein Bier.",
+        "english": "At the party someone said: that is not my beer.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Heißt: Das ist nicht mein Problem. Aber nur unter Freunden, ja?",
+        "spoken": "Heißt: Das ist nicht mein Problem. Aber nur unter Freunden, ja?",
+        "english": "It means: that is not my problem. But only among friends, okay?",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Im Büro sage ich: Dafür bin ich nicht zuständig.",
+        "spoken": "Im Büro sag' ich: Dafür bin ich nicht zuständig.",
+        "english": "At the office I say: I am not responsible for that.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Genau. Und wir sitzen alle in einem Boot kannst du überall sagen.",
+        "spoken": "Genau. Und wir sitzen alle in einem Boot kannst du überall sagen.",
+        "english": "Exactly. And we are all in the same boat you can say anywhere.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Ich drücke dir die Daumen für deinen Vortrag morgen.",
+        "spoken": "Ich drück' dir die Daumen für deinen Vortrag morgen.",
+        "english": "I am keeping my fingers crossed for your presentation tomorrow.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Danke. Hoffentlich trete ich nicht ins Fettnäpfchen.",
+        "spoken": "Danke. Hoffentlich tret' ich nicht ins Fettnäpfchen.",
+        "english": "Thanks. Hopefully I will not put my foot in it.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Du triffst den Nagel schon auf den Kopf, keine Sorge.",
+        "spoken": "Du triffst den Nagel schon auf den Kopf, keine Sorge.",
+        "english": "You will hit the nail on the head, do not worry.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Und wenn ich auf dem Schlauch stehe, hilfst du mir aus dem Publikum.",
+        "spoken": "Und wenn ich auf dem Schlauch stehe, hilfst du mir aus dem Publikum.",
+        "english": "And if I am slow on the uptake, you help me from the audience.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Kopf hoch, Lena. Zwei Fliegen mit einer Klappe: Vortrag und Applaus.",
+        "spoken": "Kopf hoch, Lena. Zwei Fliegen mit einer Klappe: Vortrag und Applaus.",
+        "english": "Chin up, Lena. Two birds with one stone: presentation and applause.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Abgemacht. Danach habe ich die Nase voll von Vorträgen — für eine Woche.",
+        "spoken": "Abgemacht. Danach hab' ich die Nase voll von Vorträgen — für eine Woche.",
+        "english": "Agreed. After that I will be fed up with presentations — for a week.",
+        "register": "neutral",
+        "examSafe": true
+      }
+    ],
+    "vocabThemes": [
+      "idioms: in einem Boot sitzen, Daumen drücken, um den heißen Brei herumreden",
+      "ins Fettnäpfchen treten, auf dem Schlauch stehen, die Nase voll haben",
+      "collocations: eine Entscheidung treffen, einen Antrag stellen, Kritik üben, eine Rolle spielen",
+      "register sorting: friends-only vs office-safe idioms"
+    ],
+    "mission": "Collect ten idioms or collocations from a week of listening. Sort them office-safe vs friends-only, write one true sentence with each, and use two naturally in your next conversation or presentation.",
+    "exercises": [
+      {
+        "type": "mcq",
+        "prompt": "'Ich drücke dir die Daumen' means:",
+        "options": [
+          "I press your thumbs",
+          "I keep my fingers crossed for you",
+          "I push you"
+        ],
+        "answer": "I keep my fingers crossed for you",
+        "explanation": "Daumen drücken = fingers crossed."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Correct collocation:",
+        "options": [
+          "eine Entscheidung machen",
+          "eine Entscheidung treffen",
+          "eine Entscheidung tun"
+        ],
+        "answer": "eine Entscheidung treffen",
+        "explanation": "treffen is the fixed verb."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Wir sitzen alle in einem ___ .",
+        "answer": "Boot",
+        "explanation": "in einem Boot sitzen = same boat."
+      },
+      {
+        "type": "mcq",
+        "prompt": "'Er redet um den heißen Brei herum' means he:",
+        "options": [
+          "cooks porridge",
+          "beats about the bush",
+          "speaks clearly"
+        ],
+        "answer": "beats about the bush",
+        "explanation": "um den heißen Brei herumreden."
+      },
+      {
+        "type": "order",
+        "prompt": "Put in order: die Nase / Sie / voll / hat / von Überstunden",
+        "answer": "Sie hat die Nase voll von Überstunden.",
+        "explanation": "die Nase voll haben von + Dativ."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Office-safe version of 'Das ist nicht mein Bier':",
+        "options": [
+          "Das ist nicht mein Problem, Alter.",
+          "Dafür bin ich nicht zuständig.",
+          "Geht mich nichts an."
+        ],
+        "answer": "Dafür bin ich nicht zuständig.",
+        "explanation": "Formal register for clients."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Damit hast du den ___ auf den Kopf getroffen.",
+        "answer": "Nagel",
+        "explanation": "den Nagel auf den Kopf treffen."
+      },
+      {
+        "type": "nativeChoice",
+        "prompt": "Natural encouragement before an exam:",
+        "options": [
+          "Kopf hoch, du schaffst das!",
+          "Kopf runter, du schaffst das!",
+          "Hals hoch, du schaffst das!"
+        ],
+        "answer": "Kopf hoch, du schaffst das!",
+        "explanation": "Kopf hoch = chin up."
+      },
+      {
+        "type": "mcq",
+        "prompt": "'Auf dem Schlauch stehen' means:",
+        "options": [
+          "to stand on a hose",
+          "to be slow on the uptake",
+          "to wait in line"
+        ],
+        "answer": "to be slow on the uptake",
+        "explanation": "Idiom image differs from English."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Dieses Thema kommt heute zur ___ .",
+        "answer": "Sprache",
+        "explanation": "zur Sprache kommen = to come up."
+      }
+    ]
+  },
+  {
+    "slug": "de-c1-39-verhandlung-argumentation",
+    "level": "C1",
+    "title": "Arguing to win agreement: Verhandlung and Diskussion",
+    "canDo": "I can negotiate and debate at C1 level: concede, condition, propose compromises, soften demands and summarise positions with precise conditional and concessive structures.",
+    "story": "Lena negotiates her salary and a four-day week in Berlin; Ben role-plays the tough boss. Every round needs new tools: concessions, conditions, compromises — polite, but firm.",
+    "grammar": {
+      "title": "Negotiation language: conditional/concessive structures, softening, compromise formulas",
+      "plainEnglish": "Negotiation German balances firmness and politeness. Conditions: Wenn Sie mir entgegenkommen, wäre ich bereit, …; Vorausgesetzt, dass …; Unter der Bedingung, dass …; Falls nötig, könnten wir … Concessions: Ich räume ein, dass …; Zugegeben, …; Auch wenn das stimmt, bleibt … Compromise formulas: Wie wäre es, wenn wir uns in der Mitte treffen?; Ich könnte mir vorstellen, dass …; Darauf könnten wir uns einigen; Das wäre ein gangbarer Weg. Softening with Konjunktiv II and modal particles: Ich würde vorschlagen …; Vielleicht ließe sich das anders lösen (sich lassen = can be); Das ließe sich einrichten. Summarising: Wenn ich Sie richtig verstehe, geht es Ihnen vor allem um …; Zusammengefasst bieten Sie … an. The cliff bridge: English 'I want' becomes German 'Mir wäre wichtig, dass …' or 'Ich würde mir wünschen …' — directness that sounds honest in English sounds blunt in German negotiation. Firmness lives in structure (Voraussetzung ist allerdings …), not volume.",
+      "examples": [
+        {
+          "target": "Wenn Sie mir beim Gehalt entgegenkommen, wäre ich bereit, mehr Verantwortung zu übernehmen.",
+          "english": "If you meet me halfway on salary, I would be ready to take on more responsibility."
+        },
+        {
+          "target": "Vorausgesetzt, dass die Ziele erreicht werden, ist eine Vier-Tage-Woche möglich.",
+          "english": "Provided that the goals are achieved, a four-day week is possible."
+        },
+        {
+          "target": "Ich räume ein, dass die Kosten ein Problem sind.",
+          "english": "I concede that the costs are a problem."
+        },
+        {
+          "target": "Wie wäre es, wenn wir uns in der Mitte treffen?",
+          "english": "How about meeting in the middle?"
+        },
+        {
+          "target": "Das ließe sich sicher einrichten.",
+          "english": "That could certainly be arranged."
+        },
+        {
+          "target": "Mir wäre wichtig, dass wir eine klare Frist vereinbaren.",
+          "english": "It would be important to me that we agree a clear deadline."
+        },
+        {
+          "target": "Auch wenn das stimmt, bleibt die Frage der Finanzierung offen.",
+          "english": "Even if that is true, the question of financing remains open."
+        },
+        {
+          "target": "Darauf könnten wir uns einigen.",
+          "english": "We could agree on that."
+        },
+        {
+          "target": "Wenn ich Sie richtig verstehe, geht es Ihnen vor allem um Planungssicherheit.",
+          "english": "If I understand you correctly, you are mainly concerned with planning certainty."
+        },
+        {
+          "target": "Unter der Bedingung, dass wir im Herbst prüfen, stimme ich zu.",
+          "english": "On condition that we review in autumn, I agree."
+        }
+      ]
+    },
+    "dialogue": [
+      {
+        "speaker": "Ben",
+        "target": "Also, Frau Lena, warum sollte ich Ihnen mehr Gehalt zahlen?",
+        "spoken": "Also, Frau Lena, warum sollte ich Ihnen mehr Gehalt zahlen?",
+        "english": "So, Ms Lena, why should I pay you a higher salary?",
+        "register": "formal",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Weil ich mehr Verantwortung übernehme. Mir wäre wichtig, dass sich das auch im Gehalt zeigt.",
+        "spoken": "Weil ich mehr Verantwortung übernehme. Mir wäre wichtig, dass sich das auch im Gehalt zeigt.",
+        "english": "Because I am taking on more responsibility. It would be important to me that this is reflected in the salary.",
+        "register": "formal",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Ich räume ein, dass Ihre Arbeit gut ist. Aber das Budget ist knapp.",
+        "spoken": "Ich räume ein, dass Ihre Arbeit gut ist. Aber das Budget ist knapp.",
+        "english": "I concede that your work is good. But the budget is tight.",
+        "register": "formal",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Wie wäre es, wenn wir uns in der Mitte treffen: fünf Prozent jetzt, der Rest im Herbst?",
+        "spoken": "Wie wäre es, wenn wir uns in der Mitte treffen: fünf Prozent jetzt, der Rest im Herbst?",
+        "english": "How about meeting in the middle: five percent now, the rest in autumn?",
+        "register": "formal",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Vorausgesetzt, dass die Projektziele erreicht werden, ließe sich das einrichten.",
+        "spoken": "Vorausgesetzt, dass die Projektziele erreicht werden, ließe sich das einrichten.",
+        "english": "Provided the project goals are achieved, that could be arranged.",
+        "register": "formal",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Darauf könnten wir uns einigen. Und die Vier-Tage-Woche ab Januar?",
+        "spoken": "Darauf könnten wir uns einigen. Und die Vier-Tage-Woche ab Januar?",
+        "english": "We could agree on that. And the four-day week from January?",
+        "register": "formal",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Auch wenn ich den Wunsch verstehe, bleibt die Frage der Vertretung offen.",
+        "spoken": "Auch wenn ich den Wunsch verstehe, bleibt die Frage der Vertretung offen.",
+        "english": "Even though I understand the wish, the question of cover remains open.",
+        "register": "formal",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Ich könnte mir vorstellen, freitags erreichbar zu sein, falls nötig.",
+        "spoken": "Ich könnte mir vorstellen, freitags erreichbar zu sein, falls nötig.",
+        "english": "I could imagine being reachable on Fridays if necessary.",
+        "register": "formal",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Wenn ich Sie richtig verstehe, bieten Sie Bereitschaft gegen freie Freitage.",
+        "spoken": "Wenn ich Sie richtig verstehe, bieten Sie Bereitschaft gegen freie Freitage.",
+        "english": "If I understand you correctly, you are offering availability in exchange for free Fridays.",
+        "register": "formal",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Genau. Unter der Bedingung einer Prüfung im Herbst stimme ich zu.",
+        "spoken": "Genau. Unter der Bedingung einer Prüfung im Herbst stimme ich zu.",
+        "english": "Exactly. On condition of a review in autumn, I agree.",
+        "register": "formal",
+        "examSafe": true
+      }
+    ],
+    "vocabThemes": [
+      "conditions: vorausgesetzt, dass …; unter der Bedingung, dass …; falls nötig",
+      "concessions: ich räume ein, dass …; zugegeben; auch wenn … bleibt …",
+      "compromise: Wie wäre es, wenn …?; sich in der Mitte treffen; darauf einigen",
+      "softening: mir wäre wichtig; ich würde vorschlagen; das ließe sich einrichten"
+    ],
+    "mission": "Role-play a negotiation (salary, deadline or rent) for five minutes: open with mir wäre wichtig, concede one point, propose a compromise with Wie wäre es, wenn …, and close with a condition (vorausgesetzt, dass …).",
+    "exercises": [
+      {
+        "type": "mcq",
+        "prompt": "Choose: Vorausgesetzt, ___ die Ziele erreicht werden, ist es möglich.",
+        "options": [
+          "dass",
+          "ob",
+          "weil"
+        ],
+        "answer": "dass",
+        "explanation": "vorausgesetzt, dass + verb-final clause."
+      },
+      {
+        "type": "mcq",
+        "prompt": "'Das ließe sich einrichten' means:",
+        "options": [
+          "That could be arranged.",
+          "That must be furnished.",
+          "That is impossible."
+        ],
+        "answer": "That could be arranged.",
+        "explanation": "sich lassen + Konjunktiv II = could be done."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Wie wäre es, wenn wir uns in der ___ treffen?",
+        "answer": "Mitte",
+        "explanation": "sich in der Mitte treffen = compromise."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Softened demand:",
+        "options": [
+          "Ich will mehr Geld.",
+          "Mir wäre wichtig, dass das Gehalt steigt.",
+          "Geben Sie mir mehr Geld."
+        ],
+        "answer": "Mir wäre wichtig, dass das Gehalt steigt.",
+        "explanation": "Konjunktiv II softens negotiation demands."
+      },
+      {
+        "type": "order",
+        "prompt": "Put in order: ein / Ich / räume / , / sind / dass / die Kosten / ein Problem",
+        "answer": "Ich räume ein, dass die Kosten ein Problem sind.",
+        "explanation": "einräumen, dass + verb-final."
+      },
+      {
+        "type": "mcq",
+        "prompt": "'Darauf könnten wir uns einigen' means:",
+        "options": [
+          "We could agree on that.",
+          "We must fight about that.",
+          "That is decided already."
+        ],
+        "answer": "We could agree on that.",
+        "explanation": "sich einigen auf + Akkusativ → darauf."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Unter der ___ , dass wir prüfen, stimme ich zu.",
+        "answer": "Bedingung",
+        "explanation": "unter der Bedingung, dass …"
+      },
+      {
+        "type": "nativeChoice",
+        "prompt": "Professional summary in a negotiation:",
+        "options": [
+          "Wenn ich Sie richtig verstehe, geht es Ihnen um Sicherheit.",
+          "Sie wollen also Sicherheit, ne?",
+          "Also Sicherheit und so, ja?"
+        ],
+        "answer": "Wenn ich Sie richtig verstehe, geht es Ihnen um Sicherheit.",
+        "explanation": "Summarising shows listening and control."
+      },
+      {
+        "type": "mcq",
+        "prompt": "'Auch wenn das stimmt, bleibt die Frage offen' is a:",
+        "options": [
+          "condition",
+          "concession",
+          "purpose"
+        ],
+        "answer": "concession",
+        "explanation": "auch wenn concedes a point."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Ich könnte mir ___ , freitags erreichbar zu sein. (vorstellen)",
+        "answer": "vorstellen",
+        "explanation": "sich vorstellen + zu-infinitive."
+      }
+    ]
+  },
+  {
+    "slug": "de-c1-40-review-mock",
+    "level": "C1",
+    "title": "C1 review and Goethe C1 mock preparation",
+    "canDo": "I can handle Goethe C1 tasks: summarise and comment on texts, write structured essays and formal letters, and present and defend a position in discussion.",
+    "story": "Lena books the Goethe C1 exam in Berlin. Ben builds the final mock: a text summary with Konjunktiv I, an essay with cohesion chains, and a discussion where he plays devil's advocate.",
+    "grammar": {
+      "title": "C1 review: Konjunktiv I, Nominalstil, participles, particles, cohesion, idiom dosage",
+      "plainEnglish": "C1 is controlled range: you choose the register and the structure deliberately. Reporting with distance: er sei, sie habe gemacht, das sei geprüft worden, möge. Academic density: Nominalisierung, Funktionsverbgefüge (eine Entscheidung treffen, zur Verfügung stehen), Genitiv chains, participle constructions (die beschlossenen Maßnahmen, in Berlin angekommen). Spoken music: modal particles ja/doch/halt/mal/wohl — in Sprechen, never in formal Schreiben. Text architecture: reference chains, zwar…aber, wohingegen, infolgedessen, zusammenfassend. Idiom dosage: one in speaking, collocations everywhere (Kritik üben, eine Rolle spielen, zur Sprache kommen). Goethe C1 Schreiben asks for a structured text (essay/comment) and a formal letter; Sprechen asks for a presentation and discussion of a controversial topic. The cliff bridge: C1 examiners listen for choice — the same content in two registers proves control. Practise saying every written sentence aloud in spoken form and vice versa; that switch is the C1 skill itself.",
+      "examples": [
+        {
+          "target": "Der Autor vertritt die Auffassung, die Maßnahme sei überfällig gewesen.",
+          "english": "The author holds the view that the measure was overdue."
+        },
+        {
+          "target": "Zusammenfassend lässt sich feststellen, dass die Argumente überwiegen.",
+          "english": "In summary it can be stated that the arguments predominate."
+        },
+        {
+          "target": "Die von der Regierung beschlossenen Maßnahmen stoßen auf Kritik.",
+          "english": "The measures decided by the government meet with criticism."
+        },
+        {
+          "target": "Zwar ist der Vorschlag teuer, aber er löst ein echtes Problem.",
+          "english": "Admittedly the proposal is expensive, but it solves a real problem."
+        },
+        {
+          "target": "Darüber hinaus sollte die Finanzierung geklärt werden.",
+          "english": "Moreover the financing should be clarified."
+        },
+        {
+          "target": "Ich räume ein, dass meine Position nicht die einzige ist.",
+          "english": "I concede that my position is not the only one."
+        },
+        {
+          "target": "Das Thema kommt in der Diskussion immer wieder zur Sprache.",
+          "english": "The topic keeps coming up in the discussion."
+        },
+        {
+          "target": "Unter Berücksichtigung aller Aspekte stimme ich dem Plan zu.",
+          "english": "Taking all aspects into account, I agree with the plan."
+        },
+        {
+          "target": "Wie wäre es, wenn wir die Entscheidung vertagen?",
+          "english": "How about postponing the decision?"
+        },
+        {
+          "target": "Das wird schon, wenn wir strukturiert üben.",
+          "english": "It will be fine if we practise in a structured way."
+        }
+      ]
+    },
+    "dialogue": [
+      {
+        "speaker": "Lena",
+        "target": "C1-Probeprüfung am Samstag: Zusammenfassung, Essay, Diskussion.",
+        "spoken": "C1-Probeprüfung am Samstag: Zusammenfassung, Essay, Diskussion.",
+        "english": "C1 mock exam on Saturday: summary, essay, discussion.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "In der Zusammenfassung berichtest du mit Konjunktiv I: Der Autor sage …",
+        "spoken": "In der Zusammenfassung berichtest du mit Konjunktiv I: Der Autor sage …",
+        "english": "In the summary you report with Konjunktiv I: the author says …",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Und im Essay Ketten und Konnektoren: zwar … aber, wohingegen, folglich.",
+        "spoken": "Und im Essay Ketten und Konnektoren: zwar … aber, wohingegen, folglich.",
+        "english": "And in the essay chains and connectors: zwar … aber, wohingegen, folglich.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "In der Diskussion darfst du dann ja und doch benutzen. Mit Musik.",
+        "spoken": "In der Diskussion darfst du dann ja und doch benutzen. Mit Musik.",
+        "english": "In the discussion you may then use ja and doch. With music.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Aber keine Partikeln im formalen Brief. Das ist die Dosierung.",
+        "spoken": "Aber keine Partikeln im formalen Brief. Das ist die Dosierung.",
+        "english": "But no particles in the formal letter. That is the dosage.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Ich spiele den Advocatus Diaboli und widerspreche dir bei allem.",
+        "spoken": "Ich spiele den Advocatus Diaboli und widerspreche dir bei allem.",
+        "english": "I will play devil's advocate and contradict you on everything.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Gut so. Ich räume ein, wo du recht hast, und bleibe sonst fest.",
+        "spoken": "Gut so. Ich räume ein, wo du recht hast, und bleibe sonst fest.",
+        "english": "Good. I concede where you are right and otherwise stay firm.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Die von dir beschlossenen Maßnahmen zur Prüfungsvorbereitung überzeugen mich.",
+        "spoken": "Die von dir beschlossenen Maßnahmen zur Prüfungsvorbereitung überzeugen mich.",
+        "english": "The exam-preparation measures decided by you convince me.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Zusammenfassend lässt sich sagen: Wir sind bereit.",
+        "spoken": "Zusammenfassend lässt sich sagen: Wir sind bereit.",
+        "english": "In summary it can be said: we are ready.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Das wird schon, Lena. Ich drücke dir die Daumen.",
+        "spoken": "Das wird schon, Lena. Ich drück' dir die Daumen.",
+        "english": "It will be fine, Lena. I am keeping my fingers crossed for you.",
+        "register": "casual",
+        "examSafe": true
+      }
+    ],
+    "vocabThemes": [
+      "exam tasks: text summary with Konjunktiv I, structured essay, formal letter, presentation + discussion",
+      "register switch: dense written vs musical spoken German",
+      "safe C1 structures: zwar…aber, participle attribute, Funktionsverbgefüge, concession",
+      "idiom and particle dosage by module"
+    ],
+    "mission": "Full mock: summarise a short article in Konjunktiv I (120 words), write an essay paragraph chain with zwar…aber and infolgedessen, then discuss the topic aloud for four minutes using particles and one concession.",
+    "exercises": [
+      {
+        "type": "mcq",
+        "prompt": "Choose: Der Autor sagt, die Maßnahme ___ überfällig gewesen.",
+        "options": [
+          "sei",
+          "ist gewesen",
+          "wäre gewesen"
+        ],
+        "answer": "sei",
+        "explanation": "Konjunktiv I perfect: sei … gewesen."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Particles ja/doch/halt belong in:",
+        "options": [
+          "formal letter",
+          "spoken discussion",
+          "essay conclusion"
+        ],
+        "answer": "spoken discussion",
+        "explanation": "Register dosage by module."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Zwar ist der Vorschlag teuer, ___ er löst ein Problem.",
+        "answer": "aber",
+        "explanation": "zwar … aber frame."
+      },
+      {
+        "type": "mcq",
+        "prompt": "'Die beschlossenen Maßnahmen' is a:",
+        "options": [
+          "participle attribute",
+          "modal particle",
+          "function verb"
+        ],
+        "answer": "participle attribute",
+        "explanation": "Partizip II before the noun."
+      },
+      {
+        "type": "order",
+        "prompt": "Put in order: lässt / Zusammenfassend / sich / feststellen / , / überwiegen / dass / die Argumente",
+        "answer": "Zusammenfassend lässt sich feststellen, dass die Argumente überwiegen.",
+        "explanation": "Summary formula + dass-clause."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Correct collocation:",
+        "options": [
+          "Kritik machen",
+          "Kritik üben",
+          "Kritik tun"
+        ],
+        "answer": "Kritik üben",
+        "explanation": "Fixed collocation üben."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Unter ___ aller Aspekte stimme ich zu. (berücksichtigen → noun)",
+        "answer": "Berücksichtigung",
+        "explanation": "unter Berücksichtigung + Genitiv."
+      },
+      {
+        "type": "nativeChoice",
+        "prompt": "Strong C1 discussion concession:",
+        "options": [
+          "Ich räume ein, dass Sie in diesem Punkt recht haben.",
+          "Sie haben halt recht, ne.",
+          "Okay, Sie haben recht und so."
+        ],
+        "answer": "Ich räume ein, dass Sie in diesem Punkt recht haben.",
+        "explanation": "Formal concession with einräumen."
+      },
+      {
+        "type": "mcq",
+        "prompt": "'Das Thema kommt zur Sprache' means it:",
+        "options": [
+          "learns to speak",
+          "comes up / is discussed",
+          "is translated"
+        ],
+        "answer": "comes up / is discussed",
+        "explanation": "zur Sprache kommen."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Wie wäre es, wenn wir die Entscheidung ___ ? (vertagen)",
+        "answer": "vertagen",
+        "explanation": "Wie wäre es, wenn … + verb-final."
+      }
+    ]
+  }
+]

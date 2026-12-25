@@ -89,7 +89,7 @@ export default async function Home() {
         </div>
         <p className="relative mt-5 text-sm font-semibold text-ink/45">
           {deCards.toLocaleString()} German cards · {frCards.toLocaleString()} French cards ·
-          A1, A2 and B1 paths complete for both languages · B2 in preparation
+          Full path complete for both languages: Pre-A1 → A1 → A2 → B1 → B2 → C1 → C2
         </p>
       </section>
 

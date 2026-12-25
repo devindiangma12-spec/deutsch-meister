@@ -37,7 +37,7 @@ function MockInner() {
   const params = useSearchParams();
   const { lang, ready, needsPick, isGuest, pick, reopenPicker } =
     useLanguageChoice(params.get("lang") === "fr" ? "fr" : "de");
-  const [level, setLevel] = useState<MockLevel>(params.get("level") === "B1" ? "B1" : params.get("level") === "A2" ? "A2" : "A1");
+  const [level, setLevel] = useState<MockLevel>((["A1","A2","B1","B2","C1","C2"].includes(params.get("level") ?? "") ? params.get("level") : "A1") as MockLevel);
   const [seed, setSeed] = useState(1);
   const [paper, setPaper] = useState<MockPaper | null>(null);
   const [phase, setPhase] = useState<"start" | "exam" | "result">("start");
@@ -100,9 +100,11 @@ function MockInner() {
   if (needsPick) return <MainLanguagePicker onPick={pick} current={isGuest ? lang : null} />;
 
   const passText = lang === "de"
-    ? "Pass: 60 / 100 points or more (Goethe rule)."
-    : "Pass: 50 / 100 or more AND at least 5 / 25 in every part (DELF rule).";
-  const minutes = lang === "de" ? (level === "A1" ? 65 : 90) : (level === "A1" ? 80 : 100);
+    ? ["B1","B2","C1","C2"].includes(level)
+      ? `Pass: 60 / 100 in EACH module (Goethe ${level} is modular) — here at least 15 / 25 in every part and 60 / 100 overall.`
+      : "Pass: 60 / 100 points or more (Goethe rule)."
+    : `Pass: 50 / 100 or more AND at least 5 / 25 in every part (${level.startsWith("C") ? "DALF" : "DELF"} rule).`;
+  const minutes = ({ A1: 65, A2: 90, B1: 120, B2: 150, C1: 180, C2: 210 } as any)[level] + (lang === "fr" ? 15 : 0);
 
   return (
     <div className="mx-auto max-w-3xl py-12">
@@ -130,7 +132,7 @@ function MockInner() {
             Speaking is self-checked: say it out loud, then tick honestly.
           </p>
           <div className="mt-5 flex flex-wrap gap-2.5" role="group" aria-label="Choose level">
-            {(["A1", "A2", "B1"] as MockLevel[]).map((l) => (
+            {(["A1", "A2", "B1", "B2", "C1", "C2"] as MockLevel[]).map((l) => (
               <button key={l} onClick={() => setLevel(l)}
                 className={`chip px-6 py-3 text-lg font-extrabold ${level === l ? "bg-brand text-white" : "bg-ink/5"}`}>
                 {l} {l === "A1" ? "· first steps" : "· everyday life"}
@@ -138,7 +140,7 @@ function MockInner() {
             ))}
           </div>
           <p className="mt-3 text-sm font-bold text-ink/45">
-            B2 coming next — structure ready, no B2 mock yet. B1 mock is practice in exam style, not an official paper.
+            Full path A1–C2. Mocks are practice in exam style (Goethe / DELF / DALF rules), not official papers.
           </p>
           <button className="btn-primary mt-6 min-h-[64px] w-full px-8 text-xl" disabled={loading}
             onClick={() => start(seed)}>

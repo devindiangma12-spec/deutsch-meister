@@ -1,0 +1,1941 @@
+[
+ {
+  "slug": "fr-c2-41-stylistic-nuance",
+  "level": "C2",
+  "title": "Precision at the top: synonymy and stylistic nuance",
+  "canDo": "I can choose between near-synonyms by connotation, collocation and rhythm, and polish a text to near-native precision.",
+  "story": "Léa edits Lucas's article for a Lyon magazine. Every 'good' becomes exact: remarquable, abouti, convaincant — each with a different shadow.",
+  "grammar": {
+   "title": "Nuances stylistiques: synonymie, connotation, collocations",
+   "plainEnglish": "At C2 the question is rarely 'is it correct?' but 'is it the word a native editor would choose here?' Near-synonyms differ in connotation: un grand homme (great) vs un homme grand (tall); ancien before the noun (former) vs after (old); pauvre homme (pitiful) vs homme pauvre (poor). Verbs of saying carry judgement: affirmer, prétendre (doubt), soutenir (argue), avouer, reconnaître, souligner, insister sur. Collocations are fixed partnerships: prendre une décision, poser une question, soulever un problème, mener une enquête, essuyer un échec, remporter un succès, nourrir un espoir, susciter un débat. Adjective placement and intensifiers refine: une réussite éclatante, un échec cuisant, une critique acerbe, un silence pesant. Rhythm matters: short sentences after long ones, parallel structures (ni... ni..., tantôt... tantôt...), chiasmus in rhetoric. Cliff bridge 1: a thesaurus word in the wrong collocation is worse than a simple word in the right one — 'faire une décision' betrays the learner instantly. Cliff bridge 2: connotation can insult by accident: un soi-disant, un certain âge, une femme d'un certain âge. Cliff bridge 3: precision includes knowing when plain is best; C2 style is control, not ornament. Editing method: read aloud, hunt repeated verbs, check each noun's partner verb, and ask what shadow each adjective casts.",
+   "examples": [
+    {
+     "target": "C'est un grand homme, pas seulement un homme grand.",
+     "english": "He is a great man, not merely a tall man."
+    },
+    {
+     "target": "Mon ancien professeur habite une maison ancienne.",
+     "english": "My former teacher lives in an old house."
+    },
+    {
+     "target": "Elle a soulevé un problème que personne n'osait poser.",
+     "english": "She raised a problem nobody dared to pose."
+    },
+    {
+     "target": "L'équipe a essuyé un échec cuisant.",
+     "english": "The team suffered a bitter failure."
+    },
+    {
+     "target": "Son discours a suscité un débat passionné.",
+     "english": "His speech sparked a passionate debate."
+    },
+    {
+     "target": "Un silence pesant a suivi l'annonce.",
+     "english": "A heavy silence followed the announcement."
+    },
+    {
+     "target": "Il prétend avoir tout prévu.",
+     "english": "He claims to have planned everything. (speaker doubts)"
+    },
+    {
+     "target": "Elle soutient que la réforme est nécessaire.",
+     "english": "She argues that the reform is necessary."
+    },
+    {
+     "target": "Tantôt optimiste, tantôt inquiet, il hésitait.",
+     "english": "Now optimistic, now worried, he hesitated."
+    },
+    {
+     "target": "Une critique acerbe a accueilli le film.",
+     "english": "A scathing review greeted the film."
+    }
+   ]
+  },
+  "dialogue": [
+   {
+    "speaker": "Lucas",
+    "target": "Mon article est correct, mais il sonne plat. Pourquoi ?",
+    "spoken": "Mon article est correct, mais il sonne plat. Pourquoi, en fait ?",
+    "english": "My article is correct, but it sounds flat. Why?",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Léa",
+    "target": "Tes synonymes n'ont pas la bonne connotation. 'Bon' partout, ça ne dit rien.",
+    "spoken": "Tes synonymes ont pas la bonne connotation. « Bon » partout, ça dit rien.",
+    "english": "Your synonyms lack the right connotation. 'Good' everywhere says nothing.",
+    "register": "casual",
+    "examSafe": false
+   },
+   {
+    "speaker": "Lucas",
+    "target": "Ici, 'une réussite éclatante' plutôt que 'un très bon succès' ?",
+    "spoken": "Ici, « une réussite éclatante » plutôt que « un très bon succès », du coup ?",
+    "english": "Here, 'a resounding success' rather than 'a very good success'?",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Léa",
+    "target": "Exactement. Et on prend une décision, on ne la fait pas.",
+    "spoken": "Exactement. Et on prend une décision, on la fait pas.",
+    "english": "Exactly. And one takes a decision, one does not make it.",
+    "register": "casual",
+    "examSafe": false
+   },
+   {
+    "speaker": "Lucas",
+    "target": "Les collocations, c'est le vrai test du C2.",
+    "spoken": "Les collocations, c'est le vrai test du C2, bref.",
+    "english": "Collocations are the real C2 test.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Léa",
+    "target": "Avec le rythme : une phrase courte après une longue, ça respire.",
+    "spoken": "Avec le rythme : une phrase courte après une longue, ça respire, quoi.",
+    "english": "With rhythm: a short sentence after a long one breathes.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Lucas",
+    "target": "'Il prétend' contre 'il soutient' — le jugement change tout.",
+    "spoken": "« Il prétend » contre « il soutient », le jugement change tout.",
+    "english": "'He claims' versus 'he argues' — judgement changes everything.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Léa",
+    "target": "Et 'un grand homme' n'est pas 'un homme grand'.",
+    "spoken": "Et « un grand homme », c'est pas « un homme grand ».",
+    "english": "And 'a great man' is not 'a tall man'.",
+    "register": "casual",
+    "examSafe": false
+   },
+   {
+    "speaker": "Lucas",
+    "target": "Je relis à voix haute et je chasse les verbes répétés.",
+    "spoken": "Je relis à voix haute et je chasse les verbes répétés.",
+    "english": "I reread aloud and hunt repeated verbs.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Léa",
+    "target": "Voilà le travail d'éditeur. La précision, pas l'ornement.",
+    "spoken": "Voilà le travail d'éditeur. La précision, pas l'ornement.",
+    "english": "That's editor's work. Precision, not ornament.",
+    "register": "casual",
+    "examSafe": true
+   }
+  ],
+  "vocabThemes": [
+   "connotation: grand homme/homme grand, ancien professeur/maison ancienne",
+   "saying verbs: prétendre, soutenir, affirmer, avouer, souligner",
+   "collocations: prendre une décision, soulever un problème, essuyer un échec, susciter un débat",
+   "intensifiers: réussite éclatante, échec cuisant, critique acerbe, silence pesant",
+   "rhythm: phrases courtes/longues, tantôt... tantôt..., parallélismes"
+  ],
+  "mission": "Edit a 250-word text: replace five vague words with precise synonyms, fix five collocations, vary sentence rhythm, and justify each choice by connotation in one line.",
+  "exercises": [
+   {
+    "type": "mcq",
+    "prompt": "Un grand homme means:",
+    "options": [
+     "a tall man",
+     "a great man",
+     "an old man"
+    ],
+    "answer": "a great man",
+    "explanation": "Adjective before noun changes meaning."
+   },
+   {
+    "type": "fill",
+    "prompt": "Complete: On ___ une décision. (prendre)",
+    "answer": "prend",
+    "explanation": "Collocation: prendre une décision."
+   },
+   {
+    "type": "mcq",
+    "prompt": "Il prétend que... signals:",
+    "options": [
+     "speaker doubt",
+     "proof",
+     "agreement"
+    ],
+    "answer": "speaker doubt",
+    "explanation": "Prétendre casts doubt."
+   },
+   {
+    "type": "fill",
+    "prompt": "Complete: L'équipe a ___ un échec cuisant. (essuyer)",
+    "answer": "essuyé",
+    "explanation": "Essuyer un échec."
+   },
+   {
+    "type": "order",
+    "prompt": "Put in order: débat / suscité / a / discours / son / un",
+    "options": [
+     "débat",
+     "suscité",
+     "a",
+     "discours",
+     "son",
+     "un"
+    ],
+    "answer": "Son discours a suscité un débat.",
+    "explanation": "Susciter un débat."
+   },
+   {
+    "type": "nativeChoice",
+    "prompt": "Léa says: « On la fait pas, la décision. » She means:",
+    "options": [
+     "Decisions are impossible.",
+     "One takes, not makes, a decision in French.",
+     "She refuses to decide."
+    ],
+    "answer": "One takes, not makes, a decision in French.",
+    "explanation": "Collocation correction, ne-drop."
+   },
+   {
+    "type": "mcq",
+    "prompt": "Mon ancien professeur =",
+    "options": [
+     "my old-looking teacher",
+     "my former teacher",
+     "my ancient teacher"
+    ],
+    "answer": "my former teacher",
+    "explanation": "Ancien before noun = former."
+   },
+   {
+    "type": "fill",
+    "prompt": "Complete: Une critique ___ a accueilli le film. (scathing)",
+    "answer": "acerbe",
+    "explanation": "Critique acerbe."
+   },
+   {
+    "type": "register",
+    "prompt": "Which sentence is editor-precise?",
+    "options": [
+     "Un très bon succès super.",
+     "Une réussite éclatante.",
+     "Un succès, bref, top."
+    ],
+    "answer": "Une réussite éclatante.",
+    "explanation": "Precise collocation and intensifier."
+   },
+   {
+    "type": "mcq",
+    "prompt": "C2 style is mainly:",
+    "options": [
+     "ornament",
+     "control and precision",
+     "long words"
+    ],
+    "answer": "control and precision",
+    "explanation": "Plain can be best."
+   }
+  ]
+ },
+ {
+  "slug": "fr-c2-42-humour-irony",
+  "level": "C2",
+  "title": "Humour, irony and the second degree",
+  "canDo": "I can produce and decode irony, understatement, wordplay and deadpan humour, and judge when they will land.",
+  "story": "At a Lyon comedy night, Lucas finally catches the jokes a beat late. Léa explains the machinery: expectation, reversal, and the unsaid.",
+  "grammar": {
+   "title": "Humour et ironie: second degré, antiphrase, jeux de mots",
+   "plainEnglish": "Irony says the opposite of what it means and trusts the listener: Quel temps magnifique ! under pouring rain; Bravo, vraiment brillant after a blunder. Antiphrase works through markers — évidemment, bien sûr, comme par hasard, je te remercie (for the opposite) — and through excess politeness. Understatement (litote) is French humour's home: Ce n'est pas faux (true, and funny), Il n'a pas inventé l'eau chaude (he is not bright), Ce n'est pas le couteau le plus aiguisé du tiroir. Wordplay exploits homophones: sans/cent/sang, mer/mère/maire, verre/vert/vers; spoonerisms and puns (calembours) are a national sport, from café jokes to headlines. Deadpan (pince-sans-rire) keeps a straight face; autodérision mocks oneself first and disarms the room. Cultural references carry the laugh: Astérix, Molière, famous lines quoted half-seriously. Cliff bridge 1: irony without shared context reads as sincerity or rudeness — in writing, signal it (quotation marks, évidemment, an absurd detail) or avoid it with strangers. Cliff bridge 2: register clash is a comic device: soutenu language for a trivial mishap. Cliff bridge 3: self-deprecation travels; mocking others needs intimacy. Producing humour at C2 means timing: setup, pause, chute (punchline) — and knowing when silence is funnier.",
+   "examples": [
+    {
+     "target": "Quel temps magnifique ! dit-elle sous une pluie battante.",
+     "english": "What magnificent weather! she said in pouring rain. (irony)"
+    },
+    {
+     "target": "Bravo, vraiment brillant, tu as encore oublié les clés.",
+     "english": "Bravo, truly brilliant, you forgot the keys again. (irony)"
+    },
+    {
+     "target": "Ce n'est pas faux.",
+     "english": "That is not wrong. (litote: true)"
+    },
+    {
+     "target": "Il n'a pas inventé l'eau chaude.",
+     "english": "He did not invent hot water. (he is not bright)"
+    },
+    {
+     "target": "Comme par hasard, le train est encore en retard.",
+     "english": "As if by chance, the train is late again. (irony)"
+    },
+    {
+     "target": "Je te remercie pour ton aide précieuse, dit-il en ramassant tout seul.",
+     "english": "Thank you for your precious help, he said, picking everything up alone. (irony)"
+    },
+    {
+     "target": "Sans blague ? Cent fois je te l'ai dit.",
+     "english": "No kidding? I told you a hundred times. (homophones sans/cent)"
+    },
+    {
+     "target": "Ce n'est pas le couteau le plus aiguisé du tiroir.",
+     "english": "He is not the sharpest knife in the drawer."
+    },
+    {
+     "target": "Évidemment, c'est toujours moi qui paie.",
+     "english": "Obviously, it is always me who pays. (irony marker)"
+    },
+    {
+     "target": "Je suis d'une ponctualité légendaire : toujours en retard.",
+     "english": "I am legendarily punctual: always late. (self-deprecation)"
+    }
+   ]
+  },
+  "dialogue": [
+   {
+    "speaker": "Lucas",
+    "target": "Le comique a dit 'quel temps magnifique' sous la pluie, et tout le monde a ri.",
+    "spoken": "Le comique a dit « quel temps magnifique » sous la pluie, et tout le monde a ri, en fait.",
+    "english": "The comedian said 'what magnificent weather' in the rain, and everyone laughed.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Léa",
+    "target": "L'antiphrase : il dit le contraire, et le contexte fait le reste.",
+    "spoken": "L'antiphrase : il dit le contraire, et le contexte fait le reste, du coup.",
+    "english": "Antiphrasis: he says the opposite, context does the rest.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Lucas",
+    "target": "Et 'ce n'est pas faux', c'est l'accord déguisé en négation.",
+    "spoken": "Et « ce n'est pas faux », c'est l'accord déguisé en négation, bref.",
+    "english": "And 'that's not wrong' is agreement disguised as negation.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Léa",
+    "target": "La litote, l'humour français par excellence.",
+    "spoken": "La litote, l'humour français par excellence, quoi.",
+    "english": "Understatement, French humour par excellence.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Lucas",
+    "target": "Je n'ai pas inventé l'eau chaude, mais je progresse.",
+    "spoken": "J'ai pas inventé l'eau chaude, mais je progresse.",
+    "english": "I didn't invent hot water, but I'm progressing.",
+    "register": "casual",
+    "examSafe": false
+   },
+   {
+    "speaker": "Léa",
+    "target": "L'autodérision, parfait : tu te moques de toi avant les autres.",
+    "spoken": "L'autodérision, parfait : tu te moques de toi avant les autres.",
+    "english": "Self-deprecation, perfect: you mock yourself before others.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Lucas",
+    "target": "Sans blague, les calembours me perdent encore.",
+    "spoken": "Sans blague, les calembours me perdent encore.",
+    "english": "No kidding, puns still lose me.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Léa",
+    "target": "Sans, cent, sang : l'oreille entend, l'œil distingue.",
+    "spoken": "Sans, cent, sang : l'oreille entend, l'œil distingue.",
+    "english": "Homophones: the ear hears, the eye distinguishes.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Lucas",
+    "target": "Évidemment, je vais maîtriser tout ça ce soir.",
+    "spoken": "Évidemment, je vais maîtriser tout ça ce soir.",
+    "english": "Obviously, I'll master all this tonight. (ironic)",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Léa",
+    "target": "Bravo, vraiment brillant. Tu vois, l'ironie te va bien.",
+    "spoken": "Bravo, vraiment brillant. Tu vois, l'ironie te va bien.",
+    "english": "Bravo, truly brilliant. See, irony suits you.",
+    "register": "casual",
+    "examSafe": true
+   }
+  ],
+  "vocabThemes": [
+   "antiphrase: quel temps magnifique, bravo, je te remercie, comme par hasard",
+   "litote: ce n'est pas faux, pas inventé l'eau chaude, pas le couteau le plus aiguisé",
+   "wordplay: sans/cent/sang, mer/mère/maire, calembours",
+   "devices: pince-sans-rire, autodérision, chute, registre décalé",
+   "markers: évidemment, bien sûr, guillemets, détail absurde"
+  ],
+  "mission": "Tell a one-minute anecdote with one antiphrase, one litote and one self-deprecating line; then explain to a partner where the irony markers are and why the joke would fail without context.",
+  "exercises": [
+   {
+    "type": "mcq",
+    "prompt": "'Quel temps magnifique !' in pouring rain is:",
+    "options": [
+     "sincere",
+     "antiphrase/irony",
+     "a forecast"
+    ],
+    "answer": "antiphrase/irony",
+    "explanation": "Saying the opposite."
+   },
+   {
+    "type": "fill",
+    "prompt": "Complete: Ce n'est pas ___. (= true, litote)",
+    "answer": "faux",
+    "explanation": "Ce n'est pas faux."
+   },
+   {
+    "type": "mcq",
+    "prompt": "Il n'a pas inventé l'eau chaude means:",
+    "options": [
+     "he is a plumber",
+     "he is not very bright",
+     "he hates showers"
+    ],
+    "answer": "he is not very bright",
+    "explanation": "Litote idiom."
+   },
+   {
+    "type": "fill",
+    "prompt": "Complete: Comme par ___, le train est en retard.",
+    "answer": "hasard",
+    "explanation": "Irony marker."
+   },
+   {
+    "type": "order",
+    "prompt": "Put in order: faux / pas / n'est / ce",
+    "options": [
+     "faux",
+     "pas",
+     "n'est",
+     "ce"
+    ],
+    "answer": "Ce n'est pas faux.",
+    "explanation": "Litote frame."
+   },
+   {
+    "type": "nativeChoice",
+    "prompt": "Lucas says: « J'ai pas inventé l'eau chaude. » He is:",
+    "options": [
+     "boasting",
+     "mocking himself",
+     "asking for water"
+    ],
+    "answer": "mocking himself",
+    "explanation": "Self-deprecation."
+   },
+   {
+    "type": "mcq",
+    "prompt": "Sans/cent/sang are:",
+    "options": [
+     "synonyms",
+     "homophones",
+     "antonyms"
+    ],
+    "answer": "homophones",
+    "explanation": "Same sound, different spelling/meaning."
+   },
+   {
+    "type": "fill",
+    "prompt": "Complete: Ce n'est pas le ___ le plus aiguisé du tiroir.",
+    "answer": "couteau",
+    "explanation": "Sharpest knife idiom."
+   },
+   {
+    "type": "register",
+    "prompt": "Irony in writing to a stranger is:",
+    "options": [
+     "always clear",
+     "risky without markers",
+     "forbidden"
+    ],
+    "answer": "risky without markers",
+    "explanation": "Shared context decides."
+   },
+   {
+    "type": "mcq",
+    "prompt": "Autodérision means:",
+    "options": [
+     "mocking others",
+     "mocking oneself",
+     "deadpan"
+    ],
+    "answer": "mocking oneself",
+    "explanation": "Disarms the room."
+   }
+  ]
+ },
+ {
+  "slug": "fr-c2-43-slang-verlan",
+  "level": "C2",
+  "title": "Street French: argot and verlan (recognition)",
+  "canDo": "I can recognise common argot and verlan, understand youth and street registers in films and songs, and know not to use them in formal contexts.",
+  "story": "In a Lyon cinema, Lucas loses the thread of a banlieue film: ouf, relou, chelou, meuf. Léa decodes the syllables — recognition only, she insists.",
+  "grammar": {
+   "title": "Argot et verlan: reconnaissance, formation, limites d'usage",
+   "plainEnglish": "Verlan inverts syllables: femme → meuf, fou → ouf, lourd → relou (annoying), louche → chelou (shady/weird), merci → cimer, énervé → vénère, bizarre → zarbi, fête → teuf, musique → zikmu (dated), arabe → beur (now lexicalised, sensitive), noir → renoi. Some verlan entered general slang: ouf, relou, chelou, meuf, teuf. Classic argot: fric (money), bosser, bouffer, bagnole, baraque, gosse, mec, pote, boulot, taf (work), galère (hassle), kiffer (to love/enjoy, from Arabic), se barrer (leave), mater (watch), draguer, cramer (burn/get caught), ouais, nan, t'inquiète. Newer youth lexicon shifts fast — wesh, seum (rage/frustration), daron/daronne (parents), frère used as address — and much of it marks identity, humour and belonging. Cliff bridge 1: recognition, not production — a learner using heavy argot with strangers can sound mocking or ridiculous; a light ouais, mec among close friends is different from performing street French. Cliff bridge 2: never in exams, letters, interviews; listening comprehension may include it precisely to test register awareness. Cliff bridge 3: some terms are dated or loaded (beur, renoi carry history); understand, do not sprinkle. Films, rap and series are the textbook; subtitles in French bridge sound and spelling.",
+   "examples": [
+    {
+     "target": "C'est ouf, ce concert !",
+     "english": "This concert is crazy/amazing! (verlan of fou)"
+    },
+    {
+     "target": "Il est relou avec ses questions.",
+     "english": "He is annoying with his questions. (verlan of lourd)"
+    },
+    {
+     "target": "Ce plan me semble chelou.",
+     "english": "This plan seems shady to me. (verlan of louche)"
+    },
+    {
+     "target": "On fait une teuf samedi ?",
+     "english": "Shall we have a party on Saturday? (verlan of fête)"
+    },
+    {
+     "target": "Je kiffe cette chanson.",
+     "english": "I love this song. (slang)"
+    },
+    {
+     "target": "Quelle galère, ce déménagement !",
+     "english": "What a hassle, this move!"
+    },
+    {
+     "target": "Il faut que je me barre, je suis en retard.",
+     "english": "I have to leave, I'm late. (slang)"
+    },
+    {
+     "target": "T'inquiète, je gère.",
+     "english": "Don't worry, I've got it. (familiar)"
+    },
+    {
+     "target": "Son daron travaille à Lyon.",
+     "english": "His dad works in Lyon. (youth slang)"
+    },
+    {
+     "target": "Cimer pour ton aide !",
+     "english": "Thanks for your help! (verlan of merci, playful)"
+    }
+   ]
+  },
+  "dialogue": [
+   {
+    "speaker": "Lucas",
+    "target": "Dans ce film, je n'ai compris que la moitié des dialogues.",
+    "spoken": "Dans ce film, j'ai compris que la moitié des dialogues, en fait.",
+    "english": "In this film, I understood only half the dialogue.",
+    "register": "casual",
+    "examSafe": false
+   },
+   {
+    "speaker": "Léa",
+    "target": "Le verlan inverse les syllabes : fou devient ouf, lourd devient relou.",
+    "spoken": "Le verlan inverse les syllabes : fou devient ouf, lourd devient relou, du coup.",
+    "english": "Verlan inverts syllables: crazy becomes ouf, heavy becomes relou.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Lucas",
+    "target": "Et chelou, c'est louche à l'envers. Ce plan était chelou, en effet.",
+    "spoken": "Et chelou, c'est louche à l'envers. Ce plan était chelou, en effet.",
+    "english": "And chelou is shady backwards. That plan was shady indeed.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Léa",
+    "target": "Reconnaissance seulement, Lucas. Pas dans un entretien d'embauche.",
+    "spoken": "Reconnaissance seulement, Lucas. Pas dans un entretien d'embauche, bref.",
+    "english": "Recognition only, Lucas. Not in a job interview.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Lucas",
+    "target": "Je kiffe les films, mais je garde mon français courant au bureau.",
+    "spoken": "Je kiffe les films, mais je garde mon français courant au bureau, quoi.",
+    "english": "I love the films, but I keep standard French at the office.",
+    "register": "casual",
+    "examSafe": false
+   },
+   {
+    "speaker": "Léa",
+    "target": "Exactement. L'argot marque l'appartenance ; mal utilisé, il sonne faux.",
+    "spoken": "Exactement. L'argot marque l'appartenance ; mal utilisé, il sonne faux.",
+    "english": "Exactly. Slang marks belonging; misused, it sounds fake.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Lucas",
+    "target": "Quelle galère, ces sous-titres qui défilent trop vite.",
+    "spoken": "Quelle galère, ces sous-titres qui défilent trop vite.",
+    "english": "What a hassle, these subtitles scrolling too fast.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Léa",
+    "target": "T'inquiète, on reverra le film avec les sous-titres français.",
+    "spoken": "T'inquiète, on reverra le film avec les sous-titres français.",
+    "english": "Don't worry, we'll rewatch with French subtitles.",
+    "register": "casual",
+    "examSafe": false
+   },
+   {
+    "speaker": "Lucas",
+    "target": "Cimer, Léa. Euh, merci, je veux dire.",
+    "spoken": "Cimer, Léa. Euh, merci, je veux dire.",
+    "english": "Thanks (verlan), Léa. Er, thank you, I mean.",
+    "register": "casual",
+    "examSafe": false
+   },
+   {
+    "speaker": "Léa",
+    "target": "Voilà, tu sais déjà quand ne pas l'utiliser.",
+    "spoken": "Voilà, tu sais déjà quand pas l'utiliser.",
+    "english": "There, you already know when not to use it.",
+    "register": "casual",
+    "examSafe": false
+   }
+  ],
+  "vocabThemes": [
+   "verlan: ouf, relou, chelou, meuf, teuf, vénère, zarbi, cimer",
+   "argot: fric, bosser, bouffer, bagnole, boulot, taf, galère, kiffer",
+   "youth lexicon: wesh, seum, daron/daronne, t'inquiète",
+   "limits: reconnaissance, pas d'examen/entretien, termes datés ou chargés",
+   "sources: films, rap, séries, sous-titres français"
+  ],
+  "mission": "Watch a ten-minute scene with French subtitles: list ten argot/verlan items, give the standard French equivalent and register, and mark which you would never produce yourself and why.",
+  "exercises": [
+   {
+    "type": "mcq",
+    "prompt": "Ouf is verlan of:",
+    "options": [
+     "fou",
+     "fête",
+     "femme"
+    ],
+    "answer": "fou",
+    "explanation": "Syllable inversion."
+   },
+   {
+    "type": "fill",
+    "prompt": "Complete: Il est ___ avec ses questions. (annoying, verlan)",
+    "answer": "relou",
+    "explanation": "Lourd → relou."
+   },
+   {
+    "type": "mcq",
+    "prompt": "Chelou means:",
+    "options": [
+     "beautiful",
+     "shady/weird",
+     "expensive"
+    ],
+    "answer": "shady/weird",
+    "explanation": "Louche → chelou."
+   },
+   {
+    "type": "fill",
+    "prompt": "Complete: Je ___ cette chanson. (love, slang)",
+    "answer": "kiffe",
+    "explanation": "Kiffer."
+   },
+   {
+    "type": "order",
+    "prompt": "Put in order: galère / quelle / déménagement / ce",
+    "options": [
+     "galère",
+     "quelle",
+     "déménagement",
+     "ce"
+    ],
+    "answer": "Quelle galère, ce déménagement !",
+    "explanation": "Exclamative frame."
+   },
+   {
+    "type": "nativeChoice",
+    "prompt": "Lucas says: « Je kiffe les films. » He means:",
+    "options": [
+     "He hates films.",
+     "He loves films.",
+     "He makes films."
+    ],
+    "answer": "He loves films.",
+    "explanation": "Slang verb."
+   },
+   {
+    "type": "mcq",
+    "prompt": "Verlan is formed by:",
+    "options": [
+     "adding suffixes",
+     "inverting syllables",
+     "borrowing from English"
+    ],
+    "answer": "inverting syllables",
+    "explanation": "L'envers → verlan."
+   },
+   {
+    "type": "fill",
+    "prompt": "Complete: On fait une ___ samedi ? (party, verlan)",
+    "answer": "teuf",
+    "explanation": "Fête → teuf."
+   },
+   {
+    "type": "register",
+    "prompt": "Argot in a job interview is:",
+    "options": [
+     "recommended",
+     "to avoid",
+     "required"
+    ],
+    "answer": "to avoid",
+    "explanation": "Recognition, not production."
+   },
+   {
+    "type": "mcq",
+    "prompt": "T'inquiète means:",
+    "options": [
+     "worry now",
+     "don't worry",
+     "hurry up"
+    ],
+    "answer": "don't worry",
+    "explanation": "Familiar ellipsis."
+   }
+  ]
+ },
+ {
+  "slug": "fr-c2-44-legal-french",
+  "level": "C2",
+  "title": "Legal and administrative French",
+  "canDo": "I can read contracts, regulations and official decisions, and draft precise administrative requests.",
+  "story": "Léa signs a lease for a Lyon office and reads every clause. Lucas discovers that legal French is a dialect of its own, with its own verbs.",
+  "grammar": {
+   "title": "Langue juridique et administrative: contrats, clauses, formules",
+   "plainEnglish": "Legal French prizes unambiguity over elegance. Key nouns: un contrat, une clause, un avenant (amendment), les parties, le bailleur/le preneur (landlord/tenant), le locataire, un délai, une échéance, un préavis, une résiliation, un litige, un recours, une mise en demeure (formal notice), une indemnité, la responsabilité civile, une garantie, un cautionnement. Deontic verbs: devoir, être tenu de, s'engager à, il incombe à, il est interdit de, sous peine de. Formulae: aux termes de l'article 5, conformément à, en vertu de, nonobstant, le cas échéant (if applicable), à défaut de, sauf disposition contraire, lu et approuvé, fait à Lyon, le... Structure: visas (vu le code...), considérants (considérant que...), dispositif (décide: article premier...). Nominalisation and passive dominate; ledit/ladite, susmentionné (above-mentioned), ci-après dénommé (hereinafter called) track referents. Cliff bridge 1: délai means time limit/deadline, not delay (un retard); résilier is terminate a contract, not resign (démissionner). Cliff bridge 2: le cas échéant and à défaut de are precision tools — mistranslating them changes obligations. Cliff bridge 3: administrative requests follow codes: objet, pièces justificatives, accusé de réception, recours gracieux then contentieux. Reading method: find who must do what by when, under what penalty, with what exception — the rest is scaffolding.",
+   "examples": [
+    {
+     "target": "Aux termes de l'article 5, le locataire est tenu de payer le loyer.",
+     "english": "Under article 5, the tenant is required to pay the rent."
+    },
+    {
+     "target": "Le présent contrat peut être résilié avec un préavis de trois mois.",
+     "english": "This contract may be terminated with three months' notice."
+    },
+    {
+     "target": "À défaut de paiement, une mise en demeure sera envoyée.",
+     "english": "Failing payment, a formal notice will be sent."
+    },
+    {
+     "target": "Le cas échéant, une indemnité sera versée.",
+     "english": "If applicable, compensation will be paid."
+    },
+    {
+     "target": "Conformément à la réglementation en vigueur, le dossier est complet.",
+     "english": "In accordance with the regulations in force, the file is complete."
+    },
+    {
+     "target": "Ci-après dénommé « le bailleur », Monsieur Martin signe le bail.",
+     "english": "Hereinafter called 'the landlord', Mr Martin signs the lease."
+    },
+    {
+     "target": "Nonobstant cette clause, les parties peuvent négocier un avenant.",
+     "english": "Notwithstanding this clause, the parties may negotiate an amendment."
+    },
+    {
+     "target": "Lu et approuvé, fait à Lyon le 3 mars.",
+     "english": "Read and approved, done in Lyon on 3 March."
+    },
+    {
+     "target": "Il incombe au preneur d'assurer les locaux.",
+     "english": "It is incumbent on the tenant to insure the premises."
+    },
+    {
+     "target": "Tout litige relèvera du tribunal compétent.",
+     "english": "Any dispute will fall under the competent court."
+    }
+   ]
+  },
+  "dialogue": [
+   {
+    "speaker": "Lucas",
+    "target": "Ce bail fait vingt pages. Je signe sans tout lire, d'habitude.",
+    "spoken": "Ce bail fait vingt pages. Je signe sans tout lire, d'habitude, en fait.",
+    "english": "This lease is twenty pages. I usually sign without reading everything.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Léa",
+    "target": "Lis les clauses : délai, préavis, résiliation, indemnités.",
+    "spoken": "Lis les clauses : délai, préavis, résiliation, indemnités, du coup.",
+    "english": "Read the clauses: deadline, notice, termination, compensation.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Lucas",
+    "target": "'À défaut de paiement, mise en demeure' — ça sonne sérieux.",
+    "spoken": "« À défaut de paiement, mise en demeure », ça sonne sérieux, bref.",
+    "english": "'Failing payment, formal notice' — that sounds serious.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Léa",
+    "target": "Le droit cherche la précision, pas l'élégance.",
+    "spoken": "Le droit cherche la précision, pas l'élégance, quoi.",
+    "english": "Law seeks precision, not elegance.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Lucas",
+    "target": "Et 'le cas échéant' veut dire 'si c'est applicable'.",
+    "spoken": "Et « le cas échéant » veut dire « si c'est applicable ».",
+    "english": "And 'le cas échéant' means 'if applicable'.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Léa",
+    "target": "Exactement. Qui doit faire quoi, avant quand, sous quelle peine.",
+    "spoken": "Exactement. Qui doit faire quoi, avant quand, sous quelle peine.",
+    "english": "Exactly. Who must do what, by when, under what penalty.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Lucas",
+    "target": "Je ne confondrai plus délai et retard.",
+    "spoken": "Je confondrai plus délai et retard.",
+    "english": "I won't confuse deadline and delay any more.",
+    "register": "casual",
+    "examSafe": false
+   },
+   {
+    "speaker": "Léa",
+    "target": "Ni résilier un contrat et démissionner d'un poste.",
+    "spoken": "Ni résilier un contrat et démissionner d'un poste.",
+    "english": "Nor terminating a contract and resigning from a job.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Lucas",
+    "target": "Lu et approuvé, alors. Je signe en connaissance de cause.",
+    "spoken": "Lu et approuvé, alors. Je signe en connaissance de cause.",
+    "english": "Read and approved, then. I sign with full knowledge.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Léa",
+    "target": "Voilà un locataire C2.",
+    "spoken": "Voilà un locataire C2.",
+    "english": "There's a C2 tenant.",
+    "register": "casual",
+    "examSafe": true
+   }
+  ],
+  "vocabThemes": [
+   "contract: une clause, un avenant, un préavis, une résiliation, un litige",
+   "parties: le bailleur, le preneur, le locataire, ci-après dénommé",
+   "formulae: aux termes de, conformément à, en vertu de, nonobstant, le cas échéant, à défaut de",
+   "obligation: être tenu de, s'engager à, il incombe à, sous peine de",
+   "traps: délai (deadline) vs retard, résilier vs démissionner"
+  ],
+  "mission": "Read a real contract or regulation extract: list who must do what by when, under what penalty and with what exceptions; then draft a formal administrative request with objet and pièces justificatives.",
+  "exercises": [
+   {
+    "type": "mcq",
+    "prompt": "Un délai means:",
+    "options": [
+     "a delay",
+     "a deadline/time limit",
+     "a discount"
+    ],
+    "answer": "a deadline/time limit",
+    "explanation": "False friend trap."
+   },
+   {
+    "type": "fill",
+    "prompt": "Complete: Aux ___ de l'article 5, le locataire paie.",
+    "answer": "termes",
+    "explanation": "Aux termes de."
+   },
+   {
+    "type": "mcq",
+    "prompt": "Résilier un contrat means:",
+    "options": [
+     "resign from a job",
+     "terminate a contract",
+     "sign again"
+    ],
+    "answer": "terminate a contract",
+    "explanation": "Not démissionner."
+   },
+   {
+    "type": "fill",
+    "prompt": "Complete: À ___ de paiement, une mise en demeure sera envoyée.",
+    "answer": "défaut",
+    "explanation": "À défaut de."
+   },
+   {
+    "type": "order",
+    "prompt": "Put in order: échéant / cas / le / indemnité / une / versée / sera",
+    "options": [
+     "échéant",
+     "cas",
+     "le",
+     "indemnité",
+     "une",
+     "versée",
+     "sera"
+    ],
+    "answer": "Le cas échéant, une indemnité sera versée.",
+    "explanation": "If applicable formula."
+   },
+   {
+    "type": "nativeChoice",
+    "prompt": "Lucas says: « Je confondrai plus délai et retard. » He means:",
+    "options": [
+     "He will confuse them.",
+     "He will no longer confuse deadline and delay.",
+     "He is late."
+    ],
+    "answer": "He will no longer confuse deadline and delay.",
+    "explanation": "Ne-drop: je ne confondrai plus."
+   },
+   {
+    "type": "mcq",
+    "prompt": "Une mise en demeure is:",
+    "options": [
+     "a house move",
+     "a formal notice to comply/pay",
+     "a discount"
+    ],
+    "answer": "a formal notice to comply/pay",
+    "explanation": "Legal formula."
+   },
+   {
+    "type": "fill",
+    "prompt": "Complete: Lu et ___, fait à Lyon.",
+    "answer": "approuvé",
+    "explanation": "Signature formula."
+   },
+   {
+    "type": "register",
+    "prompt": "Which phrase fits a contract?",
+    "options": [
+     "Du coup, on paie, quoi.",
+     "Conformément à la réglementation en vigueur.",
+     "Bref, on verra."
+    ],
+    "answer": "Conformément à la réglementation en vigueur.",
+    "explanation": "Legal formula."
+   },
+   {
+    "type": "mcq",
+    "prompt": "Un avenant is:",
+    "options": [
+     "an amendment to a contract",
+     "a tenant",
+     "a penalty"
+    ],
+    "answer": "an amendment to a contract",
+    "explanation": "Contract vocabulary."
+   }
+  ]
+ },
+ {
+  "slug": "fr-c2-45-academic-french",
+  "level": "C2",
+  "title": "Academic French: research, thesis, conference",
+  "canDo": "I can read and write academic French: problematise, cite, hedge, present methodology and defend results.",
+  "story": "Léa presents her research at a Lyon university colloquium. Lucas takes notes on the rituals: problématique, hypothèses, résultats, limites.",
+  "grammar": {
+   "title": "Langue académique: problématique, méthodologie, citation, discussion",
+   "plainEnglish": "Academic French structures knowledge. Framing: la problématique, l'état de l'art / la revue de littérature, le cadre théorique, les hypothèses, la méthodologie, le corpus, l'échantillon, les variables, les résultats, la discussion, les limites, les perspectives. Verbs of research: s'interroger sur, mettre en évidence, dégager, corroborer, infirmer, nuancer, ouvrir des pistes. Hedging is epistemic honesty: il semblerait que, ces résultats suggèrent, dans la limite de notre échantillon, sous réserve de vérification, à première vue. Citation styles: selon X (2020), comme le souligne Y, d'après les travaux de Z; paraphrase beats quotation, and every borrowed idea is attributed. Nominalisation and passive depersonalise: Il a été procédé à une analyse; Nous avons mené des entretiens (the nous of the researcher is now common). Conference rituals: Je vous remercie de votre attention, Je me tiens à votre disposition pour vos questions, Pourriez-vous préciser...? Cliff bridge 1: problématique is not 'a problem' but the research question and its stakes. Cliff bridge 2: suggérer/démontrer/prouver form a strength scale — claim only what the data bear. Cliff bridge 3: academic connectors are logical, not decorative: en effet confirms, en revanche contrasts, par ailleurs adds, en définitive closes. Abstracts (résumés) compress: contexte, question, méthode, résultats, implication — five moves, 200 words.",
+   "examples": [
+    {
+     "target": "Notre problématique porte sur l'effet du télétravail sur la cohésion d'équipe.",
+     "english": "Our research question concerns the effect of remote work on team cohesion."
+    },
+    {
+     "target": "L'état de l'art révèle un manque de données longitudinales.",
+     "english": "The literature review reveals a lack of longitudinal data."
+    },
+    {
+     "target": "Nous avons mené des entretiens auprès d'un échantillon de quarante salariés.",
+     "english": "We conducted interviews with a sample of forty employees."
+    },
+    {
+     "target": "Ces résultats suggèrent une corrélation, sans démontrer une causalité.",
+     "english": "These results suggest a correlation, without demonstrating causality."
+    },
+    {
+     "target": "Comme le souligne Martin (2021), le contexte organisationnel compte.",
+     "english": "As Martin (2021) emphasises, organisational context matters."
+    },
+    {
+     "target": "Dans la limite de notre échantillon, l'hypothèse se trouve corroborée.",
+     "english": "Within the limits of our sample, the hypothesis is corroborated."
+    },
+    {
+     "target": "Il a été procédé à une analyse thématique des verbatims.",
+     "english": "A thematic analysis of the transcripts was carried out."
+    },
+    {
+     "target": "Ces limites ouvrent des pistes pour des recherches ultérieures.",
+     "english": "These limitations open avenues for further research."
+    },
+    {
+     "target": "Je me tiens à votre disposition pour vos questions.",
+     "english": "I am at your disposal for your questions."
+    },
+    {
+     "target": "À première vue, les données contredisent notre hypothèse initiale.",
+     "english": "At first sight, the data contradict our initial hypothesis."
+    }
+   ]
+  },
+  "dialogue": [
+   {
+    "speaker": "Lucas",
+    "target": "Ta présentation au colloque était très structurée.",
+    "spoken": "Ta présentation au colloque était très structurée, en fait.",
+    "english": "Your conference presentation was very structured.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Léa",
+    "target": "Problématique, état de l'art, méthode, résultats, limites.",
+    "spoken": "Problématique, état de l'art, méthode, résultats, limites, du coup.",
+    "english": "Research question, literature, method, results, limitations.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Lucas",
+    "target": "Tu dis 'ces résultats suggèrent', pas 'prouvent'.",
+    "spoken": "Tu dis « ces résultats suggèrent », pas « prouvent », bref.",
+    "english": "You say 'these results suggest', not 'prove'.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Léa",
+    "target": "L'honnêteté scientifique : on revendique ce que les données portent.",
+    "spoken": "L'honnêteté scientifique : on revendique ce que les données portent, quoi.",
+    "english": "Scientific honesty: claim what the data bear.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Lucas",
+    "target": "Et chaque idée empruntée est attribuée : 'comme le souligne Martin'.",
+    "spoken": "Et chaque idée empruntée est attribuée : « comme le souligne Martin ».",
+    "english": "And every borrowed idea is attributed: 'as Martin emphasises'.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Léa",
+    "target": "Sans citation, ce n'est plus de la recherche.",
+    "spoken": "Sans citation, c'est plus de la recherche.",
+    "english": "Without citation, it is no longer research.",
+    "register": "casual",
+    "examSafe": false
+   },
+   {
+    "speaker": "Lucas",
+    "target": "Ton échantillon de quarante salariés, tu annonces ses limites.",
+    "spoken": "Ton échantillon de quarante salariés, tu annonces ses limites.",
+    "english": "Your sample of forty employees, you state its limits.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Léa",
+    "target": "Dans la limite de l'échantillon, l'hypothèse tient.",
+    "spoken": "Dans la limite de l'échantillon, l'hypothèse tient.",
+    "english": "Within the sample's limits, the hypothesis holds.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Lucas",
+    "target": "Je ne confondrai plus corrélation et causalité.",
+    "spoken": "Je confondrai plus corrélation et causalité.",
+    "english": "I won't confuse correlation and causality any more.",
+    "register": "casual",
+    "examSafe": false
+   },
+   {
+    "speaker": "Léa",
+    "target": "Voilà un auditeur de colloque accompli.",
+    "spoken": "Voilà un auditeur de colloque accompli.",
+    "english": "There's an accomplished conference listener.",
+    "register": "casual",
+    "examSafe": true
+   }
+  ],
+  "vocabThemes": [
+   "framing: la problématique, l'état de l'art, le cadre théorique, les hypothèses",
+   "method: la méthodologie, le corpus, l'échantillon, les variables, les verbatims",
+   "strength scale: suggérer, mettre en évidence, corroborer, démontrer, infirmer",
+   "hedging: il semblerait que, dans la limite de, sous réserve de, à première vue",
+   "rituals: je vous remercie de votre attention, je me tiens à votre disposition"
+  ],
+  "mission": "Write a 200-word academic abstract with the five moves (context, question, method, results, implication), hedge two claims, attribute one borrowed idea, and present it orally in three minutes.",
+  "exercises": [
+   {
+    "type": "mcq",
+    "prompt": "La problématique is:",
+    "options": [
+     "a problem",
+     "the research question and its stakes",
+     "the conclusion"
+    ],
+    "answer": "the research question and its stakes",
+    "explanation": "Academic framing."
+   },
+   {
+    "type": "fill",
+    "prompt": "Complete: Ces résultats ___ une corrélation. (suggest, not prove)",
+    "answer": "suggèrent",
+    "explanation": "Strength scale."
+   },
+   {
+    "type": "mcq",
+    "prompt": "L'état de l'art means:",
+    "options": [
+     "the state of art objects",
+     "the literature review",
+     "the final results"
+    ],
+    "answer": "the literature review",
+    "explanation": "Academic term."
+   },
+   {
+    "type": "fill",
+    "prompt": "Complete: Comme le ___ Martin (2021), le contexte compte. (emphasises)",
+    "answer": "souligne",
+    "explanation": "Citation verb."
+   },
+   {
+    "type": "order",
+    "prompt": "Put in order: limite / dans / échantillon / notre / de / la",
+    "options": [
+     "limite",
+     "dans",
+     "échantillon",
+     "notre",
+     "de",
+     "la"
+    ],
+    "answer": "Dans la limite de notre échantillon.",
+    "explanation": "Hedging frame."
+   },
+   {
+    "type": "nativeChoice",
+    "prompt": "Léa says: « Sans citation, c'est plus de la recherche. » She means:",
+    "options": [
+     "Citations are optional.",
+     "Without citation, it is no longer research.",
+     "She lost her citations."
+    ],
+    "answer": "Without citation, it is no longer research.",
+    "explanation": "Ne-drop: ce n'est plus."
+   },
+   {
+    "type": "mcq",
+    "prompt": "Corrélation vs causalité: results may show the first without:",
+    "options": [
+     "data",
+     "the second",
+     "a sample"
+    ],
+    "answer": "the second",
+    "explanation": "Claim only what data bear."
+   },
+   {
+    "type": "fill",
+    "prompt": "Complete: Nous avons ___ des entretiens. (conducted)",
+    "answer": "mené",
+    "explanation": "Mener des entretiens."
+   },
+   {
+    "type": "register",
+    "prompt": "Which sentence fits a colloquium?",
+    "options": [
+     "Du coup, mes résultats sont top.",
+     "Je me tiens à votre disposition pour vos questions.",
+     "Bref, des questions ?"
+    ],
+    "answer": "Je me tiens à votre disposition pour vos questions.",
+    "explanation": "Conference ritual."
+   },
+   {
+    "type": "mcq",
+    "prompt": "Un échantillon is:",
+    "options": [
+     "a sample",
+     "a laboratory",
+     "a hypothesis"
+    ],
+    "answer": "a sample",
+    "explanation": "Method vocabulary."
+   }
+  ]
+ },
+ {
+  "slug": "fr-c2-46-literature",
+  "level": "C2",
+  "title": "Literature: analysing style, voice and theme",
+  "canDo": "I can analyse a literary text: narrator, focalisation, imagery, rhythm, theme and historical context.",
+  "story": "In a Lyon reading group, Léa and Lucas dissect a short story. The plot takes a minute; the style takes the evening.",
+  "grammar": {
+   "title": "Analyse littéraire: narration, focalisation, images, thèmes",
+   "plainEnglish": "Literary analysis separates what is told from how. Narration: narrateur omniscient, interne, externe; focalisation zéro/interne/externe; discours direct, indirect, indirect libre (free indirect style — the character's voice inside the narrator's grammar: Elle regarda la lettre. Enfin, la réponse !). Tenses paint: passé simple for events, imparfait for duration and free indirect thought, présent de narration for immediacy. Imagery: métaphore, comparaison (comme), personnification, métonymie, symbole, leitmotiv. Sound and rhythm: allitération, assonance, phrases nominales, rythme ternaire. Structure: incipit (opening), chute, mise en abyme, analepse (flashback), prolepse. Themes argue with their century: l'absurde, l'engagement, la mémoire, l'identité, le pouvoir. Analysis language: L'auteur met en scène..., Le texte suggère..., Cette image renvoie à..., On peut y voir..., Il convient de noter... Cliff bridge 1: retelling the plot is not analysis — every observation needs a textual proof and an effect. Cliff bridge 2: free indirect style is the C2 recognition prize: no quotation marks, character's exclamations, narrator's past tense. Cliff bridge 3: context illuminates but does not replace the text; a novel is not a document. Quoting: short, exact, integrated into your sentence, then interpreted.",
+   "examples": [
+    {
+     "target": "Le narrateur omniscient connaît les pensées de tous les personnages.",
+     "english": "The omniscient narrator knows all the characters' thoughts."
+    },
+    {
+     "target": "Elle relut la lettre. Enfin, la réponse tant attendue !",
+     "english": "She reread the letter. At last, the long-awaited answer! (free indirect style)"
+    },
+    {
+     "target": "L'incipit plonge le lecteur dans une ville en guerre.",
+     "english": "The opening plunges the reader into a city at war."
+    },
+    {
+     "target": "Cette métaphore de la mer renvoie à la liberté.",
+     "english": "This sea metaphor refers to freedom."
+    },
+    {
+     "target": "Par une analepse, le récit revient à l'enfance du héros.",
+     "english": "Through a flashback, the narrative returns to the hero's childhood."
+    },
+    {
+     "target": "Le rythme ternaire scande la phrase comme un tambour.",
+     "english": "The three-part rhythm beats the sentence like a drum."
+    },
+    {
+     "target": "On peut y voir une critique du pouvoir.",
+     "english": "One can see in it a critique of power."
+    },
+    {
+     "target": "La personnification de la ville en fait un personnage.",
+     "english": "The personification of the city makes it a character."
+    },
+    {
+     "target": "La chute renverse tout ce que le lecteur croyait.",
+     "english": "The ending overturns everything the reader believed."
+    },
+    {
+     "target": "Il convient de noter l'ironie du titre.",
+     "english": "It is worth noting the irony of the title."
+    }
+   ]
+  },
+  "dialogue": [
+   {
+    "speaker": "Lucas",
+    "target": "L'histoire est simple, mais notre discussion a duré deux heures.",
+    "spoken": "L'histoire est simple, mais notre discussion a duré deux heures, en fait.",
+    "english": "The story is simple, but our discussion lasted two hours.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Léa",
+    "target": "Parce qu'on analyse le comment, pas seulement le quoi.",
+    "spoken": "Parce qu'on analyse le comment, pas seulement le quoi, du coup.",
+    "english": "Because we analyse the how, not only the what.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Lucas",
+    "target": "Le discours indirect libre m'a échappé au début.",
+    "spoken": "Le discours indirect libre m'a échappé au début, bref.",
+    "english": "Free indirect style escaped me at first.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Léa",
+    "target": "La voix du personnage dans la grammaire du narrateur, sans guillemets.",
+    "spoken": "La voix du personnage dans la grammaire du narrateur, sans guillemets, quoi.",
+    "english": "The character's voice in the narrator's grammar, without quotation marks.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Lucas",
+    "target": "Et l'incipit pose déjà le thème de la mémoire.",
+    "spoken": "Et l'incipit pose déjà le thème de la mémoire.",
+    "english": "And the opening already sets the theme of memory.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Léa",
+    "target": "Avec une métaphore de la mer qui revient comme un leitmotiv.",
+    "spoken": "Avec une métaphore de la mer qui revient comme un leitmotiv.",
+    "english": "With a sea metaphor returning as a leitmotif.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Lucas",
+    "target": "Je ne résumerai plus l'intrigue en guise d'analyse.",
+    "spoken": "Je résumerai plus l'intrigue en guise d'analyse.",
+    "english": "I won't summarise the plot as analysis any more.",
+    "register": "casual",
+    "examSafe": false
+   },
+   {
+    "speaker": "Léa",
+    "target": "Chaque observation, une preuve textuelle, un effet.",
+    "spoken": "Chaque observation, une preuve textuelle, un effet.",
+    "english": "Each observation, textual proof, an effect.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Lucas",
+    "target": "La chute renverse tout, je ne l'avais pas vue venir.",
+    "spoken": "La chute renverse tout, je l'avais pas vue venir.",
+    "english": "The ending overturns everything; I didn't see it coming.",
+    "register": "casual",
+    "examSafe": false
+   },
+   {
+    "speaker": "Léa",
+    "target": "C'est le plaisir du C2 : lire lentement, voir loin.",
+    "spoken": "C'est le plaisir du C2 : lire lentement, voir loin.",
+    "english": "That's the C2 pleasure: read slowly, see far.",
+    "register": "casual",
+    "examSafe": true
+   }
+  ],
+  "vocabThemes": [
+   "narration: narrateur omniscient/interne/externe, focalisation, discours indirect libre",
+   "structure: incipit, chute, analepse, prolepse, mise en abyme",
+   "imagery: métaphore, comparaison, personnification, métonymie, leitmotiv",
+   "sound: allitération, assonance, rythme ternaire, phrase nominale",
+   "analysis verbs: mettre en scène, suggérer, renvoyer à, on peut y voir"
+  ],
+  "mission": "Analyse a short text in 400 words: narrator and focalisation, one image with textual proof, tense effects, theme in context — no plot retelling beyond two lines.",
+  "exercises": [
+   {
+    "type": "mcq",
+    "prompt": "Free indirect style is:",
+    "options": [
+     "quoted speech",
+     "character's voice in narrator's grammar",
+     "a letter"
+    ],
+    "answer": "character's voice in narrator's grammar",
+    "explanation": "C2 recognition."
+   },
+   {
+    "type": "fill",
+    "prompt": "Complete: L'___ plonge le lecteur dans la ville. (opening)",
+    "answer": "incipit",
+    "explanation": "Literary term."
+   },
+   {
+    "type": "mcq",
+    "prompt": "Une analepse is:",
+    "options": [
+     "a flashback",
+     "a metaphor",
+     "an ending"
+    ],
+    "answer": "a flashback",
+    "explanation": "Structure term."
+   },
+   {
+    "type": "fill",
+    "prompt": "Complete: On peut y ___ une critique du pouvoir. (see)",
+    "answer": "voir",
+    "explanation": "Analysis phrase."
+   },
+   {
+    "type": "order",
+    "prompt": "Put in order: chute / la / tout / renverse",
+    "options": [
+     "chute",
+     "la",
+     "tout",
+     "renverse"
+    ],
+    "answer": "La chute renverse tout.",
+    "explanation": "Ending effect."
+   },
+   {
+    "type": "nativeChoice",
+    "prompt": "Lucas says: « Je résumerai plus l'intrigue. » He means:",
+    "options": [
+     "He will summarise more.",
+     "He will no longer summarise the plot as analysis.",
+     "He hates plots."
+    ],
+    "answer": "He will no longer summarise the plot as analysis.",
+    "explanation": "Ne-drop."
+   },
+   {
+    "type": "mcq",
+    "prompt": "Plot retelling in analysis is:",
+    "options": [
+     "the goal",
+     "not analysis",
+     "required at length"
+    ],
+    "answer": "not analysis",
+    "explanation": "Proof + effect needed."
+   },
+   {
+    "type": "fill",
+    "prompt": "Complete: Cette métaphore ___ à la liberté. (refers)",
+    "answer": "renvoie",
+    "explanation": "Renvoyer à."
+   },
+   {
+    "type": "register",
+    "prompt": "Which sentence fits literary analysis?",
+    "options": [
+     "Du coup, l'histoire est top.",
+     "Il convient de noter l'ironie du titre.",
+     "Bref, ça finit mal."
+    ],
+    "answer": "Il convient de noter l'ironie du titre.",
+    "explanation": "Analysis language."
+   },
+   {
+    "type": "mcq",
+    "prompt": "Focalisation interne means we see through:",
+    "options": [
+     "everyone",
+     "one character's perception",
+     "a camera only"
+    ],
+    "answer": "one character's perception",
+    "explanation": "Narratology."
+   }
+  ]
+ },
+ {
+  "slug": "fr-c2-47-negotiation-diplomacy",
+  "level": "C2",
+  "title": "Fine negotiation: diplomacy, euphemism, face",
+  "canDo": "I can negotiate delicately: soften refusals, float proposals, save face, and read strategic vagueness.",
+  "story": "Léa negotiates a partnership for her Lyon firm. Nothing is refused outright; everything is 'difficult in the current context' — and somehow a deal emerges.",
+  "grammar": {
+   "title": "Négociation fine: atténuation, propositions, sauvegarde de la face",
+   "plainEnglish": "Diplomatic French protects face while moving positions. Softening: Je crains que ce ne soit difficile; Il serait peut-être envisageable de...; Nous pourrions, le cas échéant, envisager... Conditional and subjunctive create space: J'aimerais que nous puissions...; Si vous acceptiez ce délai, nous serions en mesure de... Refusal without refusal: Ce n'est pas exclu, mais...; À ce stade, nous ne sommes pas en mesure de...; Je dois en référer à ma direction. Floating: À titre personnel, je dirais que...; Sans préjuger de la décision finale...; Entre nous, la marge existe. Concession trading: En contrepartie, nous pourrions...; À condition que...; Moyennant un ajustement du calendrier... Strategic vagueness: en temps utile, dans les meilleurs délais, les parties conviennent de poursuivre les échanges — precise about process, vague about outcome. Reading the other side: litote (Ce n'est pas impossible = possible), double negation, passive without agent (Il a été décidé que...), nominalisation that hides who refused. Cliff bridge 1: directness is not honesty here; a blunt non closes doors that a softened deferral keeps open. Cliff bridge 2: every hedge must still land somewhere — summarise agreements explicitly (Si je résume, nous convenons de...). Cliff bridge 3: humour and autodérision lower temperature; irony at the other side raises it. Closing rituals: Je vous remercie de la qualité de nos échanges; Restons en contact.",
+   "examples": [
+    {
+     "target": "Je crains que ce délai ne soit difficile à tenir.",
+     "english": "I fear this deadline may be difficult to meet. (softened)"
+    },
+    {
+     "target": "Il serait peut-être envisageable de revoir le calendrier.",
+     "english": "It might perhaps be possible to review the timetable."
+    },
+    {
+     "target": "À ce stade, nous ne sommes pas en mesure d'accepter.",
+     "english": "At this stage, we are not in a position to accept. (soft refusal)"
+    },
+    {
+     "target": "En contrepartie, nous pourrions prolonger le contrat.",
+     "english": "In return, we could extend the contract."
+    },
+    {
+     "target": "Sans préjuger de la décision finale, la marge existe.",
+     "english": "Without prejudging the final decision, room exists."
+    },
+    {
+     "target": "Je dois en référer à ma direction avant de m'engager.",
+     "english": "I must refer it to my management before committing."
+    },
+    {
+     "target": "Si je résume, nous convenons de poursuivre les échanges.",
+     "english": "If I summarise, we agree to continue discussions."
+    },
+    {
+     "target": "Ce n'est pas impossible, moyennant un ajustement.",
+     "english": "It is not impossible, subject to an adjustment. (litote)"
+    },
+    {
+     "target": "Les parties conviennent de se revoir en temps utile.",
+     "english": "The parties agree to meet again in due course. (strategic vagueness)"
+    },
+    {
+     "target": "Je vous remercie de la qualité de nos échanges.",
+     "english": "Thank you for the quality of our discussions. (closing ritual)"
+    }
+   ]
+  },
+  "dialogue": [
+   {
+    "speaker": "Lucas",
+    "target": "Alors, cette négociation de partenariat, un accord ?",
+    "spoken": "Alors, cette négo de partenariat, un accord, du coup ?",
+    "english": "So, that partnership negotiation — a deal?",
+    "register": "casual",
+    "examSafe": false
+   },
+   {
+    "speaker": "Léa",
+    "target": "Pas encore, mais rien n'a été refusé. Tout est 'difficile à ce stade'.",
+    "spoken": "Pas encore, mais rien a été refusé. Tout est « difficile à ce stade ».",
+    "english": "Not yet, but nothing was refused. Everything is 'difficult at this stage'.",
+    "register": "casual",
+    "examSafe": false
+   },
+   {
+    "speaker": "Lucas",
+    "target": "La diplomatie : refuser sans fermer la porte.",
+    "spoken": "La diplomatie : refuser sans fermer la porte, en fait.",
+    "english": "Diplomacy: refusing without closing the door.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Léa",
+    "target": "J'ai proposé un ajustement du calendrier, en contrepartie d'un délai.",
+    "spoken": "J'ai proposé un ajustement du calendrier, en contrepartie d'un délai.",
+    "english": "I proposed a timetable adjustment, in return for a deadline extension.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Lucas",
+    "target": "Et eux, 'ce n'est pas impossible', donc c'est possible.",
+    "spoken": "Et eux, « ce n'est pas impossible », donc c'est possible, bref.",
+    "english": "And they said 'not impossible', so it's possible.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Léa",
+    "target": "La litote comme signal d'ouverture. Il faut savoir l'entendre.",
+    "spoken": "La litote comme signal d'ouverture. Il faut savoir l'entendre, quoi.",
+    "english": "Understatement as a signal of openness. You must hear it.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Lucas",
+    "target": "Tu as résumé les points d'accord avant de partir ?",
+    "spoken": "T'as résumé les points d'accord avant de partir ?",
+    "english": "Did you summarise the points of agreement before leaving?",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Léa",
+    "target": "Toujours. Les formules vagues ont besoin d'un résumé précis.",
+    "spoken": "Toujours. Les formules vagues ont besoin d'un résumé précis.",
+    "english": "Always. Vague formulae need a precise summary.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Lucas",
+    "target": "Je ne dirai plus jamais un non sec en négociation.",
+    "spoken": "Je dirai plus jamais un non sec en négociation.",
+    "english": "I'll never give a blunt no in negotiation again.",
+    "register": "casual",
+    "examSafe": false
+   },
+   {
+    "speaker": "Léa",
+    "target": "Voilà un négociateur C2 en devenir.",
+    "spoken": "Voilà un négociateur C2 en devenir.",
+    "english": "There's a C2 negotiator in the making.",
+    "register": "casual",
+    "examSafe": true
+   }
+  ],
+  "vocabThemes": [
+   "softening: je crains que..., il serait envisageable de, peut-être, le cas échéant",
+   "soft refusal: à ce stade, nous ne sommes pas en mesure de, je dois en référer à",
+   "trading: en contrepartie, à condition que, moyennant, si vous acceptiez...",
+   "vagueness: en temps utile, dans les meilleurs délais, poursuivre les échanges",
+   "reading signals: litote, passif sans agent, nominalisation"
+  ],
+  "mission": "Role-play a negotiation: soften two refusals, float one proposal with il serait envisageable de, trade one concession with en contrepartie, and close by summarising agreements precisely.",
+  "exercises": [
+   {
+    "type": "mcq",
+    "prompt": "'À ce stade, nous ne sommes pas en mesure d'accepter' is:",
+    "options": [
+     "a blunt no",
+     "a softened refusal",
+     "an acceptance"
+    ],
+    "answer": "a softened refusal",
+    "explanation": "Face-saving."
+   },
+   {
+    "type": "fill",
+    "prompt": "Complete: En ___, nous pourrions prolonger le contrat. (in return)",
+    "answer": "contrepartie",
+    "explanation": "Concession trading."
+   },
+   {
+    "type": "mcq",
+    "prompt": "'Ce n'est pas impossible' signals:",
+    "options": [
+     "impossibility",
+     "possible openness (litote)",
+     "anger"
+    ],
+    "answer": "possible openness (litote)",
+    "explanation": "Understatement."
+   },
+   {
+    "type": "fill",
+    "prompt": "Complete: Je dois en ___ à ma direction. (refer)",
+    "answer": "référer",
+    "explanation": "En référer à."
+   },
+   {
+    "type": "order",
+    "prompt": "Put in order: résume / je / si / convenons / nous / poursuivre / de",
+    "options": [
+     "résume",
+     "je",
+     "si",
+     "convenons",
+     "nous",
+     "poursuivre",
+     "de"
+    ],
+    "answer": "Si je résume, nous convenons de poursuivre.",
+    "explanation": "Summary move."
+   },
+   {
+    "type": "nativeChoice",
+    "prompt": "Lucas says: « Je dirai plus jamais un non sec. » He means:",
+    "options": [
+     "He loves blunt refusals.",
+     "He will never give a blunt no again.",
+     "He never negotiates."
+    ],
+    "answer": "He will never give a blunt no again.",
+    "explanation": "Ne-drop."
+   },
+   {
+    "type": "mcq",
+    "prompt": "Strategic vagueness is precise about:",
+    "options": [
+     "outcome",
+     "process",
+     "prices"
+    ],
+    "answer": "process",
+    "explanation": "En temps utile."
+   },
+   {
+    "type": "fill",
+    "prompt": "Complete: Il serait peut-être ___ de revoir le calendrier. (possible)",
+    "answer": "envisageable",
+    "explanation": "Floating a proposal."
+   },
+   {
+    "type": "register",
+    "prompt": "Which sentence fits negotiation?",
+    "options": [
+     "Non, sec, c'est mort.",
+     "Je crains que ce délai ne soit difficile à tenir.",
+     "Bref, on verra, quoi."
+    ],
+    "answer": "Je crains que ce délai ne soit difficile à tenir.",
+    "explanation": "Softened, formal."
+   },
+   {
+    "type": "mcq",
+    "prompt": "Moyennant means:",
+    "options": [
+     "subject to / in exchange for",
+     "despite",
+     "because"
+    ],
+    "answer": "subject to / in exchange for",
+    "explanation": "Trading term."
+   }
+  ]
+ },
+ {
+  "slug": "fr-c2-48-dalf-c2-review",
+  "level": "C2",
+  "title": "DALF C2 rehearsal: mastery in production and mediation",
+  "canDo": "I can mediate complex texts, argue at near-native level, and adapt register, humour and precision to any audience.",
+  "story": "Léa and Lucas run a full DALF C2 simulation in Lyon: mediation of a dossier, structured argument, and an oral defence where style itself is judged.",
+  "grammar": {
+   "title": "Révision C2: médiation, argumentation, maîtrise des registres",
+   "plainEnglish": "The DALF C2 certifies near-native mastery. Production: from a dossier of documents, build a structured, personal argument (article, speech, editorial) that mediates sources rather than summarising them — select, reformulate, take a stance, anticipate objections. Oral: present the dossier's problem, defend your position, debate with an examiner who pushes back. Language judged: precision of lexicon and collocation, syntactic variety (inversion, nominalisation, subordination), register control from soutenu to familiar recognition, implicit meaning, humour and irony handled safely, cultural references apt but not forced. Mediation is the C2 signature: explain a legal clause to a layperson, turn an academic abstract into a press article, render a speech's irony without killing it. Cliff bridge 1: mastery is adaptation — the same content for a minister, a colleague and a friend must change clothes. Cliff bridge 2: errors at C2 are rarely grammatical; they are choices — wrong connotation, wrong register, flat rhythm. Cliff bridge 3: structure still rules: problematise, announce, concede, refute, synthesise, close with an opening. Scoring: production and oral each out of 50 in the DALF C2 format, pass at 50/100 overall with minimums per part — check the current exam notice for exact weighting before sitting.",
+   "examples": [
+    {
+     "target": "À partir de ce dossier, je défendrai une position nuancée.",
+     "english": "From this dossier, I will defend a nuanced position."
+    },
+    {
+     "target": "Ces documents, lus ensemble, dessinent une tension féconde.",
+     "english": "These documents, read together, outline a fruitful tension."
+    },
+    {
+     "target": "En définitive, la question engage notre rapport au temps.",
+     "english": "Ultimately, the question engages our relationship to time."
+    },
+    {
+     "target": "Certes, l'objection est sérieuse ; elle ne résiste pourtant pas à l'examen des faits.",
+     "english": "Admittedly, the objection is serious; it does not, however, withstand examination of the facts."
+    },
+    {
+     "target": "Autrement dit, médier, c'est reformuler sans trahir.",
+     "english": "In other words, to mediate is to reformulate without betraying."
+    },
+    {
+     "target": "Il convient de distinguer le fait, son interprétation et son usage politique.",
+     "english": "One should distinguish the fact, its interpretation and its political use."
+    },
+    {
+     "target": "Ce n'est pas le moindre paradoxe de notre époque.",
+     "english": "That is not the least paradox of our era. (litote)"
+    },
+    {
+     "target": "Je vous remercie de votre attention et reste à votre disposition.",
+     "english": "Thank you for your attention; I remain at your disposal."
+    },
+    {
+     "target": "Sans préjuger des conclusions, examinons les pièces du dossier.",
+     "english": "Without prejudging the conclusions, let us examine the dossier's documents."
+    },
+    {
+     "target": "En somme, la maîtrise consiste à choisir, pas à accumuler.",
+     "english": "In short, mastery consists in choosing, not accumulating."
+    }
+   ]
+  },
+  "dialogue": [
+   {
+    "speaker": "Lucas",
+    "target": "Simulation C2 samedi : dossier, argumentation, débat oral.",
+    "spoken": "Simulation C2 samedi : dossier, argumentation, débat oral, en fait.",
+    "english": "C2 simulation Saturday: dossier, argumentation, oral debate.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Léa",
+    "target": "La médiation est la signature du C2 : reformuler sans trahir.",
+    "spoken": "La médiation, c'est la signature du C2 : reformuler sans trahir.",
+    "english": "Mediation is the C2 signature: reformulate without betraying.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Lucas",
+    "target": "Expliquer une clause juridique à un non-juriste, par exemple.",
+    "spoken": "Expliquer une clause juridique à un non-juriste, par exemple, du coup.",
+    "english": "Explaining a legal clause to a layperson, for example.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Léa",
+    "target": "Ou transformer un résumé académique en article de presse.",
+    "spoken": "Ou transformer un résumé académique en article de presse, bref.",
+    "english": "Or turning an academic abstract into a press article.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Lucas",
+    "target": "Mes erreurs ne sont plus grammaticales, ce sont des choix.",
+    "spoken": "Mes erreurs sont plus grammaticales, ce sont des choix, quoi.",
+    "english": "My errors are no longer grammatical; they are choices.",
+    "register": "casual",
+    "examSafe": false
+   },
+   {
+    "speaker": "Léa",
+    "target": "Connotation, registre, rythme. La maîtrise, c'est choisir.",
+    "spoken": "Connotation, registre, rythme. La maîtrise, c'est choisir.",
+    "english": "Connotation, register, rhythm. Mastery is choosing.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Lucas",
+    "target": "Je problématise, je concède, je réfute, je synthétise.",
+    "spoken": "Je problématise, je concède, je réfute, je synthétise.",
+    "english": "I problematise, concede, refute, synthesise.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Léa",
+    "target": "Et tu adaptes le ton : ministre, collègue, ami.",
+    "spoken": "Et tu adaptes le ton : ministre, collègue, ami.",
+    "english": "And you adapt the tone: minister, colleague, friend.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Lucas",
+    "target": "Ce n'est pas le moindre défi de l'examen.",
+    "spoken": "C'est pas le moindre défi de l'examen.",
+    "english": "That is not the least challenge of the exam.",
+    "register": "casual",
+    "examSafe": false
+   },
+   {
+    "speaker": "Léa",
+    "target": "En somme, tu es prêt. Lyon peut être fière de toi.",
+    "spoken": "En somme, t'es prêt. Lyon peut être fière de toi.",
+    "english": "In short, you're ready. Lyon can be proud of you.",
+    "register": "casual",
+    "examSafe": true
+   }
+  ],
+  "vocabThemes": [
+   "mediation: reformuler sans trahir, adapter au public, expliquer/rendre",
+   "argument: problématiser, concéder, réfuter, synthétiser, ouvrir",
+   "precision: collocations, connotation, rythme, registres",
+   "implicit: litote, ironie maîtrisée, références culturelles",
+   "exam: dossier, production structurée, défense orale, vérifier le barème actuel"
+  ],
+  "mission": "DALF C2 mock: (1) Production — from a dossier, write a structured argumentative text mediating the sources. (2) Oral — present the problem, defend your position, debate objections. Then mediate one passage for a lay audience. Check the current exam notice for weighting; aim for precision of choice over ornament.",
+  "exercises": [
+   {
+    "type": "mcq",
+    "prompt": "Mediation means:",
+    "options": [
+     "copying sources",
+     "reformulating for a new audience without betraying",
+     "translating word for word"
+    ],
+    "answer": "reformulating for a new audience without betraying",
+    "explanation": "C2 signature."
+   },
+   {
+    "type": "fill",
+    "prompt": "Complete: En ___, la maîtrise consiste à choisir. (in short)",
+    "answer": "somme",
+    "explanation": "En somme."
+   },
+   {
+    "type": "mcq",
+    "prompt": "C2 errors are mainly:",
+    "options": [
+     "grammar",
+     "choices of connotation/register/rhythm",
+     "spelling only"
+    ],
+    "answer": "choices of connotation/register/rhythm",
+    "explanation": "Mastery as choice."
+   },
+   {
+    "type": "fill",
+    "prompt": "Complete: Sans ___ des conclusions, examinons le dossier. (prejudging)",
+    "answer": "préjuger",
+    "explanation": "Sans préjuger de."
+   },
+   {
+    "type": "order",
+    "prompt": "Put in order: reformuler / médier / c'est / trahir / sans",
+    "options": [
+     "reformuler",
+     "médier",
+     "c'est",
+     "trahir",
+     "sans"
+    ],
+    "answer": "Médier, c'est reformuler sans trahir.",
+    "explanation": "Definition frame."
+   },
+   {
+    "type": "nativeChoice",
+    "prompt": "Lucas says: « Mes erreurs sont plus grammaticales. » He means:",
+    "options": [
+     "His errors are grammatical.",
+     "His errors are no longer grammatical.",
+     "He makes no errors."
+    ],
+    "answer": "His errors are no longer grammatical.",
+    "explanation": "Ne-drop: ne sont plus."
+   },
+   {
+    "type": "mcq",
+    "prompt": "Adapting tone to minister/colleague/friend is:",
+    "options": [
+     "dishonest",
+     "mastery of register",
+     "optional"
+    ],
+    "answer": "mastery of register",
+    "explanation": "Adaptation."
+   },
+   {
+    "type": "fill",
+    "prompt": "Complete: Ce n'est pas le ___ paradoxe de notre époque. (least)",
+    "answer": "moindre",
+    "explanation": "Litote."
+   },
+   {
+    "type": "register",
+    "prompt": "Which sentence fits a C2 oral defence?",
+    "options": [
+     "Du coup, mon dossier est top, quoi.",
+     "Je défendrai une position nuancée.",
+     "Bref, on verra."
+    ],
+    "answer": "Je défendrai une position nuancée.",
+    "explanation": "Structured stance."
+   },
+   {
+    "type": "mcq",
+    "prompt": "Before sitting DALF C2, check:",
+    "options": [
+     "nothing",
+     "the current exam notice for weighting",
+     "only vocabulary"
+    ],
+    "answer": "the current exam notice for weighting",
+    "explanation": "Formats can change."
+   }
+  ]
+ }
+]

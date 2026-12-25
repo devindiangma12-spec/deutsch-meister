@@ -117,7 +117,7 @@ to their most recently active language. Serial path, nothing tested before it is
   no exam-pass or native-fluency guarantee is claimed.
 - **Dual-track native layer**: book/exam form + how natives really talk,
   with register label (formal/neutral/casual/slang) and exam-safe flag.
-  450 real-life chunks per language (132 A1 + 168 A2 + 150 B1; particles/
+  900 real-life chunks per language (132 A1 + 168 A2 + 150 each B1–C2; particles/
   fillers, café, shopping, transport, phone, texting, opinions, complaints
   — slang is recognise-first).
 - **FSRS-style scheduling** (90% target retention) replacing SM-2, daily
@@ -125,17 +125,34 @@ to their most recently active language. Serial path, nothing tested before it is
   mistake-repair loop, serial daily flow (revision → mistake repair → new
   lesson → input → speaking → wrap-up), can-do portfolio, 5/15/30/60-minute
   sessions, streak freezes (a missed day never resets progress).
-- **Honest content counts** (2026-12-25 B1): German 3,050 cards (2,600
-  words incl. 1,110 new B1 lemmas + 450 chunks; cumulative A1–B1 words
-  ≈2,487, plus 113 original B2–C2 words kept for translator/receptive use)
-  and French 2,862 cards (2,412 words incl. 1,100 new B1 lemmas + 450
-  chunks; cumulative A1–B1 ≈2,412); 150 lessons per language (Pre-A1 6 +
-  A1 48 + A2 48 + B1 48), 50 bonus activities/language, reading 53/language
-  (39 + 14 B1), timed A1/A2/B1 mocks both languages. **A1, A2 and B1 are
-  complete for both languages; B2 is in preparation** — the app does not
-  claim levels that are not built. B1 cumulative guided time honestly
-  ≈260–490 h (DE) / ≈360–400 h (FR) including daily revision/input/output;
-  B2 ≈450–650 h.
+- **B2 + C1 + C2 complete** (units 25–48 × 6 roles = 144 more lessons
+  per language, 294 lessons/language total; Dev, 2026-12-25): German B2
+  Passiv all tenses, Konjunktiv II past, Konjunktiv I intro, Nominalstil,
+  Partizipialattribute, connectors, Wortbildung → C1 Konjunktiv I full,
+  Nominalisierung, Partizipialkonstruktionen, Funktionsverbgefüge,
+  Modalpartikeln, register, cohesion, idioms → C2 style, irony/humour,
+  dialect recognition, Fachsprache (work/law/science), literary language,
+  negotiation/debate. French B2 subjonctif passé, conditionnel passé,
+  si+plus-que-parfait, discours indirect passé, nominalisation, logical
+  connectors, le/y/en nuance → C1 literary subjunctive + passé simple
+  recognition, style soutenu, argumentation, implicite, registers, idioms
+  → C2 stylistic nuance, humour/irony, argot/verlan recognition, legal/
+  academic language, literature, fine debate/negotiation. Timed mocks
+  A1–C2 both languages (Goethe modular 60/100 per module from B1; DELF B2
+  and DALF C1/C2 4×25, 50/100, min 5/25), labelled non-official. Designed
+  toward CEFR B2/C1/C2 can-dos; no exam-pass or native guarantee claimed.
+  Guided time honestly: B2 cumulative ≈450–650 h, C1 ≈700–1,000 h,
+  C2 ≈1,000–1,400 h including daily revision/input/output.
+- **Honest content counts** (2026-12-25, full path): German 7,920 cards
+  (7,020 words: A1 662, A2 640, B1 1,185, B2 1,475, C1 1,530, C2 1,528 —
+  incl. original receptive words — + 900 chunks) and French 7,736 cards
+  (6,836 words: A1 660, A2 652, B1 1,100, B2 1,408, C1 1,515, C2 1,501 +
+  900 chunks); 294 lessons per language (Pre-A1 6 + 48 per level A1–C2),
+  98 bonus activities/language, reading 95/language, timed A1–C2 mocks
+  both languages. **Pre-A1 to C2 complete for both languages.** Caveat:
+  B2–C2 vocabulary examples are varied frame-generated (unique strings,
+  ~90 context frames), and C1/C2 lists include compound academic/
+  professional collocations, not only single lemmas.
 - **Menu after login**: Dashboard (with Today's flow) · What you learned (can-do portfolio) · Reading (level-wise jokes, stories, fun
   facts with English help) · **World news** (the world's trending/top
   stories — not Germany/France domestic news — presented in the learning

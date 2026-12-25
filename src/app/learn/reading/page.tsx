@@ -65,7 +65,7 @@ function ReadingInner() {
         ))}
         {tab !== "news" && (
           <div className="ml-auto flex gap-2">
-            {["all", "Pre-A1", "A1", "A2", "B1"].map((l) => (
+            {["all", "Pre-A1", "A1", "A2", "B1", "B2", "C1", "C2"].map((l) => (
               <button key={l} onClick={() => setLevel(l)}
                 className={`chip px-3.5 py-2.5 text-sm font-semibold ${level === l ? "bg-ink text-white" : "bg-ink/5"}`}>
                 {l === "all" ? "All levels" : l}

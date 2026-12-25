@@ -1,0 +1,1504 @@
+{
+ "de": [
+  {
+   "id": "de-c1-001",
+   "book": "Das Risiko ist nicht zu unterschätzen.",
+   "spoken": "Das Risiko is' nich' zu unterschätzen.",
+   "english": "The risk should not be underestimated.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "debate"
+  },
+  {
+   "id": "de-c1-002",
+   "book": "Das Argument greift zu kurz.",
+   "spoken": "Das Argument greift halt zu kurz.",
+   "english": "That argument falls short.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "debate"
+  },
+  {
+   "id": "de-c1-003",
+   "book": "Die Zahlen lassen sich nicht wegdiskutieren.",
+   "spoken": "Die Zahlen lassen sich halt nich' wegdiskutieren.",
+   "english": "The figures cannot be argued away.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "debate"
+  },
+  {
+   "id": "de-c1-004",
+   "book": "Da beißt sich die Katze in den Schwanz.",
+   "spoken": "Da beißt sich die Katze in den Schwanz.",
+   "english": "That is a vicious circle.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "debate"
+  },
+  {
+   "id": "de-c1-005",
+   "book": "Es handelt sich weniger um ein Kosten- als um ein Verteilungsproblem.",
+   "spoken": "Es handelt sich weniger um ein Kosten- als um ein Verteilungsproblem.",
+   "english": "It is less a cost problem than a distribution problem.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "debate"
+  },
+  {
+   "id": "de-c1-006",
+   "book": "Genau umgekehrt wird ein Schuh daraus.",
+   "spoken": "Genau umgekehrt wird ja ein Schuh draus.",
+   "english": "Exactly the reverse makes sense.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "debate"
+  },
+  {
+   "id": "de-c1-007",
+   "book": "Sachlich betrachtet spricht vieles dagegen.",
+   "spoken": "Sachlich betrachtet spricht halt vieles dagegen.",
+   "english": "Viewed objectively, much speaks against it.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "debate"
+  },
+  {
+   "id": "de-c1-008",
+   "book": "Die entscheidende Frage ist, ob sich das überhaupt finanzieren lässt.",
+   "spoken": "Die entscheidende Frage is' halt, ob sich das überhaupt finanzieren lässt.",
+   "english": "The decisive question is whether that can be financed at all.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "debate"
+  },
+  {
+   "id": "de-c1-009",
+   "book": "Der Punkt ist doch ein ganz anderer.",
+   "spoken": "Der Punkt is' doch ein ganz anderer.",
+   "english": "The point is quite a different one.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "debate"
+  },
+  {
+   "id": "de-c1-010",
+   "book": "Die Debatte wird leider viel zu emotional geführt.",
+   "spoken": "Die Debatte wird halt leider viel zu emotional geführt.",
+   "english": "Unfortunately the debate is conducted far too emotionally.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "debate"
+  },
+  {
+   "id": "de-c1-011",
+   "book": "Das Gegenteil ist der Fall.",
+   "spoken": "Das Gegenteil is' der Fall.",
+   "english": "The opposite is the case.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "debate"
+  },
+  {
+   "id": "de-c1-012",
+   "book": "Man muss die langfristigen Folgen im Blick behalten.",
+   "spoken": "Man muss halt die langfristigen Folgen im Blick behalten.",
+   "english": "One must keep the long-term consequences in view.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "debate"
+  },
+  {
+   "id": "de-c1-013",
+   "book": "Die Maßnahme geht am Ziel vorbei.",
+   "spoken": "Die Maßnahme geht halt am Ziel vorbei.",
+   "english": "The measure misses its target.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "debate"
+  },
+  {
+   "id": "de-c1-014",
+   "book": "Lassen wir die Fakten für sich sprechen.",
+   "spoken": "Lassen wir die Fakten für sich sprechen.",
+   "english": "Let the facts speak for themselves.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "debate"
+  },
+  {
+   "id": "de-c1-015",
+   "book": "Kurzfristige Erfolge dürfen nicht täuschen.",
+   "spoken": "Kurzfristige Erfolge dürfen halt nich' täuschen.",
+   "english": "Short-term successes must not deceive.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "debate"
+  },
+  {
+   "id": "de-c1-016",
+   "book": "Das ist bestenfalls ein Tropfen auf den heißen Stein.",
+   "spoken": "Das is' bestenfalls 'n Tropfen auf den heißen Stein.",
+   "english": "That is at best a drop in the ocean.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "debate"
+  },
+  {
+   "id": "de-c1-017",
+   "book": "Am Ende ist es eine Abwägung.",
+   "spoken": "Am Ende is' es halt 'ne Abwägung.",
+   "english": "In the end it is a weighing-up.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "debate"
+  },
+  {
+   "id": "de-c1-018",
+   "book": "Damit wird das eigentliche Problem nur verlagert.",
+   "spoken": "Damit wird das eigentliche Problem halt nur verlagert.",
+   "english": "That merely shifts the actual problem.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "debate"
+  },
+  {
+   "id": "de-c1-019",
+   "book": "Das ist eine Frage der Perspektive.",
+   "spoken": "Das is' halt 'ne Frage der Perspektive.",
+   "english": "That is a question of perspective.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "debate"
+  },
+  {
+   "id": "de-c1-020",
+   "book": "Dem Antrag wurde stattgegeben.",
+   "spoken": "Dem Antrag wurde stattgegeben.",
+   "english": "The application was granted.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "formal"
+  },
+  {
+   "id": "de-c1-021",
+   "book": "Wir sehen uns gezwungen, den Vertrag zu kündigen.",
+   "spoken": "Wir sehen uns gezwungen, den Vertrag zu kündigen.",
+   "english": "We feel compelled to terminate the contract.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "formal"
+  },
+  {
+   "id": "de-c1-022",
+   "book": "Bezugnehmend auf Ihre Anfrage teilen wir Ihnen mit, dass",
+   "spoken": "Bezugnehmend auf Ihre Anfrage teilen wir Ihnen mit, dass",
+   "english": "With reference to your enquiry, we inform you that",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "formal"
+  },
+  {
+   "id": "de-c1-023",
+   "book": "Ich bitte um Bestätigung des Eingangs.",
+   "spoken": "Ich bitte um Bestätigung des Eingangs.",
+   "english": "Please confirm receipt.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "formal"
+  },
+  {
+   "id": "de-c1-024",
+   "book": "Für Ihr Verständnis danken wir im Voraus.",
+   "spoken": "Für Ihr Verständnis danken wir im Voraus.",
+   "english": "We thank you in advance for your understanding.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "formal"
+  },
+  {
+   "id": "de-c1-025",
+   "book": "Die Unterlagen liegen diesem Schreiben bei.",
+   "spoken": "Die Unterlagen liegen diesem Schreiben bei.",
+   "english": "The documents are enclosed with this letter.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "formal"
+  },
+  {
+   "id": "de-c1-026",
+   "book": "Sehr geehrte Damen und Herren,",
+   "spoken": "Sehr geehrte Damen und Herren,",
+   "english": "Dear Sir or Madam,",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "formal"
+  },
+  {
+   "id": "de-c1-027",
+   "book": "Nach Ablauf der Frist ist eine Änderung nicht mehr möglich.",
+   "spoken": "Nach Ablauf der Frist ist eine Änderung nicht mehr möglich.",
+   "english": "After the deadline, a change is no longer possible.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "formal"
+  },
+  {
+   "id": "de-c1-028",
+   "book": "Die Entscheidung ist rechtskräftig.",
+   "spoken": "Die Entscheidung ist rechtskräftig.",
+   "english": "The decision is legally binding.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "formal"
+  },
+  {
+   "id": "de-c1-029",
+   "book": "Ich widerspreche der Rechnung in vollem Umfang.",
+   "spoken": "Ich widerspreche der Rechnung in vollem Umfang.",
+   "english": "I object to the invoice in full.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "formal"
+  },
+  {
+   "id": "de-c1-030",
+   "book": "Hiermit kündige ich den Vertrag fristgerecht.",
+   "spoken": "Hiermit kündige ich den Vertrag fristgerecht.",
+   "english": "I hereby terminate the contract in due time.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "formal"
+  },
+  {
+   "id": "de-c1-031",
+   "book": "Das Urteil ist noch nicht rechtskräftig.",
+   "spoken": "Das Urteil ist noch nicht rechtskräftig.",
+   "english": "The judgment is not yet final.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "formal"
+  },
+  {
+   "id": "de-c1-032",
+   "book": "Gerne stehe ich für ein persönliches Gespräch zur Verfügung.",
+   "spoken": "Gerne steh' ich für ein persönliches Gespräch zur Verfügung.",
+   "english": "I am happy to be available for a personal meeting.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "formal"
+  },
+  {
+   "id": "de-c1-033",
+   "book": "Ich beziehe mich auf Ihr Schreiben vom vergangenen Montag.",
+   "spoken": "Ich beziehe mich auf Ihr Schreiben vom vergangenen Montag.",
+   "english": "I refer to your letter of last Monday.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "formal"
+  },
+  {
+   "id": "de-c1-034",
+   "book": "Ich freue mich auf Ihre Rückmeldung.",
+   "spoken": "Ich freu' mich auf Ihre Rückmeldung.",
+   "english": "I look forward to your reply.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "formal"
+  },
+  {
+   "id": "de-c1-035",
+   "book": "Anbei übersende ich Ihnen die gewünschten Unterlagen.",
+   "spoken": "Anbei übersende ich Ihnen die gewünschten Unterlagen.",
+   "english": "I enclose the requested documents.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "formal"
+  },
+  {
+   "id": "de-c1-036",
+   "book": "Wir bitten um Ihr Verständnis.",
+   "spoken": "Wir bitten um Ihr Verständnis.",
+   "english": "We ask for your understanding.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "formal"
+  },
+  {
+   "id": "de-c1-037",
+   "book": "Gegen den Bescheid lege ich Widerspruch ein.",
+   "spoken": "Gegen den Bescheid leg' ich Widerspruch ein.",
+   "english": "I lodge an objection against the decision.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "formal"
+  },
+  {
+   "id": "de-c1-038",
+   "book": "Der Antrag wurde abgelehnt.",
+   "spoken": "Der Antrag wurde abgelehnt.",
+   "english": "The application was rejected.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "formal"
+  },
+  {
+   "id": "de-c1-039",
+   "book": "Das sollten wir intern noch einmal besprechen.",
+   "spoken": "Das sollten wir intern noch mal besprechen.",
+   "english": "We should discuss that internally once more.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "work"
+  },
+  {
+   "id": "de-c1-040",
+   "book": "Wir müssen gegensteuern.",
+   "spoken": "Wir müssen doch gegensteuern.",
+   "english": "We need to counteract.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "work"
+  },
+  {
+   "id": "de-c1-041",
+   "book": "Kritik wurde vor allem an der Kommunikation geübt.",
+   "spoken": "Kritik wurde vor allem an der Kommunikation geübt.",
+   "english": "Criticism was mainly directed at communication.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "work"
+  },
+  {
+   "id": "de-c1-042",
+   "book": "Das Projekt droht zu scheitern.",
+   "spoken": "Das Projekt droht zu scheitern.",
+   "english": "The project threatens to fail.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "work"
+  },
+  {
+   "id": "de-c1-043",
+   "book": "Wir sind auf Unterstützung angewiesen.",
+   "spoken": "Wir sind eben auf Unterstützung angewiesen.",
+   "english": "We depend on support.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "work"
+  },
+  {
+   "id": "de-c1-044",
+   "book": "Damit wären wir am Ende der Tagesordnung.",
+   "spoken": "Damit wären wir am Ende der Tagesordnung.",
+   "english": "That brings us to the end of the agenda.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "work"
+  },
+  {
+   "id": "de-c1-045",
+   "book": "Die Zuständigkeiten sind noch nicht abschließend geklärt.",
+   "spoken": "Die Zuständigkeiten sind ja noch nich' abschließend geklärt.",
+   "english": "Responsibilities have not yet been finally clarified.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "work"
+  },
+  {
+   "id": "de-c1-046",
+   "book": "Die Qualität lässt zu wünschen übrig.",
+   "spoken": "Die Qualität lässt zu wünschen übrig.",
+   "english": "The quality leaves much to be desired.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "work"
+  },
+  {
+   "id": "de-c1-047",
+   "book": "Ich fasse die Ergebnisse kurz zusammen.",
+   "spoken": "Ich fass' die Ergebnisse kurz zusammen.",
+   "english": "I'll summarise the results briefly.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "work"
+  },
+  {
+   "id": "de-c1-048",
+   "book": "Die Sache hat höchste Priorität.",
+   "spoken": "Die Sache hat halt höchste Priorität.",
+   "english": "The matter has top priority.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "work"
+  },
+  {
+   "id": "de-c1-049",
+   "book": "Das lässt sich so nicht aufrechterhalten.",
+   "spoken": "Das lässt sich so halt nich' aufrechterhalten.",
+   "english": "That cannot be maintained like that.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "work"
+  },
+  {
+   "id": "de-c1-050",
+   "book": "Wir müssen die Ressourcen anders verteilen.",
+   "spoken": "Wir müssen doch die Ressourcen anders verteilen.",
+   "english": "We need to distribute resources differently.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "work"
+  },
+  {
+   "id": "de-c1-051",
+   "book": "Die Meilensteine wurden überwiegend erreicht.",
+   "spoken": "Die Meilensteine wurden überwiegend erreicht.",
+   "english": "The milestones were largely achieved.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "work"
+  },
+  {
+   "id": "de-c1-052",
+   "book": "Ohne zusätzliche Mittel ist das nicht zu stemmen.",
+   "spoken": "Ohne zusätzliche Mittel is' das nich' zu stemmen.",
+   "english": "Without additional funds that cannot be managed.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "work"
+  },
+  {
+   "id": "de-c1-053",
+   "book": "Das übersteigt unsere Möglichkeiten.",
+   "spoken": "Das übersteigt unsere Möglichkeiten.",
+   "english": "That exceeds our possibilities.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "work"
+  },
+  {
+   "id": "de-c1-054",
+   "book": "Die Kosten laufen uns davon.",
+   "spoken": "Die Kosten laufen uns davon.",
+   "english": "Costs are running away from us.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "work"
+  },
+  {
+   "id": "de-c1-055",
+   "book": "Wir haben den Zeitplan bereits zweimal angepasst.",
+   "spoken": "Wir haben eben den Zeitplan bereits zweimal angepasst.",
+   "english": "We have already adjusted the schedule twice.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "work"
+  },
+  {
+   "id": "de-c1-056",
+   "book": "Es gibt noch erheblichen Nachholbedarf.",
+   "spoken": "Es gibt ja noch erheblichen Nachholbedarf.",
+   "english": "There is still considerable catching up to do.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "work"
+  },
+  {
+   "id": "de-c1-057",
+   "book": "Die Kapazitäten sind vollständig ausgeschöpft.",
+   "spoken": "Die Kapazitäten sind vollständig ausgeschöpft.",
+   "english": "Capacities are fully exhausted.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "work"
+  },
+  {
+   "id": "de-c1-058",
+   "book": "Viele sorgen sich um ihre Zukunft.",
+   "spoken": "Viele sorgen sich um ihre Zukunft.",
+   "english": "Many worry about their future.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "society"
+  },
+  {
+   "id": "de-c1-059",
+   "book": "Die Digitalisierung kommt nur schleppend voran.",
+   "spoken": "Die Digitalisierung kommt halt nur schleppend voran.",
+   "english": "Digitalisation is progressing only slowly.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "society"
+  },
+  {
+   "id": "de-c1-060",
+   "book": "Es braucht einen ehrlichen Dialog.",
+   "spoken": "Es braucht doch 'nen ehrlichen Dialog.",
+   "english": "An honest dialogue is needed.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "society"
+  },
+  {
+   "id": "de-c1-061",
+   "book": "Alte Gewissheiten gelten nicht mehr.",
+   "spoken": "Alte Gewissheiten gelten eben nich' mehr.",
+   "english": "Old certainties no longer apply.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "society"
+  },
+  {
+   "id": "de-c1-062",
+   "book": "Die Welt ist unübersichtlicher geworden.",
+   "spoken": "Die Welt is' unübersichtlicher geworden.",
+   "english": "The world has become more confusing.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "society"
+  },
+  {
+   "id": "de-c1-063",
+   "book": "Das Sicherheitsgefühl hat gelitten.",
+   "spoken": "Das Sicherheitsgefühl hat ja gelitten.",
+   "english": "The sense of security has suffered.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "society"
+  },
+  {
+   "id": "de-c1-064",
+   "book": "Die Betreuungssituation ist vielerorts angespannt.",
+   "spoken": "Die Betreuungssituation is' vielerorts angespannt.",
+   "english": "The childcare situation is tense in many places.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "society"
+  },
+  {
+   "id": "de-c1-065",
+   "book": "Manche fühlen sich abgehängt.",
+   "spoken": "Manche fühlen sich abgehängt.",
+   "english": "Some feel left behind.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "society"
+  },
+  {
+   "id": "de-c1-066",
+   "book": "Es wird keine einfachen Antworten geben.",
+   "spoken": "Es wird halt keine einfachen Antworten geben.",
+   "english": "There will be no simple answers.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "society"
+  },
+  {
+   "id": "de-c1-067",
+   "book": "Trotzdem überwiegt bei vielen die Zuversicht.",
+   "spoken": "Trotzdem überwiegt bei vielen die Zuversicht.",
+   "english": "Nevertheless, confidence prevails among many.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "society"
+  },
+  {
+   "id": "de-c1-068",
+   "book": "Es mangelt an Fachkräften in fast allen Bereichen.",
+   "spoken": "Es mangelt an Fachkräften in fast allen Bereichen.",
+   "english": "There is a shortage of skilled workers in almost all areas.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "society"
+  },
+  {
+   "id": "de-c1-069",
+   "book": "Viele fühlen sich von der Politik nicht mehr vertreten.",
+   "spoken": "Viele fühlen sich von der Politik nich' mehr vertreten.",
+   "english": "Many no longer feel represented by politics.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "society"
+  },
+  {
+   "id": "de-c1-070",
+   "book": "Niemand hat eine Patentlösung.",
+   "spoken": "Niemand hat doch 'ne Patentlösung.",
+   "english": "Nobody has a panacea.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "society"
+  },
+  {
+   "id": "de-c1-071",
+   "book": "Die Schere zwischen Arm und Reich geht weiter auseinander.",
+   "spoken": "Die Schere zwischen Arm und Reich geht eben weiter auseinander.",
+   "english": "The gap between rich and poor keeps widening.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "society"
+  },
+  {
+   "id": "de-c1-072",
+   "book": "Familien geraten zunehmend unter Druck.",
+   "spoken": "Familien geraten zunehmend unter Druck.",
+   "english": "Families are coming under increasing pressure.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "society"
+  },
+  {
+   "id": "de-c1-073",
+   "book": "Zuhören wäre ein erster Schritt.",
+   "spoken": "Zuhören wäre ein erster Schritt.",
+   "english": "Listening would be a first step.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "society"
+  },
+  {
+   "id": "de-c1-074",
+   "book": "Es fehlt an bezahlbarem Wohnraum.",
+   "spoken": "Es fehlt ja an bezahlbarem Wohnraum.",
+   "english": "There is a lack of affordable housing.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "society"
+  },
+  {
+   "id": "de-c1-075",
+   "book": "Verfahren dauern oft viel zu lange.",
+   "spoken": "Verfahren dauern halt oft viel zu lange.",
+   "english": "Procedures often take far too long.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "society"
+  },
+  {
+   "id": "de-c1-076",
+   "book": "Die Mieten fressen einen Großteil des Einkommens.",
+   "spoken": "Die Mieten fressen 'nen Großteil des Einkommens.",
+   "english": "Rents eat up a large part of income.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "society"
+  },
+  {
+   "id": "de-c1-077",
+   "book": "Gerade deshalb ja.",
+   "spoken": "Gerade deshalb ja.",
+   "english": "Exactly for that reason.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "particles"
+  },
+  {
+   "id": "de-c1-078",
+   "book": "Selbstverständlich.",
+   "spoken": "Selbstverständlich.",
+   "english": "Of course.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "particles"
+  },
+  {
+   "id": "de-c1-079",
+   "book": "Das kann doch nicht wahr sein.",
+   "spoken": "Das kann doch nich' wahr sein.",
+   "english": "That can't be true.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "particles"
+  },
+  {
+   "id": "de-c1-080",
+   "book": "Allerdings.",
+   "spoken": "Allerdings.",
+   "english": "Indeed.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "particles"
+  },
+  {
+   "id": "de-c1-081",
+   "book": "Na klar doch.",
+   "spoken": "Na klar doch.",
+   "english": "Of course.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "particles"
+  },
+  {
+   "id": "de-c1-082",
+   "book": "Sag mal, geht es noch?",
+   "spoken": "Sag mal, geht's noch?",
+   "english": "Tell me, are you serious?",
+   "register": "casual",
+   "examSafe": false,
+   "level": "C1",
+   "theme": "particles"
+  },
+  {
+   "id": "de-c1-083",
+   "book": "Eben drum.",
+   "spoken": "Eben drum.",
+   "english": "Exactly for that reason.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "particles"
+  },
+  {
+   "id": "de-c1-084",
+   "book": "Das kannst du laut sagen.",
+   "spoken": "Das kannste laut sagen.",
+   "english": "You can say that out loud.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "particles"
+  },
+  {
+   "id": "de-c1-085",
+   "book": "Na eben.",
+   "spoken": "Na eben.",
+   "english": "Exactly.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "particles"
+  },
+  {
+   "id": "de-c1-086",
+   "book": "Das meine ich ja.",
+   "spoken": "Das mein' ich ja.",
+   "english": "That's what I mean.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "particles"
+  },
+  {
+   "id": "de-c1-087",
+   "book": "Das sage ich doch die ganze Zeit.",
+   "spoken": "Das sag' ich doch die ganze Zeit.",
+   "english": "That's what I've been saying all along.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "particles"
+  },
+  {
+   "id": "de-c1-088",
+   "book": "Das ist halt typisch.",
+   "spoken": "Das is' halt typisch.",
+   "english": "That is just typical.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "particles"
+  },
+  {
+   "id": "de-c1-089",
+   "book": "Das will ich meinen.",
+   "spoken": "Das will ich meinen.",
+   "english": "I should think so.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "particles"
+  },
+  {
+   "id": "de-c1-090",
+   "book": "Darauf kannst du dich verlassen.",
+   "spoken": "Darauf kannste dich verlassen.",
+   "english": "You can rely on that.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "particles"
+  },
+  {
+   "id": "de-c1-091",
+   "book": "Das ist ja wohl nicht dein Ernst.",
+   "spoken": "Das is' ja wohl nich' dein Ernst.",
+   "english": "You can't be serious.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "particles"
+  },
+  {
+   "id": "de-c1-092",
+   "book": "Versteht sich von selbst.",
+   "spoken": "Versteht sich von selbst.",
+   "english": "That goes without saying.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "particles"
+  },
+  {
+   "id": "de-c1-093",
+   "book": "Und ob.",
+   "spoken": "Und ob.",
+   "english": "You bet.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "particles"
+  },
+  {
+   "id": "de-c1-094",
+   "book": "Siehst du, genau das meine ich.",
+   "spoken": "Siehste, genau das mein' ich.",
+   "english": "You see, that's exactly what I mean.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "particles"
+  },
+  {
+   "id": "de-c1-095",
+   "book": "Das versteht sich doch von selbst.",
+   "spoken": "Das versteht sich doch von selbst.",
+   "english": "That goes without saying.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "particles"
+  },
+  {
+   "id": "de-c1-096",
+   "book": "Der Algorithmus entscheidet, was wir sehen.",
+   "spoken": "Der Algorithmus entscheidet, was wir sehen.",
+   "english": "The algorithm decides what we see.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "media"
+  },
+  {
+   "id": "de-c1-097",
+   "book": "Man sollte zweimal nachdenken, bevor man postet.",
+   "spoken": "Man sollte doch zweimal nachdenken, bevor man postet.",
+   "english": "You should think twice before posting.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "media"
+  },
+  {
+   "id": "de-c1-098",
+   "book": "Wer zahlt, entscheidet am Ende mit.",
+   "spoken": "Wer zahlt, entscheidet am Ende mit.",
+   "english": "Whoever pays has a say in the end.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "media"
+  },
+  {
+   "id": "de-c1-099",
+   "book": "Qualitätsjournalismus kostet Geld.",
+   "spoken": "Qualitätsjournalismus kostet Geld.",
+   "english": "Quality journalism costs money.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "media"
+  },
+  {
+   "id": "de-c1-100",
+   "book": "Die Aufmerksamkeitsspanne wird immer kürzer.",
+   "spoken": "Die Aufmerksamkeitsspanne wird eben immer kürzer.",
+   "english": "Attention spans are getting shorter.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "media"
+  },
+  {
+   "id": "de-c1-101",
+   "book": "Ohne freie Medien gibt es keine Demokratie.",
+   "spoken": "Ohne freie Medien gibt ja's keine Demokratie.",
+   "english": "Without free media there is no democracy.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "media"
+  },
+  {
+   "id": "de-c1-102",
+   "book": "Die Berichterstattung war alles andere als ausgewogen.",
+   "spoken": "Die Berichterstattung war halt alles andere als ausgewogen.",
+   "english": "The reporting was anything but balanced.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "media"
+  },
+  {
+   "id": "de-c1-103",
+   "book": "Soziale Medien verstärken die Empörung.",
+   "spoken": "Soziale Medien verstärken die Empörung.",
+   "english": "Social media amplify outrage.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "media"
+  },
+  {
+   "id": "de-c1-104",
+   "book": "Wir leben in unseren eigenen Blasen.",
+   "spoken": "Wir leben in unseren eigenen Blasen.",
+   "english": "We live in our own bubbles.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "media"
+  },
+  {
+   "id": "de-c1-105",
+   "book": "Das Netz vergisst nichts.",
+   "spoken": "Das Netz vergisst nix.",
+   "english": "The internet forgets nothing.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "media"
+  },
+  {
+   "id": "de-c1-106",
+   "book": "Einmal gepostet, immer gepostet.",
+   "spoken": "Einmal gepostet, immer gepostet.",
+   "english": "Once posted, always posted.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "media"
+  },
+  {
+   "id": "de-c1-107",
+   "book": "Alles muss immer schneller gehen.",
+   "spoken": "Alles muss doch immer schneller gehen.",
+   "english": "Everything has to go faster and faster.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "media"
+  },
+  {
+   "id": "de-c1-108",
+   "book": "Die Schlagzeile ist bewusst irreführend.",
+   "spoken": "Die Schlagzeile is' bewusst irreführend.",
+   "english": "The headline is deliberately misleading.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "media"
+  },
+  {
+   "id": "de-c1-109",
+   "book": "Die Meldung hat sich als falsch erwiesen.",
+   "spoken": "Die Meldung hat sich als falsch erwiesen.",
+   "english": "The report turned out to be false.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "media"
+  },
+  {
+   "id": "de-c1-110",
+   "book": "Die Grenze zwischen Information und Unterhaltung verschwimmt.",
+   "spoken": "Die Grenze zwischen Information und Unterhaltung verschwimmt.",
+   "english": "The boundary between information and entertainment is blurring.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "media"
+  },
+  {
+   "id": "de-c1-111",
+   "book": "Die Redaktion hat sich für den Fehler entschuldigt.",
+   "spoken": "Die Redaktion hat eben sich für den Fehler entschuldigt.",
+   "english": "The editorial team apologised for the error.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "media"
+  },
+  {
+   "id": "de-c1-112",
+   "book": "Man muss die Quelle kritisch hinterfragen.",
+   "spoken": "Man muss ja die Quelle kritisch hinterfragen.",
+   "english": "One must critically question the source.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "media"
+  },
+  {
+   "id": "de-c1-113",
+   "book": "Die Pressefreiheit ist ein hohes Gut.",
+   "spoken": "Die Pressefreiheit is' ein hohes Gut.",
+   "english": "Freedom of the press is a precious good.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "media"
+  },
+  {
+   "id": "de-c1-114",
+   "book": "Das Zitat wurde aus dem Zusammenhang gerissen.",
+   "spoken": "Das Zitat wurde aus dem Zusammenhang gerissen.",
+   "english": "The quote was taken out of context.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "media"
+  },
+  {
+   "id": "de-c1-115",
+   "book": "Abschalten fällt vielen schwer.",
+   "spoken": "Abschalten fällt vielen schwer.",
+   "english": "Switching off is difficult for many.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "health"
+  },
+  {
+   "id": "de-c1-116",
+   "book": "Es ist in Ordnung, nicht in Ordnung zu sein.",
+   "spoken": "Es is' in Ordnung, nich' in Ordnung zu sein.",
+   "english": "It's okay not to be okay.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "health"
+  },
+  {
+   "id": "de-c1-117",
+   "book": "Das Gesundheitssystem steht unter Druck.",
+   "spoken": "Das Gesundheitssystem steht unter Druck.",
+   "english": "The health system is under pressure.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "health"
+  },
+  {
+   "id": "de-c1-118",
+   "book": "Die Versorgung auf dem Land ist problematisch.",
+   "spoken": "Die Versorgung auf dem Land is' problematisch.",
+   "english": "Healthcare in rural areas is problematic.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "health"
+  },
+  {
+   "id": "de-c1-119",
+   "book": "Man muss nicht alles allein schaffen.",
+   "spoken": "Man muss nich' alles allein schaffen.",
+   "english": "You don't have to manage everything alone.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "health"
+  },
+  {
+   "id": "de-c1-120",
+   "book": "Frische Luft tut gut.",
+   "spoken": "Frische Luft tut gut.",
+   "english": "Fresh air does you good.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "health"
+  },
+  {
+   "id": "de-c1-121",
+   "book": "Die Psyche wird noch immer stigmatisiert.",
+   "spoken": "Die Psyche wird noch immer stigmatisiert.",
+   "english": "Mental health is still stigmatised.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "health"
+  },
+  {
+   "id": "de-c1-122",
+   "book": "Die Ernährung spielt eine größere Rolle, als viele denken.",
+   "spoken": "Die Ernährung spielt 'ne größere Rolle, als viele denken.",
+   "english": "Nutrition plays a bigger role than many think.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "health"
+  },
+  {
+   "id": "de-c1-123",
+   "book": "Weniger Bildschirmzeit würde vielen guttun.",
+   "spoken": "Weniger Bildschirmzeit würd' vielen guttun.",
+   "english": "Less screen time would do many good.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "health"
+  },
+  {
+   "id": "de-c1-124",
+   "book": "Es fehlen Ärzte und Pflegekräfte.",
+   "spoken": "Es fehlen Ärzte und Pflegekräfte.",
+   "english": "Doctors and nurses are lacking.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "health"
+  },
+  {
+   "id": "de-c1-125",
+   "book": "Die Wartezeiten werden immer länger.",
+   "spoken": "Die Wartezeiten werden immer länger.",
+   "english": "Waiting times are getting longer.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "health"
+  },
+  {
+   "id": "de-c1-126",
+   "book": "Prävention ist besser als Heilung.",
+   "spoken": "Prävention is' besser als Heilung.",
+   "english": "Prevention is better than cure.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "health"
+  },
+  {
+   "id": "de-c1-127",
+   "book": "Der Stress macht viele krank.",
+   "spoken": "Der Stress macht viele krank.",
+   "english": "Stress makes many people ill.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "health"
+  },
+  {
+   "id": "de-c1-128",
+   "book": "Hilfe zu suchen ist keine Schwäche.",
+   "spoken": "Hilfe zu suchen is' keine Schwäche.",
+   "english": "Seeking help is not a weakness.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "health"
+  },
+  {
+   "id": "de-c1-129",
+   "book": "Man sollte auf seinen Körper hören.",
+   "spoken": "Man sollte auf seinen Körper hören.",
+   "english": "You should listen to your body.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "health"
+  },
+  {
+   "id": "de-c1-130",
+   "book": "Die Lebenserwartung hängt vom Einkommen ab.",
+   "spoken": "Die Lebenserwartung hängt vom Einkommen ab.",
+   "english": "Life expectancy depends on income.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "health"
+  },
+  {
+   "id": "de-c1-131",
+   "book": "Schlaf wird völlig unterschätzt.",
+   "spoken": "Schlaf wird völlig unterschätzt.",
+   "english": "Sleep is completely underestimated.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "health"
+  },
+  {
+   "id": "de-c1-132",
+   "book": "Gesund zu leben ist oft eine Frage des Geldes.",
+   "spoken": "Gesund zu leben is' oft 'ne Frage des Geldes.",
+   "english": "Living healthily is often a question of money.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "health"
+  },
+  {
+   "id": "de-c1-133",
+   "book": "Neugier ist wichtiger als Noten.",
+   "spoken": "Neugier is' wichtiger als Noten.",
+   "english": "Curiosity is more important than grades.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "education"
+  },
+  {
+   "id": "de-c1-134",
+   "book": "Verstehen ist mehr als Auswendiglernen.",
+   "spoken": "Verstehen is' mehr als Auswendiglernen.",
+   "english": "Understanding is more than memorising.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "education"
+  },
+  {
+   "id": "de-c1-135",
+   "book": "Chancengleichheit bleibt ein Ziel, keine Realität.",
+   "spoken": "Chancengleichheit bleibt ein Ziel, keine Realität.",
+   "english": "Equal opportunity remains a goal, not a reality.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "education"
+  },
+  {
+   "id": "de-c1-136",
+   "book": "Man lernt nie aus.",
+   "spoken": "Man lernt nie aus.",
+   "english": "You never stop learning.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "education"
+  },
+  {
+   "id": "de-c1-137",
+   "book": "Ein Abschluss ist keine Garantie für Erfolg.",
+   "spoken": "Ein Abschluss is' keine Garantie für Erfolg.",
+   "english": "A degree is no guarantee of success.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "education"
+  },
+  {
+   "id": "de-c1-138",
+   "book": "Das Wissen ist nur einen Klick entfernt.",
+   "spoken": "Das Wissen is' nur einen Klick entfernt.",
+   "english": "Knowledge is only a click away.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "education"
+  },
+  {
+   "id": "de-c1-139",
+   "book": "Es fehlt an Lehrkräften an allen Ecken.",
+   "spoken": "Es fehlt an Lehrkräften an allen Ecken.",
+   "english": "There is a shortage of teachers everywhere.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "education"
+  },
+  {
+   "id": "de-c1-140",
+   "book": "Handwerk hat goldenen Boden.",
+   "spoken": "Handwerk hat goldenen Boden.",
+   "english": "A trade is a golden foundation.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "education"
+  },
+  {
+   "id": "de-c1-141",
+   "book": "Lebenslanges Lernen ist kein Schlagwort mehr.",
+   "spoken": "Lebenslanges Lernen is' kein Schlagwort mehr.",
+   "english": "Lifelong learning is no longer a buzzword.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "education"
+  },
+  {
+   "id": "de-c1-142",
+   "book": "Der Bildungserfolg hängt stark vom Elternhaus ab.",
+   "spoken": "Der Bildungserfolg hängt stark vom Elternhaus ab.",
+   "english": "Educational success depends heavily on parental home.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "education"
+  },
+  {
+   "id": "de-c1-143",
+   "book": "Weiterbildung wird immer wichtiger.",
+   "spoken": "Weiterbildung wird immer wichtiger.",
+   "english": "Further training is becoming ever more important.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "education"
+  },
+  {
+   "id": "de-c1-144",
+   "book": "Kritisches Denken muss man üben.",
+   "spoken": "Kritisches Denken muss man üben.",
+   "english": "Critical thinking must be practised.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "education"
+  },
+  {
+   "id": "de-c1-145",
+   "book": "Akademisierung ist nicht alles.",
+   "spoken": "Akademisierung is' nich' alles.",
+   "english": "Academisation is not everything.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "education"
+  },
+  {
+   "id": "de-c1-146",
+   "book": "Digitalisierung allein löst keine Probleme.",
+   "spoken": "Digitalisierung allein löst keine Probleme.",
+   "english": "Digitalisation alone solves no problems.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "education"
+  },
+  {
+   "id": "de-c1-147",
+   "book": "Jeder Weg kann der richtige sein.",
+   "spoken": "Jeder Weg kann der richtige sein.",
+   "english": "Every path can be the right one.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "education"
+  },
+  {
+   "id": "de-c1-148",
+   "book": "Die Schule bereitet zu wenig aufs Leben vor.",
+   "spoken": "Die Schule bereitet zu wenig aufs Leben vor.",
+   "english": "School prepares too little for life.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "education"
+  },
+  {
+   "id": "de-c1-149",
+   "book": "Die Klassen sind viel zu groß.",
+   "spoken": "Die Klassen sind viel zu groß.",
+   "english": "Classes are far too large.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "education"
+  },
+  {
+   "id": "de-c1-150",
+   "book": "Bildung ist der Schlüssel zu allem.",
+   "spoken": "Bildung is' der Schlüssel zu allem.",
+   "english": "Education is the key to everything.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "C1",
+   "theme": "education"
+  }
+ ]
+}

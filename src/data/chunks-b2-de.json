@@ -1,0 +1,1504 @@
+{
+ "de": [
+  {
+   "id": "de-b2-001",
+   "book": "Das bringt es auf den Punkt.",
+   "spoken": "Das bringt's halt auf den Punkt.",
+   "english": "That sums it up perfectly.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "opinions"
+  },
+  {
+   "id": "de-b2-002",
+   "book": "Es kommt darauf an, was man erreichen möchte.",
+   "spoken": "Es kommt halt drauf an, was man erreichen will.",
+   "english": "It depends on what you want to achieve.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "opinions"
+  },
+  {
+   "id": "de-b2-003",
+   "book": "Umso wichtiger ist es, jetzt zu handeln.",
+   "spoken": "Umso wichtiger ist es halt, jetzt zu handeln.",
+   "english": "All the more important to act now.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "opinions"
+  },
+  {
+   "id": "de-b2-004",
+   "book": "Das kann man so sehen, muss man aber nicht.",
+   "spoken": "Das kann man so sehen, muss man aber halt nicht.",
+   "english": "You can see it that way, but you don't have to.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "opinions"
+  },
+  {
+   "id": "de-b2-005",
+   "book": "Ich sehe das ehrlich gesagt etwas anders.",
+   "spoken": "Ich seh' das ehrlich gesagt 'n bisschen anders.",
+   "english": "Honestly, I see that a bit differently.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "opinions"
+  },
+  {
+   "id": "de-b2-006",
+   "book": "Genau darauf wollte ich hinaus.",
+   "spoken": "Genau darauf wollt' ich ja hinaus.",
+   "english": "That's exactly what I was getting at.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "opinions"
+  },
+  {
+   "id": "de-b2-007",
+   "book": "Einerseits ist das Angebot günstig, andererseits ist die Qualität fraglich.",
+   "spoken": "Einerseits is' das Angebot günstig, andererseits is' die Qualität halt fraglich.",
+   "english": "On the one hand the offer is cheap, on the other the quality is questionable.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "opinions"
+  },
+  {
+   "id": "de-b2-008",
+   "book": "Da bin ich ganz deiner Meinung.",
+   "spoken": "Da bin ich ganz deiner Meinung, ehrlich.",
+   "english": "I completely agree with you there.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "opinions"
+  },
+  {
+   "id": "de-b2-009",
+   "book": "Da hast du nicht ganz unrecht.",
+   "spoken": "Da hast du ja nicht ganz unrecht.",
+   "english": "You're not entirely wrong there.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "opinions"
+  },
+  {
+   "id": "de-b2-010",
+   "book": "Dem kann ich nur zustimmen.",
+   "spoken": "Dem kann ich ja nur zustimmen.",
+   "english": "I can only agree with that.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "opinions"
+  },
+  {
+   "id": "de-b2-011",
+   "book": "Falls es nicht klappt, brauchen wir einen Plan B.",
+   "spoken": "Falls es nich' klappt, brauchen wir halt 'nen Plan B.",
+   "english": "If it doesn't work out, we need a plan B.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "opinions"
+  },
+  {
+   "id": "de-b2-012",
+   "book": "Die Frage ist doch, was am Ende dabei herauskommt.",
+   "spoken": "Die Frage ist doch, was am Ende dabei rauskommt.",
+   "english": "The question is what comes out of it in the end.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "opinions"
+  },
+  {
+   "id": "de-b2-013",
+   "book": "Man sollte beide Seiten hören, bevor man urteilt.",
+   "spoken": "Man sollte halt beide Seiten hören, bevor man urteilt.",
+   "english": "You should hear both sides before judging.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "opinions"
+  },
+  {
+   "id": "de-b2-014",
+   "book": "Je länger wir warten, desto teurer wird es.",
+   "spoken": "Je länger wir warten, desto teurer wird's halt.",
+   "english": "The longer we wait, the more expensive it gets.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "opinions"
+  },
+  {
+   "id": "de-b2-015",
+   "book": "Entscheidend ist, ob es in der Praxis funktioniert.",
+   "spoken": "Entscheidend ist halt, ob es in der Praxis funktioniert.",
+   "english": "What matters is whether it works in practice.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "opinions"
+  },
+  {
+   "id": "de-b2-016",
+   "book": "Vorausgesetzt, die Kosten bleiben im Rahmen.",
+   "spoken": "Vorausgesetzt halt, die Kosten bleiben im Rahmen.",
+   "english": "Provided the costs stay within limits.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "opinions"
+  },
+  {
+   "id": "de-b2-017",
+   "book": "Grundsätzlich bin ich dafür, nur nicht zu diesem Preis.",
+   "spoken": "Grundsätzlich bin ich ja dafür, nur halt nicht zu dem Preis.",
+   "english": "Basically I'm in favour, just not at this price.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "opinions"
+  },
+  {
+   "id": "de-b2-018",
+   "book": "Das klingt gut, ist aber schwer umzusetzen.",
+   "spoken": "Das klingt ja gut, ist aber halt schwer umzusetzen.",
+   "english": "That sounds good, but it's hard to implement.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "opinions"
+  },
+  {
+   "id": "de-b2-019",
+   "book": "Das ist ein berechtigter Einwand.",
+   "spoken": "Das is' ja ein berechtigter Einwand.",
+   "english": "That is a justified objection.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "opinions"
+  },
+  {
+   "id": "de-b2-020",
+   "book": "Vielen Dank für Ihre schnelle Rückmeldung.",
+   "spoken": "Vielen Dank für Ihre schnelle Rückmeldung.",
+   "english": "Thank you very much for your quick reply.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "work"
+  },
+  {
+   "id": "de-b2-021",
+   "book": "Anbei finden Sie die gewünschten Informationen.",
+   "spoken": "Anbei finden Sie die gewünschten Informationen.",
+   "english": "Please find attached the requested information.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "work"
+  },
+  {
+   "id": "de-b2-022",
+   "book": "Könnten wir den Termin auf nächste Woche verschieben?",
+   "spoken": "Könnten wir den Termin vielleicht auf nächste Woche verschieben?",
+   "english": "Could we move the appointment to next week?",
+   "register": "formal",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "work"
+  },
+  {
+   "id": "de-b2-023",
+   "book": "Schau dir das bitte einmal an.",
+   "spoken": "Schau dir das bitte mal an.",
+   "english": "Please take a look at that.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "work"
+  },
+  {
+   "id": "de-b2-024",
+   "book": "Da müssen wir noch nachbessern.",
+   "spoken": "Da müssen wir halt noch nachbessern.",
+   "english": "We still need to improve that.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "work"
+  },
+  {
+   "id": "de-b2-025",
+   "book": "Ich bitte um Verständnis für die Verzögerung.",
+   "spoken": "Ich bitte um Verständnis für die Verzögerung.",
+   "english": "I ask for your understanding for the delay.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "work"
+  },
+  {
+   "id": "de-b2-026",
+   "book": "Könntest du mir kurz helfen?",
+   "spoken": "Kannst du mir mal kurz helfen?",
+   "english": "Could you help me briefly?",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "work"
+  },
+  {
+   "id": "de-b2-027",
+   "book": "Wir liegen gut im Zeitplan.",
+   "spoken": "Wir liegen ja gut im Zeitplan.",
+   "english": "We are well on schedule.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "work"
+  },
+  {
+   "id": "de-b2-028",
+   "book": "Das liegt nicht in meiner Verantwortung.",
+   "spoken": "Das liegt halt nich' in meiner Verantwortung.",
+   "english": "That is not my responsibility.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "work"
+  },
+  {
+   "id": "de-b2-029",
+   "book": "Dafür bin ich nicht zuständig.",
+   "spoken": "Dafür bin ich halt nich' zuständig.",
+   "english": "I'm not responsible for that.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "work"
+  },
+  {
+   "id": "de-b2-030",
+   "book": "Wir sind hinter dem Zeitplan zurück.",
+   "spoken": "Wir sind halt hinter'm Zeitplan zurück.",
+   "english": "We are behind schedule.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "work"
+  },
+  {
+   "id": "de-b2-031",
+   "book": "Wenden Sie sich bitte an die Personalabteilung.",
+   "spoken": "Wenden Sie sich bitte an die Personalabteilung.",
+   "english": "Please contact the HR department.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "work"
+  },
+  {
+   "id": "de-b2-032",
+   "book": "Das Ergebnis kann sich sehen lassen.",
+   "spoken": "Das Ergebnis kann sich ja sehen lassen.",
+   "english": "The result is impressive.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "work"
+  },
+  {
+   "id": "de-b2-033",
+   "book": "Das schaffen wir bis Freitag nicht mehr.",
+   "spoken": "Das schaffen wir bis Freitag halt nich' mehr.",
+   "english": "We won't manage that by Friday any more.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "work"
+  },
+  {
+   "id": "de-b2-034",
+   "book": "Die Unterlagen schicke ich Ihnen noch heute zu.",
+   "spoken": "Die Unterlagen schick' ich Ihnen noch heute zu.",
+   "english": "I'll send you the documents today.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "work"
+  },
+  {
+   "id": "de-b2-035",
+   "book": "Ich kümmere mich darum.",
+   "spoken": "Ich kümmer' mich drum.",
+   "english": "I'll take care of it.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "work"
+  },
+  {
+   "id": "de-b2-036",
+   "book": "Ich brauche dafür noch etwas mehr Zeit.",
+   "spoken": "Ich brauch' dafür noch 'n bisschen mehr Zeit.",
+   "english": "I need a bit more time for that.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "work"
+  },
+  {
+   "id": "de-b2-037",
+   "book": "Für Rückfragen stehe ich Ihnen gern zur Verfügung.",
+   "spoken": "Für Rückfragen steh' ich Ihnen gern zur Verfügung.",
+   "english": "I am happy to answer any questions.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "work"
+  },
+  {
+   "id": "de-b2-038",
+   "book": "Die Besprechung wurde auf morgen vertagt.",
+   "spoken": "Die Besprechung wurde auf morgen vertagt.",
+   "english": "The meeting was postponed until tomorrow.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "work"
+  },
+  {
+   "id": "de-b2-039",
+   "book": "Das Passwort habe ich vergessen.",
+   "spoken": "Das Passwort hab' ich vergessen.",
+   "english": "I forgot the password.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "media"
+  },
+  {
+   "id": "de-b2-040",
+   "book": "Der Akku ist schon wieder leer.",
+   "spoken": "Der Akku is' schon wieder leer.",
+   "english": "The battery is empty again.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "media"
+  },
+  {
+   "id": "de-b2-041",
+   "book": "Die Quelle ist nicht besonders zuverlässig.",
+   "spoken": "Die Quelle is' halt nich' besonders zuverlässig.",
+   "english": "The source is not particularly reliable.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "media"
+  },
+  {
+   "id": "de-b2-042",
+   "book": "Die Nachricht hat sich schnell verbreitet.",
+   "spoken": "Die Nachricht hat sich ja schnell verbreitet.",
+   "english": "The news spread quickly.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "media"
+  },
+  {
+   "id": "de-b2-043",
+   "book": "Die Verbindung ist hier sehr schlecht.",
+   "spoken": "Die Verbindung is' hier halt sehr schlecht.",
+   "english": "The connection is very bad here.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "media"
+  },
+  {
+   "id": "de-b2-044",
+   "book": "Ich traue dem Ganzen nicht so recht.",
+   "spoken": "Ich trau' dem Ganzen nich' so recht.",
+   "english": "I don't quite trust the whole thing.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "media"
+  },
+  {
+   "id": "de-b2-045",
+   "book": "Man muss sich erst registrieren.",
+   "spoken": "Man muss sich halt erst registrieren.",
+   "english": "You have to register first.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "media"
+  },
+  {
+   "id": "de-b2-046",
+   "book": "Das Video ist viral gegangen.",
+   "spoken": "Das Video is' viral gegangen.",
+   "english": "The video went viral.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "media"
+  },
+  {
+   "id": "de-b2-047",
+   "book": "Er hat den Beitrag geteilt, ohne ihn zu lesen.",
+   "spoken": "Er hat den Beitrag geteilt, ohne ihn überhaupt zu lesen.",
+   "english": "He shared the post without reading it.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "media"
+  },
+  {
+   "id": "de-b2-048",
+   "book": "Das steht alles auf der Webseite.",
+   "spoken": "Das steht ja alles auf der Webseite.",
+   "english": "That's all on the website.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "media"
+  },
+  {
+   "id": "de-b2-049",
+   "book": "Schick mir den Link bitte noch einmal.",
+   "spoken": "Schick mir den Link bitte noch mal.",
+   "english": "Please send me the link again.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "media"
+  },
+  {
+   "id": "de-b2-050",
+   "book": "Hast du das Update schon installiert?",
+   "spoken": "Hast du das Update schon installiert?",
+   "english": "Have you installed the update yet?",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "media"
+  },
+  {
+   "id": "de-b2-051",
+   "book": "Mein Handy hängt sich ständig auf.",
+   "spoken": "Mein Handy hängt sich ständig auf, echt nervig.",
+   "english": "My phone keeps freezing.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "media"
+  },
+  {
+   "id": "de-b2-052",
+   "book": "Die Kommentare sind teilweise ziemlich heftig.",
+   "spoken": "Die Kommentare sind teilweise halt ziemlich heftig.",
+   "english": "Some of the comments are quite harsh.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "media"
+  },
+  {
+   "id": "de-b2-053",
+   "book": "Kannst du mich hören?",
+   "spoken": "Kannst du mich hören?",
+   "english": "Can you hear me?",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "media"
+  },
+  {
+   "id": "de-b2-054",
+   "book": "Du bist kurz weg gewesen.",
+   "spoken": "Du warst kurz weg.",
+   "english": "You were gone for a moment.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "media"
+  },
+  {
+   "id": "de-b2-055",
+   "book": "Ich schaue mir das später an.",
+   "spoken": "Ich schau' mir das später mal an.",
+   "english": "I'll look at that later.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "media"
+  },
+  {
+   "id": "de-b2-056",
+   "book": "Ich habe die App wieder gelöscht.",
+   "spoken": "Ich hab' die App wieder gelöscht.",
+   "english": "I deleted the app again.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "media"
+  },
+  {
+   "id": "de-b2-057",
+   "book": "Man sollte nicht alles glauben, was im Netz steht.",
+   "spoken": "Man sollte halt nich' alles glauben, was im Netz steht.",
+   "english": "You shouldn't believe everything on the internet.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "media"
+  },
+  {
+   "id": "de-b2-058",
+   "book": "Es geht um mehr als nur um Geld.",
+   "spoken": "Es geht ja um mehr als nur um Geld.",
+   "english": "It's about more than just money.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "environment"
+  },
+  {
+   "id": "de-b2-059",
+   "book": "Die nächste Generation wird es ausbaden müssen.",
+   "spoken": "Die nächste Generation wird's ausbaden müssen.",
+   "english": "The next generation will have to pay for it.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "environment"
+  },
+  {
+   "id": "de-b2-060",
+   "book": "Das Umdenken dauert einfach zu lange.",
+   "spoken": "Das Umdenken dauert halt einfach zu lange.",
+   "english": "The change in thinking simply takes too long.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "environment"
+  },
+  {
+   "id": "de-b2-061",
+   "book": "Es hat seit Wochen nicht geregnet.",
+   "spoken": "Es hat seit Wochen nich' geregnet.",
+   "english": "It hasn't rained for weeks.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "environment"
+  },
+  {
+   "id": "de-b2-062",
+   "book": "Wir müssen den Verbrauch deutlich senken.",
+   "spoken": "Wir müssen den Verbrauch halt deutlich senken.",
+   "english": "We need to reduce consumption significantly.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "environment"
+  },
+  {
+   "id": "de-b2-063",
+   "book": "Man gewöhnt sich leider an alles.",
+   "spoken": "Man gewöhnt sich leider an alles.",
+   "english": "Unfortunately, you get used to everything.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "environment"
+  },
+  {
+   "id": "de-b2-064",
+   "book": "Die Sommer werden immer heißer.",
+   "spoken": "Die Sommer werden ja immer heißer.",
+   "english": "Summers are getting hotter and hotter.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "environment"
+  },
+  {
+   "id": "de-b2-065",
+   "book": "Es ist fünf vor zwölf.",
+   "spoken": "Es is' fünf vor zwölf.",
+   "english": "It is five minutes to midnight.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "environment"
+  },
+  {
+   "id": "de-b2-066",
+   "book": "Der Fluss führt kaum noch Wasser.",
+   "spoken": "Der Fluss führt kaum noch Wasser.",
+   "english": "The river hardly carries any water any more.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "environment"
+  },
+  {
+   "id": "de-b2-067",
+   "book": "Jeder kann einen Beitrag leisten.",
+   "spoken": "Jeder kann ja 'nen Beitrag leisten.",
+   "english": "Everyone can make a contribution.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "environment"
+  },
+  {
+   "id": "de-b2-068",
+   "book": "Man sieht die Folgen schon überall.",
+   "spoken": "Man sieht die Folgen ja schon überall.",
+   "english": "You can already see the consequences everywhere.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "environment"
+  },
+  {
+   "id": "de-b2-069",
+   "book": "Die Politik müsste viel schneller handeln.",
+   "spoken": "Die Politik müsste halt viel schneller handeln.",
+   "english": "Politics would have to act much faster.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "environment"
+  },
+  {
+   "id": "de-b2-070",
+   "book": "Das lässt sich nicht mehr rückgängig machen.",
+   "spoken": "Das lässt sich halt nich' mehr rückgängig machen.",
+   "english": "That can no longer be undone.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "environment"
+  },
+  {
+   "id": "de-b2-071",
+   "book": "Das ist auf Dauer nicht nachhaltig.",
+   "spoken": "Das is' auf Dauer halt nich' nachhaltig.",
+   "english": "That is not sustainable in the long run.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "environment"
+  },
+  {
+   "id": "de-b2-072",
+   "book": "Die Zahlen sprechen eine deutliche Sprache.",
+   "spoken": "Die Zahlen sprechen ja 'ne deutliche Sprache.",
+   "english": "The figures speak a clear language.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "environment"
+  },
+  {
+   "id": "de-b2-073",
+   "book": "Ohne Druck bewegt sich gar nichts.",
+   "spoken": "Ohne Druck bewegt sich halt gar nix.",
+   "english": "Without pressure, nothing moves at all.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "environment"
+  },
+  {
+   "id": "de-b2-074",
+   "book": "Wir haben keine Zeit mehr zu verlieren.",
+   "spoken": "Wir haben halt keine Zeit mehr zu verlieren.",
+   "english": "We have no more time to lose.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "environment"
+  },
+  {
+   "id": "de-b2-075",
+   "book": "Die Kosten trägt am Ende die Allgemeinheit.",
+   "spoken": "Die Kosten trägt am Ende halt die Allgemeinheit.",
+   "english": "In the end, the general public bears the costs.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "environment"
+  },
+  {
+   "id": "de-b2-076",
+   "book": "Kleine Schritte sind besser als gar keine.",
+   "spoken": "Kleine Schritte sind ja besser als gar keine.",
+   "english": "Small steps are better than none at all.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "environment"
+  },
+  {
+   "id": "de-b2-077",
+   "book": "Entschuldigung, das war mein Fehler.",
+   "spoken": "Entschuldigung, das war mein Fehler.",
+   "english": "Sorry, that was my fault.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "services"
+  },
+  {
+   "id": "de-b2-078",
+   "book": "Das tut mir wirklich leid.",
+   "spoken": "Das tut mir echt leid.",
+   "english": "I'm really sorry about that.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "services"
+  },
+  {
+   "id": "de-b2-079",
+   "book": "Das Geld wurde bereits überwiesen.",
+   "spoken": "Das Geld wurde bereits überwiesen.",
+   "english": "The money has already been transferred.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "services"
+  },
+  {
+   "id": "de-b2-080",
+   "book": "Das muss ich erst mit meiner Frau besprechen.",
+   "spoken": "Das muss ich erst mit meiner Frau besprechen.",
+   "english": "I have to discuss that with my wife first.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "services"
+  },
+  {
+   "id": "de-b2-081",
+   "book": "Können Sie das bitte schriftlich bestätigen?",
+   "spoken": "Können Sie das bitte schriftlich bestätigen?",
+   "english": "Could you please confirm that in writing?",
+   "register": "formal",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "services"
+  },
+  {
+   "id": "de-b2-082",
+   "book": "Ich rufe Sie zurück.",
+   "spoken": "Ich ruf' Sie zurück.",
+   "english": "I'll call you back.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "services"
+  },
+  {
+   "id": "de-b2-083",
+   "book": "Die Rechnung ist noch nicht beglichen.",
+   "spoken": "Die Rechnung is' noch nich' beglichen.",
+   "english": "The bill has not been paid yet.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "services"
+  },
+  {
+   "id": "de-b2-084",
+   "book": "Bleiben Sie bitte in der Leitung.",
+   "spoken": "Bleiben Sie bitte in der Leitung.",
+   "english": "Please hold the line.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "services"
+  },
+  {
+   "id": "de-b2-085",
+   "book": "Ich hätte gern einen Termin in der nächsten Woche.",
+   "spoken": "Ich hätte gern 'nen Termin nächste Woche.",
+   "english": "I would like an appointment next week.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "services"
+  },
+  {
+   "id": "de-b2-086",
+   "book": "Ich kümmere mich sofort darum.",
+   "spoken": "Ich kümmer' mich sofort drum.",
+   "english": "I'll take care of it immediately.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "services"
+  },
+  {
+   "id": "de-b2-087",
+   "book": "Es gab ein Missverständnis.",
+   "spoken": "Es gab da wohl 'n Missverständnis.",
+   "english": "There was a misunderstanding.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "services"
+  },
+  {
+   "id": "de-b2-088",
+   "book": "Ich warte noch auf eine Rückmeldung.",
+   "spoken": "Ich wart' noch auf 'ne Rückmeldung.",
+   "english": "I'm still waiting for a reply.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "services"
+  },
+  {
+   "id": "de-b2-089",
+   "book": "Einen Moment, ich verbinde Sie.",
+   "spoken": "Einen Moment, ich verbinde Sie.",
+   "english": "One moment, I'll put you through.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "services"
+  },
+  {
+   "id": "de-b2-090",
+   "book": "Da kann ich Ihnen leider nicht weiterhelfen.",
+   "spoken": "Da kann ich Ihnen leider nich' weiterhelfen.",
+   "english": "Unfortunately, I can't help you with that.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "services"
+  },
+  {
+   "id": "de-b2-091",
+   "book": "Passt Ihnen Donnerstag um zehn Uhr?",
+   "spoken": "Passt Ihnen Donnerstag um zehn?",
+   "english": "Does Thursday at ten suit you?",
+   "register": "formal",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "services"
+  },
+  {
+   "id": "de-b2-092",
+   "book": "Versuchen Sie es bitte später noch einmal.",
+   "spoken": "Versuchen Sie's bitte später noch mal.",
+   "english": "Please try again later.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "services"
+  },
+  {
+   "id": "de-b2-093",
+   "book": "Die Leitung ist besetzt.",
+   "spoken": "Die Leitung is' besetzt.",
+   "english": "The line is busy.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "services"
+  },
+  {
+   "id": "de-b2-094",
+   "book": "Machen Sie sich keine Sorgen.",
+   "spoken": "Machen Sie sich keine Sorgen.",
+   "english": "Don't worry.",
+   "register": "formal",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "services"
+  },
+  {
+   "id": "de-b2-095",
+   "book": "Kein Problem, das kann passieren.",
+   "spoken": "Kein Problem, das kann ja passieren.",
+   "english": "No problem, that can happen.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "services"
+  },
+  {
+   "id": "de-b2-096",
+   "book": "Schau mal her.",
+   "spoken": "Schau mal her.",
+   "english": "Look here.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "particles"
+  },
+  {
+   "id": "de-b2-097",
+   "book": "Es ist eben, wie es ist.",
+   "spoken": "Es is' eben, wie es is'.",
+   "english": "It is what it is.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "particles"
+  },
+  {
+   "id": "de-b2-098",
+   "book": "Mal schauen, was passiert.",
+   "spoken": "Mal schauen, was passiert.",
+   "english": "Let's see what happens.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "particles"
+  },
+  {
+   "id": "de-b2-099",
+   "book": "Na ja, mal sehen.",
+   "spoken": "Na ja, mal sehen.",
+   "english": "Well, let's see.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "particles"
+  },
+  {
+   "id": "de-b2-100",
+   "book": "Das musst du eben selbst entscheiden.",
+   "spoken": "Das musst du eben selbst entscheiden.",
+   "english": "You just have to decide that yourself.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "particles"
+  },
+  {
+   "id": "de-b2-101",
+   "book": "Das kann ja heiter werden.",
+   "spoken": "Das kann ja heiter werden.",
+   "english": "This could get interesting.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "particles"
+  },
+  {
+   "id": "de-b2-102",
+   "book": "Da kann man halt nichts machen.",
+   "spoken": "Da kann man halt nix machen.",
+   "english": "There's nothing you can do about it.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "particles"
+  },
+  {
+   "id": "de-b2-103",
+   "book": "Sag mal, hast du Zeit?",
+   "spoken": "Sag mal, hast du Zeit?",
+   "english": "Say, do you have time?",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "particles"
+  },
+  {
+   "id": "de-b2-104",
+   "book": "Das habe ich dir doch gesagt.",
+   "spoken": "Das hab' ich dir doch gesagt.",
+   "english": "I told you that, didn't I?",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "particles"
+  },
+  {
+   "id": "de-b2-105",
+   "book": "Das ist ja interessant.",
+   "spoken": "Das is' ja interessant.",
+   "english": "That's interesting.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "particles"
+  },
+  {
+   "id": "de-b2-106",
+   "book": "Du weißt doch, wie das ist.",
+   "spoken": "Du weißt doch, wie das is'.",
+   "english": "You know how it is.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "particles"
+  },
+  {
+   "id": "de-b2-107",
+   "book": "Das wird schon.",
+   "spoken": "Das wird schon.",
+   "english": "It'll be fine.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "particles"
+  },
+  {
+   "id": "de-b2-108",
+   "book": "Warte mal kurz.",
+   "spoken": "Warte mal kurz.",
+   "english": "Wait a moment.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "particles"
+  },
+  {
+   "id": "de-b2-109",
+   "book": "Komm doch einfach mit.",
+   "spoken": "Komm doch einfach mit.",
+   "english": "Just come along.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "particles"
+  },
+  {
+   "id": "de-b2-110",
+   "book": "Hör mal zu.",
+   "spoken": "Hör mal zu.",
+   "english": "Listen.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "particles"
+  },
+  {
+   "id": "de-b2-111",
+   "book": "Du bist ja schon da.",
+   "spoken": "Du bist ja schon da.",
+   "english": "You're already here.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "particles"
+  },
+  {
+   "id": "de-b2-112",
+   "book": "Wird schon schiefgehen.",
+   "spoken": "Wird schon schiefgehen.",
+   "english": "It'll work out somehow.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "particles"
+  },
+  {
+   "id": "de-b2-113",
+   "book": "Dann machen wir es eben anders.",
+   "spoken": "Dann machen wir's eben anders.",
+   "english": "Then we'll just do it differently.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "particles"
+  },
+  {
+   "id": "de-b2-114",
+   "book": "Das ist doch gar nicht so schwer.",
+   "spoken": "Das is' doch gar nich' so schwer.",
+   "english": "That's not that hard at all.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "particles"
+  },
+  {
+   "id": "de-b2-115",
+   "book": "Hoffentlich wird es bald besser.",
+   "spoken": "Hoffentlich wird's bald besser.",
+   "english": "Hopefully it will get better soon.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "reactions"
+  },
+  {
+   "id": "de-b2-116",
+   "book": "Das ist ja der Wahnsinn.",
+   "spoken": "Das is' ja der Wahnsinn.",
+   "english": "That's incredible.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "reactions"
+  },
+  {
+   "id": "de-b2-117",
+   "book": "Lass dich nicht unterkriegen.",
+   "spoken": "Lass dich nich' unterkriegen.",
+   "english": "Don't let it get you down.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "reactions"
+  },
+  {
+   "id": "de-b2-118",
+   "book": "Alles gut, kein Stress.",
+   "spoken": "Alles gut, kein Stress.",
+   "english": "All good, no stress.",
+   "register": "casual",
+   "examSafe": false,
+   "level": "B2",
+   "theme": "reactions"
+  },
+  {
+   "id": "de-b2-119",
+   "book": "Gerade noch rechtzeitig.",
+   "spoken": "Gerade noch rechtzeitig.",
+   "english": "Just in time.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "reactions"
+  },
+  {
+   "id": "de-b2-120",
+   "book": "Echt jetzt?",
+   "spoken": "Echt jetzt?",
+   "english": "Really?",
+   "register": "casual",
+   "examSafe": false,
+   "level": "B2",
+   "theme": "reactions"
+  },
+  {
+   "id": "de-b2-121",
+   "book": "Das gibt es doch nicht.",
+   "spoken": "Das gibt's doch nich'.",
+   "english": "I don't believe it.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "reactions"
+  },
+  {
+   "id": "de-b2-122",
+   "book": "Unglaublich, oder?",
+   "spoken": "Unglaublich, oder?",
+   "english": "Unbelievable, right?",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "reactions"
+  },
+  {
+   "id": "de-b2-123",
+   "book": "Das ist halb so schlimm.",
+   "spoken": "Das is' halb so schlimm.",
+   "english": "It's not that bad.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "reactions"
+  },
+  {
+   "id": "de-b2-124",
+   "book": "Herzlichen Glückwunsch!",
+   "spoken": "Herzlichen Glückwunsch!",
+   "english": "Congratulations!",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "reactions"
+  },
+  {
+   "id": "de-b2-125",
+   "book": "Das tut mir leid zu hören.",
+   "spoken": "Das tut mir leid zu hören.",
+   "english": "I'm sorry to hear that.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "reactions"
+  },
+  {
+   "id": "de-b2-126",
+   "book": "Schlimmer geht immer.",
+   "spoken": "Schlimmer geht immer.",
+   "english": "It could always be worse.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "reactions"
+  },
+  {
+   "id": "de-b2-127",
+   "book": "Leider hat es nicht geklappt.",
+   "spoken": "Leider hat's nich' geklappt.",
+   "english": "Unfortunately it didn't work out.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "reactions"
+  },
+  {
+   "id": "de-b2-128",
+   "book": "Macht nichts, wirklich.",
+   "spoken": "Macht nix, wirklich.",
+   "english": "It doesn't matter, really.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "reactions"
+  },
+  {
+   "id": "de-b2-129",
+   "book": "Zum Glück ist nichts passiert.",
+   "spoken": "Zum Glück is' nix passiert.",
+   "english": "Luckily nothing happened.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "reactions"
+  },
+  {
+   "id": "de-b2-130",
+   "book": "Das war knapp.",
+   "spoken": "Das war knapp.",
+   "english": "That was close.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "reactions"
+  },
+  {
+   "id": "de-b2-131",
+   "book": "Das freut mich wirklich für dich.",
+   "spoken": "Das freut mich echt für dich.",
+   "english": "I'm really happy for you.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "reactions"
+  },
+  {
+   "id": "de-b2-132",
+   "book": "Kopf hoch, das wird schon.",
+   "spoken": "Kopf hoch, das wird schon.",
+   "english": "Cheer up, it'll be fine.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "reactions"
+  },
+  {
+   "id": "de-b2-133",
+   "book": "Auf lange Sicht lohnt sich das.",
+   "spoken": "Auf lange Sicht lohnt sich das.",
+   "english": "In the long run it's worth it.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "future"
+  },
+  {
+   "id": "de-b2-134",
+   "book": "Man muss für das Alter vorsorgen.",
+   "spoken": "Man muss halt fürs Alter vorsorgen.",
+   "english": "You have to provide for old age.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "future"
+  },
+  {
+   "id": "de-b2-135",
+   "book": "Ich habe mir vorgenommen, mehr Sport zu machen.",
+   "spoken": "Ich hab' mir vorgenommen, mehr Sport zu machen.",
+   "english": "I've resolved to do more sport.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "future"
+  },
+  {
+   "id": "de-b2-136",
+   "book": "Der Zug hat mal wieder Verspätung.",
+   "spoken": "Der Zug hat mal wieder Verspätung.",
+   "english": "The train is delayed again.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "future"
+  },
+  {
+   "id": "de-b2-137",
+   "book": "Die Wohnung ist zu klein geworden.",
+   "spoken": "Die Wohnung is' zu klein geworden.",
+   "english": "The flat has become too small.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "future"
+  },
+  {
+   "id": "de-b2-138",
+   "book": "Kurzfristig wird es schwierig bleiben.",
+   "spoken": "Kurzfristig wird's schwierig bleiben.",
+   "english": "In the short term it will remain difficult.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "future"
+  },
+  {
+   "id": "de-b2-139",
+   "book": "Wir müssen den Gürtel enger schnallen.",
+   "spoken": "Wir müssen den Gürtel enger schnallen.",
+   "english": "We have to tighten our belts.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "future"
+  },
+  {
+   "id": "de-b2-140",
+   "book": "Wir suchen schon lange etwas Größeres.",
+   "spoken": "Wir suchen schon lange was Größeres.",
+   "english": "We've been looking for something bigger for a long time.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "future"
+  },
+  {
+   "id": "de-b2-141",
+   "book": "Am Ende des Geldes ist noch viel Monat übrig.",
+   "spoken": "Am Ende des Geldes is' noch viel Monat übrig.",
+   "english": "There's still a lot of month left at the end of the money.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "future"
+  },
+  {
+   "id": "de-b2-142",
+   "book": "Ich muss mich erst einmal ausruhen.",
+   "spoken": "Ich muss mich erst mal ausruhen.",
+   "english": "I need to rest first.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "future"
+  },
+  {
+   "id": "de-b2-143",
+   "book": "Mir geht es heute nicht so gut.",
+   "spoken": "Mir geht's heute nich' so gut.",
+   "english": "I'm not feeling so well today.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "future"
+  },
+  {
+   "id": "de-b2-144",
+   "book": "Im Stau steht man hier jeden Morgen.",
+   "spoken": "Im Stau steht man hier jeden Morgen.",
+   "english": "You're stuck in traffic here every morning.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "future"
+  },
+  {
+   "id": "de-b2-145",
+   "book": "Das Leben wird immer teurer.",
+   "spoken": "Das Leben wird halt immer teurer.",
+   "english": "Life keeps getting more expensive.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "future"
+  },
+  {
+   "id": "de-b2-146",
+   "book": "Früher oder später wird sich das ändern.",
+   "spoken": "Früher oder später wird sich das ändern.",
+   "english": "Sooner or later that will change.",
+   "register": "neutral",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "future"
+  },
+  {
+   "id": "de-b2-147",
+   "book": "Gesundheit ist das Wichtigste.",
+   "spoken": "Gesundheit is' halt das Wichtigste.",
+   "english": "Health is the most important thing.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "future"
+  },
+  {
+   "id": "de-b2-148",
+   "book": "Das Geld reicht hinten und vorne nicht.",
+   "spoken": "Das Geld reicht hinten und vorne nich'.",
+   "english": "The money doesn't stretch at all.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "future"
+  },
+  {
+   "id": "de-b2-149",
+   "book": "Ich lege jeden Monat etwas zurück.",
+   "spoken": "Ich leg' jeden Monat was zurück.",
+   "english": "I put something aside every month.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "future"
+  },
+  {
+   "id": "de-b2-150",
+   "book": "Die Mieten steigen immer weiter.",
+   "spoken": "Die Mieten steigen ja immer weiter.",
+   "english": "Rents keep rising.",
+   "register": "casual",
+   "examSafe": true,
+   "level": "B2",
+   "theme": "future"
+  }
+ ]
+}

@@ -1,0 +1,1874 @@
+[
+  {
+    "slug": "de-b2-25-passiv-zeiten",
+    "level": "B2",
+    "title": "Processes and reports: Passiv in all tenses",
+    "canDo": "I can describe processes, rules and official procedures in the passive in present, past and future, with and without modal verbs, and say who does something only when it matters.",
+    "story": "Lena has been promoted to project coordinator in Berlin. Her first task: writing the new office handbook. Ben, now working in IT support, teases her that in official German nobody ever does anything — things simply 'get done'.",
+    "grammar": {
+      "title": "Passiv in all tenses + modal verbs (Vorgangspassiv)",
+      "plainEnglish": "At B1 you met wird gemacht. B2 means the whole family, because reports, rules and news live in the passive: the action matters, the doer often does not. Present: Das Formular wird ausgefüllt. Präteritum (written reports): Das Formular wurde ausgefüllt. Perfekt (spoken): Das Formular ist ausgefüllt worden — note worden, never geworden, in the passive perfect. Plusquamperfekt: war ausgefüllt worden. Futur I: wird ausgefüllt werden. With modals the infinitive pair sits at the end: Das Formular muss ausgefüllt werden; past: musste ausgefüllt werden / hat ausgefüllt werden müssen. The doer, if named, takes von + Dativ (von der Abteilung), while durch + Akkusativ names the means (durch ein neues System). Impersonal passive has no subject at all: Es wird hier nicht geraucht / Hier wird gearbeitet. The cliff bridge: English 'is being done / has been done' maps to wird gemacht / ist gemacht worden — do not copy English 'being'. Also separate Vorgangspassiv (werden, process) from Zustandspassiv (sein, result): Die Tür wird geschlossen (someone closes it) vs Die Tür ist geschlossen (it is shut). Exam tip: in the B2 writing task, two or three correct passive sentences lift a formal text immediately.",
+      "examples": [
+        {
+          "target": "Der Antrag wird von der Abteilung geprüft.",
+          "english": "The application is examined by the department."
+        },
+        {
+          "target": "Die neuen Regeln wurden gestern bekannt gegeben.",
+          "english": "The new rules were announced yesterday."
+        },
+        {
+          "target": "Das Büro ist am Wochenende renoviert worden.",
+          "english": "The office was renovated at the weekend."
+        },
+        {
+          "target": "Die Unterlagen müssen bis Freitag eingereicht werden.",
+          "english": "The documents must be submitted by Friday."
+        },
+        {
+          "target": "Der Termin konnte leider nicht verschoben werden.",
+          "english": "Unfortunately the appointment could not be postponed."
+        },
+        {
+          "target": "Hier wird nicht geraucht.",
+          "english": "Smoking is not allowed here (lit. here is not smoked)."
+        },
+        {
+          "target": "Die Daten werden durch ein neues System geschützt.",
+          "english": "The data are protected by a new system."
+        },
+        {
+          "target": "Das Projekt wird nächstes Jahr abgeschlossen werden.",
+          "english": "The project will be completed next year."
+        },
+        {
+          "target": "Bevor die E-Mail geschickt wurde, war sie zweimal geprüft worden.",
+          "english": "Before the email was sent, it had been checked twice."
+        },
+        {
+          "target": "Die Tür ist geschlossen, aber sie wird um acht Uhr geöffnet.",
+          "english": "The door is shut, but it is opened at eight o'clock."
+        }
+      ]
+    },
+    "dialogue": [
+      {
+        "speaker": "Lena",
+        "target": "Ben, das neue Handbuch muss bis Freitag fertig geschrieben werden.",
+        "spoken": "Ben, das neue Handbuch muss bis Freitag fertig geschrieben werden, ehrlich.",
+        "english": "Ben, the new handbook has to be finished by Friday.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Und wer schreibt es? In deinem Büro wird ja nie gesagt, wer was macht.",
+        "spoken": "Und wer schreibt's? Bei euch wird ja nie gesagt, wer was macht.",
+        "english": "And who is writing it? In your office it is never said who does what.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Genau das ist der Punkt: Der Prozess wird beschrieben, nicht die Person.",
+        "spoken": "Genau das ist ja der Punkt: Der Prozess wird beschrieben, nicht die Person.",
+        "english": "That is exactly the point: the process is described, not the person.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Bei uns ist gestern das ganze System umgestellt worden. Keiner wusste Bescheid.",
+        "spoken": "Bei uns ist gestern das ganze System umgestellt worden. Keiner wusste Bescheid, echt.",
+        "english": "At our place the whole system was switched over yesterday. Nobody knew.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Wurde das nicht vorher angekündigt?",
+        "spoken": "Wurde das nicht vorher angekündigt, oder was?",
+        "english": "Was that not announced beforehand?",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Doch, aber die E-Mail wurde wohl von niemandem gelesen.",
+        "spoken": "Doch, aber die E-Mail wurde wohl von niemandem gelesen, klar.",
+        "english": "Yes, but apparently the email was read by nobody.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Dann muss die Information eben zweimal geschickt werden.",
+        "spoken": "Dann muss die Info eben zweimal geschickt werden, ganz einfach.",
+        "english": "Then the information simply has to be sent twice.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Oder sie wird gleich an die Wand gehängt. Da wird sie wenigstens gesehen.",
+        "spoken": "Oder sie wird gleich an die Wand gehängt. Da wird sie wenigstens gesehen.",
+        "english": "Or it gets pinned straight on the wall. There it is at least seen.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Gute Idee. Im Handbuch wird übrigens auch erklärt, wie Urlaub beantragt wird.",
+        "spoken": "Gute Idee. Im Handbuch wird übrigens auch erklärt, wie Urlaub beantragt wird.",
+        "english": "Good idea. The handbook also explains how holiday is applied for.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Perfekt. Dann wird mein nächster Urlaub hoffentlich endlich genehmigt.",
+        "spoken": "Perfekt. Dann wird mein nächster Urlaub hoffentlich endlich mal genehmigt.",
+        "english": "Perfect. Then my next holiday will hopefully finally be approved.",
+        "register": "casual",
+        "examSafe": true
+      }
+    ],
+    "vocabThemes": [
+      "office processes: der Antrag wird geprüft, die Unterlagen einreichen, genehmigt werden",
+      "Passiv tenses: wird gemacht, wurde gemacht, ist gemacht worden, wird gemacht werden",
+      "modal passive: muss ausgefüllt werden, konnte verschoben werden",
+      "von + Dativ for the doer, durch + Akkusativ for the means; impersonal es wird …"
+    ],
+    "mission": "Write a short office handbook page (8–10 sentences) explaining how holiday, sick leave and expenses work in your company, using the passive in at least three tenses and one modal passive. Then say the same rules aloud to a colleague in natural spoken German.",
+    "exercises": [
+      {
+        "type": "mcq",
+        "prompt": "Choose: Das Formular ___ gestern ausgefüllt worden.",
+        "options": [
+          "ist",
+          "wurde",
+          "hat"
+        ],
+        "answer": "ist",
+        "explanation": "Passive Perfekt: ist … worden."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Choose: Die E-Mail wurde von der Chefin ___.",
+        "options": [
+          "geschickt",
+          "geschickt worden",
+          "schicken"
+        ],
+        "answer": "geschickt",
+        "explanation": "Präteritum passive: wurde + Partizip II."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Der Antrag muss bis morgen ___ werden. (einreichen)",
+        "answer": "eingereicht",
+        "explanation": "Modal passive: muss + Partizip II + werden."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Which sentence names the doer correctly?",
+        "options": [
+          "Das wird durch die Abteilung gemacht.",
+          "Das wird von der Abteilung gemacht.",
+          "Das wird bei der Abteilung gemacht."
+        ],
+        "answer": "Das wird von der Abteilung gemacht.",
+        "explanation": "Doer = von + Dativ; durch = means."
+      },
+      {
+        "type": "order",
+        "prompt": "Put in order: ist / Das Büro / renoviert / worden / am Wochenende",
+        "answer": "Das Büro ist am Wochenende renoviert worden.",
+        "explanation": "ist … Partizip II … worden."
+      },
+      {
+        "type": "mcq",
+        "prompt": "'Hier wird nicht geraucht' means:",
+        "options": [
+          "Nobody smokes here / smoking is not allowed here.",
+          "Someone is not smoking here right now.",
+          "Here nobody has ever smoked."
+        ],
+        "answer": "Nobody smokes here / smoking is not allowed here.",
+        "explanation": "Impersonal passive states a rule."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete (Zustandspassiv): Die Tür ist ___, aber um acht wird sie geöffnet. (schließen)",
+        "answer": "geschlossen",
+        "explanation": "sein + Partizip II = resulting state."
+      },
+      {
+        "type": "nativeChoice",
+        "prompt": "Your boss asks about the report. Natural formal answer:",
+        "options": [
+          "Der Bericht wurde gestern an alle geschickt.",
+          "Man hat den Bericht gestern an alle geschickt, ne.",
+          "Der Bericht ist gestern geschickt geworden."
+        ],
+        "answer": "Der Bericht wurde gestern an alle geschickt.",
+        "explanation": "Written/formal report: Präteritum passive; never geworden."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Choose: Das Projekt wird nächstes Jahr ___ werden.",
+        "options": [
+          "abgeschlossen",
+          "abschließen",
+          "abgeschlossen worden"
+        ],
+        "answer": "abgeschlossen",
+        "explanation": "Futur I passive: wird + Partizip II + werden."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Der Termin konnte nicht ___ werden. (verschieben)",
+        "answer": "verschoben",
+        "explanation": "konnte + Partizip II + werden."
+      }
+    ]
+  },
+  {
+    "slug": "de-b2-26-konjunktiv-vergangenheit",
+    "level": "B2",
+    "title": "Regrets and what-ifs: Konjunktiv II in the past",
+    "canDo": "I can talk about things that did not happen, express regret and criticism, and say what I would have done differently.",
+    "story": "Ben missed the application deadline for a better job because he read the date wrong. Over coffee in Berlin, Lena helps him sort out what would have happened if he had applied in time — and what he can still do now.",
+    "grammar": {
+      "title": "Konjunktiv II past: hätte / wäre + Partizip II, modal past (hätte … müssen)",
+      "plainEnglish": "B1 gave you würde, wäre, hätte, könnte for now and the future. B2 adds the past: hätte/wäre + Partizip II for an unreal past — Wenn ich das gewusst hätte, wäre ich früher gekommen. Choose hätte or wäre exactly as in the Perfekt (movement/change of state = wäre: wäre gegangen, wäre geblieben; most others hätte: hätte gemacht, hätte gewusst). Modal verbs put a double infinitive at the end: Ich hätte früher aufstehen müssen (I should have got up earlier); Du hättest mich anrufen sollen. This is also the polite-criticism tool: Das hättest du mir sagen können! sounds softer than the indicative. Almost and just-missed events use beinahe/fast: Ich wäre fast zu spät gekommen. The cliff bridge: English 'would have done' is one block; German splits it — hätte … gemacht, with the Partizip II before hätte in a wenn-clause (Wenn ich Zeit gehabt hätte, …). Word order in the main clause flips: Hätte ich das gewusst, wäre ich gekommen (no wenn needed). Exam tip: one wenn-sentence with past Konjunktiv II is a classic B2 marker in speaking and writing.",
+      "examples": [
+        {
+          "target": "Wenn ich das gewusst hätte, wäre ich früher gekommen.",
+          "english": "If I had known that, I would have come earlier."
+        },
+        {
+          "target": "Ich hätte die Bewerbung früher abschicken sollen.",
+          "english": "I should have sent the application earlier."
+        },
+        {
+          "target": "Beinahe hätten wir den Zug verpasst.",
+          "english": "We almost missed the train."
+        },
+        {
+          "target": "Das hättest du mir ruhig sagen können.",
+          "english": "You could have told me that, you know."
+        },
+        {
+          "target": "Hätte Ben die Frist gelesen, hätte er sich beworben.",
+          "english": "If Ben had read the deadline, he would have applied."
+        },
+        {
+          "target": "Sie wäre gern mitgekommen, aber sie musste arbeiten.",
+          "english": "She would have liked to come along, but she had to work."
+        },
+        {
+          "target": "Ohne deine Hilfe hätte ich das nicht geschafft.",
+          "english": "Without your help I would not have managed that."
+        },
+        {
+          "target": "Wir hätten mehr Zeit gebraucht.",
+          "english": "We would have needed more time."
+        },
+        {
+          "target": "Du hättest nicht so viel Geld ausgeben müssen.",
+          "english": "You need not have spent so much money."
+        },
+        {
+          "target": "Wenn das Wetter besser gewesen wäre, wären wir ans Meer gefahren.",
+          "english": "If the weather had been better, we would have driven to the sea."
+        }
+      ]
+    },
+    "dialogue": [
+      {
+        "speaker": "Ben",
+        "target": "Ich hätte mich einfach früher bewerben sollen. Die Frist war gestern.",
+        "spoken": "Ich hätte mich einfach früher bewerben sollen. Die Frist war gestern, echt ärgerlich.",
+        "english": "I should simply have applied earlier. The deadline was yesterday.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Wenn du die Anzeige genau gelesen hättest, hättest du das Datum gesehen.",
+        "spoken": "Wenn du die Anzeige genau gelesen hättest, hättest du das Datum gesehen.",
+        "english": "If you had read the advert carefully, you would have seen the date.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Ich weiß. Ich wäre fast noch rechtzeitig fertig geworden.",
+        "spoken": "Ich weiß. Ich wäre fast noch rechtzeitig fertig geworden, so knapp war das.",
+        "english": "I know. I almost finished in time.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Hättest du mich gefragt, hätte ich dir geholfen.",
+        "spoken": "Hättest du mich gefragt, hätte ich dir geholfen, klar.",
+        "english": "If you had asked me, I would have helped you.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Das hättest du mir auch früher sagen können.",
+        "spoken": "Das hättest du mir auch früher sagen können, ehrlich.",
+        "english": "You could have told me that earlier too.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Stimmt. Wir hätten beide besser aufpassen müssen.",
+        "spoken": "Stimmt. Wir hätten beide besser aufpassen müssen.",
+        "english": "True. We both should have paid more attention.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Ohne den Fehler hätte ich jetzt vielleicht einen neuen Job.",
+        "spoken": "Ohne den Fehler hätte ich jetzt vielleicht 'nen neuen Job.",
+        "english": "Without the mistake I might have a new job now.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Vielleicht. Aber du hättest dort auch jeden Tag um sechs aufstehen müssen.",
+        "spoken": "Vielleicht. Aber du hättest dort auch jeden Tag um sechs aufstehen müssen.",
+        "english": "Maybe. But you would also have had to get up at six every day there.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Das stimmt auch wieder. Dann wäre ich jeden Abend todmüde gewesen.",
+        "spoken": "Das stimmt auch wieder. Dann wär' ich jeden Abend todmüde gewesen.",
+        "english": "That is true too. Then I would have been dead tired every evening.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Siehst du? Nächstes Mal bewerben wir uns einfach zusammen und rechtzeitig.",
+        "spoken": "Siehst du? Nächstes Mal bewerben wir uns einfach zusammen und rechtzeitig.",
+        "english": "You see? Next time we will simply apply together and in time.",
+        "register": "neutral",
+        "examSafe": true
+      }
+    ],
+    "vocabThemes": [
+      "regret and missed chances: die Frist verpassen, sich bewerben, rechtzeitig, beinahe/fast",
+      "hätte/wäre + Partizip II; wenn-clause order: wenn ich Zeit gehabt hätte",
+      "modal past: hätte … müssen/sollen/können with double infinitive",
+      "polite criticism: Das hättest du mir sagen können"
+    ],
+    "mission": "Tell a partner about one real missed chance in 8–10 sentences: what happened, what you should have done (hätte … sollen/müssen), and what would have been different. End with one sentence about what you will do next time.",
+    "exercises": [
+      {
+        "type": "mcq",
+        "prompt": "Choose: Wenn ich Zeit ___ hätte, wäre ich gekommen.",
+        "options": [
+          "gehabt",
+          "haben",
+          "habe"
+        ],
+        "answer": "gehabt",
+        "explanation": "wenn-clause: Partizip II before hätte."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Choose: Sie ___ gern mitgekommen, aber sie musste arbeiten.",
+        "options": [
+          "hätte",
+          "wäre",
+          "würde"
+        ],
+        "answer": "wäre",
+        "explanation": "mitkommen takes sein: wäre … mitgekommen."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Ich hätte früher aufstehen ___ . (müssen)",
+        "answer": "müssen",
+        "explanation": "Modal past: hätte + infinitive + modal infinitive."
+      },
+      {
+        "type": "mcq",
+        "prompt": "'Beinahe hätten wir den Zug verpasst' means:",
+        "options": [
+          "We missed the train.",
+          "We almost missed the train.",
+          "We would like to miss the train."
+        ],
+        "answer": "We almost missed the train.",
+        "explanation": "beinahe/fast + Konjunktiv II past = almost."
+      },
+      {
+        "type": "order",
+        "prompt": "Put in order: gewusst / Hätte / ich / das / , / wäre / ich / gekommen",
+        "answer": "Hätte ich das gewusst, wäre ich gekommen.",
+        "explanation": "Without wenn: hätte first, main clause verb-second."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Polite criticism: Das ___ du mir sagen können!",
+        "options": [
+          "hättest",
+          "hast",
+          "wärst"
+        ],
+        "answer": "hättest",
+        "explanation": "hättest … können softens the reproach."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Ohne deine Hilfe ___ ich das nicht geschafft.",
+        "answer": "hätte",
+        "explanation": "hätte + Partizip II for unreal past."
+      },
+      {
+        "type": "nativeChoice",
+        "prompt": "Natural spoken regret about yesterday:",
+        "options": [
+          "Ich hätte gestern früher ins Bett gehen sollen.",
+          "Ich würde gestern früher ins Bett gehen.",
+          "Ich wäre gestern früher ins Bett gegangen sollen."
+        ],
+        "answer": "Ich hätte gestern früher ins Bett gehen sollen.",
+        "explanation": "Past regret with modal: hätte … gehen sollen."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Choose: Wenn das Wetter besser gewesen ___, wären wir gefahren.",
+        "options": [
+          "hätte",
+          "wäre",
+          "würde"
+        ],
+        "answer": "wäre",
+        "explanation": "gewesen takes wäre."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Wir hätten mehr Zeit ___ . (brauchen)",
+        "answer": "gebraucht",
+        "explanation": "hätten + Partizip II gebraucht."
+      }
+    ]
+  },
+  {
+    "slug": "de-b2-27-indirekte-rede",
+    "level": "B2",
+    "title": "Reporting what others said: indirekte Rede",
+    "canDo": "I can report statements, questions and requests from news, meetings and conversations accurately, using Konjunktiv I and clear reporting verbs.",
+    "story": "Lena must summarise a press conference for her team in Berlin. The director said a lot — but Lena may not simply quote him; she has to report it. Ben practises with her using the morning news.",
+    "grammar": {
+      "title": "Indirekte Rede: Konjunktiv I introduction (er sei, er habe, er werde)",
+      "plainEnglish": "German news and formal reports mark reported speech with Konjunktiv I, built from the infinitive stem + -e, -est, -e, -en, -et, -en: er mache, sie komme, es gebe. Three forms you must own: sein → sei (er sei krank), haben → habe (sie habe keine Zeit), werden → werde; modals: er könne, müsse, wolle, dürfe. Where Konjunktiv I looks identical to the indicative (ich mache, wir kommen), German switches to Konjunktiv II: wir kämen, sie hätten. The dass-clause keeps verb-final order: Er sagte, dass er keine Zeit habe; without dass, normal verb-second order: Er sagte, er habe keine Zeit. Questions become indirect: ob for yes/no (Sie fragte, ob er komme), W-word otherwise (Er wollte wissen, wann der Zug fahre). Requests use sollen/mögen: Er bat sie, sie möge pünktlich sein / Er sagte, sie solle pünktlich sein. The cliff bridge: English backshifts tenses (he said he was ill); German does not backshift — it changes the mood (Er sagte, er sei krank) and keeps the time of the original statement. In everyday speech natives often just use indicative with dass, but the exam and any formal summary expect Konjunktiv I.",
+      "examples": [
+        {
+          "target": "Der Direktor sagte, die Firma werde neue Mitarbeiter einstellen.",
+          "english": "The director said the company would hire new staff."
+        },
+        {
+          "target": "Sie erklärte, sie habe keine Zeit für das Interview.",
+          "english": "She explained she had no time for the interview."
+        },
+        {
+          "target": "Er behauptete, er sei an dem Tag krank gewesen.",
+          "english": "He claimed he had been ill that day."
+        },
+        {
+          "target": "Die Zeitung berichtet, die Preise seien gestiegen.",
+          "english": "The newspaper reports that prices have risen."
+        },
+        {
+          "target": "Sie fragte, ob der Termin verschoben werden könne.",
+          "english": "She asked whether the appointment could be postponed."
+        },
+        {
+          "target": "Er wollte wissen, wann die Sitzung beginne.",
+          "english": "He wanted to know when the meeting began."
+        },
+        {
+          "target": "Die Ärztin riet ihm, er solle mehr Sport treiben.",
+          "english": "The doctor advised him to do more sport."
+        },
+        {
+          "target": "Man sagt, das neue Restaurant sei sehr gut.",
+          "english": "People say the new restaurant is very good."
+        },
+        {
+          "target": "Sie sagte, sie komme später, weil der Zug Verspätung habe.",
+          "english": "She said she would come later because the train was delayed."
+        },
+        {
+          "target": "Der Minister betonte, man müsse jetzt handeln.",
+          "english": "The minister emphasised that action was needed now."
+        }
+      ]
+    },
+    "dialogue": [
+      {
+        "speaker": "Lena",
+        "target": "Der Direktor hat gesagt, die Firma werde im Herbst neue Leute einstellen.",
+        "spoken": "Der Direktor hat gesagt, die Firma werde im Herbst neue Leute einstellen.",
+        "english": "The director said the company would hire new people in autumn.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Und hat er auch gesagt, ob unsere Abteilung mehr Geld bekomme?",
+        "spoken": "Und hat er auch gesagt, ob unsere Abteilung mehr Geld bekomme?",
+        "english": "And did he also say whether our department would get more money?",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Er meinte, das sei noch nicht entschieden.",
+        "spoken": "Er meinte, das sei noch nicht entschieden, leider.",
+        "english": "He said that had not been decided yet.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Typisch. Die Zeitung schreibt, die Firma habe im letzten Jahr viel Gewinn gemacht.",
+        "spoken": "Typisch. Die Zeitung schreibt, die Firma habe letztes Jahr viel Gewinn gemacht.",
+        "english": "Typical. The newspaper writes that the company made a lot of profit last year.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Das stimmt. Aber er betonte, man müsse trotzdem sparen.",
+        "spoken": "Das stimmt. Aber er betonte, man müsse trotzdem sparen.",
+        "english": "That is true. But he emphasised that they still had to save.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Hat jemand gefragt, wann die neuen Büros fertig seien?",
+        "spoken": "Hat jemand gefragt, wann die neuen Büros fertig seien?",
+        "english": "Did anyone ask when the new offices would be ready?",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Ja, eine Kollegin fragte, ob wir schon im Winter umziehen könnten.",
+        "spoken": "Ja, 'ne Kollegin fragte, ob wir schon im Winter umziehen könnten.",
+        "english": "Yes, a colleague asked whether we could move in winter already.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Und was hat er geantwortet?",
+        "spoken": "Und was hat er geantwortet, sag mal?",
+        "english": "And what did he answer?",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Er sagte, der Umzug sei für das Frühjahr geplant.",
+        "spoken": "Er sagte, der Umzug sei fürs Frühjahr geplant.",
+        "english": "He said the move was planned for spring.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Gut. Dann schreibe ich in mein Protokoll: Alle seien mit dem Plan einverstanden.",
+        "spoken": "Gut. Dann schreib' ich in mein Protokoll: Alle seien mit dem Plan einverstanden.",
+        "english": "Good. Then I will write in my minutes: everyone agreed with the plan.",
+        "register": "casual",
+        "examSafe": true
+      }
+    ],
+    "vocabThemes": [
+      "reporting verbs: sagen, erklären, betonen, behaupten, berichten, meinen",
+      "Konjunktiv I: sei, habe, werde, könne, müsse; switch to Konjunktiv II when identical",
+      "indirect questions: ob / wann / wo with verb at the end",
+      "news language: Laut Zeitung …, Es heißt, …; das Protokoll, die Pressekonferenz"
+    ],
+    "mission": "Read a short news text or listen to a meeting summary. Report five statements, two questions and one request in indirekte Rede with Konjunktiv I, then check: sei/habe/werde correct, verb at the end after dass/ob/W-word?",
+    "exercises": [
+      {
+        "type": "mcq",
+        "prompt": "Choose: Er sagte, er ___ krank.",
+        "options": [
+          "sei",
+          "ist gewesen",
+          "wäre gewesen"
+        ],
+        "answer": "sei",
+        "explanation": "Reported present state: er sei krank."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Choose: Sie erklärte, sie ___ keine Zeit.",
+        "options": [
+          "habe",
+          "hatte gehabt",
+          "hätte gehabt"
+        ],
+        "answer": "habe",
+        "explanation": "haben → Konjunktiv I habe; no backshift."
+      },
+      {
+        "type": "fill",
+        "prompt": "Konjunktiv I of können: Er sagte, er ___ nicht kommen.",
+        "answer": "könne",
+        "explanation": "können → er könne."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Indirect question: Sie fragte, ___ der Termin verschoben werden könne.",
+        "options": [
+          "dass",
+          "ob",
+          "wenn"
+        ],
+        "answer": "ob",
+        "explanation": "Yes/no question → ob."
+      },
+      {
+        "type": "order",
+        "prompt": "Put in order: wann / Er / wissen / wollte / , / beginne / die Sitzung",
+        "answer": "Er wollte wissen, wann die Sitzung beginne.",
+        "explanation": "W-word clause, verb at the end."
+      },
+      {
+        "type": "mcq",
+        "prompt": "'Die Zeitung berichtet, die Preise seien gestiegen' means:",
+        "options": [
+          "Prices will rise, says the paper.",
+          "Prices have risen, the paper reports.",
+          "Prices should rise, says the paper."
+        ],
+        "answer": "Prices have risen, the paper reports.",
+        "explanation": "seien gestiegen = reported perfect."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Der Minister betonte, man ___ jetzt handeln. (müssen)",
+        "answer": "müsse",
+        "explanation": "müssen → man müsse."
+      },
+      {
+        "type": "nativeChoice",
+        "prompt": "Formal report sentence for a protocol:",
+        "options": [
+          "Der Chef hat gesagt, dass er morgen nicht da ist.",
+          "Der Chef sagte, er sei morgen nicht im Büro.",
+          "Der Chef sagte: Ich bin morgen nicht da, ne."
+        ],
+        "answer": "Der Chef sagte, er sei morgen nicht im Büro.",
+        "explanation": "Formal reporting uses Konjunktiv I sei."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Why 'sie hätten' in 'Sie sagten, sie hätten keine Zeit'?",
+        "options": [
+          "Konjunktiv I 'sie haben' looks like indicative, so Konjunktiv II is used.",
+          "It is past tense.",
+          "It is a wish."
+        ],
+        "answer": "Konjunktiv I 'sie haben' looks like indicative, so Konjunktiv II is used.",
+        "explanation": "Identical forms switch to Konjunktiv II."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Er behauptete, er ___ an dem Tag krank gewesen.",
+        "answer": "sei",
+        "explanation": "sei … gewesen = reported past."
+      }
+    ]
+  },
+  {
+    "slug": "de-b2-28-nominalstil-partizip",
+    "level": "B2",
+    "title": "Dense formal German: Nominalstil and Partizipialattribute",
+    "canDo": "I can read and write compact formal texts: turning verbs into nouns, understanding long participle attributes before a noun, and unpacking them into clear clauses.",
+    "story": "Lena receives an official letter from a Berlin authority full of sentences like 'Nach Prüfung der eingereichten Unterlagen …'. Ben calls it 'Behördendeutsch'; Lena learns to unpack it — and to use a little of it herself in formal emails.",
+    "grammar": {
+      "title": "Nominalstil introduction + Partizipialattribute introduction",
+      "plainEnglish": "Formal German packs actions into nouns: aus prüfen wird die Prüfung, aus entscheiden die Entscheidung, aus ankommen die Ankunft. Typical endings: -ung, -heit, -keit, -schaft, -ion, -tät, and nominalised infinitives (das Arbeiten). Prepositions replace clauses: nach der Prüfung der Unterlagen (= nachdem die Unterlagen geprüft worden waren), bei der Ankunft, zur Verbesserung der Lage, infolge des Regens, trotz der Schwierigkeiten. The second packing trick is the Partizipialattribut: a whole relative clause squeezed between article and noun — die gestern eingereichten Unterlagen (= die Unterlagen, die gestern eingereicht wurden), der in Berlin lebende Künstler, die zu lösende Aufgabe (zu + Partizip I = must/can be solved). Read it backwards: find the noun first, then unpack leftwards. The cliff bridge: English puts this information after the noun ('the documents submitted yesterday'); German formal style puts it before, so your eye must jump to the noun and work back. Use Nominalstil in formal writing, but in speech natives unpack it — saying 'Nach Prüfung der Unterlagen' to a friend sounds like a letter from the tax office.",
+      "examples": [
+        {
+          "target": "Nach Prüfung der Unterlagen erhalten Sie eine Antwort.",
+          "english": "After examination of the documents you will receive an answer."
+        },
+        {
+          "target": "Die gestern eingereichten Unterlagen werden jetzt geprüft.",
+          "english": "The documents submitted yesterday are now being examined."
+        },
+        {
+          "target": "Zur Verbesserung der Lage wurden neue Maßnahmen beschlossen.",
+          "english": "To improve the situation, new measures were decided."
+        },
+        {
+          "target": "Der in Berlin lebende Künstler stellt seine Bilder aus.",
+          "english": "The artist living in Berlin is exhibiting his pictures."
+        },
+        {
+          "target": "Bei der Ankunft des Zuges warteten viele Menschen.",
+          "english": "On the arrival of the train many people were waiting."
+        },
+        {
+          "target": "Die zu lösende Aufgabe ist nicht einfach.",
+          "english": "The task to be solved is not easy."
+        },
+        {
+          "target": "Infolge des starken Regens gab es Überschwemmungen.",
+          "english": "As a result of the heavy rain there were floods."
+        },
+        {
+          "target": "Die Entscheidung des Gerichts wurde gestern bekannt gegeben.",
+          "english": "The court's decision was announced yesterday."
+        },
+        {
+          "target": "Trotz der Schwierigkeiten wurde das Projekt beendet.",
+          "english": "Despite the difficulties the project was completed."
+        },
+        {
+          "target": "Das von Lena geschriebene Protokoll liegt auf dem Tisch.",
+          "english": "The minutes written by Lena are on the table."
+        }
+      ]
+    },
+    "dialogue": [
+      {
+        "speaker": "Lena",
+        "target": "Hör dir das an: „Nach Prüfung der eingereichten Unterlagen erhalten Sie Bescheid.“",
+        "spoken": "Hör dir das mal an: „Nach Prüfung der eingereichten Unterlagen erhalten Sie Bescheid.“",
+        "english": "Listen to this: 'After examination of the submitted documents you will be notified.'",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Behördendeutsch. Heißt einfach: Sie prüfen deine Unterlagen und melden sich dann.",
+        "spoken": "Behördendeutsch halt. Heißt einfach: Sie prüfen deine Unterlagen und melden sich dann.",
+        "english": "Officialese. It simply means: they check your documents and then get in touch.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Und „die zu zahlende Gebühr“ heißt: die Gebühr, die ich zahlen muss.",
+        "spoken": "Und „die zu zahlende Gebühr“ heißt: die Gebühr, die ich zahlen muss, oder?",
+        "english": "And 'the fee to be paid' means the fee I have to pay.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Genau. Zu plus Partizip heißt immer: muss gemacht werden.",
+        "spoken": "Genau. Zu plus Partizip heißt immer: muss gemacht werden.",
+        "english": "Exactly. zu + participle always means: must be done.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "In meiner E-Mail an die Behörde schreibe ich jetzt auch ein bisschen so.",
+        "spoken": "In meiner E-Mail an die Behörde schreib' ich jetzt auch ein bisschen so.",
+        "english": "In my email to the authority I will now write a bit like that too.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Aber übertreib es nicht. „Bei der Ankunft des Bens“ sage ich zu Hause nicht.",
+        "spoken": "Aber übertreib's nicht. „Bei der Ankunft des Bens“ sag' ich zu Hause nicht.",
+        "english": "But do not overdo it. I do not say 'on the arrival of Ben' at home.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Versprochen. Im Gespräch bleiben wir normal, im Brief wird es förmlich.",
+        "spoken": "Versprochen. Im Gespräch bleiben wir normal, im Brief wird's förmlich.",
+        "english": "Promise. In conversation we stay normal; in a letter it becomes formal.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Der in Berlin lebende Ben findet das gut.",
+        "spoken": "Der in Berlin lebende Ben findet das gut, echt.",
+        "english": "Ben, living in Berlin, thinks that is good.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Und die von dir geschriebene Einkaufsliste liegt übrigens in der Küche.",
+        "spoken": "Und die von dir geschriebene Einkaufsliste liegt übrigens in der Küche.",
+        "english": "And the shopping list written by you is in the kitchen, by the way.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Dann wird sie jetzt von mir gelesen. Nach Prüfung des Kühlschranks, versteht sich.",
+        "spoken": "Dann wird sie jetzt von mir gelesen. Nach Prüfung des Kühlschranks, versteht sich.",
+        "english": "Then it will now be read by me. After examination of the fridge, of course.",
+        "register": "casual",
+        "examSafe": true
+      }
+    ],
+    "vocabThemes": [
+      "nominalisation endings: -ung, -heit, -keit, -ion; die Prüfung, die Entscheidung, die Ankunft",
+      "preposition + noun instead of clause: nach, bei, zur, infolge, trotz + Genitiv/Dativ",
+      "Partizipialattribut: die eingereichten Unterlagen, der lebende Künstler, die zu lösende Aufgabe",
+      "unpacking strategy: find the noun, read backwards, make a relative clause"
+    ],
+    "mission": "Take one official letter or formal email. Underline five nominalisations and two participle attributes, unpack each into a normal clause, then write your own formal reply (6–8 sentences) using two nominalisations correctly.",
+    "exercises": [
+      {
+        "type": "mcq",
+        "prompt": "'Die gestern eingereichten Unterlagen' means:",
+        "options": [
+          "the documents that were submitted yesterday",
+          "the documents that will be submitted tomorrow",
+          "yesterday's office for documents"
+        ],
+        "answer": "the documents that were submitted yesterday",
+        "explanation": "Partizip II attribute = passive relative clause."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Nominalisation of entscheiden:",
+        "options": [
+          "die Entscheidheit",
+          "die Entscheidung",
+          "das Entscheid"
+        ],
+        "answer": "die Entscheidung",
+        "explanation": "-ung is the classic nominalisation ending."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Nach ___ der Unterlagen erhalten Sie Bescheid. (prüfen → noun)",
+        "answer": "Prüfung",
+        "explanation": "die Prüfung der Unterlagen."
+      },
+      {
+        "type": "mcq",
+        "prompt": "'Die zu lösende Aufgabe' means:",
+        "options": [
+          "the solved task",
+          "the task that must be solved",
+          "the easy task"
+        ],
+        "answer": "the task that must be solved",
+        "explanation": "zu + Partizip I = must/can be done."
+      },
+      {
+        "type": "order",
+        "prompt": "Put in order: Maßnahmen / Zur / der Lage / Verbesserung / wurden / beschlossen / neue",
+        "answer": "Zur Verbesserung der Lage wurden neue Maßnahmen beschlossen.",
+        "explanation": "zur + nominalisation + Genitiv."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Which is natural spoken German?",
+        "options": [
+          "Nach Prüfung des Kühlschranks kaufe ich ein.",
+          "Wenn ich in den Kühlschrank geguckt habe, kaufe ich ein.",
+          "Bei der Ankunft des Bens essen wir."
+        ],
+        "answer": "Wenn ich in den Kühlschrank geguckt habe, kaufe ich ein.",
+        "explanation": "Speech unpacks Nominalstil into clauses."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Der in Berlin ___ Künstler stellt Bilder aus. (leben, Partizip I)",
+        "answer": "lebende",
+        "explanation": "Partizip I attribute: der lebende Künstler."
+      },
+      {
+        "type": "nativeChoice",
+        "prompt": "Formal email opening line:",
+        "options": [
+          "Ich schreibe wegen der Prüfung meiner Unterlagen.",
+          "Hey, guckt mal meine Unterlagen an.",
+          "Ich schreibe mal so wegen Unterlagen, ne."
+        ],
+        "answer": "Ich schreibe wegen der Prüfung meiner Unterlagen.",
+        "explanation": "Formal: nominalisation + Genitiv."
+      },
+      {
+        "type": "mcq",
+        "prompt": "'Infolge des Regens' means:",
+        "options": [
+          "despite the rain",
+          "as a result of the rain",
+          "before the rain"
+        ],
+        "answer": "as a result of the rain",
+        "explanation": "infolge + Genitiv = as a result of."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Trotz der ___ wurde das Projekt beendet. (Schwierigkeit, plural)",
+        "answer": "Schwierigkeiten",
+        "explanation": "trotz + Genitiv plural: der Schwierigkeiten."
+      }
+    ]
+  },
+  {
+    "slug": "de-b2-29-infinitive-konnektoren",
+    "level": "B2",
+    "title": "Linking ideas precisely: erweiterte Infinitive and Konnektoren",
+    "canDo": "I can build precise sentences with extended infinitive groups and connect arguments with trotzdem, deshalb, außerdem, dennoch, folglich and similar connectors in correct word order.",
+    "story": "Lena and Ben prepare a presentation for their Berlin neighbourhood initiative: a community garden. They argue about the budget, concede points, and learn to link every argument cleanly — trotzdem, deshalb, außerdem.",
+    "grammar": {
+      "title": "Erweiterte Infinitive (um/ohne/statt … zu) + Konnektoren trotzdem/deshalb/außerdem",
+      "plainEnglish": "Extended infinitive groups put everything belonging to the infinitive before zu + infinitive at the end: um die Kosten zu senken, ohne lange darüber nachzudenken, statt das Geld auszugeben. The subject of the infinitive must be the same as in the main clause (or clearly generic). Separable verbs swallow the zu: um früher aufzustehen, ohne mich anzumelden. Connectors come in three word-order families. Family 1, verb-second adverbs (trotzdem, deshalb, außerdem, dennoch, folglich, allerdings, übrigens): Deshalb bleibt er zu Hause / Er bleibt deshalb zu Hause — verb stays second, subject and verb swap if the connector opens the sentence. Family 2, subordinating (obwohl, weil, damit, sodass): verb to the end. Family 3, coordinating (aber, denn, und, sondern): no change. The cliff bridge: trotzdem (nevertheless, verb-second) is not obwohl (although, verb-final) — Es regnete. Trotzdem gingen wir spazieren = Obwohl es regnete, gingen wir spazieren. Deshalb (therefore) answers warum; folglich is its formal twin. Außerdem adds an argument — gold in the B2 opinion text: Erstens …, außerdem …, trotzdem muss man bedenken, dass …",
+      "examples": [
+        {
+          "target": "Um die Kosten zu senken, arbeiten wir mit Freiwilligen.",
+          "english": "In order to lower the costs, we work with volunteers."
+        },
+        {
+          "target": "Er ging, ohne sich zu verabschieden.",
+          "english": "He left without saying goodbye."
+        },
+        {
+          "target": "Statt das Geld auszugeben, sparen wir es für den Garten.",
+          "english": "Instead of spending the money, we save it for the garden."
+        },
+        {
+          "target": "Es regnete stark. Trotzdem blieben wir im Garten.",
+          "english": "It rained heavily. Nevertheless we stayed in the garden."
+        },
+        {
+          "target": "Die Mieten steigen, deshalb ziehen viele Familien weg.",
+          "english": "Rents are rising, therefore many families are moving away."
+        },
+        {
+          "target": "Außerdem brauchen wir einen Plan für den Winter.",
+          "english": "Moreover we need a plan for the winter."
+        },
+        {
+          "target": "Obwohl das Budget klein ist, fangen wir im Frühjahr an.",
+          "english": "Although the budget is small, we start in spring."
+        },
+        {
+          "target": "Sie sparte lange, um sich ein Fahrrad kaufen zu können.",
+          "english": "She saved for a long time in order to be able to buy a bicycle."
+        },
+        {
+          "target": "Er antwortete, ohne lange darüber nachzudenken.",
+          "english": "He answered without thinking about it for long."
+        },
+        {
+          "target": "Das Wetter war schlecht, dennoch kamen viele Nachbarn.",
+          "english": "The weather was bad, yet many neighbours came."
+        }
+      ]
+    },
+    "dialogue": [
+      {
+        "speaker": "Lena",
+        "target": "Um die Kosten zu senken, sollten wir mit Freiwilligen arbeiten.",
+        "spoken": "Um die Kosten zu senken, sollten wir mit Freiwilligen arbeiten.",
+        "english": "To lower the costs, we should work with volunteers.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Gute Idee. Außerdem kennen die Nachbarn den Garten am besten.",
+        "spoken": "Gute Idee. Außerdem kennen die Nachbarn den Garten am besten.",
+        "english": "Good idea. Moreover the neighbours know the garden best.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Trotzdem brauchen wir ein festes Budget, sonst wird es chaotisch.",
+        "spoken": "Trotzdem brauchen wir ein festes Budget, sonst wird's chaotisch.",
+        "english": "Nevertheless we need a fixed budget, otherwise it will get chaotic.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Statt neue Geräte zu kaufen, können wir sie ausleihen.",
+        "spoken": "Statt neue Geräte zu kaufen, können wir sie ausleihen.",
+        "english": "Instead of buying new tools, we can borrow them.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Genau. Deshalb habe ich schon mit dem Verein gesprochen.",
+        "spoken": "Genau. Deshalb hab' ich schon mit dem Verein gesprochen.",
+        "english": "Exactly. That is why I have already spoken to the association.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Und wir fangen an, ohne lange auf eine Erlaubnis zu warten?",
+        "spoken": "Und wir fangen an, ohne lange auf 'ne Erlaubnis zu warten?",
+        "english": "And we start without waiting long for permission?",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Nein, obwohl ich ungeduldig bin, warten wir auf die Antwort der Stadt.",
+        "spoken": "Nein, obwohl ich ungeduldig bin, warten wir auf die Antwort der Stadt.",
+        "english": "No, although I am impatient, we will wait for the city's answer.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Okay. Folglich präsentieren wir heute nur den Plan, nicht den fertigen Garten.",
+        "spoken": "Okay. Folglich präsentieren wir heute nur den Plan, nicht den fertigen Garten.",
+        "english": "Okay. Consequently today we present only the plan, not the finished garden.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Außerdem zeigen wir Fotos, um die Leute zu überzeugen.",
+        "spoken": "Außerdem zeigen wir Fotos, um die Leute zu überzeugen.",
+        "english": "Moreover we will show photos to convince people.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Perfekt. Dann üben wir noch einmal, ohne auf die Notizen zu schauen.",
+        "spoken": "Perfekt. Dann üben wir noch mal, ohne auf die Notizen zu schauen.",
+        "english": "Perfect. Then we practise once more without looking at the notes.",
+        "register": "casual",
+        "examSafe": true
+      }
+    ],
+    "vocabThemes": [
+      "um … zu purpose, ohne … zu, statt … zu with extended infinitive groups",
+      "separable verbs: um aufzustehen, ohne sich anzumelden; modal: um kaufen zu können",
+      "verb-second connectors: trotzdem, deshalb, außerdem, dennoch, folglich",
+      "trotzdem (verb-second) vs obwohl (verb-final); opinion structure erstens/außerdem/trotzdem"
+    ],
+    "mission": "Write a short opinion text (120–150 words) about a community project: use erstens, außerdem, trotzdem and deshalb, plus one um…zu and one ohne…zu group. Read it aloud and check verb-second order after every connector.",
+    "exercises": [
+      {
+        "type": "mcq",
+        "prompt": "Choose: Es regnete. Trotzdem ___ wir spazieren.",
+        "options": [
+          "gingen",
+          "wir gingen",
+          "gehen wir"
+        ],
+        "answer": "gingen",
+        "explanation": "trotzdem opens the sentence: verb second, subject after."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Choose: Er ging, ohne sich ___.",
+        "options": [
+          "verabschieden",
+          "zu verabschieden",
+          "verabschiedet"
+        ],
+        "answer": "zu verabschieden",
+        "explanation": "ohne … zu + infinitive at the end."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Um früher ___ , geht sie um zehn ins Bett. (aufstehen)",
+        "answer": "aufzustehen",
+        "explanation": "Separable verb swallows zu: aufzustehen."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Which pair means the same?",
+        "options": [
+          "Obwohl es regnete, blieben wir. / Es regnete, trotzdem blieben wir.",
+          "Weil es regnete, blieben wir. / Trotzdem regnete es.",
+          "Damit es regnete, blieben wir. / Deshalb regnete es."
+        ],
+        "answer": "Obwohl es regnete, blieben wir. / Es regnete, trotzdem blieben wir.",
+        "explanation": "obwohl-clause = trotzdem main clause."
+      },
+      {
+        "type": "order",
+        "prompt": "Put in order: sparen / Statt / das Geld / auszugeben / , / wir / es",
+        "answer": "Statt das Geld auszugeben, sparen wir es.",
+        "explanation": "statt … zu group first, then verb-second main clause."
+      },
+      {
+        "type": "mcq",
+        "prompt": "'Die Mieten steigen, deshalb ziehen viele weg' — deshalb shows:",
+        "options": [
+          "a contrast",
+          "a consequence",
+          "a purpose"
+        ],
+        "answer": "a consequence",
+        "explanation": "deshalb = therefore, consequence."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Sie sparte, um sich ein Fahrrad kaufen ___ können.",
+        "answer": "zu",
+        "explanation": "um … kaufen zu können: zu before modal infinitive."
+      },
+      {
+        "type": "nativeChoice",
+        "prompt": "Natural argument sentence for a B2 opinion text:",
+        "options": [
+          "Außerdem sollte man bedenken, dass die Kosten steigen.",
+          "Außerdem man sollte bedenken, dass die Kosten steigen.",
+          "Außerdem sollte man bedenken, die Kosten steigen dass."
+        ],
+        "answer": "Außerdem sollte man bedenken, dass die Kosten steigen.",
+        "explanation": "außerdem + verb-second; dass-clause verb-final."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Choose: Das Wetter war schlecht, dennoch ___ viele Nachbarn.",
+        "options": [
+          "kamen",
+          "sie kamen",
+          "kommen sie"
+        ],
+        "answer": "kamen",
+        "explanation": "dennoch is verb-second family."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Er antwortete, ohne lange darüber ___ . (nachdenken)",
+        "answer": "nachzudenken",
+        "explanation": "ohne … nachzudenken, zu inside separable verb."
+      }
+    ]
+  },
+  {
+    "slug": "de-b2-30-praepositionaladverbien",
+    "level": "B2",
+    "title": "Pointing back precisely: Präpositionaladverbien and verb-preposition pairs",
+    "canDo": "I can use da-/wo-compounds (darauf, davon, worüber) and prepositional adverbs (darüber hinaus, im Gegensatz dazu) to refer back to ideas like a native speaker in discussion.",
+    "story": "At a Berlin panel discussion about housing, Lena notices how speakers constantly point back: 'Darauf möchte ich eingehen', 'Davon war keine Rede'. Ben collects the phrases; Lena practises them in their next team meeting.",
+    "grammar": {
+      "title": "Präpositionaladverbien: da-/wo-compounds + discourse adverbs",
+      "plainEnglish": "When a verb or adjective governs a preposition and the object is a thing or a whole clause, German replaces pronoun + preposition with da(r)- + preposition: Ich warte auf den Bus → Ich warte darauf; Ich freue mich über das Geschenk → Ich freue mich darüber; Er denkt an den Urlaub → Er denkt daran. The r appears before vowel-initial prepositions: darauf, darüber, daran, darin, aber davon, dafür, damit, dazu. For people keep preposition + pronoun: Ich warte auf ihn, ich denke an sie. Questions use wo(r)-: Worauf wartest du? Wovon sprichst du? Woran denkst du? Before a dass/zu-clause the da-word is obligatory as a signpost: Ich freue mich darauf, dich zu sehen; Es kommt darauf an, ob …; Ich bestehe darauf, dass … The cliff bridge: English leaves the preposition at the end ('what are you waiting for?'); German fuses it at the front (Worauf wartest du?). Beyond verbs, discourse prepositional adverbs structure arguments: darüber hinaus (moreover), im Gegensatz dazu (in contrast), im Vergleich dazu, in Bezug auf + Akkusativ, angesichts + Genitiv, aufgrund + Genitiv. These are B2 discussion gold.",
+      "examples": [
+        {
+          "target": "Worauf wartest du? — Ich warte darauf, dass der Bus kommt.",
+          "english": "What are you waiting for? — I am waiting for the bus to come."
+        },
+        {
+          "target": "Ich freue mich darüber, dass du Zeit hast.",
+          "english": "I am pleased that you have time."
+        },
+        {
+          "target": "Davon war gestern keine Rede.",
+          "english": "There was no mention of that yesterday."
+        },
+        {
+          "target": "Es kommt darauf an, ob wir genug Geld haben.",
+          "english": "It depends on whether we have enough money."
+        },
+        {
+          "target": "Darüber hinaus brauchen wir mehr Zeit.",
+          "english": "Moreover we need more time."
+        },
+        {
+          "target": "Im Gegensatz dazu ist das Leben auf dem Land ruhiger.",
+          "english": "In contrast, life in the countryside is quieter."
+        },
+        {
+          "target": "Woran denkst du gerade? — An unseren Urlaub.",
+          "english": "What are you thinking about? — About our holiday."
+        },
+        {
+          "target": "Sie besteht darauf, dass alle pünktlich sind.",
+          "english": "She insists that everyone be punctual."
+        },
+        {
+          "target": "Aufgrund des Wetters wurde das Fest verschoben.",
+          "english": "Because of the weather the festival was postponed."
+        },
+        {
+          "target": "In Bezug auf Ihren Brief möchte ich Folgendes sagen.",
+          "english": "With regard to your letter I would like to say the following."
+        }
+      ]
+    },
+    "dialogue": [
+      {
+        "speaker": "Lena",
+        "target": "Darauf möchte ich noch einmal eingehen: Die Mieten steigen zu schnell.",
+        "spoken": "Darauf möchte ich noch mal eingehen: Die Mieten steigen zu schnell.",
+        "english": "I would like to come back to that: rents are rising too fast.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Davon war in der Diskussion gestern keine Rede.",
+        "spoken": "Davon war in der Diskussion gestern keine Rede, echt nicht.",
+        "english": "There was no mention of that in yesterday's discussion.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Eben. Darüber hinaus fehlt es an kleinen Wohnungen.",
+        "spoken": "Eben. Darüber hinaus fehlt es an kleinen Wohnungen.",
+        "english": "Exactly. Moreover there is a lack of small flats.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Woran liegt das deiner Meinung nach?",
+        "spoken": "Woran liegt das deiner Meinung nach?",
+        "english": "What do you think that is due to?",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Es kommt darauf an, wie viel die Stadt baut.",
+        "spoken": "Es kommt darauf an, wie viel die Stadt baut.",
+        "english": "It depends on how much the city builds.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Im Gegensatz dazu wird auf dem Land viel gebaut.",
+        "spoken": "Im Gegensatz dazu wird auf dem Land viel gebaut.",
+        "english": "In contrast, a lot is being built in the countryside.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Ich bestehe aber darauf, dass wir hier in Berlin bleiben.",
+        "spoken": "Ich bestehe aber darauf, dass wir hier in Berlin bleiben.",
+        "english": "But I insist that we stay here in Berlin.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Darüber freue ich mich. Worauf warten wir dann noch?",
+        "spoken": "Darüber freu' ich mich. Worauf warten wir dann noch?",
+        "english": "I am glad about that. What are we waiting for then?",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Aufgrund des Regens verschieben wir den Spaziergang auf morgen.",
+        "spoken": "Aufgrund des Regens verschieben wir den Spaziergang auf morgen.",
+        "english": "Because of the rain we are postponing the walk until tomorrow.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Gut, darauf können wir uns einigen. In Bezug auf den Kaffee: Ich zahle.",
+        "spoken": "Gut, darauf können wir uns einigen. In Bezug auf den Kaffee: Ich zahl'.",
+        "english": "Good, we can agree on that. As for the coffee: I am paying.",
+        "register": "casual",
+        "examSafe": true
+      }
+    ],
+    "vocabThemes": [
+      "da(r)- compounds: darauf, darüber, daran, davon, dafür, damit, dazu",
+      "wo(r)- questions: Worauf? Wovon? Woran? Womit?",
+      "signpost da-word before dass/zu/ob clauses: sich freuen darauf, es kommt darauf an",
+      "discourse adverbs: darüber hinaus, im Gegensatz dazu, aufgrund + Genitiv, in Bezug auf"
+    ],
+    "mission": "Prepare a 2-minute discussion statement on housing or transport. Use worauf/darauf, davon, darüber hinaus, im Gegensatz dazu and es kommt darauf an, each once, and record yourself checking the da-words.",
+    "exercises": [
+      {
+        "type": "mcq",
+        "prompt": "Choose: Ich warte auf den Bus. → Ich warte ___.",
+        "options": [
+          "darauf",
+          "auf ihn",
+          "worauf"
+        ],
+        "answer": "darauf",
+        "explanation": "Thing/clause object: da- + preposition."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Question: ___ denkst du gerade? — An den Urlaub.",
+        "options": [
+          "Woran",
+          "Darauf",
+          "Wovon"
+        ],
+        "answer": "Woran",
+        "explanation": "denken an → woran."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Ich freue mich ___, dich zu sehen. (über)",
+        "answer": "darüber",
+        "explanation": "Signpost da-word before zu-infinitive: sich freuen darüber."
+      },
+      {
+        "type": "mcq",
+        "prompt": "'Es kommt darauf an, ob …' means:",
+        "options": [
+          "It depends on whether …",
+          "It arrives on whether …",
+          "It insists that …"
+        ],
+        "answer": "It depends on whether …",
+        "explanation": "es kommt darauf an = it depends."
+      },
+      {
+        "type": "order",
+        "prompt": "Put in order: hinaus / Darüber / brauchen / wir / mehr Zeit",
+        "answer": "Darüber hinaus brauchen wir mehr Zeit.",
+        "explanation": "Discourse adverb first, verb second."
+      },
+      {
+        "type": "mcq",
+        "prompt": "For people you say:",
+        "options": [
+          "Ich warte darauf (on him).",
+          "Ich warte auf ihn.",
+          "Ich warte worauf."
+        ],
+        "answer": "Ich warte auf ihn.",
+        "explanation": "People keep preposition + pronoun."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Aufgrund ___ Wetters wurde das Fest verschoben. (das)",
+        "answer": "des",
+        "explanation": "aufgrund + Genitiv: des Wetters."
+      },
+      {
+        "type": "nativeChoice",
+        "prompt": "Natural panel-discussion phrase:",
+        "options": [
+          "Darauf möchte ich noch einmal eingehen.",
+          "Auf das möchte ich noch einmal eingehen, ne.",
+          "Darüber ich möchte eingehen."
+        ],
+        "answer": "Darauf möchte ich noch einmal eingehen.",
+        "explanation": "darauf eingehen = to address a point."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Choose: Sie besteht ___ , dass alle pünktlich sind.",
+        "options": [
+          "darauf",
+          "davon",
+          "worauf"
+        ],
+        "answer": "darauf",
+        "explanation": "bestehen auf → darauf + dass-clause."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: ___ sprichst du? — Von dem neuen Projekt. (von, question)",
+        "answer": "Wovon",
+        "explanation": "sprechen von → wovon."
+      }
+    ]
+  },
+  {
+    "slug": "de-b2-31-wortbildung",
+    "level": "B2",
+    "title": "Building words like a native: Wortbildung",
+    "canDo": "I can decode and build new words with prefixes, suffixes and compounds, guess meanings in reading texts, and choose the right word family member (noun, verb, adjective).",
+    "story": "Ben reads a Berlin newspaper article full of long words: Arbeitslosigkeit, umweltfreundlich, missverstehen. Lena shows him the Lego system: once you see the bricks, B2 reading stops being scary.",
+    "grammar": {
+      "title": "Wortbildung: prefixes, suffixes, compounds, word families",
+      "plainEnglish": "German builds words like Lego, and B2 reading rewards anyone who sees the bricks. Noun suffixes tell you gender and meaning: -ung (die Entscheidung, action/result), -heit/-keit (die Freiheit, die Möglichkeit, quality), -schaft (die Freundschaft, collective), -tum (das Eigentum), -chen/-lein (das Mädchen, diminutive, always das), -er (der Lehrer, person), -in (die Lehrerin), -ismus (der Tourismus), -ion/-tät (die Information, die Universität). Adjective suffixes: -lich (freundlich), -ig (wichtig), -isch (politisch), -bar (machbar = can be done), -los (arbeitslos = without), -voll (sinnvoll), -reich (erfolgreich), -frei (kostenfrei). Prefixes flip meaning: un- (unmöglich), miss- (missverstehen), ent- (entscheiden, entfernen), ver- (verkaufen, verstehen), zer- (zerstören), wieder- (wiederholen). Compounds read right to left: der Arbeitsmarkt = Markt for Arbeit; the last part gives article and plural: die Haustür, die Haustüren. The cliff bridge: do not translate a long word left to right like English; find the head noun at the end first, then unpack the modifiers. Word families let you paraphrase in the exam: entscheiden – die Entscheidung – entscheidend; möglich – die Möglichkeit – ermöglichen.",
+      "examples": [
+        {
+          "target": "Die Arbeitslosigkeit ist in diesem Jahr gesunken.",
+          "english": "Unemployment has fallen this year."
+        },
+        {
+          "target": "Dieses Produkt ist umweltfreundlich und kostenfrei.",
+          "english": "This product is environmentally friendly and free of charge."
+        },
+        {
+          "target": "Ich habe dich missverstanden, Entschuldigung.",
+          "english": "I misunderstood you, sorry."
+        },
+        {
+          "target": "Die Entscheidung war schwierig, aber sie war richtig.",
+          "english": "The decision was difficult, but it was right."
+        },
+        {
+          "target": "Ein machbarer Plan ist besser als ein perfekter Traum.",
+          "english": "A feasible plan is better than a perfect dream."
+        },
+        {
+          "target": "Der Arbeitsmarkt verändert sich durch neue Technologien.",
+          "english": "The labour market is changing through new technologies."
+        },
+        {
+          "target": "Sie ist eine erfolgreiche und zuverlässige Kollegin.",
+          "english": "She is a successful and reliable colleague."
+        },
+        {
+          "target": "Das Mädchen liest ein kleines Büchlein.",
+          "english": "The girl is reading a little book."
+        },
+        {
+          "target": "Ohne Übung ist Fortschritt unmöglich.",
+          "english": "Without practice progress is impossible."
+        },
+        {
+          "target": "Die Möglichkeit, von zu Hause zu arbeiten, hilft vielen.",
+          "english": "The possibility of working from home helps many people."
+        }
+      ]
+    },
+    "dialogue": [
+      {
+        "speaker": "Ben",
+        "target": "Arbeitslosigkeit, umweltfreundlich, missverstanden — die Zeitung ist voller Monsterwörter.",
+        "spoken": "Arbeitslosigkeit, umweltfreundlich, missverstanden — die Zeitung ist voller Monsterwörter, echt.",
+        "english": "Unemployment, environmentally friendly, misunderstood — the newspaper is full of monster words.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Keine Monster, nur Lego. Arbeits-los-ig-keit: ohne Arbeit, als Zustand.",
+        "spoken": "Keine Monster, nur Lego. Arbeits-los-ig-keit: ohne Arbeit, als Zustand.",
+        "english": "Not monsters, just Lego. Work-less-ness: without work, as a state.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Und umweltfreundlich heißt: freundlich zur Umwelt.",
+        "spoken": "Und umweltfreundlich heißt: freundlich zur Umwelt, klar.",
+        "english": "And environmentally friendly means: friendly to the environment.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Genau. Und bei Komposita liest du von rechts: der Arbeitsmarkt ist ein Markt.",
+        "spoken": "Genau. Und bei Komposita liest du von rechts: der Arbeitsmarkt ist ein Markt.",
+        "english": "Exactly. And with compounds you read from the right: the labour market is a market.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Dann ist die Haustür eine Tür und das Krankenhaus ein Haus.",
+        "spoken": "Dann ist die Haustür 'ne Tür und das Krankenhaus ein Haus.",
+        "english": "Then the front door is a door and the hospital is a house.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Richtig. Das letzte Wort gibt Artikel und Plural.",
+        "spoken": "Richtig. Das letzte Wort gibt Artikel und Plural.",
+        "english": "Right. The last word gives the article and plural.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Und -bar heißt: kann gemacht werden. Machbar, lesbar, trinkbar.",
+        "spoken": "Und -bar heißt: kann gemacht werden. Machbar, lesbar, trinkbar.",
+        "english": "And -bar means: can be done. Feasible, readable, drinkable.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Perfekt. So errätst du in der Prüfung unbekannte Wörter, ohne Panik.",
+        "spoken": "Perfekt. So errätst du in der Prüfung unbekannte Wörter, ohne Panik.",
+        "english": "Perfect. That is how you guess unknown words in the exam, without panic.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Die Möglichkeit, das zu lernen, ist also gar nicht so unmöglich.",
+        "spoken": "Die Möglichkeit, das zu lernen, ist also gar nicht so unmöglich.",
+        "english": "The possibility of learning that is not so impossible then.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Siehst du? Du baust schon selbst Wörter wie ein Berliner.",
+        "spoken": "Siehst du? Du baust schon selbst Wörter wie ein Berliner.",
+        "english": "You see? You are already building words yourself like a Berliner.",
+        "register": "neutral",
+        "examSafe": true
+      }
+    ],
+    "vocabThemes": [
+      "noun suffixes and gender: -ung, -heit/-keit, -schaft, -chen (das), -er/-in, -ismus, -ion",
+      "adjective suffixes: -lich, -ig, -isch, -bar, -los, -voll, -reich, -frei",
+      "prefixes: un-, miss-, ent-, ver-, zer-, wieder-",
+      "compounds read right to left; word families entscheiden/Entscheidung/entscheidend"
+    ],
+    "mission": "Take a newspaper paragraph. Mark ten long words, split each into bricks, guess the meaning from the head word and suffixes, then check with a dictionary. Write three sentences using a word family (verb, noun, adjective) of your choice.",
+    "exercises": [
+      {
+        "type": "mcq",
+        "prompt": "die Arbeitslosigkeit: the head idea is:",
+        "options": [
+          "Arbeit (work) as a state of being without it",
+          "a market",
+          "a person"
+        ],
+        "answer": "Arbeit (work) as a state of being without it",
+        "explanation": "arbeit + los + ig + keit = state of being workless."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Article of das Krankenhaus comes from:",
+        "options": [
+          "krank",
+          "Haus",
+          "the first part"
+        ],
+        "answer": "Haus",
+        "explanation": "Last part of compound gives article/plural."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete with -bar: Dieser Text ist gut ___. (lesen)",
+        "answer": "lesbar",
+        "explanation": "-bar = can be done: lesbar."
+      },
+      {
+        "type": "mcq",
+        "prompt": "unmöglich means:",
+        "options": [
+          "very possible",
+          "impossible",
+          "possibly"
+        ],
+        "answer": "impossible",
+        "explanation": "un- negates: unmöglich."
+      },
+      {
+        "type": "order",
+        "prompt": "Put in order: ist / Die / schwierig / Entscheidung / gewesen",
+        "answer": "Die Entscheidung ist schwierig gewesen.",
+        "explanation": "-ung noun as subject."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Which suffix makes a quality noun (die …)?",
+        "options": [
+          "-chen",
+          "-heit",
+          "-er"
+        ],
+        "answer": "-heit",
+        "explanation": "-heit/-keit = quality: die Freiheit."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Ohne Arbeit ist er arbeits___ .",
+        "answer": "los",
+        "explanation": "-los = without: arbeitslos."
+      },
+      {
+        "type": "nativeChoice",
+        "prompt": "Natural paraphrase in an exam text:",
+        "options": [
+          "Die Entscheidung war nicht leicht.",
+          "Die Entscheiden war nicht leicht.",
+          "Das Entscheidig war nicht leicht."
+        ],
+        "answer": "Die Entscheidung war nicht leicht.",
+        "explanation": "entscheiden → die Entscheidung."
+      },
+      {
+        "type": "mcq",
+        "prompt": "missverstehen means:",
+        "options": [
+          "to understand well",
+          "to misunderstand",
+          "to understand again"
+        ],
+        "answer": "to misunderstand",
+        "explanation": "miss- = wrongly."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Das ___ liest ein Buch. (Mädchen, diminutive article)",
+        "answer": "Mädchen",
+        "explanation": "-chen is always das: das Mädchen."
+      }
+    ]
+  },
+  {
+    "slug": "de-b2-32-review-mock",
+    "level": "B2",
+    "title": "B2 review and Goethe B2 mock preparation",
+    "canDo": "I can handle the Goethe B2 modules: argue in writing, summarise reports, discuss pros and cons, and present a topic with passive, Konjunktiv and precise connectors.",
+    "story": "Lena registers for the Goethe B2 exam in Berlin; Ben builds her a mock weekend: a forum post, a complaint letter, a presentation about remote work — and a lot of coffee. This unit pulls the whole B2 course together.",
+    "grammar": {
+      "title": "B2 review: Passiv, Konjunktiv I/II, Nominalstil, connectors — exam strategy",
+      "plainEnglish": "B2 is where German stops being about survival and starts being about argument. Your toolkit from this level: Passiv in all tenses with modals (wurde geprüft, ist geprüft worden, muss geprüft werden); Konjunktiv II past for regrets and hypotheses (hätte … sollen, wäre … gewesen); Konjunktiv I for reporting (er sei, sie habe, man müsse); Nominalstil and Partizipialattribute for formal density (nach Prüfung der Unterlagen, die eingereichten Anträge); extended infinitives (um … zu, ohne … zu, statt … zu); verb-second connectors (trotzdem, deshalb, außerdem, dennoch, folglich); da-/wo-compounds (darauf, wovon, darüber hinaus); and Wortbildung to decode unknown words. Goethe B2 Schreiben: a forum contribution arguing a position and a formal message — structure with einerseits/andererseits, außerdem, trotzdem, folglich, and one passive and one Konjunktiv sentence. Sprechen: present a topic, then discuss pros and cons — Es kommt darauf an, Im Gegensatz dazu, Darauf möchte ich eingehen. The cliff bridge: examiners do not want perfect German; they want visible B2 structures used correctly. Five safe structures, used cleanly, beat twenty risky ones.",
+      "examples": [
+        {
+          "target": "Einerseits spart Homeoffice Zeit, andererseits fehlt der Kontakt zu Kollegen.",
+          "english": "On the one hand home office saves time, on the other hand contact with colleagues is missing."
+        },
+        {
+          "target": "Die Ergebnisse wurden gestern veröffentlicht und werden nun diskutiert.",
+          "english": "The results were published yesterday and are now being discussed."
+        },
+        {
+          "target": "Wenn ich mehr Zeit gehabt hätte, hätte ich mich besser vorbereitet.",
+          "english": "If I had had more time, I would have prepared better."
+        },
+        {
+          "target": "Der Bericht sagt, die Zahl der Bewerbungen sei gestiegen.",
+          "english": "The report says the number of applications has risen."
+        },
+        {
+          "target": "Nach Prüfung aller Argumente komme ich zu folgendem Schluss.",
+          "english": "After examining all arguments I come to the following conclusion."
+        },
+        {
+          "target": "Trotzdem sollte man die Nachteile nicht vergessen.",
+          "english": "Nevertheless one should not forget the disadvantages."
+        },
+        {
+          "target": "Darüber hinaus spielt die Kostenfrage eine wichtige Rolle.",
+          "english": "Moreover the question of costs plays an important role."
+        },
+        {
+          "target": "Es kommt darauf an, wie die Firma die Arbeit organisiert.",
+          "english": "It depends on how the company organises the work."
+        },
+        {
+          "target": "Um die Prüfung zu bestehen, muss man regelmäßig üben.",
+          "english": "In order to pass the exam, one must practise regularly."
+        },
+        {
+          "target": "Folglich ist eine gute Vorbereitung entscheidend.",
+          "english": "Consequently good preparation is decisive."
+        }
+      ]
+    },
+    "dialogue": [
+      {
+        "speaker": "Lena",
+        "target": "Am Samstag mache ich eine komplette B2-Probeprüfung, Ben.",
+        "spoken": "Am Samstag mach' ich 'ne komplette B2-Probeprüfung, Ben.",
+        "english": "On Saturday I am doing a complete B2 mock exam, Ben.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Dann schreibe ich dir einen Forumsbeitrag und du argumentierst dagegen.",
+        "spoken": "Dann schreib' ich dir einen Forumsbeitrag und du argumentierst dagegen.",
+        "english": "Then I will write you a forum post and you argue against it.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Einverstanden. Einerseits bin ich nervös, andererseits habe ich viel geübt.",
+        "spoken": "Einverstanden. Einerseits bin ich nervös, andererseits hab' ich viel geübt.",
+        "english": "Agreed. On the one hand I am nervous, on the other hand I have practised a lot.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Wenn du die Strukturen sicher kannst, wird die Prüfung bestanden.",
+        "spoken": "Wenn du die Strukturen sicher kannst, wird die Prüfung bestanden, klar.",
+        "english": "If you know the structures securely, the exam will be passed.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Passiv, Konjunktiv, Konnektoren — darauf kommt es an.",
+        "spoken": "Passiv, Konjunktiv, Konnektoren — darauf kommt es an.",
+        "english": "Passive, subjunctive, connectors — that is what matters.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Und im Sprechen präsentierst du dein Thema, ohne auf die Notizen zu schauen.",
+        "spoken": "Und im Sprechen präsentierst du dein Thema, ohne auf die Notizen zu schauen.",
+        "english": "And in speaking you present your topic without looking at the notes.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Trotzdem nehme ich Stichpunkte mit. Das ist erlaubt.",
+        "spoken": "Trotzdem nehm' ich Stichpunkte mit. Das ist erlaubt.",
+        "english": "Nevertheless I will take bullet points with me. That is allowed.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Die Prüferin wird sagen, deine Argumentation sei klar gewesen.",
+        "spoken": "Die Prüferin wird sagen, deine Argumentation sei klar gewesen.",
+        "english": "The examiner will say your argumentation was clear.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Hoffentlich. Nach Prüfung aller meiner Fehler übe ich noch einmal gezielt.",
+        "spoken": "Hoffentlich. Nach Prüfung aller meiner Fehler üb' ich noch mal gezielt.",
+        "english": "Hopefully. After examining all my mistakes I will practise once more in a targeted way.",
+        "register": "neutral",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Folglich gibt es jetzt Kaffee. Darüber hinaus: Du schaffst das, Lena.",
+        "spoken": "Folglich gibt's jetzt Kaffee. Darüber hinaus: Du schaffst das, Lena.",
+        "english": "Consequently there is coffee now. Moreover: you can do this, Lena.",
+        "register": "casual",
+        "examSafe": true
+      }
+    ],
+    "vocabThemes": [
+      "exam modules: Lesen, Hören, Schreiben (Forum + formal message), Sprechen (presentation + discussion)",
+      "argument structure: einerseits/andererseits, außerdem, trotzdem, folglich, darüber hinaus",
+      "safe B2 structures: one passive, one Konjunktiv II past, one Konjunktiv I report per text",
+      "presentation phrases: Darauf möchte ich eingehen, Es kommt darauf an, Im Gegensatz dazu"
+    ],
+    "mission": "Do a full mock: write a forum post (150 words) arguing for or against remote work using einerseits/andererseits, außerdem, trotzdem and one passive; then present the same topic aloud for three minutes and summarise one news statement in Konjunktiv I.",
+    "exercises": [
+      {
+        "type": "mcq",
+        "prompt": "Choose: Die Ergebnisse ___ gestern veröffentlicht.",
+        "options": [
+          "wurden",
+          "sind geworden",
+          "haben"
+        ],
+        "answer": "wurden",
+        "explanation": "Präteritum passive in a report."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Choose: Der Bericht sagt, die Zahl ___ gestiegen.",
+        "options": [
+          "sei",
+          "ist gewesen",
+          "wäre gewesen"
+        ],
+        "answer": "sei",
+        "explanation": "Konjunktiv I report: sei gestiegen."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Wenn ich Zeit gehabt ___, hätte ich mehr geübt.",
+        "answer": "hätte",
+        "explanation": "hätte … gehabt, hätte … geübt."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Best connector to add an argument:",
+        "options": [
+          "trotzdem",
+          "außerdem",
+          "statt"
+        ],
+        "answer": "außerdem",
+        "explanation": "außerdem adds a further argument."
+      },
+      {
+        "type": "order",
+        "prompt": "Put in order: darauf / Es / an / kommt / , / organisiert / wie / die Firma / die Arbeit",
+        "answer": "Es kommt darauf an, wie die Firma die Arbeit organisiert.",
+        "explanation": "es kommt darauf an + W-clause."
+      },
+      {
+        "type": "mcq",
+        "prompt": "'Nach Prüfung aller Argumente' is an example of:",
+        "options": [
+          "Nominalstil",
+          "Konjunktiv I",
+          "Passiv"
+        ],
+        "answer": "Nominalstil",
+        "explanation": "prüfen → die Prüfung + Genitiv."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Um die Prüfung zu ___, muss man üben. (bestehen)",
+        "answer": "bestehen",
+        "explanation": "um … zu bestehen."
+      },
+      {
+        "type": "nativeChoice",
+        "prompt": "Strong B2 presentation opening:",
+        "options": [
+          "Darauf möchte ich heute eingehen: die Zukunft der Arbeit.",
+          "Ich spreche heute mal so über Arbeit, ne.",
+          "Heute Arbeit ist mein Thema und so."
+        ],
+        "answer": "Darauf möchte ich heute eingehen: die Zukunft der Arbeit.",
+        "explanation": "darauf eingehen structures a presentation."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Choose: Trotzdem ___ man die Nachteile nicht vergessen.",
+        "options": [
+          "sollte",
+          "man sollte",
+          "sollte man"
+        ],
+        "answer": "sollte",
+        "explanation": "trotzdem + verb second: Trotzdem sollte man …"
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Folglich ist eine gute Vorbereitung ___ . (entscheidend)",
+        "answer": "entscheidend",
+        "explanation": "folglich + verb-second conclusion."
+      }
+    ]
+  }
+]

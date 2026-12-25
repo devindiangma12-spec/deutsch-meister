@@ -12,7 +12,7 @@ export async function GET(req: Request) {
   const url = new URL(req.url);
   const lang: LangCode = url.searchParams.get("lang") === "fr" ? "fr" : "de";
   const lv = url.searchParams.get("level");
-  const level: MockLevel = lv === "B1" ? "B1" : lv === "A2" ? "A2" : "A1";
+  const level: MockLevel = (["A1","A2","B1","B2","C1","C2"].includes(lv ?? "") ? lv : "A1") as MockLevel;
   const rawSeed = Number(url.searchParams.get("seed") ?? 1);
   const seed = Number.isFinite(rawSeed) ? Math.min(999999, Math.max(1, Math.floor(rawSeed))) : 1;
   return NextResponse.json({ paper: buildMock(lang, level, seed) });

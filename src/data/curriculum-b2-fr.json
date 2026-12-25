@@ -1,0 +1,1945 @@
+[
+ {
+  "slug": "fr-b2-25-subjunctive-past-work",
+  "level": "B2",
+  "title": "Judging what already happened: subjunctive past and tense agreement",
+  "canDo": "I can express doubt, emotion and judgement about completed actions, and choose subjunctive present or past correctly after past main verbs.",
+  "story": "In Lyon, Léa has just been promoted to project lead. Her manager is surprised that the client signed so quickly, and Lucas doubts that the team really finished everything before the deadline.",
+  "grammar": {
+   "title": "Subjonctif passé + concordance des temps",
+   "plainEnglish": "At B1 the subjunctive was about the present or future: Il faut que tu viennes. At B2 you also judge actions that are already finished: Je suis contente que tu sois venu (I am glad that you came). Form: subjunctive of avoir/être (que j'aie, que tu sois, qu'elle ait, que nous ayons) + past participle, with être-verbs and reflexives keeping être and agreement: bien qu'elle soit partie, avant qu'ils se soient levés. Choose by time, not by mood alone: if the subordinate action is completed before the main-clause moment, use subjonctif passé; if it is simultaneous or later, use subjonctif présent: Je doute qu'il vienne demain (later) vs Je doute qu'il soit venu hier (already done). Concordance: after a past main verb, spoken French keeps the same contrast — J'étais contente qu'il soit venu / qu'il vienne le lendemain — you do not need the literary imperfect subjunctive in modern speech. Cliff bridge 1: after verbs of certainty in the affirmative there is no subjunctive, even in the past: Je sais qu'il est venu, Il est certain qu'elle a réussi; negation or questioning can bring doubt back: Je ne crois pas qu'il soit venu. Cliff bridge 2: espérer que takes the indicative (J'espère qu'il viendra / qu'il est venu), unlike souhaiter que + subjunctive. Cliff bridge 3: après que takes the indicative in careful French (après qu'il est parti), while avant que takes the subjunctive (avant qu'il parte / soit parti) — the classic exam trap. In speech ne often drops (je crois pas qu'il soit venu) but DELF writing keeps full negation.",
+   "examples": [
+    {
+     "target": "Je suis ravie que le client ait signé le contrat hier.",
+     "english": "I am delighted that the client signed the contract yesterday."
+    },
+    {
+     "target": "Bien qu'elle soit arrivée en retard, la réunion a commencé à l'heure.",
+     "english": "Although she arrived late, the meeting started on time."
+    },
+    {
+     "target": "Je doute qu'ils aient terminé le rapport avant vendredi.",
+     "english": "I doubt that they finished the report before Friday."
+    },
+    {
+     "target": "Il est possible que nous ayons fait une erreur de calcul.",
+     "english": "It is possible that we made a calculation error."
+    },
+    {
+     "target": "Elle était surprise que tu aies accepté ce poste.",
+     "english": "She was surprised that you accepted this job."
+    },
+    {
+     "target": "Avant que le directeur soit parti, nous avons posé nos questions.",
+     "english": "Before the director had left, we asked our questions."
+    },
+    {
+     "target": "Je ne crois pas qu'il ait compris le problème.",
+     "english": "I do not think he understood the problem."
+    },
+    {
+     "target": "J'espère qu'elle a reçu mon message.",
+     "english": "I hope she received my message. (indicative after espérer)"
+    },
+    {
+     "target": "Après qu'il est parti, nous avons rangé la salle.",
+     "english": "After he left, we tidied the room. (indicative after après que)"
+    },
+    {
+     "target": "C'est dommage que vous n'ayez pas pu venir.",
+     "english": "It is a shame that you could not come."
+    }
+   ]
+  },
+  "dialogue": [
+   {
+    "speaker": "Lucas",
+    "target": "Alors, cette promotion, tu es contente que le client ait signé aussi vite ?",
+    "spoken": "Alors, cette promo, t'es contente que le client ait signé aussi vite ?",
+    "english": "So, this promotion — are you glad the client signed so quickly?",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Léa",
+    "target": "Oui, mais je doute que l'équipe ait vraiment tout terminé à temps.",
+    "spoken": "Ouais, mais je doute que l'équipe ait vraiment tout fini à temps, en fait.",
+    "english": "Yes, but I doubt the team really finished everything on time.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Lucas",
+    "target": "Pourtant, ton manager semblait surpris que vous ayez livré avant l'échéance.",
+    "spoken": "Pourtant, ton manager avait l'air surpris que vous ayez livré avant la deadline, du coup.",
+    "english": "Yet your manager seemed surprised that you delivered before the deadline.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Léa",
+    "target": "Bien que nous soyons arrivés tôt, il restait encore des erreurs.",
+    "spoken": "Bien qu'on soit arrivés tôt, il restait encore des erreurs, bref.",
+    "english": "Although we arrived early, there were still mistakes.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Lucas",
+    "target": "Tu ne crois pas que Nadia ait relu le document ?",
+    "spoken": "Tu crois pas que Nadia ait relu le doc ?",
+    "english": "You don't think Nadia proofread the document?",
+    "register": "casual",
+    "examSafe": false
+   },
+   {
+    "speaker": "Léa",
+    "target": "Si, mais je regrette que personne ne m'ait prévenue du retard.",
+    "spoken": "Si, mais je regrette que personne m'ait prévenue du retard, quoi.",
+    "english": "Yes, but I regret that nobody warned me about the delay.",
+    "register": "casual",
+    "examSafe": false
+   },
+   {
+    "speaker": "Lucas",
+    "target": "C'est dommage que tu n'aies pas pu prendre de vacances.",
+    "spoken": "C'est dommage que t'aies pas pu prendre de vacances.",
+    "english": "It's a shame you couldn't take a holiday.",
+    "register": "casual",
+    "examSafe": false
+   },
+   {
+    "speaker": "Léa",
+    "target": "Après que le contrat a été signé, je me suis sentie soulagée.",
+    "spoken": "Après que le contrat a été signé, je me suis sentie soulagée, en fait.",
+    "english": "After the contract was signed, I felt relieved.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Lucas",
+    "target": "J'espère que la direction a compris ton travail.",
+    "spoken": "J'espère que la direction a compris ton travail, au moins.",
+    "english": "I hope management understood your work.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Léa",
+    "target": "Moi aussi. Il est possible qu'ils aient enfin vu l'effort de l'équipe.",
+    "spoken": "Moi aussi. C'est possible qu'ils aient enfin vu l'effort de l'équipe.",
+    "english": "Me too. It is possible they finally saw the team's effort.",
+    "register": "casual",
+    "examSafe": true
+   }
+  ],
+  "vocabThemes": [
+   "promotion: une promotion, un poste, une échéance, livrer, signer",
+   "judgement: je suis ravi que, je doute que, c'est dommage que, je regrette que",
+   "completed action: ait signé, soit partie, ayons fait, se soient levés",
+   "traps: espérer que + indicatif, après que + indicatif, avant que + subjonctif",
+   "work feelings: soulagé, surpris, déçu, fier"
+  ],
+  "mission": "Tell a colleague about a finished project for two minutes: use je suis content(e) que, je doute que, bien que and c'est dommage que with the subjunctive past, then contrast one espérer que + indicative sentence.",
+  "exercises": [
+   {
+    "type": "mcq",
+    "prompt": "Je suis contente que tu ___ hier. (venir)",
+    "options": [
+     "viens",
+     "sois venu",
+     "viendras"
+    ],
+    "answer": "sois venu",
+    "explanation": "Completed action after emotion: subjonctif passé, être + venu."
+   },
+   {
+    "type": "fill",
+    "prompt": "Complete: Je doute qu'ils ___ terminé le rapport. (avoir, subjonctif)",
+    "answer": "aient",
+    "explanation": "Subjunctive of avoir: qu'ils aient + terminé."
+   },
+   {
+    "type": "mcq",
+    "prompt": "'I hope she received it' =",
+    "options": [
+     "J'espère qu'elle ait reçu.",
+     "J'espère qu'elle a reçu.",
+     "Je souhaite qu'elle a reçu."
+    ],
+    "answer": "J'espère qu'elle a reçu.",
+    "explanation": "Espérer que takes the indicative."
+   },
+   {
+    "type": "fill",
+    "prompt": "Complete: Bien qu'elle ___ partie tôt, elle a tout fini. (être, subjonctif)",
+    "answer": "soit",
+    "explanation": "Bien que + subjonctif passé: qu'elle soit partie."
+   },
+   {
+    "type": "order",
+    "prompt": "Put in order: signé / ait / le / client / que / je / doute",
+    "options": [
+     "signé",
+     "ait",
+     "le",
+     "client",
+     "que",
+     "je",
+     "doute"
+    ],
+    "answer": "Je doute que le client ait signé.",
+    "explanation": "Main clause + que + subject + ait + participle."
+   },
+   {
+    "type": "nativeChoice",
+    "prompt": "Léa says: « Je crois pas qu'il soit venu. » She means:",
+    "options": [
+     "She is sure he came.",
+     "She does not think he came.",
+     "She hopes he will come."
+    ],
+    "answer": "She does not think he came.",
+    "explanation": "Ne-drop: je (ne) crois pas que + subjonctif passé."
+   },
+   {
+    "type": "mcq",
+    "prompt": "Après qu'il ___ , nous sommes partis.",
+    "options": [
+     "soit parti",
+     "est parti",
+     "parte"
+    ],
+    "answer": "est parti",
+    "explanation": "Après que takes the indicative in careful French."
+   },
+   {
+    "type": "fill",
+    "prompt": "Complete: C'est dommage que vous n'___ pas pu venir. (avoir)",
+    "answer": "ayez",
+    "explanation": "Que vous ayez + pu; negation wraps the helper."
+   },
+   {
+    "type": "register",
+    "prompt": "Which sentence is exam-safe in DELF writing?",
+    "options": [
+     "Je crois pas qu'il soit venu.",
+     "Je ne crois pas qu'il soit venu.",
+     "Moi, je crois pas, bref."
+    ],
+    "answer": "Je ne crois pas qu'il soit venu.",
+    "explanation": "Full ne...pas in writing; ne-drop is spoken only."
+   },
+   {
+    "type": "mcq",
+    "prompt": "Je doute qu'il ___ demain.",
+    "options": [
+     "soit venu hier",
+     "vienne",
+     "était venu"
+    ],
+    "answer": "vienne",
+    "explanation": "Future action: subjonctif présent, not passé."
+   }
+  ]
+ },
+ {
+  "slug": "fr-b2-26-conditional-past-regrets",
+  "level": "B2",
+  "title": "Regrets and reproaches: what would have happened",
+  "canDo": "I can talk about unreal past outcomes, express regret and gentle reproach, and report what someone supposedly did.",
+  "story": "Lucas missed a job interview in Lyon because his tram was cancelled. Léa helps him see what he could have done, without blaming him too harshly.",
+  "grammar": {
+   "title": "Conditionnel passé: regrets, reproches, information non confirmée",
+   "plainEnglish": "The conditionnel passé talks about a past that did not happen: J'aurais aimé venir (I would have liked to come), Tu aurais dû appeler (You should have called). Form: conditional of avoir/être (j'aurais, tu serais, nous aurions) + past participle, être-verbs agreeing: Elle serait venue. Three big uses. 1) Regret and wish about the past: J'aurais voulu étudier à l'étranger. 2) Reproach or advice after the fact: Tu aurais pu prévenir, Il n'aurait pas fallu attendre — note falloir is impersonal: il aurait fallu + infinitive. 3) Unconfirmed information, the language of news: Le ministre aurait démissionné (The minister reportedly resigned) — the speaker does not guarantee it; this is very B2 and very French journalism. Cliff bridge 1: devoir changes meaning with tense — tu devrais (you should, now) vs tu aurais dû (you should have, too late). Cliff bridge 2: pouvoir — tu pourrais m'aider ? (polite request now) vs tu aurais pu m'aider (you could have helped, reproach). Cliff bridge 3: do not use conditionnel passé after si in the si-clause itself: Si tu avais appelé, je serais venu — si + plus-que-parfait, result in conditionnel passé (next unit). In speech you will hear j'aurais dû pronounced fast and ne dropped (t'aurais pas dû), but writing keeps ne...pas around the helper: Tu n'aurais pas dû attendre.",
+   "examples": [
+    {
+     "target": "J'aurais aimé accepter ce poste à Lyon.",
+     "english": "I would have liked to accept this job in Lyon."
+    },
+    {
+     "target": "Tu aurais dû prévenir ton manager plus tôt.",
+     "english": "You should have warned your manager earlier."
+    },
+    {
+     "target": "Elle serait venue si elle avait eu le temps.",
+     "english": "She would have come if she had had time."
+    },
+    {
+     "target": "Il aurait fallu réserver les billets hier.",
+     "english": "We/you should have booked the tickets yesterday. (it would have been necessary)"
+    },
+    {
+     "target": "Tu aurais pu m'aider à préparer l'entretien.",
+     "english": "You could have helped me prepare for the interview."
+    },
+    {
+     "target": "Le directeur aurait déjà pris sa décision.",
+     "english": "The director has reportedly already made his decision. (unconfirmed)"
+    },
+    {
+     "target": "Nous aurions préféré un appartement plus calme.",
+     "english": "We would have preferred a quieter flat."
+    },
+    {
+     "target": "Vous n'auriez pas dû signer sans relire.",
+     "english": "You should not have signed without rereading."
+    },
+    {
+     "target": "J'aurais voulu te le dire en personne.",
+     "english": "I would have liked to tell you in person."
+    },
+    {
+     "target": "Ils seraient partis plus tôt avec un meilleur plan.",
+     "english": "They would have left earlier with a better plan."
+    }
+   ]
+  },
+  "dialogue": [
+   {
+    "speaker": "Lucas",
+    "target": "J'ai raté mon entretien parce que le tram a été annulé.",
+    "spoken": "J'ai raté mon entretien parce que le tram a été annulé, du coup.",
+    "english": "I missed my interview because the tram was cancelled.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Léa",
+    "target": "Tu aurais dû partir plus tôt, ou appeler l'entreprise.",
+    "spoken": "T'aurais dû partir plus tôt, ou appeler la boîte, en fait.",
+    "english": "You should have left earlier, or called the company.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Lucas",
+    "target": "Je sais. J'aurais voulu arriver à l'heure, évidemment.",
+    "spoken": "Je sais. J'aurais voulu arriver à l'heure, évidemment.",
+    "english": "I know. I would have liked to arrive on time, obviously.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Léa",
+    "target": "Tu aurais pu prendre un taxi dès l'annonce du retard.",
+    "spoken": "T'aurais pu prendre un taxi dès qu'ils ont annoncé le retard.",
+    "english": "You could have taken a taxi as soon as the delay was announced.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Lucas",
+    "target": "Il aurait fallu que je vérifie les horaires la veille.",
+    "spoken": "Il aurait fallu que je vérifie les horaires la veille, bref.",
+    "english": "I should have checked the timetable the day before.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Léa",
+    "target": "Ne te blâme pas trop : tu n'aurais pas pu prévoir la panne.",
+    "spoken": "Te blâme pas trop : t'aurais pas pu prévoir la panne.",
+    "english": "Don't blame yourself too much: you couldn't have predicted the breakdown.",
+    "register": "casual",
+    "examSafe": false
+   },
+   {
+    "speaker": "Lucas",
+    "target": "Le recruteur aurait déjà choisi un autre candidat, paraît-il.",
+    "spoken": "Le recruteur aurait déjà choisi un autre candidat, paraît-il.",
+    "english": "The recruiter has reportedly already chosen another candidate.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Léa",
+    "target": "Ce n'est pas confirmé. Tu aurais intérêt à envoyer un message d'excuses.",
+    "spoken": "C'est pas confirmé. T'aurais intérêt à envoyer un message d'excuses.",
+    "english": "That is not confirmed. You would do well to send an apology message.",
+    "register": "casual",
+    "examSafe": false
+   },
+   {
+    "speaker": "Lucas",
+    "target": "Tu as raison. J'aurais préféré le faire tout de suite.",
+    "spoken": "T'as raison. J'aurais préféré le faire tout de suite, moi.",
+    "english": "You're right. I would have preferred to do it straight away.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Léa",
+    "target": "Fais-le maintenant, et la prochaine fois, pars avec une marge.",
+    "spoken": "Fais-le maintenant, et la prochaine fois, pars avec une marge, quoi.",
+    "english": "Do it now, and next time leave with some margin.",
+    "register": "casual",
+    "examSafe": true
+   }
+  ],
+  "vocabThemes": [
+   "regret: j'aurais aimé, j'aurais voulu, j'aurais préféré",
+   "reproach: tu aurais dû, tu aurais pu, il aurait fallu",
+   "unconfirmed news: aurait démissionné, paraît-il, selon la presse",
+   "interview: un entretien, un recruteur, un candidat, s'excuser",
+   "transport trouble: annulé, une panne, un retard, une marge"
+  ],
+  "mission": "Describe a missed opportunity for two minutes: one regret (j'aurais aimé), one reproach to yourself (j'aurais dû), one alternative (j'aurais pu) and one unconfirmed rumour (il aurait...), then say what you will do next time.",
+  "exercises": [
+   {
+    "type": "mcq",
+    "prompt": "Tu ___ prévenir ton manager. (devoir, regret about the past)",
+    "options": [
+     "devrais hier",
+     "aurais dû",
+     "dois demain"
+    ],
+    "answer": "aurais dû",
+    "explanation": "Should have: conditionnel passé of devoir."
+   },
+   {
+    "type": "fill",
+    "prompt": "Complete: Elle ___ venue si elle avait eu le temps. (être, conditionnel)",
+    "answer": "serait",
+    "explanation": "Être-verb: elle serait venue."
+   },
+   {
+    "type": "mcq",
+    "prompt": "'The minister reportedly resigned' =",
+    "options": [
+     "Le ministre a démissionné, c'est sûr.",
+     "Le ministre aurait démissionné.",
+     "Le ministre démissionnera hier."
+    ],
+    "answer": "Le ministre aurait démissionné.",
+    "explanation": "Conditionnel passé = unconfirmed information."
+   },
+   {
+    "type": "fill",
+    "prompt": "Complete: Il ___ fallu réserver hier. (avoir, conditionnel)",
+    "answer": "aurait",
+    "explanation": "Impersonal: il aurait fallu + infinitive."
+   },
+   {
+    "type": "order",
+    "prompt": "Put in order: dû / aurais / tu / appeler",
+    "options": [
+     "dû",
+     "aurais",
+     "tu",
+     "appeler"
+    ],
+    "answer": "Tu aurais dû appeler.",
+    "explanation": "Subject + aurais + dû + infinitive."
+   },
+   {
+    "type": "nativeChoice",
+    "prompt": "Léa says: « T'aurais pas dû attendre. » She means:",
+    "options": [
+     "You must not wait tomorrow.",
+     "You should not have waited.",
+     "You did not have to wait."
+    ],
+    "answer": "You should not have waited.",
+    "explanation": "Ne-drop + conditionnel passé of devoir."
+   },
+   {
+    "type": "mcq",
+    "prompt": "Polite request now: Tu ___ m'aider, s'il te plaît ?",
+    "options": [
+     "aurais pu hier",
+     "pourrais",
+     "avais pu"
+    ],
+    "answer": "pourrais",
+    "explanation": "Present conditional for a polite request now."
+   },
+   {
+    "type": "fill",
+    "prompt": "Complete: Nous ___ préféré un quartier calme. (avoir, conditionnel)",
+    "answer": "aurions",
+    "explanation": "Nous aurions préféré."
+   },
+   {
+    "type": "register",
+    "prompt": "Which sentence is exam-safe in DELF writing?",
+    "options": [
+     "T'aurais pas dû signer.",
+     "Tu n'aurais pas dû signer.",
+     "Fallait pas signer, bref."
+    ],
+    "answer": "Tu n'aurais pas dû signer.",
+    "explanation": "Full forms and ne...pas in writing."
+   },
+   {
+    "type": "mcq",
+    "prompt": "J'aurais voulu ___ à l'étranger.",
+    "options": [
+     "étudier",
+     "étudié hier demain",
+     "étudiais"
+    ],
+    "answer": "étudier",
+    "explanation": "J'aurais voulu + infinitive."
+   }
+  ]
+ },
+ {
+  "slug": "fr-b2-27-hypotheses-past",
+  "level": "B2",
+  "title": "Imagining another past: si + plus-que-parfait",
+  "canDo": "I can build unreal past hypotheses, mix past causes with present results, and argue about choices I did not make.",
+  "story": "Léa wonders whether she should have accepted a job in Paris instead of staying in Lyon. Lucas helps her test each 'what if' without rewriting her whole life.",
+  "grammar": {
+   "title": "Hypothèses irréelles: si + plus-que-parfait → conditionnel passé (et hypothèses mixtes)",
+   "plainEnglish": "The hypothesis ladder now has three floors. Real possibility: Si tu appelles, je répondrai (si + présent → futur). Unreal present: Si j'avais le temps, je voyagerais (si + imparfait → conditionnel présent). Unreal past: Si tu avais appelé, je serais venu (si + plus-que-parfait → conditionnel passé) — it did not happen, and it is too late. Mixed hypotheses are the B2 signature: past cause, present result — Si j'avais accepté ce poste à Paris, je vivrais là-bas aujourd'hui (si + plus-que-parfait → conditionnel présent, signalled by aujourd'hui / maintenant); or present trait, past result — Si j'étais plus courageuse, j'aurais osé postuler (si + imparfait → conditionnel passé). Cliff bridge 1: never put the conditional inside the si-clause: not 'si j'aurais su' in careful French, but si j'avais su. The famous song title 'Si j'avais su' is your anchor. Cliff bridge 2: au cas où takes the conditional, not si: Au cas où tu changerais d'avis, appelle-moi; in the past, Au cas où tu aurais changé d'avis... Cliff bridge 3: même si keeps the indicative: Même si tu avais appelé, je n'aurais pas pu venir — même si + plus-que-parfait is fine because même si is not the hypothesis si. Alternatives for style: sans + noun/infinitive (Sans ton aide, je n'aurais pas réussi), à condition que + subjunctive. In speech, si + il contracts: s'il avait su; ne drops in the result clause (je serais pas venu) but writing keeps it.",
+   "examples": [
+    {
+     "target": "Si j'avais su, je serais parti plus tôt.",
+     "english": "If I had known, I would have left earlier."
+    },
+    {
+     "target": "Si tu avais réservé, nous aurions eu des places.",
+     "english": "If you had booked, we would have had seats."
+    },
+    {
+     "target": "Si elle avait accepté le poste, elle vivrait à Paris aujourd'hui.",
+     "english": "If she had accepted the job, she would live in Paris today. (mixed)"
+    },
+    {
+     "target": "Si j'étais plus patient, j'aurais écouté jusqu'au bout.",
+     "english": "If I were more patient, I would have listened to the end. (mixed)"
+    },
+    {
+     "target": "Même si tu avais appelé, je n'aurais pas pu venir.",
+     "english": "Even if you had called, I could not have come."
+    },
+    {
+     "target": "Sans ton aide, je n'aurais jamais terminé.",
+     "english": "Without your help, I would never have finished."
+    },
+    {
+     "target": "Au cas où tu changerais d'avis, écris-moi.",
+     "english": "In case you change your mind, write to me."
+    },
+    {
+     "target": "S'il avait plu, le match aurait été annulé.",
+     "english": "If it had rained, the match would have been cancelled."
+    },
+    {
+     "target": "Si nous avions économisé, nous aurions acheté l'appartement.",
+     "english": "If we had saved, we would have bought the flat."
+    },
+    {
+     "target": "À condition que tu sois d'accord, nous signerons demain.",
+     "english": "Provided you agree, we will sign tomorrow."
+    }
+   ]
+  },
+  "dialogue": [
+   {
+    "speaker": "Léa",
+    "target": "Parfois, je me demande si j'aurais dû accepter le poste à Paris.",
+    "spoken": "Parfois, je me demande si j'aurais dû accepter le poste à Paris, en fait.",
+    "english": "Sometimes I wonder if I should have accepted the job in Paris.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Lucas",
+    "target": "Si tu avais accepté, tu vivrais là-bas aujourd'hui.",
+    "spoken": "Si t'avais accepté, tu vivrais là-bas aujourd'hui, du coup.",
+    "english": "If you had accepted, you would live there today.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Léa",
+    "target": "C'est vrai. Et si j'étais partie, je n'aurais pas rencontré mon équipe actuelle.",
+    "spoken": "C'est vrai. Et si j'étais partie, j'aurais pas rencontré mon équipe actuelle.",
+    "english": "True. And if I had left, I would not have met my current team.",
+    "register": "casual",
+    "examSafe": false
+   },
+   {
+    "speaker": "Lucas",
+    "target": "Même si le salaire avait été meilleur, le loyer t'aurait coûté cher.",
+    "spoken": "Même si le salaire avait été meilleur, le loyer t'aurait coûté cher, quoi.",
+    "english": "Even if the salary had been better, the rent would have cost you a lot.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Léa",
+    "target": "Sans le soutien de mes collègues, je n'aurais pas progressé aussi vite.",
+    "spoken": "Sans le soutien de mes collègues, j'aurais pas progressé aussi vite.",
+    "english": "Without my colleagues' support, I would not have progressed so fast.",
+    "register": "casual",
+    "examSafe": false
+   },
+   {
+    "speaker": "Lucas",
+    "target": "Si j'avais su que Lyon te convenait autant, je ne t'aurais pas poussée vers Paris.",
+    "spoken": "Si j'avais su que Lyon te convenait autant, je t'aurais pas poussée vers Paris.",
+    "english": "If I had known Lyon suited you so much, I wouldn't have pushed you towards Paris.",
+    "register": "casual",
+    "examSafe": false
+   },
+   {
+    "speaker": "Léa",
+    "target": "Au cas où une autre offre arriverait, je réfléchirais autrement.",
+    "spoken": "Au cas où une autre offre arriverait, je réfléchirais autrement, bref.",
+    "english": "In case another offer came, I would think differently.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Lucas",
+    "target": "À condition que le poste te plaise vraiment, bien sûr.",
+    "spoken": "À condition que le poste te plaise vraiment, bien sûr.",
+    "english": "Provided the job really appeals to you, of course.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Léa",
+    "target": "Exactement. Si je n'avais pas écouté mon instinct, je serais malheureuse.",
+    "spoken": "Exactement. Si j'avais pas écouté mon instinct, je serais malheureuse.",
+    "english": "Exactly. If I hadn't listened to my instinct, I would be unhappy.",
+    "register": "casual",
+    "examSafe": false
+   },
+   {
+    "speaker": "Lucas",
+    "target": "Alors tu as bien choisi, même si le chemin a été long.",
+    "spoken": "Alors t'as bien choisi, même si le chemin a été long.",
+    "english": "So you chose well, even if the road was long.",
+    "register": "casual",
+    "examSafe": true
+   }
+  ],
+  "vocabThemes": [
+   "hypothesis ladder: si + présent/futur, si + imparfait/conditionnel, si + plus-que-parfait/conditionnel passé",
+   "mixed: ...aujourd'hui, maintenant, si j'étais plus...",
+   "alternatives: même si, sans + nom, au cas où, à condition que",
+   "career choice: un poste, une offre, le salaire, le loyer, l'instinct",
+   "regret verbs: accepter, refuser, regretter, oser"
+  ],
+  "mission": "Argue about a life choice for two minutes: one unreal past hypothesis, one mixed hypothesis with aujourd'hui, one même si sentence and one sans + noun sentence, then conclude with your real decision.",
+  "exercises": [
+   {
+    "type": "mcq",
+    "prompt": "Si tu ___ appelé, je serais venu.",
+    "options": [
+     "aurais",
+     "avais",
+     "appellerais"
+    ],
+    "answer": "avais",
+    "explanation": "Si + plus-que-parfait, never conditional after si."
+   },
+   {
+    "type": "fill",
+    "prompt": "Complete: Si j'avais su, je ___ parti plus tôt. (être, conditionnel)",
+    "answer": "serais",
+    "explanation": "Result: conditionnel passé, je serais parti."
+   },
+   {
+    "type": "mcq",
+    "prompt": "Mixed hypothesis: Si elle avait accepté, elle ___ à Paris aujourd'hui.",
+    "options": [
+     "vivrait",
+     "aurait vécu hier",
+     "vit hier"
+    ],
+    "answer": "vivrait",
+    "explanation": "Past cause, present result: conditionnel présent."
+   },
+   {
+    "type": "fill",
+    "prompt": "Complete: Même si tu avais appelé, je n'___ pas pu venir. (avoir, conditionnel)",
+    "answer": "aurais",
+    "explanation": "Je n'aurais pas pu venir."
+   },
+   {
+    "type": "order",
+    "prompt": "Put in order: su / j'avais / si / parti / serais / je",
+    "options": [
+     "su",
+     "j'avais",
+     "si",
+     "parti",
+     "serais",
+     "je"
+    ],
+    "answer": "Si j'avais su, je serais parti.",
+    "explanation": "Si-clause first, then conditional result."
+   },
+   {
+    "type": "nativeChoice",
+    "prompt": "Lucas says: « Si t'avais accepté, tu vivrais là-bas. » He means:",
+    "options": [
+     "You accepted and live there.",
+     "You did not accept; otherwise you would live there now.",
+     "Accept and you will live there."
+    ],
+    "answer": "You did not accept; otherwise you would live there now.",
+    "explanation": "Unreal past cause, present result."
+   },
+   {
+    "type": "mcq",
+    "prompt": "Au cas où tu ___ d'avis, écris-moi.",
+    "options": [
+     "changerais",
+     "changes hier",
+     "avais changé demain"
+    ],
+    "answer": "changerais",
+    "explanation": "Au cas où + conditionnel."
+   },
+   {
+    "type": "fill",
+    "prompt": "Complete: Sans ton aide, je n'aurais jamais ___. (terminer)",
+    "answer": "terminé",
+    "explanation": "Conditionnel passé: je n'aurais jamais terminé."
+   },
+   {
+    "type": "register",
+    "prompt": "Which sentence is exam-safe in DELF writing?",
+    "options": [
+     "Si j'aurais su, je serais venu.",
+     "Si j'avais su, je serais venu.",
+     "Si j'avais su, je serais pas venu."
+    ],
+    "answer": "Si j'avais su, je serais venu.",
+    "explanation": "Si + plus-que-parfait; full negation in writing."
+   },
+   {
+    "type": "mcq",
+    "prompt": "À condition que tu ___ d'accord, nous signerons.",
+    "options": [
+     "es",
+     "sois",
+     "seras"
+    ],
+    "answer": "sois",
+    "explanation": "À condition que + subjonctif."
+   }
+  ]
+ },
+ {
+  "slug": "fr-b2-28-reported-speech-past",
+  "level": "B2",
+  "title": "Reporting the past accurately: indirect speech",
+  "canDo": "I can report past statements, questions and orders with correct tense shifts, time expressions and pronoun changes.",
+  "story": "After a tense meeting in Lyon, Léa reports to Lucas what her manager said, asked and promised — and what she herself answered.",
+  "grammar": {
+   "title": "Discours indirect au passé: concordance, questions et ordres rapportés",
+   "plainEnglish": "When the reporting verb is in the past, the reported words step one tense back. Présent → imparfait: « Je suis fatiguée » → Elle a dit qu'elle était fatiguée. Passé composé → plus-que-parfait: « J'ai fini » → Il a dit qu'il avait fini. Futur → conditionnel: « Je viendrai » → Elle a promis qu'elle viendrait. Futur antérieur → conditionnel passé: « J'aurai fini » → Il a dit qu'il aurait fini. Imparfait and plus-que-parfait do not move. Questions: yes/no becomes si (Il m'a demandé si j'étais prête), qu'est-ce que becomes ce que, qu'est-ce qui becomes ce qui, and inversion disappears: « Où habites-tu ? » → Il a demandé où j'habitais. Orders and advice become de + infinitive: « Pars tôt ! » → Elle m'a dit de partir tôt; negative: de ne pas partir. Time and place words shift with the viewpoint: aujourd'hui → ce jour-là, hier → la veille, demain → le lendemain, ici → là, maintenant → à ce moment-là. Cliff bridge 1: if the fact is still true, modern French often keeps the present: Il a dit que Lyon est belle — but in DELF exercises, apply the shift unless told otherwise. Cliff bridge 2: selon / d'après + noun avoids the shift entirely: Selon le rapport, les ventes augmentent. Cliff bridge 3: reporting verbs carry attitude: prétendre que (claim, doubtful), reconnaître que, avouer que, rappeler que, prévenir que. In speech, que often stays but ne drops inside the reported clause.",
+   "examples": [
+    {
+     "target": "Elle a dit qu'elle était fatiguée ce jour-là.",
+     "english": "She said she was tired that day."
+    },
+    {
+     "target": "Il a annoncé qu'il avait terminé le projet la veille.",
+     "english": "He announced he had finished the project the day before."
+    },
+    {
+     "target": "Elle a promis qu'elle viendrait le lendemain.",
+     "english": "She promised she would come the next day."
+    },
+    {
+     "target": "Il m'a demandé si j'étais prête.",
+     "english": "He asked me if I was ready."
+    },
+    {
+     "target": "Elle a demandé ce que nous avions décidé.",
+     "english": "She asked what we had decided."
+    },
+    {
+     "target": "Le manager nous a dit de ne pas attendre.",
+     "english": "The manager told us not to wait."
+    },
+    {
+     "target": "Il a prétendu qu'il n'avait rien reçu.",
+     "english": "He claimed he had received nothing."
+    },
+    {
+     "target": "Elle a reconnu qu'elle avait fait une erreur.",
+     "english": "She admitted she had made a mistake."
+    },
+    {
+     "target": "Selon le rapport, les ventes augmentent.",
+     "english": "According to the report, sales are increasing."
+    },
+    {
+     "target": "Il a demandé où se trouvait le bureau.",
+     "english": "He asked where the office was."
+    }
+   ]
+  },
+  "dialogue": [
+   {
+    "speaker": "Lucas",
+    "target": "Alors, cette réunion tendue, ton manager a dit quoi ?",
+    "spoken": "Alors, cette réunion tendue, ton manager a dit quoi, du coup ?",
+    "english": "So, that tense meeting — what did your manager say?",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Léa",
+    "target": "Il a annoncé que le client avait changé d'avis la veille.",
+    "spoken": "Il a annoncé que le client avait changé d'avis la veille, en fait.",
+    "english": "He announced the client had changed their mind the day before.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Lucas",
+    "target": "Et il vous a demandé si vous étiez prêts à recommencer ?",
+    "spoken": "Et il vous a demandé si vous étiez prêts à recommencer ?",
+    "english": "And did he ask you if you were ready to start again?",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Léa",
+    "target": "Oui, et il nous a dit de ne pas paniquer.",
+    "spoken": "Ouais, et il nous a dit de pas paniquer, bref.",
+    "english": "Yes, and he told us not to panic.",
+    "register": "casual",
+    "examSafe": false
+   },
+   {
+    "speaker": "Lucas",
+    "target": "Nadia a reconnu qu'elle avait oublié un fichier ?",
+    "spoken": "Nadia a reconnu qu'elle avait oublié un fichier ?",
+    "english": "Did Nadia admit she had forgotten a file?",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Léa",
+    "target": "Oui. Elle a promis qu'elle l'enverrait le lendemain matin.",
+    "spoken": "Ouais. Elle a promis qu'elle l'enverrait le lendemain matin.",
+    "english": "Yes. She promised she would send it the next morning.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Lucas",
+    "target": "Et le client, il prétend qu'il n'avait rien reçu ?",
+    "spoken": "Et le client, il prétend qu'il avait rien reçu ?",
+    "english": "And the client claims he had received nothing?",
+    "register": "casual",
+    "examSafe": false
+   },
+   {
+    "speaker": "Léa",
+    "target": "Exactement, alors que nous avions tout envoyé. Il a demandé ce que nous comptions faire.",
+    "spoken": "Exactement, alors qu'on avait tout envoyé. Il a demandé ce qu'on comptait faire.",
+    "english": "Exactly, although we had sent everything. He asked what we intended to do.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Lucas",
+    "target": "Selon toi, il bluffe ou il est vraiment perdu ?",
+    "spoken": "Selon toi, il bluffe ou il est vraiment perdu, quoi ?",
+    "english": "In your view, is he bluffing or really lost?",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Léa",
+    "target": "Je pense qu'il a dit qu'il déciderait vendredi, donc attendons.",
+    "spoken": "Je pense qu'il a dit qu'il déciderait vendredi, donc on attend.",
+    "english": "I think he said he would decide on Friday, so let's wait.",
+    "register": "casual",
+    "examSafe": true
+   }
+  ],
+  "vocabThemes": [
+   "reporting verbs: annoncer, promettre, prétendre, reconnaître, avouer, prévenir",
+   "tense shift: présent→imparfait, passé composé→plus-que-parfait, futur→conditionnel",
+   "questions: demander si, ce que, ce qui, où + sujet + verbe",
+   "time shift: la veille, le lendemain, ce jour-là, à ce moment-là",
+   "orders: dire de + infinitif, de ne pas + infinitif"
+  ],
+  "mission": "Report a real conversation for two minutes: two statements with tense shift, one si-question, one ce que question, one order with de + infinitive, and use la veille / le lendemain correctly.",
+  "exercises": [
+   {
+    "type": "mcq",
+    "prompt": "« Je suis fatiguée. » → Elle a dit qu'elle ___ fatiguée.",
+    "options": [
+     "est",
+     "était",
+     "sera"
+    ],
+    "answer": "était",
+    "explanation": "Present shifts to imparfait after a past reporting verb."
+   },
+   {
+    "type": "fill",
+    "prompt": "Complete: Il a promis qu'il ___ le lendemain. (venir, conditionnel)",
+    "answer": "viendrait",
+    "explanation": "Future shifts to conditional: il viendrait."
+   },
+   {
+    "type": "mcq",
+    "prompt": "« Es-tu prête ? » → Il m'a demandé ___ j'étais prête.",
+    "options": [
+     "que",
+     "si",
+     "ce que"
+    ],
+    "answer": "si",
+    "explanation": "Yes/no question becomes si."
+   },
+   {
+    "type": "fill",
+    "prompt": "Complete: Elle a demandé ce que nous ___ décidé. (avoir, plus-que-parfait)",
+    "answer": "avions",
+    "explanation": "Passé composé shifts to plus-que-parfait."
+   },
+   {
+    "type": "order",
+    "prompt": "Put in order: dit / de / m'a / partir / elle / tôt",
+    "options": [
+     "dit",
+     "de",
+     "m'a",
+     "partir",
+     "elle",
+     "tôt"
+    ],
+    "answer": "Elle m'a dit de partir tôt.",
+    "explanation": "Order reported with de + infinitive."
+   },
+   {
+    "type": "nativeChoice",
+    "prompt": "Léa says: « Il nous a dit de pas paniquer. » She means:",
+    "options": [
+     "He told us to panic.",
+     "He told us not to panic.",
+     "He panicked."
+    ],
+    "answer": "He told us not to panic.",
+    "explanation": "Spoken de ne pas → de pas."
+   },
+   {
+    "type": "mcq",
+    "prompt": "« Je viendrai demain. » (reported later) → Elle a dit qu'elle viendrait ___.",
+    "options": [
+     "demain",
+     "le lendemain",
+     "hier"
+    ],
+    "answer": "le lendemain",
+    "explanation": "Demain becomes le lendemain."
+   },
+   {
+    "type": "fill",
+    "prompt": "Complete: Il a prétendu qu'il n'___ rien reçu. (avoir, plus-que-parfait)",
+    "answer": "avait",
+    "explanation": "Il n'avait rien reçu."
+   },
+   {
+    "type": "register",
+    "prompt": "Which sentence is exam-safe in DELF writing?",
+    "options": [
+     "Il a dit qu'il avait rien reçu.",
+     "Il a dit qu'il n'avait rien reçu.",
+     "Il a dit, bref, rien reçu."
+    ],
+    "answer": "Il a dit qu'il n'avait rien reçu.",
+    "explanation": "Full ne...rien in writing."
+   },
+   {
+    "type": "mcq",
+    "prompt": "« Qu'est-ce qui se passe ? » → Il a demandé ___ se passait.",
+    "options": [
+     "ce que",
+     "ce qui",
+     "si"
+    ],
+    "answer": "ce qui",
+    "explanation": "Subject question: ce qui."
+   }
+  ]
+ },
+ {
+  "slug": "fr-b2-29-nominalisation",
+  "level": "B2",
+  "title": "Writing like the press: nominalisation and dense style",
+  "canDo": "I can turn verbs and adjectives into nouns to write formal reports, headlines and professional emails.",
+  "story": "Léa must turn Lucas's chatty meeting notes into a formal report for the Lyon office. Every verb becomes a noun, and the text suddenly sounds professional.",
+  "grammar": {
+   "title": "Nominalisation: du verbe au nom (style administratif et journalistique)",
+   "plainEnglish": "French formal writing loves nouns where English uses verbs. Nominalisation turns an action or quality into a noun phrase: décider → la décision, augmenter → l'augmentation, être absent → l'absence, partir → le départ. Suffix patterns help: -tion (créer → la création, organiser → l'organisation), -ment (développer → le développement, licencier → le licenciement), -age (recruter → le recrutement is -ment, but former → la formation; trier → le triage), -té for adjectives (efficace → l'efficacité, responsable → la responsabilité), -esse (faible → la faiblesse), -eur (lent → la lenteur), and irregulars you must learn as vocabulary: arriver → l'arrivée, mourir → la mort, naître → la naissance, échouer → l'échec, réussir → la réussite. The sentence restructures around the noun: Le client a décidé de partir → La décision du client de partir nous a surpris; Les prix augmentent → L'augmentation des prix inquiète les ménages. Agents become de-par phrases, and light verbs carry the grammar: procéder à une vérification, effectuer un paiement, apporter une réponse, faire l'objet d'une enquête. Cliff bridge 1: nominalisation is for writing; in speech it sounds stiff, so keep verbs with friends (on a décidé de partir, en fait). Cliff bridge 2: too many nouns in a row become unreadable — even French reports mix one nominalised subject with a clear verb. Cliff bridge 3: gender follows the suffix: -tion/-té/-esse are feminine, -ment/-age usually masculine. This is the core DELF B2 writing skill: a formal letter full of la mise en place de, suite à, en vue de.",
+   "examples": [
+    {
+     "target": "La décision du client nous a surpris.",
+     "english": "The client's decision surprised us."
+    },
+    {
+     "target": "L'augmentation des prix inquiète les ménages.",
+     "english": "The rise in prices worries households."
+    },
+    {
+     "target": "Suite à votre demande, nous procéderons à une vérification.",
+     "english": "Following your request, we will carry out a check."
+    },
+    {
+     "target": "La mise en place du nouveau système prendra deux mois.",
+     "english": "Setting up the new system will take two months."
+    },
+    {
+     "target": "Son absence répétée a entraîné un avertissement.",
+     "english": "His repeated absence led to a warning."
+    },
+    {
+     "target": "La réussite du projet dépend de la coopération des équipes.",
+     "english": "The project's success depends on the teams' cooperation."
+    },
+    {
+     "target": "En vue de réduire les coûts, la direction a annoncé des mesures.",
+     "english": "With a view to reducing costs, management announced measures."
+    },
+    {
+     "target": "L'échec des négociations a déçu les syndicats.",
+     "english": "The failure of the negotiations disappointed the unions."
+    },
+    {
+     "target": "Nous vous prions de bien vouloir confirmer votre participation.",
+     "english": "We kindly ask you to confirm your participation. (formal)"
+    },
+    {
+     "target": "La responsabilité de l'entreprise est engagée.",
+     "english": "The company's liability is engaged."
+    }
+   ]
+  },
+  "dialogue": [
+   {
+    "speaker": "Lucas",
+    "target": "Mes notes de réunion sont trop familières pour le rapport officiel.",
+    "spoken": "Mes notes de réunion sont trop familières pour le rapport officiel, en fait.",
+    "english": "My meeting notes are too informal for the official report.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Léa",
+    "target": "Transforme les verbes en noms : 'on a décidé' devient 'la décision de l'équipe'.",
+    "spoken": "Transforme les verbes en noms : « on a décidé », ça devient « la décision de l'équipe », du coup.",
+    "english": "Turn verbs into nouns: 'we decided' becomes 'the team's decision'.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Lucas",
+    "target": "Et 'les prix augmentent', ça donne 'l'augmentation des prix', c'est ça ?",
+    "spoken": "Et « les prix augmentent », ça donne « l'augmentation des prix », c'est ça ?",
+    "english": "And 'prices are rising' becomes 'the rise in prices', right?",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Léa",
+    "target": "Exactement. Ajoute 'suite à' et 'en vue de' pour le style formel.",
+    "spoken": "Exactement. Ajoute « suite à » et « en vue de » pour le style formel, bref.",
+    "english": "Exactly. Add 'suite à' and 'en vue de' for formal style.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Lucas",
+    "target": "Je n'aurais pas cru que ça changerait autant le ton.",
+    "spoken": "J'aurais pas cru que ça changerait autant le ton.",
+    "english": "I wouldn't have believed it would change the tone so much.",
+    "register": "casual",
+    "examSafe": false
+   },
+   {
+    "speaker": "Léa",
+    "target": "C'est le langage de la presse et de l'administration.",
+    "spoken": "C'est le langage de la presse et de l'administration, quoi.",
+    "english": "It's the language of the press and administration.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Lucas",
+    "target": "Mais à l'oral, je garde les verbes, sinon je sonne comme un robot.",
+    "spoken": "Mais à l'oral, je garde les verbes, sinon je sonne comme un robot.",
+    "english": "But when speaking, I keep verbs, otherwise I sound like a robot.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Léa",
+    "target": "Bien sûr. La nominalisation sert à écrire, pas à discuter entre amis.",
+    "spoken": "Bien sûr. La nominalisation, c'est pour écrire, pas pour discuter entre potes.",
+    "english": "Of course. Nominalisation is for writing, not chatting with friends.",
+    "register": "casual",
+    "examSafe": false
+   },
+   {
+    "speaker": "Lucas",
+    "target": "D'accord : 'la mise en place du système' plutôt que 'on met en place le système'.",
+    "spoken": "D'accord : « la mise en place du système » plutôt que « on met en place le système ».",
+    "english": "OK: 'the setting up of the system' rather than 'we set up the system'.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Léa",
+    "target": "Parfait. Ton rapport va enfin sonner professionnel.",
+    "spoken": "Parfait. Ton rapport va enfin sonner pro.",
+    "english": "Perfect. Your report will finally sound professional.",
+    "register": "casual",
+    "examSafe": false
+   }
+  ],
+  "vocabThemes": [
+   "suffixes: -tion (la création), -ment (le développement), -té (l'efficacité)",
+   "irregular nouns: l'échec, la réussite, le départ, l'arrivée, la mort",
+   "formal linkers: suite à, en vue de, dans le cadre de, conformément à",
+   "light verbs: procéder à, effectuer, apporter une réponse, faire l'objet de",
+   "report vocabulary: un rapport, une mesure, un avertissement, les ménages"
+  ],
+  "mission": "Rewrite five spoken sentences as a formal report paragraph: nominalise each main verb, use suite à once and en vue de once, then read the spoken and written versions aloud to hear the register change.",
+  "exercises": [
+   {
+    "type": "mcq",
+    "prompt": "Nominalise: Les prix augmentent. → ___ des prix inquiète les ménages.",
+    "options": [
+     "L'augmentation",
+     "L'augmentement",
+     "Le prix augmentant"
+    ],
+    "answer": "L'augmentation",
+    "explanation": "Augmenter → l'augmentation (-tion, feminine)."
+   },
+   {
+    "type": "fill",
+    "prompt": "Complete: Suite à votre demande, nous procéderons à une ___. (vérifier)",
+    "answer": "vérification",
+    "explanation": "Procéder à + noun: une vérification."
+   },
+   {
+    "type": "mcq",
+    "prompt": "'The failure of the talks' =",
+    "options": [
+     "L'échec des négociations",
+     "L'échouement des négociations",
+     "La faille des négociations"
+    ],
+    "answer": "L'échec des négociations",
+    "explanation": "Échouer → l'échec (irregular)."
+   },
+   {
+    "type": "fill",
+    "prompt": "Complete: La ___ du projet dépend des équipes. (réussir)",
+    "answer": "réussite",
+    "explanation": "Réussir → la réussite."
+   },
+   {
+    "type": "order",
+    "prompt": "Put in order: place / mise / la / en / système / du",
+    "options": [
+     "place",
+     "mise",
+     "la",
+     "en",
+     "système",
+     "du"
+    ],
+    "answer": "La mise en place du système.",
+    "explanation": "Fixed phrase: la mise en place de."
+   },
+   {
+    "type": "nativeChoice",
+    "prompt": "Lucas says: « À l'oral, je garde les verbes. » He means:",
+    "options": [
+     "He only writes verbs.",
+     "When speaking, he keeps verbs rather than nominalising.",
+     "He avoids speaking."
+    ],
+    "answer": "When speaking, he keeps verbs rather than nominalising.",
+    "explanation": "Nominalisation is written style."
+   },
+   {
+    "type": "mcq",
+    "prompt": "Which suffix is feminine?",
+    "options": [
+     "-ment",
+     "-tion",
+     "-age"
+    ],
+    "answer": "-tion",
+    "explanation": "-tion nouns are feminine: la création."
+   },
+   {
+    "type": "fill",
+    "prompt": "Complete: En vue de ___ les coûts, la direction agit. (réduire)",
+    "answer": "réduire",
+    "explanation": "En vue de + infinitive."
+   },
+   {
+    "type": "register",
+    "prompt": "Which sentence fits a formal report?",
+    "options": [
+     "On a décidé de partir, bref.",
+     "La décision de l'équipe a été annoncée.",
+     "Du coup, on part, quoi."
+    ],
+    "answer": "La décision de l'équipe a été annoncée.",
+    "explanation": "Nominalised, neutral, no spoken markers."
+   },
+   {
+    "type": "mcq",
+    "prompt": "Être absent →",
+    "options": [
+     "l'absentement",
+     "l'absence",
+     "la absenté"
+    ],
+    "answer": "l'absence",
+    "explanation": "Absent → l'absence."
+   }
+  ]
+ },
+ {
+  "slug": "fr-b2-30-logical-connectors",
+  "level": "B2",
+  "title": "Building an argument: logical connectors",
+  "canDo": "I can structure a B2 argument with concession, consequence, cause and reformulation, in speech and in an essay.",
+  "story": "Léa and Lucas debate whether Lyon should ban cars from the centre. Both must concede a point before defending their own.",
+  "grammar": {
+   "title": "Connecteurs logiques: concession, conséquence, cause, reformulation",
+   "plainEnglish": "At B2 an opinion needs architecture. Cause: parce que, car (written, after the main clause), puisque (known reason), étant donné que, du fait que, grâce à (positive) vs à cause de (negative). Consequence: donc, alors, par conséquent, c'est pourquoi, si bien que, de sorte que, d'où + noun (d'où la colère des habitants). Concession — admit the other side, then turn: bien que + subjunctive, même si + indicative, malgré + noun, en dépit de, certes... mais, il est vrai que... cependant. Opposition: en revanche, par contre (spoken-leaning), tandis que, alors que. Reformulation and precision: c'est-à-dire, autrement dit, en d'autres termes, en effet (confirms, not 'in effect'), d'ailleurs (adds a side point). Adding and ranking: d'abord, ensuite, de plus, en outre (formal), par ailleurs, enfin, en conclusion, en somme. Cliff bridge 1: en fait in speech often just softens or corrects ('actually'), while en effet in writing confirms the previous statement — do not swap them in an essay. Cliff bridge 2: par contre is fine in speech but DELF essays prefer en revanche. Cliff bridge 3: bien que forces the subjunctive even when the fact is true: Bien qu'il pleuve, nous sortirons. A strong B2 paragraph: Certes, la voiture est pratique; cependant, elle pollue. Par conséquent, la ville devrait développer les transports en commun. In speech the same logic shrinks: c'est vrai que... mais du coup...",
+   "examples": [
+    {
+     "target": "Certes, la voiture est pratique, mais elle pollue le centre-ville.",
+     "english": "Admittedly, the car is practical, but it pollutes the city centre."
+    },
+    {
+     "target": "Étant donné que les bus sont rares, beaucoup d'habitants conduisent.",
+     "english": "Given that buses are rare, many residents drive."
+    },
+    {
+     "target": "La ville a fermé la rue, si bien que les piétons respirent mieux.",
+     "english": "The city closed the street, so pedestrians breathe better."
+    },
+    {
+     "target": "Bien que le projet coûte cher, il reste nécessaire.",
+     "english": "Although the project is expensive, it remains necessary."
+    },
+    {
+     "target": "En revanche, les commerçants craignent une baisse des ventes.",
+     "english": "On the other hand, shopkeepers fear a drop in sales."
+    },
+    {
+     "target": "C'est pourquoi nous proposons un tramway supplémentaire.",
+     "english": "That is why we propose an additional tram line."
+    },
+    {
+     "target": "Autrement dit, il faut choisir entre confort et santé.",
+     "english": "In other words, we must choose between comfort and health."
+    },
+    {
+     "target": "Malgré la pluie, la manifestation a rassemblé mille personnes.",
+     "english": "Despite the rain, the demonstration gathered a thousand people."
+    },
+    {
+     "target": "Les prix ont augmenté, d'où la colère des habitants.",
+     "english": "Prices have risen, hence the residents' anger."
+    },
+    {
+     "target": "En somme, le débat oppose deux visions de la ville.",
+     "english": "In short, the debate pits two visions of the city against each other."
+    }
+   ]
+  },
+  "dialogue": [
+   {
+    "speaker": "Lucas",
+    "target": "Je suis pour l'interdiction des voitures dans le centre de Lyon.",
+    "spoken": "Je suis pour l'interdiction des voitures dans le centre de Lyon, moi.",
+    "english": "I am in favour of banning cars from central Lyon.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Léa",
+    "target": "Certes, l'air serait plus propre, mais les commerçants ont peur.",
+    "spoken": "Certes, l'air serait plus propre, mais les commerçants ont peur, en fait.",
+    "english": "Admittedly the air would be cleaner, but shopkeepers are afraid.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Lucas",
+    "target": "Étant donné que les bus passent toutes les cinq minutes, ce n'est pas un vrai problème.",
+    "spoken": "Étant donné que les bus passent toutes les cinq minutes, c'est pas un vrai problème.",
+    "english": "Given that buses come every five minutes, it is not a real problem.",
+    "register": "casual",
+    "examSafe": false
+   },
+   {
+    "speaker": "Léa",
+    "target": "En revanche, les personnes âgées ont parfois besoin d'une voiture.",
+    "spoken": "En revanche, les personnes âgées ont parfois besoin d'une voiture, quoi.",
+    "english": "On the other hand, elderly people sometimes need a car.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Lucas",
+    "target": "Bien que ce soit vrai, on peut prévoir des exceptions.",
+    "spoken": "Bien que ce soit vrai, on peut prévoir des exceptions, du coup.",
+    "english": "Although that is true, we can plan exceptions.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Léa",
+    "target": "Autrement dit, tu veux une interdiction avec des règles souples.",
+    "spoken": "Autrement dit, tu veux une interdiction avec des règles souples, bref.",
+    "english": "In other words, you want a ban with flexible rules.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Lucas",
+    "target": "Exactement. Par conséquent, tout le monde y gagne.",
+    "spoken": "Exactement. Par conséquent, tout le monde y gagne.",
+    "english": "Exactly. Consequently, everyone wins.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Léa",
+    "target": "Malgré mes doutes, je reconnais que ton plan est cohérent.",
+    "spoken": "Malgré mes doutes, je reconnais que ton plan est cohérent.",
+    "english": "Despite my doubts, I admit your plan is coherent.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Lucas",
+    "target": "C'est pourquoi je vais le présenter à la réunion de quartier.",
+    "spoken": "C'est pourquoi je vais le présenter à la réunion de quartier.",
+    "english": "That is why I will present it at the neighbourhood meeting.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Léa",
+    "target": "En somme, on est presque d'accord, pour une fois.",
+    "spoken": "En somme, on est presque d'accord, pour une fois.",
+    "english": "In short, we almost agree, for once.",
+    "register": "casual",
+    "examSafe": true
+   }
+  ],
+  "vocabThemes": [
+   "cause: parce que, car, puisque, étant donné que, grâce à / à cause de",
+   "consequence: donc, par conséquent, c'est pourquoi, si bien que, d'où",
+   "concession: certes... mais, bien que + subjonctif, malgré, même si",
+   "opposition/reformulation: en revanche, tandis que, autrement dit, c'est-à-dire",
+   "city debate: interdire, un commerçant, un piéton, les transports en commun"
+  ],
+  "mission": "Argue a city topic for two minutes: open with certes... mais, give a cause with étant donné que, a consequence with par conséquent, concede with bien que, and close with en somme. Then write it as a 180-word essay paragraph.",
+  "exercises": [
+   {
+    "type": "mcq",
+    "prompt": "Bien que le projet ___ cher, il est nécessaire.",
+    "options": [
+     "coûte",
+     "coûtant",
+     "coûtera demain"
+    ],
+    "answer": "coûte",
+    "explanation": "Bien que + subjunctive: bien qu'il coûte (here same form, structure matters)."
+   },
+   {
+    "type": "fill",
+    "prompt": "Complete: Les prix ont augmenté, ___ la colère des habitants. (hence)",
+    "answer": "d'où",
+    "explanation": "D'où + noun phrase for consequence."
+   },
+   {
+    "type": "mcq",
+    "prompt": "Formal essay choice for 'on the other hand':",
+    "options": [
+     "par contre, bref",
+     "en revanche",
+     "du coup"
+    ],
+    "answer": "en revanche",
+    "explanation": "En revanche is the written, exam-safe choice."
+   },
+   {
+    "type": "fill",
+    "prompt": "Complete: ___ la pluie, la manifestation a eu lieu. (despite)",
+    "answer": "Malgré",
+    "explanation": "Malgré + noun."
+   },
+   {
+    "type": "order",
+    "prompt": "Put in order: pourquoi / c'est / proposons / nous / un / tramway",
+    "options": [
+     "pourquoi",
+     "c'est",
+     "proposons",
+     "nous",
+     "un",
+     "tramway"
+    ],
+    "answer": "C'est pourquoi nous proposons un tramway.",
+    "explanation": "C'est pourquoi + clause."
+   },
+   {
+    "type": "nativeChoice",
+    "prompt": "Léa says: « Certes, mais les commerçants ont peur. » She is:",
+    "options": [
+     "Refusing to discuss.",
+     "Conceding a point, then objecting.",
+     "Agreeing completely."
+    ],
+    "answer": "Conceding a point, then objecting.",
+    "explanation": "Certes... mais = concession structure."
+   },
+   {
+    "type": "mcq",
+    "prompt": "Grâce à is used for:",
+    "options": [
+     "a negative cause",
+     "a positive cause",
+     "a consequence"
+    ],
+    "answer": "a positive cause",
+    "explanation": "Grâce à (thanks to) vs à cause de (because of, negative)."
+   },
+   {
+    "type": "fill",
+    "prompt": "Complete: Autrement ___, il faut choisir. (in other words)",
+    "answer": "dit",
+    "explanation": "Fixed phrase: autrement dit."
+   },
+   {
+    "type": "register",
+    "prompt": "Which sentence fits a DELF B2 essay?",
+    "options": [
+     "Du coup, les voitures, c'est nul, quoi.",
+     "Par conséquent, la ville devrait agir.",
+     "En fait, bref, on verra."
+    ],
+    "answer": "Par conséquent, la ville devrait agir.",
+    "explanation": "Formal connector, full structure."
+   },
+   {
+    "type": "mcq",
+    "prompt": "Étant donné que expresses:",
+    "options": [
+     "concession",
+     "cause",
+     "opposition"
+    ],
+    "answer": "cause",
+    "explanation": "Étant donné que = given that (cause)."
+   }
+  ]
+ },
+ {
+  "slug": "fr-b2-31-neutral-pronouns",
+  "level": "B2",
+  "title": "The small pronouns with big meanings: le, y, en",
+  "canDo": "I can use neutral le, y and en precisely, replace whole clauses, and avoid repeating nouns and prepositional phrases.",
+  "story": "At a Lyon housing meeting, Léa answers questions about the new residence without repeating every noun — the pronouns do the work.",
+  "grammar": {
+   "title": "Pronoms neutres le / y / en: nuances et reprises de propositions",
+   "plainEnglish": "You know le/la/les for things, y for à + place/thing, en for de + thing/quantity. B2 adds the neutral uses. Neutral le replaces a whole idea, adjective or clause: Tu es fatigué ? — Je le suis. Il viendra ? — Je le crois / Je l'espère. Elle a raison, je le sais. Note le never agrees here: Elles sont prêtes ? — Elles le sont. Y replaces à + infinitive or à + abstract: Tu penses à partir ? — J'y pense. Je m'y habitue, Il y tient (he is attached to it), On s'y met (let's get to it). En replaces de + clause or de + infinitive: Tu es sûr de venir ? — J'en suis sûr. Il en parle souvent, Elle s'en souvient, Je n'en peux plus (I can't take it any more). Fixed expressions carry the level: s'en aller, en vouloir à quelqu'un, y être pour quelque chose (to have something to do with it), en avoir assez, s'y connaître en, en profiter pour. Cliff bridge 1: penser à → y penser (thing) but penser à quelqu'un → penser à lui/elle (person): Je pense à elle, never 'je lui pense'. Similarly tenir à quelqu'un → tenir à lui, but tenir à un projet → y tenir. Cliff bridge 2: en with quantities keeps the number: Tu as des frères ? — J'en ai deux. Cliff bridge 3: order before the verb stays me/te → le/la/les → lui/leur → y → en, and in the imperative affirmative pronouns follow with hyphens: Donne-m'en, Vas-y, Parle-lui-en. In speech, en/y survive even when ne drops: j'en sais rien, j'y vais pas.",
+   "examples": [
+    {
+     "target": "Tu es prête ? — Je le suis.",
+     "english": "Are you ready? — I am. (neutral le)"
+    },
+    {
+     "target": "Il viendra demain, je l'espère.",
+     "english": "He will come tomorrow, I hope so."
+    },
+    {
+     "target": "Tu penses à déménager ? — J'y pense souvent.",
+     "english": "Are you thinking of moving? — I think about it often."
+    },
+    {
+     "target": "Elle s'est habituée au bruit, elle s'y est habituée.",
+     "english": "She got used to the noise; she got used to it."
+    },
+    {
+     "target": "Tu es sûr de ta décision ? — J'en suis sûr.",
+     "english": "Are you sure of your decision? — I am sure of it."
+    },
+    {
+     "target": "Il parle de son enfance, il en parle avec émotion.",
+     "english": "He talks about his childhood; he talks about it with emotion."
+    },
+    {
+     "target": "Je pense à ma sœur tous les jours.",
+     "english": "I think about my sister every day. (person: à elle, not y)"
+    },
+    {
+     "target": "Tu as des questions ? — J'en ai deux.",
+     "english": "Do you have questions? — I have two (of them)."
+    },
+    {
+     "target": "Donne-m'en un peu, s'il te plaît.",
+     "english": "Give me some of it, please."
+    },
+    {
+     "target": "Je n'en peux plus de ce bruit.",
+     "english": "I can't stand this noise any more."
+    }
+   ]
+  },
+  "dialogue": [
+   {
+    "speaker": "Lucas",
+    "target": "La nouvelle résidence te plaît ? Tu t'y sens bien ?",
+    "spoken": "La nouvelle résidence te plaît ? Tu t'y sens bien ?",
+    "english": "Do you like the new residence? Do you feel good there?",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Léa",
+    "target": "Je m'y suis habituée, oui. Au début, le bruit me gênait.",
+    "spoken": "Je m'y suis habituée, ouais. Au début, le bruit me gênait, en fait.",
+    "english": "I got used to it, yes. At first the noise bothered me.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Lucas",
+    "target": "Tu penses à rester longtemps ?",
+    "spoken": "Tu penses à rester longtemps, du coup ?",
+    "english": "Are you thinking of staying long?",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Léa",
+    "target": "J'y pense, mais je n'en suis pas encore sûre.",
+    "spoken": "J'y pense, mais j'en suis pas encore sûre.",
+    "english": "I'm thinking about it, but I'm not sure of it yet.",
+    "register": "casual",
+    "examSafe": false
+   },
+   {
+    "speaker": "Lucas",
+    "target": "Tu en as parlé à ton manager ?",
+    "spoken": "T'en as parlé à ton manager ?",
+    "english": "Have you talked to your manager about it?",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Léa",
+    "target": "Je lui en ai parlé hier. Il le comprend, heureusement.",
+    "spoken": "Je lui en ai parlé hier. Il le comprend, heureusement.",
+    "english": "I talked to him about it yesterday. He understands it, fortunately.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Lucas",
+    "target": "Et tes voisins, tu t'entends bien avec eux ?",
+    "spoken": "Et tes voisins, tu t'entends bien avec eux, quoi ?",
+    "english": "And your neighbours, do you get on with them?",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Léa",
+    "target": "Oui, sauf un. Je ne lui en veux pas, il est juste bruyant.",
+    "spoken": "Ouais, sauf un. Je lui en veux pas, il est juste bruyant.",
+    "english": "Yes, except one. I don't hold it against him; he's just noisy.",
+    "register": "casual",
+    "examSafe": false
+   },
+   {
+    "speaker": "Lucas",
+    "target": "Tu as des cartons en trop ? Donne-m'en deux.",
+    "spoken": "T'as des cartons en trop ? Donne-m'en deux, bref.",
+    "english": "Do you have spare boxes? Give me two of them.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Léa",
+    "target": "Bien sûr. Et si tu veux visiter, vas-y ce week-end.",
+    "spoken": "Bien sûr. Et si tu veux visiter, vas-y ce week-end.",
+    "english": "Of course. And if you want to visit, go this weekend.",
+    "register": "casual",
+    "examSafe": true
+   }
+  ],
+  "vocabThemes": [
+   "neutral le: je le suis, je l'espère, je le sais, elles le sont",
+   "y: j'y pense, s'y habituer, y tenir, s'y mettre, vas-y",
+   "en: j'en suis sûr, en parler, s'en souvenir, j'en ai deux, donne-m'en",
+   "person trap: penser à elle, tenir à lui (not y)",
+   "fixed: en vouloir à, en avoir assez, n'en pouvoir plus, y être pour quelque chose"
+  ],
+  "mission": "Answer ten questions about your home and work without repeating nouns: use je le suis / je l'espère, j'y pense, j'en suis sûr, j'en ai + number, and one imperative like donne-m'en or vas-y.",
+  "exercises": [
+   {
+    "type": "mcq",
+    "prompt": "Tu es fatiguée ? — Je ___ suis.",
+    "options": [
+     "la",
+     "le",
+     "en"
+    ],
+    "answer": "le",
+    "explanation": "Neutral le for an adjective; it does not agree."
+   },
+   {
+    "type": "fill",
+    "prompt": "Complete: Tu penses à partir ? — J'___ pense souvent.",
+    "answer": "y",
+    "explanation": "Penser à + thing/infinitive → y."
+   },
+   {
+    "type": "mcq",
+    "prompt": "Tu es sûr de venir ? — J'___ suis sûr.",
+    "options": [
+     "y",
+     "en",
+     "le"
+    ],
+    "answer": "en",
+    "explanation": "Sûr de → en."
+   },
+   {
+    "type": "fill",
+    "prompt": "Complete: Tu as des frères ? — J'___ ai deux.",
+    "answer": "en",
+    "explanation": "En + quantity keeps the number."
+   },
+   {
+    "type": "order",
+    "prompt": "Put in order: parlé / lui / en / ai / je",
+    "options": [
+     "parlé",
+     "lui",
+     "en",
+     "ai",
+     "je"
+    ],
+    "answer": "Je lui en ai parlé.",
+    "explanation": "Order: lui before en."
+   },
+   {
+    "type": "nativeChoice",
+    "prompt": "Léa says: « J'en suis pas sûre. » She means:",
+    "options": [
+     "She is sure.",
+     "She is not sure of it.",
+     "She never thinks about it."
+    ],
+    "answer": "She is not sure of it.",
+    "explanation": "Ne-drop: je n'en suis pas sûre."
+   },
+   {
+    "type": "mcq",
+    "prompt": "Je pense ___ ma sœur. (person)",
+    "options": [
+     "y",
+     "à",
+     "en"
+    ],
+    "answer": "à",
+    "explanation": "Penser à + person stays à elle, not y."
+   },
+   {
+    "type": "fill",
+    "prompt": "Complete the imperative: Donne-___-en deux. (to me)",
+    "answer": "m",
+    "explanation": "Donne-m'en: me → m' before en."
+   },
+   {
+    "type": "register",
+    "prompt": "Which sentence is exam-safe in DELF writing?",
+    "options": [
+     "J'en sais rien.",
+     "Je n'en sais rien.",
+     "Moi, j'en sais rien, bref."
+    ],
+    "answer": "Je n'en sais rien.",
+    "explanation": "Full ne...rien in writing."
+   },
+   {
+    "type": "mcq",
+    "prompt": "Il viendra, je ___ . (I hope so)",
+    "options": [
+     "l'espère",
+     "y espère",
+     "en espère"
+    ],
+    "answer": "l'espère",
+    "explanation": "Neutral le replaces the whole clause."
+   }
+  ]
+ },
+ {
+  "slug": "fr-b2-32-delf-review-debate",
+  "level": "B2",
+  "title": "DELF B2 rehearsal: debate, synthesis and precision",
+  "canDo": "I can defend a viewpoint in a structured debate, synthesise documents, and use compound relative pronouns for precision.",
+  "story": "Léa and Lucas rehearse for a public debate in Lyon on remote work. Each must present, concede, rebut and conclude — the full DELF B2 performance.",
+  "grammar": {
+   "title": "Révision B2 + pronoms relatifs composés (lequel, auquel, duquel)",
+   "plainEnglish": "B2 precision needs compound relatives after prepositions. Lequel/laquelle/lesquels/lesquelles replace a noun after a preposition when qui/que cannot: la raison pour laquelle je pars, le projet sur lequel nous travaillons. With à it contracts: auquel, à laquelle, auxquels, auxquelles (le collègue auquel je parle — for people à qui is also possible and often preferred). With de: duquel, de laquelle, desquels, desquelles, though dont usually wins when possible: le livre dont je parle (not duquel in normal style). Agreement follows the noun replaced, not the speaker. Cliff bridge 1: ce à quoi / ce dont / ce sur quoi for vague ideas: Ce à quoi je pense, c'est...; Ce dont nous avons besoin, c'est de temps. Cliff bridge 2: dont already covers de + relative, so duquel appears mainly after compound prepositions: au milieu duquel, à côté de laquelle, grâce auquel. The DELF B2 rehearsal ties the level together: listening to an argument and noting concession markers, reading two opposing texts and synthesising without copying, writing a formal letter or essay of about 250 words with nominalisation and connectors, and speaking: present a document, defend a viewpoint, debate. Pass mark remains 50/100 with at least 5/25 per part. In debate speech, keep the structure audible: d'abord, certes, en revanche, par conséquent, en somme — while friends' versions shrink to bon, en fait, du coup, bref.",
+   "examples": [
+    {
+     "target": "C'est la raison pour laquelle je reste à Lyon.",
+     "english": "That is the reason why I am staying in Lyon."
+    },
+    {
+     "target": "Le projet sur lequel nous travaillons avance bien.",
+     "english": "The project we are working on is progressing well."
+    },
+    {
+     "target": "La collègue à laquelle j'ai écrit répondra demain.",
+     "english": "The colleague I wrote to will reply tomorrow."
+    },
+    {
+     "target": "Ce dont nous avons besoin, c'est de temps.",
+     "english": "What we need is time."
+    },
+    {
+     "target": "Ce à quoi je pense, c'est à un changement de poste.",
+     "english": "What I am thinking about is a change of job."
+    },
+    {
+     "target": "Le bâtiment au milieu duquel se trouve la cour est ancien.",
+     "english": "The building in the middle of which the courtyard lies is old."
+    },
+    {
+     "target": "Certes, le télétravail fatigue, mais il libère du temps.",
+     "english": "Admittedly, remote work is tiring, but it frees up time."
+    },
+    {
+     "target": "Par conséquent, je défends un modèle hybride.",
+     "english": "Consequently, I defend a hybrid model."
+    },
+    {
+     "target": "Bien que l'entreprise ait investi, les outils restent lents.",
+     "english": "Although the company invested, the tools remain slow."
+    },
+    {
+     "target": "En somme, la question est celle de la confiance.",
+     "english": "In short, the question is one of trust."
+    }
+   ]
+  },
+  "dialogue": [
+   {
+    "speaker": "Lucas",
+    "target": "Pour le débat, je défends le télétravail trois jours par semaine.",
+    "spoken": "Pour le débat, je défends le télétravail trois jours par semaine, moi.",
+    "english": "For the debate, I defend remote work three days a week.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Léa",
+    "target": "C'est le modèle auquel beaucoup d'équipes aspirent.",
+    "spoken": "C'est le modèle auquel beaucoup d'équipes aspirent, en fait.",
+    "english": "That is the model many teams aspire to.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Lucas",
+    "target": "Certes, la solitude existe, mais l'autonomie compense.",
+    "spoken": "Certes, la solitude existe, mais l'autonomie compense, du coup.",
+    "english": "Admittedly loneliness exists, but autonomy makes up for it.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Léa",
+    "target": "Ce dont les salariés ont besoin, c'est de confiance, pas de contrôle.",
+    "spoken": "Ce dont les salariés ont besoin, c'est de confiance, pas de contrôle.",
+    "english": "What employees need is trust, not control.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Lucas",
+    "target": "Bien que mon entreprise ait investi, les outils restent lents.",
+    "spoken": "Bien que ma boîte ait investi, les outils restent lents, bref.",
+    "english": "Although my company invested, the tools remain slow.",
+    "register": "casual",
+    "examSafe": false
+   },
+   {
+    "speaker": "Léa",
+    "target": "C'est la raison pour laquelle je demande un meilleur équipement.",
+    "spoken": "C'est la raison pour laquelle je demande un meilleur équipement.",
+    "english": "That is the reason why I am asking for better equipment.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Lucas",
+    "target": "En revanche, le bureau crée des liens que l'écran ne remplace pas.",
+    "spoken": "En revanche, le bureau crée des liens que l'écran remplace pas.",
+    "english": "On the other hand, the office creates bonds the screen does not replace.",
+    "register": "casual",
+    "examSafe": false
+   },
+   {
+    "speaker": "Léa",
+    "target": "Par conséquent, le modèle hybride semble le plus équilibré.",
+    "spoken": "Par conséquent, le modèle hybride semble le plus équilibré, quoi.",
+    "english": "Consequently, the hybrid model seems the most balanced.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Lucas",
+    "target": "Ce à quoi je tiens, c'est la liberté d'organiser mes journées.",
+    "spoken": "Ce à quoi je tiens, c'est la liberté d'organiser mes journées.",
+    "english": "What I care about is the freedom to organise my days.",
+    "register": "casual",
+    "examSafe": true
+   },
+   {
+    "speaker": "Léa",
+    "target": "En somme, nous défendons la même idée avec des mots différents.",
+    "spoken": "En somme, on défend la même idée avec des mots différents.",
+    "english": "In short, we defend the same idea with different words.",
+    "register": "casual",
+    "examSafe": true
+   }
+  ],
+  "vocabThemes": [
+   "compound relatives: pour laquelle, sur lequel, auquel, à laquelle, duquel",
+   "vague ideas: ce dont, ce à quoi, ce sur quoi",
+   "debate structure: d'abord, certes, en revanche, par conséquent, en somme",
+   "remote work: le télétravail, un modèle hybride, l'autonomie, la confiance",
+   "DELF B2: synthèse, lettre formelle, débat, 250 mots"
+  ],
+  "mission": "DELF B2 mock: (1) Listening — note the argument structure of a debate. (2) Reading — synthesise two opposing texts in 120 words without copying. (3) Writing — 250-word formal letter with nominalisation and connectors. (4) Speaking — present a viewpoint, concede with certes, rebut, conclude with en somme. Score each part out of 25; pass is 50/100 with at least 5/25 in every part.",
+  "exercises": [
+   {
+    "type": "mcq",
+    "prompt": "C'est la raison ___ je pars.",
+    "options": [
+     "pour laquelle",
+     "pour lequel",
+     "dont pour"
+    ],
+    "answer": "pour laquelle",
+    "explanation": "Raison is feminine: pour laquelle."
+   },
+   {
+    "type": "fill",
+    "prompt": "Complete: Le projet sur ___ nous travaillons avance. (masculine singular)",
+    "answer": "lequel",
+    "explanation": "Sur lequel for le projet."
+   },
+   {
+    "type": "mcq",
+    "prompt": "Ce ___ nous avons besoin, c'est de temps.",
+    "options": [
+     "que",
+     "dont",
+     "auquel"
+    ],
+    "answer": "dont",
+    "explanation": "Avoir besoin de → ce dont."
+   },
+   {
+    "type": "fill",
+    "prompt": "Complete: Le modèle ___ j'aspire est hybride. (à + lequel, masculine)",
+    "answer": "auquel",
+    "explanation": "À + lequel contracts to auquel."
+   },
+   {
+    "type": "order",
+    "prompt": "Put in order: somme / en / confiance / de / question / la / est",
+    "options": [
+     "somme",
+     "en",
+     "confiance",
+     "de",
+     "question",
+     "la",
+     "est"
+    ],
+    "answer": "En somme, la question est de confiance.",
+    "explanation": "En somme opens the conclusion."
+   },
+   {
+    "type": "nativeChoice",
+    "prompt": "Lucas says: « Certes, mais l'autonomie compense. » He is:",
+    "options": [
+     "Conceding then counter-arguing.",
+     "Refusing the topic.",
+     "Asking a question."
+    ],
+    "answer": "Conceding then counter-arguing.",
+    "explanation": "Certes... mais structure."
+   },
+   {
+    "type": "mcq",
+    "prompt": "Ce ___ je pense, c'est à un changement.",
+    "options": [
+     "dont",
+     "à quoi",
+     "que"
+    ],
+    "answer": "à quoi",
+    "explanation": "Penser à → ce à quoi."
+   },
+   {
+    "type": "fill",
+    "prompt": "Complete: Bien que l'entreprise ___ investi, les outils sont lents. (avoir, subjonctif)",
+    "answer": "ait",
+    "explanation": "Bien que + subjonctif passé: ait investi."
+   },
+   {
+    "type": "register",
+    "prompt": "Which sentence fits a DELF B2 essay?",
+    "options": [
+     "Du coup, le télétravail, c'est top, quoi.",
+     "Par conséquent, je défends un modèle hybride.",
+     "Bref, on verra bien."
+    ],
+    "answer": "Par conséquent, je défends un modèle hybride.",
+    "explanation": "Formal connector and full structure."
+   },
+   {
+    "type": "mcq",
+    "prompt": "La collègue ___ j'ai écrit répondra.",
+    "options": [
+     "à laquelle",
+     "auquel",
+     "dont à"
+    ],
+    "answer": "à laquelle",
+    "explanation": "Feminine: à laquelle (à qui also possible for a person)."
+   }
+  ]
+ }
+]
