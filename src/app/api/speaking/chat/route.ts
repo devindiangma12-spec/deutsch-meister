@@ -2,6 +2,7 @@ import { NextResponse } from "next/server";
 import { currentUser } from "@/lib/auth";
 import type { LangCode } from "@/lib/content";
 import { asCefr, tutorSystemPrompt, summaryPrompt, type SpeakingFocus } from "@/lib/speaking";
+import { AI_KEY, AI_PRIMARY_MODEL, askAiJson } from "@/lib/ai";
 
 /**
  * Advanced AI speaking-practice chatbot (server-side only).
@@ -11,10 +12,12 @@ import { asCefr, tutorSystemPrompt, summaryPrompt, type SpeakingFocus } from "@/
  * transcript-robust — it interprets the learner's INTENDED German/French even
  * when speech-to-text wrote English-looking words.
  *
- * Provider: any OpenAI-compatible chat API. Configure in Vercel env:
+ * Provider: any OpenAI-compatible chat API (see src/lib/ai.ts for the
+ * model chain: openai/gpt-oss-120b → openai/gpt-oss-20b →
+ * qwen/qwen3.8-27b on Groq free tier). Configure in Vercel env:
  *   AI_API_KEY       (required to go live — never exposed to the client)
  *   AI_API_BASE_URL  (default: Groq free tier https://api.groq.com/openai/v1)
- *   AI_MODEL         (default: llama-3.3-70b-versatile)
+ *   AI_MODEL         (optional primary-model override)
  *
  * Without AI_API_KEY this route honestly returns { ai:false } and the UI
  * falls back to the scripted course tutor — no fake AI replies. The moment
@@ -28,10 +31,6 @@ import { asCefr, tutorSystemPrompt, summaryPrompt, type SpeakingFocus } from "@/
  * POST { ..., mode:"summary", history } → { ai:true, summary:{mistakes,
  *          chunks, canDo, nextStep} }
  */
-const BASE = (process.env.AI_API_BASE_URL || "https://api.groq.com/openai/v1").replace(/\/$/, "");
-const MODEL = process.env.AI_MODEL || "llama-3.3-70b-versatile";
-const KEY = process.env.AI_API_KEY || "";
-
 // Simple per-user rate limit: 30 AI messages / hour.
 const hits = new Map<string, number[]>();
 function rateLimited(uid: string) {
@@ -44,29 +43,20 @@ function rateLimited(uid: string) {
 export async function GET() {
   const user = await currentUser();
   if (!user) return NextResponse.json({ error: "Login required." }, { status: 401 });
-  return NextResponse.json({ ai: !!KEY, model: KEY ? MODEL : null });
+  return NextResponse.json({ ai: !!AI_KEY, model: AI_KEY ? AI_PRIMARY_MODEL : null });
 }
 
 async function askModel(messages: { role: string; content: string }[]) {
-  const res = await fetch(`${BASE}/chat/completions`, {
-    method: "POST",
-    headers: { "Content-Type": "application/json", Authorization: `Bearer ${KEY}` },
-    body: JSON.stringify({ model: MODEL, messages, temperature: 0.8, max_tokens: 600, response_format: { type: "json_object" } }),
-    signal: AbortSignal.timeout(30000),
-  });
-  if (!res.ok) {
-    const detail = (await res.text().catch(() => "")).slice(0, 200);
-    throw Object.assign(new Error("provider"), { status: res.status, detail });
-  }
-  const data: any = await res.json();
-  const raw = data?.choices?.[0]?.message?.content ?? "";
-  try { return JSON.parse(raw); } catch { return { reply: raw }; }
+  // Model chain + reasoning-strip + robust JSON parse live in src/lib/ai.ts.
+  // Plain-text fallback: cleaned final answer only, never thinking text.
+  const { parsed, raw } = await askAiJson(messages, { temperature: 0.8, maxTokens: 1500, timeoutMs: 30000 });
+  return parsed ?? { reply: raw };
 }
 
 export async function POST(req: Request) {
   const user = await currentUser();
   if (!user) return NextResponse.json({ error: "Login required." }, { status: 401 });
-  if (!KEY) return NextResponse.json({ ai: false, error: "AI tutor not configured yet (AI_API_KEY missing)." }, { status: 503 });
+  if (!AI_KEY) return NextResponse.json({ ai: false, error: "AI tutor not configured yet (AI_API_KEY missing)." }, { status: 503 });
   if (rateLimited(user.id))
     return NextResponse.json({ ai: true, error: "Rate limit: 30 AI messages per hour. Practise with the course tutor meanwhile." }, { status: 429 });
 

@@ -150,7 +150,10 @@ to their most recently active language. Serial path, nothing tested before it is
   Honest note: the model is **prompt-configured, not weight-trained** — the
   persona/pedagogy lives in `src/lib/speaking.ts`. It runs via any
   OpenAI-compatible API configured with `AI_API_KEY`/`AI_API_BASE_URL`/
-  `AI_MODEL` server-side env vars, e.g. Groq free tier, and goes live the
+  `AI_MODEL` server-side env vars, e.g. Groq free tier (default model
+  chain in `src/lib/ai.ts`, shared with the AI translator:
+  `openai/gpt-oss-120b` → `openai/gpt-oss-20b` → `qwen/qwen3.8-27b`;
+  reasoning output is stripped, never shown), and goes live the
   moment the key is set; until then the rule-based course tutor runs as
   fallback and the page labels which is active — no fake AI).
 - Content is served from versioned data files (`src/data/`); MongoDB stores
