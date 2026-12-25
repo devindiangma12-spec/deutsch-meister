@@ -9,7 +9,7 @@ export const dynamic = "force-dynamic";
 const FEATURES = [
   {
     icon: "🛤️", tint: "bg-brand-soft", title: "A path that never jumps",
-    text: "Pre-A1 on-ramp, then A1, A2 and B1 unit by unit in strict order. Nothing is tested before it is taught — you always know your next step.",
+    text: "Pre-A1 on-ramp, then A1 to C2 unit by unit in strict order. Nothing is tested before it is taught — you always know your next step.",
   },
   {
     icon: "🦊", tint: "bg-red-100", title: "Talk with Pip, out loud",
@@ -60,8 +60,8 @@ export default async function Home() {
           <span className="grad-text">one honest lesson</span> at a time.
         </h1>
         <p className="lede relative mx-auto mt-6 max-w-2xl">
-          A complete serial A1 + A2 + B1 course with a talking fox, real native
-          speech, fun games and progress saved to your account. Every number
+          A complete serial A1 to C2 course with a talking fox, clear computer
+          voices you can slow down, fun games and progress saved to your account. Every number
           below comes from the real course data — not marketing.
         </p>
         <div className="relative mt-9 flex flex-wrap justify-center gap-3">
@@ -83,7 +83,7 @@ export default async function Home() {
             <p className="stat-label">Fun activities</p>
           </div>
           <div className="stat-tile card-hover">
-            <p className="stat-num text-mint">A1–B1</p>
+            <p className="stat-num text-mint">A1–C2</p>
             <p className="stat-label">Both complete</p>
           </div>
         </div>

@@ -5,6 +5,7 @@ import { MainLanguagePicker, GuestLanguageChip } from "@/components/LangToggle";
 import { useLanguageChoice } from "@/components/useLanguageChoice";
 import { LANG_LABEL } from "@/lib/choice";
 import { speakText } from "@/lib/tts";
+import { SlowReplay } from "@/components/TtsSpeedToggle";
 
 type Tab = "joke" | "story" | "fact" | "news";
 const TABS: [Tab, string][] = [
@@ -89,7 +90,7 @@ function ReadingInner() {
             <article key={i} className="card card-hover">
               <h3 className="target text-lg font-bold">
                 {n.title}
-                <button aria-label="Listen" className="ml-2 text-brand" onClick={() => speak(n.title, lang)}>🔊</button>
+                <button aria-label="Listen" className="ml-2 text-brand" onClick={() => speak(n.title, lang)}>🔊</button><SlowReplay text={n.title} lang={lang} className="ml-1 !h-9 !w-9 align-middle text-base" />
               </h3>
               {n.publishedAt && <p className="mt-1 text-xs text-ink/50">{new Date(n.publishedAt).toLocaleString()}</p>}
               {n.summary && <p className="target mt-2 text-ink/80">{n.summary}</p>}
@@ -121,7 +122,7 @@ function ReadingInner() {
               </div>
               <p className="target text-ink/85">
                 {it.text}
-                <button aria-label="Listen" className="ml-2 text-brand" onClick={() => speak(it.text, lang)}>🔊</button>
+                <button aria-label="Listen" className="ml-2 text-brand" onClick={() => speak(it.text, lang)}>🔊</button><SlowReplay text={it.text} lang={lang} className="ml-1 !h-9 !w-9 align-middle text-base" />
               </p>
               {it.gloss?.length > 0 && (
                 <p className="mt-3 flex flex-wrap gap-2 text-xs">

@@ -6,6 +6,7 @@ import Link from "next/link";
 import { useLanguageChoice } from "@/components/useLanguageChoice";
 import Mascot, { Confetti } from "@/components/Mascot";
 import { speakText } from "@/lib/tts";
+import { SlowReplay } from "@/components/TtsSpeedToggle";
 
 /**
  * Child-simple quiz (Dev, 2026-12-25): ONE question at a time, simple
@@ -179,6 +180,7 @@ function QuizInner() {
                 <span className="target text-2xl">{q.answer}</span>
                 <button aria-label="Listen to the right answer" onClick={() => speak(String(q.answer))}
                   className="ml-2 inline-flex h-11 w-11 items-center justify-center rounded-full bg-white text-xl shadow">🔊</button>
+                <SlowReplay text={String(q.answer)} lang={lang} className="ml-1.5 align-middle" />
               </p>
               {q.explanation && <p className="mt-1.5 font-semibold text-ink/70">💡 {q.explanation}</p>}
               <button className="btn-primary mt-4 min-h-[60px] w-full text-xl" onClick={next} disabled={busy}>

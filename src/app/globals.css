@@ -338,3 +338,38 @@ main > * { animation: rise 0.45s cubic-bezier(0.22, 1, 0.36, 1) both; }
 .wave span { width: 5px; border-radius: 999px; background: #dc2626; height: 8px; }
 .wave[data-live="true"] span { animation: wave-bounce 0.7s ease-in-out infinite alternate; }
 @keyframes wave-bounce { from { height: 7px; opacity: 0.55; } to { height: 32px; opacity: 1; } }
+
+/* ---------- Unit-wise lesson path (Dev, 2026-12-25) ---------- */
+/* Lessons are divided level → unit. Off-screen unit sections skip
+   rendering work (294 lessons + 98 bonus games) until scrolled near;
+   contain-intrinsic-size keeps the scrollbar/scroll targets stable. */
+.unit-section {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 1250px;
+}
+/* Anchors land below the sticky nav (64px) + sticky level chip bar. */
+.unit-anchor { scroll-margin-top: 142px; }
+.level-chipbar {
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+.level-chipbar::-webkit-scrollbar { display: none; }
+/* Current unit: red ring so "you are here" is impossible to miss. */
+.unit-current {
+  border-radius: 2rem;
+  box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.55), 0 22px 40px -22px rgba(220, 38, 38, 0.45);
+}
+/* Dashboard / Progress unit tiles: one tap target per unit. */
+.unit-tile {
+  @apply flex min-h-[44px] min-w-[44px] flex-1 items-center justify-center rounded-xl px-1 font-display text-sm font-extrabold;
+  transition: transform 0.12s, filter 0.12s;
+}
+.unit-tile:hover { transform: translateY(-2px); filter: brightness(1.06); }
+.unit-tile:active { transform: translateY(1px); }
+.unit-tile-done { background: linear-gradient(180deg, #7dd3fc, #0284c7); color: #fff; box-shadow: 0 3px 0 #075985; }
+.unit-tile-current {
+  background: linear-gradient(180deg, #ef4444, #dc2626); color: #fff;
+  box-shadow: 0 3px 0 #991b1b, 0 0 0 3px rgba(220, 38, 38, 0.35);
+  animation: node-pulse 1.8s ease-in-out infinite;
+}
+.unit-tile-locked { background: #e7e5e4; color: rgba(20, 22, 31, 0.45); box-shadow: 0 3px 0 rgba(20, 22, 31, 0.12); }

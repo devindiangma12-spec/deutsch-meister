@@ -3,6 +3,7 @@ import { useState } from "react";
 import type { Lang } from "@/components/LangToggle";
 import ActivityGame from "@/components/ActivityGame";
 import { speakText } from "@/lib/tts";
+import { SlowReplay } from "@/components/TtsSpeedToggle";
 
 /**
  * One lesson on its OWN page (Dev, 2026-12-25): line by line
@@ -30,15 +31,23 @@ function LineCard({ target, english, lang, note }: { target: string; english?: s
         {english && <p className="gloss mt-0.5 text-lg">“{english}”</p>}
         {note && <p className="mt-0.5 text-sm font-semibold text-ink/50">{note}</p>}
       </div>
-      <button aria-label={`Listen: ${target}`} onClick={() => speakText(target, lang, { rate: 0.8 })} className="flex h-14 w-14 shrink-0 items-center justify-center rounded-full bg-bleu/15 text-2xl transition hover:bg-bleu/25 active:scale-95">
-        🔊
-      </button>
+      <span className="flex shrink-0 items-center gap-1.5">
+        <button aria-label={`Listen: ${target}`} onClick={() => speakText(target, lang, { rate: 0.8 })} className="flex h-14 w-14 items-center justify-center rounded-full bg-bleu/15 text-2xl transition hover:bg-bleu/25 active:scale-95">
+          🔊
+        </button>
+        <SlowReplay text={target} lang={lang} />
+      </span>
     </div>
   );
 }
 function Speak({ text, lang }: { text: string; lang: Lang }) {
   if (!text) return null;
-  return <button aria-label="Listen" className="ml-2 text-brand" onClick={() => speakText(text, lang, { rate: 0.85 })}>🔊</button>;
+  return (
+    <span className="ml-2 inline-flex items-center gap-1 align-middle">
+      <button aria-label="Listen" className="text-brand" onClick={() => speakText(text, lang, { rate: 0.85 })}>🔊</button>
+      <SlowReplay text={text} lang={lang} className="!h-9 !w-9 text-base" />
+    </span>
+  );
 }
 
 /** Loose compare for typed answers: case, accents and punctuation don't
@@ -111,6 +120,7 @@ function RoleTaskCard({ task, lang }: { task: any; lang: Lang }) {
                   🎧 Line {i + 1} — listen!
                   <button aria-label={`Listen to line ${i + 1}`} className="ml-2 text-brand"
                     onClick={() => speakText(l.target, lang, { rate: 0.85 })}>🔊</button>
+                  <SlowReplay text={l.target} lang={lang} className="ml-1 !h-9 !w-9 align-middle text-base" />
                 </p>
               )}
             </div>
@@ -239,7 +249,7 @@ export default function LessonView({ lesson, lang, activity, cleared, onCleared 
           target={ex.target || ex.german || ex.french}
           english={ex.english} note={ex.note} />
       ))}
-      <p className="pt-1 text-center font-bold text-ink/50">👆 Tap 🔊. Listen. Say it out loud too!</p>
+      <p className="pt-1 text-center font-bold text-ink/50">👆 Tap 🔊 to listen, 🐢 to hear it slowly. Say it out loud too!</p>
     </div>
   )}
   {lesson.vocabThemes?.length > 0 && (

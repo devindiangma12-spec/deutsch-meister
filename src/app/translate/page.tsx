@@ -1,7 +1,7 @@
 "use client";
 import { useState } from "react";
 import { speakText } from "@/lib/tts";
-import TtsSpeedToggle from "@/components/TtsSpeedToggle";
+import TtsSpeedToggle, { SlowReplay } from "@/components/TtsSpeedToggle";
 
 type Lang = "de" | "fr" | "en";
 const LABELS: Record<Lang, string> = { de: "🇩🇪 German", fr: "🇫🇷 French", en: "🇬🇧 English" };
@@ -49,8 +49,11 @@ export default function TranslatePage() {
   );
 
   const listen = (value: string, lang: Lang) => (
-    <button aria-label="Listen" className="ml-2 align-middle text-xl text-bleu"
-      onClick={() => speakText(value, lang, { rate: 0.9 })}>🔊</button>
+    <span className="ml-2 inline-flex items-center gap-1 align-middle">
+      <button aria-label="Listen" className="text-xl text-bleu"
+        onClick={() => speakText(value, lang, { rate: 0.9 })}>🔊</button>
+      <SlowReplay text={value} lang={lang} className="!h-9 !w-9 text-base" />
+    </span>
   );
 
   return (

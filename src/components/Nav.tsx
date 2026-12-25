@@ -3,7 +3,7 @@ import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { useRouter, usePathname } from "next/navigation";
 import type { LanguageChoice } from "@/lib/choice";
-import TtsSpeedToggle from "@/components/TtsSpeedToggle";
+import TtsSpeedToggle, { VoicePicker } from "@/components/TtsSpeedToggle";
 
 type NavUser = { name: string; languageChoice: LanguageChoice | null };
 type Item = { href: string; icon: string; label: string; sub: string; tint: string };
@@ -60,7 +60,7 @@ export default function Nav() {
       title: "Learn",
       items: [
         { href: "/dashboard", icon: "🏠", label: "Dashboard", sub: "Continue where you left off", tint: "bg-brand/10" },
-        { href: `/learn/lessons?lang=${primaryLang}`, icon: "🛤️", label: "Lesson path", sub: "Your serial A1 → B1 journey", tint: "bg-sky-100" },
+        { href: `/learn/lessons?lang=${primaryLang}`, icon: "🛤️", label: "Lesson path", sub: "Your serial A1 → C2 journey", tint: "bg-sky-100" },
         { href: `/learn/speaking?lang=${primaryLang}`, icon: "🦊", label: "Speaking with Pip", sub: "Voice call — hold the mic & talk", tint: "bg-red-100" },
         { href: `/learn/flashcards?lang=${primaryLang}`, icon: "🃏", label: "Flashcards", sub: "Words due for review", tint: "bg-sky-100" },
         { href: `/learn/quiz?lang=${primaryLang}`, icon: "❓", label: "Quiz", sub: "Mixed exercises, instant score", tint: "bg-red-100" },
@@ -179,6 +179,7 @@ export default function Nav() {
 
                   <div className="border-t border-ink/10 px-4 py-3">
                     <TtsSpeedToggle />
+                    <VoicePicker lang={primaryLang} />
                   </div>
                   <div className="border-t border-ink/10 px-2 py-2">
                     <button

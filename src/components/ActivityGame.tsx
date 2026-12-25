@@ -7,6 +7,7 @@ import {
   type Attempt, type ReviewForm,
 } from "@/lib/mistake-review";
 import { speakText } from "@/lib/tts";
+import { SlowReplay } from "@/components/TtsSpeedToggle";
 
 /**
  * Child-simple activity player (Dev, 2026-12-25): ONE clear job per
@@ -191,6 +192,7 @@ export default function ActivityGame({
               <span className="target text-2xl">{feedback.correctText}</span>
               <button aria-label="Listen to the right answer" onClick={() => speak(feedback.correctText)}
                 className="ml-2 inline-flex h-11 w-11 items-center justify-center rounded-full bg-white text-xl shadow">🔊</button>
+              <SlowReplay text={feedback.correctText} lang={lang} className="ml-1.5 align-middle" />
             </p>
           )}
           {feedback.english && (
@@ -260,10 +262,17 @@ function ChoiceRound({ round, speak, answer, locked }: any) {
       <div className="mb-4 text-center">
         <p className="font-display text-3xl font-extrabold leading-snug">{round.prompt}</p>
         {round.speak && (
-          <button onClick={() => speak(round.speak)}
-            className="btn-ghost mt-3 min-h-[56px] px-6 text-lg">
-            🔊 {isListen ? "Listen again" : "Hear it"}
-          </button>
+          <span className="mt-3 inline-flex items-center gap-2">
+            <button onClick={() => speak(round.speak)}
+              className="btn-ghost min-h-[56px] px-6 text-lg">
+              🔊 {isListen ? "Listen again" : "Hear it"}
+            </button>
+            <button onClick={() => speak(round.speak, true)}
+              aria-label="Listen slowly"
+              className="btn-ghost min-h-[56px] px-5 text-lg">
+              🐢 Slow
+            </button>
+          </span>
         )}
       </div>
       <div className="grid gap-2.5 sm:grid-cols-2">

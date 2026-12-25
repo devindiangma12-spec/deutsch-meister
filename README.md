@@ -59,6 +59,29 @@ lessons show a locked screen, no peeking/skipping). Enforced in the UI
 and server-side (`POST /api/lessons` checks serial order, cleared game,
 and activity score === total).
 
+**Unit-wise lesson path (2026-12-25):** all 294 lessons/language are
+divided **level → unit** instead of one long ramp: LEVEL header sections
+(Pre-A1 🌱 Start here, A1 👋 First steps … C2 🏆 Mastery; label, x/48
+lessons — Pre-A1 x/6 — progress bar, ✅/▶/🔒 state), inside each level
+its 8 UNIT sections (Pre-A1 = start unit; Units 1–48). Each unit banner
+shows "Unit N", title, level chip, can-do, x/6 lessons + 🎮 bonus games
+with progress bar and state (✅ done / ▶ you are here, red-ringed /
+🔒 locked grey but visible); the unit's 6 S-curve lesson circles + 2
+bonus games (after lessons 3 and 6) live inside its section, pass-gate
+locks and START bubble unchanged. Sticky quick-nav chip bar
+(Pre-A1 A1 A2 B1 B2 C1 C2 with x/total + "▶ My unit" jump); the page
+opens scrolled to the current unit unless a `#lesson-…`/`#unit-N`/
+`#level-x` hash is present (back-from-lesson still lands on the same
+circle). Off-screen unit sections use `content-visibility` so 294
+lessons stay fast. `serialLessons` gained additive `unitNumber`
+(0 = Pre-A1, 1–48), `unitTitle`, `unitIndex` (slugs unchanged);
+`/api/dashboard` additively returns per-language `units[]`, `levels[]`,
+`currentUnit` (and unit fields on `nextLesson`/`canDos`). Dashboard and
+`/learn/progress` show a current-unit card (Unit N, title, x/6, next
+lesson) plus a per-level unit-tile grid (done/current/locked) linking
+to `/learn/lessons#unit-N` / `#level-x` anchors; Progress can-dos are
+grouped by level with unit links.
+
 **Weak-list fixes (2026-12-25):** Dashboard is the one home screen
 (XP/streak/Continue + Today's step-by-step flow folded in; old
 `/learn/today` redirects there). `/learn/progress` is now only the
@@ -256,7 +279,7 @@ Now registered users, XP, streaks and card progress persist in MongoDB.
 | `/api/activities` | GET | — | 34 fun activities/language for the path (2/unit + 2 Pre-A1), completion flags; +10 XP via `/api/lessons` POST |
 | `/translate` | German ↔ French ↔ English dictionary translator |
 | `/learn/flashcards?lang=de\|fr` | Spaced-repetition flashcards + pronunciation |
-| `/learn/lessons` | Serial ramp; tapping a circle opens the lesson page |
+| `/learn/lessons` | Unit-wise path: level sections (Pre-A1–C2) → unit sections (1–48) → S-curve circles; sticky level chips + ▶ My unit; tapping a circle opens the lesson page |
 | `/learn/lesson/[slug]` | One lesson on its own page + 24-question game; pass gate unlocks next |
 | `/learn/activity/[id]` | One bonus fun activity on its own page (same pass gate) |
 | `/learn/today` | Redirects to `/dashboard` (Today's flow lives there) |
@@ -327,3 +350,19 @@ varied form (choice/order/type/listen/speak rotation, total stays 24);
 two correct reviews in later lessons retire it; repeating the mistake
 re-queues the same form once; correct-first-time items are never drilled
 again — teaching keeps moving forward.
+
+**Small-weakness fixes (2026-12-25):** audio is still computer
+text-to-speech, not native human recordings — but every sentence now has a
+🐢 slow-replay button next to 🔊 (lesson lines/dialogue/examples, activity
+listening + feedback, flashcards, quiz answers, reading, translator; mock
+exams keep exam conditions), and the menu offers a computer-voice picker
+when the browser provides more than one de/fr voice (saved choice overrides
+the automatic most-natural ranking; labelled "not a real person").
+Frame-generated B1–C2 vocabulary examples (both languages) were diversified
+with `scripts/improve-vocab-examples.py`: ~8,900 examples regenerated from
+large per-word-class frame pools with correct article/case/gender forms,
+hand-written unique examples kept, ids/words/English glosses unchanged,
+0 duplicate example strings per file, most-repeated sentence skeleton down
+from 25–57× to ≤8× per file (German B1 was already hand-varied, untouched).
+Stale "A1–B1" landing/menu labels corrected to A1–C2; internal-link audit
+clean.

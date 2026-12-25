@@ -218,6 +218,9 @@ export function serialLessons(lang: LangCode) {
   const { preA1, units } = curriculumFor(lang);
   const lessons: any[] = (preA1 ?? []).map((l: any, i: number) => ({
     slug: `${lang}:pre:${l.slug}`, language: lang, level: "Pre-A1", unit: "Pre-A1 · Start here",
+    // Unit-wise path (Dev, 2026-12-25): additive grouping fields only —
+    // Pre-A1 is unit 0; real units are 1–48. Slugs/fields above unchanged.
+    unitNumber: 0, unitTitle: "Start here", unitIndex: -1,
     order: i, role: "On-ramp", title: l.title, canDo: "Sounds, letters and how this course works — before Lesson 1.",
     body: l.body, examples: l.examples ?? [], practice: l.practice ?? [], kind: "pre",
     roleIndex: i + 1,
@@ -239,6 +242,7 @@ export function serialLessons(lang: LangCode) {
       lessons.push({
         slug: `${lang}:u${ui + 1}:l${ri + 1}`, language: lang, level: u.level ?? "A1",
         unit: `Unit ${ui + 1} · ${u.title}`, order: 100 + ui * 6 + ri, role,
+        unitNumber: ui + 1, unitTitle: u.title, unitIndex: ui,
         title: `${u.title} — ${role}`, canDo: u.canDo, story: u.story, mission: u.mission,
         grammar: u.grammar, dialogue: u.dialogue, exercises: u.exercises ?? [],
         vocabThemes: u.vocabThemes ?? [], subtitle: sub, kind: "unit", unitSlug: u.slug,

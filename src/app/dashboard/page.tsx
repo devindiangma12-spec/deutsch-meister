@@ -7,6 +7,79 @@ import type { LangCode } from "@/lib/content";
 import Mascot from "@/components/Mascot";
 
 /**
+ * Unit-wise progress (Dev, 2026-12-25): current unit card + one row of
+ * unit tiles per level (✅ done blue · ▶ current red · 🔒 locked grey).
+ * Every tile jumps to that unit on the lessons path.
+ */
+function UnitMap({ lang, units, levels }: { lang: LangCode; units: any[]; levels: any[] }) {
+  if (!units?.length) return null;
+  return (
+    <div className="mt-5">
+      <div className="flex flex-wrap items-center justify-between gap-2">
+        <p className="font-bold">🗺️ Your units</p>
+        <p className="text-xs font-semibold text-ink/50">✅ done · ▶ you are here · 🔒 locked</p>
+      </div>
+      <div className="mt-2 space-y-2">
+        {(levels ?? []).map((lv: any) => (
+          <div key={lv.level} className="flex items-center gap-2">
+            <Link href={lv.href}
+              className="w-14 shrink-0 text-sm font-extrabold text-ink/70 hover:text-brand"
+              aria-label={`${lv.label}: ${lv.done} of ${lv.total} lessons done — see on the path`}>
+              {lv.level}
+              <span className="block text-[11px] font-bold text-ink/40">{lv.done}/{lv.total}</span>
+            </Link>
+            <div className="flex flex-1 gap-1.5">
+              {units.filter((u) => u.level === lv.level).map((u) => (
+                <Link key={u.unitNumber} href={u.href}
+                  className={`unit-tile unit-tile-${u.state}`}
+                  title={`${u.unitNumber === 0 ? "Start unit" : `Unit ${u.unitNumber}`}: ${u.unitTitle} — ${u.done}/${u.total} lessons`}
+                  aria-label={`${u.unitNumber === 0 ? "Start unit" : `Unit ${u.unitNumber}`}: ${u.unitTitle}, ${u.done} of ${u.total} lessons done${u.state === "locked" ? ", locked" : u.state === "current" ? ", you are here" : ", done"}`}>
+                  {u.state === "done" ? "✅" : u.unitNumber === 0 ? "🌱" : u.unitNumber}
+                </Link>
+              ))}
+            </div>
+          </div>
+        ))}
+      </div>
+      <Link href={`/learn/lessons?lang=${lang}`} className="mt-2 inline-block text-sm font-semibold text-brand">
+        See the full unit path →
+      </Link>
+    </div>
+  );
+}
+
+function CurrentUnitCard({ lang, unit, nextLesson }: { lang: LangCode; unit: any; nextLesson: any }) {
+  if (!unit) return null;
+  return (
+    <div className="mt-4 rounded-3xl border-2 border-red-200 bg-gradient-to-br from-red-50 via-white to-sky-50 p-4">
+      <div className="flex flex-wrap items-center gap-2">
+        <span className="chip chip-on">▶ You are here</span>
+        <span className="chip">{unit.level}</span>
+        <p className="font-display text-xl font-extrabold">
+          {unit.unitNumber === 0 ? "Start unit" : `Unit ${unit.unitNumber}`}
+        </p>
+      </div>
+      <p className="mt-1 font-bold">{unit.unitTitle}</p>
+      <p className="text-sm text-ink/60">🎯 {unit.canDo}</p>
+      <div className="mt-3 flex items-center gap-3">
+        <div className="progress flex-1">
+          <div style={{ width: `${unit.total ? Math.round((unit.done / unit.total) * 100) : 0}%` }} />
+        </div>
+        <p className="shrink-0 text-sm font-extrabold">{unit.done}/{unit.total} lessons</p>
+      </div>
+      {nextLesson && (
+        <p className="mt-2 text-sm text-ink/60">
+          Next lesson: <b className="text-ink">{nextLesson.role}</b>
+        </p>
+      )}
+      <Link href={unit.href} className="btn-ghost mt-3 min-h-[48px] w-full px-4">
+        🗺️ See this unit on my path
+      </Link>
+    </div>
+  );
+}
+
+/**
  * Dashboard (Dev, 2026-12-25): ONE main language only — its panel with a
  * prominent Continue button landing on the exact next lesson. No Both, no
  * side-by-side, no background language. Switch language only in
@@ -61,6 +134,7 @@ export default function Dashboard() {
             🎉 All {name} lessons complete — Pre-A1 to C2. Amazing!
           </p>
         )}
+        <CurrentUnitCard lang={lang} unit={s.currentUnit} nextLesson={s.nextLesson} />
         <div className="mt-4">
           <div className="flex items-center justify-between text-sm">
             <p className="font-bold">🎯 {name} daily goal</p>
@@ -78,6 +152,7 @@ export default function Dashboard() {
           <div><dt className="text-ink/50">Mistakes to repair</dt><dd className="font-bold">{s.mistakesOpen}</dd></div>
           <div><dt className="text-ink/50">Can-do achieved</dt><dd className="font-bold">{s.canDosAchieved} / {s.canDos.length}</dd></div>
         </dl>
+        <UnitMap lang={lang} units={s.units} levels={s.levels} />
         <div className="mt-5 grid grid-cols-3 gap-2 text-center text-sm font-semibold">
           <Link className="btn-ghost" href={`/learn/lessons?lang=${lang}`}>Lessons</Link>
           <Link className="btn-ghost" href={`/learn/flashcards?lang=${lang}`}>{s.due > 0 ? `Review ${s.due}` : "Cards"}</Link>

@@ -43,7 +43,46 @@ export async function GET() {
       .filter((a) => a.day === today && a.language === lang)
       .reduce((sum, a) => sum + (a.xp ?? 0), 0);
     const canDos = lessons.filter((l) => l.kind === "unit" && l.role.startsWith("Dialogue"))
-      .map((l) => ({ unit: l.unit, canDo: l.canDo, achieved: doneSlugs.has(l.slug.replace(":l1", ":l6")) }));
+      .map((l) => ({ unit: l.unit, canDo: l.canDo, achieved: doneSlugs.has(l.slug.replace(":l1", ":l6")),
+        unitNumber: l.unitNumber, unitTitle: l.unitTitle, unitIndex: l.unitIndex, level: l.level,
+        href: `/learn/lessons?lang=${lang}#unit-${l.unitNumber}` }));
+    // Unit-wise progress (Dev, 2026-12-25): every unit (0 = Pre-A1 start,
+    // 1–48 real units) with done/total + state, grouped by level, plus the
+    // current unit card data. Additive — existing fields unchanged.
+    const nextIdx = next ? lessons.indexOf(next) : -1;
+    const unitMap = new Map<number, any>();
+    lessons.forEach((l, i) => {
+      let u = unitMap.get(l.unitNumber);
+      if (!u) {
+        u = { unitNumber: l.unitNumber, unitIndex: l.unitIndex, unitTitle: l.unitTitle,
+          level: l.level, canDo: l.canDo, done: 0, total: 0, firstIdx: i,
+          href: `/learn/lessons?lang=${lang}#unit-${l.unitNumber}` };
+        unitMap.set(l.unitNumber, u);
+      }
+      u.total += 1;
+      if (doneSlugs.has(l.slug)) u.done += 1;
+    });
+    const units = [...unitMap.values()].sort((a, b) => a.unitNumber - b.unitNumber)
+      .map(({ firstIdx, ...u }) => ({ ...u,
+        state: u.done === u.total ? "done"
+          : next && next.unitNumber === u.unitNumber ? "current"
+          : nextIdx >= 0 && firstIdx > nextIdx ? "locked" : "current" }));
+    const LEVEL_LABELS: Record<string, string> = {
+      "Pre-A1": "Pre-A1 · Start here", A1: "A1 · First steps", A2: "A2 · Everyday life",
+      B1: "B1 · Independent user", B2: "B2 · Confident user", C1: "C1 · Advanced", C2: "C2 · Mastery",
+    };
+    const levels = ["Pre-A1", "A1", "A2", "B1", "B2", "C1", "C2"]
+      .map((level) => {
+        const us = units.filter((u) => u.level === level);
+        if (!us.length) return null;
+        return { level, label: LEVEL_LABELS[level] ?? level,
+          done: us.reduce((s, u) => s + u.done, 0), total: us.reduce((s, u) => s + u.total, 0),
+          unitsDone: us.filter((u) => u.state === "done").length, unitsTotal: us.length,
+          state: us.every((u) => u.state === "done") ? "done"
+            : us.some((u) => u.state === "current") ? "current" : "locked",
+          href: `/learn/lessons?lang=${lang}#level-${level.toLowerCase()}` };
+      }).filter(Boolean);
+    const currentUnit = next ? units.find((u) => u.unitNumber === next.unitNumber) ?? null : null;
     return {
       totalCards: cardsFor(lang).length, started: progress.length,
       due: progress.filter((p: any) => new Date(p.dueAt) <= new Date()).length,
@@ -56,10 +95,11 @@ export async function GET() {
       xp: stats.xp ?? 0, streak: stats.streak ?? 0, streakFreezes: stats.streakFreezes ?? 2,
       lastActiveDay: stats.lastActiveDay ?? null,
       dailyGoal: { goalXp: DAILY_GOAL_XP, todayXp, pct: Math.min(100, Math.round((todayXp / DAILY_GOAL_XP) * 100)) },
-      mistakesOpen, quizzes, canDos,
+      mistakesOpen, quizzes, canDos, units, levels, currentUnit,
       canDosAchieved: canDos.filter((c) => c.achieved).length,
       nextLesson: next && {
         slug: next.slug, title: next.title, unit: next.unit, role: next.role, level: next.level,
+        unitNumber: next.unitNumber, unitTitle: next.unitTitle, unitIndex: next.unitIndex,
         href: `/learn/lesson/${encodeURIComponent(next.slug)}`,
       },
     };

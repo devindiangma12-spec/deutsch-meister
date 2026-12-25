@@ -65,17 +65,60 @@ function voiceScore(v: SpeechSynthesisVoice, locale: string): number {
   return score;
 }
 
-/** Best available voice for a locale ("de-DE" / "fr-FR" / "en-GB"), or null. */
+const VOICE_KEY = (base: string) => `deufra-tts-voice-${base}`;
+const VOICE_EVENT = "deufra-tts-voice-change";
+
+/** The learner's saved computer-voice choice for "de"/"fr" (name), or null = auto. */
+export function getSavedVoiceName(locale: string): string | null {
+  if (typeof window === "undefined") return null;
+  try { return window.localStorage.getItem(VOICE_KEY(locale.slice(0, 2))); }
+  catch { return null; }
+}
+
+export function setSavedVoiceName(locale: string, name: string | null) {
+  try {
+    const k = VOICE_KEY(locale.slice(0, 2));
+    if (name) window.localStorage.setItem(k, name);
+    else window.localStorage.removeItem(k);
+  } catch { /* private mode: choice just won't persist */ }
+  window.dispatchEvent(new CustomEvent(VOICE_EVENT));
+}
+
+export function onVoiceChange(fn: () => void): () => void {
+  window.addEventListener(VOICE_EVENT, fn);
+  return () => window.removeEventListener(VOICE_EVENT, fn);
+}
+
+/** All computer voices the browser offers for a locale, most natural first. */
+export function listVoices(locale: string): SpeechSynthesisVoice[] {
+  if (typeof window === "undefined" || !("speechSynthesis" in window)) return [];
+  const seen = new Set<string>();
+  return speechSynthesis.getVoices()
+    .filter((v) => voiceScore(v, locale) > -Infinity)
+    .filter((v) => { const k = `${v.name}|${v.lang}`; if (seen.has(k)) return false; seen.add(k); return true; })
+    .sort((a, b) => voiceScore(b, locale) - voiceScore(a, locale));
+}
+
+/** Re-run `fn` when the browser finishes loading its voice list. */
+export function onVoicesLoaded(fn: () => void): () => void {
+  if (typeof window === "undefined" || !("speechSynthesis" in window)) return () => {};
+  speechSynthesis.addEventListener?.("voiceschanged", fn);
+  return () => speechSynthesis.removeEventListener?.("voiceschanged", fn);
+}
+
+/**
+ * Voice used for a locale: the learner's saved choice if the browser still
+ * offers it, otherwise the most natural ranked voice. These are computer
+ * (text-to-speech) voices, not recordings of real people.
+ */
 export function bestVoice(locale: string): SpeechSynthesisVoice | null {
-  if (typeof window === "undefined" || !("speechSynthesis" in window)) return null;
-  const voices = speechSynthesis.getVoices();
-  let best: SpeechSynthesisVoice | null = null;
-  let bestScore = -Infinity;
-  for (const v of voices) {
-    const s = voiceScore(v, locale);
-    if (s > bestScore) { bestScore = s; best = v; }
+  const voices = listVoices(locale);
+  const saved = getSavedVoiceName(locale);
+  if (saved) {
+    const pick = voices.find((v) => v.name === saved);
+    if (pick) return pick;
   }
-  return bestScore === -Infinity ? null : best;
+  return voices[0] ?? null;
 }
 
 // Voices often load asynchronously; warm the list up so the first tap

@@ -5,6 +5,7 @@ import { MainLanguagePicker, GuestLanguageChip } from "@/components/LangToggle";
 import Link from "next/link";
 import { useLanguageChoice } from "@/components/useLanguageChoice";
 import { speakText } from "@/lib/tts";
+import { SlowReplay } from "@/components/TtsSpeedToggle";
 
 function Flashcards() {
   const router = useRouter();
@@ -98,7 +99,10 @@ function Flashcards() {
               <span className="text-sm text-ink/40">Tap to reveal meaning</span>
             )}
           </button>
-          <button className="btn-bleu mt-3" onClick={() => speak(card.word)}>🔊 Pronounce</button>
+          <span className="mt-3 inline-flex items-center gap-2">
+            <button className="btn-bleu" onClick={() => speak(card.word)}>🔊 Pronounce</button>
+            <SlowReplay text={card.word} lang={lang} />
+          </span>
           {flipped && (
             <div className="mt-5 grid grid-cols-4 gap-2">
               {[["Again", 0, "bg-red-100 text-red-800"], ["Hard", 1, "bg-amber-100 text-amber-800"],
