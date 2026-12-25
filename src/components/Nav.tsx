@@ -9,7 +9,11 @@ type NavUser = { name: string; languageChoice: LanguageChoice | null; isAdmin?: 
 type Item = { href: string; icon: string; label: string; sub: string; tint: string };
 
 /**
- * Top bar + clean professional menu (Dev, 2026-12-25). Logged-out front
+ * Top bar + clean professional menu (Dev, 2026-12-25; menu cleanup same
+ * day — "kachra" full-menu made professional): slim header with quick
+ * pills on desktop, menu = tidy 2-column tiles (icon + label only, no
+ * clutter subtitles), voice controls folded away, one footer row.
+ * Logged-out front
  * page stays simple (Translator · Log in · Start free). After login the
  * top bar is just the logo + menu button, and the menu keeps only the
  * everyday things up front (Learn: dashboard, lesson path, speaking,
@@ -96,12 +100,29 @@ export default function Nav() {
   };
 
   return (
-    <header className="sticky top-0 z-40 border-b-2 border-ink/[0.07] bg-paper/85 backdrop-blur-md">
+    <header className="sticky top-0 z-40 border-b border-ink/[0.06] bg-white/85 shadow-[0_1px_12px_rgba(20,22,31,0.04)] backdrop-blur-md">
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-3 px-4">
         <Link href={user ? "/dashboard" : "/"} className="font-display text-2xl font-extrabold tracking-tight">
           Deu<span className="text-brand">Fra</span>
-          <span className="ml-2 hidden text-xs font-semibold text-bleu sm:inline">DE · FR</span>
         </Link>
+        {user && (
+          <nav aria-label="Quick links" className="hidden items-center gap-1 lg:flex">
+            {[
+              { href: "/dashboard", label: "🏠 Home" },
+              { href: `/learn/lessons?lang=${primaryLang}`, label: "🛤️ Path" },
+              { href: `/learn/speaking?lang=${primaryLang}`, label: "🦊 Speaking" },
+              { href: `/learn/review?lang=${primaryLang}`, label: "⭐ Review" },
+            ].map((q) => (
+              <Link key={q.label} href={q.href}
+                aria-current={pathname === q.href.split("?")[0] ? "page" : undefined}
+                className={`rounded-full px-4 py-2 text-sm font-bold transition-colors ${
+                  pathname === q.href.split("?")[0]
+                    ? "bg-brand/10 text-brand" : "text-ink/60 hover:bg-paper hover:text-ink"}`}>
+                {q.label}
+              </Link>
+            ))}
+          </nav>
+        )}
         <nav className="flex items-center gap-3 sm:gap-5">
           {!user && <Link className={`${link} hidden sm:inline`} href="/translate">Translator</Link>}
           {user ? (
@@ -129,7 +150,7 @@ export default function Nav() {
               {menuOpen && (
                 <div
                   role="menu"
-                  className="menu-sheet absolute right-0 top-full z-50 mt-2.5 w-[min(92vw,21rem)] overflow-hidden rounded-3xl border border-ink/10 bg-white shadow-2xl"
+                  className="menu-sheet absolute right-0 top-full z-50 mt-2.5 w-[min(92vw,20rem)] overflow-hidden rounded-3xl border border-ink/10 bg-white shadow-2xl"
                 >
                   {/* User header */}
                   <div className="flex items-center gap-3 bg-gradient-to-r from-brand/[0.07] to-bleu/[0.07] px-4 py-3.5">
@@ -146,55 +167,56 @@ export default function Nav() {
                     </div>
                   </div>
 
-                  <div className="max-h-[70vh] overflow-y-auto px-2 py-2">
+                  <div className="max-h-[70vh] overflow-y-auto px-3 py-2">
                     {groups.map((g) => (
                       <div key={g.title} className="mb-1">
-                        <p className="px-2.5 pb-1 pt-2 text-[0.65rem] font-extrabold uppercase tracking-[0.14em] text-ink/35">
+                        <p className="px-1 pb-1.5 pt-2.5 text-[0.65rem] font-extrabold uppercase tracking-[0.14em] text-ink/35">
                           {g.title}
                         </p>
-                        {g.items.map((it) => {
-                          const active = isActive(it.href);
-                          return (
-                            <Link
-                              key={it.label}
-                              href={it.href}
-                              role="menuitem"
-                              aria-current={active ? "page" : undefined}
-                              className={`group flex items-center gap-3 rounded-2xl px-2.5 py-2 transition-colors ${
-                                active ? "bg-brand/[0.07]" : "hover:bg-paper"
-                              }`}
-                            >
-                              <span className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-xl text-lg ${it.tint}`}>
-                                {it.icon}
-                              </span>
-                              <span className="min-w-0 flex-1">
-                                <span className={`block truncate text-sm font-bold leading-tight ${active ? "text-brand" : ""}`}>
+                        <div className="grid grid-cols-2 gap-1.5">
+                          {g.items.map((it) => {
+                            const active = isActive(it.href);
+                            return (
+                              <Link
+                                key={it.label}
+                                href={it.href}
+                                role="menuitem"
+                                aria-current={active ? "page" : undefined}
+                                title={it.sub}
+                                className={`flex items-center gap-2.5 rounded-2xl px-3 py-2.5 transition-colors ${
+                                  active ? "bg-brand/[0.08] ring-1 ring-brand/25" : "bg-paper/70 hover:bg-paper"
+                                }`}
+                              >
+                                <span className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-xl text-base ${it.tint}`}>
+                                  {it.icon}
+                                </span>
+                                <span className={`min-w-0 truncate text-sm font-bold leading-tight ${active ? "text-brand" : ""}`}>
                                   {it.label}
                                 </span>
-                                <span className="block truncate text-xs text-ink/45">{it.sub}</span>
-                              </span>
-                              {active
-                                ? <span className="h-2 w-2 shrink-0 rounded-full bg-brand" aria-hidden="true" />
-                                : <span className="shrink-0 text-ink/25 transition-transform group-hover:translate-x-0.5" aria-hidden="true">›</span>}
-                            </Link>
-                          );
-                        })}
+                              </Link>
+                            );
+                          })}
+                        </div>
                       </div>
                     ))}
                   </div>
 
-                  <div className="border-t border-ink/10 px-4 py-3">
-                    <TtsSpeedToggle />
-                    <VoicePicker lang={primaryLang} />
-                  </div>
-                  <div className="border-t border-ink/10 px-2 py-2">
+                  <details className="border-t border-ink/10 px-4 py-2.5">
+                    <summary className="cursor-pointer text-sm font-bold text-ink/60">
+                      🔊 Voice settings
+                    </summary>
+                    <div className="pb-1 pt-2">
+                      <TtsSpeedToggle />
+                      <VoicePicker lang={primaryLang} />
+                    </div>
+                  </details>
+                  <div className="border-t border-ink/10 px-3 py-2.5">
                     <button
                       onClick={logout}
                       role="menuitem"
-                      className="flex w-full items-center gap-3 rounded-2xl px-2.5 py-2 text-left transition-colors hover:bg-red-50"
+                      className="flex w-full items-center justify-center gap-2 rounded-2xl bg-red-50 px-3 py-2.5 text-sm font-bold text-red-600 transition-colors hover:bg-red-100"
                     >
-                      <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-red-50 text-lg">↩️</span>
-                      <span className="text-sm font-bold text-red-600">Log out</span>
+                      ↩️ Log out
                     </button>
                   </div>
                 </div>
