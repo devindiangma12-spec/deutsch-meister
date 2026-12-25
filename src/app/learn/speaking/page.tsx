@@ -4,7 +4,7 @@ import { useRouter, useSearchParams } from "next/navigation";
 import { MainLanguagePicker, GuestLanguageChip } from "@/components/LangToggle";
 import { useLanguageChoice } from "@/components/useLanguageChoice";
 import { LANG_LABEL } from "@/lib/choice";
-import { CEFR_LEVELS, SPEAKING_FOCI, speechLocale, type CefrLevel, type SpeakingFocus } from "@/lib/speaking";
+import { SPEAKING_FOCI, speechLocale, type CefrLevel, type SpeakingFocus } from "@/lib/speaking";
 import tutorData from "@/data/tutor.json";
 import Mascot, { Confetti, type MascotMood } from "@/components/Mascot";
 import { speakText } from "@/lib/tts";
@@ -93,7 +93,7 @@ function SpeakingInner() {
   // conversation + suggestion chips stay in the target language.
   const T = {
     title: "Speaking with Pip", freeTalk: "🦊 Free talk", courseTutor: "Course tutor",
-    level: "Level", heard: "Heard", understood: "Understood as",
+    level: "Your level", heard: "Heard", understood: "Understood as",
     hold: "🎤 Hold & speak", holdHint: "Press and hold the button, speak, then release. Slide up = hands-free 🔒",
     listening: "I'm listening… keep talking", locked: "🔒 Hands-free — tap to send",
     thinking: "Pip is thinking…", speaking: "Pip is speaking…", tapPip: "Tap Pip 👋",
@@ -102,7 +102,7 @@ function SpeakingInner() {
     summary: "🎉 Summary · +15 XP", canNow: "You can now:", fix: "Say it better:",
     newChunks: "New phrases:", next: "Next step:", shadow: "🪞 Repeat after me:",
     focus: { fluency: "🗣️ Fluency", accuracy: "🎯 Accuracy", shadowing: "🪞 Shadowing" } as Record<SpeakingFocus, string>,
-    aiLive: "AI tutor is live — free conversation from A1 to C2.",
+    aiLive: "AI tutor is live — Pip talks at your course level, automatically.",
     aiOff: "Course tutor active. The AI tutor starts as soon as its key is on the server.",
     errAi: "⚠️ AI tutor unreachable right now. The course tutor carries on.",
     errNet: "⚠️ Network problem — try again.",
@@ -118,7 +118,11 @@ function SpeakingInner() {
     youSaid: "You:",
   };
 
+  // NO manual level picker (Dev, 2026-12-25): speaking level auto-follows
+  // course progress — A1 lessons = A1 speaking; finishing into A2 shifts
+  // speaking to A2 automatically, and so on to C2. Guests start Pre-A1/A1.
   const [level, setLevel] = useState<CefrLevel>("A1");
+  const [courseLevel, setCourseLevel] = useState<string>("Pre-A1");
   const [focus, setFocus] = useState<SpeakingFocus>("fluency");
   const [scenarioId, setScenarioId] = useState<string>("intro");
   const [step, setStep] = useState(0);
@@ -202,9 +206,13 @@ function SpeakingInner() {
     start("intro", false);
     setAiMode(false); setAiTurns(0); setAiSuggest([]);
     fetch("/api/speaking/chat").then((r) => r.json()).then((d) => setAiLive(!!d.ai)).catch(() => setAiLive(false));
-    fetch("/api/dashboard").then((r) => r.json()).then((d) => {
-      const cefr = String(d?.[lang]?.cefr ?? "");
-      setLevel(cefr.includes("B1 complete") ? "B2" : cefr.includes("A2 complete") ? "B1" : cefr.includes("A1 complete") ? "A2" : "A1");
+    // Auto level = level of the next unfinished lesson in THIS language.
+    fetch(`/api/lessons?lang=${lang}`).then((r) => r.json()).then((d) => {
+      const lessons: any[] = Array.isArray(d?.lessons) ? d.lessons : [];
+      const next = lessons.find((l) => l.slug === d?.nextLesson) ?? lessons.find((l) => !l.completed);
+      const lvl = String(next?.level ?? "C2"); // all done -> C2
+      setCourseLevel(lvl);
+      setLevel((["A1","A2","B1","B2","C1","C2"].includes(lvl) ? lvl : "A1") as CefrLevel);
     }).catch(() => {});
     /* eslint-disable-next-line react-hooks/exhaustive-deps */ }, [lang]);
   useEffect(() => () => {
@@ -458,13 +466,12 @@ function SpeakingInner() {
       </div>
       <p className="mb-4 text-sm text-ink/50">{aiLive ? T.aiLive : T.aiOff}</p>
 
-      {/* Small controls: level A1–C2 + focus + scenario */}
+      {/* Small controls: auto level label (no picker) + focus + scenario */}
       <div className="mb-2 flex flex-wrap items-center gap-1.5">
-        <span className="text-xs font-bold uppercase tracking-wide text-ink/40">{T.level}</span>
-        {CEFR_LEVELS.map((l) => (
-          <button key={l} onClick={() => setLevel(l)}
-            className={`chip px-3 py-1.5 text-xs font-bold ${level === l ? "bg-brand text-white" : "bg-ink/5"}`}>{l}</button>
-        ))}
+        <span className="chip bg-brand/10 px-3 py-1.5 text-xs font-bold text-brand"
+          title="Pip's level follows your lessons automatically">
+          🎯 {T.level}: {courseLevel}{courseLevel !== level ? ` · speaking ${level}` : ""} · auto
+        </span>
         <span className="mx-1 text-ink/20">|</span>
         {SPEAKING_FOCI.map((f) => (
           <button key={f.id} onClick={() => setFocus(f.id)}
@@ -482,7 +489,7 @@ function SpeakingInner() {
         {tutor.scenarios.map((s: any) => (
           <button key={s.id} onClick={() => (aiLive ? startAi(s.id) : start(s.id))}
             className={`chip px-4 py-2 text-sm font-semibold ${scenarioId === s.id && (!aiLive || aiMode) ? "bg-brand text-white" : "bg-ink/5"}`}>
-            {({ intro: "👋 Introduce yourself", cafe: "☕ At the café", shopping: "🛒 Shopping", directions: "🧭 Asking directions", doctor: "🩺 At the doctor" } as Record<string, string>)[s.id] ?? s.title} · {s.level}
+            {({ intro: "👋 Introduce yourself", cafe: "☕ At the café", shopping: "🛒 Shopping", directions: "🧭 Asking directions", doctor: "🩺 At the doctor" } as Record<string, string>)[s.id] ?? s.title}
           </button>
         ))}
         {aiLive && aiMode && (

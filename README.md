@@ -215,7 +215,10 @@ to their most recently active language. Serial path, nothing tested before it is
   in a German/French voice with a subtitle line; corrections are spoken gently
   + a small card; suggested replies are tappable chips that speak; transcript
   history is collapsible and typing is only a fallback toggle. Advanced AI
-  tutor A1–C2 — free conversation + role-play, a human-like native friend:
+  tutor — free conversation + role-play at the learner's AUTO course level
+  (no manual A1–C2 picker, Dev 2026-12-25: speaking follows lesson
+  progress, A1 lessons = A1 speaking, shifting up automatically;
+  server derives the level, guests start Pre-A1/A1), a human-like native friend:
   short turns, one
   question at a time, react first then gently correct, particles/fillers and
   everyday chunks scaled to level, fluency/accuracy/shadowing focus,
@@ -301,7 +304,7 @@ Now registered users, XP, streaks and card progress persist in MongoDB.
 | `/dashboard` | Own ID: main-language Continue, XP, streak, daily goal, Today's step-by-step flow |
 | `/learn/progress` | What you learned: can-do portfolio only (no duplicate stats) |
 | `/learn/reading` | Jokes / stories / fun facts by level + live world trending news |
-| `/learn/speaking` | Speaking voice call with Pip A1–C2: hold-to-talk mic + lock, Pip speaks aloud (TTS de/fr), human-like AI tutor (with `AI_API_KEY`) + course-tutor fallback, fluency/accuracy/shadowing, session summary |
+| `/learn/speaking` | Speaking voice call with Pip at auto course level (no level picker): hold-to-talk mic + lock, Pip speaks aloud (TTS de/fr), human-like AI tutor (with `AI_API_KEY`) + course-tutor fallback, fluency/accuracy/shadowing, session summary |
 | `/api/activities` | GET | — | 34 fun activities/language for the path (2/unit + 2 Pre-A1), completion flags; +10 XP via `/api/lessons` POST |
 | `/translate` | German ↔ French ↔ English dictionary translator |
 | `/learn/flashcards?lang=de\|fr` | Spaced-repetition flashcards + pronunciation |
@@ -332,7 +335,7 @@ Now registered users, XP, streaks and card progress persist in MongoDB.
 | `/api/reading?lang=&type=&level=` | GET | ✅ | Jokes/stories/facts |
 | `/api/news?lang=` | GET | ✅ | Live WORLD trending news in de/fr (world-section RSS, hourly cache, seeded fallback labelled) |
 | `/api/speaking/complete` | POST | ✅ | Speaking completion +15 XP (that language), saves session summary |
-| `/api/speaking/chat` | GET/POST | ✅ | AI tutor status / AI conversation A1–C2 + summary (503 until `AI_API_KEY` set) |
+| `/api/speaking/chat` | GET/POST | ✅ | AI tutor status / AI conversation at auto course level + summary (503 until `AI_API_KEY` set) |
 | `/api/admin/users` | GET | 🔐 admin | All-users overview (same data as `/admin`); 403 for guest + normal user; never returns password hashes/session data |
 
 ## Database schema (MongoDB collections)

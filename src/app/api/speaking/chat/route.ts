@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import { currentUser } from "@/lib/auth";
-import type { LangCode } from "@/lib/content";
+import { serialLessons, type LangCode } from "@/lib/content";
+import { connectDb, LessonProgress } from "@/lib/db";
 import { asCefr, tutorSystemPrompt, summaryPrompt, type SpeakingFocus } from "@/lib/speaking";
 import { AI_KEY, AI_PRIMARY_MODEL, askAiJson } from "@/lib/ai";
 
@@ -23,7 +24,8 @@ import { AI_KEY, AI_PRIMARY_MODEL, askAiJson } from "@/lib/ai";
  * falls back to the scripted course tutor — no fake AI replies. The moment
  * the key lands in env, this route goes live with no code change.
  * GET  → { ai: boolean, model?: string }
- * POST { lang, level:A1..C2, mode, focus, inputSource, history, message }
+ * POST { lang, mode, focus, inputSource, history, message } — level is
+ * derived server-side from course progress (no manual picker, Dev 2026-12-25)
  *      → { ai:true, reply, interpreted, correction, pronunciation,
  *          chunk, shadow, suggestions[] }
  * Fixed language rule (Dev): same language in, understood and answered in
@@ -62,7 +64,12 @@ export async function POST(req: Request) {
 
   const body = await req.json().catch(() => ({}));
   const lang: LangCode = body.lang === "fr" ? "fr" : "de";
-  const level = asCefr(body.level);
+  // Auto level: level of the next unfinished lesson (Pre-A1 -> A1 speaking,
+  // all done -> C2). Client-sent level is ignored on purpose.
+  await connectDb();
+  const done = new Set((await LessonProgress.distinct("slug", { userId: user.id })).filter(Boolean));
+  const nextLesson = serialLessons(lang).find((l) => !done.has(l.slug));
+  const level = asCefr(nextLesson?.level ?? "C2");
   const mode = String(body.mode || "free").slice(0, 60);
   const focus: SpeakingFocus = ["fluency", "accuracy", "shadowing"].includes(body.focus) ? body.focus : "fluency";
   const inputSource = body.inputSource === "voice" ? "voice" : "text";
