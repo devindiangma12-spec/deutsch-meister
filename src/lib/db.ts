@@ -214,6 +214,23 @@ const speakingSessionSchema = new Schema(
 export const SpeakingSession: Model<any> =
   mongoose.models.SpeakingSession || mongoose.model("SpeakingSession", speakingSessionSchema);
 
+/** Cached human-like neural TTS audio (official provider only, see
+ *  /api/tts). Same sentence is never generated twice — saves free-tier
+ *  quota. Keyed by sha256(lang + voice + rate + text). */
+const ttsCacheSchema = new Schema(
+  {
+    hash: { type: String, required: true, unique: true, index: true },
+    lang: String,
+    voice: String,
+    text: String,
+    audio: Buffer, // mp3
+    hits: { type: Number, default: 0 },
+  },
+  { timestamps: true },
+);
+export const TtsCache: Model<any> =
+  mongoose.models.TtsCache || mongoose.model("TtsCache", ttsCacheSchema);
+
 /* ------------------------------ Migration ------------------------------ */
 
 /** Drop legacy unique indexes that mixed/blocked per-language progress, then

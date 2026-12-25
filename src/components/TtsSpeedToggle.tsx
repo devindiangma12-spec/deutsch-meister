@@ -2,7 +2,8 @@
 import { useEffect, useState } from "react";
 import {
   getTtsSpeed, setTtsSpeed, onTtsSpeedChange, speakText, listVoices,
-  getSavedVoiceName, setSavedVoiceName, onVoicesLoaded, type TtsSpeed,
+  getSavedVoiceName, setSavedVoiceName, onVoicesLoaded,
+  getVoiceMode, setVoiceMode, type TtsSpeed,
 } from "@/lib/tts";
 
 /**
@@ -63,39 +64,48 @@ const SAMPLE: Record<string, string> = {
 };
 
 /**
- * Computer-voice picker (menu): shown only when the browser offers more
- * than one voice for the learner's language. Honest label — these are
- * computer (text-to-speech) voices, not real people. The saved choice
- * overrides the automatic most-natural ranking everywhere.
+ * Voice picker (menu). Default is the human-like neural voice: an
+ * official provider on the owner's own account (Azure AI Speech) via
+ * /api/tts, falling back to this device's most natural voice when the
+ * provider is not configured or offline. Learners may instead pin one
+ * device voice. Honest label: AI voices, not recordings of real people.
  */
 export function VoicePicker({ lang }: { lang: "de" | "fr" }) {
   const [voices, setVoices] = useState<SpeechSynthesisVoice[]>([]);
   const [saved, setSaved] = useState<string | null>(null);
+  const [mode, setMode] = useState<"human" | "device">("human");
 
   useEffect(() => {
-    const refresh = () => { setVoices(listVoices(lang)); setSaved(getSavedVoiceName(lang)); };
+    const refresh = () => {
+      setVoices(listVoices(lang));
+      setSaved(getSavedVoiceName(lang));
+      setMode(getVoiceMode(lang));
+    };
     refresh();
     return onVoicesLoaded(refresh);
   }, [lang]);
 
-  if (voices.length <= 1) return null;
   const choose = (name: string) => {
-    const v = name || null;
-    setSaved(v);
-    setSavedVoiceName(lang, v);
+    if (!name) { // human-like neural (default)
+      setMode("human"); setVoiceMode(lang, "human");
+    } else {
+      setMode("device"); setVoiceMode(lang, "device");
+      setSaved(name); setSavedVoiceName(lang, name);
+    }
     speakText(SAMPLE[lang], lang, { rate: 0.9 });
   };
   return (
     <div className="mt-3">
       <label htmlFor="deufra-voice" className="text-sm font-bold text-ink/60">
-        Computer voice <span className="font-semibold text-ink/45">(not a real person)</span>:
+        Voice <span className="font-semibold text-ink/45">(AI voice, not a real person)</span>:
       </label>
       <div className="mt-1.5 flex items-center gap-2">
-        <select id="deufra-voice" value={saved ?? ""} onChange={(e) => choose(e.target.value)}
+        <select id="deufra-voice" value={mode === "human" ? "" : (saved ?? "")}
+          onChange={(e) => choose(e.target.value)}
           className="min-w-0 flex-1 rounded-full bg-ink/5 px-3.5 py-2 text-sm font-bold text-ink/80">
-          <option value="">✨ Auto — most natural ({voices[0]?.name})</option>
+          <option value="">✨ Human-like neural voice (online)</option>
           {voices.map((v) => (
-            <option key={`${v.name}|${v.lang}`} value={v.name}>{v.name} ({v.lang})</option>
+            <option key={`${v.name}|${v.lang}`} value={v.name}>📱 {v.name} ({v.lang})</option>
           ))}
         </select>
         <button type="button" aria-label="Hear this voice"

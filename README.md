@@ -385,3 +385,32 @@ reached via `serialLessons` unitNumber/level, lessons done x/294 with
 DE/FR split, XP, streak, last active). Password hashes and session
 data are never selected or returned. To open it: log in with the admin
 account, then Menu → Admin (or go to `/admin`).
+
+**Human-like voice, safely (2026-12-25):** Dev's rule — voice source must
+be totally safe and legal: no scraped/unofficial TTS endpoints (the
+unofficial Edge read-aloud endpoint and Google Translate TTS endpoint were
+checked and REJECTED as ToS-violating scraping), no stolen keys, no voice
+clones. Groq's official TTS (Canopy Orpheus, on Dev's own Groq account)
+was also checked: English + Arabic voices only, no German/French, so it
+cannot voice this app. Chosen official provider: **Microsoft Azure AI
+Speech** neural voices (de-DE-KatjaNeural, fr-FR-DeniseNeural) via
+`/api/tts`, using Dev's own Azure key in Vercel env vars
+(`AZURE_SPEECH_KEY`, `AZURE_SPEECH_REGION` — see `.env.example`; never put
+the key in chat or code). Licence/terms: official Azure API under
+Microsoft's terms on Dev's own subscription; free F0 tier = 0.5M neural
+characters/month, then Neural $15/1M characters (Microsoft pricing page,
+checked 2026-12-25). Generated audio is cached in MongoDB
+(hash of lang+voice+rate+text) + immutable HTTP cache, so the same
+sentence is never generated/billed twice; per-IP generation rate limit.
+**Until Dev creates the free Azure Speech resource and adds the two env
+vars, `/api/tts` returns 501 and every 🔊 uses the browser's most natural
+neural voice** (ranked Natural/Neural > Google > Microsoft > known native
+names) with humanised sentence-by-sentence delivery and natural pauses —
+no breakage, online or offline. Menu voice picker defaults to
+"✨ Human-like neural voice (online)"; device voices remain selectable.
+Honest label everywhere: AI voice, not a recording of a real person.
+Other official options priced for Dev's decision (2026-12-25):
+Google Cloud TTS — WaveNet free 4M chars/month then $4/1M, Neural2 free
+1M then $16/1M (billing account required); ElevenLabs — free 10k
+credits/month but NO commercial licence on free, Starter $6/month;
+Azure F0 above is the recommended free + commercial-safe route.

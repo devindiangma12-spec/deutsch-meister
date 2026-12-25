@@ -1,11 +1,14 @@
 /**
  * Shared text-to-speech for the whole app (client-side only).
  *
- * Voice quality: browsers ship many voices per language and the default is
- * often the robotic one. We rank every de-DE / fr-FR voice the browser
- * offers and always pick the most natural-sounding one (neural/natural
- * voices first, then Google / Microsoft, then known good native names),
- * instead of "first voice that matches the language".
+ * Human-like voice, safely and legally (Dev's rule, 2026-12-25): the app
+ * first asks our own /api/tts, which uses ONLY an official provider on
+ * Dev's own account (Microsoft Azure AI Speech neural voices, free F0
+ * tier) with MongoDB caching. No scraped/unofficial endpoints, ever.
+ * Until Dev adds his Azure key in Vercel env vars, /api/tts answers 501
+ * and we fall back to the browser's most natural neural voice (ranked
+ * below) with humanised delivery: sentence-by-sentence with natural
+ * pauses instead of one robotic run-on.
  *
  * Speed: one Slow / Normal choice for the whole app, saved in localStorage
  * ("deufra-tts-speed") so it survives reloads. Every speak() in the app
@@ -66,6 +69,19 @@ function voiceScore(v: SpeechSynthesisVoice, locale: string): number {
 }
 
 const VOICE_KEY = (base: string) => `deufra-tts-voice-${base}`;
+const MODE_KEY = (base: string) => `deufra-voice-mode-${base}`;
+
+/** "human" (default: official neural voice online, browser neural fallback)
+ *  or "device" (learner explicitly picked a browser voice in the menu). */
+export function getVoiceMode(locale: string): "human" | "device" {
+  if (typeof window === "undefined") return "human";
+  try { return window.localStorage.getItem(MODE_KEY(locale.slice(0, 2))) === "device" ? "device" : "human"; }
+  catch { return "human"; }
+}
+export function setVoiceMode(locale: string, mode: "human" | "device") {
+  try { window.localStorage.setItem(MODE_KEY(locale.slice(0, 2)), mode); } catch { /* private mode */ }
+  window.dispatchEvent(new CustomEvent(VOICE_EVENT));
+}
 const VOICE_EVENT = "deufra-tts-voice-change";
 
 /** The learner's saved computer-voice choice for "de"/"fr" (name), or null = auto. */
@@ -143,30 +159,106 @@ export type SpeakOptions = {
   onError?: () => void;
 };
 
+let speakGen = 0; // bumped on every speak/cancel so stale queues stop
+let currentAudio: HTMLAudioElement | null = null;
+// Remember "neural voice not configured" for the session so we don't add
+// a failed request before every single sentence.
+let neuralUnavailableUntil = 0;
+
+function stopAll() {
+  speakGen++;
+  if (currentAudio) { currentAudio.pause(); currentAudio.src = ""; currentAudio = null; }
+  if ("speechSynthesis" in window) speechSynthesis.cancel();
+}
+
+/** Browser-voice delivery, humanised: one sentence at a time with a short
+ *  natural pause between, most natural ranked voice, gentle pitch. */
+function speakWithBrowser(text: string, full: string, rate: number, opts: SpeakOptions, gen: number) {
+  if (!("speechSynthesis" in window)) { opts.onEnd?.(); return false; }
+  warmVoices();
+  const parts = text.match(/[^.!?…]+[.!?…]+["»”']?|[^.!?…]+$/g)?.map((x) => x.trim()).filter(Boolean) ?? [text];
+  let i = 0;
+  let started = false;
+  const next = () => {
+    if (gen !== speakGen) return; // cancelled / replaced
+    if (i >= parts.length) { opts.onEnd?.(); return; }
+    const u = new SpeechSynthesisUtterance(parts[i++]);
+    u.lang = full;
+    const voice = bestVoice(full);
+    if (voice) u.voice = voice;
+    u.rate = Math.min(1.15, Math.max(0.5, rate));
+    u.pitch = 1.02;
+    u.onstart = () => { if (!started) { started = true; opts.onStart?.(); } };
+    u.onend = () => { if (gen === speakGen) setTimeout(next, 140); };
+    u.onerror = () => { if (gen === speakGen) (opts.onError ?? opts.onEnd)?.(); };
+    speechSynthesis.speak(u);
+  };
+  next();
+  return true;
+}
+
 /**
- * Speak `text` in `locale` ("de-DE" | "fr-FR" | "en-GB", or bare "de"/"fr")
- * with the most natural voice available and the saved Slow/Normal speed.
- * Returns false when speech synthesis is unavailable (callers' onEnd still
- * fires so flows that wait for speech never hang).
+ * Speak `text` in `locale` ("de-DE" | "fr-FR" | "en-GB", or bare "de"/"fr").
+ * Human-like official neural voice first (/api/tts, cached server-side);
+ * browser's most natural voice as fallback (offline, not configured, or
+ * provider error). Saved Slow/Normal speed applies either way.
+ * Returns false only when no speech is possible at all (onEnd still fires
+ * so flows that wait for speech never hang).
  */
 export function speakText(text: string, locale: string, opts: SpeakOptions = {}): boolean {
   const full = locale === "de" ? "de-DE" : locale === "fr" ? "fr-FR" : locale === "en" ? "en-GB" : locale;
-  if (!text?.trim() || typeof window === "undefined" || !("speechSynthesis" in window)) {
+  if (!text?.trim() || typeof window === "undefined") {
     opts.onEnd?.();
     return false;
   }
-  warmVoices();
-  const u = new SpeechSynthesisUtterance(text);
-  u.lang = full;
-  const voice = bestVoice(full);
-  if (voice) u.voice = voice;
+  if (opts.cancel !== false) stopAll();
+  const gen = speakGen;
+  // cancel:false = queue after whatever is speaking now (e.g. "listen to
+  // the whole dialogue" plays line by line, never overlapping).
+  if (opts.cancel === false && (currentAudio || ("speechSynthesis" in window && speechSynthesis.speaking))) {
+    const wait = () => {
+      if (gen !== speakGen) { opts.onEnd?.(); return; }
+      if (currentAudio || ("speechSynthesis" in window && speechSynthesis.speaking)) {
+        setTimeout(wait, 200); return;
+      }
+      speakText(text, locale, { ...opts, cancel: true });
+    };
+    setTimeout(wait, 200);
+    return true;
+  }
   const base = opts.rate ?? 0.9;
   const rate = opts.extraSlow ? Math.min(base, 0.6) : getTtsSpeed() === "slow" ? base * 0.75 : base;
-  u.rate = Math.min(1.15, Math.max(0.5, rate));
-  if (opts.onStart) u.onstart = opts.onStart;
-  if (opts.onEnd) u.onend = opts.onEnd;
-  u.onerror = () => { (opts.onError ?? opts.onEnd)?.(); };
-  if (opts.cancel !== false) speechSynthesis.cancel();
-  speechSynthesis.speak(u);
+
+  const useNeural =
+    getVoiceMode(full) === "human" &&
+    navigator.onLine !== false &&
+    Date.now() > neuralUnavailableUntil &&
+    ["de", "fr", "en"].includes(full.slice(0, 2));
+
+  if (!useNeural) return speakWithBrowser(text, full, rate, opts, gen);
+
+  const audio = new Audio(
+    `/api/tts?lang=${full.slice(0, 2)}&rate=${rate.toFixed(2)}&text=${encodeURIComponent(text.slice(0, 600))}`,
+  );
+  currentAudio = audio;
+  let settled = false;
+  const fallback = () => {
+    if (settled || gen !== speakGen) return;
+    settled = true;
+    if (currentAudio === audio) currentAudio = null;
+    speakWithBrowser(text, full, rate, opts, gen);
+  };
+  // Don't leave the learner waiting on a slow network: if the neural
+  // voice hasn't started in 6s, speak with the browser voice instead.
+  const timer = setTimeout(fallback, 6000);
+  audio.onplaying = () => { settled = true; clearTimeout(timer); if (gen === speakGen) opts.onStart?.(); };
+  audio.onended = () => { clearTimeout(timer); if (gen === speakGen) opts.onEnd?.(); };
+  audio.onerror = () => {
+    clearTimeout(timer);
+    // 501 = provider not configured yet: stop asking for a while.
+    neuralUnavailableUntil = Date.now() + 30 * 60_000;
+    fallback();
+  };
+  audio.play().catch(() => { clearTimeout(timer); fallback(); });
   return true;
 }
