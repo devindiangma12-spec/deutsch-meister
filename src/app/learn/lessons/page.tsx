@@ -23,7 +23,7 @@ const UNIT_COLORS = [
   ["#991b1b", "#dc2626"], ["#075985", "#38bdf8"],
 ];
 /** S-curve offsets (px) — serial winding path, our own dotted route. */
-const OFFSETS = [0, 58, 88, 58, 0, -58, -88, -58];
+const OFFSETS = [0, 36, 56, 36, 0, -36, -56, -36]; // phone-safe winding (360px)
 const LEVELS = [
   { level: "Pre-A1", label: "Start here", icon: "🌱" },
   { level: "A1", label: "First steps", icon: "👋" },
@@ -366,7 +366,7 @@ function LessonsInner() {
                             onClick={() => router.push(`/learn/activity/${encodeURIComponent(a.id)}`)}>
                             <span aria-hidden="true">{a.completed ? "✅" : locked ? "🔒" : a.icon}</span>
                           </button>
-                          <p className="mt-2 max-w-[190px] text-center text-xs font-bold leading-tight text-ink/70">
+                          <p className="mt-2 max-w-[150px] sm:max-w-[190px] text-center text-xs font-bold leading-tight text-ink/70">
                             🎮 Bonus game · +10 XP
                             <span className="block font-medium text-ink/45">{a.title}</span>
                           </p>
@@ -401,7 +401,7 @@ function LessonsInner() {
                               transform="rotate(-90 38 38)" style={{ transition: "stroke-dashoffset 0.7s" }} />
                           </svg>
                         </button>
-                        <p className="mt-2 max-w-[190px] text-center text-xs font-bold leading-tight text-ink/70">
+                        <p className="mt-2 max-w-[150px] sm:max-w-[190px] text-center text-xs font-bold leading-tight text-ink/70">
                           {l.role}
                           <span className="block font-medium text-ink/45">
                             {l.kind === "boss" ? "Boss test · beat 80%"

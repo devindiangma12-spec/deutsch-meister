@@ -55,7 +55,7 @@ export default async function Home() {
           <Mascot size={168} mood="happy" message="Hi! I'm Pip, your learning buddy 🦊" />
         </div>
         <p className="eyebrow relative">🇩🇪 German · 🇫🇷 French · taught in English</p>
-        <h1 className="display relative mx-auto mt-5 max-w-3xl text-5xl sm:text-7xl">
+        <h1 className="display relative mx-auto mt-5 max-w-3xl text-4xl sm:text-7xl">
           Learn German or French,{" "}
           <span className="grad-text">one honest lesson</span> at a time.
         </h1>
@@ -64,7 +64,7 @@ export default async function Home() {
           voices you can slow down, fun games and progress saved to your account. Every number
           below comes from the real course data — not marketing.
         </p>
-        <div className="relative mt-9 flex flex-wrap justify-center gap-3">
+        <div className="relative mx-auto mt-9 flex max-w-sm flex-col justify-center gap-3 sm:max-w-none sm:flex-row sm:flex-wrap">
           <Link href="/register" className="btn-primary !px-8 !py-3.5 !text-lg">▶ Start learning free</Link>
           <Link href="/translate" className="btn-ghost !px-8 !py-3.5 !text-lg">Try the translator</Link>
         </div>
