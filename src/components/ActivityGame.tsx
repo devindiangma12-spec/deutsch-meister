@@ -47,6 +47,13 @@ export default function ActivityGame({
   const [finished, setFinished] = useState(false);
   const [showTrick, setShowTrick] = useState(false);
   const [rounds, setRounds] = useState<Round[]>(activity.rounds);
+  // Boss mode (deep course): first-try scoring, wrong = learn + move on,
+  // pass at 80%, fail = repair round + retry with NEW questions.
+  const isBoss = !!(activity as any).boss;
+  const [bossAttempt, setBossAttempt] = useState(0);
+  const [bossFailed, setBossFailed] = useState(false);
+  const firstTry = useRef<Map<number, boolean>>(new Map());
+  const [firstScore, setFirstScore] = useState(0);
   const round: Round | undefined = rounds[roundIdx];
   const total = rounds.length;
   const recorded = useRef<Set<string>>(new Set());
@@ -84,6 +91,10 @@ export default function ActivityGame({
   }
 
   function answer(ok: boolean, detail: AnswerDetail = {}) {
+    if (isBoss && !firstTry.current.has(roundIdx)) {
+      firstTry.current.set(roundIdx, ok);
+      if (ok) setFirstScore((v) => v + 1);
+    }
     // Match/flip record per pair instead (round has no single item).
     if (round?.targetText && round.form) {
       recordItem(round.targetText, round.english, round.form, ok, !!round.review);
@@ -100,6 +111,17 @@ export default function ActivityGame({
     setFeedback(null);
     setAttempt(0);
     if (roundIdx + 1 >= total) {
+      if (isBoss && !activity.completed) {
+        const finalScore = [...firstTry.current.values()].filter(Boolean).length;
+        const r = await fetch("/api/lessons", {
+          method: "POST", headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ slug: activity.id, score: finalScore, total }),
+        }).catch(() => null);
+        setFinished(true);
+        if (!r || !r.ok) { setBossFailed(true); return; } // repair + retry
+        onDone(activity.id);
+        return;
+      }
       setFinished(true);
       if (!activity.completed) {
         await fetch("/api/lessons", {
@@ -110,6 +132,20 @@ export default function ActivityGame({
       }
       onDone(activity.id);
     } else setRoundIdx(roundIdx + 1);
+  }
+
+  async function retryBoss() {
+    const n = bossAttempt + 1;
+    setBossAttempt(n);
+    const d = await (await fetch(
+      `/api/activities?lang=${lang}&lesson=${encodeURIComponent(activity.lessonSlug ?? "")}&attempt=${n}`,
+    )).json().catch(() => ({}));
+    if (d.activity?.rounds?.length) setRounds(d.activity.rounds);
+    firstTry.current = new Map();
+    recorded.current = new Set();
+    scoredRounds.current = new Set();
+    setFirstScore(0); setScore(0); setRoundIdx(0);
+    setFinished(false); setBossFailed(false); setFeedback(null);
   }
 
   const mood: MascotMood = finished ? "celebrate" : feedback ? (feedback.ok ? "happy" : "encourage") : "idle";
@@ -124,7 +160,8 @@ export default function ActivityGame({
           message={finished ? "You did it! 🎉" : feedback ? (feedback.ok ? "Yes! Great job! ⭐" : "Good try! Look 👇") : undefined} />
         <div className="min-w-0 flex-1">
           <p className="font-display text-lg font-extrabold leading-tight">
-            {finished ? "🎉 Finished!" : `Question ${roundIdx + 1} of ${total}`}
+            {finished ? (bossFailed ? "👑 Boss not beaten — yet!" : "🎉 Finished!")
+              : `${isBoss ? "👑 Boss · " : ""}Question ${roundIdx + 1} of ${total}${isBoss ? ` · ⭐ ${firstScore} first-try` : ""}`}
           </p>
           <p className="text-sm font-bold text-ink/50" aria-label={`${score} stars`}>
             {"⭐".repeat(Math.min(score, 10))}{score > 10 ? ` ×${score}` : ""}{score === 0 ? "☆" : ""}
@@ -146,15 +183,39 @@ export default function ActivityGame({
       )}
 
       {finished ? (
+        bossFailed ? (
+          <div className="rounded-3xl bg-amber-50 px-5 py-6 text-center ring-2 ring-amber-200">
+            <p className="text-4xl" aria-hidden="true">👑💪</p>
+            <p className="font-display mt-2 text-2xl font-extrabold text-amber-900">
+              So close! {firstScore} of {total} first-try — you need {Math.ceil(total * 0.8)}.
+            </p>
+            <p className="mt-1 font-bold text-amber-800">
+              No punishment, no lost progress. Quick repair round first,
+              then the Boss again — with new questions. Pip believes in you! 🦊
+            </p>
+            <div className="mt-4 grid gap-2.5">
+              {(activity as any).repairHref && (
+                <a href={(activity as any).repairHref} className="btn-bleu min-h-[56px] px-6 py-3 text-lg">
+                  🩹 {(activity as any).repairLabel ?? "Quick repair round"}
+                </a>
+              )}
+              <button onClick={retryBoss} className="btn-primary min-h-[60px] px-6 text-xl">
+                👑 Try the Boss again (new questions)
+              </button>
+            </div>
+          </div>
+        ) : (
         <div className="rounded-3xl bg-emerald-50 px-5 py-6 text-center">
           <p className="text-4xl" aria-hidden="true">{stars || "⭐"}</p>
           <p className="font-display mt-2 text-2xl font-extrabold text-emerald-900">
-            All {total} right — cleared! 🎉
+            {isBoss ? `👑 Boss beaten! ${firstScore} of ${total} first-try 🎉`
+              : `All ${total} right — cleared! 🎉`}
           </p>
           <p className="mt-1 font-bold text-emerald-800">
-            {activity.completed ? "Great practice again!" : "+10 XP 🎉"} Pip is proud of you.
+            {activity.completed ? "Great practice again!" : isBoss ? "+10 XP 🎉 Next circle unlocked!" : "+10 XP 🎉"} Pip is proud of you.
           </p>
         </div>
+        )
       ) : round ? (
         <>
           {/* The ONE job, in simple English */}
@@ -200,7 +261,7 @@ export default function ActivityGame({
           )}
           {feedback.why && <p className="mt-2 text-base font-semibold text-ink/70">💡 {feedback.why}</p>}
           <div className="mt-4">
-            {!feedback.ok ? (
+            {!feedback.ok && !isBoss ? (
               <>
                 <p className="mb-2.5 text-center font-bold text-red-800">
                   Fix this one first — then you can go ahead. You can do it! 💪
@@ -212,7 +273,8 @@ export default function ActivityGame({
               </>
             ) : (
               <button className="btn-primary min-h-[60px] w-full text-xl" onClick={next}>
-                {roundIdx + 1 >= total ? "Finish 🎉" : "Next ➜"}
+                {roundIdx + 1 >= total ? (isBoss ? "See my Boss result 👑" : "Finish 🎉")
+                  : !feedback.ok ? "Got it — next question ➜" : "Next ➜"}
               </button>
             )}
           </div>

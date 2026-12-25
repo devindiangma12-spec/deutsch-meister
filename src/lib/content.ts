@@ -118,7 +118,7 @@ export function curriculumFor(lang: LangCode) {
  * grammar examples and exercises — no extra data files, A1/A2 only.
  */
 export type RoleTask = {
-  kind: "onramp" | "dialogue" | "grammar" | "listening" | "words" | "mission" | "review";
+  kind: "onramp" | "dialogue" | "grammar" | "listening" | "words" | "mission" | "review" | "dictation" | "speaking" | "reading" | "writing" | "combos" | "mastery" | "boss";
   icon: string; title: string; instruction: string;
   lines?: { speaker?: string; target: string; english?: string }[];
   orderLabel?: string;
@@ -213,7 +213,90 @@ export function buildRoleTask(lang: LangCode, u: any, ui: number, ri: number): R
   }
 }
 
-/** Flatten units into serial lessons: each unit = 6 lesson roles (L1-L6). */
+
+/**
+ * DEEP course (Dev, 2026-12-25): 6 core lessons alone were too thin — a
+ * fast child could click through A1+A2 in days with retention untested.
+ * Each unit now has 6 extra SHORT practice lessons (L7–L12, ~5 minutes,
+ * game/story/mission variety, no repeated text walls) + a boss-level
+ * unit test; each level ends with a level boss. Guardrail: deepening
+ * must never feel lengthy or boring — practice lessons show only their
+ * own fun task + game, never the whole unit dialogue/grammar again.
+ */
+export const PRACTICE_ROLES = [
+  { role: "🎧 Dictation detective", kind: "dictation", icon: "🎧",
+    title: "Dictation detective", instruction: "Ears only! Listen to each line, catch the words, then type what you heard in the game. Slow replay is your friend 🐢" },
+  { role: "🗣️ Speaking mission", kind: "speaking", icon: "🗣️",
+    title: "Speaking mission — your story", instruction: "Retell the unit story in your own words, out loud. No reading! Pip listens in the game." },
+  { role: "📖 Reading adventure", kind: "reading", icon: "📖",
+    title: "Reading adventure", instruction: "Read the talk like a little story. Who says what? What happens next? Answer in the game." },
+  { role: "✍️ Writing workshop", kind: "writing", icon: "✍️",
+    title: "Writing workshop", instruction: "Write your own sentences with this unit's words — true for YOU. Short and fun, 1–3 sentences." },
+  { role: "🔀 Mix-and-match combos", kind: "combos", icon: "🔀",
+    title: "Mix-and-match combos", instruction: "New combinations! Old words, new sentences — this is how real talking works." },
+  { role: "👑 Mastery game", kind: "mastery", icon: "👑",
+    title: "Mastery game", instruction: "Everything from this unit, mixed like a game show. Beat it and the Boss level opens!" },
+] as const;
+
+export function buildDeepTask(lang: LangCode, u: any, ui: number, pi: number): RoleTask {
+  const meta = PRACTICE_ROLES[pi];
+  const dialogue: any[] = u.dialogue ?? [];
+  const langName = lang === "de" ? "German" : "French";
+  const start = dialogue.length ? (ui * 2 + pi) % dialogue.length : 0;
+  const lines = rotated(dialogue, start, 3);
+  const modelLine = dialogue.length ? dialogue[(ui + pi) % dialogue.length] : null;
+  const model: string = modelLine?.target ?? u.grammar?.examples?.[0]?.target ?? "";
+  const keywords: string[] = [...new Set<string>(model.toLowerCase().replace(/[^\p{L}\s-]/gu, " ")
+    .split(/\s+/).filter((w) => w.length > 3))].slice(0, 6);
+  const base: RoleTask = { kind: meta.kind as RoleTask["kind"], icon: meta.icon,
+    title: meta.title, instruction: meta.instruction };
+  if (meta.kind === "dictation" || meta.kind === "reading") {
+    return { ...base, lines,
+      question: lines[0] ? meaningQuestion(dialogue, lines[0], ui + pi) : undefined,
+      checklist: meta.kind === "dictation"
+        ? ["I listened before reading", "I used slow replay when I needed it"]
+        : ["I read the whole story", "I can say what happened"] };
+  }
+  if (meta.kind === "speaking") {
+    return { ...base, lines: lines.slice(0, 2), speakPrompt: u.mission,
+      checklist: ["I retold it without reading", "I spoke out loud, not in my head"] };
+  }
+  if (meta.kind === "writing") {
+    return { ...base, writingPrompt: `Mission: ${u.mission} Write 1–3 sentences in ${langName}, true for you.`,
+      model, modelEnglish: modelLine?.english, keywords,
+      checklist: ["My sentences are true for me", "I read them out loud"] };
+  }
+  return { ...base, lines: lines.slice(0, 2),
+    question: lines[1] ? meaningQuestion(dialogue, lines[1], ui + pi + 1) : undefined,
+    checklist: ["I mixed old words into new sentences", "I am ready for the next circle"] };
+}
+
+export function bossTask(levelBoss: boolean, label: string): RoleTask {
+  return { kind: "boss", icon: "👑",
+    title: levelBoss ? `Level Boss — ${label}` : `Unit Boss — ${label}`,
+    instruction: levelBoss
+      ? "Boss level! Beat 80% to open the next level. First try counts — wrong answers show you the right one, then you move on. No punishment: fail and Pip gives you a quick repair round, then try again with new questions."
+      : "Boss level! Beat 80% to open the next unit. First try counts — wrong answers show you the right one, then you move on. No punishment: fail and Pip gives you a quick repair round, then try again with new questions.",
+    checklist: ["I did it without peeking", "I said the answers out loud"] };
+}
+
+/** Items seeded into the spaced-review queue when a lesson clears:
+ *  3 short items from that lesson's own material (dialogue/grammar). */
+export function lessonReviewItems(lang: LangCode, slug: string): { targetText: string; english?: string; unitNumber: number; level: string }[] {
+  const lesson = serialLessons(lang).find((l) => l.slug === slug);
+  if (!lesson) return [];
+  const lines = [...(lesson.dialogue ?? []), ...(lesson.grammar?.examples ?? []), ...(lesson.examples ?? [])]
+    .map((d: any) => ({ targetText: d.target || d.german || d.french, english: d.english }))
+    .filter((d: any) => d.targetText && d.targetText.split(/\s+/).length <= 9);
+  const start = lines.length ? (lesson.roleIndex ?? 1) % lines.length : 0;
+  return rotated(lines, start, 3).map((d: any) => ({
+    ...d, unitNumber: lesson.unitNumber, level: lesson.level }));
+}
+
+/** Flatten units into the serial path: Pre-A1 6 + boss; each unit =
+ *  6 core (L1–L6) + 6 short practice (L7–L12) + unit boss test;
+ *  each level ends with a level boss. Existing core slugs unchanged,
+ *  so saved progress migrates safely (new circles insert after core). */
 export function serialLessons(lang: LangCode) {
   const { preA1, units } = curriculumFor(lang);
   const lessons: any[] = (preA1 ?? []).map((l: any, i: number) => ({
@@ -229,6 +312,14 @@ export function serialLessons(lang: LangCode) {
       lines: (l.examples ?? []).map((e: any) => ({ target: e.target, english: e.english })),
       checklist: ["I listened to every line", "I said every line out loud"] } as RoleTask,
   }));
+  // Pre-A1 boss: prove the start before A1 opens.
+  lessons.push({
+    slug: `${lang}:pre:boss`, language: lang, level: "Pre-A1", unit: "Pre-A1 · Start here",
+    unitNumber: 0, unitTitle: "Start here", unitIndex: -1, order: 50,
+    role: "👑 Start Boss", title: "Start Boss — sounds and letters",
+    canDo: "Prove your sounds, letters and gender trick before A1.",
+    kind: "boss", bossScope: "pre", roleIndex: 7, task: bossTask(false, "Start here"),
+  });
   (units ?? []).forEach((u: any, ui: number) => {
     const roles = [
       ["Dialogue + new words", u.dialogue, u.canDo],
@@ -241,7 +332,7 @@ export function serialLessons(lang: LangCode) {
     roles.forEach(([role, , sub]: any, ri: number) => {
       lessons.push({
         slug: `${lang}:u${ui + 1}:l${ri + 1}`, language: lang, level: u.level ?? "A1",
-        unit: `Unit ${ui + 1} · ${u.title}`, order: 100 + ui * 6 + ri, role,
+        unit: `Unit ${ui + 1} · ${u.title}`, order: 100 + ui * 20 + ri, role,
         unitNumber: ui + 1, unitTitle: u.title, unitIndex: ui,
         title: `${u.title} — ${role}`, canDo: u.canDo, story: u.story, mission: u.mission,
         grammar: u.grammar, dialogue: u.dialogue, exercises: u.exercises ?? [],
@@ -249,6 +340,41 @@ export function serialLessons(lang: LangCode) {
         roleIndex: ri + 1, task: buildRoleTask(lang, u, ui, ri),
       });
     });
+    // 6 short practice lessons — own fun task only, no text-wall repeat.
+    PRACTICE_ROLES.forEach((meta, pi) => {
+      lessons.push({
+        slug: `${lang}:u${ui + 1}:l${7 + pi}`, language: lang, level: u.level ?? "A1",
+        unit: `Unit ${ui + 1} · ${u.title}`, order: 100 + ui * 20 + 6 + pi, role: meta.role,
+        unitNumber: ui + 1, unitTitle: u.title, unitIndex: ui,
+        title: `${u.title} — ${meta.title}`, canDo: u.canDo, mission: u.mission,
+        vocabThemes: u.vocabThemes ?? [], subtitle: "Short practice game · about 5 minutes",
+        kind: "practice", unitSlug: u.slug, roleIndex: 7 + pi,
+        task: buildDeepTask(lang, u, ui, pi),
+      });
+    });
+    // Unit boss test — 80% first-try to unlock the next unit.
+    lessons.push({
+      slug: `${lang}:u${ui + 1}:boss`, language: lang, level: u.level ?? "A1",
+      unit: `Unit ${ui + 1} · ${u.title}`, order: 100 + ui * 20 + 12,
+      role: "👑 Unit Boss", unitNumber: ui + 1, unitTitle: u.title, unitIndex: ui,
+      title: `Unit ${ui + 1} Boss — ${u.title}`, canDo: u.canDo,
+      subtitle: "Boss level · beat 80% to open the next unit",
+      kind: "boss", bossScope: "unit", unitSlug: u.slug, roleIndex: 13,
+      task: bossTask(false, u.title),
+    });
+    // Level boss after every 8th unit — 80% to unlock the next level.
+    if ((ui + 1) % 8 === 0) {
+      const lvl = u.level ?? "A1";
+      lessons.push({
+        slug: `${lang}:level:${String(lvl).toLowerCase()}:boss`, language: lang, level: lvl,
+        unit: `${lvl} · Level Boss`, order: 100 + ui * 20 + 13,
+        role: `🏆 ${lvl} Level Boss`, unitNumber: ui + 1, unitTitle: u.title, unitIndex: ui,
+        title: `${lvl} Level Boss`, canDo: `Prove your whole ${lvl} — all 8 units mixed.`,
+        subtitle: "Level boss · beat 80% to open the next level",
+        kind: "boss", bossScope: "level", roleIndex: 14,
+        task: bossTask(true, lvl),
+      });
+    }
   });
   return lessons;
 }
@@ -260,6 +386,9 @@ export function contentCounts() {
     return { cards: cards.length, words: cards.filter((c) => c.kind === "word").length,
       chunks: cards.filter((c) => c.kind === "chunk").length, levels,
       lessons: serialLessons(lang).length,
+      coreLessons: serialLessons(lang).filter((l) => l.kind === "pre" || l.kind === "unit").length,
+      practiceLessons: serialLessons(lang).filter((l) => l.kind === "practice").length,
+      bossTests: serialLessons(lang).filter((l) => l.kind === "boss").length,
       units: (curriculumFor(lang).units ?? []).length,
       preA1: (curriculumFor(lang).preA1 ?? []).length };
   };
@@ -282,7 +411,8 @@ export function reachedPool(lang: LangCode, doneSlugs: Set<string>) {
   while (contiguous < lessons.length && doneSlugs.has(lessons[contiguous].slug)) contiguous++;
   const locked = contiguous === 0;
   const next = lessons[contiguous] ?? null;
-  const unitIdx = !next ? 47 : next.kind === "pre" ? -1
+  const unitIdx = !next ? 47 : next.kind === "pre" || next.bossScope === "pre" ? -1
+    : typeof next.unitIndex === "number" ? next.unitIndex
     : Number(String(next.slug).match(/:u(\d+):/)?.[1] ?? 1) - 1;
   const share = <T,>(pools: T[][]): T[] => {
     if (locked) return [];

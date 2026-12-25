@@ -24,7 +24,8 @@ export async function GET(req: Request) {
     // the same way from localStorage in ActivityGame.
     const lessonOrder = serialLessons(lang).findIndex((l) => l.slug === lesson);
     const reviews = user && lessonOrder >= 0 ? await dueReviewsFor(user.id, lang, lessonOrder) : [];
-    const activity = lessonActivityFor(lang, lesson, reviews);
+    const attempt = Math.max(0, Number(new URL(req.url).searchParams.get("attempt")) || 0);
+    const activity = lessonActivityFor(lang, lesson, reviews, attempt);
     if (!activity) return NextResponse.json({ error: "Lesson not found." }, { status: 404 });
     return NextResponse.json({ activity: { ...activity, completed: done.has(activity.id) } });
   }

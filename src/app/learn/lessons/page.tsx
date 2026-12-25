@@ -45,6 +45,12 @@ function roleIcon(role: string, completed: boolean, locked: boolean) {
   if (r.includes("grammar")) return "🧩";
   if (r.includes("listening") || r.includes("reading")) return "🎧";
   if (r.includes("speaking") || r.includes("writing")) return "🗣️";
+  if (r.includes("boss")) return "👑";
+  if (r.includes("dictation")) return "🎧";
+  if (r.includes("reading")) return "📖";
+  if (r.includes("writing")) return "✍️";
+  if (r.includes("combos")) return "🔀";
+  if (r.includes("mastery")) return "⭐";
   if (r.includes("review") || r.includes("quiz") || r.includes("mock")) return "🏆";
   if (r.includes("sound") || r.includes("alphabet")) return "🔤";
   return "⭐";
@@ -214,9 +220,10 @@ function LessonsInner() {
               : "Keep going — you're growing!"} />
         <div className="min-w-0 flex-1">
           <p className="mb-2 text-base font-bold text-ink/60">
-            {doneCount} of {lessons.length} lessons done ⭐ {unitCount} units, 7 levels.
-            Tap a circle — the lesson opens on its own page. Clear its game
-            (every question right) to unlock the next circle!
+            {doneCount} of {lessons.length} circles done ⭐ {unitCount} units, 7 levels.
+            Every unit: 6 lessons + 6 short practice games + 👑 Boss test.
+            Clear each circle to unlock the next — beat the Boss (80%) to
+            open the next unit!
           </p>
           <div className="progress"><div style={{ width: `${lessons.length ? Math.round((doneCount / lessons.length) * 100) : 0}%` }} /></div>
         </div>
@@ -397,7 +404,9 @@ function LessonsInner() {
                         <p className="mt-2 max-w-[190px] text-center text-xs font-bold leading-tight text-ink/70">
                           {l.role}
                           <span className="block font-medium text-ink/45">
-                            {u.unitNumber === 0 ? l.title : `Lesson ${l.roleIndex} of ${u.lessons.length}`}
+                            {l.kind === "boss" ? "Boss test · beat 80%"
+                              : l.kind === "practice" ? "Short practice · 5 min"
+                              : u.unitNumber === 0 ? l.title : `Lesson ${l.roleIndex} of ${u.lessons.length}`}
                           </span>
                         </p>
                       </div>
@@ -413,8 +422,9 @@ function LessonsInner() {
       <div className="card mt-12 text-center ring-2 ring-dashed ring-ink/15">
         <p className="display text-2xl font-extrabold">🏆 Full path: Pre-A1 to C2</p>
         <p className="mx-auto mt-1 max-w-md font-semibold text-ink/60">
-          48 units, every level here — B2, C1 and C2 included. Step by step,
-          clear each circle to unlock the next. 🦊
+          48 units, every level here — B2, C1 and C2 included. Each unit
+          ends with a 👑 Boss, each level with a 🏆 Level Boss, and your
+          memory is checked again after 1/3/7/14/30 days. Step by step! 🦊
         </p>
       </div>
       <div className="mt-12 flex justify-center">

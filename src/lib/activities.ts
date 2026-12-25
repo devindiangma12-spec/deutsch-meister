@@ -35,9 +35,12 @@ export type Round = RoundMeta & (
   | { kind: "type"; instruction: string; prompt: string; answer: string; why?: string }
 );
 export type Activity = {
-  id: string; unitIndex: number; // -1 = Pre-A1, 0..23 = units 1..24
+  id: string; unitIndex: number; // -1 = Pre-A1, 0..47 = units 1..48
   type: string; icon: string; title: string; trick: string; rounds: Round[];
   lessonSlug?: string; lessonOrder?: number; // serial index — mistake-review scheduling
+  /** Boss test (deep course): first-try scoring, pass at passPct, wrong
+   *  answers move on (no same-question retry), retry = new questions. */
+  boss?: boolean; passPct?: number; repairHref?: string; repairLabel?: string;
 };
 
 /** Deterministic shuffle so activities are stable between loads. */
@@ -269,8 +272,9 @@ export function activitiesFor(lang: LangCode): Activity[] {
  * vocabulary share already reached). Role-seeded so each circle differs.
  */
 export function lessonActivityFor(
-  lang: LangCode, lessonSlug: string, reviews: ReviewItem[] = [],
+  lang: LangCode, lessonSlug: string, reviews: ReviewItem[] = [], attempt = 0,
 ): Activity | null {
+  if (lessonSlug.includes(":boss")) return bossActivityFor(lang, lessonSlug, attempt);
   const { preA1, units } = curriculumFor(lang);
   const words = cardsFor(lang).filter((c) => c.kind === "word");
   const pools = ["A1","A2","B1","B2","C1","C2"].map((l) => words.filter((w) => w.level === l));
@@ -295,8 +299,17 @@ export function lessonActivityFor(
     if (!unit) return null;
     title = unit.title;
   }
-  const pool = poolUpTo(unitIdx);
-  const seed = (unitIdx + 3) * 1000 + roleIdx * 131 + (lang === "fr" ? 7 : 0);
+  // Mastery game also mixes earlier units' words (retention, not just today).
+  const pool = roleIdx === 11 && unitIdx > 0
+    ? [...poolUpTo(unitIdx - 1).slice(-40), ...poolUpTo(unitIdx)] : poolUpTo(unitIdx);
+  const seed = (unitIdx + 3) * 1000 + roleIdx * 131 + attempt * 7919 + (lang === "fr" ? 7 : 0);
+  // Practice-lesson flavour (short + varied, never the same grind):
+  const flavour = roleIdx === 6 ? { listen: 6, speak: 2, order: 3, choice: 3, type: 6 }
+    : roleIdx === 7 ? { listen: 3, speak: 7, order: 3, choice: 3, type: 2 }
+    : roleIdx === 8 ? { listen: 3, speak: 2, order: 3, choice: 8, type: 2 }
+    : roleIdx === 9 ? { listen: 2, speak: 2, order: 5, choice: 3, type: 6 }
+    : roleIdx === 10 ? { listen: 3, speak: 3, order: 7, choice: 4, type: 2 }
+    : { listen: 4, speak: 4, order: 4, choice: 4, type: 3 };
   const dialogue: any[] = unit.dialogue ?? [];
   const examples: any[] = [...(unit.examples ?? []), ...(unit.grammar?.examples ?? [])]
     .map((e: any) => ({ target: e.target || e.german || e.french, english: e.english }))
@@ -311,14 +324,14 @@ export function lessonActivityFor(
     pick(pool.filter((x) => x.slug !== w.slug), n, s).map((x) => x.english);
 
   // Listening ×4 — hear it, choose the meaning
-  pick(pool, 4, seed + 1).forEach((w, i) => rounds.push({
+  pick(pool, flavour.listen, seed + 1).forEach((w, i) => rounds.push({
     kind: "choice", instruction: "Listen. What does it mean? Tap the meaning.",
     prompt: "🎧 Tap 🔊 to listen again.", speak: w.word, english: w.english, targetText: w.word,
     options: seeded([w.english, ...wrongEnglish(w, 3, seed + i)], seed + i),
     answer: w.english, why: `“${w.word}” means “${w.english}”.`,
   }));
   // Speaking ×4 — say the line out loud (mic check, tolerant)
-  pick(lines.length ? lines : pool.map((w) => ({ target: w.word, english: w.english })), 4, seed + 2)
+  pick(lines.length ? lines : pool.map((w) => ({ target: w.word, english: w.english })), flavour.speak, seed + 2)
     .forEach((l: any) => rounds.push({
       kind: "speak", instruction: "Say this out loud. Then tap the mic and say it again.",
       prompt: "🎤 Say this:", say: l.target, english: l.english,
@@ -326,7 +339,7 @@ export function lessonActivityFor(
   // Word arranging ×4 — build the sentence
   const sentences = lines.filter((l: any) => l.target.split(/\s+/).length >= 2 && l.target.split(/\s+/).length <= 9);
   const fallbackLines = pool.filter((w) => w.example).map((w) => ({ target: w.example as string, english: `A sentence with the word “${w.english}”` }));
-  pick(sentences.length ? sentences : fallbackLines, 4, seed + 3)
+  pick(sentences.length ? sentences : fallbackLines, flavour.order, seed + 3)
     .forEach((line: any, i: number) => {
       const clean = line.target.replace(/[.!?]+$/, "");
       rounds.push({ kind: "order", instruction: "Make this sentence. Tap the words in the right order.",
@@ -334,16 +347,18 @@ export function lessonActivityFor(
         words: seeded(clean.split(/\s+/), seed + i), answer: clean, why: line.target });
     });
   // Matching ×2 + memory flip ×1
-  rounds.push({ kind: "match", instruction: "Tap a word. Then tap its meaning.", pairs: pick(pool, 5, seed + 4).map((w) => [w.word, w.english] as [string, string]) });
-  rounds.push({ kind: "match", instruction: "Tap a meaning. Then tap the word.", reversed: true, pairs: pick(pool, 5, seed + 5).map((w) => [w.word, w.english] as [string, string]) });
-  rounds.push({ kind: "flip", instruction: "Tap two cards. Find the matching pair.", pairs: pick(pool, 4, seed + 6).map((w) => [w.word, w.english] as [string, string]) });
+  if (roleIdx < 6 || roleIdx === 11) {
+    rounds.push({ kind: "match", instruction: "Tap a word. Then tap its meaning.", pairs: pick(pool, 5, seed + 4).map((w) => [w.word, w.english] as [string, string]) });
+    rounds.push({ kind: "match", instruction: "Tap a meaning. Then tap the word.", reversed: true, pairs: pick(pool, 5, seed + 5).map((w) => [w.word, w.english] as [string, string]) });
+    rounds.push({ kind: "flip", instruction: "Tap two cards. Find the matching pair.", pairs: pick(pool, 4, seed + 6).map((w) => [w.word, w.english] as [string, string]) });
+  }
   // Choosing ×4 — meaning both directions
-  pick(pool, 2, seed + 7).forEach((w, i) => rounds.push({
+  pick(pool, Math.ceil(flavour.choice / 2), seed + 7).forEach((w, i) => rounds.push({
     kind: "choice", instruction: "What does this word mean? Tap the meaning.",
     prompt: `“${w.word}”`, speak: w.word, english: w.english, targetText: w.word,
     options: seeded([w.english, ...wrongEnglish(w, 3, seed + i)], seed + i), answer: w.english, why: `“${w.word}” means “${w.english}”.`,
   }));
-  pick(pool, 2, seed + 8).forEach((w, i) => rounds.push({
+  pick(pool, Math.floor(flavour.choice / 2), seed + 8).forEach((w, i) => rounds.push({
     kind: "choice", instruction: `How do you say this in ${lang === "de" ? "German" : "French"}? Tap the right word.`,
     prompt: `“${w.english}”`, english: w.english, targetText: w.word,
     options: seeded([w.word, ...wrongWords(w, 3, seed + i)], seed + i), answer: w.word, why: `“${w.english}” is “${w.word}”.`,
@@ -364,7 +379,7 @@ export function lessonActivityFor(
       options: seeded([d.target, ...wrong], seed + rounds.length), answer: d.target, why: `“${d.english}” is “${d.target}”.` });
   }
   // Typing ×3 — write the word
-  pick(pool, 3, seed + 10).forEach((w) => rounds.push({
+  pick(pool, flavour.type, seed + 10).forEach((w) => rounds.push({
     kind: "type", instruction: `Type this word in ${lang === "de" ? "German" : "French"}.`,
     prompt: `⌨️ “${w.english}”`, english: w.english,
     answer: w.word, why: `“${w.english}” is “${w.word}”.`,
@@ -389,5 +404,106 @@ export function lessonActivityFor(
     rounds: injectReviews(base, reviews, lang, seed),
     lessonSlug,
     lessonOrder: serialLessons(lang).findIndex((l) => l.slug === lessonSlug),
+  };
+}
+
+/**
+ * Boss tests (deep course, Dev 2026-12-25): unit boss = 20 mixed
+ * questions from the whole unit + earlier units; level boss = 30 from
+ * all 8 units of the level; Pre-A1 boss = 15. First-try scoring in
+ * ActivityGame (boss mode), pass 80%. Retry uses a new attempt seed =
+ * different questions. Feels like a boss-level game, not an exam:
+ * Pip cheers, no timer, no punishment, repair round on fail.
+ */
+export function bossActivityFor(lang: LangCode, slug: string, attempt = 0): Activity | null {
+  const { preA1, units } = curriculumFor(lang);
+  const lessons = serialLessons(lang);
+  const lesson = lessons.find((l) => l.slug === slug);
+  if (!lesson) return null;
+  const words = cardsFor(lang).filter((c) => c.kind === "word");
+  const pools = ["A1","A2","B1","B2","C1","C2"].map((l) => words.filter((w) => w.level === l));
+  const poolUpTo = (unitIdx: number) => {
+    if (unitIdx < 0) return pools[0].slice(0, 60);
+    const lvl = Math.min(5, Math.floor(unitIdx / 8));
+    const cur = pools[lvl];
+    const n = Math.ceil((cur.length * (unitIdx - lvl * 8 + 1)) / 8);
+    return [...pools.slice(0, lvl).flat(), ...cur.slice(0, lvl === 0 ? Math.max(40, n) : n)];
+  };
+  const scope = lesson.bossScope as string;
+  const unitIdx: number = lesson.unitIndex;
+  const seed = (unitIdx + 5) * 31337 + attempt * 104729 + (lang === "fr" ? 11 : 0);
+  const total = scope === "level" ? 30 : scope === "pre" ? 15 : 20;
+  const pool = poolUpTo(unitIdx);
+  const unitRange = scope === "level"
+    ? (units ?? []).slice(Math.floor(unitIdx / 8) * 8, Math.floor(unitIdx / 8) * 8 + 8)
+    : scope === "pre" ? [] : (units ?? []).slice(Math.max(0, unitIdx - 2), unitIdx + 1);
+  const lines: { target: string; english: string }[] = scope === "pre"
+    ? (preA1 ?? []).flatMap((l: any) => (l.examples ?? []).map((e: any) => ({ target: e.target, english: e.english })))
+    : unitRange.flatMap((u: any) => [...(u.dialogue ?? []), ...(u.grammar?.examples ?? [])]
+        .map((d: any) => ({ target: d.target, english: d.english })));
+  const cleanLines = lines.filter((l) => l.target && l.english);
+  const exercises: any[] = unitRange.flatMap((u: any) => (u.exercises ?? [])
+    .filter((e: any) => e.options?.length && e.answer && e.options.includes(e.answer)));
+  const rounds: Round[] = [];
+  const wrongEnglish = (w: any, n: number, sd: number) =>
+    pick(pool.filter((x) => x.slug !== w.slug), n, sd).map((x) => x.english);
+  const wrongWords = (w: any, n: number, sd: number) =>
+    pick(pool.filter((x) => x.slug !== w.slug), n, sd).map((x) => x.word);
+  const nListen = Math.round(total * 0.25), nChoice = Math.round(total * 0.3),
+    nOrder = Math.round(total * 0.2), nType = Math.round(total * 0.15);
+  pick(pool, nListen, seed + 1).forEach((w, i) => rounds.push({
+    kind: "choice", instruction: "👑 Boss: Listen. What does it mean?",
+    prompt: "🎧 Tap 🔊 to listen again.", speak: w.word, english: w.english, targetText: w.word,
+    options: seeded([w.english, ...wrongEnglish(w, 3, seed + i)], seed + i),
+    answer: w.english, why: `“${w.word}” means “${w.english}”.` }));
+  pick(pool, nChoice, seed + 2).forEach((w, i) => rounds.push(i % 2 ? {
+    kind: "choice", instruction: `👑 Boss: How do you say this in ${lang === "de" ? "German" : "French"}?`,
+    prompt: `“${w.english}”`, english: w.english, targetText: w.word,
+    options: seeded([w.word, ...wrongWords(w, 3, seed + i)], seed + i),
+    answer: w.word, why: `“${w.english}” is “${w.word}”.`,
+  } : {
+    kind: "choice", instruction: "👑 Boss: What does this mean?",
+    prompt: `“${w.word}”`, speak: w.word, english: w.english, targetText: w.word,
+    options: seeded([w.english, ...wrongEnglish(w, 3, seed + i)], seed + i),
+    answer: w.english, why: `“${w.word}” means “${w.english}”.`,
+  }));
+  const sentences = cleanLines.filter((l) => l.target.split(/\s+/).length >= 2 && l.target.split(/\s+/).length <= 9);
+  pick(sentences.length ? sentences : pool.filter((w) => w.example)
+    .map((w) => ({ target: w.example as string, english: `A sentence with “${w.english}”` })), nOrder, seed + 3)
+    .forEach((line: any, i: number) => {
+      const clean = line.target.replace(/[.!?]+$/, "");
+      rounds.push({ kind: "order", instruction: "👑 Boss: Make this sentence.",
+        prompt: "🧱 Make this sentence:", english: line.english,
+        words: seeded(clean.split(/\s+/), seed + i), answer: clean, why: line.target });
+    });
+  pick(pool, nType, seed + 4).forEach((w) => rounds.push({
+    kind: "type", instruction: `👑 Boss: Type this word in ${lang === "de" ? "German" : "French"}.`,
+    prompt: `⌨️ “${w.english}”`, english: w.english, answer: w.word,
+    why: `“${w.english}” is “${w.word}”.` }));
+  if (exercises.length) pick(exercises, Math.min(4, exercises.length), seed + 5)
+    .forEach((e) => rounds.push({
+      kind: "choice", instruction: "👑 Boss: Read. Then tap the right answer.",
+      prompt: e.prompt, options: e.options, answer: e.answer, why: e.explanation, targetText: e.answer }));
+  let ti = 0;
+  while (rounds.length < total && cleanLines.length) {
+    const d = pick(cleanLines, 1, seed + 50 + ti)[0]; ti += 1;
+    const wrong = pick(cleanLines.filter((x) => x.target !== d.target), 3, seed + 50 + ti).map((x) => x.target);
+    if (wrong.length < 3) break;
+    rounds.push({ kind: "choice", instruction: "👑 Boss: How does Pip say this?",
+      prompt: `💬 “${d.english}”`, english: d.english, targetText: d.target,
+      options: seeded([d.target, ...wrong], seed + 50 + ti), answer: d.target,
+      why: `“${d.english}” is “${d.target}”.` });
+  }
+  const repairSlug = scope === "pre" ? `${lang}:pre:${(preA1 ?? [])[1]?.slug ?? ""}`
+    : `${lang}:u${unitIdx + 1}:l12`;
+  return {
+    id: `${slug}:act:lesson`, unitIndex: unitIdx, type: "boss-test",
+    icon: "👑", title: lesson.title, trick: "Boss trick: say every answer out loud first. Your mouth remembers!",
+    rounds: seeded(rounds, seed).slice(0, total).map(annotateRound),
+    lessonSlug: slug, lessonOrder: lessons.findIndex((l) => l.slug === slug),
+    boss: true, passPct: 80,
+    repairHref: `/learn/lesson/${encodeURIComponent(repairSlug)}`,
+    repairLabel: scope === "level" ? "Quick repair: Mastery game of the last unit"
+      : "Quick repair: Mastery game, then try the Boss again",
   };
 }

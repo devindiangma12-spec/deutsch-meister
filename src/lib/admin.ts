@@ -1,4 +1,4 @@
-import { connectDb, User, LessonProgress } from "./db";
+import { connectDb, User, LessonProgress, SpacedReview } from "./db";
 import { currentUser } from "./auth";
 import { serialLessons, type LangCode } from "./content";
 import { isAdminEmail } from "./admin-email";
@@ -34,6 +34,10 @@ export type AdminLangProgress = {
   xp: number;
   streak: number;
   lastActiveDay: string | null;
+  bossPassed: number;
+  masteryPct: number;
+  reviewDue: number;
+  reviewMastered: number;
 };
 
 export type AdminUserRow = {
@@ -84,6 +88,7 @@ function langProgress(
   lang: LangCode,
   doneSlugs: Set<string>,
   stats: any,
+  spaced?: { due: number; mastered: number; pending: number },
 ): AdminLangProgress {
   const lessons = serialLessons(lang);
   const lessonsDone = lessons.filter((l) => doneSlugs.has(l.slug)).length;
@@ -101,20 +106,40 @@ function langProgress(
     xp: stats?.xp ?? 0,
     streak: stats?.streak ?? 0,
     lastActiveDay: stats?.lastActiveDay ?? null,
+    bossPassed: lessons.filter((l) => l.kind === "boss" && doneSlugs.has(l.slug)).length,
+    masteryPct: lessons.length ? Math.round(
+      60 * (lessonsDone / lessons.length)
+      + 20 * (lessons.filter((l) => l.kind === "boss" && doneSlugs.has(l.slug)).length
+        / Math.max(1, lessons.filter((l) => l.kind === "boss").length))
+      + 20 * (spaced && (spaced.mastered + spaced.pending)
+        ? spaced.mastered / (spaced.mastered + spaced.pending)
+        : lessonsDone / lessons.length)) : 0,
+    reviewDue: spaced?.due ?? 0,
+    reviewMastered: spaced?.mastered ?? 0,
   };
 }
 
 /** Full admin dataset. Call ONLY after requireAdmin() has passed. */
 export async function adminData(): Promise<AdminData> {
   await connectDb();
-  const [users, progress] = await Promise.all([
+  const [users, progress, spacedRows] = await Promise.all([
     // Explicit field list — passwordHash is never read for admin.
     User.find({})
       .select("name email createdAt updatedAt languageChoice xp streak lastActiveDay perLang")
       .sort({ createdAt: -1 })
       .lean(),
     LessonProgress.find({}).select("userId slug completedAt -_id").lean(),
+    SpacedReview.find({}).select("userId language mastered dueAt -_id").lean().catch(() => []),
   ]);
+  const spacedByUser = new Map<string, Record<LangCode, { due: number; mastered: number; pending: number }>>();
+  for (const r of spacedRows as any[]) {
+    const uid = String(r.userId);
+    if (!spacedByUser.has(uid)) spacedByUser.set(uid, {
+      de: { due: 0, mastered: 0, pending: 0 }, fr: { due: 0, mastered: 0, pending: 0 } });
+    const e = spacedByUser.get(uid)![r.language === "fr" ? "fr" : "de"];
+    if (r.mastered) e.mastered += 1;
+    else { e.pending += 1; if (r.dueAt && +new Date(r.dueAt) <= Date.now()) e.due += 1; }
+  }
 
   const validSlugs: Record<LangCode, Set<string>> = {
     de: new Set(serialLessons("de").map((l) => l.slug)),
@@ -151,8 +176,9 @@ export async function adminData(): Promise<AdminData> {
   const todayIst = istDay(new Date(now));
   const rows: AdminUserRow[] = (users as any[]).map((u) => {
     const done = doneByUser.get(String(u._id)) ?? { de: new Set<string>(), fr: new Set<string>() };
-    const de = langProgress("de", done.de, u.perLang?.de);
-    const fr = langProgress("fr", done.fr, u.perLang?.fr);
+    const sp = spacedByUser.get(String(u._id));
+    const de = langProgress("de", done.de, u.perLang?.de, sp?.de);
+    const fr = langProgress("fr", done.fr, u.perLang?.fr, sp?.fr);
     const mainLanguage: LangCode | null =
       u.languageChoice === "de" || u.languageChoice === "fr" ? u.languageChoice : null;
     // Level/unit shown = main language; before a choice, the language

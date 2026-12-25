@@ -231,6 +231,31 @@ const ttsCacheSchema = new Schema(
 export const TtsCache: Model<any> =
   mongoose.models.TtsCache || mongoose.model("TtsCache", ttsCacheSchema);
 
+/** Spaced retention queue (deep course, Dev 2026-12-25): items from
+ *  cleared lessons + mistakes come back after 1/3/7/14/30 days in a
+ *  varied form. "Learned/mastered" only after the 30-day review passes.
+ *  Quick 2-minute daily review — never a grind, never punishment. */
+const spacedReviewSchema = new Schema(
+  {
+    userId: { type: Schema.Types.ObjectId, ref: "User", index: true },
+    language: { type: String, enum: ["de", "fr"] },
+    itemKey: String, targetText: String, english: String,
+    unitNumber: { type: Number, default: 0 }, level: String,
+    source: String, // lesson slug | mistake
+    stage: { type: Number, default: 0 }, // index into [1,3,7,14,30] days
+    dueAt: { type: Date, default: Date.now, index: true },
+    formUsed: String,
+    correctCount: { type: Number, default: 0 },
+    mistakeCount: { type: Number, default: 0 },
+    mastered: { type: Boolean, default: false },
+    lastReviewedAt: Date,
+  },
+  { timestamps: true },
+);
+spacedReviewSchema.index({ userId: 1, language: 1, itemKey: 1 }, { unique: true });
+export const SpacedReview: Model<any> =
+  mongoose.models.SpacedReview || mongoose.model("SpacedReview", spacedReviewSchema);
+
 /* ------------------------------ Migration ------------------------------ */
 
 /** Drop legacy unique indexes that mixed/blocked per-language progress, then
@@ -245,7 +270,7 @@ async function migrateIndexes() {
     try { await model.collection.dropIndex(name); console.log(`[db] dropped legacy index ${name}`); }
     catch { /* index absent — fine */ }
   }
-  try { await Promise.all([LessonProgress.createIndexes(), Activity.createIndexes(), Mistake.createIndexes()]); }
+  try { await Promise.all([LessonProgress.createIndexes(), Activity.createIndexes(), Mistake.createIndexes(), SpacedReview.createIndexes()]); }
   catch (e) { console.error("[db] index build failed", e); }
 }
 

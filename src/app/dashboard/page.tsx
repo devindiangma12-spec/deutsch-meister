@@ -119,6 +119,16 @@ export default function Dashboard() {
         <div className="progress mb-4">
           <div style={{ width: `${s.progressPct}%` }} />
         </div>
+        {s.review?.due > 0 && (
+          <Link href={`/learn/review?lang=${lang}`}
+            className="mb-3 block rounded-3xl bg-amber-50 px-5 py-4 ring-2 ring-amber-200">
+            <span className="font-display text-xl font-extrabold">⭐ Daily review first — 2 minutes</span>
+            <span className="block font-semibold text-ink/60">
+              {s.review.due} old friend{s.review.due === 1 ? "" : "s"} due today
+              (1/3/7/14/30-day memory check). Quick, then your new lesson!
+            </span>
+          </Link>
+        )}
         {s.nextLesson ? (
           <>
             <Link href={s.nextLesson.href} className="btn-primary w-full !py-3 text-base">
@@ -151,7 +161,19 @@ export default function Dashboard() {
           <div><dt className="text-ink/50">Mastered</dt><dd className="font-bold">{s.mastered}</dd></div>
           <div><dt className="text-ink/50">Mistakes to repair</dt><dd className="font-bold">{s.mistakesOpen}</dd></div>
           <div><dt className="text-ink/50">Can-do achieved</dt><dd className="font-bold">{s.canDosAchieved} / {s.canDos.length}</dd></div>
+          <div><dt className="text-ink/50">👑 Boss levels beaten</dt><dd className="font-bold">{s.bossPassed ?? 0}</dd></div>
+          <div><dt className="text-ink/50">⭐ Truly learned (30-day)</dt><dd className="font-bold">{s.review?.mastered ?? 0}</dd></div>
         </dl>
+        {s.currentUnit && (
+          <p className="mt-3 rounded-2xl bg-bleu/10 px-4 py-3 text-sm font-bold">
+            👑 {s.currentUnit.unitNumber === 0 ? "Start unit" : `Unit ${s.currentUnit.unitNumber}`} mastery: {s.currentUnit.masteryPct ?? 0}%
+            <span className="block font-semibold text-ink/55">
+              Lessons + Boss + memory reviews over days. At 1 short lesson a day:
+              about {s.pacing?.currentLevelRemaining ?? 0} days for this level,
+              {s.pacing?.daysAtOnePerDay ?? 0} for the full path. No pressure — your pace! 🦊
+            </span>
+          </p>
+        )}
         <UnitMap lang={lang} units={s.units} levels={s.levels} />
         <div className="mt-5 grid grid-cols-3 gap-2 text-center text-sm font-semibold">
           <Link className="btn-ghost" href={`/learn/lessons?lang=${lang}`}>Lessons</Link>

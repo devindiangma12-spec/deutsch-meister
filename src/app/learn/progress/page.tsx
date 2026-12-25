@@ -163,6 +163,28 @@ export default function Progress() {
         </div>
       </div>
 
+      <div className="card mt-6">
+        <h2 className="section-title mb-2">👑 Mastery — proven, not just clicked</h2>
+        <p className="text-sm font-semibold text-ink/60">
+          Mastery = lessons done + Boss beaten + memory reviews passed over
+          1/3/7/14/30 days. ⭐ {s.review?.mastered ?? 0} items truly learned
+          (30-day check passed) · 👑 {s.bossPassed ?? 0} Boss levels beaten.
+          {s.review?.due > 0 && (
+            <> <Link href={`/learn/review?lang=${lang}`} className="font-extrabold text-brand">
+              ⭐ {s.review.due} due today — 2-minute review →</Link></>
+          )}
+        </p>
+        <div className="mt-3 space-y-1.5">
+          {(s.levels ?? []).map((lv: any) => (
+            <div key={lv.level} className="flex items-center gap-3 text-sm font-bold">
+              <span className="w-14 shrink-0">{lv.level}</span>
+              <div className="progress flex-1"><div style={{ width: `${lv.masteryPct ?? 0}%` }} /></div>
+              <span className="w-12 shrink-0 text-right">{lv.masteryPct ?? 0}%</span>
+            </div>
+          ))}
+        </div>
+      </div>
+
       <UnitMapCard lang={lang} s={s} />
 
       {achieved.length > 0 && (

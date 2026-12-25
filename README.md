@@ -59,7 +59,32 @@ lessons show a locked screen, no peeking/skipping). Enforced in the UI
 and server-side (`POST /api/lessons` checks serial order, cleared game,
 and activity score === total).
 
-**Unit-wise lesson path (2026-12-25):** all 294 lessons/language are
+**Deep course (2026-12-25):** 6 lessons/unit alone were too thin — a
+fast child could click through A1+A2 in days with retention untested.
+Now every unit = 6 core lessons (L1–L6) + 6 SHORT practice lessons
+(L7–L12, ~5 min each: 🎧 dictation detective, 🗣️ speaking mission,
+📖 reading adventure, ✍️ writing workshop, 🔀 mix-and-match combos,
+👑 mastery game — own fun task + 24-question game only, never the unit
+text repeated) + 👑 Unit Boss test (20 mixed questions from the unit +
+earlier units, first-try scoring, pass 80% to unlock the next unit;
+fail = quick repair round + retry with different questions, no
+punishment). Every level ends with a 🏆 Level Boss (30 questions, 80%
+to unlock the next level); Pre-A1 has a 15-question Start Boss.
+**Totals per language: 637 circles = 582 lessons (Pre-A1 6 + 96/level
+A1–C2) + 55 boss tests.** Spaced retention: 3 items per cleared lesson
++ every mistake enter a 1/3/7/14/30-day review queue (varied form each
+time, max 8/day ≈ 2 minutes, offered first on the dashboard at
+`/learn/review`); "truly learned/mastered" only after the 30-day
+review passes. Mastery % per unit/level (lessons 60% + boss 20% +
+spaced-mastered 20%) on dashboard/progress/admin. Pacing shown honestly
+(remaining circles ≈ days at 1 short lesson/day, no pressure).
+Existing progress migrates safely: core slugs unchanged, completed
+lessons stay completed, new practice/boss circles insert after core.
+Guardrail (Dev): deepening must never feel lengthy or boring — short
+lessons, game/story/mission variety, boss = game not exam, quick
+review, no grind, no punishment, progress always visible.
+
+**Unit-wise lesson path (2026-12-25):** all 637 circles/language are
 divided **level → unit** instead of one long ramp: LEVEL header sections
 (Pre-A1 🌱 Start here, A1 👋 First steps … C2 🏆 Mastery; label, x/48
 lessons — Pre-A1 x/6 — progress bar, ✅/▶/🔒 state), inside each level
@@ -72,7 +97,7 @@ locks and START bubble unchanged. Sticky quick-nav chip bar
 (Pre-A1 A1 A2 B1 B2 C1 C2 with x/total + "▶ My unit" jump); the page
 opens scrolled to the current unit unless a `#lesson-…`/`#unit-N`/
 `#level-x` hash is present (back-from-lesson still lands on the same
-circle). Off-screen unit sections use `content-visibility` so 294
+circle). Off-screen unit sections use `content-visibility` so 637
 lessons stay fast. `serialLessons` gained additive `unitNumber`
 (0 = Pre-A1, 1–48), `unitTitle`, `unitIndex` (slugs unchanged);
 `/api/dashboard` additively returns per-language `units[]`, `levels[]`,
@@ -170,7 +195,7 @@ to their most recently active language. Serial path, nothing tested before it is
   (7,020 words: A1 662, A2 640, B1 1,185, B2 1,475, C1 1,530, C2 1,528 —
   incl. original receptive words — + 900 chunks) and French 7,736 cards
   (6,836 words: A1 660, A2 652, B1 1,100, B2 1,408, C1 1,515, C2 1,501 +
-  900 chunks); 294 lessons per language (Pre-A1 6 + 48 per level A1–C2),
+  900 chunks); 637 circles per language (582 lessons: Pre-A1 6 + 96 per level A1–C2, + 55 boss tests),
   98 bonus activities/language, reading 95/language, timed A1–C2 mocks
   both languages. **Pre-A1 to C2 complete for both languages.** Caveat:
   B2–C2 vocabulary examples are varied frame-generated (unique strings,
@@ -381,7 +406,7 @@ Shows stat tiles (total users, new today/7 days, active 7 days,
 🇩🇪/🇫🇷 split, total lessons completed), signups per day for the last
 14 days (IST), users by current level (Pre-A1–C2), and a searchable,
 sortable user table (name, email, joined, main language, level + unit
-reached via `serialLessons` unitNumber/level, lessons done x/294 with
+reached via `serialLessons` unitNumber/level, lessons done x/637 with boss/mastery/review stats,
 DE/FR split, XP, streak, last active). Password hashes and session
 data are never selected or returned. To open it: log in with the admin
 account, then Menu → Admin (or go to `/admin`).

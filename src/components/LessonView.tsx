@@ -212,6 +212,46 @@ export default function LessonView({ lesson, lang, activity, cleared, onCleared 
   lesson: any; lang: Lang; activity: any; cleared: boolean; onCleared: () => void;
 }) {
   const [answers, setAnswers] = useState<Record<string, string>>({});
+  // Deep practice + boss circles stay SHORT and fun (Dev guardrail:
+  // deepening must never feel lengthy/boring) — own task + game only,
+  // never the whole unit dialogue/grammar/exercises repeated again.
+  const isDeep = lesson.kind === "practice" || lesson.kind === "boss";
+  if (isDeep) {
+    return (
+      <div>
+        <p className="rounded-3xl bg-emerald-50 px-5 py-3.5 text-lg font-bold text-emerald-900">
+          {lesson.kind === "boss"
+            ? `👑 Boss level! Beat 80% first-try to open the next ${lesson.bossScope === "level" ? "level" : "unit"}. Wrong answers teach you, then you move on — no punishment.`
+            : `🎯 Short practice game — about 5 minutes. After this, you can: ${lesson.canDo}`}
+        </p>
+        {lesson.task && <RoleTaskCard task={lesson.task} lang={lang} />}
+        <div className="mt-7 rounded-3xl border-4 border-dashed border-brand/30 bg-paper p-4 sm:p-5">
+          <p className="font-display text-2xl font-extrabold">
+            {lesson.kind === "boss" ? "👑 The Boss game" : "🎮 Now play the game!"}
+          </p>
+          <p className="mt-1.5 text-base font-semibold text-ink/60">
+            {lesson.kind === "boss"
+              ? "Mixed questions from everything you learned. First try counts. Fail? Quick repair round, then new questions. Pip cheers for you! 🦊"
+              : "24 easy questions, one at a time. Wrong? Try again until it is right. Pip helps you! 🦊"}
+          </p>
+          <div className="mt-4">
+            {activity ? (
+              <ActivityGame activity={activity} lang={lang} onDone={() => onCleared()} />
+            ) : (
+              <p className="font-display text-lg font-bold text-ink/50">Loading your game… 🦊</p>
+            )}
+          </div>
+        </div>
+        <div className={`mt-5 rounded-3xl px-5 py-4 text-center font-bold ${cleared || lesson.completed ? "bg-emerald-50 text-emerald-900" : "bg-amber-50 text-amber-900"}`}>
+          {cleared || lesson.completed
+            ? "✅ Cleared — the next circle is unlocked! 🎉"
+            : lesson.kind === "boss"
+              ? "🔒 Beat the Boss (80% first-try) to unlock the next circle."
+              : "🔒 Finish the game with every question right to unlock the next circle."}
+        </div>
+      </div>
+    );
+  }
   return (
     <div>
   {/* The journey: 4 easy steps, always the same */}

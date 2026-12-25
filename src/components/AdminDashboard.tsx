@@ -201,6 +201,7 @@ export default function AdminDashboard({ data }: { data: AdminData }) {
                     <p className="font-extrabold">{u.lessonsDone}<span className="text-ink/40">/{u.totalLessons}</span></p>
                     <p className="text-xs font-semibold text-ink/45">
                       🇩🇪 {u.de.lessonsDone} · 🇫🇷 {u.fr.lessonsDone}
+                      <span className="block">👑 {(u.mainLanguage === "fr" ? u.fr : u.de).bossPassed} boss · ⭐ {(u.mainLanguage === "fr" ? u.fr : u.de).masteryPct}% mastery · 🔁 {(u.mainLanguage === "fr" ? u.fr : u.de).reviewDue} review due · {(u.mainLanguage === "fr" ? u.fr : u.de).reviewMastered} mastered</span>
                     </p>
                   </td>
                   <td className="whitespace-nowrap px-3 py-3">

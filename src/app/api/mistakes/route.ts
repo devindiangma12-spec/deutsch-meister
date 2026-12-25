@@ -4,6 +4,7 @@ import { currentUser } from "@/lib/auth";
 import { serialLessons, type LangCode } from "@/lib/content";
 import { applyAttempt, itemKeyFor, type Attempt, type ReviewForm } from "@/lib/mistake-review";
 import { dueReviewsFor, mistakeDocToItem } from "@/lib/mistakes-server";
+import { seedSpacedItems } from "@/lib/review";
 
 /**
  * Mistake-review rule (Dev, 2026-12-25) — see lib/mistake-review.ts.
@@ -69,5 +70,14 @@ export async function POST(req: Request) {
     },
     { upsert: true, new: true },
   ).lean();
+  if (!attempt.ok) {
+    // Mistakes also enter the 1/3/7/14/30-day spaced queue.
+    const lesson = body.lessonSlug
+      ? serialLessons(lang).find((l) => l.slug === body.lessonSlug) : null;
+    await seedSpacedItems(user.id, lang, [{
+      targetText: attempt.targetText, english: attempt.english,
+      unitNumber: lesson?.unitNumber ?? 0, level: lesson?.level,
+    }], "mistake").catch(() => null);
+  }
   return NextResponse.json({ ok: true, tracked: true, item: mistakeDocToItem(doc) });
 }

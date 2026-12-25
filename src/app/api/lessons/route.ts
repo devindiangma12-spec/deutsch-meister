@@ -1,7 +1,8 @@
 import { NextResponse } from "next/server";
 import { connectDb, LessonProgress, awardXp } from "@/lib/db";
 import { currentUser } from "@/lib/auth";
-import { serialLessons, type LangCode } from "@/lib/content";
+import { serialLessons, lessonReviewItems, type LangCode } from "@/lib/content";
+import { seedSpacedItems } from "@/lib/review";
 
 /** GET /api/lessons?lang=de — locked serial path: Pre-A1 on-ramp, then
  *  A1 units × 6 lesson roles (L1-L6), each with the 12-step lesson structure. */
@@ -43,7 +44,18 @@ export async function POST(req: Request) {
     const isActivity = String(slug).includes(":act:");
     if (isActivity) {
       const { score, total } = body;
-      if (!(typeof total === "number" && total > 0 && score === total)) {
+      const isBoss = String(slug).includes(":boss:");
+      if (isBoss) {
+        // Boss test: first-try score must reach 80%. Fail = nothing is
+        // recorded, no punishment — repair round, then retry new questions.
+        if (!(typeof total === "number" && total > 0 && typeof score === "number"
+          && score >= Math.ceil(total * 0.8))) {
+          return NextResponse.json({
+            error: "Boss not beaten yet — you need 80%. Quick repair round, then try again with new questions. You can do it! 🦊",
+            locked: true, bossFailed: true, score, total,
+          }, { status: 403 });
+        }
+      } else if (!(typeof total === "number" && total > 0 && score === total)) {
         return locked("Pass rule: every question must end correct. Retry the wrong ones until they are right, then finish.");
       }
       if (String(slug).endsWith(":act:lesson")) {
@@ -74,11 +86,17 @@ export async function POST(req: Request) {
         return locked("Locked: clear the previous lesson first.");
       }
       if (!done.has(`${slug}:act:lesson`)) {
-        return locked("Pass rule: clear this lesson's 24-question game first — every question right, wrong ones retried.");
+        return locked(String(slug).includes(":boss")
+          ? "Boss rule: beat the boss game with 80% first-try to open the next circle."
+          : "Pass rule: clear this lesson's 24-question game first — every question right, wrong ones retried.");
       }
     }
     await LessonProgress.create({ userId: user.id, slug, language: lang });
-    await awardXp(user.id, isActivity ? 10 : 20, lang);
+    await awardXp(user.id, isActivity ? 10 : String(slug).includes(":boss") ? 30 : 20, lang);
+    if (!isActivity) {
+      // Spaced retention: 3 items from this lesson return in 1/3/7/14/30 days.
+      await seedSpacedItems(user.id, lang, lessonReviewItems(lang, slug), slug).catch(() => null);
+    }
     done.add(slug);
   }
   const nextLesson = lessons.find((l) => !done.has(l.slug))?.slug ?? null;
