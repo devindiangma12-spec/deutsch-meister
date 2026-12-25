@@ -60,7 +60,7 @@ export default function Nav() {
       title: "Learn",
       items: [
         { href: "/dashboard", icon: "🏠", label: "Dashboard", sub: "Continue where you left off", tint: "bg-brand/10" },
-        { href: `/learn/lessons?lang=${primaryLang}`, icon: "🛤️", label: "Lesson path", sub: "Your serial A1 → A2 journey", tint: "bg-sky-100" },
+        { href: `/learn/lessons?lang=${primaryLang}`, icon: "🛤️", label: "Lesson path", sub: "Your serial A1 → B1 journey", tint: "bg-sky-100" },
         { href: `/learn/speaking?lang=${primaryLang}`, icon: "🦊", label: "Speaking with Pip", sub: "Voice call — hold the mic & talk", tint: "bg-red-100" },
         { href: `/learn/flashcards?lang=${primaryLang}`, icon: "🃏", label: "Flashcards", sub: "Words due for review", tint: "bg-sky-100" },
         { href: `/learn/quiz?lang=${primaryLang}`, icon: "❓", label: "Quiz", sub: "Mixed exercises, instant score", tint: "bg-red-100" },

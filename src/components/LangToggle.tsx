@@ -41,7 +41,7 @@ export function MainLanguagePicker({
               {l.flag} {l.name}
             </p>
             <p className="text-sm text-ink/60">
-              Full serial path: Pre-A1 → A1 → A2, lessons, games,
+              Full serial path: Pre-A1 → A1 → A2 → B1, lessons, games,
               flashcards, quiz and speaking with Pip.
             </p>
             <p className="mt-4 font-semibold text-brand">

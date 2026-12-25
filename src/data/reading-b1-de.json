@@ -1,0 +1,368 @@
+{
+  "de": [
+    {
+      "id": "de-b1-01",
+      "level": "B1",
+      "type": "story",
+      "title": "Der verlorene Schlüssel",
+      "text": "Als Ben eines Abends nach Hause kam, war sein Schlüssel weg. Er suchte in allen Taschen, aber er fand nichts. Obwohl es schon spät war, klingelte er bei seiner Nachbarin, die über ihm wohnte. Sie lachte und sagte: „Deinen Schlüssel hast du mir gestern gegeben, weil du in den Urlaub gefahren bist!“ Ben wurde rot. Er hatte den Urlaub ganz vergessen, weil er so viel gearbeitet hatte. Am nächsten Tag buchte er endlich eine Reise ans Meer, um sich zu erholen.",
+      "english": "When Ben came home one evening, his key was gone. He searched in all his pockets, but found nothing. Although it was already late, he rang his neighbour who lived above him. She laughed and said: 'You gave me your key yesterday because you went on holiday!' Ben blushed. He had completely forgotten the holiday because he had worked so much. The next day he finally booked a trip to the seaside in order to recover.",
+      "gloss": [
+        {
+          "word": "der Schlüssel",
+          "english": "the key"
+        },
+        {
+          "word": "klingeln",
+          "english": "to ring the bell"
+        },
+        {
+          "word": "sich erholen",
+          "english": "to recover, to relax"
+        },
+        {
+          "word": "rot werden",
+          "english": "to blush"
+        }
+      ]
+    },
+    {
+      "id": "de-b1-02",
+      "level": "B1",
+      "type": "story",
+      "title": "Lenas Vorstellungsgespräch",
+      "text": "Lena war sehr nervös, weil sie am nächsten Tag ein wichtiges Vorstellungsgespräch hatte. Sie bereitete sich gut vor: Sie las ihre Bewerbung noch einmal und übte, über ihre Erfahrungen zu sprechen. Als sie im Büro ankam, begrüßte sie die Chefin freundlich. Obwohl Lena am Anfang leise sprach, wurde sie immer sicherer. Am Ende sagte die Chefin: „Wir melden uns nächste Woche bei Ihnen.“ Drei Tage später bekam Lena die Zusage. Sie rief sofort Ben an, um ihm die gute Nachricht zu erzählen.",
+      "english": "Lena was very nervous because she had an important job interview the next day. She prepared well: she read her application once more and practised talking about her experience. When she arrived at the office, the boss greeted her in a friendly way. Although Lena spoke quietly at first, she became more and more confident. At the end the boss said: 'We will contact you next week.' Three days later Lena got the acceptance. She immediately called Ben to tell him the good news.",
+      "gloss": [
+        {
+          "word": "das Vorstellungsgespräch",
+          "english": "the job interview"
+        },
+        {
+          "word": "sich vorbereiten",
+          "english": "to prepare oneself"
+        },
+        {
+          "word": "die Zusage",
+          "english": "the acceptance"
+        },
+        {
+          "word": "sicherer werden",
+          "english": "to become more confident"
+        }
+      ]
+    },
+    {
+      "id": "de-b1-03",
+      "level": "B1",
+      "type": "story",
+      "title": "Die kalte Heizung",
+      "text": "Im Januar wurde es in Lenas Wohnung plötzlich kalt, weil die Heizung nicht mehr funktionierte. Sie schrieb dem Vermieter eine freundliche, aber klare E-Mail. Trotzdem passierte eine Woche lang nichts. Deshalb rief sie den Kundenservice an und beschwerte sich darüber. Der Mitarbeiter entschuldigte sich für die Unannehmlichkeiten und versprach, dass ein Techniker kommen würde. Am nächsten Morgen wurde die Heizung endlich repariert. Lena kochte Tee und dachte: Manchmal muss man sich einfach beschweren, damit etwas passiert.",
+      "english": "In January it suddenly became cold in Lena's flat because the heating no longer worked. She wrote the landlord a friendly but clear email. Nevertheless nothing happened for a week. Therefore she called customer service and complained about it. The employee apologised for the inconvenience and promised that a technician would come. The next morning the heating was finally repaired. Lena made tea and thought: sometimes you simply have to complain so that something happens.",
+      "gloss": [
+        {
+          "word": "die Heizung",
+          "english": "the heating"
+        },
+        {
+          "word": "der Vermieter",
+          "english": "the landlord"
+        },
+        {
+          "word": "sich beschweren",
+          "english": "to complain"
+        },
+        {
+          "word": "die Unannehmlichkeiten",
+          "english": "the inconveniences"
+        }
+      ]
+    },
+    {
+      "id": "de-b1-04",
+      "level": "B1",
+      "type": "story",
+      "title": "Ein neuer Anfang",
+      "text": "Als Mara neunzehn war, zog sie von einem kleinen Dorf nach Berlin. Zuerst kannte sie niemanden und fühlte sich oft einsam. Wenn sie abends allein in ihrem Zimmer saß, vermisste sie ihre Familie. Eines Tages meldete sie sich für einen Sprachkurs an, um neue Leute kennenzulernen. Dort traf sie Lena und Ben, die ihr die Stadt zeigten. Heute sagt Mara: „Obwohl der Anfang schwer war, war es die beste Entscheidung meines Lebens. Je mehr ich mich traue, desto mehr erlebe ich.“",
+      "english": "When Mara was nineteen, she moved from a small village to Berlin. At first she knew nobody and often felt lonely. When she sat alone in her room in the evenings, she missed her family. One day she registered for a language course in order to meet new people. There she met Lena and Ben, who showed her the city. Today Mara says: 'Although the beginning was hard, it was the best decision of my life. The more I dare, the more I experience.'",
+      "gloss": [
+        {
+          "word": "einsam",
+          "english": "lonely"
+        },
+        {
+          "word": "vermissen",
+          "english": "to miss (someone)"
+        },
+        {
+          "word": "sich trauen",
+          "english": "to dare"
+        },
+        {
+          "word": "die Entscheidung",
+          "english": "the decision"
+        }
+      ]
+    },
+    {
+      "id": "de-b1-05",
+      "level": "B1",
+      "type": "story",
+      "title": "Der verpasste Zug",
+      "text": "Ben wollte seine Eltern in Hamburg besuchen, aber der Zug hatte vierzig Minuten Verspätung. Deshalb verpasste er den Anschluss in Hannover. Obwohl er müde war, blieb er ruhig und fragte am Schalter nach einer anderen Verbindung. Die Mitarbeiterin half ihm freundlich und gab ihm eine neue Fahrkarte. Während der Fahrt las er ein Buch, das ihm Lena geschenkt hatte. Als er endlich ankam, warteten seine Eltern schon am Bahnsteig. „Trotz der Verspätung war es eine schöne Reise“, sagte Ben und lachte.",
+      "english": "Ben wanted to visit his parents in Hamburg, but the train was forty minutes late. Therefore he missed the connection in Hanover. Although he was tired, he stayed calm and asked at the counter for another connection. The employee helped him in a friendly way and gave him a new ticket. During the journey he read a book that Lena had given him. When he finally arrived, his parents were already waiting on the platform. 'Despite the delay it was a lovely trip,' said Ben and laughed.",
+      "gloss": [
+        {
+          "word": "die Verspätung",
+          "english": "the delay"
+        },
+        {
+          "word": "der Anschluss",
+          "english": "the connection"
+        },
+        {
+          "word": "der Schalter",
+          "english": "the counter"
+        },
+        {
+          "word": "der Bahnsteig",
+          "english": "the platform"
+        }
+      ]
+    },
+    {
+      "id": "de-b1-06",
+      "level": "B1",
+      "type": "fact",
+      "title": "Wussten Sie schon? Das Deutschlandticket",
+      "text": "Mit dem Deutschlandticket kann man in ganz Deutschland mit Bus, Straßenbahn, U-Bahn und Regionalzügen fahren. Es kostet jeden Monat einen festen Preis und wird als Abonnement verkauft. Viele Pendler sparen dadurch Geld, weil sie keine einzelnen Fahrkarten mehr kaufen müssen. Allerdings gilt das Ticket nicht in schnellen Fernzügen wie dem ICE. Trotzdem ist es für viele Menschen eine große Erleichterung, besonders für Studenten und Berufstätige, die jeden Tag zur Arbeit fahren.",
+      "english": "With the Deutschlandticket you can travel all over Germany by bus, tram, underground and regional trains. It costs a fixed price every month and is sold as a subscription. Many commuters save money because they no longer have to buy individual tickets. However, the ticket is not valid on fast long-distance trains such as the ICE. Nevertheless it is a great relief for many people, especially students and working people who travel to work every day.",
+      "gloss": [
+        {
+          "word": "der Pendler",
+          "english": "the commuter"
+        },
+        {
+          "word": "das Abonnement",
+          "english": "the subscription"
+        },
+        {
+          "word": "gelten",
+          "english": "to be valid"
+        },
+        {
+          "word": "die Erleichterung",
+          "english": "the relief"
+        }
+      ]
+    },
+    {
+      "id": "de-b1-07",
+      "level": "B1",
+      "type": "fact",
+      "title": "Wussten Sie schon? Ausbildung in Deutschland",
+      "text": "In Deutschland lernen viele junge Menschen einen Beruf in einer Ausbildung. Dabei arbeiten sie in einem Betrieb und gehen gleichzeitig in die Berufsschule. Die Ausbildung dauert meistens drei Jahre, und die Auszubildenden bekommen jeden Monat Geld. Am Ende machen sie eine Prüfung und erhalten ein Zeugnis. Wer gute Deutschkenntnisse hat, findet leichter einen Ausbildungsplatz. Deshalb ist es wichtig, früh mit dem Lernen anzufangen und sich gut auf Bewerbungen vorzubereiten.",
+      "english": "In Germany many young people learn a profession in an apprenticeship. They work in a company and at the same time go to vocational school. The training usually lasts three years, and the trainees receive money every month. At the end they take an exam and receive a certificate. Anyone with good German skills finds a training place more easily. Therefore it is important to start learning early and to prepare well for applications.",
+      "gloss": [
+        {
+          "word": "die Ausbildung",
+          "english": "the apprenticeship, training"
+        },
+        {
+          "word": "der Betrieb",
+          "english": "the company"
+        },
+        {
+          "word": "der Auszubildende",
+          "english": "the trainee"
+        },
+        {
+          "word": "das Zeugnis",
+          "english": "the certificate"
+        }
+      ]
+    },
+    {
+      "id": "de-b1-08",
+      "level": "B1",
+      "type": "fact",
+      "title": "Wussten Sie schon? Krankenversicherung",
+      "text": "In Deutschland muss jeder Mensch eine Krankenversicherung haben. Die meisten sind in einer gesetzlichen Krankenkasse versichert. Wenn man zum Arzt geht, zeigt man seine Versichertenkarte, und die Krankenkasse bezahlt die Behandlung. Für manche Medikamente muss man eine kleine Zuzahlung leisten. Wer arbeitet, zahlt jeden Monat einen Teil seines Gehalts für die Versicherung. So ist man auch im Notfall gut geschützt und muss sich keine Sorgen um hohe Kosten machen.",
+      "english": "In Germany everyone must have health insurance. Most people are insured with a statutory health insurance fund. When you go to the doctor, you show your insurance card, and the fund pays for the treatment. For some medicines you have to make a small co-payment. Anyone who works pays part of their salary every month for the insurance. This way you are well protected even in an emergency and do not have to worry about high costs.",
+      "gloss": [
+        {
+          "word": "die Krankenversicherung",
+          "english": "the health insurance"
+        },
+        {
+          "word": "die Krankenkasse",
+          "english": "the health insurance fund"
+        },
+        {
+          "word": "die Behandlung",
+          "english": "the treatment"
+        },
+        {
+          "word": "die Zuzahlung",
+          "english": "the co-payment"
+        }
+      ]
+    },
+    {
+      "id": "de-b1-09",
+      "level": "B1",
+      "type": "fact",
+      "title": "Wussten Sie schon? Pfand und Recycling",
+      "text": "In Deutschland gibt es ein Pfandsystem für viele Flaschen und Dosen. Beim Kauf bezahlt man ein bisschen mehr, und wenn man die leere Flasche zurückbringt, bekommt man das Geld zurück. Die Flaschen werden gesammelt und wiederverwendet oder recycelt. Dadurch gibt es weniger Müll in der Natur. Viele Menschen bringen ihre Flaschen jede Woche zum Supermarkt. Das System funktioniert gut, weil fast jeder mitmacht und weil es sich auch finanziell lohnt.",
+      "english": "In Germany there is a deposit system for many bottles and cans. When you buy them you pay a little more, and when you return the empty bottle you get the money back. The bottles are collected and reused or recycled. This means there is less rubbish in nature. Many people take their bottles to the supermarket every week. The system works well because almost everyone takes part and because it is also financially worthwhile.",
+      "gloss": [
+        {
+          "word": "das Pfand",
+          "english": "the deposit"
+        },
+        {
+          "word": "die Dose",
+          "english": "the can"
+        },
+        {
+          "word": "wiederverwenden",
+          "english": "to reuse"
+        },
+        {
+          "word": "sich lohnen",
+          "english": "to be worthwhile"
+        }
+      ]
+    },
+    {
+      "id": "de-b1-10",
+      "level": "B1",
+      "type": "fact",
+      "title": "Wussten Sie schon? Die Goethe-Prüfung B1",
+      "text": "Die Goethe-Prüfung B1 besteht aus vier Modulen: Lesen, Hören, Schreiben und Sprechen. Jedes Modul wird mit maximal 100 Punkten bewertet, und man braucht mindestens 60 Punkte, um ein Modul zu bestehen. Wer ein Modul nicht schafft, kann nur dieses Modul wiederholen. Im Schreiben muss man unter anderem eine formelle E-Mail und einen Meinungstext schreiben. Deshalb lohnt es sich, Verbindungswörter wie weil, obwohl und deshalb gut zu üben und sich mit einer Probeprüfung vorzubereiten.",
+      "english": "The Goethe B1 exam consists of four modules: reading, listening, writing and speaking. Each module is scored with a maximum of 100 points, and you need at least 60 points to pass a module. Anyone who does not pass a module can repeat only that module. In writing you have to write, among other things, a formal email and an opinion text. Therefore it is worth practising connectors such as weil, obwohl and deshalb well and preparing with a mock exam.",
+      "gloss": [
+        {
+          "word": "das Modul",
+          "english": "the module"
+        },
+        {
+          "word": "bewerten",
+          "english": "to score, to assess"
+        },
+        {
+          "word": "bestehen",
+          "english": "to pass"
+        },
+        {
+          "word": "die Probeprüfung",
+          "english": "the mock exam"
+        }
+      ]
+    },
+    {
+      "id": "de-b1-11",
+      "level": "B1",
+      "type": "joke",
+      "title": "Der Arzt und der Patient",
+      "text": "Ein Mann geht zum Arzt und sagt: „Herr Doktor, ich habe ein Problem. Jedes Mal, wenn ich Kaffee trinke, tut mir das Auge weh.“ Der Arzt schaut ihn an und antwortet ruhig: „Dann nehmen Sie doch einfach den Löffel aus der Tasse, bevor Sie trinken!“ Der Mann lacht, obwohl ihm das Auge noch wehtut. Manchmal ist die Lösung einfacher, als man denkt — man muss nur genau hinschauen.",
+      "english": "A man goes to the doctor and says: 'Doctor, I have a problem. Every time I drink coffee, my eye hurts.' The doctor looks at him and answers calmly: 'Then simply take the spoon out of the cup before you drink!' The man laughs, although his eye still hurts. Sometimes the solution is simpler than you think — you just have to look carefully.",
+      "gloss": [
+        {
+          "word": "wehtun",
+          "english": "to hurt"
+        },
+        {
+          "word": "der Löffel",
+          "english": "the spoon"
+        },
+        {
+          "word": "die Lösung",
+          "english": "the solution"
+        },
+        {
+          "word": "hinschauen",
+          "english": "to look closely"
+        }
+      ]
+    },
+    {
+      "id": "de-b1-12",
+      "level": "B1",
+      "type": "joke",
+      "title": "Im Vorstellungsgespräch",
+      "text": "Im Vorstellungsgespräch fragt die Chefin: „Was ist Ihre größte Schwäche?“ Der Bewerber antwortet ehrlich: „Ich bin manchmal zu ehrlich.“ Die Chefin sagt: „Das ist doch keine Schwäche!“ Darauf der Bewerber: „Mir ist egal, was Sie denken.“ Die Chefin muss lachen, obwohl die Antwort frech war. Ob er die Stelle bekommt, weiß man nicht — aber vergessen wird sie ihn bestimmt nicht.",
+      "english": "In the job interview the boss asks: 'What is your greatest weakness?' The applicant answers honestly: 'I am sometimes too honest.' The boss says: 'That is not a weakness!' To that the applicant replies: 'I do not care what you think.' The boss has to laugh, although the answer was cheeky. Whether he gets the job, nobody knows — but she certainly will not forget him.",
+      "gloss": [
+        {
+          "word": "die Schwäche",
+          "english": "the weakness"
+        },
+        {
+          "word": "ehrlich",
+          "english": "honest"
+        },
+        {
+          "word": "frech",
+          "english": "cheeky"
+        },
+        {
+          "word": "egal",
+          "english": "all the same, doesn't matter"
+        }
+      ]
+    },
+    {
+      "id": "de-b1-13",
+      "level": "B1",
+      "type": "joke",
+      "title": "Der vergessene Geburtstag",
+      "text": "Ben fragt Lena: „Weißt du, welcher Tag heute ist?“ Lena denkt nach und sagt: „Montag?“ Ben schüttelt den Kopf: „Nein, heute ist mein Geburtstag!“ Lena wird rot und sagt schnell: „Das wusste ich doch! Ich wollte dich nur testen.“ Dann läuft sie in die Küche, um einen Kuchen zu holen, den sie heimlich gebacken hatte. Ben lacht: „Obwohl du es vergessen hast, ist das der beste Geburtstag.“",
+      "english": "Ben asks Lena: 'Do you know what day it is today?' Lena thinks and says: 'Monday?' Ben shakes his head: 'No, today is my birthday!' Lena blushes and says quickly: 'I knew that! I only wanted to test you.' Then she runs into the kitchen to fetch a cake that she had secretly baked. Ben laughs: 'Although you forgot it, this is the best birthday.'",
+      "gloss": [
+        {
+          "word": "der Geburtstag",
+          "english": "the birthday"
+        },
+        {
+          "word": "den Kopf schütteln",
+          "english": "to shake one's head"
+        },
+        {
+          "word": "heimlich",
+          "english": "secretly"
+        },
+        {
+          "word": "testen",
+          "english": "to test"
+        }
+      ]
+    },
+    {
+      "id": "de-b1-14",
+      "level": "B1",
+      "type": "joke",
+      "title": "Das neue Handy",
+      "text": "Ein älterer Herr kauft ein neues Handy und fragt den Verkäufer: „Kann dieses Handy auch Kaffee kochen?“ Der Verkäufer lächelt: „Nein, aber es kann Ihnen sagen, wo das nächste Café ist.“ Der Herr nickt zufrieden: „Gut. Und kann es mir auch sagen, warum ich überhaupt hierhergekommen bin?“ Der Verkäufer lacht: „Dafür brauchen Sie kein Handy, dafür brauchen Sie ein gutes Gedächtnis.“",
+      "english": "An older gentleman buys a new phone and asks the salesman: 'Can this phone also make coffee?' The salesman smiles: 'No, but it can tell you where the nearest café is.' The gentleman nods with satisfaction: 'Good. And can it also tell me why I came here at all?' The salesman laughs: 'For that you do not need a phone, for that you need a good memory.'",
+      "gloss": [
+        {
+          "word": "der Verkäufer",
+          "english": "the salesman"
+        },
+        {
+          "word": "lächeln",
+          "english": "to smile"
+        },
+        {
+          "word": "nicken",
+          "english": "to nod"
+        },
+        {
+          "word": "das Gedächtnis",
+          "english": "the memory"
+        }
+      ]
+    }
+  ]
+}

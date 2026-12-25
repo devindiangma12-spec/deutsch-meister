@@ -1,0 +1,1839 @@
+[
+  {
+    "slug": "de-b1-17-past-narration",
+    "level": "B1",
+    "title": "Telling your story: Perfekt and Präteritum",
+    "canDo": "I can narrate past events in detail, talk about my childhood and my path so far, and say what happened once (als) and what used to happen repeatedly (wenn).",
+    "story": "Lena has a job interview next week and must talk about her path so far. Ben helps her practise: childhood in Munich, school, her first job — and his own story of losing his key, again.",
+    "grammar": {
+      "title": "Perfekt vs Präteritum narration + als / wenn",
+      "plainEnglish": "German has two pasts and B1 means choosing like a native. Speaking about your life: mostly Perfekt (Ich habe in München gewohnt, ich bin nach Berlin gezogen). Writing a story, a report or an application text, and with sein/haben/modals even in speech: Präteritum (ich war, ich hatte, ich musste, es gab). Many common verbs have a Präteritum you must simply know as a team of three: gehen – ging – gegangen, kommen – kam – gekommen, sehen – sah – gesehen, geben – gab – gegeben, nehmen – nahm – genommen, finden – fand – gefunden, sprechen – sprach – gesprochen, fahren – fuhr – gefahren, bleiben – blieb – geblieben, wissen – wusste – gewusst. Regular verbs add -te: machen – machte, lernen – lernte, arbeiten – arbeitete. The cliff bridge: do not translate English '-ed' word by word; ask 'am I chatting (Perfekt) or narrating/writing (Präteritum)?' Two time-clause traps: als = one single past event (Als ich 18 war, zog ich nach Berlin / Als der Zug ankam, regnete es). wenn = repeated past or present/future condition (Wenn ich als Kind krank war, blieb ich zu Hause; Wenn ich Zeit habe, komme ich). Both send the verb to the end, and the main clause then starts with the verb: Als ich klein war, wohnte ich in München. Useful narration glue: zuerst, dann, danach, später, schließlich, plötzlich, eines Tages, früher, damals.",
+      "examples": [
+        {
+          "target": "Als ich ein Kind war, wohnte ich in München.",
+          "english": "When I was a child, I lived in Munich."
+        },
+        {
+          "target": "Früher musste ich jeden Tag um sechs Uhr aufstehen.",
+          "english": "In the past I had to get up at six every day."
+        },
+        {
+          "target": "Eines Tages fand Ben einen fremden Schlüssel im Treppenhaus.",
+          "english": "One day Ben found a strange key in the stairwell."
+        },
+        {
+          "target": "Wenn Lena als Schülerin Zeit hatte, las sie stundenlang.",
+          "english": "When Lena had time as a schoolgirl, she read for hours."
+        },
+        {
+          "target": "Nach der Schule habe ich ein Praktikum gemacht und viel gelernt.",
+          "english": "After school I did an internship and learned a lot."
+        },
+        {
+          "target": "Es gab damals noch keine Smartphones in meiner Klasse.",
+          "english": "There were no smartphones in my class back then."
+        },
+        {
+          "target": "Als der Zug endlich ankam, war es schon Mitternacht.",
+          "english": "When the train finally arrived, it was already midnight."
+        },
+        {
+          "target": "Zuerst arbeitete sie in einem Café, später wechselte sie die Stelle.",
+          "english": "First she worked in a café, later she changed jobs."
+        },
+        {
+          "target": "Plötzlich ging das Licht aus und alle waren still.",
+          "english": "Suddenly the light went out and everyone was quiet."
+        },
+        {
+          "target": "Ich wusste nicht, dass du früher in Hamburg gewohnt hast.",
+          "english": "I did not know that you used to live in Hamburg."
+        }
+      ]
+    },
+    "dialogue": [
+      {
+        "speaker": "Ben",
+        "target": "Erzähl mal, Lena: Wo bist du eigentlich aufgewachsen?",
+        "spoken": "Erzähl mal, Lena: Wo bist du eigentlich aufgewachsen, sag mal?",
+        "english": "Tell me, Lena: where did you actually grow up?",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Ich bin in München aufgewachsen. Als ich klein war, wohnten wir in einem alten Haus.",
+        "spoken": "Ich bin in München aufgewachsen. Als ich klein war, ham wir in 'nem alten Haus gewohnt.",
+        "english": "I grew up in Munich. When I was little, we lived in an old house.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Und wann bist du nach Berlin gezogen?",
+        "spoken": "Und wann bist du dann nach Berlin gezogen?",
+        "english": "And when did you move to Berlin?",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Als ich neunzehn war. Zuerst hatte ich Angst, aber dann fand ich schnell Freunde.",
+        "spoken": "Als ich neunzehn war. Erst hatte ich ja Angst, aber dann hab' ich schnell Freunde gefunden.",
+        "english": "When I was nineteen. At first I was afraid, but then I quickly found friends.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Bei mir war es anders: Wenn ich als Kind krank war, blieb meine Oma bei mir.",
+        "spoken": "Bei mir war's anders: Wenn ich als Kind krank war, ist meine Oma halt immer bei mir geblieben.",
+        "english": "With me it was different: when I was ill as a child, my grandma stayed with me.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Das ist schön. Musstest du früher auch so früh aufstehen?",
+        "spoken": "Das ist schön. Musstest du früher auch immer so früh aufstehen?",
+        "english": "That is lovely. Did you also have to get up so early back then?",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Ja, leider. Der Schulweg dauerte eine Stunde, und es gab keinen Bus.",
+        "spoken": "Ja, leider. Der Schulweg hat 'ne Stunde gedauert, und 'n Bus gab's halt nicht.",
+        "english": "Yes, unfortunately. The way to school took an hour, and there was no bus.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Eines Tages erzähle ich das alles im Vorstellungsgespräch, ganz ruhig.",
+        "spoken": "Eines Tages erzähl' ich das alles im Vorstellungsgespräch, ganz ruhig und ohne Stress.",
+        "english": "One day I will tell all that in the job interview, calmly.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Genau. Und als du dein Praktikum gemacht hast, hast du doch viel gelernt.",
+        "spoken": "Genau. Und als du dein Praktikum gemacht hast, hast du doch echt viel gelernt.",
+        "english": "Exactly. And when you did your internship, you really learned a lot.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Stimmt. Damals wusste ich noch nicht, dass ich einmal in Berlin arbeiten würde.",
+        "spoken": "Stimmt. Damals wusste ich ja noch nicht, dass ich mal in Berlin arbeiten würde.",
+        "english": "True. Back then I did not yet know that I would one day work in Berlin.",
+        "register": "casual",
+        "examSafe": true
+      }
+    ],
+    "vocabThemes": [
+      "childhood and life path: aufwachsen, früher, damals, eines Tages",
+      "Präteritum teams: war, hatte, musste, gab, ging, kam, fand, wusste",
+      "narration glue: zuerst, dann, danach, später, schließlich, plötzlich",
+      "job application story: das Praktikum, die Stelle wechseln, das Vorstellungsgespräch"
+    ],
+    "mission": "Tell your life path in 10–12 sentences: childhood (als/wenn), school, one single turning point (als + Präteritum or Perfekt), and where you are now. Use zuerst / danach / schließlich. Record it like a mini job-interview answer.",
+    "exercises": [
+      {
+        "type": "mcq",
+        "prompt": "Choose: Als ich 18 ___ , zog ich nach Berlin.",
+        "options": [
+          "bin",
+          "war",
+          "habe"
+        ],
+        "answer": "war",
+        "explanation": "One single past time with sein: als ich 18 war."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Choose: Wenn ich als Kind krank ___ , blieb ich zu Hause.",
+        "options": [
+          "war",
+          "bin",
+          "wäre"
+        ],
+        "answer": "war",
+        "explanation": "Repeated past habit takes wenn + Präteritum war."
+      },
+      {
+        "type": "fill",
+        "prompt": "Präteritum of geben: Es ___ damals keinen Bus.",
+        "answer": "gab",
+        "explanation": "geben – gab – gegeben; es gab = there was."
+      },
+      {
+        "type": "fill",
+        "prompt": "Präteritum of müssen: Früher ___ ich um sechs aufstehen.",
+        "answer": "musste",
+        "explanation": "Modals use Präteritum even in speech: musste."
+      },
+      {
+        "type": "order",
+        "prompt": "Put in order: ankam / Als / der Zug / , / regnete / es",
+        "answer": "Als der Zug ankam, regnete es.",
+        "explanation": "als-clause verb at the end; main clause starts with the verb."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Which sounds like natural spoken narration?",
+        "options": [
+          "Ich ging gestern zum Markt und kaufte Brot.",
+          "Ich bin gestern zum Markt gegangen und habe Brot gekauft.",
+          "Ich gehe gestern zum Markt."
+        ],
+        "answer": "Ich bin gestern zum Markt gegangen und habe Brot gekauft.",
+        "explanation": "Chatting about yesterday: Perfekt is the native default."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete the team: finden – ___ – gefunden",
+        "answer": "fand",
+        "explanation": "finden – fand – gefunden."
+      },
+      {
+        "type": "nativeChoice",
+        "prompt": "Ben asks about your childhood habit. Natural answer:",
+        "options": [
+          "Wenn ich klein war, spielte ich jeden Tag draußen.",
+          "Als ich jeden Tag klein war, spielte ich draußen.",
+          "Wenn ich klein bin, spielte ich draußen."
+        ],
+        "answer": "Wenn ich klein war, spielte ich jeden Tag draußen.",
+        "explanation": "Repeated past habit = wenn, not als."
+      },
+      {
+        "type": "mcq",
+        "prompt": "'Damals wusste ich das noch nicht' means:",
+        "options": [
+          "I did not know that back then.",
+          "I do not know that now.",
+          "I will know that later."
+        ],
+        "answer": "I did not know that back then.",
+        "explanation": "wissen – wusste – gewusst; damals = back then."
+      },
+      {
+        "type": "order",
+        "prompt": "Put in order: wohnte / Als / ich / klein war / , / ich / in München",
+        "answer": "Als ich klein war, wohnte ich in München.",
+        "explanation": "als-clause first, then verb-second main clause: wohnte ich."
+      }
+    ]
+  },
+  {
+    "slug": "de-b1-18-subordinate-clauses",
+    "level": "B1",
+    "title": "Reasons, opinions and indirect questions",
+    "canDo": "I can explain reasons and opinions, report what others said or asked, and hold a discussion about media and everyday choices.",
+    "story": "Lena and Ben argue friendly about social media: why Ben deleted an app, whether the news can be trusted, and what their friend Mara asked them yesterday.",
+    "grammar": {
+      "title": "Nebensätze: weil / dass / obwohl + indirect questions (ob, W-)",
+      "plainEnglish": "A Nebensatz is a side-room sentence: a connector opens the door and the conjugated verb walks to the very end. weil = because (Ich bleibe zu Hause, weil ich krank bin). dass = that, for opinions and reports (Ich finde, dass das stimmt; Er sagt, dass er kommt). obwohl = although, the surprise connector (Obwohl es regnet, gehen wir spazieren). The cliff bridge: English keeps the verb early, German pushes it to the end — and if the Nebensatz comes first, the main clause starts with its verb (Weil ich müde bin, gehe ich ins Bett). Separable verbs reunite at the end: ..., weil ich um sechs aufstehe. Modal + infinitive: infinitive before the modal at the end (..., dass ich morgen arbeiten muss). Indirect questions report a question politely: yes/no questions take ob (Weißt du, ob der Zug pünktlich ist?), W-questions keep their W-word (Kannst du mir sagen, wo der Bahnhof ist? / Ich weiß nicht, warum er zu spät kommt). Never use question word order inside: not 'wo ist der Bahnhof', but 'wo der Bahnhof ist'. Opinion starters for B1 discussions: Ich bin der Meinung, dass …; Meiner Meinung nach … (verb second after it!); Ich finde es wichtig, dass …; Einerseits …, andererseits ….",
+      "examples": [
+        {
+          "target": "Ich lerne Deutsch, weil ich in Deutschland arbeiten möchte.",
+          "english": "I am learning German because I want to work in Germany."
+        },
+        {
+          "target": "Sie sagt, dass sie morgen keine Zeit hat.",
+          "english": "She says that she has no time tomorrow."
+        },
+        {
+          "target": "Obwohl das Handy teuer war, hat er es gekauft.",
+          "english": "Although the phone was expensive, he bought it."
+        },
+        {
+          "target": "Weißt du, ob die Apotheke heute offen ist?",
+          "english": "Do you know whether the pharmacy is open today?"
+        },
+        {
+          "target": "Kannst du mir sagen, wo ich die Fahrkarte kaufen kann?",
+          "english": "Can you tell me where I can buy the ticket?"
+        },
+        {
+          "target": "Ich weiß nicht, warum Ben die App gelöscht hat.",
+          "english": "I do not know why Ben deleted the app."
+        },
+        {
+          "target": "Meiner Meinung nach sind soziale Medien nicht nur schlecht.",
+          "english": "In my opinion social media is not only bad."
+        },
+        {
+          "target": "Obwohl ich müde bin, lerne ich noch eine Stunde.",
+          "english": "Although I am tired, I will study for another hour."
+        },
+        {
+          "target": "Er fragt, ob wir am Wochenende Zeit haben.",
+          "english": "He asks whether we have time at the weekend."
+        },
+        {
+          "target": "Ich finde es wichtig, dass man Nachrichten prüft.",
+          "english": "I think it is important that you check the news."
+        }
+      ]
+    },
+    "dialogue": [
+      {
+        "speaker": "Lena",
+        "target": "Warum hast du die App gelöscht, Ben?",
+        "spoken": "Warum hast du die App eigentlich gelöscht, Ben?",
+        "english": "Why did you delete the app, Ben?",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Weil ich zu viel Zeit am Handy verbracht habe.",
+        "spoken": "Weil ich halt einfach zu viel Zeit am Handy verbracht hab'.",
+        "english": "Because I spent too much time on my phone.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Ich finde, dass soziale Medien auch Vorteile haben.",
+        "spoken": "Ich finde ja, dass soziale Medien auch ihre Vorteile haben.",
+        "english": "I think social media also has advantages.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Obwohl ich dir zustimme, brauche ich eine Pause davon.",
+        "spoken": "Obwohl ich dir da zustimme, brauch' ich davon echt mal 'ne Pause.",
+        "english": "Although I agree with you, I need a break from it.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Weißt du, ob Mara heute Abend kommt?",
+        "spoken": "Weißt du eigentlich, ob Mara heute Abend noch kommt?",
+        "english": "Do you know whether Mara is coming this evening?",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Sie hat gefragt, ob wir zusammen kochen wollen.",
+        "spoken": "Sie hat gefragt, ob wir zusammen kochen wollen, so gegen sieben.",
+        "english": "She asked whether we want to cook together.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Gern. Kannst du mir sagen, was wir noch einkaufen müssen?",
+        "spoken": "Gern. Kannst du mir mal sagen, was wir noch einkaufen müssen?",
+        "english": "Gladly. Can you tell me what we still need to buy?",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Obwohl der Kühlschrank voll ist, fehlt uns frisches Brot.",
+        "spoken": "Obwohl der Kühlschrank voll ist, fehlt uns halt frisches Brot.",
+        "english": "Although the fridge is full, we are missing fresh bread.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Meiner Meinung nach sollten wir weniger Nachrichten am Handy lesen.",
+        "spoken": "Meiner Meinung nach sollten wir echt weniger Nachrichten am Handy lesen.",
+        "english": "In my opinion we should read less news on our phones.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Da hast du recht, weil man sonst den ganzen Tag gestresst ist.",
+        "spoken": "Da hast du recht, weil man sonst ja den ganzen Tag gestresst ist.",
+        "english": "You are right there, because otherwise you are stressed all day.",
+        "register": "casual",
+        "examSafe": true
+      }
+    ],
+    "vocabThemes": [
+      "opinions and media: die Meinung, das Argument, soziale Medien, die Nachricht prüfen",
+      "connectors: weil, dass, obwohl with the verb at the end",
+      "indirect questions: ob for yes/no, W-words for open questions",
+      "discussion phrases: Meiner Meinung nach, einerseits/andererseits, zustimmen, widersprechen"
+    ],
+    "mission": "Discuss with a partner for three minutes: 'Social media: good or bad?' Use at least two weil-, two dass- and one obwohl-sentence, plus Meiner Meinung nach. Then report two things your partner said with Er/Sie sagt, dass … and one question with ob.",
+    "exercises": [
+      {
+        "type": "mcq",
+        "prompt": "Choose: Ich bleibe zu Hause, weil ich krank ___ .",
+        "options": [
+          "bin",
+          "ist",
+          "sein"
+        ],
+        "answer": "bin",
+        "explanation": "weil sends the verb to the end: weil ich krank bin."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Weißt du, ___ der Zug pünktlich ist? (whether)",
+        "answer": "ob",
+        "explanation": "Yes/no indirect question takes ob."
+      },
+      {
+        "type": "order",
+        "prompt": "Put in order: dass / Er sagt / er / morgen / kommt",
+        "answer": "Er sagt, dass er morgen kommt.",
+        "explanation": "dass-clause: verb kommt at the end."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Choose: Obwohl es regnet, ___ wir spazieren.",
+        "options": [
+          "gehen",
+          "wir gehen",
+          "gehen wir"
+        ],
+        "answer": "gehen",
+        "explanation": "Nebensatz first, so the main clause starts with the verb: gehen wir."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Kannst du mir sagen, wo der Bahnhof ___ ?",
+        "answer": "ist",
+        "explanation": "Indirect W-question: verb at the end."
+      },
+      {
+        "type": "nativeChoice",
+        "prompt": "Which is the natural opinion sentence?",
+        "options": [
+          "Meiner Meinung nach ist das falsch.",
+          "Meiner Meinung nach das ist falsch.",
+          "Ich bin Meinung, dass das falsch ist."
+        ],
+        "answer": "Meiner Meinung nach ist das falsch.",
+        "explanation": "After Meiner Meinung nach the verb is in second position."
+      },
+      {
+        "type": "mcq",
+        "prompt": "'Obwohl er müde war, arbeitete er weiter' means:",
+        "options": [
+          "Because he was tired, he kept working.",
+          "Although he was tired, he kept working.",
+          "If he is tired, he works."
+        ],
+        "answer": "Although he was tired, he kept working.",
+        "explanation": "obwohl = although, the surprise connector."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Ich weiß nicht, warum er zu spät ___ . (kommen)",
+        "answer": "kommt",
+        "explanation": "W-clause: conjugated verb at the end."
+      },
+      {
+        "type": "order",
+        "prompt": "Put in order: weil / Ich lerne Deutsch / ich / in Berlin / arbeiten möchte",
+        "answer": "Ich lerne Deutsch, weil ich in Berlin arbeiten möchte.",
+        "explanation": "Modal möchte at the very end, infinitive arbeiten before it."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Choose the correct indirect question:",
+        "options": [
+          "Weißt du, ob er kommt?",
+          "Weißt du, ob kommt er?",
+          "Weißt du, er ob kommt?"
+        ],
+        "answer": "Weißt du, ob er kommt?",
+        "explanation": "ob-clause: subject before the final verb."
+      }
+    ]
+  },
+  {
+    "slug": "de-b1-19-relative-genitive",
+    "level": "B1",
+    "title": "Describing precisely: relative clauses and Genitiv",
+    "canDo": "I can describe people, things and places precisely with relative clauses, talk about my flat and my landlord, and use basic Genitiv for belonging.",
+    "story": "The heating in Lena's flat is broken again. She writes to her landlord, describes the flat, the neighbour who helps her, and the problem that keeps coming back.",
+    "grammar": {
+      "title": "Relativsätze (Nominativ/Akkusativ/Dativ) + Genitiv basics",
+      "plainEnglish": "A relative clause is a describing side-room attached to a noun. The relative pronoun copies the gender/number of that noun, but its case comes from its job inside the side-room. Nominativ (the doer): der Mann, der hier wohnt; die Frau, die mir hilft — careful, helfen takes Dativ, so die Frau, der ich helfe. Akkusativ (the thing hit by the verb): das Buch, das ich lese; der Film, den wir gesehen haben. Dativ (to/for whom, or after dative prepositions): der Nachbar, dem ich danke; die Freundin, mit der ich spreche; das Haus, in dem wir wohnen. The verb goes to the end of the relative clause, and commas hug it on both sides. The cliff bridge: do not copy the case from the main clause — ask 'what is the pronoun doing inside its own clause?' Genitiv shows belonging, mostly in writing and formal speech: der Name des Mannes, die Tür der Wohnung, das Auto meines Bruders, am Ende des Monats. Masculine/neuter nouns add -s or -es (des Kindes, des Tages), feminine/plural take der. Spoken German often replaces it with von + Dativ (das Auto von meinem Bruder) — know both, write Genitiv in formal texts. Time expressions love Genitiv: eines Tages, eines Morgens.",
+      "examples": [
+        {
+          "target": "Der Nachbar, der über mir wohnt, ist sehr freundlich.",
+          "english": "The neighbour who lives above me is very friendly."
+        },
+        {
+          "target": "Die Wohnung, die ich miete, hat einen kleinen Balkon.",
+          "english": "The flat that I rent has a small balcony."
+        },
+        {
+          "target": "Das ist der Film, den wir gestern gesehen haben.",
+          "english": "That is the film that we saw yesterday."
+        },
+        {
+          "target": "Die Freundin, der ich oft helfe, wohnt in Hamburg.",
+          "english": "The friend whom I often help lives in Hamburg."
+        },
+        {
+          "target": "Der Vermieter, dem ich geschrieben habe, antwortet nicht.",
+          "english": "The landlord to whom I wrote is not replying."
+        },
+        {
+          "target": "Das Haus, in dem wir wohnen, ist über hundert Jahre alt.",
+          "english": "The house in which we live is over a hundred years old."
+        },
+        {
+          "target": "Die Tür der Wohnung klemmt seit einer Woche.",
+          "english": "The door of the flat has been sticking for a week."
+        },
+        {
+          "target": "Am Ende des Monats zahle ich die Miete.",
+          "english": "At the end of the month I pay the rent."
+        },
+        {
+          "target": "Das ist das Fahrrad meines Bruders.",
+          "english": "That is my brother's bicycle."
+        },
+        {
+          "target": "Eines Morgens war die Heizung plötzlich kalt.",
+          "english": "One morning the heating was suddenly cold."
+        }
+      ]
+    },
+    "dialogue": [
+      {
+        "speaker": "Lena",
+        "target": "Die Heizung, die letzte Woche repariert wurde, ist schon wieder kalt.",
+        "spoken": "Die Heizung, die letzte Woche repariert wurde, ist schon wieder kalt, echt jetzt.",
+        "english": "The heating that was repaired last week is cold again.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Hast du dem Vermieter geschrieben, dem die Wohnung gehört?",
+        "spoken": "Hast du dem Vermieter schon geschrieben, dem die Wohnung gehört?",
+        "english": "Have you written to the landlord who owns the flat?",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Ja, aber der Mann, der sonst schnell antwortet, meldet sich nicht.",
+        "spoken": "Ja, aber der Mann, der sonst immer schnell antwortet, meldet sich halt nicht.",
+        "english": "Yes, but the man who usually replies quickly is not responding.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Der Nachbar, der über dir wohnt, hat doch einen Schlüssel, oder?",
+        "spoken": "Der Nachbar, der über dir wohnt, hat doch 'nen Schlüssel, oder?",
+        "english": "The neighbour who lives above you has a key, right?",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Genau, und er ist der Freund, dem ich immer vertraue.",
+        "spoken": "Genau, und er ist halt der Freund, dem ich immer vertraue.",
+        "english": "Exactly, and he is the friend I always trust.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Die Firma, die die Heizung repariert hat, muss noch einmal kommen.",
+        "spoken": "Die Firma, die die Heizung repariert hat, muss halt noch mal kommen.",
+        "english": "The company that repaired the heating must come again.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Am Ende des Monats ziehe ich vielleicht aus, wenn nichts passiert.",
+        "spoken": "Am Ende des Monats zieh' ich vielleicht aus, wenn da nichts passiert.",
+        "english": "At the end of the month I might move out if nothing happens.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Das wäre schade. Die Wohnung, in der du wohnst, ist doch so schön.",
+        "spoken": "Das wär' echt schade. Die Wohnung, in der du wohnst, ist doch so schön.",
+        "english": "That would be a pity. The flat you live in is so nice.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Stimmt, der Balkon meiner Wohnung ist mein Lieblingsplatz.",
+        "spoken": "Stimmt, der Balkon meiner Wohnung ist halt mein Lieblingsplatz.",
+        "english": "True, the balcony of my flat is my favourite place.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Dann schreiben wir jetzt eine E-Mail, die freundlich, aber klar ist.",
+        "spoken": "Dann schreiben wir jetzt 'ne E-Mail, die freundlich, aber klar ist.",
+        "english": "Then we will write an email now that is friendly but clear.",
+        "register": "casual",
+        "examSafe": true
+      }
+    ],
+    "vocabThemes": [
+      "housing and landlord: der Vermieter, die Heizung, die Reparatur, ausziehen",
+      "relative pronouns der/die/das, den, dem/der by job inside the clause",
+      "Genitiv belonging: des Mannes, der Wohnung, meines Bruders, eines Tages",
+      "formal email to a landlord: complaint, deadline, friendly but clear"
+    ],
+    "mission": "Describe your home in eight sentences with at least four relative clauses (one Nominativ, one Akkusativ, one Dativ, one with a preposition like in dem / mit der) and two Genitiv phrases. Then draft a short, polite complaint email to a landlord.",
+    "exercises": [
+      {
+        "type": "mcq",
+        "prompt": "Choose: Der Mann, ___ hier wohnt, ist mein Nachbar.",
+        "options": [
+          "der",
+          "den",
+          "dem"
+        ],
+        "answer": "der",
+        "explanation": "Doer inside the clause: Nominativ der."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Choose: Das Buch, ___ ich lese, ist spannend.",
+        "options": [
+          "das",
+          "dem",
+          "der"
+        ],
+        "answer": "das",
+        "explanation": "Thing being read: Akkusativ das (neuter)."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Der Film, ___ wir gesehen haben, war gut. (masculine, Akkusativ)",
+        "answer": "den",
+        "explanation": "der Film, den wir gesehen haben."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Choose: Die Freundin, ___ ich helfe, wohnt in Hamburg.",
+        "options": [
+          "die",
+          "der",
+          "den"
+        ],
+        "answer": "der",
+        "explanation": "helfen takes Dativ: die Freundin, der ich helfe."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Das Haus, in ___ wir wohnen, ist alt. (neuter, Dativ)",
+        "answer": "dem",
+        "explanation": "in + Dativ for location: in dem."
+      },
+      {
+        "type": "order",
+        "prompt": "Put in order: der / über mir wohnt / Der Nachbar / , / ist freundlich / ,",
+        "answer": "Der Nachbar, der über mir wohnt, ist freundlich.",
+        "explanation": "Relative clause between commas, verb at its end."
+      },
+      {
+        "type": "mcq",
+        "prompt": "'Am Ende des Monats' means:",
+        "options": [
+          "At the start of the month",
+          "At the end of the month",
+          "In the middle of the month"
+        ],
+        "answer": "At the end of the month",
+        "explanation": "Genitiv: des Monats."
+      },
+      {
+        "type": "fill",
+        "prompt": "Genitiv: die Tür ___ Wohnung (feminine article)",
+        "answer": "der",
+        "explanation": "Feminine Genitiv article is der."
+      },
+      {
+        "type": "nativeChoice",
+        "prompt": "Which sentence is correct?",
+        "options": [
+          "Der Vermieter, dem ich geschrieben habe, antwortet nicht.",
+          "Der Vermieter, den ich geschrieben habe, antwortet nicht.",
+          "Der Vermieter, der ich geschrieben habe, antwortet nicht."
+        ],
+        "answer": "Der Vermieter, dem ich geschrieben habe, antwortet nicht.",
+        "explanation": "schreiben takes Dativ for the person: dem."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Choose the Genitiv: das Auto ___ Bruders",
+        "options": [
+          "mein",
+          "meines",
+          "meinem"
+        ],
+        "answer": "meines",
+        "explanation": "Masculine Genitiv: meines Bruders."
+      }
+    ]
+  },
+  {
+    "slug": "de-b1-20-passive-prepositions",
+    "level": "B1",
+    "title": "Services and complaints: Passiv and prepositions",
+    "canDo": "I can describe processes and services without naming the doer, complain politely, and use prepositions with Genitiv and verbs with prepositions.",
+    "story": "Lena's parcel never arrived and Ben's train ticket was checked three times. At the service counter they learn how Germans describe what is done — and complain without shouting.",
+    "grammar": {
+      "title": "Passiv Präsens (+ modal) + Präpositionen mit Kasus",
+      "plainEnglish": "The Passiv turns the camera around: not who does it, but what happens. Form: werden (conjugated) + Partizip II at the end. Das Paket wird geliefert. Die Tür wird um acht geöffnet. With a modal, the modal is conjugated and werden goes to the end as infinitive: Das Formular muss ausgefüllt werden. Der Termin kann verschoben werden. The doer, if mentioned at all, hides behind von + Dativ: Der Brief wird von der Post gebracht. The cliff bridge: English 'is being done / gets done' is one German pattern — werden + participle; do not use sein (Das ist gemacht = it is already done, a state). Prepositions with Genitiv, formal and written: wegen (because of) des Wetters, trotz (despite) des Regens, während (during) der Fahrt, statt (instead of) eines Autos. In speech you will hear wegen dem Wetter — understand it, write wegen des Wetters in the exam. Verbs with fixed prepositions must be learned as a team with their case: warten auf + Akkusativ, sich freuen auf/über, denken an + Akkusativ, sprechen über + Akkusativ / mit + Dativ, sich beschweren über + Akkusativ, zufrieden sein mit + Dativ, Angst haben vor + Dativ. When the thing is not a person, da(r)- replaces it: darauf, darüber, davon, damit — Ich warte darauf. Wir sprechen darüber. For people keep the pronoun: Ich warte auf ihn.",
+      "examples": [
+        {
+          "target": "Das Paket wird morgen geliefert.",
+          "english": "The parcel will be delivered tomorrow."
+        },
+        {
+          "target": "Hier wird Deutsch gesprochen.",
+          "english": "German is spoken here."
+        },
+        {
+          "target": "Das Formular muss heute ausgefüllt werden.",
+          "english": "The form must be filled in today."
+        },
+        {
+          "target": "Der Termin kann leider nicht verschoben werden.",
+          "english": "The appointment unfortunately cannot be postponed."
+        },
+        {
+          "target": "Wegen des Streiks fahren heute keine Züge.",
+          "english": "Because of the strike no trains are running today."
+        },
+        {
+          "target": "Trotz des Regens gehen wir spazieren.",
+          "english": "Despite the rain we are going for a walk."
+        },
+        {
+          "target": "Während der Fahrt darf man nicht telefonieren.",
+          "english": "During the journey you may not make phone calls."
+        },
+        {
+          "target": "Ich warte schon lange auf eine Antwort.",
+          "english": "I have been waiting a long time for an answer."
+        },
+        {
+          "target": "Wir sprechen morgen darüber.",
+          "english": "We will talk about it tomorrow."
+        },
+        {
+          "target": "Sie beschwert sich über den Lärm in der Nacht.",
+          "english": "She complains about the noise at night."
+        }
+      ]
+    },
+    "dialogue": [
+      {
+        "speaker": "Lena",
+        "target": "Mein Paket wird seit drei Tagen nicht geliefert, das nervt mich.",
+        "spoken": "Mein Paket wird seit drei Tagen nicht geliefert, das nervt mich echt.",
+        "english": "My parcel has not been delivered for three days, that annoys me.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Wegen des Streiks wird heute wohl gar nichts geliefert.",
+        "spoken": "Wegen des Streiks wird heute wohl gar nichts geliefert, halt Pech.",
+        "english": "Because of the strike probably nothing will be delivered today.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Trotzdem muss das Problem gelöst werden, ich brauche die Unterlagen.",
+        "spoken": "Trotzdem muss das Problem gelöst werden, ich brauch' die Unterlagen doch.",
+        "english": "Nevertheless the problem must be solved, I need the documents.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Ruf doch den Kundenservice an und beschwer dich darüber.",
+        "spoken": "Ruf doch mal den Kundenservice an und beschwer dich darüber.",
+        "english": "Call customer service and complain about it.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Gute Idee. Während des Gesprächs bleibe ich freundlich, aber klar.",
+        "spoken": "Gute Idee. Während des Gesprächs bleib' ich freundlich, aber klar.",
+        "english": "Good idea. During the conversation I will stay friendly but clear.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Genau, hier wird dir bestimmt geholfen.",
+        "spoken": "Genau, hier wird dir bestimmt geholfen, wirst schon sehen.",
+        "english": "Exactly, you will surely be helped here.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Der Mitarbeiter sagt, dass das Paket morgen gebracht wird.",
+        "spoken": "Der Mitarbeiter sagt, dass das Paket morgen gebracht wird, na endlich.",
+        "english": "The employee says the parcel will be brought tomorrow.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Siehst du? Manchmal muss man sich einfach darüber beschweren.",
+        "spoken": "Siehst du? Manchmal muss man sich halt einfach darüber beschweren.",
+        "english": "You see? Sometimes you simply have to complain about it.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Stimmt. Und mein Antrag wird jetzt endlich bearbeitet.",
+        "spoken": "Stimmt. Und mein Antrag wird jetzt endlich bearbeitet, na endlich.",
+        "english": "True. And my application is finally being processed now.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Darauf hast du lange gewartet. Das wird gefeiert!",
+        "spoken": "Darauf hast du ja lange gewartet. Das wird gefeiert!",
+        "english": "You waited a long time for that. That will be celebrated!",
+        "register": "casual",
+        "examSafe": true
+      }
+    ],
+    "vocabThemes": [
+      "services and complaints: der Kundenservice, sich beschweren über, die Lieferung",
+      "Passiv: wird geliefert, muss ausgefüllt werden, kann verschoben werden",
+      "Genitiv prepositions: wegen, trotz, während, statt",
+      "verbs with prepositions + da-words: warten auf/darauf, sprechen über/darüber"
+    ],
+    "mission": "Role-play a complaint at a service counter: explain the problem in the Passiv (Das Paket wurde … / wird nicht geliefert), stay polite, and agree a solution (Das muss bis Freitag gelöst werden). Use wegen/trotz once and two da-words (darüber, darauf).",
+    "exercises": [
+      {
+        "type": "mcq",
+        "prompt": "Choose: Das Paket ___ morgen geliefert.",
+        "options": [
+          "wird",
+          "ist",
+          "hat"
+        ],
+        "answer": "wird",
+        "explanation": "Passiv Präsens: werden + Partizip II."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Das Formular muss heute ausgefüllt ___ .",
+        "answer": "werden",
+        "explanation": "Modal + participle + werden as infinitive at the end."
+      },
+      {
+        "type": "order",
+        "prompt": "Put in order: wird / Hier / Deutsch / gesprochen",
+        "answer": "Hier wird Deutsch gesprochen.",
+        "explanation": "werden in second position, participle at the end."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Choose the exam-correct form: Wegen ___ Wetters bleiben wir zu Hause.",
+        "options": [
+          "des",
+          "dem",
+          "das"
+        ],
+        "answer": "des",
+        "explanation": "wegen takes Genitiv in writing: wegen des Wetters."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Trotz ___ Regens gehen wir spazieren. (masculine Genitiv)",
+        "answer": "des",
+        "explanation": "trotz + Genitiv: trotz des Regens."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Choose: Ich warte schon lange ___ eine Antwort.",
+        "options": [
+          "auf",
+          "über",
+          "mit"
+        ],
+        "answer": "auf",
+        "explanation": "warten auf + Akkusativ."
+      },
+      {
+        "type": "fill",
+        "prompt": "Replace with a da-word: Wir sprechen über das Problem. → Wir sprechen ___ .",
+        "answer": "darüber",
+        "explanation": "über + thing = darüber."
+      },
+      {
+        "type": "nativeChoice",
+        "prompt": "Which is correct Passiv with a modal?",
+        "options": [
+          "Der Termin kann verschoben werden.",
+          "Der Termin kann verschoben wird.",
+          "Der Termin kann werden verschoben."
+        ],
+        "answer": "Der Termin kann verschoben werden.",
+        "explanation": "Modal conjugated, participle + werden at the end."
+      },
+      {
+        "type": "mcq",
+        "prompt": "'Während der Fahrt' means:",
+        "options": [
+          "After the journey",
+          "During the journey",
+          "Because of the journey"
+        ],
+        "answer": "During the journey",
+        "explanation": "während + Genitiv = during."
+      },
+      {
+        "type": "order",
+        "prompt": "Put in order: beschwert / Sie / sich / über / den Lärm",
+        "answer": "Sie beschwert sich über den Lärm.",
+        "explanation": "sich beschweren über + Akkusativ."
+      }
+    ]
+  },
+  {
+    "slug": "de-b1-21-konjunktiv-zu",
+    "level": "B1",
+    "title": "Wishes, advice and purpose: Konjunktiv II and zu-Infinitiv",
+    "canDo": "I can express wishes and polite requests, give advice, talk about health and work choices, and explain purpose with um … zu.",
+    "story": "Ben has back pain and a job he does not love. Lena gives advice, they dream about a different life, and both plan small steps to feel better.",
+    "grammar": {
+      "title": "Konjunktiv II (würde, wäre, hätte, könnte, sollte) + zu-Infinitiv",
+      "plainEnglish": "Konjunktiv II is the soft, unreal German: wishes, advice, polite requests, dreams. The workhorse is würde + infinitive: Ich würde gern in Berlin arbeiten. An deiner Stelle würde ich zum Arzt gehen. Five forms you must own without würde: wäre (sein), hätte (haben), könnte (können), sollte (sollen, for advice), müsste (müssen), dürfte (dürfen, polite). Wenn-clauses dream in pairs: Wenn ich mehr Zeit hätte, würde ich mehr Sport machen. Wenn ich du wäre, würde ich mich bewerben. Polite requests: Könnten Sie mir helfen? Würden Sie das bitte wiederholen? The cliff bridge: English 'would' is not always würde — with sein/haben/modals, native German uses the single soft form (ich wäre, ich hätte, ich könnte), and würde sein/haben sounds like a learner. zu-Infinitiv packs a second action into one sentence: Ich versuche, jeden Tag Deutsch zu lernen. Es ist wichtig, gesund zu bleiben. Purpose: um … zu (in order to, same subject): Er lernt Deutsch, um in Deutschland zu arbeiten. ohne … zu (without doing): Sie ging, ohne ein Wort zu sagen. statt … zu (instead of): Statt zu warten, rief er an. Separable verbs put zu in the middle: aufzustehen, einzukaufen. Note haben … zu only as a formal 'must' (Ich habe noch viel zu tun) — recognise it, prefer müssen in speech.",
+      "examples": [
+        {
+          "target": "Ich würde gern in einer großen Stadt wohnen.",
+          "english": "I would like to live in a big city."
+        },
+        {
+          "target": "An deiner Stelle würde ich zum Arzt gehen.",
+          "english": "In your place I would go to the doctor."
+        },
+        {
+          "target": "Wenn ich mehr Geld hätte, würde ich eine Reise machen.",
+          "english": "If I had more money, I would take a trip."
+        },
+        {
+          "target": "Könnten Sie mir bitte helfen?",
+          "english": "Could you please help me?"
+        },
+        {
+          "target": "Du solltest mehr schlafen und weniger Kaffee trinken.",
+          "english": "You should sleep more and drink less coffee."
+        },
+        {
+          "target": "Er lernt Deutsch, um in Deutschland zu arbeiten.",
+          "english": "He is learning German in order to work in Germany."
+        },
+        {
+          "target": "Sie ging aus dem Zimmer, ohne ein Wort zu sagen.",
+          "english": "She left the room without saying a word."
+        },
+        {
+          "target": "Statt zu warten, rief Ben den Kundenservice an.",
+          "english": "Instead of waiting, Ben called customer service."
+        },
+        {
+          "target": "Es ist wichtig, jeden Tag ein bisschen zu üben.",
+          "english": "It is important to practise a little every day."
+        },
+        {
+          "target": "Ich versuche, morgens früher aufzustehen.",
+          "english": "I am trying to get up earlier in the morning."
+        }
+      ]
+    },
+    "dialogue": [
+      {
+        "speaker": "Ben",
+        "target": "Mein Rücken tut weh. Ich würde am liebsten den ganzen Tag im Bett bleiben.",
+        "spoken": "Mein Rücken tut weh. Ich würd' am liebsten den ganzen Tag im Bett bleiben.",
+        "english": "My back hurts. I would most like to stay in bed all day.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "An deiner Stelle würde ich zum Arzt gehen, statt zu warten.",
+        "spoken": "An deiner Stelle würd' ich zum Arzt gehen, statt da zu warten.",
+        "english": "In your place I would go to the doctor instead of waiting.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Du hast recht. Ich sollte auch mehr Sport machen.",
+        "spoken": "Du hast recht. Ich sollte halt auch mehr Sport machen.",
+        "english": "You are right. I should also do more sport.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Wenn ich du wäre, würde ich jeden Morgen spazieren gehen.",
+        "spoken": "Wenn ich du wäre, würd' ich jeden Morgen spazieren gehen.",
+        "english": "If I were you, I would go for a walk every morning.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Und ich lerne jetzt besser zu sitzen, um keine Schmerzen zu haben.",
+        "spoken": "Und ich lern' jetzt besser zu sitzen, um keine Schmerzen zu haben.",
+        "english": "And I am learning to sit better in order to have no pain.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Könntest du mir morgen helfen, den Schrank zu tragen?",
+        "spoken": "Könntest du mir morgen mal helfen, den Schrank zu tragen?",
+        "english": "Could you help me carry the cupboard tomorrow?",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Gern, aber erst, wenn mein Rücken besser ist.",
+        "spoken": "Gern, aber erst, wenn mein Rücken besser ist, ja?",
+        "english": "Gladly, but only when my back is better.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Natürlich. Es ist wichtig, auf den Körper zu hören.",
+        "spoken": "Natürlich. Es ist wichtig, auf den Körper zu hören, echt.",
+        "english": "Of course. It is important to listen to your body.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Wenn ich mehr Zeit hätte, würde ich jeden Tag Yoga machen.",
+        "spoken": "Wenn ich mehr Zeit hätte, würd' ich jeden Tag Yoga machen.",
+        "english": "If I had more time, I would do yoga every day.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Dann fang klein an, ohne gleich alles zu ändern.",
+        "spoken": "Dann fang klein an, ohne gleich alles zu ändern, okay?",
+        "english": "Then start small without changing everything at once.",
+        "register": "casual",
+        "examSafe": true
+      }
+    ],
+    "vocabThemes": [
+      "health and advice: der Rücken, Schmerzen haben, zum Arzt gehen, sich schonen",
+      "Konjunktiv II: würde, wäre, hätte, könnte, sollte, an deiner Stelle",
+      "zu-Infinitiv: versuchen zu, wichtig zu, um … zu, ohne … zu, statt … zu",
+      "polite requests: Könnten Sie …? Würden Sie bitte …?"
+    ],
+    "mission": "Give a partner advice for three problems (back pain, bad sleep, boring job): An deiner Stelle würde ich …, Du solltest … Then share two dreams with Wenn ich … hätte/wäre, würde ich … and one purpose sentence with um … zu.",
+    "exercises": [
+      {
+        "type": "mcq",
+        "prompt": "Choose: Wenn ich mehr Zeit ___ , würde ich mehr lesen.",
+        "options": [
+          "hätte",
+          "habe",
+          "hatte"
+        ],
+        "answer": "hätte",
+        "explanation": "Unreal wish: hätte, not würde haben."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: An deiner Stelle ___ ich zum Arzt gehen. (würde)",
+        "answer": "würde",
+        "explanation": "Advice: An deiner Stelle würde ich …"
+      },
+      {
+        "type": "order",
+        "prompt": "Put in order: um / Er lernt Deutsch / in Deutschland / zu arbeiten",
+        "answer": "Er lernt Deutsch, um in Deutschland zu arbeiten.",
+        "explanation": "um … zu for purpose, zu before the infinitive."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Choose the polite request:",
+        "options": [
+          "Könnten Sie mir helfen?",
+          "Kannst du mir helfen, Sie?",
+          "Würde Sie mir helfen?"
+        ],
+        "answer": "Könnten Sie mir helfen?",
+        "explanation": "könnte is the polite soft form."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Sie ging, ohne ein Wort zu ___ . (sagen)",
+        "answer": "sagen",
+        "explanation": "ohne … zu + infinitive."
+      },
+      {
+        "type": "mcq",
+        "prompt": "'Du solltest mehr schlafen' means:",
+        "options": [
+          "You must sleep more.",
+          "You should sleep more.",
+          "You would sleep more."
+        ],
+        "answer": "You should sleep more.",
+        "explanation": "sollte gives advice."
+      },
+      {
+        "type": "fill",
+        "prompt": "Separable verb with zu: Ich versuche, früher ___ . (aufstehen)",
+        "answer": "aufzustehen",
+        "explanation": "zu goes in the middle: auf-zu-stehen."
+      },
+      {
+        "type": "nativeChoice",
+        "prompt": "Which sounds native?",
+        "options": [
+          "Wenn ich du wäre, würde ich mich bewerben.",
+          "Wenn ich du sein würde, würde ich mich bewerben.",
+          "Wenn ich du bin, würde ich mich bewerben."
+        ],
+        "answer": "Wenn ich du wäre, würde ich mich bewerben.",
+        "explanation": "sein uses wäre, not würde sein."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Choose: Statt ___ warten, rief er an.",
+        "options": [
+          "zu",
+          "um",
+          "ohne"
+        ],
+        "answer": "zu",
+        "explanation": "statt … zu = instead of doing."
+      },
+      {
+        "type": "order",
+        "prompt": "Put in order: wichtig / Es ist / jeden Tag / zu üben",
+        "answer": "Es ist wichtig, jeden Tag zu üben.",
+        "explanation": "Es ist wichtig, … zu + infinitive."
+      }
+    ]
+  },
+  {
+    "slug": "de-b1-22-adjective-endings",
+    "level": "B1",
+    "title": "Describing and comparing: adjective endings",
+    "canDo": "I can describe things precisely with correct adjective endings, compare options when shopping, and talk about the environment and prices.",
+    "story": "Lena needs a warm jacket and Ben a new bike. In the shop they compare colours, prices and quality — and argue whether expensive always means better for the environment.",
+    "grammar": {
+      "title": "Adjektivendungen (definit/indefinit/ohne Artikel) + Vergleich als/wie, je … desto",
+      "plainEnglish": "Adjective endings are German's signal system: somebody in the noun group must show gender and case. If der/die/das already shows it, the adjective relaxes to -e or -en: der große Mann, die große Frau, das große Kind, den großen Mann, mit dem großen Mann. After ein/mein/kein, the adjective must help where ein is silent: ein großer Mann, eine große Frau, ein großes Kind — but einen großen Mann, einem großen Mann. With no article, the adjective carries the full signal like der/die/das: großer Hunger, frische Milch, kaltes Wasser, mit frischem Brot. The cliff bridge: do not memorise three tables as chaos; ask 'who is showing the case here — article or adjective?' Plural is merciful: mostly -en (die großen Häuser, mit großen Häusern), except no-article Nominativ/Akkusativ -e (große Häuser). Comparison: so … wie for equal (so groß wie), Komparativ + als for different (größer als), am + Superlativ for the top (am größten). Irregular teams: gut – besser – am besten; viel – mehr – am meisten; gern – lieber – am liebsten; hoch – höher – am höchsten. je … desto packs two changes: Je mehr ich übe, desto besser spreche ich. Note the word order: je-clause verb at the end, desto + comparative + verb + subject.",
+      "examples": [
+        {
+          "target": "Der große Mann mit dem schwarzen Hut ist mein Lehrer.",
+          "english": "The tall man with the black hat is my teacher."
+        },
+        {
+          "target": "Ich suche eine warme Jacke für den Winter.",
+          "english": "I am looking for a warm jacket for winter."
+        },
+        {
+          "target": "Ein neues Fahrrad kostet viel Geld.",
+          "english": "A new bicycle costs a lot of money."
+        },
+        {
+          "target": "Sie trinkt gern kaltes Wasser mit frischer Zitrone.",
+          "english": "She likes drinking cold water with fresh lemon."
+        },
+        {
+          "target": "Mit einem guten Freund kann man über alles sprechen.",
+          "english": "With a good friend you can talk about everything."
+        },
+        {
+          "target": "Diese Jacke ist wärmer als die blaue.",
+          "english": "This jacket is warmer than the blue one."
+        },
+        {
+          "target": "Ben ist so groß wie sein Bruder.",
+          "english": "Ben is as tall as his brother."
+        },
+        {
+          "target": "Das ist das beste Angebot im ganzen Geschäft.",
+          "english": "That is the best offer in the whole shop."
+        },
+        {
+          "target": "Je mehr ich übe, desto besser wird mein Deutsch.",
+          "english": "The more I practise, the better my German becomes."
+        },
+        {
+          "target": "Frisches Gemüse ist gesünder als fertiges Essen.",
+          "english": "Fresh vegetables are healthier than ready-made food."
+        }
+      ]
+    },
+    "dialogue": [
+      {
+        "speaker": "Lena",
+        "target": "Ich suche eine warme Jacke, aber keine teure.",
+        "spoken": "Ich such' 'ne warme Jacke, aber keine teure, ja?",
+        "english": "I am looking for a warm jacket, but not an expensive one.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Die rote Jacke ist wärmer als die blaue, glaube ich.",
+        "spoken": "Die rote Jacke ist wärmer als die blaue, glaub' ich.",
+        "english": "The red jacket is warmer than the blue one, I think.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Aber sie ist auch viel teurer. Je teurer, desto besser? Das stimmt nicht immer.",
+        "spoken": "Aber sie ist auch viel teurer. Je teurer, desto besser? Das stimmt halt nicht immer.",
+        "english": "But it is also much more expensive. The more expensive, the better? That is not always true.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Stimmt. Ein gutes Produkt muss nicht das teuerste sein.",
+        "spoken": "Stimmt. Ein gutes Produkt muss ja nicht das teuerste sein.",
+        "english": "True. A good product does not have to be the most expensive.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Ich nehme die grüne Jacke mit den großen Taschen.",
+        "spoken": "Ich nehm' die grüne Jacke mit den großen Taschen.",
+        "english": "I will take the green jacket with the big pockets.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Gute Wahl. Und ich brauche ein neues Fahrrad für den Weg zur Arbeit.",
+        "spoken": "Gute Wahl. Und ich brauch' ein neues Fahrrad für den Weg zur Arbeit.",
+        "english": "Good choice. And I need a new bicycle for the way to work.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Ein gebrauchtes Fahrrad ist oft so gut wie ein neues.",
+        "spoken": "Ein gebrauchtes Fahrrad ist oft so gut wie ein neues, ehrlich.",
+        "english": "A used bicycle is often as good as a new one.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Und besser für die Umwelt, das ist mir wichtig.",
+        "spoken": "Und besser für die Umwelt, das ist mir halt wichtig.",
+        "english": "And better for the environment, that is important to me.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Je weniger wir neu kaufen, desto weniger Müll gibt es.",
+        "spoken": "Je weniger wir neu kaufen, desto weniger Müll gibt's.",
+        "english": "The less we buy new, the less rubbish there is.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Genau. Frische Luft, ein altes Fahrrad und ein guter Freund — perfekt.",
+        "spoken": "Genau. Frische Luft, ein altes Fahrrad und ein guter Freund — einfach perfekt.",
+        "english": "Exactly. Fresh air, an old bicycle and a good friend — perfect.",
+        "register": "casual",
+        "examSafe": true
+      }
+    ],
+    "vocabThemes": [
+      "shopping and comparing: die Größe, gebraucht, das Angebot, so … wie, als",
+      "adjective endings after der/die/das, ein/mein/kein, and no article",
+      "environment: die Umwelt, der Müll, weniger kaufen, nachhaltig",
+      "comparison teams: gut–besser–am besten, viel–mehr–am meisten, je … desto"
+    ],
+    "mission": "Compare three things you own or want (jacket, phone, bike): describe each with two adjectives, compare with als and so … wie, pick the best with am besten / das beste, and finish with one je … desto sentence about price or environment.",
+    "exercises": [
+      {
+        "type": "mcq",
+        "prompt": "Choose: Ich suche eine ___ Jacke.",
+        "options": [
+          "warme",
+          "warmer",
+          "warmes"
+        ],
+        "answer": "warme",
+        "explanation": "eine + feminine Akkusativ: eine warme Jacke."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Der ___ Mann ist mein Lehrer. (groß)",
+        "answer": "große",
+        "explanation": "der already shows the case, adjective takes -e."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Choose: Ein ___ Fahrrad kostet viel Geld.",
+        "options": [
+          "neues",
+          "neue",
+          "neuen"
+        ],
+        "answer": "neues",
+        "explanation": "ein is silent for neuter Nominativ, so -es helps: ein neues."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Sie trinkt ___ Wasser. (kalt, no article)",
+        "answer": "kaltes",
+        "explanation": "No article: adjective carries the signal, kaltes Wasser."
+      },
+      {
+        "type": "order",
+        "prompt": "Put in order: ist / Diese Jacke / wärmer / als / die blaue",
+        "answer": "Diese Jacke ist wärmer als die blaue.",
+        "explanation": "Comparative + als for a difference."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Choose: Ben ist so groß ___ sein Bruder.",
+        "options": [
+          "wie",
+          "als",
+          "denn"
+        ],
+        "answer": "wie",
+        "explanation": "Equal comparison: so … wie."
+      },
+      {
+        "type": "fill",
+        "prompt": "Superlative team: gut – besser – am ___",
+        "answer": "besten",
+        "explanation": "gut – besser – am besten."
+      },
+      {
+        "type": "nativeChoice",
+        "prompt": "Which is correct?",
+        "options": [
+          "Mit einem guten Freund spreche ich oft.",
+          "Mit einem guter Freund spreche ich oft.",
+          "Mit einem gute Freund spreche ich oft."
+        ],
+        "answer": "Mit einem guten Freund spreche ich oft.",
+        "explanation": "Dativ masculine after einem: -en."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Choose: Je mehr ich übe, desto ___ spreche ich.",
+        "options": [
+          "besser",
+          "gut",
+          "am besten"
+        ],
+        "answer": "besser",
+        "explanation": "je … desto + comparative."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Die ___ Häuser sind alt. (groß, plural)",
+        "answer": "großen",
+        "explanation": "Plural after die: -en, die großen Häuser."
+      }
+    ]
+  },
+  {
+    "slug": "de-b1-23-future-connectors",
+    "level": "B1",
+    "title": "Plans and predictions: Futur I and connectors",
+    "canDo": "I can talk about future plans, money and education, make predictions, report what people said, and link ideas with deshalb, trotzdem and außerdem.",
+    "story": "Lena got the interview invitation. She and Ben plan the next months: saving money, a language course, applications — and what will probably happen if everything goes well.",
+    "grammar": {
+      "title": "Futur I / werden + Zeitangaben, indirekte Rede basics, deshalb / trotzdem / außerdem",
+      "plainEnglish": "German talks about the future in two ways. Everyday plans use Präsens + time word: Morgen fahre ich nach Hamburg. Nächste Woche habe ich ein Gespräch. Futur I (werden + infinitive at the end) adds prediction, promise or determination: Ich werde dich anrufen. Das wird schon klappen. Es wird morgen regnen. The cliff bridge: do not put werden in every future sentence like English 'will' — natives plan in Präsens and save werden for 'I promise / I predict / it will surely happen'. werden alone also means 'become': Sie wird Ärztin. Es wird kalt. Time phrases to own: heute Abend, morgen früh, nächste Woche, nächsten Monat, nächstes Jahr, in zwei Jahren, bald, demnächst, von jetzt an. Reported speech at B1 stays simple and safe: Er sagt, dass er morgen kommt. Sie hat gesagt, dass sie keine Zeit hat. (The formal Konjunktiv I of newspapers — er komme, er sei — you only need to recognise.) Connectors that stand in the main clause and push the subject behind the verb: deshalb (therefore), trotzdem (nevertheless), außerdem (besides), dann, danach. Pattern: Es regnet. Trotzdem gehen wir spazieren. / Ich spare Geld, deshalb kaufe ich kein neues Handy. After these connectors the verb is second, subject third — the classic B1 word-order test.",
+      "examples": [
+        {
+          "target": "Morgen habe ich ein wichtiges Vorstellungsgespräch.",
+          "english": "Tomorrow I have an important job interview."
+        },
+        {
+          "target": "Ich werde dich heute Abend anrufen, versprochen.",
+          "english": "I will call you this evening, promised."
+        },
+        {
+          "target": "Es wird morgen wahrscheinlich regnen.",
+          "english": "It will probably rain tomorrow."
+        },
+        {
+          "target": "Nächstes Jahr möchte ich die B2-Prüfung machen.",
+          "english": "Next year I would like to take the B2 exam."
+        },
+        {
+          "target": "Sie wird Ärztin und arbeitet dann im Krankenhaus.",
+          "english": "She is becoming a doctor and will then work in a hospital."
+        },
+        {
+          "target": "Er sagt, dass er nächsten Monat umzieht.",
+          "english": "He says that he is moving next month."
+        },
+        {
+          "target": "Ich spare Geld, deshalb kaufe ich kein neues Handy.",
+          "english": "I am saving money, therefore I am not buying a new phone."
+        },
+        {
+          "target": "Es ist kalt. Trotzdem gehen wir spazieren.",
+          "english": "It is cold. Nevertheless we are going for a walk."
+        },
+        {
+          "target": "Außerdem lerne ich jeden Tag eine Stunde Deutsch.",
+          "english": "Besides, I learn German for an hour every day."
+        },
+        {
+          "target": "In zwei Jahren werde ich hoffentlich in Deutschland arbeiten.",
+          "english": "In two years I will hopefully work in Germany."
+        }
+      ]
+    },
+    "dialogue": [
+      {
+        "speaker": "Lena",
+        "target": "Morgen habe ich das Vorstellungsgespräch, ich bin so nervös.",
+        "spoken": "Morgen hab' ich das Vorstellungsgespräch, ich bin so nervös.",
+        "english": "Tomorrow I have the job interview, I am so nervous.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Das wird schon klappen, du hast dich gut vorbereitet.",
+        "spoken": "Das wird schon klappen, du hast dich echt gut vorbereitet.",
+        "english": "It will work out, you have prepared well.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Ich spare jetzt Geld, deshalb fahre ich dieses Jahr nicht in den Urlaub.",
+        "spoken": "Ich spar' jetzt Geld, deshalb fahr' ich dieses Jahr nicht in den Urlaub.",
+        "english": "I am saving money now, therefore I am not going on holiday this year.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Trotzdem brauchst du auch Erholung, vergiss das nicht.",
+        "spoken": "Trotzdem brauchst du auch Erholung, vergiss das mal nicht.",
+        "english": "Nevertheless you also need rest, do not forget that.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Stimmt. Außerdem mache ich nächsten Monat einen Sprachkurs.",
+        "spoken": "Stimmt. Außerdem mach' ich nächsten Monat einen Sprachkurs.",
+        "english": "True. Besides, I am doing a language course next month.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Der Lehrer sagt, dass du bald die B2-Prüfung machen kannst.",
+        "spoken": "Der Lehrer sagt ja, dass du bald die B2-Prüfung machen kannst.",
+        "english": "The teacher says that you can take the B2 exam soon.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "In zwei Jahren werde ich hoffentlich in meinem Traumberuf arbeiten.",
+        "spoken": "In zwei Jahren werd' ich hoffentlich in meinem Traumberuf arbeiten.",
+        "english": "In two years I will hopefully work in my dream job.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Und ich werde dich besuchen, egal in welcher Stadt du wohnst.",
+        "spoken": "Und ich werd' dich besuchen, egal in welcher Stadt du wohnst.",
+        "english": "And I will visit you, no matter which city you live in.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Versprochen? Dann wird alles gut.",
+        "spoken": "Versprochen? Dann wird alles gut, ja?",
+        "english": "Promised? Then everything will be fine.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Versprochen. Morgen früh rufe ich dich an und wünsche dir Glück.",
+        "spoken": "Versprochen. Morgen früh ruf' ich dich an und wünsch' dir Glück.",
+        "english": "Promised. Tomorrow morning I will call you and wish you luck.",
+        "register": "casual",
+        "examSafe": true
+      }
+    ],
+    "vocabThemes": [
+      "future plans and education: die Prüfung, der Sprachkurs, der Traumberuf, sich vorbereiten",
+      "money: sparen, das Konto, die Kosten, sich etwas leisten",
+      "werden: Futur I promise/prediction vs become (Ärztin werden, kalt werden)",
+      "connectors deshalb, trotzdem, außerdem with verb-second order"
+    ],
+    "mission": "Present your plan for the next two years in ten sentences: Präsens + time words for fixed plans, werden for two promises/predictions, deshalb/trotzdem/außerdem once each, and one reported sentence (Mein Lehrer sagt, dass …).",
+    "exercises": [
+      {
+        "type": "mcq",
+        "prompt": "Choose the natural plan sentence:",
+        "options": [
+          "Morgen fahre ich nach Hamburg.",
+          "Morgen werde ich nach Hamburg fahren, vielleicht.",
+          "Morgen ich fahre nach Hamburg."
+        ],
+        "answer": "Morgen fahre ich nach Hamburg.",
+        "explanation": "Fixed plans: Präsens + time word, verb second."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete the promise: Ich ___ dich heute Abend anrufen. (werden)",
+        "answer": "werde",
+        "explanation": "Futur I: werde + infinitive at the end."
+      },
+      {
+        "type": "order",
+        "prompt": "Put in order: regnen / Es / wird / morgen / wahrscheinlich",
+        "answer": "Es wird morgen wahrscheinlich regnen.",
+        "explanation": "werden second, infinitive regnen at the end."
+      },
+      {
+        "type": "mcq",
+        "prompt": "'Sie wird Ärztin' means:",
+        "options": [
+          "She will be a doctor tomorrow only.",
+          "She is becoming a doctor.",
+          "She was a doctor."
+        ],
+        "answer": "She is becoming a doctor.",
+        "explanation": "werden alone = become."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Ich spare Geld, ___ kaufe ich kein neues Handy. (therefore)",
+        "answer": "deshalb",
+        "explanation": "deshalb links reason and result."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Choose the correct order: Es ist kalt. Trotzdem ___ wir spazieren.",
+        "options": [
+          "gehen",
+          "wir gehen",
+          "gehen wir"
+        ],
+        "answer": "gehen",
+        "explanation": "After trotzdem: verb second, subject third — trotzdem gehen wir."
+      },
+      {
+        "type": "order",
+        "prompt": "Put in order: lerne / Außerdem / ich / jeden Tag / Deutsch",
+        "answer": "Außerdem lerne ich jeden Tag Deutsch.",
+        "explanation": "außerdem first, verb second: lerne ich."
+      },
+      {
+        "type": "nativeChoice",
+        "prompt": "Which reported sentence is B1-correct?",
+        "options": [
+          "Er sagt, dass er morgen kommt.",
+          "Er sagt, dass er kommt morgen.",
+          "Er sagt, er dass morgen kommt."
+        ],
+        "answer": "Er sagt, dass er morgen kommt.",
+        "explanation": "Simple reported speech: dass + verb at the end."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Choose: ___ Monat mache ich einen Sprachkurs.",
+        "options": [
+          "Nächsten",
+          "Nächste",
+          "Nächstes"
+        ],
+        "answer": "Nächsten",
+        "explanation": "der Monat is masculine, Akkusativ time: nächsten Monat."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: In zwei Jahren ___ ich in Deutschland arbeiten. (werden)",
+        "answer": "werde",
+        "explanation": "Prediction with werden + infinitive."
+      }
+    ]
+  },
+  {
+    "slug": "de-b1-24-review-mock",
+    "level": "B1",
+    "title": "B1 review and Goethe B1 mock preparation",
+    "canDo": "I can handle the Goethe B1 exam modules, write a formal email and an opinion text, and use the whole B1 grammar range under time pressure.",
+    "story": "Exam week in Berlin. Lena sits a full mock test, Ben plays examiner in the speaking part, and together they check every module: Lesen, Hören, Schreiben, Sprechen.",
+    "grammar": {
+      "title": "B1 review + Goethe B1 mock prep (modular: 60/100 in each module)",
+      "plainEnglish": "Goethe B1 is modular: Lesen, Hören, Schreiben and Sprechen are four separate modules, each scored out of 100, and you need at least 60 points in each module to pass it — a strong Lesen cannot rescue a weak Schreiben, but you may repeat single modules. Lesen (65 minutes): signs, articles, opinions, matching tasks — read the task first, hunt for keywords, watch for negations and synonyms. Hören (40 minutes): announcements, conversations, a radio talk — listen for who, where, when, and what changes. Schreiben (60 minutes): three tasks — an informal email, an opinion text in a forum (give your Meinung with weil/dass/obwohl and examples), and a formal email (Anrede, Betreff, höfliche Bitten mit könnte/würde, Grußformel). Sprechen (about 15 minutes with a partner): plan something together, present a topic for two minutes, then react to your partner. Grammar checklist for the exam: Perfekt/Präteritum narration with als/wenn, weil/dass/obwohl + indirect questions, relative clauses, Passiv, Konjunktiv II wishes and advice, zu-Infinitiv, adjective endings, comparison, Futur I and deshalb/trotzdem/außerdem. Strategy: never leave a blank, manage your time per task, and in Schreiben count your connectors — examiners reward visible B1 structures used correctly.",
+      "examples": [
+        {
+          "target": "Obwohl die Prüfung schwer war, hat Lena sie bestanden.",
+          "english": "Although the exam was difficult, Lena passed it."
+        },
+        {
+          "target": "Der Text, den wir lesen mussten, war über Umweltschutz.",
+          "english": "The text that we had to read was about environmental protection."
+        },
+        {
+          "target": "Ich finde, dass man in der Stadt gut ohne Auto leben kann.",
+          "english": "I think that you can live well in the city without a car."
+        },
+        {
+          "target": "Könnten Sie mir bitte sagen, wann der Kurs beginnt?",
+          "english": "Could you please tell me when the course begins?"
+        },
+        {
+          "target": "Das Formular muss bis Freitag ausgefüllt werden.",
+          "english": "The form must be filled in by Friday."
+        },
+        {
+          "target": "An deiner Stelle würde ich mich gut vorbereiten.",
+          "english": "In your place I would prepare well."
+        },
+        {
+          "target": "Je mehr man übt, desto sicherer wird man.",
+          "english": "The more you practise, the more confident you become."
+        },
+        {
+          "target": "Als ich den Brief bekam, war ich sehr glücklich.",
+          "english": "When I received the letter, I was very happy."
+        },
+        {
+          "target": "Ich lerne Deutsch, um in Deutschland zu arbeiten.",
+          "english": "I am learning German in order to work in Germany."
+        },
+        {
+          "target": "Trotzdem bleibe ich ruhig und mache weiter.",
+          "english": "Nevertheless I stay calm and carry on."
+        }
+      ]
+    },
+    "dialogue": [
+      {
+        "speaker": "Ben",
+        "target": "Bist du bereit für die Prüfung, Lena?",
+        "spoken": "Bist du bereit für die Prüfung, Lena? Ehrlich jetzt.",
+        "english": "Are you ready for the exam, Lena?",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Ich glaube schon. Obwohl ich nervös bin, fühle ich mich gut vorbereitet.",
+        "spoken": "Ich glaub' schon. Obwohl ich nervös bin, fühl' ich mich gut vorbereitet.",
+        "english": "I think so. Although I am nervous, I feel well prepared.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Weißt du, dass jedes Modul mindestens 60 Punkte braucht?",
+        "spoken": "Weißt du eigentlich, dass jedes Modul mindestens 60 Punkte braucht?",
+        "english": "Do you know that each module needs at least 60 points?",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Ja, deshalb übe ich Schreiben besonders viel.",
+        "spoken": "Ja, deshalb üb' ich Schreiben besonders viel.",
+        "english": "Yes, therefore I practise writing especially much.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Der Meinungstext, den du gestern geschrieben hast, war richtig gut.",
+        "spoken": "Der Meinungstext, den du gestern geschrieben hast, war echt richtig gut.",
+        "english": "The opinion text that you wrote yesterday was really good.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Danke. An deiner Stelle würde ich auch mehr Hören üben.",
+        "spoken": "Danke. An deiner Stelle würd' ich auch mehr Hören üben.",
+        "english": "Thanks. In your place I would also practise listening more.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Stimmt. Je mehr ich höre, desto besser verstehe ich.",
+        "spoken": "Stimmt. Je mehr ich höre, desto besser versteh' ich.",
+        "english": "True. The more I listen, the better I understand.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Als ich angefangen habe, konnte ich fast nichts sagen.",
+        "spoken": "Als ich angefangen hab', konnt' ich fast nichts sagen.",
+        "english": "When I started, I could say almost nothing.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Ben",
+        "target": "Und jetzt sprichst du, um deine Träume zu erreichen.",
+        "spoken": "Und jetzt sprichst du, um deine Träume zu erreichen, stark.",
+        "english": "And now you speak in order to reach your dreams.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lena",
+        "target": "Genau. Das Zertifikat wird mein Leben verändern.",
+        "spoken": "Genau. Das Zertifikat wird mein Leben verändern, da bin ich sicher.",
+        "english": "Exactly. The certificate will change my life.",
+        "register": "casual",
+        "examSafe": true
+      }
+    ],
+    "vocabThemes": [
+      "exam modules: Lesen, Hören, Schreiben, Sprechen, 60 von 100 Punkten",
+      "formal email: die Anrede, der Betreff, die Grußformel, höfliche Bitten",
+      "opinion text: Meiner Meinung nach, weil, obwohl, zum Beispiel",
+      "full B1 grammar review: narration, Nebensätze, Relativsätze, Passiv, Konjunktiv II"
+    ],
+    "mission": "Do a timed mini-mock: (1) Lesen — read a short article and answer five questions in 15 minutes. (2) Schreiben — 80–100 words opinion text plus a formal email with Anrede and Grußformel in 30 minutes. (3) Sprechen — plan a trip with a partner for three minutes, then present 'My future plans' for two minutes. Check: at least 60% in every part.",
+    "exercises": [
+      {
+        "type": "mcq",
+        "prompt": "Choose: Obwohl ich nervös bin, ___ ich mich gut vorbereitet.",
+        "options": [
+          "fühle",
+          "ich fühle",
+          "fühlen"
+        ],
+        "answer": "fühle",
+        "explanation": "Nebensatz first: main clause verb first — fühle ich."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Der Text, ___ wir lesen mussten, war schwer. (masculine Akkusativ)",
+        "answer": "den",
+        "explanation": "der Text, den wir lesen mussten."
+      },
+      {
+        "type": "order",
+        "prompt": "Put in order: dass / Ich finde / man / ohne Auto / leben kann",
+        "answer": "Ich finde, dass man ohne Auto leben kann.",
+        "explanation": "dass-clause with modal kann at the end."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Choose the polite formal request:",
+        "options": [
+          "Könnten Sie mir bitte helfen?",
+          "Kannst du mir helfen, Sie?",
+          "Hilf mir bitte, Sie."
+        ],
+        "answer": "Könnten Sie mir bitte helfen?",
+        "explanation": "Formal + polite: Könnten Sie …?"
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Das Formular muss bis Freitag ausgefüllt ___ .",
+        "answer": "werden",
+        "explanation": "Passiv with modal: muss … ausgefüllt werden."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Goethe B1 modular means:",
+        "options": [
+          "One total score for everything",
+          "60/100 needed in each module",
+          "Only speaking counts"
+        ],
+        "answer": "60/100 needed in each module",
+        "explanation": "Each module is scored out of 100; 60 is the pass mark per module."
+      },
+      {
+        "type": "order",
+        "prompt": "Put in order: übt / Je mehr man / , / desto sicherer / wird man",
+        "answer": "Je mehr man übt, desto sicherer wird man.",
+        "explanation": "je-clause verb at end; desto + comparative + verb."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Als ich den Brief ___ , war ich glücklich. (bekommen, Präteritum)",
+        "answer": "bekam",
+        "explanation": "bekommen – bekam – bekommen; als for one past event."
+      },
+      {
+        "type": "nativeChoice",
+        "prompt": "Which opinion sentence is exam-strong?",
+        "options": [
+          "Meiner Meinung nach ist das gut, weil es Geld spart.",
+          "Ich Meinung gut weil Geld.",
+          "Meiner Meinung nach das gut ist."
+        ],
+        "answer": "Meiner Meinung nach ist das gut, weil es Geld spart.",
+        "explanation": "Opinion starter + verb second + weil-clause."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Choose: Ich lerne Deutsch, um in Deutschland ___ arbeiten.",
+        "options": [
+          "zu",
+          "dass",
+          "weil"
+        ],
+        "answer": "zu",
+        "explanation": "um … zu for purpose."
+      }
+    ]
+  }
+]

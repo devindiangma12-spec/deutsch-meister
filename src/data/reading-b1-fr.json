@@ -1,0 +1,360 @@
+{
+  "fr": [
+    {
+      "id": "fr-b1-joke-1",
+      "level": "B1",
+      "type": "joke",
+      "title": "Le rendez-vous chez le médecin",
+      "text": "Léa dit au médecin : « Docteur, je tousse depuis une semaine. » Le médecin répond : « Il faut que vous parliez moins au téléphone. » Léa demande : « Pourquoi ? » « Parce que votre mari m'a dit que vous l'appeliez même quand il était dans la pièce à côté ! »",
+      "english": "Léa says to the doctor: 'Doctor, I have been coughing for a week.' The doctor replies: 'You must talk less on the phone.' Léa asks: 'Why?' 'Because your husband told me that you called him even when he was in the next room!'",
+      "gloss": [
+        {
+          "word": "tousser",
+          "english": "to cough"
+        },
+        {
+          "word": "il faut que",
+          "english": "it is necessary that / must"
+        },
+        {
+          "word": "la pièce à côté",
+          "english": "the next room"
+        }
+      ]
+    },
+    {
+      "id": "fr-b1-joke-2",
+      "level": "B1",
+      "type": "joke",
+      "title": "Le colis mystérieux",
+      "text": "Lucas reçoit un colis qu'il n'avait pas commandé. Il téléphone au magasin : « Pourriez-vous me le reprendre ? » L'employé répond : « Bien sûr, monsieur. C'est le colis que vous nous aviez renvoyé la semaine dernière. »",
+      "english": "Lucas receives a parcel he had not ordered. He phones the shop: 'Could you take it back?' The employee replies: 'Of course, sir. It is the parcel you had sent back to us last week.'",
+      "gloss": [
+        {
+          "word": "commander",
+          "english": "to order"
+        },
+        {
+          "word": "reprendre",
+          "english": "to take back"
+        },
+        {
+          "word": "renvoyer",
+          "english": "to send back"
+        }
+      ]
+    },
+    {
+      "id": "fr-b1-joke-3",
+      "level": "B1",
+      "type": "joke",
+      "title": "Si j'étais riche",
+      "text": "« Si j'étais riche, dit Lucas, j'achèterais un grand appartement à Lyon. » Léa répond : « Et si tu étais riche, tu paierais aussi le loyer de ta sœur ? » Lucas sourit : « Bien sûr... dès que je serai riche. En attendant, je reste chez elle. »",
+      "english": "'If I were rich,' says Lucas, 'I would buy a big flat in Lyon.' Léa replies: 'And if you were rich, would you also pay your sister's rent?' Lucas smiles: 'Of course... as soon as I am rich. In the meantime, I am staying at her place.'",
+      "gloss": [
+        {
+          "word": "si j'étais riche",
+          "english": "if I were rich"
+        },
+        {
+          "word": "le loyer",
+          "english": "the rent"
+        },
+        {
+          "word": "en attendant",
+          "english": "in the meantime"
+        }
+      ]
+    },
+    {
+      "id": "fr-b1-joke-4",
+      "level": "B1",
+      "type": "joke",
+      "title": "Le mot de passe du voisin",
+      "text": "Le voisin de Léa a mis un mot de passe wifi très long. Léa lui demande : « Pourquoi est-il si compliqué ? » Il répond : « Pour que personne ne le devine. » Léa sourit : « Pourtant, tout le quartier le connaît : c'est écrit sur votre porte ! »",
+      "english": "Léa's neighbour set a very long wifi password. Léa asks him: 'Why is it so complicated?' He replies: 'So that nobody guesses it.' Léa smiles: 'Yet the whole neighbourhood knows it: it is written on your door!'",
+      "gloss": [
+        {
+          "word": "le mot de passe",
+          "english": "the password"
+        },
+        {
+          "word": "pour que",
+          "english": "so that"
+        },
+        {
+          "word": "deviner",
+          "english": "to guess"
+        },
+        {
+          "word": "pourtant",
+          "english": "yet / however"
+        }
+      ]
+    },
+    {
+      "id": "fr-b1-joke-5",
+      "level": "B1",
+      "type": "joke",
+      "title": "Le meilleur étudiant",
+      "text": "Le professeur demande : « Qui a fait ses devoirs ? » Personne ne répond. « Bien, dit-il, ce qui m'intéresse, c'est l'honnêteté. Ce que je préfère, c'est un élève qui dit la vérité. » Lucas lève la main : « Alors je suis le meilleur élève, monsieur : je n'ai rien fait. »",
+      "english": "The teacher asks: 'Who did their homework?' Nobody answers. 'Good,' he says, 'what interests me is honesty. What I prefer is a student who tells the truth.' Lucas raises his hand: 'Then I am the best student, sir: I did nothing.'",
+      "gloss": [
+        {
+          "word": "ce qui m'intéresse",
+          "english": "what interests me"
+        },
+        {
+          "word": "ce que je préfère",
+          "english": "what I prefer"
+        },
+        {
+          "word": "l'honnêteté",
+          "english": "honesty"
+        },
+        {
+          "word": "lever la main",
+          "english": "to raise one's hand"
+        }
+      ]
+    },
+    {
+      "id": "fr-b1-story-1",
+      "level": "B1",
+      "type": "story",
+      "title": "Le centre de tri de Lyon",
+      "text": "Quand le nouveau centre de tri a été inauguré à Lyon, Léa y travaillait depuis un mois. Avant l'ouverture, les habitants avaient reçu une lettre qui expliquait comment trier les déchets. Le maire a dit que le quartier deviendrait plus propre. En triant chaque semaine, les familles ont produit moins de déchets, et le parc, qui était souvent sale, est devenu le lieu préféré des enfants.",
+      "english": "When the new sorting centre was inaugurated in Lyon, Léa had been working there for a month. Before the opening, residents had received a letter explaining how to sort waste. The mayor said the neighbourhood would become cleaner. By sorting every week, families produced less waste, and the park, which was often dirty, became the children's favourite place.",
+      "gloss": [
+        {
+          "word": "le centre de tri",
+          "english": "the sorting centre"
+        },
+        {
+          "word": "inaugurer",
+          "english": "to inaugurate / open officially"
+        },
+        {
+          "word": "les habitants",
+          "english": "the residents"
+        },
+        {
+          "word": "en triant",
+          "english": "by sorting"
+        }
+      ]
+    },
+    {
+      "id": "fr-b1-story-2",
+      "level": "B1",
+      "type": "story",
+      "title": "Le train de Marseille",
+      "text": "Samedi matin, Léa et Lucas attendaient leur train pour Marseille quand l'annonce a retenti : le train serait retardé d'une heure. Bien qu'ils soient déçus, ils ont décidé de prendre un café près de la gare. Dès que le train est arrivé, ils sont montés et ont trouvé leurs places. Quand ils sont arrivés à Marseille, le soleil brillait et la mer les attendait.",
+      "english": "On Saturday morning, Léa and Lucas were waiting for their train to Marseille when the announcement rang out: the train would be delayed by an hour. Although they were disappointed, they decided to have a coffee near the station. As soon as the train arrived, they got on and found their seats. When they arrived in Marseille, the sun was shining and the sea was waiting for them.",
+      "gloss": [
+        {
+          "word": "retentir",
+          "english": "to ring out"
+        },
+        {
+          "word": "bien qu'ils soient",
+          "english": "although they were"
+        },
+        {
+          "word": "dès que",
+          "english": "as soon as"
+        },
+        {
+          "word": "briller",
+          "english": "to shine"
+        }
+      ]
+    },
+    {
+      "id": "fr-b1-story-3",
+      "level": "B1",
+      "type": "story",
+      "title": "L'appartement près du parc",
+      "text": "Léa cherchait un appartement depuis deux mois. Le premier était moins cher, mais le trajet était plus long. Le deuxième, dont Lucas lui avait parlé, était près du parc. Bien qu'il soit plus petit, elle l'a choisi parce qu'elle dormirait mieux dans un quartier calme. En revanche, elle devait économiser davantage chaque mois pour ses études.",
+      "english": "Léa had been looking for a flat for two months. The first was cheaper, but the journey was longer. The second, which Lucas had told her about, was near the park. Although it was smaller, she chose it because she would sleep better in a quiet neighbourhood. On the other hand, she had to save more each month for her studies.",
+      "gloss": [
+        {
+          "word": "le trajet",
+          "english": "the journey"
+        },
+        {
+          "word": "dont",
+          "english": "of/about which"
+        },
+        {
+          "word": "en revanche",
+          "english": "on the other hand"
+        },
+        {
+          "word": "économiser",
+          "english": "to save (money)"
+        }
+      ]
+    },
+    {
+      "id": "fr-b1-story-4",
+      "level": "B1",
+      "type": "story",
+      "title": "Le rapport de Lucas",
+      "text": "Lucas présentait son rapport quand son ordinateur s'est éteint. Heureusement, il avait enregistré son travail la veille et une collègue lui a prêté le sien. Il le lui a rendu le soir même en la remerciant. Le directeur a dit que le rapport était le meilleur du service, et Lucas, qui était stressé le matin, est rentré chez lui très content.",
+      "english": "Lucas was presenting his report when his computer went off. Luckily, he had saved his work the day before and a colleague lent him hers. He gave it back to her that same evening, thanking her. The director said the report was the best in the department, and Lucas, who had been stressed in the morning, went home very happy.",
+      "gloss": [
+        {
+          "word": "enregistrer",
+          "english": "to save (a file)"
+        },
+        {
+          "word": "la veille",
+          "english": "the day before"
+        },
+        {
+          "word": "prêter",
+          "english": "to lend"
+        },
+        {
+          "word": "le service",
+          "english": "the department"
+        }
+      ]
+    },
+    {
+      "id": "fr-b1-story-5",
+      "level": "B1",
+      "type": "story",
+      "title": "La bourse de Léa",
+      "text": "Léa voulait étudier à l'université, mais elle n'avait pas assez d'argent. Elle a demandé une bourse et a attendu trois mois. Un matin, elle a reçu un courriel : sa demande avait été acceptée. Elle a téléphoné à Lucas pour le lui annoncer. « Si tu travailles régulièrement, lui a-t-il dit, tu réussiras. » Léa a souri : ce qui comptait, c'était de commencer.",
+      "english": "Léa wanted to study at university, but she did not have enough money. She applied for a scholarship and waited three months. One morning, she received an email: her application had been accepted. She phoned Lucas to tell him. 'If you work regularly,' he told her, 'you will succeed.' Léa smiled: what counted was to begin.",
+      "gloss": [
+        {
+          "word": "une bourse",
+          "english": "a scholarship"
+        },
+        {
+          "word": "une demande",
+          "english": "an application/request"
+        },
+        {
+          "word": "accepter",
+          "english": "to accept"
+        },
+        {
+          "word": "régulièrement",
+          "english": "regularly"
+        }
+      ]
+    },
+    {
+      "id": "fr-b1-fact-1",
+      "level": "B1",
+      "type": "fact",
+      "title": "Le DELF B1 en quatre parties",
+      "text": "Le DELF B1 évalue quatre compétences : la compréhension orale, la compréhension écrite, la production écrite et la production orale. Chaque partie est notée sur 25 points. Pour réussir, il faut obtenir au moins 50 points sur 100 et au moins 5 points dans chaque partie. En production écrite, le candidat écrit un texte d'environ 160 mots, souvent pour donner son opinion.",
+      "english": "DELF B1 tests four skills: listening, reading, writing and speaking. Each part is marked out of 25 points. To pass, you must obtain at least 50 points out of 100 and at least 5 points in each part. In writing, the candidate writes a text of about 160 words, often to give their opinion.",
+      "gloss": [
+        {
+          "word": "évaluer",
+          "english": "to assess"
+        },
+        {
+          "word": "noté sur 25",
+          "english": "marked out of 25"
+        },
+        {
+          "word": "au moins",
+          "english": "at least"
+        },
+        {
+          "word": "environ",
+          "english": "about / approximately"
+        }
+      ]
+    },
+    {
+      "id": "fr-b1-fact-2",
+      "level": "B1",
+      "type": "fact",
+      "title": "Trier les déchets en France",
+      "text": "En France, les déchets sont triés dans des bacs de couleurs différentes : le verre, le papier et les emballages ne vont pas au même endroit. Les bouteilles en verre sont collectées puis recyclées pour fabriquer de nouvelles bouteilles. En triant correctement, chaque habitant réduit la pollution et aide sa ville à économiser de l'énergie.",
+      "english": "In France, waste is sorted into bins of different colours: glass, paper and packaging do not go to the same place. Glass bottles are collected then recycled to make new bottles. By sorting correctly, each resident reduces pollution and helps their city save energy.",
+      "gloss": [
+        {
+          "word": "un bac",
+          "english": "a bin/container"
+        },
+        {
+          "word": "les emballages",
+          "english": "packaging"
+        },
+        {
+          "word": "collecter",
+          "english": "to collect"
+        },
+        {
+          "word": "fabriquer",
+          "english": "to make/manufacture"
+        }
+      ]
+    },
+    {
+      "id": "fr-b1-fact-3",
+      "level": "B1",
+      "type": "fact",
+      "title": "Lyon, ville de deux fleuves",
+      "text": "Lyon est une ville où deux fleuves se rencontrent : le Rhône et la Saône. Le quartier dont les touristes parlent le plus est le Vieux Lyon, célèbre pour ses traboules, des passages secrets qui traversent les immeubles. Bien que la ville soit grande, on peut la traverser à vélo en suivant les quais, ce qui plaît beaucoup aux habitants.",
+      "english": "Lyon is a city where two rivers meet: the Rhône and the Saône. The neighbourhood tourists talk about most is Old Lyon, famous for its traboules, secret passages that go through buildings. Although the city is big, you can cross it by bike along the quays, which residents really like.",
+      "gloss": [
+        {
+          "word": "un fleuve",
+          "english": "a (large) river"
+        },
+        {
+          "word": "se rencontrer",
+          "english": "to meet (rivers)"
+        },
+        {
+          "word": "un passage secret",
+          "english": "a secret passage"
+        },
+        {
+          "word": "les quais",
+          "english": "the quays/embankments"
+        }
+      ]
+    },
+    {
+      "id": "fr-b1-fact-4",
+      "level": "B1",
+      "type": "fact",
+      "title": "Travailler à temps partiel",
+      "text": "De plus en plus de jeunes travaillent à temps partiel pendant leurs études. Ce travail leur permet de gagner de l'argent, mais il faut qu'ils organisent bien leur temps. Les employeurs cherchent des étudiants responsables qui peuvent travailler en équipe. En revanche, si les horaires sont trop lourds, les résultats à l'université peuvent baisser.",
+      "english": "More and more young people work part-time during their studies. This work allows them to earn money, but they must organise their time well. Employers look for responsible students who can work in a team. On the other hand, if the hours are too heavy, university results can fall.",
+      "gloss": [
+        {
+          "word": "à temps partiel",
+          "english": "part-time"
+        },
+        {
+          "word": "permettre de",
+          "english": "to allow to"
+        },
+        {
+          "word": "un employeur",
+          "english": "an employer"
+        },
+        {
+          "word": "les horaires",
+          "english": "the hours/schedule"
+        },
+        {
+          "word": "baisser",
+          "english": "to fall/drop"
+        }
+      ]
+    }
+  ]
+}

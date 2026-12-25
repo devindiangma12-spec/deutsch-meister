@@ -1,0 +1,1504 @@
+{
+  "fr": [
+    {
+      "id": "fr-b1-001",
+      "book": "Cela dit, je comprends ton point de vue.",
+      "spoken": "Cela dit, je comprends ton point de vue, en fait.",
+      "english": "That said, I understand your point of view.",
+      "register": "neutral",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "opinions"
+    },
+    {
+      "id": "fr-b1-002",
+      "book": "À mon avis, ce n'est pas une bonne idée.",
+      "spoken": "À mon avis, c'est pas une bonne idée.",
+      "english": "In my opinion, it is not a good idea.",
+      "register": "neutral",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "opinions"
+    },
+    {
+      "id": "fr-b1-003",
+      "book": "Je suis plutôt d'accord avec toi.",
+      "spoken": "Je suis plutôt d'accord avec toi, ouais.",
+      "english": "I rather agree with you.",
+      "register": "casual",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "opinions"
+    },
+    {
+      "id": "fr-b1-004",
+      "book": "En revanche, il y a un autre aspect.",
+      "spoken": "En revanche, il y a un autre aspect, quand même.",
+      "english": "On the other hand, there is another aspect.",
+      "register": "formal",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "opinions"
+    },
+    {
+      "id": "fr-b1-005",
+      "book": "Pourtant, les chiffres montrent le contraire.",
+      "spoken": "Pourtant, les chiffres montrent le contraire, en fait.",
+      "english": "Yet the figures show the opposite.",
+      "register": "neutral",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "opinions"
+    },
+    {
+      "id": "fr-b1-006",
+      "book": "Ce qui me dérange, c'est le prix.",
+      "spoken": "Ce qui me dérange, c'est le prix, bref.",
+      "english": "What bothers me is the price.",
+      "register": "neutral",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "opinions"
+    },
+    {
+      "id": "fr-b1-007",
+      "book": "Ce que je veux dire, c'est que c'est urgent.",
+      "spoken": "Ce que je veux dire, c'est que c'est urgent, là.",
+      "english": "What I mean is that it is urgent.",
+      "register": "casual",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "opinions"
+    },
+    {
+      "id": "fr-b1-008",
+      "book": "D'un côté, c'est pratique ; de l'autre, c'est cher.",
+      "spoken": "D'un côté c'est pratique, de l'autre c'est cher, du coup.",
+      "english": "On one hand it is practical; on the other, expensive.",
+      "register": "neutral",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "opinions"
+    },
+    {
+      "id": "fr-b1-009",
+      "book": "Il me semble que tu as raison.",
+      "spoken": "Il me semble que t'as raison.",
+      "english": "It seems to me that you are right.",
+      "register": "neutral",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "opinions"
+    },
+    {
+      "id": "fr-b1-010",
+      "book": "Je ne suis pas convaincu par cet argument.",
+      "spoken": "Je suis pas convaincu par cet argument, moi.",
+      "english": "I am not convinced by this argument.",
+      "register": "neutral",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "opinions"
+    },
+    {
+      "id": "fr-b1-011",
+      "book": "En ce qui me concerne, je préfère attendre.",
+      "spoken": "En ce qui me concerne, je préfère attendre.",
+      "english": "As far as I am concerned, I prefer to wait.",
+      "register": "formal",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "opinions"
+    },
+    {
+      "id": "fr-b1-012",
+      "book": "Autrement dit, nous devons recommencer.",
+      "spoken": "Autrement dit, on doit recommencer, quoi.",
+      "english": "In other words, we have to start again.",
+      "register": "neutral",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "opinions"
+    },
+    {
+      "id": "fr-b1-013",
+      "book": "Cela dépend des circonstances.",
+      "spoken": "Ça dépend des circonstances, en fait.",
+      "english": "It depends on the circumstances.",
+      "register": "neutral",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "opinions"
+    },
+    {
+      "id": "fr-b1-014",
+      "book": "À vrai dire, je n'en sais rien.",
+      "spoken": "À vrai dire, j'en sais rien.",
+      "english": "To tell the truth, I know nothing about it.",
+      "register": "casual",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "opinions"
+    },
+    {
+      "id": "fr-b1-015",
+      "book": "Il faut reconnaître que c'est efficace.",
+      "spoken": "Faut reconnaître que c'est efficace, quand même.",
+      "english": "We must admit that it is effective.",
+      "register": "neutral",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "opinions"
+    },
+    {
+      "id": "fr-b1-016",
+      "book": "Je voudrais signaler un problème.",
+      "spoken": "Je voudrais signaler un problème, s'il vous plaît.",
+      "english": "I would like to report a problem.",
+      "register": "formal",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "complaints"
+    },
+    {
+      "id": "fr-b1-017",
+      "book": "Le colis est arrivé endommagé.",
+      "spoken": "Le colis est arrivé abîmé, là.",
+      "english": "The parcel arrived damaged.",
+      "register": "neutral",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "complaints"
+    },
+    {
+      "id": "fr-b1-018",
+      "book": "Pourriez-vous me le remplacer ?",
+      "spoken": "Vous pourriez me le remplacer, s'il vous plaît ?",
+      "english": "Could you replace it for me?",
+      "register": "formal",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "complaints"
+    },
+    {
+      "id": "fr-b1-019",
+      "book": "Je demande un remboursement complet.",
+      "spoken": "Je demande un remboursement complet, merci.",
+      "english": "I am asking for a full refund.",
+      "register": "formal",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "complaints"
+    },
+    {
+      "id": "fr-b1-020",
+      "book": "Ce n'est pas ce que j'avais commandé.",
+      "spoken": "C'est pas ce que j'avais commandé, en fait.",
+      "english": "This is not what I had ordered.",
+      "register": "neutral",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "complaints"
+    },
+    {
+      "id": "fr-b1-021",
+      "book": "Il y a une erreur sur la facture.",
+      "spoken": "Il y a une erreur sur la facture, regardez.",
+      "english": "There is a mistake on the invoice.",
+      "register": "neutral",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "complaints"
+    },
+    {
+      "id": "fr-b1-022",
+      "book": "Je suis très déçu par ce service.",
+      "spoken": "Je suis très déçu par ce service, franchement.",
+      "english": "I am very disappointed by this service.",
+      "register": "neutral",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "complaints"
+    },
+    {
+      "id": "fr-b1-023",
+      "book": "Depuis quand ce problème dure-t-il ?",
+      "spoken": "Depuis quand ça dure, ce problème ?",
+      "english": "How long has this problem been going on?",
+      "register": "neutral",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "complaints"
+    },
+    {
+      "id": "fr-b1-024",
+      "book": "Pouvez-vous envoyer un technicien demain ?",
+      "spoken": "Vous pouvez envoyer un technicien demain ?",
+      "english": "Can you send a technician tomorrow?",
+      "register": "neutral",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "complaints"
+    },
+    {
+      "id": "fr-b1-025",
+      "book": "Je vous enverrai les photos par courriel.",
+      "spoken": "Je vous enverrai les photos par mail.",
+      "english": "I will send you the photos by email.",
+      "register": "neutral",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "complaints"
+    },
+    {
+      "id": "fr-b1-026",
+      "book": "Cela fait trois jours que j'attends.",
+      "spoken": "Ça fait trois jours que j'attends, là.",
+      "english": "I have been waiting for three days.",
+      "register": "casual",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "complaints"
+    },
+    {
+      "id": "fr-b1-027",
+      "book": "Je voudrais parler au responsable.",
+      "spoken": "Je voudrais parler au responsable, s'il vous plaît.",
+      "english": "I would like to speak to the manager.",
+      "register": "formal",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "complaints"
+    },
+    {
+      "id": "fr-b1-028",
+      "book": "Merci de votre compréhension.",
+      "spoken": "Merci de votre compréhension.",
+      "english": "Thank you for your understanding.",
+      "register": "formal",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "complaints"
+    },
+    {
+      "id": "fr-b1-029",
+      "book": "Je reste à votre disposition.",
+      "spoken": "Je reste à votre disposition, bien sûr.",
+      "english": "I remain at your disposal.",
+      "register": "formal",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "complaints"
+    },
+    {
+      "id": "fr-b1-030",
+      "book": "Dans l'attente de votre réponse, cordialement.",
+      "spoken": "Dans l'attente de votre réponse, cordialement.",
+      "english": "Awaiting your reply, kind regards.",
+      "register": "formal",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "complaints"
+    },
+    {
+      "id": "fr-b1-031",
+      "book": "Il faut que tu te reposes davantage.",
+      "spoken": "Faut que tu te reposes plus, là.",
+      "english": "You must rest more.",
+      "register": "casual",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "health"
+    },
+    {
+      "id": "fr-b1-032",
+      "book": "Le médecin veut que je revienne vendredi.",
+      "spoken": "Le médecin veut que je revienne vendredi.",
+      "english": "The doctor wants me to come back on Friday.",
+      "register": "neutral",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "health"
+    },
+    {
+      "id": "fr-b1-033",
+      "book": "Bien que je sois fatigué, je continue.",
+      "spoken": "Même si je suis fatigué, je continue, bref.",
+      "english": "Although I am tired, I carry on.",
+      "register": "neutral",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "health"
+    },
+    {
+      "id": "fr-b1-034",
+      "book": "Je prends ce médicament deux fois par jour.",
+      "spoken": "Je prends ce médicament deux fois par jour.",
+      "english": "I take this medicine twice a day.",
+      "register": "neutral",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "health"
+    },
+    {
+      "id": "fr-b1-035",
+      "book": "Elle a de la fièvre depuis hier soir.",
+      "spoken": "Elle a de la fièvre depuis hier soir, en fait.",
+      "english": "She has had a fever since last night.",
+      "register": "neutral",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "health"
+    },
+    {
+      "id": "fr-b1-036",
+      "book": "Il vaut mieux consulter un spécialiste.",
+      "spoken": "Il vaut mieux voir un spécialiste, du coup.",
+      "english": "It is better to consult a specialist.",
+      "register": "neutral",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "health"
+    },
+    {
+      "id": "fr-b1-037",
+      "book": "Je me sens beaucoup mieux aujourd'hui.",
+      "spoken": "Je me sens beaucoup mieux aujourd'hui, ouais.",
+      "english": "I feel much better today.",
+      "register": "casual",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "health"
+    },
+    {
+      "id": "fr-b1-038",
+      "book": "Tu devrais faire plus d'exercice.",
+      "spoken": "Tu devrais faire plus de sport, toi.",
+      "english": "You should exercise more.",
+      "register": "casual",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "health"
+    },
+    {
+      "id": "fr-b1-039",
+      "book": "J'ai mal au dos quand je reste assis longtemps.",
+      "spoken": "J'ai mal au dos quand je reste assis longtemps.",
+      "english": "My back hurts when I sit for a long time.",
+      "register": "neutral",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "health"
+    },
+    {
+      "id": "fr-b1-040",
+      "book": "Pour que tu ailles mieux, dors davantage.",
+      "spoken": "Pour que tu ailles mieux, dors plus.",
+      "english": "So that you get better, sleep more.",
+      "register": "casual",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "health"
+    },
+    {
+      "id": "fr-b1-041",
+      "book": "Je suis allergique aux arachides.",
+      "spoken": "Je suis allergique aux cacahuètes.",
+      "english": "I am allergic to peanuts.",
+      "register": "neutral",
+      "examSafe": false,
+      "level": "B1",
+      "theme": "health"
+    },
+    {
+      "id": "fr-b1-042",
+      "book": "Il faut éviter le stress autant que possible.",
+      "spoken": "Faut éviter le stress autant que possible.",
+      "english": "You must avoid stress as much as possible.",
+      "register": "neutral",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "health"
+    },
+    {
+      "id": "fr-b1-043",
+      "book": "Elle s'est cassé le bras en tombant.",
+      "spoken": "Elle s'est cassé le bras en tombant, aïe.",
+      "english": "She broke her arm falling.",
+      "register": "neutral",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "health"
+    },
+    {
+      "id": "fr-b1-044",
+      "book": "Je voudrais prendre rendez-vous pour lundi.",
+      "spoken": "Je voudrais un rendez-vous pour lundi, s'il vous plaît.",
+      "english": "I would like to make an appointment for Monday.",
+      "register": "formal",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "health"
+    },
+    {
+      "id": "fr-b1-045",
+      "book": "En mangeant équilibré, on reste en forme.",
+      "spoken": "En mangeant équilibré, on reste en forme.",
+      "english": "By eating a balanced diet, you stay fit.",
+      "register": "neutral",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "health"
+    },
+    {
+      "id": "fr-b1-046",
+      "book": "Si j'avais plus d'expérience, je postulerais.",
+      "spoken": "Si j'avais plus d'expérience, je postulerais, c'est sûr.",
+      "english": "If I had more experience, I would apply.",
+      "register": "neutral",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "work"
+    },
+    {
+      "id": "fr-b1-047",
+      "book": "Je suis responsable d'une petite équipe.",
+      "spoken": "Je suis responsable d'une petite équipe, en fait.",
+      "english": "I am in charge of a small team.",
+      "register": "neutral",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "work"
+    },
+    {
+      "id": "fr-b1-048",
+      "book": "Nous avons signé le contrat hier.",
+      "spoken": "On a signé le contrat hier, enfin.",
+      "english": "We signed the contract yesterday.",
+      "register": "casual",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "work"
+    },
+    {
+      "id": "fr-b1-049",
+      "book": "La réunion a été reportée à jeudi.",
+      "spoken": "La réunion a été reportée à jeudi.",
+      "english": "The meeting was postponed to Thursday.",
+      "register": "neutral",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "work"
+    },
+    {
+      "id": "fr-b1-050",
+      "book": "Il faut que nous finissions ce rapport aujourd'hui.",
+      "spoken": "Faut qu'on finisse ce rapport aujourd'hui.",
+      "english": "We must finish this report today.",
+      "register": "casual",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "work"
+    },
+    {
+      "id": "fr-b1-051",
+      "book": "Je travaille en équipe depuis deux ans.",
+      "spoken": "Je travaille en équipe depuis deux ans, moi.",
+      "english": "I have worked in a team for two years.",
+      "register": "neutral",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "work"
+    },
+    {
+      "id": "fr-b1-052",
+      "book": "Pourriez-vous m'envoyer le document ?",
+      "spoken": "Vous pourriez m'envoyer le document, s'il vous plaît ?",
+      "english": "Could you send me the document?",
+      "register": "formal",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "work"
+    },
+    {
+      "id": "fr-b1-053",
+      "book": "À ta place, je parlerais au directeur.",
+      "spoken": "À ta place, je parlerais au directeur, moi.",
+      "english": "In your place, I would speak to the director.",
+      "register": "casual",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "work"
+    },
+    {
+      "id": "fr-b1-054",
+      "book": "Ce projet demande beaucoup de patience.",
+      "spoken": "Ce projet demande beaucoup de patience, bref.",
+      "english": "This project requires a lot of patience.",
+      "register": "neutral",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "work"
+    },
+    {
+      "id": "fr-b1-055",
+      "book": "Je cherche un emploi à temps partiel.",
+      "spoken": "Je cherche un boulot à temps partiel.",
+      "english": "I am looking for a part-time job.",
+      "register": "casual",
+      "examSafe": false,
+      "level": "B1",
+      "theme": "work"
+    },
+    {
+      "id": "fr-b1-056",
+      "book": "Elle a été embauchée le mois dernier.",
+      "spoken": "Elle a été embauchée le mois dernier.",
+      "english": "She was hired last month.",
+      "register": "neutral",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "work"
+    },
+    {
+      "id": "fr-b1-057",
+      "book": "Nous devons respecter les délais.",
+      "spoken": "On doit respecter les délais, là.",
+      "english": "We must meet the deadlines.",
+      "register": "neutral",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "work"
+    },
+    {
+      "id": "fr-b1-058",
+      "book": "Je vous remercie de votre confiance.",
+      "spoken": "Je vous remercie de votre confiance.",
+      "english": "Thank you for your trust.",
+      "register": "formal",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "work"
+    },
+    {
+      "id": "fr-b1-059",
+      "book": "En travaillant ensemble, nous réussirons.",
+      "spoken": "En travaillant ensemble, on réussira.",
+      "english": "By working together, we will succeed.",
+      "register": "neutral",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "work"
+    },
+    {
+      "id": "fr-b1-060",
+      "book": "Le salaire est versé à la fin du mois.",
+      "spoken": "Le salaire est versé à la fin du mois.",
+      "english": "The salary is paid at the end of the month.",
+      "register": "neutral",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "work"
+    },
+    {
+      "id": "fr-b1-061",
+      "book": "Si le train est annulé, nous prendrons un bus.",
+      "spoken": "Si le train est annulé, on prendra un bus.",
+      "english": "If the train is cancelled, we will take a bus.",
+      "register": "neutral",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "travel"
+    },
+    {
+      "id": "fr-b1-062",
+      "book": "Dès que nous arriverons, je t'appellerai.",
+      "spoken": "Dès qu'on arrivera, je t'appellerai, promis.",
+      "english": "As soon as we arrive, I will call you.",
+      "register": "casual",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "travel"
+    },
+    {
+      "id": "fr-b1-063",
+      "book": "Quand tu auras le temps, visite ce musée.",
+      "spoken": "Quand t'auras le temps, visite ce musée.",
+      "english": "When you have time, visit this museum.",
+      "register": "casual",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "travel"
+    },
+    {
+      "id": "fr-b1-064",
+      "book": "Le vol a été retardé à cause du brouillard.",
+      "spoken": "Le vol a été retardé à cause du brouillard.",
+      "english": "The flight was delayed because of fog.",
+      "register": "neutral",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "travel"
+    },
+    {
+      "id": "fr-b1-065",
+      "book": "Je voudrais changer ma réservation.",
+      "spoken": "Je voudrais changer ma réservation, s'il vous plaît.",
+      "english": "I would like to change my booking.",
+      "register": "formal",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "travel"
+    },
+    {
+      "id": "fr-b1-066",
+      "book": "Nous avons manqué la correspondance.",
+      "spoken": "On a raté la correspondance, du coup.",
+      "english": "We missed the connection.",
+      "register": "casual",
+      "examSafe": false,
+      "level": "B1",
+      "theme": "travel"
+    },
+    {
+      "id": "fr-b1-067",
+      "book": "Il faudra partir très tôt demain.",
+      "spoken": "Faudra partir très tôt demain, en fait.",
+      "english": "We will have to leave very early tomorrow.",
+      "register": "neutral",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "travel"
+    },
+    {
+      "id": "fr-b1-068",
+      "book": "Le trajet dure environ trois heures.",
+      "spoken": "Le trajet dure environ trois heures.",
+      "english": "The journey lasts about three hours.",
+      "register": "neutral",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "travel"
+    },
+    {
+      "id": "fr-b1-069",
+      "book": "Si tu réserves tôt, tu paieras moins cher.",
+      "spoken": "Si tu réserves tôt, tu paieras moins cher, c'est sûr.",
+      "english": "If you book early, you will pay less.",
+      "register": "casual",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "travel"
+    },
+    {
+      "id": "fr-b1-070",
+      "book": "Je me suis perdu dans la vieille ville.",
+      "spoken": "Je me suis perdu dans la vieille ville, bref.",
+      "english": "I got lost in the old town.",
+      "register": "neutral",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "travel"
+    },
+    {
+      "id": "fr-b1-071",
+      "book": "Pourriez-vous m'indiquer la gare ?",
+      "spoken": "Vous pourriez m'indiquer la gare, s'il vous plaît ?",
+      "english": "Could you show me the way to the station?",
+      "register": "formal",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "travel"
+    },
+    {
+      "id": "fr-b1-072",
+      "book": "Les bagages sont arrivés avec un jour de retard.",
+      "spoken": "Les bagages sont arrivés avec un jour de retard.",
+      "english": "The luggage arrived a day late.",
+      "register": "neutral",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "travel"
+    },
+    {
+      "id": "fr-b1-073",
+      "book": "En voyageant en train, on voit le paysage.",
+      "spoken": "En voyageant en train, on voit le paysage.",
+      "english": "By travelling by train, you see the landscape.",
+      "register": "neutral",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "travel"
+    },
+    {
+      "id": "fr-b1-074",
+      "book": "Je préfère voyager léger, sans grosse valise.",
+      "spoken": "Je préfère voyager léger, sans grosse valise, moi.",
+      "english": "I prefer to travel light, without a big suitcase.",
+      "register": "neutral",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "travel"
+    },
+    {
+      "id": "fr-b1-075",
+      "book": "Dès que je saurai l'heure, je te préviendrai.",
+      "spoken": "Dès que je saurai l'heure, je te préviendrai.",
+      "english": "As soon as I know the time, I will let you know.",
+      "register": "casual",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "travel"
+    },
+    {
+      "id": "fr-b1-076",
+      "book": "Je voudrais louer un appartement plus calme.",
+      "spoken": "Je voudrais louer un appart plus calme.",
+      "english": "I would like to rent a quieter flat.",
+      "register": "casual",
+      "examSafe": false,
+      "level": "B1",
+      "theme": "housing"
+    },
+    {
+      "id": "fr-b1-077",
+      "book": "Le loyer augmente chaque année.",
+      "spoken": "Le loyer augmente chaque année, en fait.",
+      "english": "The rent goes up every year.",
+      "register": "neutral",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "housing"
+    },
+    {
+      "id": "fr-b1-078",
+      "book": "Si j'habitais près du parc, je courrais chaque matin.",
+      "spoken": "Si j'habitais près du parc, je courrais chaque matin.",
+      "english": "If I lived near the park, I would run every morning.",
+      "register": "neutral",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "housing"
+    },
+    {
+      "id": "fr-b1-079",
+      "book": "Le propriétaire a réparé le chauffage.",
+      "spoken": "Le proprio a réparé le chauffage, enfin.",
+      "english": "The landlord repaired the heating.",
+      "register": "casual",
+      "examSafe": false,
+      "level": "B1",
+      "theme": "housing"
+    },
+    {
+      "id": "fr-b1-080",
+      "book": "C'est le quartier le plus calme de la ville.",
+      "spoken": "C'est le quartier le plus calme de la ville.",
+      "english": "It is the quietest neighbourhood in the city.",
+      "register": "neutral",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "housing"
+    },
+    {
+      "id": "fr-b1-081",
+      "book": "Il y a une fuite dans la salle de bain.",
+      "spoken": "Il y a une fuite dans la salle de bain, là.",
+      "english": "There is a leak in the bathroom.",
+      "register": "neutral",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "housing"
+    },
+    {
+      "id": "fr-b1-082",
+      "book": "Nous cherchons un logement depuis deux mois.",
+      "spoken": "On cherche un logement depuis deux mois.",
+      "english": "We have been looking for housing for two months.",
+      "register": "neutral",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "housing"
+    },
+    {
+      "id": "fr-b1-083",
+      "book": "Pour que le bruit diminue, fermons les fenêtres.",
+      "spoken": "Pour que le bruit diminue, fermons les fenêtres.",
+      "english": "So that the noise decreases, let us close the windows.",
+      "register": "neutral",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "housing"
+    },
+    {
+      "id": "fr-b1-084",
+      "book": "L'appartement dont je rêve a un balcon.",
+      "spoken": "L'appart dont je rêve a un balcon.",
+      "english": "The flat I dream of has a balcony.",
+      "register": "casual",
+      "examSafe": false,
+      "level": "B1",
+      "theme": "housing"
+    },
+    {
+      "id": "fr-b1-085",
+      "book": "Bien que le studio soit petit, il est lumineux.",
+      "spoken": "Même si le studio est petit, il est lumineux.",
+      "english": "Although the studio is small, it is bright.",
+      "register": "neutral",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "housing"
+    },
+    {
+      "id": "fr-b1-086",
+      "book": "Je partage la cuisine avec deux colocataires.",
+      "spoken": "Je partage la cuisine avec deux colocs.",
+      "english": "I share the kitchen with two flatmates.",
+      "register": "casual",
+      "examSafe": false,
+      "level": "B1",
+      "theme": "housing"
+    },
+    {
+      "id": "fr-b1-087",
+      "book": "Les charges sont comprises dans le loyer.",
+      "spoken": "Les charges sont comprises dans le loyer.",
+      "english": "The charges are included in the rent.",
+      "register": "neutral",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "housing"
+    },
+    {
+      "id": "fr-b1-088",
+      "book": "Tu devrais visiter avant de signer le bail.",
+      "spoken": "Tu devrais visiter avant de signer le bail, toi.",
+      "english": "You should visit before signing the lease.",
+      "register": "casual",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "housing"
+    },
+    {
+      "id": "fr-b1-089",
+      "book": "En déménageant, j'ai retrouvé de vieux livres.",
+      "spoken": "En déménageant, j'ai retrouvé de vieux livres.",
+      "english": "While moving, I found some old books.",
+      "register": "neutral",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "housing"
+    },
+    {
+      "id": "fr-b1-090",
+      "book": "Le chauffage ne fonctionne plus depuis hier.",
+      "spoken": "Le chauffage marche plus depuis hier.",
+      "english": "The heating has not worked since yesterday.",
+      "register": "casual",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "housing"
+    },
+    {
+      "id": "fr-b1-091",
+      "book": "Les déchets sont triés chaque semaine.",
+      "spoken": "Les déchets sont triés chaque semaine.",
+      "english": "Waste is sorted every week.",
+      "register": "neutral",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "environment"
+    },
+    {
+      "id": "fr-b1-092",
+      "book": "En recyclant, nous réduisons la pollution.",
+      "spoken": "En recyclant, on réduit la pollution.",
+      "english": "By recycling, we reduce pollution.",
+      "register": "neutral",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "environment"
+    },
+    {
+      "id": "fr-b1-093",
+      "book": "Il faut que chacun fasse un effort.",
+      "spoken": "Faut que chacun fasse un effort, là.",
+      "english": "Everyone must make an effort.",
+      "register": "neutral",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "environment"
+    },
+    {
+      "id": "fr-b1-094",
+      "book": "Si nous plantions plus d'arbres, l'air serait plus pur.",
+      "spoken": "Si on plantait plus d'arbres, l'air serait plus pur.",
+      "english": "If we planted more trees, the air would be cleaner.",
+      "register": "neutral",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "environment"
+    },
+    {
+      "id": "fr-b1-095",
+      "book": "Le climat change plus vite que prévu.",
+      "spoken": "Le climat change plus vite que prévu, en fait.",
+      "english": "The climate is changing faster than expected.",
+      "register": "neutral",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "environment"
+    },
+    {
+      "id": "fr-b1-096",
+      "book": "Ce parc a été créé par la mairie.",
+      "spoken": "Ce parc a été créé par la mairie.",
+      "english": "This park was created by the town hall.",
+      "register": "neutral",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "environment"
+    },
+    {
+      "id": "fr-b1-097",
+      "book": "Pour que la rivière reste propre, ne jetons rien.",
+      "spoken": "Pour que la rivière reste propre, jetons rien dedans.",
+      "english": "So that the river stays clean, let us throw nothing in.",
+      "register": "casual",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "environment"
+    },
+    {
+      "id": "fr-b1-098",
+      "book": "Je préfère le vélo à la voiture en ville.",
+      "spoken": "Je préfère le vélo à la voiture en ville, moi.",
+      "english": "I prefer cycling to the car in the city.",
+      "register": "neutral",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "environment"
+    },
+    {
+      "id": "fr-b1-099",
+      "book": "Les bouteilles en verre sont recyclées ici.",
+      "spoken": "Les bouteilles en verre sont recyclées ici.",
+      "english": "Glass bottles are recycled here.",
+      "register": "neutral",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "environment"
+    },
+    {
+      "id": "fr-b1-100",
+      "book": "Bien que ce soit difficile, nous devons changer.",
+      "spoken": "Même si c'est difficile, on doit changer, bref.",
+      "english": "Although it is difficult, we must change.",
+      "register": "neutral",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "environment"
+    },
+    {
+      "id": "fr-b1-101",
+      "book": "L'énergie solaire devient moins chère.",
+      "spoken": "L'énergie solaire devient moins chère, du coup.",
+      "english": "Solar energy is becoming cheaper.",
+      "register": "neutral",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "environment"
+    },
+    {
+      "id": "fr-b1-102",
+      "book": "On gaspille trop d'eau à la maison.",
+      "spoken": "On gaspille trop d'eau à la maison, franchement.",
+      "english": "We waste too much water at home.",
+      "register": "casual",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "environment"
+    },
+    {
+      "id": "fr-b1-103",
+      "book": "Le maire a dit que le parc serait nettoyé.",
+      "spoken": "Le maire a dit que le parc serait nettoyé.",
+      "english": "The mayor said the park would be cleaned.",
+      "register": "neutral",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "environment"
+    },
+    {
+      "id": "fr-b1-104",
+      "book": "Ce qui m'inquiète, c'est la sécheresse.",
+      "spoken": "Ce qui m'inquiète, c'est la sécheresse, là.",
+      "english": "What worries me is the drought.",
+      "register": "neutral",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "environment"
+    },
+    {
+      "id": "fr-b1-105",
+      "book": "En économisant l'énergie, on économise aussi de l'argent.",
+      "spoken": "En économisant l'énergie, on économise aussi de l'argent.",
+      "english": "By saving energy, you also save money.",
+      "register": "neutral",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "environment"
+    },
+    {
+      "id": "fr-b1-106",
+      "book": "Je dois économiser pour mes études.",
+      "spoken": "Je dois économiser pour mes études, en fait.",
+      "english": "I must save for my studies.",
+      "register": "neutral",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "money"
+    },
+    {
+      "id": "fr-b1-107",
+      "book": "Le budget du mois est déjà dépassé.",
+      "spoken": "Le budget du mois est déjà dépassé, là.",
+      "english": "This month's budget is already exceeded.",
+      "register": "neutral",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "money"
+    },
+    {
+      "id": "fr-b1-108",
+      "book": "Si je gagnais plus, j'épargnerais davantage.",
+      "spoken": "Si je gagnais plus, j'épargnerais plus, c'est sûr.",
+      "english": "If I earned more, I would save more.",
+      "register": "neutral",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "money"
+    },
+    {
+      "id": "fr-b1-109",
+      "book": "C'est l'option la moins chère de toutes.",
+      "spoken": "C'est l'option la moins chère de toutes.",
+      "english": "It is the cheapest option of all.",
+      "register": "neutral",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "money"
+    },
+    {
+      "id": "fr-b1-110",
+      "book": "Elle dépense autant que moi chaque mois.",
+      "spoken": "Elle dépense autant que moi chaque mois.",
+      "english": "She spends as much as me every month.",
+      "register": "neutral",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "money"
+    },
+    {
+      "id": "fr-b1-111",
+      "book": "Il faut que nous réduisions nos dépenses.",
+      "spoken": "Faut qu'on réduise nos dépenses, bref.",
+      "english": "We must reduce our spending.",
+      "register": "casual",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "money"
+    },
+    {
+      "id": "fr-b1-112",
+      "book": "Le prix a augmenté de dix pour cent.",
+      "spoken": "Le prix a augmenté de dix pour cent.",
+      "english": "The price has risen by ten percent.",
+      "register": "neutral",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "money"
+    },
+    {
+      "id": "fr-b1-113",
+      "book": "Je paierai dès que je recevrai mon salaire.",
+      "spoken": "Je paierai dès que je recevrai mon salaire.",
+      "english": "I will pay as soon as I receive my salary.",
+      "register": "neutral",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "money"
+    },
+    {
+      "id": "fr-b1-114",
+      "book": "Pourriez-vous m'expliquer ces frais ?",
+      "spoken": "Vous pourriez m'expliquer ces frais, s'il vous plaît ?",
+      "english": "Could you explain these charges to me?",
+      "register": "formal",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "money"
+    },
+    {
+      "id": "fr-b1-115",
+      "book": "En comparant les prix, on fait des économies.",
+      "spoken": "En comparant les prix, on fait des économies.",
+      "english": "By comparing prices, you save money.",
+      "register": "neutral",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "money"
+    },
+    {
+      "id": "fr-b1-116",
+      "book": "Ce compte dont je te parle est gratuit.",
+      "spoken": "Ce compte dont je te parle est gratuit.",
+      "english": "This account I am telling you about is free.",
+      "register": "casual",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "money"
+    },
+    {
+      "id": "fr-b1-117",
+      "book": "Bien que ce soit cher, la qualité est excellente.",
+      "spoken": "Même si c'est cher, la qualité est excellente.",
+      "english": "Although it is expensive, the quality is excellent.",
+      "register": "neutral",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "money"
+    },
+    {
+      "id": "fr-b1-118",
+      "book": "Nous avons ouvert un compte d'épargne.",
+      "spoken": "On a ouvert un compte d'épargne, enfin.",
+      "english": "We opened a savings account.",
+      "register": "casual",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "money"
+    },
+    {
+      "id": "fr-b1-119",
+      "book": "Le remboursement sera versé sous huit jours.",
+      "spoken": "Le remboursement sera versé sous huit jours.",
+      "english": "The refund will be paid within eight days.",
+      "register": "formal",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "money"
+    },
+    {
+      "id": "fr-b1-120",
+      "book": "Je préfère payer en plusieurs fois.",
+      "spoken": "Je préfère payer en plusieurs fois, moi.",
+      "english": "I prefer to pay in instalments.",
+      "register": "neutral",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "money"
+    },
+    {
+      "id": "fr-b1-121",
+      "book": "Si je réussis l'examen, je m'inscrirai à l'université.",
+      "spoken": "Si je réussis l'examen, je m'inscrirai à la fac.",
+      "english": "If I pass the exam, I will enrol at university.",
+      "register": "casual",
+      "examSafe": false,
+      "level": "B1",
+      "theme": "education"
+    },
+    {
+      "id": "fr-b1-122",
+      "book": "Je voudrais obtenir une bourse d'études.",
+      "spoken": "Je voudrais obtenir une bourse, en fait.",
+      "english": "I would like to obtain a scholarship.",
+      "register": "neutral",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "education"
+    },
+    {
+      "id": "fr-b1-123",
+      "book": "Il faut que tu révises un peu chaque jour.",
+      "spoken": "Faut que tu révises un peu chaque jour, là.",
+      "english": "You must revise a little every day.",
+      "register": "casual",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "education"
+    },
+    {
+      "id": "fr-b1-124",
+      "book": "Le cours dont je t'ai parlé commence lundi.",
+      "spoken": "Le cours dont je t'ai parlé commence lundi.",
+      "english": "The course I told you about starts on Monday.",
+      "register": "casual",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "education"
+    },
+    {
+      "id": "fr-b1-125",
+      "book": "En lisant chaque jour, on progresse vite.",
+      "spoken": "En lisant chaque jour, on progresse vite.",
+      "english": "By reading every day, you progress quickly.",
+      "register": "neutral",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "education"
+    },
+    {
+      "id": "fr-b1-126",
+      "book": "Elle a dit qu'elle viendrait le lendemain.",
+      "spoken": "Elle a dit qu'elle viendrait le lendemain.",
+      "english": "She said she would come the next day.",
+      "register": "neutral",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "education"
+    },
+    {
+      "id": "fr-b1-127",
+      "book": "Bien que l'examen soit difficile, je suis prêt.",
+      "spoken": "Même si l'examen est difficile, je suis prêt, bref.",
+      "english": "Although the exam is difficult, I am ready.",
+      "register": "neutral",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "education"
+    },
+    {
+      "id": "fr-b1-128",
+      "book": "Ce qui compte, c'est la régularité.",
+      "spoken": "Ce qui compte, c'est la régularité, du coup.",
+      "english": "What counts is regularity.",
+      "register": "neutral",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "education"
+    },
+    {
+      "id": "fr-b1-129",
+      "book": "Je cherche une formation en informatique.",
+      "spoken": "Je cherche une formation en informatique.",
+      "english": "I am looking for training in computing.",
+      "register": "neutral",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "education"
+    },
+    {
+      "id": "fr-b1-130",
+      "book": "Pour que tu comprennes, je répète lentement.",
+      "spoken": "Pour que tu comprennes, je répète lentement.",
+      "english": "So that you understand, I repeat slowly.",
+      "register": "casual",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "education"
+    },
+    {
+      "id": "fr-b1-131",
+      "book": "Les résultats seront publiés vendredi.",
+      "spoken": "Les résultats seront publiés vendredi.",
+      "english": "The results will be published on Friday.",
+      "register": "neutral",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "education"
+    },
+    {
+      "id": "fr-b1-132",
+      "book": "Tu devrais demander conseil à ton professeur.",
+      "spoken": "Tu devrais demander conseil à ton prof.",
+      "english": "You should ask your teacher for advice.",
+      "register": "casual",
+      "examSafe": false,
+      "level": "B1",
+      "theme": "education"
+    },
+    {
+      "id": "fr-b1-133",
+      "book": "J'aimerais étudier à l'étranger un semestre.",
+      "spoken": "J'aimerais étudier à l'étranger un semestre, moi.",
+      "english": "I would like to study abroad for a semester.",
+      "register": "neutral",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "education"
+    },
+    {
+      "id": "fr-b1-134",
+      "book": "Quand tu auras ton diplôme, tu chercheras un emploi.",
+      "spoken": "Quand t'auras ton diplôme, tu chercheras un boulot.",
+      "english": "When you have your diploma, you will look for a job.",
+      "register": "casual",
+      "examSafe": false,
+      "level": "B1",
+      "theme": "education"
+    },
+    {
+      "id": "fr-b1-135",
+      "book": "Elle m'a demandé ce que je voulais étudier.",
+      "spoken": "Elle m'a demandé ce que je voulais étudier.",
+      "english": "She asked me what I wanted to study.",
+      "register": "neutral",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "education"
+    },
+    {
+      "id": "fr-b1-136",
+      "book": "Donne-le-moi quand tu auras fini.",
+      "spoken": "Donne-le-moi quand t'auras fini, d'accord ?",
+      "english": "Give it to me when you have finished.",
+      "register": "casual",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "pronouns"
+    },
+    {
+      "id": "fr-b1-137",
+      "book": "Je le lui enverrai ce soir.",
+      "spoken": "Je le lui enverrai ce soir, promis.",
+      "english": "I will send it to him tonight.",
+      "register": "casual",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "pronouns"
+    },
+    {
+      "id": "fr-b1-138",
+      "book": "Ne me le donne pas maintenant.",
+      "spoken": "Me le donne pas maintenant, hein.",
+      "english": "Do not give it to me now.",
+      "register": "casual",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "pronouns"
+    },
+    {
+      "id": "fr-b1-139",
+      "book": "Tu peux m'en parler quand tu veux.",
+      "spoken": "Tu peux m'en parler quand tu veux, en fait.",
+      "english": "You can talk to me about it when you want.",
+      "register": "casual",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "pronouns"
+    },
+    {
+      "id": "fr-b1-140",
+      "book": "Il y en a encore dans le frigo.",
+      "spoken": "Il y en a encore dans le frigo, là.",
+      "english": "There is still some in the fridge.",
+      "register": "casual",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "pronouns"
+    },
+    {
+      "id": "fr-b1-141",
+      "book": "Envoie-les-lui avant vendredi, s'il te plaît.",
+      "spoken": "Envoie-les-lui avant vendredi, s'il te plaît.",
+      "english": "Send them to her before Friday, please.",
+      "register": "casual",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "pronouns"
+    },
+    {
+      "id": "fr-b1-142",
+      "book": "Je la lui ai donnée hier soir.",
+      "spoken": "Je la lui ai donnée hier soir, moi.",
+      "english": "I gave it to her last night.",
+      "register": "casual",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "pronouns"
+    },
+    {
+      "id": "fr-b1-143",
+      "book": "Parle-m'en demain matin.",
+      "spoken": "Parle-m'en demain matin, d'accord ?",
+      "english": "Talk to me about it tomorrow morning.",
+      "register": "casual",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "pronouns"
+    },
+    {
+      "id": "fr-b1-144",
+      "book": "Nous allons les leur montrer samedi.",
+      "spoken": "On va les leur montrer samedi.",
+      "english": "We are going to show them to them on Saturday.",
+      "register": "casual",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "pronouns"
+    },
+    {
+      "id": "fr-b1-145",
+      "book": "N'y va pas sans ton passeport.",
+      "spoken": "N'y va pas sans ton passeport, surtout.",
+      "english": "Do not go there without your passport.",
+      "register": "casual",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "pronouns"
+    },
+    {
+      "id": "fr-b1-146",
+      "book": "Donne-m'en un peu, s'il te plaît.",
+      "spoken": "Donne-m'en un peu, s'il te plaît.",
+      "english": "Give me a little of it, please.",
+      "register": "casual",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "pronouns"
+    },
+    {
+      "id": "fr-b1-147",
+      "book": "Je te le montrerai dès que possible.",
+      "spoken": "Je te le montrerai dès que possible.",
+      "english": "I will show it to you as soon as possible.",
+      "register": "casual",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "pronouns"
+    },
+    {
+      "id": "fr-b1-148",
+      "book": "Elle nous les a envoyés par la poste.",
+      "spoken": "Elle nous les a envoyés par la poste.",
+      "english": "She sent them to us by post.",
+      "register": "neutral",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "pronouns"
+    },
+    {
+      "id": "fr-b1-149",
+      "book": "Vas-y, je te suis.",
+      "spoken": "Vas-y, je te suis, du coup.",
+      "english": "Go ahead, I am following you.",
+      "register": "casual",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "pronouns"
+    },
+    {
+      "id": "fr-b1-150",
+      "book": "Ne les lui envoie pas encore.",
+      "spoken": "Les lui envoie pas encore, attends.",
+      "english": "Do not send them to him yet.",
+      "register": "casual",
+      "examSafe": true,
+      "level": "B1",
+      "theme": "pronouns"
+    }
+  ]
+}

@@ -9,7 +9,7 @@ import Nav from "@/components/Nav";
 export const metadata: Metadata = {
   title: "DeuFra — Learn German & French",
   description:
-    "Learn German or French with Pip: serial A1 + A2 lessons taught through English, real native speech, fun activities, voice speaking practice and honest progress tracking.",
+    "Learn German or French with Pip: serial A1 + A2 + B1 lessons taught through English, real native speech, fun activities, voice speaking practice and honest progress tracking.",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

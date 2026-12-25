@@ -28,8 +28,8 @@ DeuFra's own palette/mascot/iconography, not a copy. Chunky tactile buttons,
 animated progress bars, micro-animations; `prefers-reduced-motion` respected.
 The menu is a clean professional grouped sheet (avatar chip + animated
 burger → Learn / Practice / Account, icon tiles, subtitles, active states).
-**Fun activities (2026-12-25):** EVERY lesson circle contains its own 24-question mixed activity (speaking, listening, word arranging, matching, choosing, typing) generated only from that lesson's taught material — 102 lessons × 24 = 2,448 questions per language — plus 34 activity nodes per language woven into
-the ramp (2 Pre-A1 + 2 per unit × 16 units, after lessons 3 and 6) — matching
+**Fun activities (2026-12-25):** EVERY lesson circle contains its own 24-question mixed activity (speaking, listening, word arranging, matching, choosing, typing) generated only from that lesson's taught material — 150 lessons × 24 = 3,600 questions per language — plus 50 activity nodes per language woven into
+the ramp (2 Pre-A1 + 2 per unit × 24 units, after lessons 3 and 6) — matching
 pairs, tap-the-article race, listen & choose, sentence builder, odd-one-out,
 dialogue completion, memory flip, speed round, word building, picture choice.
 Each uses only material taught by that point, opens with a trick/loophole tip
@@ -101,22 +101,41 @@ to their most recently active language. Serial path, nothing tested before it is
   reflexive verbs → Goethe-A2-style mock; French passé composé →
   imparfait → futur → object pronouns → y/en + imperative →
   comparative/qui-que → reflexive + connectors → DELF-A2-style mock.
+- **B1 complete** (units 17–24 × 6 roles = 48 more lessons per language,
+  150 lessons/language total; Dev, 2026-12-25): German past narration
+  (Perfekt/Präteritum, als/wenn) → Nebensätze + indirect questions →
+  Relativsätze + Genitiv → Passiv + prepositions/da-words → Konjunktiv II
+  + zu-Infinitiv → adjective endings (full) + comparison → Futur/plans +
+  connectors → B1 review/Goethe-B1-style mock (modular 60/100 per module);
+  French passé composé/imparfait/plus-que-parfait → futur simple →
+  conditionnel → subjonctif → qui/que/dont/où → double pronouns →
+  passive/reported speech/gérondif → comparatif/superlatif + DELF-B1-style
+  mock (4×25, 50/100, min 5/25). Topics: work, health, housing, travel
+  problems, opinions/media, environment, services/complaints, money,
+  education/future. Cliff bridges for DE cases/adjective endings/verb-final
+  and FR past tenses/pronouns/subjunctive. Designed toward CEFR B1 can-dos;
+  no exam-pass or native-fluency guarantee is claimed.
 - **Dual-track native layer**: book/exam form + how natives really talk,
   with register label (formal/neutral/casual/slang) and exam-safe flag.
-  300 real-life chunks per language (132 A1 + 168 A2; particles/fillers,
-  café, shopping, transport, phone, texting — slang is recognise-first).
+  450 real-life chunks per language (132 A1 + 168 A2 + 150 B1; particles/
+  fillers, café, shopping, transport, phone, texting, opinions, complaints
+  — slang is recognise-first).
 - **FSRS-style scheduling** (90% target retention) replacing SM-2, daily
   new-card load caps (A1 ≤8, A2 ≤10, B1 ≤12, B2 ≤15), review backlog cap,
   mistake-repair loop, serial daily flow (revision → mistake repair → new
   lesson → input → speaking → wrap-up), can-do portfolio, 5/15/30/60-minute
   sessions, streak freezes (a missed day never resets progress).
-- **Honest content counts**: German 1,791 cards (1,491 words: A1 650 +
-  A2 650 + 191 B1–C2 from the original content; 300 chunks) and French
-  1,600 cards (1,300 words: A1 660 + A2 640; 300 chunks); 102 lessons per
-  language (Pre-A1 6 + A1 48 + A2 48). **A1 and A2 are complete for both
-  languages; B1–B2 units are in preparation** — the data model slots them
-  into the same serial path; the app does not claim levels that are not
-  built. B2 honestly takes ~450–650 guided hours.
+- **Honest content counts** (2026-12-25 B1): German 3,050 cards (2,600
+  words incl. 1,110 new B1 lemmas + 450 chunks; cumulative A1–B1 words
+  ≈2,487, plus 113 original B2–C2 words kept for translator/receptive use)
+  and French 2,862 cards (2,412 words incl. 1,100 new B1 lemmas + 450
+  chunks; cumulative A1–B1 ≈2,412); 150 lessons per language (Pre-A1 6 +
+  A1 48 + A2 48 + B1 48), 50 bonus activities/language, reading 53/language
+  (39 + 14 B1), timed A1/A2/B1 mocks both languages. **A1, A2 and B1 are
+  complete for both languages; B2 is in preparation** — the app does not
+  claim levels that are not built. B1 cumulative guided time honestly
+  ≈260–490 h (DE) / ≈360–400 h (FR) including daily revision/input/output;
+  B2 ≈450–650 h.
 - **Menu after login**: Dashboard (with Today's flow) · What you learned (can-do portfolio) · Reading (level-wise jokes, stories, fun
   facts with English help) · **World news** (the world's trending/top
   stories — not Germany/France domestic news — presented in the learning

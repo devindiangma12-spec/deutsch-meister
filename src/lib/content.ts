@@ -1,15 +1,22 @@
 import germanVocab from "@/data/german-vocabulary.json";
 import germanA1Extra from "@/data/german-vocabulary-a1-extra.json";
 import germanA2Extra from "@/data/german-vocabulary-a2-extra.json";
+import germanB1Extra from "@/data/german-vocabulary-b1-extra.json";
 import frenchVocab from "@/data/french-vocabulary.json";
 import frenchExtra from "@/data/french-vocabulary-a1-extra.json";
 import frenchA2Extra from "@/data/french-vocabulary-a2-extra.json";
+import frenchB1Extra from "@/data/french-vocabulary-b1-extra.json";
 import chunksData from "@/data/chunks.json";
 import chunksA2Data from "@/data/chunks-a2.json";
+import chunksB1De from "@/data/chunks-b1-de.json";
+import chunksB1Fr from "@/data/chunks-b1-fr.json";
 import curriculum from "@/data/curriculum-a1.json";
 import curriculumA2De from "@/data/curriculum-a2-de.json";
 import curriculumA2Fr from "@/data/curriculum-a2-fr.json";
+import curriculumB1De from "@/data/curriculum-b1-de.json";
+import curriculumB1Fr from "@/data/curriculum-b1-fr.json";
 import germanPlurals from "@/data/german-plurals.json";
+import germanPluralsB1 from "@/data/german-plurals-b1.json";
 import { CEFR_PATH } from "./levels";
 export { CEFR_PATH };
 
@@ -32,12 +39,12 @@ function normVocab(rows: any[], lang: LangCode, key: string): Card[] {
     slug: `${lang}:${v.id}`, language: lang, word: v[key], spoken: v.spoken ?? v[key],
     english: v.english, example: v.example ?? "", level: v.level ?? "A1", theme: v.theme ?? "General",
     register: v.register ?? "neutral", examSafe: v.examSafe ?? true, kind: "word" as const,
-    plural: lang === "de" ? (germanPlurals as Record<string, string>)[v[key]] : undefined,
+    plural: lang === "de" ? ({ ...(germanPlurals as any), ...(germanPluralsB1 as any) } as Record<string, string>)[v[key]] : undefined,
   }));
 }
 
 const chunkCards: Card[] = (["de", "fr"] as LangCode[]).flatMap((lang) =>
-  [...((chunksData as any)[lang] ?? []), ...((chunksA2Data as any)[lang] ?? [])].map((c: any) => ({
+  [...((chunksData as any)[lang] ?? []), ...((chunksA2Data as any)[lang] ?? []), ...(((lang === "de" ? chunksB1De : chunksB1Fr) as any)[lang] ?? [])].map((c: any) => ({
     slug: `${lang}:chunk:${c.id}`, language: lang, word: c.book, spoken: c.spoken ?? c.book,
     english: c.english, example: "", level: c.level ?? "A1", theme: c.theme ?? "Real life",
     register: c.register ?? "neutral", examSafe: c.examSafe ?? true, kind: "chunk" as const,
@@ -48,9 +55,11 @@ export const ALL_CARDS: Card[] = [
   ...normVocab(germanVocab as any[], "de", "german"),
   ...normVocab(germanA1Extra as any[], "de", "german"),
   ...normVocab(germanA2Extra as any[], "de", "german"),
+  ...normVocab(germanB1Extra as any[], "de", "german"),
   ...normVocab(frenchVocab as any[], "fr", "french"),
   ...normVocab(frenchExtra as any[], "fr", "french"),
   ...normVocab(frenchA2Extra as any[], "fr", "french"),
+  ...normVocab(frenchB1Extra as any[], "fr", "french"),
   ...chunkCards,
 ];
 export const cardsFor = (lang: LangCode) => ALL_CARDS.filter((c) => c.language === lang);
@@ -60,8 +69,8 @@ export const cardBySlug = (slug: string) => ALL_CARDS.find((c) => c.slug === slu
  *  B1/B2 coming next, structure ready (see CEFR_PATH in lib/levels):
  *  their units slot in after unit 16, but no B1/B2 data exists yet. */
 export const CURRICULUM: any = {
-  de: { preA1: (curriculum as any).de.preA1, units: [...(curriculum as any).de.units, ...(curriculumA2De as any[])] },
-  fr: { preA1: (curriculum as any).fr.preA1, units: [...(curriculum as any).fr.units, ...(curriculumA2Fr as any[])] },
+  de: { preA1: (curriculum as any).de.preA1, units: [...(curriculum as any).de.units, ...(curriculumA2De as any[]), ...(curriculumB1De as any[])] },
+  fr: { preA1: (curriculum as any).fr.preA1, units: [...(curriculum as any).fr.units, ...(curriculumA2Fr as any[]), ...(curriculumB1Fr as any[])] },
 };
 export function curriculumFor(lang: LangCode) {
   return CURRICULUM[lang] ?? { preA1: [], units: [] };
@@ -242,22 +251,25 @@ export function reachedPool(lang: LangCode, doneSlugs: Set<string>) {
   while (contiguous < lessons.length && doneSlugs.has(lessons[contiguous].slug)) contiguous++;
   const locked = contiguous === 0;
   const next = lessons[contiguous] ?? null;
-  const unitIdx = !next ? 15 : next.kind === "pre" ? -1
+  const unitIdx = !next ? 23 : next.kind === "pre" ? -1
     : Number(String(next.slug).match(/:u(\d+):/)?.[1] ?? 1) - 1;
-  const share = <T,>(a1: T[], a2: T[]): T[] => {
+  const share = <T,>(a1: T[], a2: T[], b1: T[]): T[] => {
     if (locked) return [];
     if (unitIdx < 0) return a1.slice(0, 60);
     if (unitIdx < 8) return a1.slice(0, Math.max(40, Math.ceil((a1.length * (unitIdx + 1)) / 8)));
-    return [...a1, ...a2.slice(0, Math.ceil((a2.length * (unitIdx - 7)) / 8))];
+    if (unitIdx < 16) return [...a1, ...a2.slice(0, Math.ceil((a2.length * (unitIdx - 7)) / 8))];
+    return [...a1, ...a2, ...b1.slice(0, Math.ceil((b1.length * (unitIdx - 15)) / 8))];
   };
   const cards = cardsFor(lang);
   const words = share(
     cards.filter((c) => c.kind === "word" && c.level === "A1"),
     cards.filter((c) => c.kind === "word" && c.level === "A2"),
+    cards.filter((c) => c.kind === "word" && c.level === "B1"),
   );
   const chunks = share(
     cards.filter((c) => c.kind === "chunk" && c.level === "A1"),
     cards.filter((c) => c.kind === "chunk" && c.level === "A2"),
+    cards.filter((c) => c.kind === "chunk" && c.level === "B1"),
   );
   const unlocked = [...words, ...chunks];
   return {

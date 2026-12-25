@@ -1,0 +1,1785 @@
+[
+  {
+    "slug": "fr-b1-17-past-narration-work",
+    "level": "B1",
+    "title": "Telling a work story: what happened, and what had already happened",
+    "canDo": "I can narrate a past work experience, set the scene, sequence events, and say what had already happened before another past event.",
+    "story": "In Lyon, Léa tells Lucas about her first big project presentation. The room was full, her computer was not working, and she discovered that a colleague had already sent the wrong file to the client.",
+    "grammar": {
+      "title": "Passé composé vs imparfait in narration + plus-que-parfait",
+      "plainEnglish": "At B1 you stop choosing a past tense by translation and choose by camera angle. The imparfait is the background film: scene, weather, feelings, habits and actions already in progress (Il faisait froid, les collègues attendaient, je travaillais sur le rapport). The passé composé is the snapshot event that moves the story forward: suddenly something happened, finished, or interrupted the background (Soudain, l'ordinateur s'est éteint; puis j'ai appelé le technicien). A classic pattern is background + interruption: Je présentais le projet quand l'écran s'est éteint — presenting was in progress (imparfait), the screen going off is the event (passé composé). Cliff bridge 1: do not use passé composé for 'used to / was doing' background just because English says 'worked'; ask 'scene or event?' Cliff bridge 2: some verbs change flavour — je savais (I knew, state) vs j'ai su (I found out, event); je voulais (I wanted) vs j'ai voulu (I tried/decided at that moment); il pouvait (he could, general) vs il a pu (he managed). The plus-que-parfait looks one step further back: what had already happened before another past moment. Form: imparfait of avoir/être (j'avais, elle était) + past participle: Quand je suis arrivée, la réunion avait déjà commencé (When I arrived, the meeting had already started). Être-verbs keep être and agreement: Elle était déjà partie. Reflexives: je m'étais levée tôt. Signal words: déjà, avant, la veille (the day before), plus tôt. Order in a story: plus-que-parfait (earlier) → imparfait (scene) → passé composé (events). Negation wraps the helper: je n'avais pas encore fini. In speech, helpers shrink (t'avais, chuis arrivée) and ne often drops, but in DELF writing keep ne...pas and full forms.",
+      "examples": [
+        {
+          "target": "Quand je suis arrivée au bureau, mes collègues attendaient déjà.",
+          "english": "When I arrived at the office, my colleagues were already waiting."
+        },
+        {
+          "target": "Je présentais le projet quand l'écran s'est éteint.",
+          "english": "I was presenting the project when the screen went off."
+        },
+        {
+          "target": "Il faisait froid et tout le monde portait un manteau.",
+          "english": "It was cold and everyone was wearing a coat. (background)"
+        },
+        {
+          "target": "Soudain, le client a posé une question difficile.",
+          "english": "Suddenly, the client asked a difficult question. (event)"
+        },
+        {
+          "target": "Avant la réunion, j'avais préparé toutes les diapositives.",
+          "english": "Before the meeting, I had prepared all the slides. (plus-que-parfait)"
+        },
+        {
+          "target": "Elle était déjà partie quand je l'ai appelée.",
+          "english": "She had already left when I called her."
+        },
+        {
+          "target": "Nous n'avions pas encore reçu le rapport.",
+          "english": "We had not yet received the report."
+        },
+        {
+          "target": "Quand j'étais stagiaire, je prenais le tram tous les jours.",
+          "english": "When I was an intern, I took the tram every day. (habit)"
+        },
+        {
+          "target": "J'ai su la nouvelle seulement hier soir.",
+          "english": "I only found out the news last night. (event, not state)"
+        },
+        {
+          "target": "Le technicien avait réparé l'ordinateur la veille.",
+          "english": "The technician had repaired the computer the day before."
+        }
+      ]
+    },
+    "dialogue": [
+      {
+        "speaker": "Lucas",
+        "target": "Alors, cette présentation au travail, elle s'est bien passée ?",
+        "spoken": "Alors, cette présentation au boulot, ça s'est bien passé ?",
+        "english": "So, that presentation at work, did it go well?",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Léa",
+        "target": "Au début, tout allait bien. Les clients écoutaient et je me sentais calme.",
+        "spoken": "Au début, tout allait bien, en fait. Les clients écoutaient et j'étais plutôt calme.",
+        "english": "At first, everything was going well. The clients were listening and I felt calm.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lucas",
+        "target": "Et ensuite, il s'est passé quoi ?",
+        "spoken": "Et après, du coup, il s'est passé quoi ?",
+        "english": "And then what happened?",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Léa",
+        "target": "Soudain, l'écran s'est éteint pendant que je parlais.",
+        "spoken": "D'un coup, l'écran s'est éteint pendant que je parlais, bref, la panique.",
+        "english": "Suddenly, the screen went off while I was speaking.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lucas",
+        "target": "Tu avais enregistré ton travail avant la réunion ?",
+        "spoken": "T'avais enregistré ton travail avant la réunion, au moins ?",
+        "english": "Had you saved your work before the meeting?",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Léa",
+        "target": "Oui, heureusement, j'avais tout enregistré la veille.",
+        "spoken": "Ouais, heureusement, j'avais tout enregistré la veille, moi.",
+        "english": "Yes, luckily, I had saved everything the day before.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lucas",
+        "target": "Et le client, il a réagi comment ?",
+        "spoken": "Et le client, il a réagi comment, du coup ?",
+        "english": "And the client, how did he react?",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Léa",
+        "target": "Il a attendu calmement, puis il a posé ses questions. Finalement, nous avons signé le contrat.",
+        "spoken": "Il a attendu tranquille, puis il a posé ses questions. Au final, on a signé le contrat.",
+        "english": "He waited calmly, then asked his questions. In the end, we signed the contract.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lucas",
+        "target": "Tu vois, tu avais bien préparé, donc tout s'est bien terminé.",
+        "spoken": "Tu vois, t'avais bien préparé, du coup tout s'est bien terminé.",
+        "english": "You see, you had prepared well, so everything ended well.",
+        "register": "casual",
+        "examSafe": true
+      }
+    ],
+    "vocabThemes": [
+      "work narration: la réunion, le client, le projet, présenter, signer un contrat",
+      "background: il faisait froid, les collègues attendaient, je me sentais calme",
+      "events: soudain, d'un coup, puis, finalement",
+      "earlier past: déjà, la veille, avant, pas encore",
+      "work problems: l'écran s'est éteint, enregistrer, réparer"
+    ],
+    "mission": "Record a two-minute work or study story: set the scene with three imparfait sentences, interrupt it with two passé composé events (soudain...), add one plus-que-parfait sentence about what you had already done before, and finish with the result.",
+    "exercises": [
+      {
+        "type": "mcq",
+        "prompt": "Choose the background form: Quand je suis arrivée, les collègues ___ déjà.",
+        "options": [
+          "ont attendu",
+          "attendaient",
+          "attendront"
+        ],
+        "answer": "attendaient",
+        "explanation": "Waiting was already in progress: imparfait background."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Je présentais le projet quand l'écran s'___ éteint. (être)",
+        "answer": "est",
+        "explanation": "The screen going off is the interrupting event: s'est éteint."
+      },
+      {
+        "type": "mcq",
+        "prompt": "'She had already left' =",
+        "options": [
+          "Elle est déjà partie hier demain.",
+          "Elle était déjà partie.",
+          "Elle avait déjà partie."
+        ],
+        "answer": "Elle était déjà partie.",
+        "explanation": "Plus-que-parfait with être: était + partie (agreement)."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Avant la réunion, j'___ préparé les diapositives. (avoir, plus-que-parfait)",
+        "answer": "avais",
+        "explanation": "Plus-que-parfait: imparfait of avoir (avais) + préparé."
+      },
+      {
+        "type": "order",
+        "prompt": "Put in order: commencé / avait / la / déjà / réunion",
+        "options": [
+          "commencé",
+          "avait",
+          "la",
+          "déjà",
+          "réunion"
+        ],
+        "answer": "La réunion avait déjà commencé.",
+        "explanation": "Subject + avait + déjà + participle."
+      },
+      {
+        "type": "nativeChoice",
+        "prompt": "Lucas says: « T'avais enregistré ton travail ? » He means:",
+        "options": [
+          "Will you save your work?",
+          "Had you saved your work?",
+          "Do you save your work every day?"
+        ],
+        "answer": "Had you saved your work?",
+        "explanation": "T'avais = tu avais, plus-que-parfait helper."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Habit in the past: Quand j'étais stagiaire, je ___ le tram tous les jours.",
+        "options": [
+          "ai pris une fois",
+          "prenais",
+          "prendrai"
+        ],
+        "answer": "prenais",
+        "explanation": "Repeated habit: imparfait prenais."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete the negative: Nous n'___ pas encore reçu le rapport. (avoir, plus-que-parfait)",
+        "answer": "avions",
+        "explanation": "Negation wraps the helper: nous n'avions pas encore reçu."
+      },
+      {
+        "type": "register",
+        "prompt": "Which sentence is exam-safe in DELF writing?",
+        "options": [
+          "J'avais pas encore fini mon travail.",
+          "Je n'avais pas encore fini mon travail.",
+          "Moi, j'avais pas fini, bref."
+        ],
+        "answer": "Je n'avais pas encore fini mon travail.",
+        "explanation": "Full ne...pas and full forms for writing; ne-drop is spoken only."
+      }
+    ]
+  },
+  {
+    "slug": "fr-b1-18-future-travel-plans",
+    "level": "B1",
+    "title": "Future plans and travel problems",
+    "canDo": "I can talk about future plans and predictions, make promises, and say what will happen if or when something happens.",
+    "story": "Léa and Lucas plan a trip from Lyon to Marseille. The weather forecast is uncertain, trains may be delayed, and they agree on a plan B if it rains or if their train is cancelled.",
+    "grammar": {
+      "title": "Futur simple; si + présent → futur; quand / dès que + futur",
+      "plainEnglish": "The futur simple is one word: infinitive (for -re verbs, drop the final -e: attendre → attendr-) + -ai, -as, -a, -ons, -ez, -ont. Je partirai, tu attendras, nous réserverons. Irregular stems to learn as whole chunks: être → je serai, avoir → j'aurai, aller → j'irai, faire → je ferai, venir → je viendrai, pouvoir → je pourrai, vouloir → je voudrai, devoir → je devrai, savoir → je saurai, voir → je verrai, envoyer → j'enverrai, pleuvoir → il pleuvra, falloir → il faudra. Use it for plans, promises, predictions and formal announcements: Le train partira à 9 h; Je t'appellerai dès mon arrivée. The futur proche (je vais partir) is still the everyday choice for near, decided plans; futur simple sounds more planned, promised or written. Condition pattern: si + présent, then futur in the other half — Si tu réserves aujourd'hui, tu paieras moins cher. Cliff bridge: never put futur or conditionnel directly after si in this pattern (not 'si tu réserveras'); si takes présent here. But quand, dès que, aussitôt que, lorsque and pendant que referring to the future DO take the futur in French, unlike English: Quand tu arriveras, appelle-moi (When you arrive...); Dès que le train partira, je t'enverrai un message. Time words: demain, la semaine prochaine, dans deux jours (in two days' time), bientôt, l'année prochaine. Watch dans vs en: dans deux heures = in two hours from now; en deux heures = within two hours (duration). In speech people often say 'quand tu arrives' loosely, but for DELF, quand/dès que + futur is the safe, correct form.",
+      "examples": [
+        {
+          "target": "Demain, nous prendrons le train pour Marseille.",
+          "english": "Tomorrow we will take the train to Marseille."
+        },
+        {
+          "target": "Si tu réserves aujourd'hui, tu paieras moins cher.",
+          "english": "If you book today, you will pay less."
+        },
+        {
+          "target": "S'il pleut samedi, nous resterons à Lyon.",
+          "english": "If it rains on Saturday, we will stay in Lyon."
+        },
+        {
+          "target": "Quand tu arriveras à la gare, appelle-moi.",
+          "english": "When you arrive at the station, call me."
+        },
+        {
+          "target": "Dès que je saurai l'heure du train, je t'enverrai un message.",
+          "english": "As soon as I know the train time, I will send you a message."
+        },
+        {
+          "target": "Il faudra partir tôt, sinon nous manquerons le train.",
+          "english": "We will have to leave early, otherwise we will miss the train."
+        },
+        {
+          "target": "Je pourrai t'aider dimanche, promis.",
+          "english": "I will be able to help you on Sunday, promise."
+        },
+        {
+          "target": "Le voyage durera environ deux heures.",
+          "english": "The journey will last about two hours."
+        },
+        {
+          "target": "Nous irons à la mer si le temps est beau.",
+          "english": "We will go to the seaside if the weather is good."
+        },
+        {
+          "target": "Dans deux jours, elle aura les résultats.",
+          "english": "In two days, she will have the results."
+        }
+      ]
+    },
+    "dialogue": [
+      {
+        "speaker": "Léa",
+        "target": "Samedi, nous prendrons le train de huit heures pour Marseille, d'accord ?",
+        "spoken": "Samedi, on prendra le train de huit heures pour Marseille, ça te va ?",
+        "english": "On Saturday, we will take the eight o'clock train to Marseille, okay?",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lucas",
+        "target": "D'accord, mais s'il pleut, nous ferons quoi là-bas ?",
+        "spoken": "OK, mais s'il pleut, on fera quoi là-bas, du coup ?",
+        "english": "Okay, but if it rains, what will we do there?",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Léa",
+        "target": "S'il pleut, nous visiterons un musée et nous mangerons près du port.",
+        "spoken": "S'il pleut, bah, on visitera un musée et on mangera près du port.",
+        "english": "If it rains, we will visit a museum and eat near the port.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lucas",
+        "target": "Et si le train est annulé ?",
+        "spoken": "Et si le train est annulé, on fait comment ?",
+        "english": "And if the train is cancelled?",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Léa",
+        "target": "Dès que la compagnie annoncera un retard, je réserverai un autre train.",
+        "spoken": "Dès qu'ils annonceront un retard, je réserverai un autre train, t'inquiète.",
+        "english": "As soon as the company announces a delay, I will book another train.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lucas",
+        "target": "Quand nous arriverons, je chercherai un café près de la gare.",
+        "spoken": "Quand on arrivera, je chercherai un café près de la gare.",
+        "english": "When we arrive, I will look for a café near the station.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Léa",
+        "target": "Parfait. Je t'enverrai l'adresse de l'hôtel ce soir.",
+        "spoken": "Parfait. Je t'enverrai l'adresse de l'hôtel ce soir, promis.",
+        "english": "Perfect. I will send you the hotel address tonight.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lucas",
+        "target": "Il faudra aussi acheter les billets de bus pour dimanche.",
+        "spoken": "Faudra aussi prendre les billets de bus pour dimanche, en fait.",
+        "english": "We will also have to buy the bus tickets for Sunday.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Léa",
+        "target": "Oui, et si nous avons le temps, nous irons voir la mer le soir.",
+        "spoken": "Ouais, et si on a le temps, on ira voir la mer le soir.",
+        "english": "Yes, and if we have time, we will go and see the sea in the evening.",
+        "register": "casual",
+        "examSafe": true
+      }
+    ],
+    "vocabThemes": [
+      "travel: le train, la gare, réserver, annuler, un retard",
+      "future stems: je serai, j'aurai, j'irai, je ferai, il faudra",
+      "conditions: si + présent, sinon",
+      "time: dès que, quand, dans deux jours, la semaine prochaine",
+      "weather: s'il pleut, il fera beau"
+    ],
+    "mission": "Plan a real trip aloud for two minutes: three futur simple plans, two si + présent → futur sentences (weather, delay), and one quand/dès que + futur sentence. Then write the same plan as a short message.",
+    "exercises": [
+      {
+        "type": "mcq",
+        "prompt": "Si tu réserves aujourd'hui, tu ___ moins cher.",
+        "options": [
+          "paieras",
+          "paierais hier",
+          "payais demain"
+        ],
+        "answer": "paieras",
+        "explanation": "Si + présent, then futur: tu paieras."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Quand tu ___ à la gare, appelle-moi. (arriver, futur)",
+        "answer": "arriveras",
+        "explanation": "Quand referring to the future takes futur in French: tu arriveras."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Futur of être, je:",
+        "options": [
+          "je serai",
+          "j'êtrai",
+          "je suis demain"
+        ],
+        "answer": "je serai",
+        "explanation": "Irregular stem ser-: je serai."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Il ___ partir tôt. (falloir, futur)",
+        "answer": "faudra",
+        "explanation": "Il faudra = it will be necessary."
+      },
+      {
+        "type": "order",
+        "prompt": "Put in order: enverrai / je / un / t' / message",
+        "options": [
+          "enverrai",
+          "je",
+          "un",
+          "t'",
+          "message"
+        ],
+        "answer": "Je t'enverrai un message.",
+        "explanation": "Pronoun before the futur verb: je t'enverrai."
+      },
+      {
+        "type": "nativeChoice",
+        "prompt": "« Dès qu'ils annonceront un retard, je réserverai. » The speaker will book:",
+        "options": [
+          "before any announcement",
+          "as soon as a delay is announced",
+          "yesterday"
+        ],
+        "answer": "as soon as a delay is announced",
+        "explanation": "Dès que + futur = as soon as (future)."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Choose the correct si-pattern:",
+        "options": [
+          "Si le train sera annulé, nous prendrons un bus.",
+          "Si le train est annulé, nous prendrons un bus.",
+          "Si le train annuler, nous bus."
+        ],
+        "answer": "Si le train est annulé, nous prendrons un bus.",
+        "explanation": "Si + présent (est), futur in the result (prendrons)."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Nous ___ à la mer si le temps est beau. (aller, futur)",
+        "answer": "irons",
+        "explanation": "Aller futur stem ir-: nous irons."
+      },
+      {
+        "type": "register",
+        "prompt": "Which is the formal written announcement?",
+        "options": [
+          "Le train, il part à neuf heures, bref.",
+          "Le train partira à neuf heures.",
+          "Train neuf heures, du coup."
+        ],
+        "answer": "Le train partira à neuf heures.",
+        "explanation": "Futur simple suits announcements and writing."
+      }
+    ]
+  },
+  {
+    "slug": "fr-b1-19-conditional-wishes-advice",
+    "level": "B1",
+    "title": "Wishes, advice and polite requests",
+    "canDo": "I can express wishes and dreams, give advice, make polite requests, and say what I would do if things were different.",
+    "story": "Léa is tired of her small, noisy flat in Lyon and dreams of a bigger place near a park. Lucas gives advice about her health and her search, and they imagine their ideal life.",
+    "grammar": {
+      "title": "Conditionnel présent: wishes, advice, politeness; si + imparfait → conditionnel",
+      "plainEnglish": "The conditionnel présent is the 'would' form: futur stem + imparfait endings (-ais, -ais, -ait, -ions, -iez, -aient). Je voudrais, tu pourrais, nous irions, il faudrait. Same irregular stems as the futur: ser-, aur-, ir-, fer-, viendr-, pourr-, voudr-, devr-. Four B1 jobs: (1) polite requests and offers — Pourriez-vous m'aider ? Je voudrais un café; (2) wishes and dreams, often with j'aimerais — J'aimerais habiter près d'un parc; (3) advice with tu devrais / il faudrait / à ta place, je... — Tu devrais te reposer; À ta place, je chercherais un autre appartement; (4) imagined situations with si + imparfait → conditionnel: Si j'avais plus d'argent, je déménagerais (If I had more money, I would move). Cliff bridge: the two si-patterns are a pair and must not mix — si + présent → futur (real possibility, Unit 18) versus si + imparfait → conditionnel (imagined, less real now). Never put conditionnel after si itself: not 'si j'aurais', but si j'avais. Also je voudrais is polite 'I would like' now, while je veux can sound blunt; in shops and formal messages, conditionnel is your softener. Suggestion chunks: On pourrait...? (We could...?), Ça te dirait de...? (Would you like to...?, casual), Il vaudrait mieux + infinitive (It would be better to...). In speech, je voudrais often shrinks and ne drops in negatives (je voudrais pas), but keep full forms in writing.",
+      "examples": [
+        {
+          "target": "Je voudrais un appartement plus calme, s'il vous plaît.",
+          "english": "I would like a quieter flat, please."
+        },
+        {
+          "target": "Pourriez-vous répéter plus lentement ?",
+          "english": "Could you repeat more slowly?"
+        },
+        {
+          "target": "J'aimerais habiter près d'un parc.",
+          "english": "I would like to live near a park."
+        },
+        {
+          "target": "Tu devrais te reposer ce week-end.",
+          "english": "You should rest this weekend."
+        },
+        {
+          "target": "À ta place, je chercherais un autre logement.",
+          "english": "In your place, I would look for another home."
+        },
+        {
+          "target": "Si j'avais plus d'argent, je déménagerais.",
+          "english": "If I had more money, I would move house."
+        },
+        {
+          "target": "Si nous habitions à la campagne, nous aurions un jardin.",
+          "english": "If we lived in the countryside, we would have a garden."
+        },
+        {
+          "target": "On pourrait visiter l'appartement samedi ?",
+          "english": "Could we visit the flat on Saturday?"
+        },
+        {
+          "target": "Il vaudrait mieux appeler le propriétaire d'abord.",
+          "english": "It would be better to call the landlord first."
+        },
+        {
+          "target": "Elle aimerait travailler moins et voyager plus.",
+          "english": "She would like to work less and travel more."
+        }
+      ]
+    },
+    "dialogue": [
+      {
+        "speaker": "Léa",
+        "target": "Mon appartement est trop bruyant, je voudrais déménager.",
+        "spoken": "Mon appart est trop bruyant, en fait, je voudrais déménager.",
+        "english": "My flat is too noisy, I would like to move.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lucas",
+        "target": "Tu devrais chercher près du parc, ce serait plus calme.",
+        "spoken": "Tu devrais chercher près du parc, ce serait plus calme, du coup.",
+        "english": "You should look near the park, it would be quieter.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Léa",
+        "target": "Si j'avais plus d'argent, je louerais un grand appartement.",
+        "spoken": "Si j'avais plus de sous, je louerais un grand appart, c'est sûr.",
+        "english": "If I had more money, I would rent a big flat.",
+        "register": "casual",
+        "examSafe": false
+      },
+      {
+        "speaker": "Lucas",
+        "target": "À ta place, je visiterais deux ou trois logements avant de décider.",
+        "spoken": "À ta place, je visiterais deux ou trois logements avant de décider, moi.",
+        "english": "In your place, I would visit two or three homes before deciding.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Léa",
+        "target": "Tu pourrais venir avec moi samedi ?",
+        "spoken": "Tu pourrais venir avec moi samedi, dis ?",
+        "english": "Could you come with me on Saturday?",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lucas",
+        "target": "Bien sûr. On pourrait aussi demander au propriétaire de baisser le loyer.",
+        "spoken": "Bien sûr. On pourrait aussi demander au proprio de baisser le loyer.",
+        "english": "Of course. We could also ask the landlord to lower the rent.",
+        "register": "casual",
+        "examSafe": false
+      },
+      {
+        "speaker": "Léa",
+        "target": "J'aimerais aussi dormir mieux, je suis toujours fatiguée.",
+        "spoken": "J'aimerais aussi mieux dormir, je suis crevée tout le temps.",
+        "english": "I would also like to sleep better, I am always tired.",
+        "register": "casual",
+        "examSafe": false
+      },
+      {
+        "speaker": "Lucas",
+        "target": "Tu devrais éteindre ton téléphone plus tôt le soir.",
+        "spoken": "Tu devrais couper ton téléphone plus tôt le soir, bref.",
+        "english": "You should switch off your phone earlier in the evening.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Léa",
+        "target": "Tu as raison. Si je dormais mieux, je serais moins stressée.",
+        "spoken": "T'as raison. Si je dormais mieux, je serais moins stressée.",
+        "english": "You are right. If I slept better, I would be less stressed.",
+        "register": "casual",
+        "examSafe": true
+      }
+    ],
+    "vocabThemes": [
+      "housing: un appartement, le loyer, le propriétaire, déménager, bruyant",
+      "wishes: je voudrais, j'aimerais",
+      "advice: tu devrais, à ta place, il vaudrait mieux",
+      "politeness: pourriez-vous, on pourrait",
+      "health: se reposer, dormir mieux, stressé"
+    ],
+    "mission": "Give a partner advice about housing, health or work: use tu devrais twice, à ta place je... once, one polite request with pourriez-vous / tu pourrais, and two si + imparfait → conditionnel dreams about your ideal life.",
+    "exercises": [
+      {
+        "type": "mcq",
+        "prompt": "Si j'avais plus d'argent, je ___ .",
+        "options": [
+          "déménagerai hier",
+          "déménagerais",
+          "déménageais demain"
+        ],
+        "answer": "déménagerais",
+        "explanation": "Si + imparfait → conditionnel: je déménagerais."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete the advice: Tu ___ te reposer ce week-end. (devoir, conditionnel)",
+        "answer": "devrais",
+        "explanation": "Advice: tu devrais + infinitive."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Polite request in a shop:",
+        "options": [
+          "Je veux un café, vite.",
+          "Je voudrais un café, s'il vous plaît.",
+          "Donne café."
+        ],
+        "answer": "Je voudrais un café, s'il vous plaît.",
+        "explanation": "Conditionnel softens the request."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Si nous habitions à la campagne, nous ___ un jardin. (avoir, conditionnel)",
+        "answer": "aurions",
+        "explanation": "Avoir stem aur- + -ions: nous aurions."
+      },
+      {
+        "type": "order",
+        "prompt": "Put in order: place / à / je / ta / chercherais",
+        "options": [
+          "place",
+          "à",
+          "je",
+          "ta",
+          "chercherais"
+        ],
+        "answer": "À ta place, je chercherais.",
+        "explanation": "Advice chunk: à ta place, je + conditionnel."
+      },
+      {
+        "type": "nativeChoice",
+        "prompt": "« Ça te dirait de visiter l'appartement samedi ? » means:",
+        "options": [
+          "Did you visit the flat?",
+          "Would you like to visit the flat on Saturday?",
+          "You must visit the flat."
+        ],
+        "answer": "Would you like to visit the flat on Saturday?",
+        "explanation": "Casual suggestion chunk: ça te dirait de...?"
+      },
+      {
+        "type": "mcq",
+        "prompt": "Choose the correct pair:",
+        "options": [
+          "Si tu dormirais mieux, tu serais moins fatigué.",
+          "Si tu dormais mieux, tu serais moins fatigué.",
+          "Si tu dormais mieux, tu seras hier."
+        ],
+        "answer": "Si tu dormais mieux, tu serais moins fatigué.",
+        "explanation": "Si + imparfait, conditionnel in the result; no conditionnel after si."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: On ___ visiter l'appartement samedi ? (pouvoir, conditionnel)",
+        "answer": "pourrait",
+        "explanation": "Suggestion: on pourrait + infinitive."
+      },
+      {
+        "type": "register",
+        "prompt": "Which is formal and polite to a landlord?",
+        "options": [
+          "Tu peux baisser le loyer, dis ?",
+          "Pourriez-vous baisser le loyer, s'il vous plaît ?",
+          "Baisse le loyer, bref."
+        ],
+        "answer": "Pourriez-vous baisser le loyer, s'il vous plaît ?",
+        "explanation": "Vous + conditionnel is the polite formal form."
+      }
+    ]
+  },
+  {
+    "slug": "fr-b1-20-subjunctive-health-services",
+    "level": "B1",
+    "title": "What must happen: the subjunctive",
+    "canDo": "I can say what is necessary, what I want others to do, and give a purpose or a contrast, using the present subjunctive.",
+    "story": "Léa has been coughing for a week, so Lucas insists she see a doctor. At the pharmacy and afterwards, they talk about what she must do, what the doctor wants, and how to get better before her trip.",
+    "grammar": {
+      "title": "Subjonctif présent: il faut que, vouloir que, bien que, pour que",
+      "plainEnglish": "The subjunctive is not a tense, it is a mood: French uses it after certain triggers when the subject changes. Core B1 triggers: il faut que (it is necessary that), vouloir que (to want someone to), bien que (although), pour que (so that), avant que (before), sans que (without), je suis content(e) que, il est important que, je doute que. Form: take the ils/elles present stem, add -e, -es, -e, -ions, -iez, -ent: parler → que je parle, que nous parlions; finir → que tu finisses; attendre → qu'elle attende. Irregulars to learn whole: être → que je sois, tu sois, il soit, nous soyons, vous soyez, ils soient; avoir → que j'aie, tu aies, il ait, nous ayons, vous ayez, ils aient; aller → que j'aille, nous allions; faire → que je fasse; pouvoir → que je puisse; savoir → que je sache; vouloir → que je veuille, nous voulions; venir → que je vienne, nous venions; prendre → que je prenne, nous prenions. Cliff bridge 1: same subject = infinitive, different subject = que + subjunctive. Je veux partir (I want to leave) vs Je veux que tu partes (I want you to leave); Il faut travailler vs Il faut que tu travailles. Cliff bridge 2: pour + infinitive (same subject: je cours pour être en forme) vs pour que + subjunctive (different subject: je parle lentement pour que tu comprennes). Cliff bridge 3: bien que takes subjunctive even though the fact is real: Bien qu'elle soit fatiguée, elle travaille. But parce que and puisque take the indicative: parce qu'elle est fatiguée. After espérer que, French normally uses indicative/futur (j'espère que tu viendras), a famous trap. In speech the subjunctive is fully alive after il faut que and je veux que — natives say 'faut que tu viennes' — so learn it as chunks, and keep que in writing.",
+      "examples": [
+        {
+          "target": "Il faut que tu te reposes.",
+          "english": "You must rest. (literally: it is necessary that you rest)"
+        },
+        {
+          "target": "Je veux que tu viennes avec moi.",
+          "english": "I want you to come with me."
+        },
+        {
+          "target": "Bien qu'elle soit fatiguée, elle continue à travailler.",
+          "english": "Although she is tired, she keeps working."
+        },
+        {
+          "target": "Je parle lentement pour que tu comprennes.",
+          "english": "I speak slowly so that you understand."
+        },
+        {
+          "target": "Il est important que nous arrivions à l'heure.",
+          "english": "It is important that we arrive on time."
+        },
+        {
+          "target": "Le médecin veut que je prenne ce médicament.",
+          "english": "The doctor wants me to take this medicine."
+        },
+        {
+          "target": "Avant que tu partes, appelle-moi.",
+          "english": "Before you leave, call me."
+        },
+        {
+          "target": "Je suis contente que tu sois là.",
+          "english": "I am glad that you are here."
+        },
+        {
+          "target": "Il faut que vous fassiez attention.",
+          "english": "You must be careful."
+        },
+        {
+          "target": "Elle doute qu'il puisse venir samedi.",
+          "english": "She doubts that he can come on Saturday."
+        }
+      ]
+    },
+    "dialogue": [
+      {
+        "speaker": "Lucas",
+        "target": "Tu tousses depuis une semaine, il faut que tu voies un médecin.",
+        "spoken": "Tu tousses depuis une semaine, faut que tu voies un médecin, là.",
+        "english": "You have been coughing for a week, you must see a doctor.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Léa",
+        "target": "Je sais, mais je veux que le rendez-vous soit après mon travail.",
+        "spoken": "Je sais, mais je veux que le rendez-vous soit après le boulot, en fait.",
+        "english": "I know, but I want the appointment to be after my work.",
+        "register": "casual",
+        "examSafe": false
+      },
+      {
+        "speaker": "Lucas",
+        "target": "Bien que tu sois occupée, ta santé est plus importante.",
+        "spoken": "Même si t'es occupée, ta santé passe avant, bref.",
+        "english": "Although you are busy, your health is more important.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Léa",
+        "target": "D'accord, j'appellerai pour que nous ayons un rendez-vous demain.",
+        "spoken": "OK, j'appellerai pour qu'on ait un rendez-vous demain.",
+        "english": "Okay, I will call so that we have an appointment tomorrow.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lucas",
+        "target": "Le médecin voudra que tu te reposes quelques jours.",
+        "spoken": "Le médecin voudra que tu te reposes quelques jours, c'est sûr.",
+        "english": "The doctor will want you to rest for a few days.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Léa",
+        "target": "Avant que je parte en voyage, je dois aller mieux.",
+        "spoken": "Avant que je parte en voyage, faut que j'aille mieux.",
+        "english": "Before I go travelling, I must get better.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lucas",
+        "target": "Je suis content que tu prennes ta santé au sérieux.",
+        "spoken": "Je suis content que tu prennes ta santé au sérieux, du coup.",
+        "english": "I am glad that you are taking your health seriously.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Léa",
+        "target": "Tu peux m'accompagner pour que je comprenne bien les conseils ?",
+        "spoken": "Tu peux venir avec moi pour que je comprenne bien les conseils ?",
+        "english": "Can you come with me so that I understand the advice well?",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lucas",
+        "target": "Bien sûr, mais il faut que nous partions à dix-sept heures.",
+        "spoken": "Bien sûr, mais faut qu'on parte à dix-sept heures.",
+        "english": "Of course, but we must leave at five o'clock.",
+        "register": "casual",
+        "examSafe": true
+      }
+    ],
+    "vocabThemes": [
+      "health: tousser, un médecin, un rendez-vous, un médicament, se reposer",
+      "necessity: il faut que, il est important que",
+      "wants: vouloir que, être content que",
+      "contrast/purpose: bien que, pour que, avant que",
+      "irregular subjunctives: sois, aie, aille, fasse, puisse"
+    ],
+    "mission": "Role-play doctor and patient for two minutes: the doctor gives four instructions with il faut que / je veux que, the patient answers with bien que and pour que, and you finish with one avant que sentence.",
+    "exercises": [
+      {
+        "type": "mcq",
+        "prompt": "Il faut que tu ___ un médecin. (voir)",
+        "options": [
+          "vois",
+          "voies",
+          "verras"
+        ],
+        "answer": "voies",
+        "explanation": "Voir subjunctive: que tu voies."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Je veux que tu ___ avec moi. (venir)",
+        "answer": "viennes",
+        "explanation": "Venir: que tu viennes (nous venions)."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Same subject: Je veux ___ tôt demain.",
+        "options": [
+          "que je parte",
+          "partir",
+          "que partir"
+        ],
+        "answer": "partir",
+        "explanation": "Same subject after vouloir: infinitive, no que."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Bien qu'elle ___ fatiguée, elle travaille. (être)",
+        "answer": "soit",
+        "explanation": "Bien que + subjunctive: qu'elle soit."
+      },
+      {
+        "type": "order",
+        "prompt": "Put in order: que / faut / il / te / tu / reposes",
+        "options": [
+          "que",
+          "faut",
+          "il",
+          "te",
+          "tu",
+          "reposes"
+        ],
+        "answer": "Il faut que tu te reposes.",
+        "explanation": "Il faut que + subject + subjunctive."
+      },
+      {
+        "type": "nativeChoice",
+        "prompt": "« Faut qu'on parte à dix-sept heures. » means:",
+        "options": [
+          "We left at five yesterday.",
+          "We must leave at five.",
+          "We would leave at five."
+        ],
+        "answer": "We must leave at five.",
+        "explanation": "Spoken faut que = il faut que; on = we."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Purpose, different subjects: Je parle lentement pour que tu ___ .",
+        "options": [
+          "comprends",
+          "comprennes",
+          "comprendras hier"
+        ],
+        "answer": "comprennes",
+        "explanation": "Pour que + subjunctive: que tu comprennes."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Il est important que nous ___ à l'heure. (arriver)",
+        "answer": "arrivions",
+        "explanation": "Nous form: que nous arrivions."
+      },
+      {
+        "type": "register",
+        "prompt": "Which sentence is correct in DELF writing?",
+        "options": [
+          "Faut que vous faites attention.",
+          "Il faut que vous fassiez attention.",
+          "Il faut vous faites attention, bref."
+        ],
+        "answer": "Il faut que vous fassiez attention.",
+        "explanation": "Full il faut que + subjunctive fassiez."
+      }
+    ]
+  },
+  {
+    "slug": "fr-b1-21-relative-pronouns-media",
+    "level": "B1",
+    "title": "Describing people and things: qui, que, dont, où",
+    "canDo": "I can describe people, things and places in detail, give opinions about media, and say what is happening or what I think.",
+    "story": "Léa and Lucas discuss a documentary about Lyon and a journalist they both follow. They describe the people, the city and the ideas in the film, and disagree politely about social media.",
+    "grammar": {
+      "title": "Pronoms relatifs: qui / que / dont / où; ce qui / ce que",
+      "plainEnglish": "Relative pronouns join two sentences and avoid repetition. Choose by the job of the missing word in the second sentence. Qui is the subject (the one doing the verb): la journaliste qui parle à la radio; le film qui commence à 20 h. Que is the direct object (the one receiving the verb), and it becomes qu' before a vowel: le documentaire que nous avons vu; la chanson qu'elle chante. Cliff bridge 1: look at the verb after the gap — if a subject is already there (nous avons vu ___), you need que; if the verb has no subject (___ parle), you need qui. Dont replaces de + noun/verb construction: le livre dont je parle (parler de), la ville dont je rêve (rêver de), l'ami dont j'ai besoin (avoir besoin de), ce dont je suis fier. Où is place or time: la ville où j'habite, le jour où nous sommes arrivés. Ce qui / ce que mean 'what / the thing that' when there is no noun before: Ce qui m'intéresse, c'est la musique (subject); Ce que je préfère, c'est le cinéma (object). Cliff bridge 2: ce qui + verb directly; ce que + subject + verb. Past participle agreement: with que as a preceding direct object, the participle agrees: le film que j'ai vu, la série que j'ai regardée, les photos que nous avons prises. In speech, que is often dropped in fast casual French ('le film j'ai vu') — recognise it, do not write it in DELF. Dont is the B1 step-up: DELF examiners love one correct dont.",
+      "examples": [
+        {
+          "target": "La journaliste qui parle à la radio habite à Lyon.",
+          "english": "The journalist who speaks on the radio lives in Lyon."
+        },
+        {
+          "target": "Le documentaire que nous avons vu était excellent.",
+          "english": "The documentary that we saw was excellent."
+        },
+        {
+          "target": "La série qu'elle regarde parle d'une famille.",
+          "english": "The series that she is watching is about a family."
+        },
+        {
+          "target": "C'est le livre dont je t'ai parlé.",
+          "english": "That is the book I told you about. (parler de → dont)"
+        },
+        {
+          "target": "La ville où je suis née est près de la mer.",
+          "english": "The town where I was born is near the sea."
+        },
+        {
+          "target": "Le jour où nous sommes arrivés, il pleuvait.",
+          "english": "The day we arrived, it was raining."
+        },
+        {
+          "target": "Ce qui m'énerve, ce sont les fausses nouvelles.",
+          "english": "What annoys me is fake news."
+        },
+        {
+          "target": "Ce que je préfère, c'est écouter des podcasts.",
+          "english": "What I prefer is listening to podcasts."
+        },
+        {
+          "target": "L'ami dont j'ai besoin aujourd'hui est Lucas.",
+          "english": "The friend I need today is Lucas. (avoir besoin de)"
+        },
+        {
+          "target": "Les photos que nous avons prises sont magnifiques.",
+          "english": "The photos we took are magnificent. (agreement: prises)"
+        }
+      ]
+    },
+    "dialogue": [
+      {
+        "speaker": "Léa",
+        "target": "Tu as vu le documentaire qui parle de Lyon ?",
+        "spoken": "T'as vu le docu qui parle de Lyon ?",
+        "english": "Have you seen the documentary about Lyon?",
+        "register": "casual",
+        "examSafe": false
+      },
+      {
+        "speaker": "Lucas",
+        "target": "Oui, c'est le film que tout le monde recommande en ce moment.",
+        "spoken": "Ouais, c'est le film que tout le monde recommande en ce moment.",
+        "english": "Yes, it is the film everyone is recommending at the moment.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Léa",
+        "target": "La journaliste dont je t'ai parlé y explique l'histoire de la ville.",
+        "spoken": "La journaliste dont je t'ai parlé, elle y explique l'histoire de la ville.",
+        "english": "The journalist I told you about explains the history of the city in it.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lucas",
+        "target": "Ce qui m'a surpris, c'est le quartier où elle a grandi.",
+        "spoken": "Ce qui m'a surpris, en fait, c'est le quartier où elle a grandi.",
+        "english": "What surprised me was the neighbourhood where she grew up.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Léa",
+        "target": "Moi, ce que je préfère, ce sont les interviews avec les habitants.",
+        "spoken": "Moi, ce que je préfère, c'est les interviews avec les habitants.",
+        "english": "What I prefer is the interviews with the residents.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lucas",
+        "target": "Bien que les réseaux sociaux soient utiles, je m'en méfie.",
+        "spoken": "Les réseaux, c'est utile, mais je m'en méfie, bref.",
+        "english": "Although social media is useful, I am wary of it.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Léa",
+        "target": "C'est le sujet dont nous parlons souvent, toi et moi.",
+        "spoken": "C'est le sujet dont on parle souvent, toi et moi, du coup.",
+        "english": "That is the subject you and I often talk about.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lucas",
+        "target": "La prochaine émission que je veux voir parle de l'environnement.",
+        "spoken": "La prochaine émission que je veux voir, elle parle de l'environnement.",
+        "english": "The next programme I want to watch is about the environment.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Léa",
+        "target": "Parfait, c'est exactement ce qui m'intéresse aussi.",
+        "spoken": "Parfait, c'est exactement ce qui m'intéresse aussi, moi.",
+        "english": "Perfect, that is exactly what interests me too.",
+        "register": "casual",
+        "examSafe": true
+      }
+    ],
+    "vocabThemes": [
+      "media: un documentaire, une émission, les réseaux sociaux, les fausses nouvelles",
+      "opinions: ce qui m'intéresse, ce que je préfère, je m'en méfie",
+      "describing: qui, que, dont, où",
+      "people/places: la journaliste, le quartier, les habitants"
+    ],
+    "mission": "Describe a film, series or podcast for two minutes: use qui twice, que twice, dont once, où once, and finish with Ce qui m'intéresse, c'est... and Ce que je préfère, c'est...",
+    "exercises": [
+      {
+        "type": "mcq",
+        "prompt": "La journaliste ___ parle à la radio habite à Lyon.",
+        "options": [
+          "que",
+          "qui",
+          "dont"
+        ],
+        "answer": "qui",
+        "explanation": "Subject of parle: qui."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Le documentaire ___ nous avons vu était excellent.",
+        "answer": "que",
+        "explanation": "Object of avons vu, subject nous already there: que."
+      },
+      {
+        "type": "mcq",
+        "prompt": "C'est le livre ___ je t'ai parlé. (parler de)",
+        "options": [
+          "que",
+          "où",
+          "dont"
+        ],
+        "answer": "dont",
+        "explanation": "Parler de → dont."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: La ville ___ je suis née est près de la mer.",
+        "answer": "où",
+        "explanation": "Place: où."
+      },
+      {
+        "type": "order",
+        "prompt": "Put in order: m'intéresse / ce / qui / la / c'est / musique",
+        "options": [
+          "m'intéresse",
+          "ce",
+          "qui",
+          "la",
+          "c'est",
+          "musique"
+        ],
+        "answer": "Ce qui m'intéresse, c'est la musique.",
+        "explanation": "Ce qui + verb, c'est + noun."
+      },
+      {
+        "type": "nativeChoice",
+        "prompt": "« Ce que je préfère, c'est les interviews. » The speaker prefers:",
+        "options": [
+          "the journalist",
+          "the interviews",
+          "the city"
+        ],
+        "answer": "the interviews",
+        "explanation": "Ce que je préfère, c'est... = what I prefer is..."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Ce ___ m'énerve, ce sont les fausses nouvelles.",
+        "options": [
+          "que",
+          "qui",
+          "dont"
+        ],
+        "answer": "qui",
+        "explanation": "Subject of énerve: ce qui."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete with agreement: La série que j'ai ___ était longue. (regarder)",
+        "answer": "regardée",
+        "explanation": "Que = la série (feminine) before the participle: regardée."
+      },
+      {
+        "type": "register",
+        "prompt": "Which is correct in DELF writing?",
+        "options": [
+          "Le film j'ai vu était excellent.",
+          "Le film que j'ai vu était excellent.",
+          "Le film, bref, excellent."
+        ],
+        "answer": "Le film que j'ai vu était excellent.",
+        "explanation": "Keep que in writing; dropping it is spoken only."
+      }
+    ]
+  },
+  {
+    "slug": "fr-b1-22-double-pronouns-services",
+    "level": "B1",
+    "title": "Give it to me: double pronouns and complaints",
+    "canDo": "I can replace two nouns with pronouns, give instructions with pronouns, and complain politely about a service or a delivery.",
+    "story": "A parcel for Léa arrives damaged and the wrong size. Lucas helps her phone the shop, return the item, ask for a refund, and give clear instructions to the delivery driver.",
+    "grammar": {
+      "title": "Pronoms compléments doubles: le lui, y/en; impératif avec pronoms",
+      "plainEnglish": "You already know single pronouns: le/la/les (it/them), lui/leur (to him/her/them), me/te/nous/vous, y (there / to it), en (of it / some). B1 combines two. Order before the verb is fixed: me/te/se/nous/vous → le/la/les → lui/leur → y → en. Je le lui donne (I give it to him/her); Tu me le montres ?; Elle nous les envoie; Je l'y mets is rare, but Il y en a (there is some) is everyday. Cliff bridge 1: le/la/les comes before lui/leur, the opposite of English word order — 'give it to him' is je le lui donne, never 'je lui le donne'. Cliff bridge 2: y and en go last, en very last: J'y vais, J'en veux, Il y en a trois. With a modal or futur proche, pronouns go before the infinitive: Je vais le lui envoyer; Je veux t'en parler. In passé composé, before the helper: Je le lui ai donné, with agreement if le/la/les precedes: la lettre, je la lui ai donnée. Imperative affirmative: pronouns go after the verb with hyphens and me/te become moi/toi: Donne-le-moi ! (Give it to me), Envoie-les-lui !, Parle-m'en !, Vas-y !, Donne-m'en ! Negative imperative returns to normal order: Ne me le donne pas, N'y va pas. Complaint chunks: Je voudrais signaler un problème; Le colis est arrivé endommagé; Pourriez-vous me le remplacer ou me rembourser ? In speech, 'je le lui ai dit' often shrinks, but the order never changes.",
+      "examples": [
+        {
+          "target": "Je le lui donne demain.",
+          "english": "I will give it to him/her tomorrow. (le before lui)"
+        },
+        {
+          "target": "Tu me le montres, s'il te plaît ?",
+          "english": "Will you show it to me, please?"
+        },
+        {
+          "target": "Elle nous les envoie par la poste.",
+          "english": "She sends them to us by post."
+        },
+        {
+          "target": "Je vais le lui envoyer ce soir.",
+          "english": "I am going to send it to him/her tonight."
+        },
+        {
+          "target": "La lettre ? Je la lui ai donnée hier.",
+          "english": "The letter? I gave it to her yesterday. (agreement: donnée)"
+        },
+        {
+          "target": "Il y en a trois dans le colis.",
+          "english": "There are three of them in the parcel."
+        },
+        {
+          "target": "Donne-le-moi, s'il te plaît !",
+          "english": "Give it to me, please!"
+        },
+        {
+          "target": "Envoie-les-lui avant vendredi !",
+          "english": "Send them to him/her before Friday!"
+        },
+        {
+          "target": "Ne me le donne pas maintenant.",
+          "english": "Do not give it to me now."
+        },
+        {
+          "target": "Pourriez-vous me le remplacer, s'il vous plaît ?",
+          "english": "Could you replace it for me, please?"
+        }
+      ]
+    },
+    "dialogue": [
+      {
+        "speaker": "Léa",
+        "target": "Le colis est arrivé endommagé, je vais téléphoner au magasin.",
+        "spoken": "Le colis est arrivé abîmé, je vais appeler le magasin, du coup.",
+        "english": "The parcel arrived damaged, I am going to phone the shop.",
+        "register": "casual",
+        "examSafe": false
+      },
+      {
+        "speaker": "Lucas",
+        "target": "Tu leur as déjà envoyé les photos du problème ?",
+        "spoken": "Tu leur as déjà envoyé les photos du problème, toi ?",
+        "english": "Have you already sent them the photos of the problem?",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Léa",
+        "target": "Pas encore, je vais les leur envoyer maintenant.",
+        "spoken": "Pas encore, je vais les leur envoyer là, tout de suite.",
+        "english": "Not yet, I am going to send them to them now.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lucas",
+        "target": "Demande-leur aussi de te rembourser la livraison.",
+        "spoken": "Demande-leur aussi de te rembourser la livraison, en fait.",
+        "english": "Ask them also to refund your delivery.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Léa",
+        "target": "Madame, pourriez-vous me le remplacer ou me rembourser ?",
+        "spoken": "Madame, vous pourriez me le remplacer ou me rembourser, s'il vous plaît ?",
+        "english": "Madam, could you replace it for me or refund me?",
+        "register": "formal",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lucas",
+        "target": "Le livreur passera demain, donne-lui le colis à la porte.",
+        "spoken": "Le livreur passera demain, donne-lui le colis à la porte, bref.",
+        "english": "The delivery driver will come tomorrow, give him the parcel at the door.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Léa",
+        "target": "D'accord, mais ne le lui donne pas sans le reçu.",
+        "spoken": "OK, mais le lui donne pas sans le reçu, hein.",
+        "english": "Okay, but do not give it to him without the receipt.",
+        "register": "casual",
+        "examSafe": false
+      },
+      {
+        "speaker": "Lucas",
+        "target": "Le reçu, je te l'ai mis dans ton sac hier.",
+        "spoken": "Le reçu, je te l'ai mis dans ton sac hier, moi.",
+        "english": "The receipt, I put it in your bag yesterday.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Léa",
+        "target": "Merci ! Dès que je le retrouverai, je te le montrerai.",
+        "spoken": "Merci ! Dès que je le retrouverai, je te le montrerai, promis.",
+        "english": "Thank you! As soon as I find it, I will show it to you.",
+        "register": "casual",
+        "examSafe": true
+      }
+    ],
+    "vocabThemes": [
+      "services: un colis, la livraison, le reçu, rembourser, remplacer",
+      "complaints: signaler un problème, endommagé, pourriez-vous",
+      "pronoun order: me/te → le/la/les → lui/leur → y → en",
+      "imperative: donne-le-moi, envoie-les-lui, ne me le donne pas"
+    ],
+    "mission": "Role-play a complaint call: explain a damaged or wrong item, use je vais les leur envoyer, pourriez-vous me le remplacer, one affirmative imperative with pronouns (donne-le-moi) and one negative (ne me le donne pas).",
+    "exercises": [
+      {
+        "type": "mcq",
+        "prompt": "'I give it to him' =",
+        "options": [
+          "Je lui le donne.",
+          "Je le lui donne.",
+          "Je donne lui le."
+        ],
+        "answer": "Je le lui donne.",
+        "explanation": "Order: le before lui."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Tu ___ le montres, s'il te plaît ? (to me)",
+        "answer": "me",
+        "explanation": "Me/te comes first: tu me le montres."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Imperative: 'Give it to me!'",
+        "options": [
+          "Donne-me-le !",
+          "Donne-le-moi !",
+          "Me le donne !"
+        ],
+        "answer": "Donne-le-moi !",
+        "explanation": "After the verb, me becomes moi: donne-le-moi."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Il y ___ a trois dans le colis. (of them)",
+        "answer": "en",
+        "explanation": "Il y en a = there are some/of them."
+      },
+      {
+        "type": "order",
+        "prompt": "Put in order: leur / je / les / envoie",
+        "options": [
+          "leur",
+          "je",
+          "les",
+          "envoie"
+        ],
+        "answer": "Je les leur envoie.",
+        "explanation": "Les before leur: je les leur envoie."
+      },
+      {
+        "type": "nativeChoice",
+        "prompt": "« Je vais les leur envoyer là. » The speaker will:",
+        "options": [
+          "send it to me yesterday",
+          "send them to them now",
+          "receive them tomorrow"
+        ],
+        "answer": "send them to them now",
+        "explanation": "Les leur = them to them; là = now in speech."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Negative imperative:",
+        "options": [
+          "Donne-le-moi pas.",
+          "Ne me le donne pas.",
+          "Ne donne pas me le."
+        ],
+        "answer": "Ne me le donne pas.",
+        "explanation": "Negative: normal order before the verb."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Je vais le lui ___ ce soir. (envoyer)",
+        "answer": "envoyer",
+        "explanation": "Pronouns before the infinitive: je vais le lui envoyer."
+      },
+      {
+        "type": "register",
+        "prompt": "Polite complaint to a shop:",
+        "options": [
+          "Remplace-le-moi, vite.",
+          "Pourriez-vous me le remplacer, s'il vous plaît ?",
+          "Tu me le remplaces, bref."
+        ],
+        "answer": "Pourriez-vous me le remplacer, s'il vous plaît ?",
+        "explanation": "Vous + conditionnel + pronouns in order."
+      }
+    ]
+  },
+  {
+    "slug": "fr-b1-23-passive-reported-speech",
+    "level": "B1",
+    "title": "In the news: passive, reported speech and en + -ant",
+    "canDo": "I can report what people said, describe what is done or was done by someone, and say how or while doing something.",
+    "story": "A new recycling centre opens near Lyon and a local newspaper interviews Léa and Lucas. They report the mayor's words, describe how waste is sorted, and talk about protecting the environment.",
+    "grammar": {
+      "title": "Voix passive; discours indirect; gérondif (en + participe présent)",
+      "plainEnglish": "Passive voice: être (in the tense you need) + past participle, agreeing with the subject, plus par + the doer if mentioned. Le centre est ouvert par la mairie (present); Le centre a été inauguré hier (passé composé); Les déchets seront triés ici (futur); Les bouteilles sont recyclées. Use it when the action or result matters more than the doer — news, instructions, environment. Cliff bridge: do not translate English 'is being done' word by word; French passive is simply être + participle. Reported speech: dire que + statement (Il dit qu'il est fatigué), demander si + yes/no question (Elle demande si tu viens), demander ce que / où / quand + question word, with statement word order (Il demande où tu habites — no inversion). When the reporting verb is past, tenses usually step back: présent → imparfait (Il a dit qu'il était fatigué), passé composé → plus-que-parfait (Elle a dit qu'elle avait fini), futur → conditionnel (Il a dit qu'il viendrait). Time words shift too: aujourd'hui → ce jour-là, demain → le lendemain, hier → la veille. Gérondif: en + participe présent (stem of nous present + -ant: nous parlons → en parlant; nous finissons → en finissant; irregulars: être → en étant, avoir → en ayant, savoir → en sachant). It means while/by doing, same subject: En triant les déchets, nous protégeons la nature; Elle a appris en écoutant. In speech, reported words often stay direct ('il m'a dit : je viens'), but DELF writing expects the indirect forms above.",
+      "examples": [
+        {
+          "target": "Le centre est ouvert par la mairie.",
+          "english": "The centre is opened by the town hall."
+        },
+        {
+          "target": "Le nouveau centre a été inauguré hier.",
+          "english": "The new centre was inaugurated yesterday."
+        },
+        {
+          "target": "Les déchets seront triés dans ce bâtiment.",
+          "english": "The waste will be sorted in this building."
+        },
+        {
+          "target": "Les bouteilles en verre sont recyclées ici.",
+          "english": "Glass bottles are recycled here."
+        },
+        {
+          "target": "Il dit qu'il est fatigué.",
+          "english": "He says that he is tired."
+        },
+        {
+          "target": "Elle demande si tu viens demain.",
+          "english": "She asks if you are coming tomorrow."
+        },
+        {
+          "target": "Il demande où tu habites.",
+          "english": "He asks where you live. (statement order)"
+        },
+        {
+          "target": "Elle a dit qu'elle avait fini son travail.",
+          "english": "She said that she had finished her work."
+        },
+        {
+          "target": "Il a dit qu'il viendrait le lendemain.",
+          "english": "He said that he would come the next day."
+        },
+        {
+          "target": "En triant les déchets, nous protégeons la nature.",
+          "english": "By sorting waste, we protect nature."
+        }
+      ]
+    },
+    "dialogue": [
+      {
+        "speaker": "Léa",
+        "target": "Le nouveau centre de tri a été inauguré hier par la mairie.",
+        "spoken": "Le nouveau centre de tri, il a été inauguré hier par la mairie.",
+        "english": "The new sorting centre was inaugurated yesterday by the town hall.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lucas",
+        "target": "Le maire a dit que les déchets seraient mieux triés.",
+        "spoken": "Le maire a dit que les déchets seraient mieux triés, en fait.",
+        "english": "The mayor said that waste would be sorted better.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Léa",
+        "target": "La journaliste m'a demandé si je recyclais chez moi.",
+        "spoken": "La journaliste m'a demandé si je recyclais chez moi, moi.",
+        "english": "The journalist asked me if I recycled at home.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lucas",
+        "target": "Tu lui as répondu quoi ?",
+        "spoken": "Tu lui as répondu quoi, du coup ?",
+        "english": "What did you answer her?",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Léa",
+        "target": "Je lui ai dit qu'en triant chaque semaine, je produisais moins de déchets.",
+        "spoken": "Je lui ai dit qu'en triant chaque semaine, je produisais moins de déchets, bref.",
+        "english": "I told her that by sorting every week, I produced less waste.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lucas",
+        "target": "Elle a aussi demandé ce que les habitants voulaient changer.",
+        "spoken": "Elle a aussi demandé ce que les habitants voulaient changer, en fait.",
+        "english": "She also asked what the residents wanted to change.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Léa",
+        "target": "Les bouteilles sont collectées le jeudi, puis elles sont recyclées.",
+        "spoken": "Les bouteilles, elles sont collectées le jeudi, puis recyclées.",
+        "english": "The bottles are collected on Thursdays, then they are recycled.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lucas",
+        "target": "En travaillant ensemble, le quartier deviendra plus propre.",
+        "spoken": "En travaillant ensemble, le quartier deviendra plus propre, c'est sûr.",
+        "english": "By working together, the neighbourhood will become cleaner.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Léa",
+        "target": "Le maire a promis que le parc serait nettoyé le lendemain.",
+        "spoken": "Le maire a promis que le parc serait nettoyé le lendemain, du coup.",
+        "english": "The mayor promised that the park would be cleaned the next day.",
+        "register": "casual",
+        "examSafe": true
+      }
+    ],
+    "vocabThemes": [
+      "environment: les déchets, trier, recycler, la mairie, un quartier",
+      "passive: est ouvert par, a été inauguré, seront triés",
+      "reported speech: dire que, demander si, demander ce que",
+      "gérondif: en triant, en travaillant, en écoutant"
+    ],
+    "mission": "Report a local news story for two minutes: two passive sentences (a été... par, sont...), report two things people said with tense shift (il a dit que...), one demander si / ce que, and one en + -ant sentence.",
+    "exercises": [
+      {
+        "type": "mcq",
+        "prompt": "Passive, passé composé: Le centre ___ hier.",
+        "options": [
+          "a inauguré par",
+          "a été inauguré",
+          "est inaugurer hier"
+        ],
+        "answer": "a été inauguré",
+        "explanation": "Être in passé composé + participle: a été inauguré."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Les bouteilles ___ recyclées ici. (être, présent)",
+        "answer": "sont",
+        "explanation": "Plural agreement: elles sont recyclées."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Reported yes/no question: Elle demande ___ tu viens.",
+        "options": [
+          "que",
+          "si",
+          "dont"
+        ],
+        "answer": "si",
+        "explanation": "Demander si for yes/no questions."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: Il a dit qu'il ___ fatigué. (être, tense shift)",
+        "answer": "était",
+        "explanation": "Présent est steps back to imparfait était after a dit."
+      },
+      {
+        "type": "order",
+        "prompt": "Put in order: déchets / en / triant / les / protégeons / nous / nature / la",
+        "options": [
+          "déchets",
+          "en",
+          "triant",
+          "les",
+          "protégeons",
+          "nous",
+          "nature",
+          "la"
+        ],
+        "answer": "En triant les déchets, nous protégeons la nature.",
+        "explanation": "Gérondif first: en triant..., nous protégeons..."
+      },
+      {
+        "type": "nativeChoice",
+        "prompt": "« Elle m'a demandé si je recyclais. » She asked:",
+        "options": [
+          "where I recycled",
+          "whether I recycled",
+          "to recycle for her"
+        ],
+        "answer": "whether I recycled",
+        "explanation": "Demander si = ask whether/if."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Future reported in the past: Il a dit qu'il ___ le lendemain.",
+        "options": [
+          "viendra hier",
+          "viendrait",
+          "venait demain"
+        ],
+        "answer": "viendrait",
+        "explanation": "Futur viendra steps back to conditionnel viendrait."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete the gérondif: ___ travaillant ensemble, nous réussirons. (en)",
+        "answer": "En",
+        "explanation": "En + participe présent: en travaillant."
+      },
+      {
+        "type": "register",
+        "prompt": "Which is correct reported speech in writing?",
+        "options": [
+          "Il demande où habites-tu ?",
+          "Il demande où tu habites.",
+          "Il demande : où tu habites, bref ?"
+        ],
+        "answer": "Il demande où tu habites.",
+        "explanation": "Statement order after demander où; no inversion."
+      }
+    ]
+  },
+  {
+    "slug": "fr-b1-24-comparisons-review-delf",
+    "level": "B1",
+    "title": "Comparing, arguing and the DELF B1 mock",
+    "canDo": "I can compare options in detail, structure an opinion with connectors, talk about money and future studies, and I know how the DELF B1 exam is scored.",
+    "story": "Léa must choose between a cheaper flat far from work and a smaller, more expensive one near the tram. Lucas helps her compare, they discuss her study plans and budget, and she books her DELF B1 exam.",
+    "grammar": {
+      "title": "Comparatif et superlatif complets; connecteurs; DELF B1",
+      "plainEnglish": "Comparisons: plus / moins / aussi + adjective/adverb + que (plus calme que, moins cher que, aussi grand que); plus de / moins de / autant de + noun (plus de temps, autant d'argent); verb + plus/moins/autant (je travaille plus, elle gagne autant). Irregulars: bon → meilleur (better, adjective), bien → mieux (better, adverb), mauvais → pire or plus mauvais, petit → plus petit (size) or moindre (importance). Cliff bridge 1: meilleur describes a noun (un meilleur appartement), mieux describes a verb (je dors mieux) — never 'je dors meilleur'. Superlative: le/la/les plus/moins + adjective, adjective agreement, and de for 'in/of' the group: le quartier le plus calme de Lyon, la solution la moins chère, les meilleurs résultats. Note the repeated article when the adjective follows the noun: l'appartement le plus cher. Connectors for B1 argument: d'abord, ensuite, enfin (order); donc, alors (result); parce que, car, grâce à, à cause de (cause); mais, pourtant, cependant, en revanche, par contre (contrast — en revanche is the formal DELF favourite); en plus, de plus (adding); par exemple; en conclusion. Money and future: un budget, économiser, dépenser, un loyer, une bourse, s'inscrire à l'université, un diplôme. DELF B1: four parts, each 25 points — listening (compréhension orale, about 25 minutes), reading (compréhension écrite, 35 minutes), writing (production écrite, 45 minutes, one text of about 160 words: opinion, letter or article), speaking (production orale, about 15 minutes: interview, monologue with preparation, role-play). Total 100; pass at 50/100 with at least 5/25 in every part. B1 speaking and writing reward exactly this unit: an opinion, two arguments with connectors, a comparison, and a conclusion.",
+      "examples": [
+        {
+          "target": "Cet appartement est plus calme que l'autre.",
+          "english": "This flat is quieter than the other one."
+        },
+        {
+          "target": "Le loyer est moins cher, mais le trajet est plus long.",
+          "english": "The rent is cheaper, but the journey is longer."
+        },
+        {
+          "target": "Elle a autant de temps que moi.",
+          "english": "She has as much time as me."
+        },
+        {
+          "target": "C'est le meilleur choix pour ton budget.",
+          "english": "It is the best choice for your budget."
+        },
+        {
+          "target": "Je dors mieux dans un quartier calme.",
+          "english": "I sleep better in a quiet neighbourhood."
+        },
+        {
+          "target": "C'est le quartier le plus calme de Lyon.",
+          "english": "It is the quietest neighbourhood in Lyon."
+        },
+        {
+          "target": "La solution la moins chère n'est pas toujours la meilleure.",
+          "english": "The cheapest solution is not always the best."
+        },
+        {
+          "target": "D'abord, le loyer est bas ; en revanche, le trajet est long.",
+          "english": "First, the rent is low; on the other hand, the journey is long."
+        },
+        {
+          "target": "Il pleut, donc nous resterons à la maison.",
+          "english": "It is raining, so we will stay at home."
+        },
+        {
+          "target": "Pourtant, elle économise chaque mois pour ses études.",
+          "english": "Yet she saves every month for her studies."
+        }
+      ]
+    },
+    "dialogue": [
+      {
+        "speaker": "Léa",
+        "target": "Le premier appartement est moins cher, mais il est plus loin du travail.",
+        "spoken": "Le premier appart est moins cher, mais il est plus loin du boulot, en fait.",
+        "english": "The first flat is cheaper, but it is further from work.",
+        "register": "casual",
+        "examSafe": false
+      },
+      {
+        "speaker": "Lucas",
+        "target": "En revanche, le deuxième est plus petit et le loyer est plus élevé.",
+        "spoken": "En revanche, le deuxième est plus petit et le loyer est plus élevé, du coup.",
+        "english": "On the other hand, the second is smaller and the rent is higher.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Léa",
+        "target": "D'abord, je veux économiser pour mes études l'année prochaine.",
+        "spoken": "D'abord, je veux économiser pour mes études l'année prochaine, moi.",
+        "english": "First, I want to save for my studies next year.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lucas",
+        "target": "Pourtant, si tu dors mieux, tu travailleras mieux aussi.",
+        "spoken": "Pourtant, si tu dors mieux, tu travailleras mieux aussi, bref.",
+        "english": "Yet if you sleep better, you will work better too.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Léa",
+        "target": "C'est vrai. Le quartier le plus calme est aussi le plus cher, malheureusement.",
+        "spoken": "C'est vrai. Le quartier le plus calme, c'est aussi le plus cher, malheureusement.",
+        "english": "That is true. The quietest neighbourhood is also the most expensive, unfortunately.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lucas",
+        "target": "À mon avis, le meilleur choix est celui près du tram.",
+        "spoken": "À mon avis, le meilleur choix, c'est celui près du tram.",
+        "english": "In my opinion, the best choice is the one near the tram.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Léa",
+        "target": "Donc je prendrai le deuxième, même s'il coûte plus cher.",
+        "spoken": "Du coup, je prendrai le deuxième, même s'il coûte plus cher.",
+        "english": "So I will take the second one, even if it costs more.",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Lucas",
+        "target": "Et ton DELF B1, tu t'inscriras quand ?",
+        "spoken": "Et ton DELF B1, tu t'inscriras quand, du coup ?",
+        "english": "And your DELF B1, when will you register?",
+        "register": "casual",
+        "examSafe": true
+      },
+      {
+        "speaker": "Léa",
+        "target": "Demain. Si je réussis, je pourrai m'inscrire à l'université.",
+        "spoken": "Demain. Si je réussis, je pourrai m'inscrire à la fac, en fait.",
+        "english": "Tomorrow. If I pass, I will be able to enrol at university.",
+        "register": "casual",
+        "examSafe": false
+      }
+    ],
+    "vocabThemes": [
+      "comparisons: plus/moins/aussi... que, meilleur, mieux, le plus calme de",
+      "connectors: d'abord, en revanche, pourtant, donc, en conclusion",
+      "money: un budget, économiser, dépenser, le loyer",
+      "education/future: s'inscrire, un diplôme, une bourse, le DELF B1"
+    ],
+    "mission": "DELF B1 mock: (1) Listening — note five facts from a short French recording. (2) Reading — answer questions on a B1 text. (3) Writing — 160 words giving your opinion on city versus countryside, with d'abord, en revanche, pourtant, donc and one superlative. (4) Speaking — present your opinion, compare two options, and role-play a complaint. Score each part out of 25; pass is 50/100 with at least 5/25 in every part.",
+    "exercises": [
+      {
+        "type": "mcq",
+        "prompt": "Je dors ___ dans un quartier calme. (better)",
+        "options": [
+          "meilleur",
+          "mieux",
+          "le plus bon"
+        ],
+        "answer": "mieux",
+        "explanation": "Mieux is the adverb (verb); meilleur is the adjective."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: C'est le quartier le plus calme ___ Lyon. (in/of)",
+        "answer": "de",
+        "explanation": "Superlative + de for the group: le plus calme de Lyon."
+      },
+      {
+        "type": "mcq",
+        "prompt": "She has as much time as me:",
+        "options": [
+          "Elle a aussi temps que moi.",
+          "Elle a autant de temps que moi.",
+          "Elle a plus temps moi."
+        ],
+        "answer": "Elle a autant de temps que moi.",
+        "explanation": "Autant de + noun + que."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete the contrast: Le loyer est bas ; en ___, le trajet est long.",
+        "answer": "revanche",
+        "explanation": "En revanche = on the other hand (formal)."
+      },
+      {
+        "type": "order",
+        "prompt": "Put in order: choix / le / meilleur / c'est",
+        "options": [
+          "choix",
+          "le",
+          "meilleur",
+          "c'est"
+        ],
+        "answer": "C'est le meilleur choix.",
+        "explanation": "C'est le meilleur + noun."
+      },
+      {
+        "type": "nativeChoice",
+        "prompt": "« Le quartier le plus calme, c'est aussi le plus cher. » means:",
+        "options": [
+          "The calmest neighbourhood is the cheapest.",
+          "The quietest neighbourhood is also the most expensive.",
+          "Calm neighbourhoods are never expensive."
+        ],
+        "answer": "The quietest neighbourhood is also the most expensive.",
+        "explanation": "Superlatives: le plus calme, le plus cher."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Result connector: Il pleut, ___ nous resterons à la maison.",
+        "options": [
+          "pourtant",
+          "donc",
+          "bien que"
+        ],
+        "answer": "donc",
+        "explanation": "Donc introduces the result."
+      },
+      {
+        "type": "fill",
+        "prompt": "Complete: La solution la moins ___ n'est pas toujours la meilleure. (cheap, feminine)",
+        "answer": "chère",
+        "explanation": "Agreement: la solution... chère."
+      },
+      {
+        "type": "register",
+        "prompt": "Which connector is most formal for DELF writing contrast?",
+        "options": [
+          "par contre, bref",
+          "en revanche",
+          "du coup"
+        ],
+        "answer": "en revanche",
+        "explanation": "En revanche is the formal written contrast connector."
+      }
+    ]
+  }
+]

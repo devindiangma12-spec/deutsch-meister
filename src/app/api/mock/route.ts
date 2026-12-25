@@ -11,7 +11,8 @@ import type { LangCode } from "@/lib/content";
 export async function GET(req: Request) {
   const url = new URL(req.url);
   const lang: LangCode = url.searchParams.get("lang") === "fr" ? "fr" : "de";
-  const level: MockLevel = url.searchParams.get("level") === "A2" ? "A2" : "A1";
+  const lv = url.searchParams.get("level");
+  const level: MockLevel = lv === "B1" ? "B1" : lv === "A2" ? "A2" : "A1";
   const rawSeed = Number(url.searchParams.get("seed") ?? 1);
   const seed = Number.isFinite(rawSeed) ? Math.min(999999, Math.max(1, Math.floor(rawSeed))) : 1;
   return NextResponse.json({ paper: buildMock(lang, level, seed) });

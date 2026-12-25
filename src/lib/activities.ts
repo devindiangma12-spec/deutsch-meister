@@ -35,7 +35,7 @@ export type Round = RoundMeta & (
   | { kind: "type"; instruction: string; prompt: string; answer: string; why?: string }
 );
 export type Activity = {
-  id: string; unitIndex: number; // -1 = Pre-A1, 0..15 = units 1..16
+  id: string; unitIndex: number; // -1 = Pre-A1, 0..23 = units 1..24
   type: string; icon: string; title: string; trick: string; rounds: Round[];
   lessonSlug?: string; lessonOrder?: number; // serial index — mistake-review scheduling
 };
@@ -116,9 +116,11 @@ export function activitiesFor(lang: LangCode): Activity[] {
     // A2 unit k gets all A1 + first (k-7)/8 of A2. B1+ words never leak in.
     const a1 = words.filter((w) => w.level === "A1");
     const a2 = words.filter((w) => w.level === "A2");
-    if (unitIdx < 0) return a1.slice(0, 60); // pre-A1 on-ramp: first words only
+    const b1 = words.filter((w) => w.level === "B1");
+    if (unitIdx < 0) return a1.slice(0, 60);
     if (unitIdx < 8) return a1.slice(0, Math.max(40, Math.ceil((a1.length * (unitIdx + 1)) / 8)));
-    return [...a1, ...a2.slice(0, Math.ceil((a2.length * (unitIdx - 7)) / 8))];
+    if (unitIdx < 16) return [...a1, ...a2.slice(0, Math.ceil((a2.length * (unitIdx - 7)) / 8))];
+    return [...a1, ...a2, ...b1.slice(0, Math.ceil((b1.length * (unitIdx - 15)) / 8))];
   };
 
   function build(typeIdx: number, unitIdx: number, unit: any, slot: number): Activity {
@@ -274,10 +276,12 @@ export function lessonActivityFor(
   const words = cardsFor(lang).filter((c) => c.kind === "word");
   const a1 = words.filter((w) => w.level === "A1");
   const a2 = words.filter((w) => w.level === "A2");
+  const b1 = words.filter((w) => w.level === "B1");
   const poolUpTo = (unitIdx: number) =>
     unitIdx < 0 ? a1.slice(0, 60)
     : unitIdx < 8 ? a1.slice(0, Math.max(40, Math.ceil((a1.length * (unitIdx + 1)) / 8)))
-    : [...a1, ...a2.slice(0, Math.ceil((a2.length * (unitIdx - 7)) / 8))];
+    : unitIdx < 16 ? [...a1, ...a2.slice(0, Math.ceil((a2.length * (unitIdx - 7)) / 8))]
+    : [...a1, ...a2, ...b1.slice(0, Math.ceil((b1.length * (unitIdx - 15)) / 8))];
 
   let unitIdx = -1, roleIdx = 0, unit: any = null, title = "";
   const pre = (preA1 ?? []).findIndex((l: any) => `${lang}:pre:${l.slug}` === lessonSlug);
