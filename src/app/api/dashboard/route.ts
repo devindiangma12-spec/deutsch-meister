@@ -60,7 +60,7 @@ export async function GET() {
       canDosAchieved: canDos.filter((c) => c.achieved).length,
       nextLesson: next && {
         slug: next.slug, title: next.title, unit: next.unit, role: next.role, level: next.level,
-        href: `/learn/lessons?lang=${lang}&lesson=${encodeURIComponent(next.slug)}`,
+        href: `/learn/lesson/${encodeURIComponent(next.slug)}`,
       },
     };
   }

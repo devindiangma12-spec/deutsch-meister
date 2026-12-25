@@ -1,11 +1,15 @@
 import { NextResponse } from "next/server";
-import { connectDb, ItemProgress } from "@/lib/db";
+import { connectDb, ItemProgress, LessonProgress } from "@/lib/db";
 import { currentUser } from "@/lib/auth";
-import { cardsFor, type LangCode } from "@/lib/content";
+import { cardsFor, reachedPool, FINISH_FIRST_LESSON, type LangCode } from "@/lib/content";
 import { NEW_CARD_CAPS, REVIEW_BACKLOG_CAP } from "@/lib/fsrs";
 
 /** GET ?lang=de&limit=20 — FSRS due reviews first (backlog-capped), then new
- *  cards up to today's remaining new-card cap for the learner's level. */
+ *  cards up to today's remaining new-card cap. NEW cards are gated to
+ *  lessons already reached (Dev, 2026-12-25): a learner who has finished
+ *  no lesson gets locked:true + "Finish your first lesson first", and
+ *  A2/B1+ words never appear before their lessons. Reviews of cards
+ *  already started always stay available. */
 export async function GET(req: Request) {
   const user = await currentUser();
   if (!user) return NextResponse.json({ error: "Login required." }, { status: 401 });
@@ -15,6 +19,15 @@ export async function GET(req: Request) {
   const limit = Math.min(50, Math.max(1, Number(url.searchParams.get("limit")) || 20));
   const cards = cardsFor(lang);
   const bySlug = new Map(cards.map((c) => [c.slug, c]));
+  const doneSlugs = new Set((await LessonProgress.distinct("slug", { userId: user.id })).filter(Boolean));
+  const pool = reachedPool(lang, doneSlugs);
+  if (pool.locked) {
+    return NextResponse.json({
+      locked: true, message: FINISH_FIRST_LESSON, cards: [],
+      counts: { total: 0, started: 0, mastered: 0, unlocked: 0, totalCards: pool.totalCards },
+      loadCap: null,
+    });
+  }
   const progress = await ItemProgress.find({ userId: user.id, language: lang }).lean();
   const started = new Set(progress.map((p: any) => p.slug));
   const today = new Date().toISOString().slice(0, 10);
@@ -32,7 +45,7 @@ export async function GET(req: Request) {
     .map((p: any) => ({ ...bySlug.get(p.slug), id: p.slug, kind: "review" }));
   let fresh: any[] = [];
   if (due.length < limit && newAllowance > 0) {
-    fresh = cards
+    fresh = pool.unlocked
       .filter((c) => !started.has(c.slug))
       .sort((a, b) => (levelOrder.indexOf(a.level) === -1 ? 99 : levelOrder.indexOf(a.level)) - (levelOrder.indexOf(b.level) === -1 ? 99 : levelOrder.indexOf(b.level)) || a.theme.localeCompare(b.theme))
       .slice(0, Math.min(limit - due.length, newAllowance))
@@ -41,7 +54,8 @@ export async function GET(req: Request) {
   const mastered = progress.filter((p: any) => p.intervalDays >= 21).length;
   return NextResponse.json({
     cards: [...due, ...fresh],
-    counts: { total: cards.length, started: started.size, mastered },
+    counts: { total: pool.unlocked.length, started: started.size, mastered,
+      unlocked: pool.unlocked.length, totalCards: pool.totalCards },
     loadCap: { level: learnerLevel, cap, newToday, newAllowance },
   });
 }

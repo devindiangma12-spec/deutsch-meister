@@ -1,7 +1,7 @@
 "use client";
 import { Suspense, useCallback, useEffect, useState } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
-import LangToggle from "@/components/LangToggle";
+import { MainLanguagePicker, GuestLanguageChip } from "@/components/LangToggle";
 import { useLanguageChoice } from "@/components/useLanguageChoice";
 import { LANG_LABEL } from "@/lib/choice";
 
@@ -20,7 +20,7 @@ function speak(text: string, lang: string) {
 function ReadingInner() {
   const router = useRouter();
   const params = useSearchParams();
-  const { lang, setLang, single } = useLanguageChoice(params.get("lang") === "fr" ? "fr" : "de");
+  const { lang, ready, needsPick, isGuest, pick, reopenPicker } = useLanguageChoice(params.get("lang") === "fr" ? "fr" : "de");
   const [tab, setTab] = useState<Tab>(params.get("tab") === "news" ? "news" : "joke");
   const [level, setLevel] = useState<string>("all");
   const [items, setItems] = useState<any[]>([]);
@@ -43,14 +43,16 @@ function ReadingInner() {
     }
     setLoading(false);
   }, [lang, tab, level, router]);
-  useEffect(() => { load(); }, [load]);
+  useEffect(() => { if (ready && !needsPick) load(); }, [load, ready, needsPick]);
 
+  if (!ready) return <p className="py-16 text-center text-ink/50">Loading… 🦊</p>;
+  if (needsPick) return <MainLanguagePicker onPick={pick} current={isGuest ? lang : null} />;
   return (
     <div className="mx-auto max-w-3xl py-12">
       <p className="eyebrow">📖 Fun reading · {LANG_LABEL[lang].name}</p>
       <div className="mb-6 flex flex-wrap items-center justify-between gap-3">
         <h1 className="display text-3xl font-extrabold sm:text-4xl">Reading {LANG_LABEL[lang].flag}</h1>
-        {!single && <LangToggle lang={lang} setLang={setLang} />}
+        {isGuest && <GuestLanguageChip lang={lang} onChange={reopenPicker} />}
       </div>
       <p className="mb-6 text-sm text-ink/50">
         Fun reading in {LANG_LABEL[lang].name} at your level — jokes, stories, facts,

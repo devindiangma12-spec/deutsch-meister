@@ -1,7 +1,8 @@
 "use client";
 import { Suspense, useState } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
-import LangToggle from "@/components/LangToggle";
+import { MainLanguagePicker, GuestLanguageChip } from "@/components/LangToggle";
+import Link from "next/link";
 import { useLanguageChoice } from "@/components/useLanguageChoice";
 import Mascot, { Confetti } from "@/components/Mascot";
 
@@ -24,7 +25,7 @@ function instructionFor(q: any): string {
 function QuizInner() {
   const router = useRouter();
   const params = useSearchParams();
-  const { lang, setLang, single } = useLanguageChoice(params.get("lang") === "fr" ? "fr" : "de");
+  const { lang, ready, needsPick, isGuest, pick, reopenPicker } = useLanguageChoice(params.get("lang") === "fr" ? "fr" : "de");
   const [questions, setQuestions] = useState<any[]>([]);
   const [idx, setIdx] = useState(0);
   const [answers, setAnswers] = useState<Record<string, string>>({});
@@ -32,6 +33,7 @@ function QuizInner() {
   const [feedback, setFeedback] = useState<{ ok: boolean; your: string } | null>(null);
   const [result, setResult] = useState<any>(null);
   const [busy, setBusy] = useState(false);
+  const [lockedMsg, setLockedMsg] = useState<string | null>(null);
   const q = questions[idx];
   const scoreSoFar = questions.slice(0, idx).filter(
     (x) => String(answers[x.id] ?? "").trim().toLowerCase() === String(x.answer).trim().toLowerCase()).length;
@@ -47,6 +49,7 @@ function QuizInner() {
     const r = await fetch(`/api/quiz?lang=${lang}&count=10`);
     if (r.status === 401) { router.push("/login"); return; }
     const d = await r.json();
+    setLockedMsg(d.locked ? d.message : null);
     setQuestions(d.questions ?? []);
     setBusy(false);
   }
@@ -75,15 +78,30 @@ function QuizInner() {
     setBusy(false);
   }
 
+  if (!ready) return <p className="py-16 text-center text-ink/50">Loading… 🦊</p>;
+  if (needsPick) return <MainLanguagePicker onPick={pick} current={isGuest ? lang : null} />;
   return (
     <div className="mx-auto max-w-2xl py-12">
       <p className="eyebrow">🏆 Easy quiz · ⭐ +5 XP for every right answer</p>
       <div className="mb-6 flex flex-wrap items-center justify-between gap-3">
         <h1 className="display text-3xl font-extrabold sm:text-4xl">Quiz</h1>
-        {!single && <LangToggle lang={lang} setLang={setLang} />}
+        {isGuest && <GuestLanguageChip lang={lang} onChange={reopenPicker} />}
       </div>
 
-      {questions.length === 0 && !result && (
+      {lockedMsg && questions.length === 0 && !result && (
+        <div className="card text-center">
+          <div className="mb-3 flex justify-center">
+            <Mascot size={100} lang={lang} mood="encourage" message="First lesson first! 🦊" />
+          </div>
+          <p className="display mb-2 text-2xl font-bold">🔒 Finish your first lesson first</p>
+          <p className="mb-5 text-lg font-semibold text-ink/60">{lockedMsg}</p>
+          <Link href={`/learn/lessons?lang=${lang}`} className="btn-primary inline-block min-h-[60px] px-8 py-3 text-xl">
+            ▶ Go to my first lesson
+          </Link>
+        </div>
+      )}
+
+      {questions.length === 0 && !result && !lockedMsg && (
         <div className="card text-center">
           <div className="mb-3 flex justify-center">
             <Mascot size={100} lang={lang} mood="happy" message="10 easy questions! 🦊" />

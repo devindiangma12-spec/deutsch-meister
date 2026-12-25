@@ -48,6 +48,31 @@ shows ✅/❌, what you made, the correct sentence (spoken + written), its
 meaning, and Try again. Quiz is one question at a time. No timers, no
 punishment — built to teach children the simplest way.
 
+**Lesson pages + pass gate (2026-12-25):** tapping a circle on the ramp
+opens the lesson on its **own page** (`/learn/lesson/[slug]`, bonus games
+at `/learn/activity/[id]`) — full line-by-line lesson with its
+24-question activity inside that page, back button returns to the ramp
+at the same circle. **Pass rule:** a wrong answer has no Next button —
+it must be retried until correct; the lesson clears only when every
+question ends right, and only then does the next circle unlock (locked
+lessons show a locked screen, no peeking/skipping). Enforced in the UI
+and server-side (`POST /api/lessons` checks serial order, cleared game,
+and activity score === total).
+
+**Weak-list fixes (2026-12-25):** Dashboard is the one home screen
+(XP/streak/Continue + Today's step-by-step flow folded in; old
+`/learn/today` redirects there). `/learn/progress` is now only the
+can-do portfolio ("What you learned" — things you can do now, no
+duplicate stats). Guests also pick **one** main language (saved on the
+device; explicit Change via the same picker) — no side-by-side toggle
+anywhere. Flashcards and quiz are gated to lessons already reached in
+the main language (serial share, same rule as lesson activities): no
+lesson finished = "Finish your first lesson first", A2/B1+ material
+never appears early. Every German noun card shows its plural
+(`src/data/german-plurals.json`, 844/844 nouns; "—" = no plural in
+normal use). French world news verified live on production 2026-12-25
+(all four feeds fresh); hex HTML entities in headlines are decoded.
+
 ## Course design (research-based, implemented 2026-12-24)
 
 Taught through **English**. Flow: the landing page is **pre-login only** —
@@ -92,8 +117,7 @@ to their most recently active language. Serial path, nothing tested before it is
   languages; B1–B2 units are in preparation** — the data model slots them
   into the same serial path; the app does not claim levels that are not
   built. B2 honestly takes ~450–650 guided hours.
-- **Menu after login**: Switch language · Lessons progress (how many done,
-  what is done, per language) · Reading (level-wise jokes, stories, fun
+- **Menu after login**: Dashboard (with Today's flow) · What you learned (can-do portfolio) · Reading (level-wise jokes, stories, fun
   facts with English help) · **World news** (the world's trending/top
   stories — not Germany/France domestic news — presented in the learning
   language: tagesschau "Ausland" + DW top stories for German, France 24 /
@@ -186,14 +210,17 @@ Now registered users, XP, streaks and card progress persist in MongoDB.
 | `/choose-language` | One-time choice of the one main language after first login |
 | `/settings` | Account + Learning — the only place to switch the main language |
 | `/register`, `/login` | Auth |
-| `/dashboard` | Own ID: main-language Continue, XP, streak, daily goal, progress |
-| `/learn/progress` | Lessons progress for the main language: how many done, what is done |
+| `/dashboard` | Own ID: main-language Continue, XP, streak, daily goal, Today's step-by-step flow |
+| `/learn/progress` | What you learned: can-do portfolio only (no duplicate stats) |
 | `/learn/reading` | Jokes / stories / fun facts by level + live world trending news |
 | `/learn/speaking` | Speaking voice call with Pip A1–C2: hold-to-talk mic + lock, Pip speaks aloud (TTS de/fr), human-like AI tutor (with `AI_API_KEY`) + course-tutor fallback, fluency/accuracy/shadowing, session summary |
 | `/api/activities` | GET | — | 34 fun activities/language for the path (2/unit + 2 Pre-A1), completion flags; +10 XP via `/api/lessons` POST |
 | `/translate` | German ↔ French ↔ English dictionary translator |
 | `/learn/flashcards?lang=de\|fr` | Spaced-repetition flashcards + pronunciation |
-| `/learn/lessons` | Unit path of lessons with completion tracking |
+| `/learn/lessons` | Serial ramp; tapping a circle opens the lesson page |
+| `/learn/lesson/[slug]` | One lesson on its own page + 24-question game; pass gate unlocks next |
+| `/learn/activity/[id]` | One bonus fun activity on its own page (same pass gate) |
+| `/learn/today` | Redirects to `/dashboard` (Today's flow lives there) |
 | `/learn/quiz` | Multiple-choice quiz, server-graded |
 
 ## API routes (backend)
@@ -205,11 +232,11 @@ Now registered users, XP, streaks and card progress persist in MongoDB.
 | `/api/auth/logout` | POST | – | Log out |
 | `/api/auth/me` | GET | cookie | Current user |
 | `/api/translate` | POST | – | `{text, from, to}` dictionary translation |
-| `/api/flashcards/due?lang=&limit=` | GET | ✅ | Due reviews + new cards |
+| `/api/flashcards/due?lang=&limit=` | GET | ✅ | Due reviews + new cards from reached lessons only (locked until first lesson) |
 | `/api/flashcards/review` | POST | ✅ | Grade a card (0–3), reschedule, +XP |
 | `/api/lessons?lang=` | GET | optional | Lessons + completion flags |
-| `/api/lessons` | POST | ✅ | Mark lesson complete (+20 XP once) |
-| `/api/quiz?lang=&count=` | GET | ✅ | Generated questions (answers not sent) |
+| `/api/lessons` | POST | ✅ | Clear lesson/activity (+20/+10 XP once); pass gate: serial order + game cleared + score === total |
+| `/api/quiz?lang=&count=` | GET | ✅ | Questions from reached lessons only (locked until first lesson); formative, answers included for instant feedback, re-graded on POST |
 | `/api/quiz` | POST | ✅ | Grade answers, save result, +XP |
 | `/api/dashboard` | GET | ✅ | Main language + its progress/Continue (per-language data kept separate) |
 | `/api/profile/language-choice` | POST | ✅ | Set the one main language (de/fr) — used by choose-language + Settings → Learning |

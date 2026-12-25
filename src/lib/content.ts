@@ -9,6 +9,7 @@ import chunksA2Data from "@/data/chunks-a2.json";
 import curriculum from "@/data/curriculum-a1.json";
 import curriculumA2De from "@/data/curriculum-a2-de.json";
 import curriculumA2Fr from "@/data/curriculum-a2-fr.json";
+import germanPlurals from "@/data/german-plurals.json";
 
 /**
  * Versioned content served from data files (not DB seed), so production
@@ -20,6 +21,8 @@ export type LangCode = "de" | "fr";
 export type Card = {
   slug: string; language: LangCode; word: string; spoken: string; english: string;
   example: string; level: string; theme: string; register: string; examSafe: boolean; kind: "word" | "chunk";
+  /** German nouns only: plural with article ("die Hunde"), or "—" = no plural in normal use. */
+  plural?: string;
 };
 
 function normVocab(rows: any[], lang: LangCode, key: string): Card[] {
@@ -27,6 +30,7 @@ function normVocab(rows: any[], lang: LangCode, key: string): Card[] {
     slug: `${lang}:${v.id}`, language: lang, word: v[key], spoken: v.spoken ?? v[key],
     english: v.english, example: v.example ?? "", level: v.level ?? "A1", theme: v.theme ?? "General",
     register: v.register ?? "neutral", examSafe: v.examSafe ?? true, kind: "word" as const,
+    plural: lang === "de" ? (germanPlurals as Record<string, string>)[v[key]] : undefined,
   }));
 }
 
@@ -101,3 +105,50 @@ export function contentCounts() {
   };
   return { de: by("de"), fr: by("fr") };
 }
+
+/**
+ * Serial gating for flashcards + quiz (Dev, 2026-12-25): only material
+ * from lessons already reached in the ONE main language. A brand-new
+ * learner (no lesson finished yet) gets nothing — "Finish your first
+ * lesson first" — never A2 words they have not been taught.
+ * The unlocked share follows the same serial rule as lesson activities:
+ * Pre-A1 = first 60 A1 words; A1 unit k = first (k+1)/8 of A1;
+ * A2 unit k = all A1 + first (k-7)/8 of A2. B1+ cards never unlock
+ * until B1 lessons exist. Chunks unlock by the same share.
+ */
+export function reachedPool(lang: LangCode, doneSlugs: Set<string>) {
+  const lessons = serialLessons(lang);
+  let contiguous = 0;
+  while (contiguous < lessons.length && doneSlugs.has(lessons[contiguous].slug)) contiguous++;
+  const locked = contiguous === 0;
+  const next = lessons[contiguous] ?? null;
+  const unitIdx = !next ? 15 : next.kind === "pre" ? -1
+    : Number(String(next.slug).match(/:u(\d+):/)?.[1] ?? 1) - 1;
+  const share = <T,>(a1: T[], a2: T[]): T[] => {
+    if (locked) return [];
+    if (unitIdx < 0) return a1.slice(0, 60);
+    if (unitIdx < 8) return a1.slice(0, Math.max(40, Math.ceil((a1.length * (unitIdx + 1)) / 8)));
+    return [...a1, ...a2.slice(0, Math.ceil((a2.length * (unitIdx - 7)) / 8))];
+  };
+  const cards = cardsFor(lang);
+  const words = share(
+    cards.filter((c) => c.kind === "word" && c.level === "A1"),
+    cards.filter((c) => c.kind === "word" && c.level === "A2"),
+  );
+  const chunks = share(
+    cards.filter((c) => c.kind === "chunk" && c.level === "A1"),
+    cards.filter((c) => c.kind === "chunk" && c.level === "A2"),
+  );
+  const unlocked = [...words, ...chunks];
+  return {
+    locked,
+    lessonsDone: lessons.filter((l) => doneSlugs.has(l.slug)).length,
+    contiguous,
+    unitIdx,
+    words, chunks, unlocked,
+    unlockedSlugs: new Set(unlocked.map((c) => c.slug)),
+    totalCards: cards.length,
+  };
+}
+export const FINISH_FIRST_LESSON =
+  "Finish your first lesson first — then your flashcards and quiz unlock with exactly the words you learned. 🦊";

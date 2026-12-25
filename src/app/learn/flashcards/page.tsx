@@ -1,28 +1,31 @@
 "use client";
 import { Suspense, useCallback, useEffect, useState } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
-import LangToggle from "@/components/LangToggle";
+import { MainLanguagePicker, GuestLanguageChip } from "@/components/LangToggle";
+import Link from "next/link";
 import { useLanguageChoice } from "@/components/useLanguageChoice";
 
 function Flashcards() {
   const router = useRouter();
   const params = useSearchParams();
-  const { lang, setLang, single } = useLanguageChoice(params.get("lang") === "fr" ? "fr" : "de");
+  const { lang, ready, needsPick, isGuest, pick, reopenPicker } = useLanguageChoice(params.get("lang") === "fr" ? "fr" : "de");
   const [cards, setCards] = useState<any[]>([]);
   const [counts, setCounts] = useState<any>(null);
   const [loadCap, setLoadCap] = useState<any>(null);
   const [i, setI] = useState(0);
   const [flipped, setFlipped] = useState(false);
   const [done, setDone] = useState(0);
+  const [lockedMsg, setLockedMsg] = useState<string | null>(null);
 
   const load = useCallback(async () => {
     const r = await fetch(`/api/flashcards/due?lang=${lang}&limit=20`);
     if (r.status === 401) { router.push("/login"); return; }
     const d = await r.json();
-    setCards(d.cards); setCounts(d.counts); setLoadCap(d.loadCap); setI(0); setFlipped(false); setDone(0);
+    setLockedMsg(d.locked ? d.message : null);
+    setCards(d.cards ?? []); setCounts(d.counts); setLoadCap(d.loadCap); setI(0); setFlipped(false); setDone(0);
   }, [lang, router]);
 
-  useEffect(() => { load(); }, [load]);
+  useEffect(() => { if (ready && !needsPick) load(); }, [load, ready, needsPick]);
 
   async function grade(g: number) {
     const card = cards[i];
@@ -42,24 +45,33 @@ function Flashcards() {
   }
 
   const card = cards[i];
+  if (!ready) return <p className="py-16 text-center text-ink/50">Loading… 🦊</p>;
+  if (needsPick) return <MainLanguagePicker onPick={pick} current={isGuest ? lang : null} />;
   return (
     <div className="mx-auto max-w-2xl py-12">
       <p className="eyebrow">🃏 Spaced repetition · a little every day</p>
       <div className="mb-6 flex flex-wrap items-center justify-between gap-3">
         <h1 className="display text-3xl font-extrabold sm:text-4xl">Flashcards</h1>
-        {!single && <LangToggle lang={lang} setLang={setLang} />}
+        {isGuest && <GuestLanguageChip lang={lang} onChange={reopenPicker} />}
       </div>
       {counts && (
         <p className="mb-6 text-sm text-ink/50">
-          {counts.started} of {counts.total} cards started · {counts.mastered} mastered
+          {counts.started} of {counts.total} unlocked cards started · {counts.mastered} mastered
+          {counts.totalCards > counts.total && <> · 🔒 {counts.totalCards - counts.total} more unlock as you finish lessons</>}
           {loadCap && <> · New today {loadCap.newToday}/{loadCap.cap} ({loadCap.level} load cap — steady beats cramming)</>}
         </p>
       )}
-      {!card ? (
+      {lockedMsg ? (
+        <div className="card text-center">
+          <p className="display mb-2 text-2xl font-bold">🔒 Finish your first lesson first</p>
+          <p className="mb-5 text-ink/60">{lockedMsg}</p>
+          <Link href={`/learn/lessons?lang=${lang}`} className="btn-primary inline-block">▶ Go to my first lesson</Link>
+        </div>
+      ) : !card ? (
         <div className="card text-center">
           <p className="display mb-2 text-2xl font-bold">{done > 0 ? "🎉 Session complete!" : "Nothing due right now"}</p>
           <p className="mb-5 text-ink/60">
-            {done > 0 ? `You reviewed ${done} card${done === 1 ? "" : "s"}. Come back when the next batch is due.` : "All caught up. Try the other language or a quiz."}
+            {done > 0 ? `You reviewed ${done} card${done === 1 ? "" : "s"}. Come back when the next batch is due.` : "All caught up! Finish your next lesson to unlock new cards."}
           </p>
           <button className="btn-primary" onClick={load}>Load more cards</button>
         </div>
@@ -74,6 +86,10 @@ function Flashcards() {
             {flipped ? (
               <>
                 <span className="gloss text-2xl font-semibold text-brand">{card.english}</span>
+                {card.plural && (
+                  <span className="text-lg font-semibold text-ink/70">
+                    {card.plural === "—" ? "Plural: — (no plural, uncountable)" : <>Plural: <b className="target">{card.plural}</b></>}
+                  </span>)}
                 {card.example && <span className="target text-ink/60">{card.example}</span>}
                 {card.spoken && card.spoken !== card.word && (
                   <span className="text-sm text-ink/70">🗣 Natives say: <b className="target">{card.spoken}</b></span>)}

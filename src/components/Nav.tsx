@@ -57,8 +57,7 @@ export default function Nav() {
       items: [
         { href: "/dashboard", icon: "🏠", label: "Dashboard", sub: "Continue where you left off", tint: "bg-brand/10" },
         { href: `/learn/lessons?lang=${primaryLang}`, icon: "🛤️", label: "Lesson path", sub: "Your serial A1 → A2 journey", tint: "bg-sky-100" },
-        { href: "/learn/progress", icon: "📚", label: "Lessons progress", sub: "How many done, what's done", tint: "bg-red-100" },
-        { href: `/learn/today?lang=${primaryLang}`, icon: "📅", label: "Today's flow", sub: "Revision → lesson → speaking", tint: "bg-sky-100" },
+        { href: "/learn/progress", icon: "📚", label: "What you learned", sub: "Things you can do now", tint: "bg-red-100" },
       ],
     },
     {

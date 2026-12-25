@@ -9,7 +9,9 @@ import { cardsFor, type LangCode } from "./content";
  *    stories), merged, de-duplicated, newest first.
  *  - French: France 24 "Monde" + RFI "Monde" + Le Monde "International"
  *    + franceinfo "Monde", merged the same way.
- * Fetched server-side, cached 1 hour. If every feed is unreachable we
+ * Verified live on production 2026-12-25: all four French world feeds
+ * and both German feeds return fresh headlines. If every feed is
+ * unreachable we
  * return clearly-labelled seeded headlines with live:false — never fake
  * "live" dates. English glosses use words from the course deck.
  */
@@ -60,6 +62,7 @@ function decode(s: string): string {
     .replace(/<[^>]+>/g, " ")
     .replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">")
     .replace(/&quot;/g, '"').replace(/&#0?39;|&apos;/g, "'").replace(/&nbsp;/g, " ")
+    .replace(/&#x([0-9a-fA-F]+);/g, (_, n) => String.fromCodePoint(parseInt(n, 16)))
     .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(Number(n)))
     .replace(/\s+/g, " ").trim();
 }

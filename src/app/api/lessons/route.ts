@@ -16,7 +16,16 @@ export async function GET(req: Request) {
   return NextResponse.json({ lessons, nextLesson, languageChoice: user?.languageChoice ?? null });
 }
 
-/** POST { slug|lessonId } — mark complete (+20 XP once). */
+/**
+ * POST { slug|lessonId, score?, total? } — mark complete (+20 XP lesson,
+ * +10 XP activity, once each). PASS GATE (Dev, 2026-12-25), enforced
+ * server-side too, not just in the UI:
+ * - An activity clears only with score === total (every question ended
+ *   correct; wrong answers were retried and fixed — no skipping).
+ * - A lesson clears only after its own 24-question activity is cleared,
+ *   and only in serial order (every earlier lesson already cleared).
+ * - A bonus activity unlocks only after the lesson it sits behind.
+ */
 export async function POST(req: Request) {
   const user = await currentUser();
   if (!user) return NextResponse.json({ error: "Login required." }, { status: 401 });
@@ -25,12 +34,53 @@ export async function POST(req: Request) {
   if (!slug) return NextResponse.json({ error: "slug required." }, { status: 400 });
   await connectDb();
   const lang: LangCode = String(slug).startsWith("fr:") ? "fr" : "de";
-  const existing = await LessonProgress.findOne({ userId: user.id, slug });
-  if (!existing) {
-    await LessonProgress.create({ userId: user.id, slug, language: lang });
-    await awardXp(user.id, String(slug).includes(':act:') ? 10 : 20, lang); // lessons +20 XP, fun activities +10 XP; this language only
-  }
+  const lessons = serialLessons(lang);
   const done = new Set((await LessonProgress.distinct("slug", { userId: user.id })).filter(Boolean));
-  const nextLesson = serialLessons(lang).find((l) => !done.has(l.slug))?.slug ?? null;
-  return NextResponse.json({ ok: true, alreadyCompleted: !!existing, language: lang, nextLesson });
+  const existing = done.has(slug);
+  const locked = (msg: string) => NextResponse.json({ error: msg, locked: true }, { status: 403 });
+
+  if (!existing) {
+    const isActivity = String(slug).includes(":act:");
+    if (isActivity) {
+      const { score, total } = body;
+      if (!(typeof total === "number" && total > 0 && score === total)) {
+        return locked("Pass rule: every question must end correct. Retry the wrong ones until they are right, then finish.");
+      }
+      if (String(slug).endsWith(":act:lesson")) {
+        // Lesson activity: its lesson must be the current one (or done).
+        const lessonSlug = String(slug).replace(/:act:lesson$/, "");
+        const idx = lessons.findIndex((l) => l.slug === lessonSlug);
+        if (idx < 0) return NextResponse.json({ error: "Lesson not found." }, { status: 404 });
+        if (!lessons.slice(0, idx).every((l) => done.has(l.slug))) {
+          return locked("Locked: clear the previous lesson first.");
+        }
+      } else {
+        // Bonus activity de:act:<unitIdx>:<slot> sits after lesson 3 / 6
+        // of its unit (Pre-A1 unitIdx -1: after on-ramp lesson 3 / 6).
+        const m = String(slug).match(/:act:(-?\d+):(\d+)$/);
+        if (!m) return NextResponse.json({ error: "Activity not found." }, { status: 404 });
+        const unitIdx = Number(m[1]), slot = Number(m[2]);
+        const gateLesson = unitIdx < 0
+          ? lessons[slot === 0 ? 2 : 5]
+          : lessons.find((l) => l.slug === `${lang}:u${unitIdx + 1}:l${slot === 0 ? 3 : 6}`);
+        if (!gateLesson || !done.has(gateLesson.slug)) {
+          return locked("Locked: clear the lesson before this activity first.");
+        }
+      }
+    } else {
+      const idx = lessons.findIndex((l) => l.slug === slug);
+      if (idx < 0) return NextResponse.json({ error: "Lesson not found." }, { status: 404 });
+      if (!lessons.slice(0, idx).every((l) => done.has(l.slug))) {
+        return locked("Locked: clear the previous lesson first.");
+      }
+      if (!done.has(`${slug}:act:lesson`)) {
+        return locked("Pass rule: clear this lesson's 24-question game first — every question right, wrong ones retried.");
+      }
+    }
+    await LessonProgress.create({ userId: user.id, slug, language: lang });
+    await awardXp(user.id, isActivity ? 10 : 20, lang);
+    done.add(slug);
+  }
+  const nextLesson = lessons.find((l) => !done.has(l.slug))?.slug ?? null;
+  return NextResponse.json({ ok: true, alreadyCompleted: existing, language: lang, nextLesson });
 }

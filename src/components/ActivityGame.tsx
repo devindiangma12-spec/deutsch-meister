@@ -10,6 +10,9 @@ import type { Activity, Round } from "@/lib/activities";
  * sentence (spoken + written), its meaning, what was wrong in simple
  * words, and a Try again button. Big tap targets, "Help me" hints,
  * stars, no punishment — made to teach children the easiest way.
+ * PASS GATE (Dev, 2026-12-25): a wrong answer has NO Next button — the
+ * learner must Try again and get it right before moving on. The activity
+ * (and its lesson) clears only when every question ends correct.
  */
 type AnswerDetail = {
   correctText?: string; // target-language correct sentence/word
@@ -61,10 +64,11 @@ export default function ActivityGame({
       if (!activity.completed) {
         await fetch("/api/lessons", {
           method: "POST", headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ slug: activity.id }),
+          // Server checks the pass gate: score must equal total.
+          body: JSON.stringify({ slug: activity.id, score, total }),
         }).catch(() => {});
-        onDone(activity.id);
       }
+      onDone(activity.id);
     } else setRoundIdx(roundIdx + 1);
   }
 
@@ -105,9 +109,11 @@ export default function ActivityGame({
         <div className="rounded-3xl bg-emerald-50 px-5 py-6 text-center">
           <p className="text-4xl" aria-hidden="true">{stars || "⭐"}</p>
           <p className="font-display mt-2 text-2xl font-extrabold text-emerald-900">
-            You got {score} of {total} right!
+            All {total} right — cleared! 🎉
           </p>
-          <p className="mt-1 font-bold text-emerald-800">+10 XP 🎉 Pip is proud of you.</p>
+          <p className="mt-1 font-bold text-emerald-800">
+            {activity.completed ? "Great practice again!" : "+10 XP 🎉"} Pip is proud of you.
+          </p>
         </div>
       ) : round ? (
         <>
@@ -145,16 +151,22 @@ export default function ActivityGame({
             <p className="gloss mt-1 text-lg">It means: “{feedback.english}”</p>
           )}
           {feedback.why && <p className="mt-2 text-base font-semibold text-ink/70">💡 {feedback.why}</p>}
-          <div className="mt-4 flex flex-wrap gap-2">
-            {!feedback.ok && (
-              <button className="btn-ghost min-h-[56px] flex-1 text-lg"
-                onClick={() => { setFeedback(null); setAttempt((a) => a + 1); }}>
-                ↩️ Try again
+          <div className="mt-4">
+            {!feedback.ok ? (
+              <>
+                <p className="mb-2.5 text-center font-bold text-red-800">
+                  Fix this one first — then you can go ahead. You can do it! 💪
+                </p>
+                <button className="btn-primary min-h-[60px] w-full text-xl"
+                  onClick={() => { setFeedback(null); setAttempt((a) => a + 1); }}>
+                  ↩️ Try again
+                </button>
+              </>
+            ) : (
+              <button className="btn-primary min-h-[60px] w-full text-xl" onClick={next}>
+                {roundIdx + 1 >= total ? "Finish 🎉" : "Next ➜"}
               </button>
             )}
-            <button className="btn-primary min-h-[56px] flex-1 text-lg" onClick={next}>
-              {roundIdx + 1 >= total ? "Finish 🎉" : "Next ➜"}
-            </button>
           </div>
         </div>
       )}

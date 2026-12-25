@@ -1,7 +1,7 @@
 "use client";
 import { Suspense, useEffect, useMemo, useRef, useState } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
-import LangToggle from "@/components/LangToggle";
+import { MainLanguagePicker, GuestLanguageChip } from "@/components/LangToggle";
 import { useLanguageChoice } from "@/components/useLanguageChoice";
 import { LANG_LABEL } from "@/lib/choice";
 import { CEFR_LEVELS, SPEAKING_FOCI, speechLocale, type CefrLevel, type SpeakingFocus } from "@/lib/speaking";
@@ -38,7 +38,7 @@ const TTS_RATE: Record<CefrLevel, number> = { A1: 0.8, A2: 0.88, B1: 0.95, B2: 1
 function SpeakingInner() {
   const router = useRouter();
   const params = useSearchParams();
-  const { lang, setLang, single } = useLanguageChoice(params.get("lang") === "fr" ? "fr" : "de");
+  const { lang, ready, needsPick, isGuest, pick, reopenPicker } = useLanguageChoice(params.get("lang") === "fr" ? "fr" : "de");
   const tutor: any = (tutorData as any)[lang];
   // UI chrome is ALWAYS English (Dev's rule); only Pip's spoken
   // conversation + suggestion chips stay in the target language.
@@ -389,12 +389,14 @@ function SpeakingInner() {
     : done ? "🎉 +15 XP" : T.holdHint;
   const suggestions: string[] = aiMode ? aiSuggest : (current.suggest ?? []);
 
+  if (!ready) return <p className="py-16 text-center text-ink/50">Loading… 🦊</p>;
+  if (needsPick) return <MainLanguagePicker onPick={pick} current={isGuest ? lang : null} />;
   return (
     <div className="mx-auto max-w-2xl py-6 sm:py-10">
       <p className="eyebrow">🎙️ Voice call · {LANG_LABEL[lang].name}</p>
       <div className="mb-2 flex flex-wrap items-center justify-between gap-3">
         <h1 className="display text-3xl font-extrabold sm:text-4xl">{T.title} {LANG_LABEL[lang].flag}</h1>
-        {!single && <LangToggle lang={lang} setLang={setLang} />}
+        {isGuest && <GuestLanguageChip lang={lang} onChange={reopenPicker} />}
       </div>
       <p className="mb-4 text-sm text-ink/50">{aiLive ? T.aiLive : T.aiOff}</p>
 

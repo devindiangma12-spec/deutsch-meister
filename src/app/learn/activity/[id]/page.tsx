@@ -1,0 +1,101 @@
+"use client";
+import { Suspense, useCallback, useEffect, useState } from "react";
+import Link from "next/link";
+import { useParams } from "next/navigation";
+import { MainLanguagePicker, type Lang } from "@/components/LangToggle";
+import { useLanguageChoice } from "@/components/useLanguageChoice";
+import ActivityGame from "@/components/ActivityGame";
+import Mascot from "@/components/Mascot";
+
+/**
+ * A bonus fun activity on its OWN page (Dev, 2026-12-25) — tapping its
+ * circle on the ramp navigates here. Same pass gate as lessons: every
+ * question must end correct (wrong = retry), and it unlocks only after
+ * the lesson it sits behind is cleared.
+ */
+function ActivityInner() {
+  const params = useParams();
+  const id = decodeURIComponent(String(params.id ?? ""));
+  const actLang: Lang = id.startsWith("fr:") ? "fr" : "de";
+  const { lang, ready, needsPick, isGuest, pick } = useLanguageChoice(actLang);
+  const [activity, setActivity] = useState<any>(null);
+  const [lessons, setLessons] = useState<any[] | null>(null);
+  const [cleared, setCleared] = useState(false);
+
+  const load = useCallback(async () => {
+    const a = await (await fetch(`/api/activities?lang=${actLang}`)).json().catch(() => ({}));
+    setActivity((a.activities ?? []).find((x: any) => x.id === id) ?? null);
+    const d = await (await fetch(`/api/lessons?lang=${actLang}`)).json().catch(() => ({}));
+    setLessons(d.lessons ?? []);
+  }, [id, actLang]);
+  useEffect(() => { if (ready && !needsPick) load(); }, [load, ready, needsPick]);
+
+  if (!ready) return <p className="py-16 text-center text-ink/50">Loading your game… 🦊</p>;
+  if (needsPick) return <MainLanguagePicker onPick={pick} current={isGuest ? lang : null} />;
+  const backBtn = (
+    <Link href={`/learn/lessons?lang=${actLang}`} className="btn-ghost min-h-[52px] px-5 py-2.5 text-base">
+      ← Back to my path
+    </Link>
+  );
+  if (lang !== actLang || !lessons) {
+    return (
+      <div className="mx-auto max-w-2xl py-12 text-center">
+        <div className="card">
+          <p className="display mb-2 text-2xl font-extrabold">🦊 One main language</p>
+          <p className="mb-5 text-ink/60">This game is in your other language. Switch in Menu → Settings → Learning.</p>
+          {backBtn}
+        </div>
+      </div>
+    );
+  }
+  if (!activity) return <p className="py-16 text-center text-ink/50">Loading your game… 🦊</p>;
+
+  const m = id.match(/:act:(-?\d+):(\d+)$/);
+  const unitIdx = m ? Number(m[1]) : 0;
+  const slot = m ? Number(m[2]) : 0;
+  const gateLesson = unitIdx < 0
+    ? lessons[slot === 0 ? 2 : 5]
+    : lessons.find((l: any) => l.slug === `${actLang}:u${unitIdx + 1}:l${slot === 0 ? 3 : 6}`);
+  const locked = !activity.completed && !cleared && !(gateLesson?.completed);
+
+  return (
+    <div className="mx-auto max-w-2xl py-8 sm:py-12">
+      {backBtn}
+      <p className="eyebrow mt-6">🎮 Fun activity · +10 XP</p>
+      <h1 className="display mt-2 text-3xl font-extrabold sm:text-4xl">{activity.icon} {activity.title}</h1>
+      {locked ? (
+        <div className="card mt-6 text-center">
+          <div className="mb-2 flex justify-center">
+            <Mascot size={104} lang={actLang} mood="encourage" message="Clear the lesson first! 🐾" />
+          </div>
+          <p className="display mb-2 text-2xl font-extrabold">🔒 This game is locked</p>
+          <p className="mx-auto mb-6 max-w-md text-ink/60">
+            Clear the lesson before it first — every question right, wrong
+            answers retried. Then this game unlocks.
+          </p>
+          {gateLesson && (
+            <Link href={`/learn/lesson/${encodeURIComponent(gateLesson.slug)}`}
+              className="btn-primary inline-block min-h-[60px] px-8 py-3 text-xl">
+              ▶ Go to my lesson
+            </Link>
+          )}
+        </div>
+      ) : (
+        <div className="card mt-6">
+          <p className="mb-4 rounded-2xl bg-amber-50 px-4 py-3 font-bold text-amber-900">
+            🔒 Pass rule: every question must end right. Wrong? Try again until it is right — then you clear it!
+          </p>
+          <ActivityGame activity={activity} lang={actLang}
+            onDone={() => { setCleared(true); load(); }} />
+          {cleared && (
+            <Link href={`/learn/lessons?lang=${actLang}`}
+              className="btn-primary mt-5 block min-h-[60px] px-8 py-3 text-center text-xl">
+              Back to my path ▶
+            </Link>
+          )}
+        </div>
+      )}
+    </div>
+  );
+}
+export default function Page() { return <Suspense><ActivityInner /></Suspense>; }

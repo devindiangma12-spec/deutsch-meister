@@ -14,6 +14,8 @@ import Mascot from "@/components/Mascot";
  */
 export default function Dashboard() {
   const [data, setData] = useState<any>(null);
+  const [today, setToday] = useState<any>(null);
+  const [session, setSession] = useState(15);
   const router = useRouter();
 
   const load = useCallback(async () => {
@@ -22,6 +24,9 @@ export default function Dashboard() {
     const d = await r.json();
     if (!d.languageChoice) { router.replace("/choose-language"); return; }
     setData(d);
+    // Today's serial flow lives here now (no separate Today page).
+    fetch(`/api/daily?lang=${d.languageChoice}`)
+      .then((res) => res.json()).then(setToday).catch(() => {});
   }, [router]);
   useEffect(() => { load(); }, [load]);
 
@@ -73,8 +78,7 @@ export default function Dashboard() {
           <div><dt className="text-ink/50">Mistakes to repair</dt><dd className="font-bold">{s.mistakesOpen}</dd></div>
           <div><dt className="text-ink/50">Can-do achieved</dt><dd className="font-bold">{s.canDosAchieved} / {s.canDos.length}</dd></div>
         </dl>
-        <Link href={`/learn/today?lang=${lang}`} className="btn-ghost mt-5 w-full">Today&apos;s serial flow →</Link>
-        <div className="mt-2 grid grid-cols-3 gap-2 text-center text-sm font-semibold">
+        <div className="mt-5 grid grid-cols-3 gap-2 text-center text-sm font-semibold">
           <Link className="btn-ghost" href={`/learn/lessons?lang=${lang}`}>Lessons</Link>
           <Link className="btn-ghost" href={`/learn/flashcards?lang=${lang}`}>{s.due > 0 ? `Review ${s.due}` : "Cards"}</Link>
           <Link className="btn-ghost" href={`/learn/quiz?lang=${lang}`}>Quiz</Link>
@@ -118,6 +122,54 @@ export default function Dashboard() {
       <div className="mx-auto mt-6 grid max-w-2xl gap-5">
         {chosen.map(langPanel)}
       </div>
+
+      {/* Today, step by step — folded in from the old Today page. */}
+      {today?.flow && (
+        <div className="card mt-6">
+          <div className="flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <p className="eyebrow">☀️ Today, step by step</p>
+              <h2 className="display mt-1 text-2xl font-extrabold">Your daily flow</h2>
+            </div>
+            <div className="flex gap-2">
+              {[5, 15, 30, 60].map((m) => (
+                <button key={m} onClick={() => setSession(m)}
+                  className={`chip px-3.5 py-2 text-sm font-semibold ${session === m ? "bg-brand text-white" : "bg-ink/5"}`}>
+                  {m} min
+                </button>
+              ))}
+            </div>
+          </div>
+          <p className="mt-2 text-sm text-ink/50">
+            Same easy order every day: revision → fix mistakes → new lesson →
+            listening → speaking → wrap-up. {session}-minute session picked.
+          </p>
+          <div className="mt-4 space-y-2.5">
+            {today.flow.map((f: any) => (
+              <Link key={f.step} href={f.href}
+                className="flex min-h-[56px] items-center justify-between gap-3 rounded-2xl bg-paper px-4 py-3 ring-1 ring-ink/5 transition hover:ring-brand/30">
+                <span>
+                  <span className="mr-2 font-extrabold text-brand">{f.step}</span>
+                  <span className="font-bold">{f.name}</span>
+                  <span className="block text-sm text-ink/50">{f.detail}</span>
+                </span>
+                <span aria-hidden="true">{f.done ? "✅" : "→"}</span>
+              </Link>
+            ))}
+          </div>
+          {today.mistakes?.length > 0 && (
+            <div className="mt-4 rounded-2xl bg-red-50 px-4 py-3">
+              <p className="font-bold">🩹 Mistakes to repair</p>
+              <ul className="mt-1 space-y-1 text-sm">
+                {today.mistakes.map((m: any) => (
+                  <li key={m.id}><b className="target">{m.prompt}</b> = <span className="target">{m.expected}</span></li>
+                ))}
+              </ul>
+              <p className="mt-1.5 text-xs text-ink/50">Say each one out loud correctly three times — then it comes back in your flashcards.</p>
+            </div>
+          )}
+        </div>
+      )}
 
 
       <div className="card mt-6">
