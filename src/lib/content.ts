@@ -10,6 +10,8 @@ import curriculum from "@/data/curriculum-a1.json";
 import curriculumA2De from "@/data/curriculum-a2-de.json";
 import curriculumA2Fr from "@/data/curriculum-a2-fr.json";
 import germanPlurals from "@/data/german-plurals.json";
+import { CEFR_PATH } from "./levels";
+export { CEFR_PATH };
 
 /**
  * Versioned content served from data files (not DB seed), so production
@@ -55,7 +57,8 @@ export const cardsFor = (lang: LangCode) => ALL_CARDS.filter((c) => c.language =
 export const cardBySlug = (slug: string) => ALL_CARDS.find((c) => c.slug === slug);
 
 /** A1 units (1–8) + A2 units (9–16) in one locked serial path per language.
- *  B1/B2 units are in preparation and slot in after unit 16. */
+ *  B1/B2 coming next, structure ready (see CEFR_PATH in lib/levels):
+ *  their units slot in after unit 16, but no B1/B2 data exists yet. */
 export const CURRICULUM: any = {
   de: { preA1: (curriculum as any).de.preA1, units: [...(curriculum as any).de.units, ...(curriculumA2De as any[])] },
   fr: { preA1: (curriculum as any).fr.preA1, units: [...(curriculum as any).fr.units, ...(curriculumA2Fr as any[])] },
@@ -63,6 +66,117 @@ export const CURRICULUM: any = {
 export function curriculumFor(lang: LangCode) {
   return CURRICULUM[lang] ?? { preA1: [], units: [] };
 }
+
+/**
+ * Distinct task per lesson role (the 6 lessons of a unit must visibly
+ * differ, not repeat the same page six times):
+ *  L1 dialogue  — meet the talk, meaning check on the first lines
+ *  L2 grammar   — rule detective, choice question on the unit rule
+ *  L3 listening — rotated dialogue subset/order per unit, listen first,
+ *                 transcript hidden until revealed, meaning question
+ *  L4 words     — type-it word/grammar practice (fill / word order)
+ *  L5 mission   — speaking + writing mission: write your own sentence
+ *                 from the mission, checked against a model sentence
+ *  L6 review    — review + mistake clinic question and self-check list
+ * Everything is derived deterministically from the unit's own dialogue,
+ * grammar examples and exercises — no extra data files, A1/A2 only.
+ */
+export type RoleTask = {
+  kind: "onramp" | "dialogue" | "grammar" | "listening" | "words" | "mission" | "review";
+  icon: string; title: string; instruction: string;
+  lines?: { speaker?: string; target: string; english?: string }[];
+  orderLabel?: string;
+  question?: { prompt: string; options?: string[]; answer: string; explanation?: string; typeIt?: boolean };
+  writingPrompt?: string; model?: string; modelEnglish?: string; keywords?: string[];
+  speakPrompt?: string; checklist?: string[];
+};
+function rotated<T>(arr: T[], start: number, take: number): T[] {
+  if (!arr.length) return [];
+  return Array.from({ length: Math.min(take, arr.length) }, (_, i) => arr[(start + i) % arr.length]);
+}
+function meaningQuestion(lines: any[], focus: any, seed: number) {
+  const others = lines.filter((l) => l !== focus && l.english && l.english !== focus.english);
+  const distractors = rotated(others, seed, 2).map((l) => l.english);
+  const options = [...distractors];
+  options.splice(seed % (options.length + 1), 0, focus.english);
+  return {
+    prompt: `What does this mean? “${focus.target}”`,
+    options, answer: focus.english,
+    explanation: `“${focus.target}” = “${focus.english}”`,
+  };
+}
+export function buildRoleTask(lang: LangCode, u: any, ui: number, ri: number): RoleTask {
+  const dialogue: any[] = u.dialogue ?? [];
+  const exercises: any[] = u.exercises ?? [];
+  const langName = lang === "de" ? "German" : "French";
+  const choiceEx = exercises.filter((e) => Array.isArray(e.options) && e.options.length > 1 && e.type !== "order" && e.options.includes(e.answer));
+  const typeEx = exercises.filter((e) => !e.options || e.type === "fill" || e.type === "order");
+  const exQuestion = (pool: any[], offset: number, typeIt = false) => {
+    const e = pool.length ? pool[(ui + offset) % pool.length] : null;
+    return e ? { prompt: e.prompt, options: typeIt ? undefined : e.options,
+      answer: String(e.answer), explanation: e.explanation, typeIt } : undefined;
+  };
+  switch (ri) {
+    case 0: return {
+      kind: "dialogue", icon: "💬", title: "Meet the talk",
+      instruction: "First meet the people and the new words. Read the first lines, listen, then check what line 1 means.",
+      lines: dialogue.slice(0, 3),
+      question: dialogue[0] ? meaningQuestion(dialogue, dialogue[0], ui) : undefined,
+    };
+    case 1: return {
+      kind: "grammar", icon: "🧩", title: `Rule detective: ${u.grammar?.title ?? "the easy rule"}`,
+      instruction: "This lesson is about ONE rule. Look at the examples, find the pattern, then answer the rule question.",
+      lines: rotated(u.grammar?.examples ?? [], ui, 3),
+      question: exQuestion(choiceEx, 0),
+    };
+    case 2: {
+      // Listening variant: start point rotates per unit, so the subset
+      // and order of dialogue lines differ from unit to unit.
+      const start = dialogue.length ? (ui * 2 + 1) % dialogue.length : 0;
+      const lines = rotated(dialogue, start, 4);
+      const order = lines.map((l) => dialogue.indexOf(l) + 1).join(" → ");
+      const focus = lines[1] ?? lines[0];
+      return {
+        kind: "listening", icon: "🎧", title: "Listening challenge — ears first!",
+        instruction: "Do NOT read first. Press play, listen to the whole talk, then answer. Open the words only after you tried.",
+        lines, orderLabel: `Talk order in this unit: lines ${order}`,
+        question: focus ? { ...meaningQuestion(dialogue, focus, ui + 2),
+          prompt: "You heard the talk. What does the second line you heard mean?" } : undefined,
+      };
+    }
+    case 3: return {
+      kind: "words", icon: "🔤", title: "More words — type it yourself",
+      instruction: `Words about: ${(u.vocabThemes ?? []).join(" · ") || u.title}. No buttons this time — type the answer yourself.`,
+      lines: rotated(u.grammar?.examples ?? [], ui + 2, 2),
+      question: exQuestion(typeEx.length ? typeEx : choiceEx, 1, typeEx.length > 0),
+    };
+    case 4: {
+      const modelLine = dialogue.length ? dialogue[ui % dialogue.length] : null;
+      const model: string = modelLine?.target ?? u.grammar?.examples?.[0]?.target ?? "";
+      const keywords: string[] = [...new Set<string>(model.toLowerCase().replace(/[^\p{L}\s-]/gu, " ")
+        .split(/\s+/).filter((w) => w.length > 3))].slice(0, 6);
+      return {
+        kind: "mission", icon: "✍️", title: "Speaking + writing mission",
+        instruction: "Your real-life mission. First say it out loud, then write your own sentence — true for YOU.",
+        writingPrompt: `Mission: ${u.mission} Now write 1–3 sentences in ${langName}. Start like the model sentence, then make it true for you.`,
+        model, modelEnglish: modelLine?.english ?? u.grammar?.examples?.[0]?.english,
+        keywords, speakPrompt: u.mission,
+        checklist: ["I said it out loud first", "My sentence is true for me", "I used a word from this unit"],
+      };
+    }
+    default: return {
+      kind: "review", icon: "🏆", title: "Review + mistake clinic",
+      instruction: "Last lesson of the unit: check everything, fix one mistake, and prove the can-do.",
+      question: exQuestion(choiceEx.length ? choiceEx : exercises, 2),
+      checklist: [
+        `I can do this: ${u.canDo}`,
+        "I found and fixed one mistake",
+        "I can do the mission without reading",
+      ],
+    };
+  }
+}
+
 /** Flatten units into serial lessons: each unit = 6 lesson roles (L1-L6). */
 export function serialLessons(lang: LangCode) {
   const { preA1, units } = curriculumFor(lang);
@@ -70,6 +184,11 @@ export function serialLessons(lang: LangCode) {
     slug: `${lang}:pre:${l.slug}`, language: lang, level: "Pre-A1", unit: "Pre-A1 · Start here",
     order: i, role: "On-ramp", title: l.title, canDo: "Sounds, letters and how this course works — before Lesson 1.",
     body: l.body, examples: l.examples ?? [], practice: l.practice ?? [], kind: "pre",
+    roleIndex: i + 1,
+    task: { kind: "onramp", icon: "🌱", title: `Start here ${i + 1}: ${l.title}`,
+      instruction: "Sounds and letters first — listen, say it out loud, then play the game.",
+      lines: (l.examples ?? []).map((e: any) => ({ target: e.target, english: e.english })),
+      checklist: ["I listened to every line", "I said every line out loud"] } as RoleTask,
   }));
   (units ?? []).forEach((u: any, ui: number) => {
     const roles = [
@@ -87,6 +206,7 @@ export function serialLessons(lang: LangCode) {
         title: `${u.title} — ${role}`, canDo: u.canDo, story: u.story, mission: u.mission,
         grammar: u.grammar, dialogue: u.dialogue, exercises: u.exercises ?? [],
         vocabThemes: u.vocabThemes ?? [], subtitle: sub, kind: "unit", unitSlug: u.slug,
+        roleIndex: ri + 1, task: buildRoleTask(lang, u, ui, ri),
       });
     });
   });
@@ -103,7 +223,7 @@ export function contentCounts() {
       units: (curriculumFor(lang).units ?? []).length,
       preA1: (curriculumFor(lang).preA1 ?? []).length };
   };
-  return { de: by("de"), fr: by("fr") };
+  return { de: by("de"), fr: by("fr"), cefrPath: CEFR_PATH };
 }
 
 /**

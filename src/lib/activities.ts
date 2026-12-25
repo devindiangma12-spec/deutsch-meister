@@ -1,4 +1,5 @@
-import { cardsFor, curriculumFor, type LangCode } from "@/lib/content";
+import { cardsFor, curriculumFor, serialLessons, type LangCode } from "@/lib/content";
+import { annotateRound, injectReviews, type ReviewForm, type ReviewItem } from "@/lib/mistake-review";
 
 /**
  * Fun activities woven into the serial path (Dev, 2026-12-25): at least 30
@@ -16,16 +17,27 @@ import { cardsFor, curriculumFor, type LangCode } from "@/lib/content";
  * Dev, 2026-12-25: after answering, the learner must always know what
  * was right, what was wrong, and what they were supposed to make.
  */
-export type Round =
-  | { kind: "choice"; instruction: string; prompt: string; speak?: string; options: string[]; answer: string; why?: string; english?: string; targetText?: string }
+/** Mistake-review metadata (Dev, 2026-12-25): which item a round teaches,
+ *  in which form, and whether it is a ⭐ review of an earlier mistake.
+ *  Match/flip carry one item per pair ([target, english]; `reversed`
+ *  only flips which side is shown first). */
+export type RoundMeta = {
+  itemKey?: string; targetText?: string; english?: string;
+  form?: ReviewForm; review?: boolean; reversed?: boolean;
+  pairItems?: { targetText: string; english: string }[];
+};
+export type Round = RoundMeta & (
+  | { kind: "choice"; instruction: string; prompt: string; speak?: string; options: string[]; answer: string; why?: string }
   | { kind: "match"; instruction: string; pairs: [string, string][] }
-  | { kind: "order"; instruction: string; prompt: string; english?: string; words: string[]; answer: string; why?: string }
+  | { kind: "order"; instruction: string; prompt: string; words: string[]; answer: string; why?: string }
   | { kind: "flip"; instruction: string; pairs: [string, string][] }
   | { kind: "speak"; instruction: string; prompt: string; say: string; english: string }
-  | { kind: "type"; instruction: string; prompt: string; english?: string; answer: string; why?: string };
+  | { kind: "type"; instruction: string; prompt: string; answer: string; why?: string }
+);
 export type Activity = {
   id: string; unitIndex: number; // -1 = Pre-A1, 0..15 = units 1..16
   type: string; icon: string; title: string; trick: string; rounds: Round[];
+  lessonSlug?: string; lessonOrder?: number; // serial index — mistake-review scheduling
 };
 
 /** Deterministic shuffle so activities are stable between loads. */
@@ -223,9 +235,14 @@ export function activitiesFor(lang: LangCode): Activity[] {
         break;
       }
     }
+    const gateSlug = unitIdx < 0 ? serialLessons(lang)[slot === 0 ? 2 : 5]?.slug
+      : `${lang}:u${unitIdx + 1}:l${slot === 0 ? 3 : 6}`;
     return {
       id: `${lang}:act:${unitIdx}:${slot}`, unitIndex: unitIdx, type: t.type, icon: t.icon,
-      title: t.title, trick: TRICKS[t.type][lang], rounds: rounds.filter(Boolean),
+      title: t.title, trick: TRICKS[t.type][lang],
+      rounds: rounds.filter(Boolean).map(annotateRound),
+      lessonSlug: gateSlug,
+      lessonOrder: serialLessons(lang).findIndex((l) => l.slug === gateSlug),
     };
   }
 
@@ -250,7 +267,9 @@ export function activitiesFor(lang: LangCode): Activity[] {
  * taught material (its dialogue/examples/grammar/exercises + the serial
  * vocabulary share already reached). Role-seeded so each circle differs.
  */
-export function lessonActivityFor(lang: LangCode, lessonSlug: string): Activity | null {
+export function lessonActivityFor(
+  lang: LangCode, lessonSlug: string, reviews: ReviewItem[] = [],
+): Activity | null {
   const { preA1, units } = curriculumFor(lang);
   const words = cardsFor(lang).filter((c) => c.kind === "word");
   const a1 = words.filter((w) => w.level === "A1");
@@ -313,7 +332,7 @@ export function lessonActivityFor(lang: LangCode, lessonSlug: string): Activity 
     });
   // Matching ×2 + memory flip ×1
   rounds.push({ kind: "match", instruction: "Tap a word. Then tap its meaning.", pairs: pick(pool, 5, seed + 4).map((w) => [w.word, w.english] as [string, string]) });
-  rounds.push({ kind: "match", instruction: "Tap a meaning. Then tap the word.", pairs: pick(pool, 5, seed + 5).map((w) => [w.english, w.word] as [string, string]) });
+  rounds.push({ kind: "match", instruction: "Tap a meaning. Then tap the word.", reversed: true, pairs: pick(pool, 5, seed + 5).map((w) => [w.word, w.english] as [string, string]) });
   rounds.push({ kind: "flip", instruction: "Tap two cards. Find the matching pair.", pairs: pick(pool, 4, seed + 6).map((w) => [w.word, w.english] as [string, string]) });
   // Choosing ×4 — meaning both directions
   pick(pool, 2, seed + 7).forEach((w, i) => rounds.push({
@@ -357,10 +376,15 @@ export function lessonActivityFor(lang: LangCode, lessonSlug: string): Activity 
       options: lang === "de" ? ["der", "die", "das"] : ["le", "la"], answer: a!.article,
       why: `It is “${w.word}”. Learn the little word and the noun together, like one word.` });
   }
+  const base = seeded(rounds, seed).slice(0, 24).map(annotateRound);
   return {
     id: `${lessonSlug}:act:lesson`, unitIndex: unitIdx, type: "lesson-activity",
     icon: "🎮", title: `Activity — ${title}`,
     trick: TRICKS["article-race"][lang],
-    rounds: seeded(rounds, seed).slice(0, 24),
+    // Mistake review (Dev, 2026-12-25): up to 3 due items from earlier
+    // lessons, varied form, replacing rounds — total stays 24.
+    rounds: injectReviews(base, reviews, lang, seed),
+    lessonSlug,
+    lessonOrder: serialLessons(lang).findIndex((l) => l.slug === lessonSlug),
   };
 }

@@ -1,6 +1,7 @@
 "use client";
 import { useCallback, useEffect, useState, Suspense } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
+import Link from "next/link";
 import { MainLanguagePicker, GuestLanguageChip, type Lang } from "@/components/LangToggle";
 import { useLanguageChoice } from "@/components/useLanguageChoice";
 import Mascot from "@/components/Mascot";
@@ -79,6 +80,19 @@ function LessonsInner() {
           <div className="progress"><div style={{ width: `${lessons.length ? Math.round((doneCount / lessons.length) * 100) : 0}%` }} /></div>
         </div>
       </div>
+      <Link href={`/learn/mock?lang=${lang}`}
+        className="card card-hover mb-2 flex items-center gap-4 bg-amber-50 ring-2 ring-amber-200">
+        <span className="text-4xl" aria-hidden="true">🏆</span>
+        <span className="min-w-0 flex-1">
+          <span className="display block text-xl font-extrabold">Mock exam — A1 + A2</span>
+          <span className="block font-semibold text-ink/60">
+            Full timed practice paper: listening, reading, writing, speaking.
+            {lang === "de" ? " Goethe-style, pass 60/100." : " DELF-style, pass 50/100, min 5/25 each part."}
+            {" "}Practice only, not official.
+          </span>
+        </span>
+        <span className="font-display text-2xl font-extrabold text-brand" aria-hidden="true">→</span>
+      </Link>
       <div className="path-wrap">
         <div className="path-route" aria-hidden="true" />
         {lessons.map((l, idx) => {
@@ -166,6 +180,13 @@ function LessonsInner() {
                 </div>
               ))}
           </div>); })}
+      </div>
+      <div className="card mt-12 text-center ring-2 ring-dashed ring-ink/15">
+        <p className="display text-2xl font-extrabold">🔜 B1 / B2 coming next</p>
+        <p className="mx-auto mt-1 max-w-md font-semibold text-ink/60">
+          Structure ready — B1 and B2 units will join this path after A2.
+          No B1/B2 lessons yet, so finish A1 + A2 first. 🦊
+        </p>
       </div>
       <div className="mt-12 flex justify-center">
         <Mascot size={110} lang={lang} mood={nextLesson ? "encourage" : "celebrate"}

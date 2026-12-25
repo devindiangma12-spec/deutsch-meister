@@ -2,6 +2,11 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import Mascot, { Confetti, type MascotMood } from "@/components/Mascot";
 import type { Activity, Round } from "@/lib/activities";
+import {
+  dueGuestItems, injectReviews, itemKeyFor, recordGuestAttempt,
+  type Attempt, type ReviewForm,
+} from "@/lib/mistake-review";
+import { speakText } from "@/lib/tts";
 
 /**
  * Child-simple activity player (Dev, 2026-12-25): ONE clear job per
@@ -13,6 +18,11 @@ import type { Activity, Round } from "@/lib/activities";
  * PASS GATE (Dev, 2026-12-25): a wrong answer has NO Next button — the
  * learner must Try again and get it right before moving on. The activity
  * (and its lesson) clears only when every question ends correct.
+ * MISTAKE REVIEW (Dev, 2026-12-25): every round's first wrong/right is
+ * recorded per item (POST /api/mistakes; guests: localStorage, same
+ * logic). A mistaked item returns 1–2 times in a later, different
+ * lesson in a varied form (⭐ Review rounds replace some of the 24 —
+ * server injects for logged-in learners, guests inject here on mount).
  */
 type AnswerDetail = {
   correctText?: string; // target-language correct sentence/word
@@ -35,19 +45,48 @@ export default function ActivityGame({
   const [feedback, setFeedback] = useState<({ ok: boolean } & AnswerDetail) | null>(null);
   const [finished, setFinished] = useState(false);
   const [showTrick, setShowTrick] = useState(false);
-  const round: Round | undefined = activity.rounds[roundIdx];
-  const total = activity.rounds.length;
+  const [rounds, setRounds] = useState<Round[]>(activity.rounds);
+  const round: Round | undefined = rounds[roundIdx];
+  const total = rounds.length;
+  const recorded = useRef<Set<string>>(new Set());
+
+  // Guest mistake-review: no server injection happened (no ⭐ rounds and
+  // this is a lesson game), so inject due localStorage items the same
+  // way — up to 3 rounds replaced, total stays 24.
+  useEffect(() => {
+    if (activity.type !== "lesson-activity" || activity.lessonOrder === undefined) return;
+    if (activity.rounds.some((r) => r.review)) return;
+    const due = dueGuestItems(lang, activity.lessonOrder);
+    if (due.length) setRounds(injectReviews(activity.rounds, due, lang, activity.lessonOrder * 97 + 13));
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [activity.id]);
+
+  /** Record one item attempt once per round (first wrong, first right). */
+  function recordItem(targetText: string, english: string | undefined, form: ReviewForm, ok: boolean, isReview = false) {
+    if (activity.lessonOrder === undefined || !targetText) return;
+    const dedupe = `${roundIdx}:${itemKeyFor(targetText)}:${ok}`;
+    if (recorded.current.has(dedupe)) return;
+    recorded.current.add(dedupe);
+    const attempt: Attempt = { targetText, english, form, ok, lessonOrder: activity.lessonOrder, isReview };
+    fetch("/api/mistakes", {
+      method: "POST", headers: { "Content-Type": "application/json" }, keepalive: true,
+      body: JSON.stringify({ lang, lessonSlug: activity.lessonSlug, ...attempt }),
+    }).then((r) => { if (!r.ok) recordGuestAttempt(lang, attempt); })
+      .catch(() => recordGuestAttempt(lang, attempt));
+  }
 
   function speak(text?: string, slow = false) {
     if (!text) return;
-    const u = new SpeechSynthesisUtterance(text);
-    u.lang = lang === "de" ? "de-DE" : "fr-FR";
-    u.rate = slow ? 0.6 : 0.85;
-    speechSynthesis.cancel();
-    speechSynthesis.speak(u);
+    // slow=true is the extra-slow "listen again" help; the app-wide
+    // Slow/Normal toggle applies on top of the normal rate.
+    speakText(text, lang, { rate: 0.85, extraSlow: slow });
   }
 
   function answer(ok: boolean, detail: AnswerDetail = {}) {
+    // Match/flip record per pair instead (round has no single item).
+    if (round?.targetText && round.form) {
+      recordItem(round.targetText, round.english, round.form, ok, !!round.review);
+    }
     if (ok && !scoredRounds.current.has(roundIdx)) {
       scoredRounds.current.add(roundIdx);
       setScore((s) => s + 1);
@@ -118,11 +157,18 @@ export default function ActivityGame({
       ) : round ? (
         <>
           {/* The ONE job, in simple English */}
+          {round.review && (
+            <p className="mb-2 text-center">
+              <span className="rounded-full bg-amber-100 px-4 py-1.5 font-display text-base font-extrabold text-amber-900">
+                ⭐ Review — you know this!
+              </span>
+            </p>
+          )}
           <p className="mb-3 rounded-2xl bg-bleu/10 px-4 py-3 text-center font-display text-lg font-extrabold leading-snug">
             👉 {round.instruction}
           </p>
           <RoundPlayer key={`${roundIdx}-${attempt}`} round={round} lang={lang}
-            speak={speak} answer={answer} locked={!!feedback} />
+            speak={speak} answer={answer} locked={!!feedback} recordItem={recordItem} />
         </>
       ) : null}
 
@@ -191,14 +237,15 @@ function HelpButton({ hint, onHelp }: { hint: string; onHelp?: () => void }) {
   );
 }
 
-function RoundPlayer({ round, lang, speak, answer, locked }: {
+function RoundPlayer({ round, lang, speak, answer, locked, recordItem }: {
   round: Round; lang: "de" | "fr";
   speak: (t?: string, slow?: boolean) => void;
   answer: (ok: boolean, d?: AnswerDetail) => void; locked: boolean;
+  recordItem: (targetText: string, english: string | undefined, form: ReviewForm, ok: boolean) => void;
 }) {
   if (round.kind === "choice") return <ChoiceRound round={round} speak={speak} answer={answer} locked={locked} />;
-  if (round.kind === "match") return <MatchRound round={round} answer={answer} />;
-  if (round.kind === "flip") return <FlipRound round={round} answer={answer} />;
+  if (round.kind === "match") return <MatchRound round={round} answer={answer} recordItem={recordItem} />;
+  if (round.kind === "flip") return <FlipRound round={round} answer={answer} recordItem={recordItem} />;
   if (round.kind === "speak") return <SpeakRound round={round} lang={lang} speak={speak} answer={answer} locked={locked} />;
   if (round.kind === "type") return <TypeRound round={round} answer={answer} locked={locked} />;
   return <OrderRound round={round} speak={speak} answer={answer} locked={locked} />;
@@ -249,9 +296,12 @@ function ChoiceRound({ round, speak, answer, locked }: any) {
   );
 }
 
-function MatchRound({ round, answer }: any) {
-  const left = useMemo(() => round.pairs.map((p: any) => p[0]), [round]);
-  const right = useMemo(() => [...round.pairs.map((p: any) => p[1])].sort(() => 0.5 - Math.random()), [round]);
+function MatchRound({ round, answer, recordItem }: any) {
+  // Pairs are stored [target, english]; reversed shows meaning first.
+  const leftOf = (p: any) => (round.reversed ? p[1] : p[0]);
+  const rightOf = (p: any) => (round.reversed ? p[0] : p[1]);
+  const left = useMemo(() => round.pairs.map(leftOf), [round]); // eslint-disable-line
+  const right = useMemo(() => [...round.pairs.map(rightOf)].sort(() => 0.5 - Math.random()), [round]); // eslint-disable-line
   const [sel, setSel] = useState<string | null>(null);
   const [donePairs, setDonePairs] = useState<Set<string>>(new Set());
   const [wrong, setWrong] = useState<string | null>(null);
@@ -259,13 +309,16 @@ function MatchRound({ round, answer }: any) {
   const mistakes = useRef(0);
   function tapRight(r: string) {
     if (!sel || donePairs.has(r)) return;
-    const pair = round.pairs.find((p: any) => p[0] === sel);
-    if (pair && pair[1] === r) {
+    const pair = round.pairs.find((p: any) => leftOf(p) === sel);
+    if (pair && rightOf(pair) === r) {
       const next = new Set(donePairs); next.add(r); setDonePairs(next); setSel(null);
-      if (next.size === round.pairs.length)
+      if (next.size === round.pairs.length) {
+        (round.pairItems ?? []).forEach((it: any) => recordItem(it.targetText, it.english, "choice", true));
         answer(true, { why: `All ${round.pairs.length} pairs found${mistakes.current ? ` — and you fixed your mistakes. That is learning!` : " — perfect!"}` });
+      }
     } else {
       mistakes.current += 1; setWrong(r);
+      if (pair) recordItem(pair[0], pair[1], "choice", false); // this item returns in a later lesson
       setTimeout(() => setWrong(null), 700);
     }
   }
@@ -278,7 +331,7 @@ function MatchRound({ round, answer }: any) {
       <div className="grid grid-cols-2 gap-3">
         <div className="space-y-2.5">
           {left.map((l: string) => {
-            const isDone = round.pairs.some((p: any) => p[0] === l && donePairs.has(p[1]));
+            const isDone = round.pairs.some((p: any) => leftOf(p) === l && donePairs.has(rightOf(p)));
             return (
               <button key={l} disabled={isDone} onClick={() => setSel(l)}
                 className={`target block min-h-[60px] w-full rounded-3xl px-4 py-3 text-left text-lg font-bold transition ${
@@ -306,14 +359,14 @@ function MatchRound({ round, answer }: any) {
       </div>
       <HelpButton hint="Look! Pip shows you one pair. Tap those two!"
         onHelp={() => {
-          const open = round.pairs.find((p: any) => !donePairs.has(p[1]));
-          if (open) { setFlash(open[0]); setTimeout(() => setFlash(open[1]), 600); setTimeout(() => setFlash(null), 2200); }
+          const open = round.pairs.find((p: any) => !donePairs.has(rightOf(p)));
+          if (open) { setFlash(leftOf(open)); setTimeout(() => setFlash(rightOf(open)), 600); setTimeout(() => setFlash(null), 2200); }
         }} />
     </div>
   );
 }
 
-function FlipRound({ round, answer }: any) {
+function FlipRound({ round, answer, recordItem }: any) {
   const cards = useMemo(() => {
     const all = round.pairs.flatMap((p: any, i: number) => [
       { id: `a${i}`, text: p[0], pair: i }, { id: `b${i}`, text: p[1], pair: i },
@@ -331,10 +384,14 @@ function FlipRound({ round, answer }: any) {
       const [a, b] = next.map((id) => cards.find((c: any) => c.id === id));
       if (a.pair === b.pair) {
         const m = new Set(matched); m.add(a.pair); setMatched(m); setOpen([]);
-        if (m.size === round.pairs.length)
+        if (m.size === round.pairs.length) {
+          (round.pairItems ?? []).forEach((it: any) => recordItem(it.targetText, it.english, "choice", true));
           answer(true, { why: `All ${round.pairs.length} pairs found. Great memory!` });
+        }
       } else {
         mistakes.current += 1;
+        const it = round.pairItems?.[a.pair];
+        if (it) recordItem(it.targetText, it.english, "choice", false);
         setTimeout(() => setOpen([]), 1000);
       }
     }

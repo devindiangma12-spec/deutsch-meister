@@ -4,6 +4,7 @@ import { useRouter, useSearchParams } from "next/navigation";
 import { MainLanguagePicker, GuestLanguageChip } from "@/components/LangToggle";
 import Link from "next/link";
 import { useLanguageChoice } from "@/components/useLanguageChoice";
+import { speakText } from "@/lib/tts";
 
 function Flashcards() {
   const router = useRouter();
@@ -39,9 +40,7 @@ function Flashcards() {
   }
 
   function speak(text: string) {
-    const u = new SpeechSynthesisUtterance(text);
-    u.lang = lang === "de" ? "de-DE" : "fr-FR";
-    speechSynthesis.speak(u);
+    speakText(text, lang, { rate: 0.9 });
   }
 
   const card = cards[i];

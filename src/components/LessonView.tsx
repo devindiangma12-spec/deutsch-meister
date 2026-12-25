@@ -2,6 +2,7 @@
 import { useState } from "react";
 import type { Lang } from "@/components/LangToggle";
 import ActivityGame from "@/components/ActivityGame";
+import { speakText } from "@/lib/tts";
 
 /**
  * One lesson on its OWN page (Dev, 2026-12-25): line by line
@@ -29,11 +30,7 @@ function LineCard({ target, english, lang, note }: { target: string; english?: s
         {english && <p className="gloss mt-0.5 text-lg">“{english}”</p>}
         {note && <p className="mt-0.5 text-sm font-semibold text-ink/50">{note}</p>}
       </div>
-      <button aria-label={`Listen: ${target}`} onClick={() => {
-        const u = new SpeechSynthesisUtterance(target);
-        u.lang = lang === "de" ? "de-DE" : "fr-FR"; u.rate = 0.8;
-        speechSynthesis.cancel(); speechSynthesis.speak(u);
-      }} className="flex h-14 w-14 shrink-0 items-center justify-center rounded-full bg-bleu/15 text-2xl transition hover:bg-bleu/25 active:scale-95">
+      <button aria-label={`Listen: ${target}`} onClick={() => speakText(target, lang, { rate: 0.8 })} className="flex h-14 w-14 shrink-0 items-center justify-center rounded-full bg-bleu/15 text-2xl transition hover:bg-bleu/25 active:scale-95">
         🔊
       </button>
     </div>
@@ -41,9 +38,164 @@ function LineCard({ target, english, lang, note }: { target: string; english?: s
 }
 function Speak({ text, lang }: { text: string; lang: Lang }) {
   if (!text) return null;
-  return <button aria-label="Listen" className="ml-2 text-brand" onClick={() => {
-    const u = new SpeechSynthesisUtterance(text); u.lang = lang === "de" ? "de-DE" : "fr-FR"; u.rate = 0.85;
-    speechSynthesis.speak(u); }}>🔊</button>;
+  return <button aria-label="Listen" className="ml-2 text-brand" onClick={() => speakText(text, lang, { rate: 0.85 })}>🔊</button>;
+}
+
+/** Loose compare for typed answers: case, accents and punctuation don't
+ *  block a child who knows the word (ä = a, é = e, ß = ss). */
+function normAnswer(v: string) {
+  return v.toLowerCase().replace(/ß/g, "ss").normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9 ]/g, " ")
+    .replace(/\s+/g, " ").trim();
+}
+
+/**
+ * The distinct task for THIS lesson role (content.ts buildRoleTask):
+ * L1 dialogue · L2 grammar · L3 listening (ears first, words hidden) ·
+ * L4 type-it words · L5 speaking+writing mission · L6 review clinic.
+ * Practice only — the 24-question game below still clears the lesson.
+ */
+function RoleTaskCard({ task, lang }: { task: any; lang: Lang }) {
+  const [picked, setPicked] = useState<string | null>(null);
+  const [typed, setTyped] = useState("");
+  const [typedChecked, setTypedChecked] = useState<boolean | null>(null);
+  const [showWords, setShowWords] = useState(task.kind !== "listening");
+  const [sentence, setSentence] = useState("");
+  const [sentenceMsg, setSentenceMsg] = useState<string | null>(null);
+  const [checks, setChecks] = useState<boolean[]>([]);
+  if (!task) return null;
+  const q = task.question;
+  const playAll = () => {
+    (task.lines ?? []).forEach((l: any, i: number) =>
+      speakText(l.target, lang, { rate: 0.85, cancel: i === 0 }));
+  };
+  const checkSentence = () => {
+    const words = normAnswer(sentence).split(" ").filter(Boolean);
+    const used = (task.keywords ?? []).filter((k: string) =>
+      words.includes(normAnswer(k)));
+    setSentenceMsg(words.length < 3
+      ? "✏️ Write a little more — 3 words or more. Copy the model start, then make it yours!"
+      : used.length > 0
+        ? `✅ Good writing! You used “${used[0]}” from this unit. Now say your sentence out loud!`
+        : "💡 Good try! Use one word from the model sentence below, then check again.");
+  };
+  return (
+    <section aria-label={task.title} className="mt-7 rounded-3xl bg-bleu/10 p-4 ring-2 ring-bleu/25 sm:p-5">
+      <p className="font-display text-2xl font-extrabold">{task.icon} {task.title}</p>
+      <p className="mt-1 text-base font-semibold text-ink/65">{task.instruction}</p>
+      {task.orderLabel && <p className="mt-1 text-sm font-bold text-ink/45">{task.orderLabel}</p>}
+
+      {task.lines?.length > 0 && (
+        <div className="mt-4 space-y-2.5">
+          {task.kind === "listening" && (
+            <div className="flex flex-wrap gap-2.5">
+              <button className="btn-bleu min-h-[56px] px-6 text-lg" onClick={playAll}>
+                ▶️ Play the whole talk
+              </button>
+              <button className="btn-ghost min-h-[56px] px-5 text-base"
+                onClick={() => setShowWords((v: boolean) => !v)}>
+                {showWords ? "🙈 Hide the words" : "👀 Show the words (after listening!)"}
+              </button>
+            </div>
+          )}
+          {task.lines.map((l: any, i: number) => (
+            <div key={i} className="rounded-3xl bg-white px-5 py-3.5 shadow ring-2 ring-ink/5">
+              {l.speaker && <p className="text-sm font-extrabold uppercase tracking-wide text-ink/45">{l.speaker}</p>}
+              {showWords ? (
+                <>
+                  <p className="target text-xl leading-snug">{l.target}<Speak text={l.target} lang={lang} /></p>
+                  {l.english && <p className="gloss">“{l.english}”</p>}
+                </>
+              ) : (
+                <p className="text-lg font-bold text-ink/45">
+                  🎧 Line {i + 1} — listen!
+                  <button aria-label={`Listen to line ${i + 1}`} className="ml-2 text-brand"
+                    onClick={() => speakText(l.target, lang, { rate: 0.85 })}>🔊</button>
+                </p>
+              )}
+            </div>
+          ))}
+        </div>
+      )}
+
+      {q && (
+        <div className="mt-4 rounded-3xl bg-white px-5 py-4 shadow ring-2 ring-ink/5">
+          <p className="text-lg font-bold">👉 {q.prompt}</p>
+          {q.options?.length > 0 ? (
+            <div className="mt-3 grid gap-2.5 sm:grid-cols-2">
+              {q.options.map((o: string) => (
+                <button key={o} onClick={() => setPicked(o)}
+                  className={`min-h-[56px] rounded-3xl px-4 py-3 text-left text-lg font-bold transition ${
+                    picked === o ? (o === q.answer ? "bg-green-500 text-white" : "bg-red-500 text-white")
+                    : picked && o === q.answer ? "bg-green-200 text-green-900 ring-4 ring-green-400"
+                    : "bg-paper ring-2 ring-ink/10 hover:ring-bleu/50"}`}>
+                  {o}{picked && o === q.answer ? " ✅" : picked === o ? " ❌" : ""}
+                </button>
+              ))}
+            </div>
+          ) : (
+            <div className="mt-3 flex flex-wrap gap-2.5">
+              <input className="input min-h-[56px] flex-1 text-lg font-bold" value={typed}
+                placeholder="Type your answer here…"
+                onChange={(e) => { setTyped(e.target.value); setTypedChecked(null); }} />
+              <button className="btn-primary min-h-[56px] px-6 text-lg"
+                onClick={() => setTypedChecked(normAnswer(typed) === normAnswer(q.answer))}>
+                Check ✓
+              </button>
+            </div>
+          )}
+          {(picked || typedChecked !== null) && (
+            <div role="status" className={`mt-3 rounded-2xl px-4 py-3 ${
+              (picked ? picked === q.answer : typedChecked) ? "bg-emerald-100" : "bg-red-100"}`}>
+              <p className="font-display text-lg font-extrabold">
+                {(picked ? picked === q.answer : typedChecked)
+                  ? "✅ Correct! Great job!" : "❌ Not quite. Good try!"}
+              </p>
+              {!(picked ? picked === q.answer : typedChecked) && (
+                <p className="mt-1">Right answer: <span className="target">{q.answer}</span>
+                  <Speak text={String(q.answer)} lang={lang} /></p>
+              )}
+              {q.explanation && <p className="mt-1 font-semibold text-ink/70">💡 {q.explanation}</p>}
+            </div>
+          )}
+        </div>
+      )}
+
+      {task.writingPrompt && (
+        <div className="mt-4 rounded-3xl bg-white px-5 py-4 shadow ring-2 ring-ink/5">
+          <p className="text-lg font-bold">🗣️ First say it out loud. Then write it:</p>
+          <p className="mt-1 font-semibold text-ink/65">{task.writingPrompt}</p>
+          {task.model && (
+            <p className="mt-3 rounded-2xl bg-paper px-4 py-3">
+              <span className="text-sm font-extrabold uppercase tracking-wide text-ink/45">Model sentence </span>
+              <span className="target text-xl">{task.model}</span>
+              <Speak text={task.model} lang={lang} />
+              {task.modelEnglish && <span className="gloss block">“{task.modelEnglish}”</span>}
+            </p>
+          )}
+          <textarea className="input mt-3 min-h-[88px] w-full text-lg font-bold" value={sentence}
+            placeholder={lang === "de" ? "Schreib hier deinen Satz…" : "Écris ta phrase ici…"}
+            onChange={(e) => { setSentence(e.target.value); setSentenceMsg(null); }} />
+          <button className="btn-primary mt-3 min-h-[56px] px-6 text-lg" onClick={checkSentence}>
+            Check my sentence ✓
+          </button>
+          {sentenceMsg && <p role="status" className="mt-3 rounded-2xl bg-paper px-4 py-3 font-bold">{sentenceMsg}</p>}
+        </div>
+      )}
+
+      {task.checklist?.length > 0 && (
+        <div className="mt-4 space-y-2">
+          {task.checklist.map((c: string, i: number) => (
+            <label key={i} className="flex cursor-pointer items-center gap-3 rounded-3xl bg-white px-5 py-3.5 font-bold shadow ring-2 ring-ink/5">
+              <input type="checkbox" className="h-6 w-6 shrink-0" checked={!!checks[i]}
+                onChange={(e) => { const n = [...checks]; n[i] = e.target.checked; setChecks(n); }} />
+              <span className={checks[i] ? "text-emerald-700" : ""}>{checks[i] ? "✅ " : ""}{c}</span>
+            </label>
+          ))}
+        </div>
+      )}
+    </section>
+  );
 }
 
 export default function LessonView({ lesson, lang, activity, cleared, onCleared }: {
@@ -63,6 +215,12 @@ export default function LessonView({ lesson, lang, activity, cleared, onCleared 
   </p>
   {lesson.story && (
     <p className="mt-3 rounded-3xl bg-paper px-5 py-3.5 text-lg font-semibold">📖 {lesson.story}</p>
+  )}
+  {lesson.task && (
+    <p className="mt-3 rounded-3xl bg-bleu/10 px-5 py-3.5 text-lg font-bold ring-2 ring-bleu/25">
+      {lesson.task.icon} Lesson {lesson.roleIndex ?? ""} task: {lesson.task.title}
+      <span className="block text-base font-semibold text-ink/60">{lesson.task.instruction}</span>
+    </p>
   )}
 
   {/* STEP 1 — Look: new words, one line each */}
@@ -204,6 +362,9 @@ export default function LessonView({ lesson, lang, activity, cleared, onCleared 
       🎯 Real-life mission: {lesson.mission}
     </p>
   )}
+
+  {/* Distinct task for this lesson role (L1–L6 all differ) */}
+  {lesson.task && <RoleTaskCard task={lesson.task} lang={lang} />}
 
   {/* Final step — Play the game */}
   <div className="mt-7 rounded-3xl border-4 border-dashed border-brand/30 bg-paper p-4 sm:p-5">

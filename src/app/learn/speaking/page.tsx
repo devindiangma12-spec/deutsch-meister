@@ -7,6 +7,8 @@ import { LANG_LABEL } from "@/lib/choice";
 import { CEFR_LEVELS, SPEAKING_FOCI, speechLocale, type CefrLevel, type SpeakingFocus } from "@/lib/speaking";
 import tutorData from "@/data/tutor.json";
 import Mascot, { Confetti, type MascotMood } from "@/components/Mascot";
+import { speakText } from "@/lib/tts";
+import TtsSpeedToggle from "@/components/TtsSpeedToggle";
 
 /**
  * Speaking = a VOICE CALL with Pip (Dev, 2026-12-25), not a chat.
@@ -34,6 +36,53 @@ function norm(s: string) {
     .replace(/[^a-z0-9' ]/g, " ").replace(/\s+/g, " ").trim();
 }
 const TTS_RATE: Record<CefrLevel, number> = { A1: 0.8, A2: 0.88, B1: 0.95, B2: 1.0, C1: 1.05, C2: 1.1 };
+
+/**
+ * Pronunciation stars after a speaking turn (child-simple, English labels).
+ * Shadowing: word-by-word overlap between what was heard and the target
+ * sentence. Free talk: a gentle accuracy guess (Pip understood you, minus
+ * a star for a correction / pronunciation tip). It is a friendly estimate
+ * from the transcript — the UI says so; it is NOT an exam mark.
+ */
+type Score = { stars: number; percent: number | null; label: string; detail: string; practise: string[] };
+const STAR_LABEL = ["", "Good start! Listen once more 🌱", "Nice try! Listen and try again 💪",
+  "Good speaking! Keep going 😊", "Great speaking! 🌟", "Amazing! You sound like Pip! 🎉"];
+function wordsOf(s: string) { return norm(s).split(" ").filter(Boolean); }
+/** Multiset overlap: how many target words were heard, and which were missed. */
+function overlap(heard: string, target: string) {
+  const heardWords = wordsOf(heard);
+  const targetWords = wordsOf(target);
+  const pool = [...heardWords];
+  const missed: string[] = [];
+  let hit = 0;
+  for (const w of targetWords) {
+    const i = pool.indexOf(w);
+    if (i >= 0) { pool.splice(i, 1); hit++; } else missed.push(w);
+  }
+  const recall = targetWords.length ? hit / targetWords.length : 0;
+  const precision = heardWords.length ? hit / heardWords.length : 0;
+  const f1 = recall + precision ? (2 * recall * precision) / (recall + precision) : 0;
+  return { hit, total: targetWords.length, missed, f1 };
+}
+function shadowScore(heard: string, target: string): Score {
+  const o = overlap(heard, target);
+  const stars = o.f1 >= 0.9 ? 5 : o.f1 >= 0.75 ? 4 : o.f1 >= 0.55 ? 3 : o.f1 >= 0.35 ? 2 : 1;
+  return { stars, percent: Math.round(o.f1 * 100), label: STAR_LABEL[stars],
+    detail: `You said ${o.hit} of ${o.total} words right.`,
+    practise: [...new Set(o.missed)].slice(0, 5) };
+}
+function freeTalkScore(heard: string, interpreted: string, correction: string, pronunciation: string): Score {
+  let stars = 5;
+  if (correction) stars -= 1;
+  if (pronunciation) stars -= 1;
+  // Pip had to guess a lot of what was meant -> one star less, gently.
+  if (interpreted && overlap(heard, interpreted).f1 < 0.5) stars -= 1;
+  if (wordsOf(heard).length <= 2) stars = Math.min(stars, 4); // short answer, still good
+  stars = Math.max(2, stars); // free talk is brave — never below 2 stars
+  return { stars, percent: null, label: STAR_LABEL[stars],
+    detail: correction || pronunciation ? "Pip understood you! One small thing to polish below." : "Pip understood you clearly!",
+    practise: [] };
+}
 
 function SpeakingInner() {
   const router = useRouter();
@@ -92,6 +141,7 @@ function SpeakingInner() {
   const [summary, setSummary] = useState<Summary | null>(null);
   const [corrections, setCorrections] = useState<string[]>([]);
   const [chunksSeen, setChunksSeen] = useState<string[]>([]);
+  const [score, setScore] = useState<Score | null>(null);
 
   const recRef = useRef<any>(null);
   const finalRef = useRef("");
@@ -112,20 +162,14 @@ function SpeakingInner() {
 
   /* ---------- Pip speaks (TTS, German/French voice, mouth animated) ---------- */
   function speak(text: string, after?: () => void) {
-    if (!text || typeof window === "undefined" || !("speechSynthesis" in window)) { after?.(); return; }
-    const clean = text.replace(/[🎉✅👍💡✏️🔊💬🪞🦊🤖🎤🔒🏁👋]/gu, "").trim();
+    const clean = (text || "").replace(/[🎉✅👍💡✏️🔊💬🪞🦊🤖🎤🔒🏁👋]/gu, "").trim();
     if (!clean) { after?.(); return; }
-    const u = new SpeechSynthesisUtterance(clean);
-    const locale = speechLocale(lang);
-    u.lang = locale;
-    u.rate = TTS_RATE[level];
-    const voice = speechSynthesis.getVoices().find((v) => v.lang?.toLowerCase().startsWith(locale.slice(0, 2)));
-    if (voice) u.voice = voice;
-    u.onstart = () => setCall("speaking");
-    u.onend = () => { setCall((c) => (c === "speaking" ? "idle" : c)); after?.(); };
-    u.onerror = () => { setCall((c) => (c === "speaking" ? "idle" : c)); after?.(); };
-    speechSynthesis.cancel();
-    speechSynthesis.speak(u);
+    // Shared helper: most natural de-DE/fr-FR voice + saved Slow/Normal speed.
+    speakText(clean, speechLocale(lang), {
+      rate: TTS_RATE[level],
+      onStart: () => setCall("speaking"),
+      onEnd: () => { setCall((c) => (c === "speaking" ? "idle" : c)); after?.(); },
+    });
   }
   function pipSays(text: string, after?: () => void) {
     setSubtitle(text);
@@ -135,14 +179,14 @@ function SpeakingInner() {
   function start(id: string, greet = true) {
     const sc = tutor.scenarios.find((s: any) => s.id === id) ?? tutor.scenarios[0];
     setScenarioId(id); setStep(0); setMisses(0); setDone(false); setInput("");
-    setSummary(null); setCorrections([]); setChunksSeen([]); setShadow(""); setCorrection("");
+    setSummary(null); setCorrections([]); setChunksSeen([]); setShadow(""); setCorrection(""); setScore(null);
     setMsgs([{ from: "bot", text: sc.steps[0].bot }]);
     setSubtitle(sc.steps[0].bot);
     if (greet) speak(sc.steps[0].bot);
   }
   function startAi(mode: string) {
     setAiMode(true); setScenarioId(mode); setDone(false); setAiTurns(0); setInput("");
-    setSummary(null); setCorrections([]); setChunksSeen([]); setShadow(""); setCorrection("");
+    setSummary(null); setCorrections([]); setChunksSeen([]); setShadow(""); setCorrection(""); setScore(null);
     const opener = mode === "free"
       ? (lang === "de" ? "Hallo! Ich bin Pip. Worüber möchtest du heute sprechen?" : "Salut ! Je suis Pip. De quoi veux-tu parler aujourd'hui ?")
       : (tutor.scenarios.find((s: any) => s.id === mode)?.steps[0].bot ?? "");
@@ -180,6 +224,7 @@ function SpeakingInner() {
   async function replyAi(raw: string, viaVoice: boolean) {
     const text = raw.trim();
     if (!text || callRef.current === "thinking") return;
+    const shadowTarget = focus === "shadowing" ? shadow : ""; // sentence to repeat, before it is replaced
     setInput(""); setCall("thinking"); setCorrection("");
     const history = msgs.filter((m) => m.from !== "tip").map((m) => ({ role: m.from, text: m.interpreted ?? m.text }));
     setMsgs((m) => [...m, { from: "you", text, heard: viaVoice ? text : undefined }]);
@@ -209,6 +254,11 @@ function SpeakingInner() {
       ]);
       setAiSuggest(d.suggestions ?? []);
       setAiTurns((t) => t + 1);
+      if (viaVoice) {
+        setScore(shadowTarget
+          ? shadowScore(text, shadowTarget)
+          : freeTalkScore(text, d.interpreted || "", d.correction || "", d.pronunciation || ""));
+      }
       // Correction spoken gently first (target language), then the reply.
       const spoken = [d.correction, focus === "shadowing" && d.shadow ? d.shadow : d.reply].filter(Boolean).join(" ");
       setSubtitle(d.reply);
@@ -256,6 +306,13 @@ function SpeakingInner() {
     const said = norm(text);
     const groups: string[][] = current.expect ?? [];
     const hit = groups.some((g) => g.some((k) => said.includes(norm(k))));
+    if (viaVoice) {
+      const matched = groups.filter((g) => g.some((k) => said.includes(norm(k)))).length;
+      const stars = hit ? (matched >= groups.length ? 5 : 4) : misses >= 1 ? 3 : 2;
+      setScore({ stars, percent: null, label: STAR_LABEL[stars],
+        detail: hit ? "Pip understood you clearly!" : "Almost! Try one of the suggestions, or say it your own way.",
+        practise: [] });
+    }
     const nextMsgs: Msg[] = [...msgs, { from: "you", text, heard: viaVoice ? text : undefined }];
     if (hit || misses >= 1) {
       nextMsgs.push({ from: "tip", text: hit ? "✅ Great job!" : "👍 Let's keep going!" });
@@ -369,11 +426,12 @@ function SpeakingInner() {
     if (call === "thinking" || done) return;
     if (startListening()) setLocked(true);
   }
-  /** Suggestion chip: Pip speaks it aloud, then it counts as your answer. */
+  /** Suggestion chip: Pip speaks it aloud, then it counts as your answer.
+   *  viaVoice=false: tapping a chip is not speaking, so no stars for it. */
   function tapChip(s: string) {
     if (call === "thinking" || call === "listening") return;
     setSubtitle(s);
-    speak(s, () => replyRef.current(s, true));
+    speak(s, () => replyRef.current(s, false));
   }
 
   const mood: MascotMood =
@@ -412,6 +470,7 @@ function SpeakingInner() {
           <button key={f.id} onClick={() => setFocus(f.id)}
             className={`chip px-3 py-1.5 text-xs font-bold ${focus === f.id ? "bg-bleu text-white" : "bg-ink/5"}`}>{T.focus[f.id]}</button>
         ))}
+        <span className="ml-auto"><TtsSpeedToggle /></span>
       </div>
       <div className="mb-4 flex flex-wrap gap-1.5">
         {aiLive && (
@@ -460,6 +519,23 @@ function SpeakingInner() {
           <p className="mx-auto mt-3 max-w-md rounded-2xl bg-brand/10 px-4 py-2.5 font-semibold text-brand">
             {T.youSaid} {liveText || "…"}
           </p>
+        )}
+        {score && call !== "listening" && (
+          <div className="mx-auto mt-3 max-w-md rounded-2xl bg-sky-50 px-4 py-3 ring-2 ring-bleu/15"
+            role="status" aria-label={`Speaking score: ${score.stars} of 5 stars`}>
+            <p className="text-xs font-extrabold uppercase tracking-wide text-bleu">Your speaking stars</p>
+            <p className="mt-0.5 text-3xl leading-none" aria-hidden="true">
+              {"⭐".repeat(score.stars)}<span className="opacity-25">{"⭐".repeat(5 - score.stars)}</span>
+              {score.percent !== null && <span className="ml-2 align-middle text-base font-extrabold text-ink/70">{score.percent}%</span>}
+            </p>
+            <p className="mt-1.5 font-bold">{score.label}</p>
+            <p className="text-sm text-ink/60">{score.detail}</p>
+            {score.practise.length > 0 && (
+              <p className="mt-1 text-sm text-ink/60">Words to practise:{" "}
+                <strong className="target">{score.practise.join(" · ")}</strong></p>
+            )}
+            <p className="mt-1 text-xs text-ink/40">Stars are a friendly guess from what Pip heard — not an exam mark.</p>
+          </div>
         )}
         {correction && call !== "listening" && (
           <p className="mx-auto mt-3 max-w-md rounded-2xl bg-amber-50 px-4 py-2.5 text-sm font-semibold text-amber-900">

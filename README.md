@@ -267,3 +267,24 @@ perLang {de,fr} xp/streak/lastActiveDay/streakFreezes, account xp/streak) ·
 ## Scripts
 
 `npm run dev` · `npm run build` · `npm run start` · `npm run seed`
+
+**Nine weak items + mistake review (2026-12-25):** translator now shows
+📖 Dictionary and 🤖 AI translation (full sentences, server-side Groq via
+`AI_API_KEY`, honest fallback, no XP) side by side; reading expanded to
+39 items/language (Pre-A1/A1/A2 jokes/stories/facts, glosses + listen);
+full timed non-official A1/A2 mock papers (`/learn/mock`, listening TTS /
+reading / writing / speaking, Goethe-style 60/100, DELF-style 50/100 with
+min 5/25 per section, result + review); every lesson role has its own
+distinct task card (dialogue / grammar detective / rotated listening /
+type-it / mission writing / review clinic); B1/B2 structure ready and
+labelled "coming next" (no B1 data yet, estimate capped at A2); speaking
+turns show friendly pronunciation stars (shadowing word-match, free-talk
+gentle stars — a guess, not an exam mark); TTS picks the most natural
+de-DE/fr-FR browser voice with a Slow/Normal toggle (still computer voice,
+not native human audio); menu simplified for children (Learn / More /
+Account). Mistake-review rule: a mistake repeats in that lesson (pass
+gate), then returns as up to 3 ⭐ Review rounds in later lessons in a
+varied form (choice/order/type/listen/speak rotation, total stays 24);
+two correct reviews in later lessons retire it; repeating the mistake
+re-queues the same form once; correct-first-time items are never drilled
+again — teaching keeps moving forward.

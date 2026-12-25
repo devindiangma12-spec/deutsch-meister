@@ -51,6 +51,9 @@ export async function POST(req: Request) {
   const { mistakeId } = await req.json().catch(() => ({}));
   if (!mistakeId) return NextResponse.json({ error: "mistakeId required." }, { status: 400 });
   await connectDb();
-  await Mistake.updateOne({ _id: mistakeId, userId: user.id }, { repaired: true });
+  // Repairing here also retires the mistake-review item, so it is not
+  // injected into a later lesson after being fixed in the daily flow.
+  await Mistake.updateOne({ _id: mistakeId, userId: user.id },
+    { repaired: true, retired: true, reviewDueLessonOrder: null });
   return NextResponse.json({ ok: true });
 }

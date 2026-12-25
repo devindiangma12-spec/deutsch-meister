@@ -4,6 +4,7 @@ import { useRouter, useSearchParams } from "next/navigation";
 import { MainLanguagePicker, GuestLanguageChip } from "@/components/LangToggle";
 import { useLanguageChoice } from "@/components/useLanguageChoice";
 import { LANG_LABEL } from "@/lib/choice";
+import { speakText } from "@/lib/tts";
 
 type Tab = "joke" | "story" | "fact" | "news";
 const TABS: [Tab, string][] = [
@@ -11,10 +12,7 @@ const TABS: [Tab, string][] = [
 ];
 
 function speak(text: string, lang: string) {
-  const u = new SpeechSynthesisUtterance(text);
-  u.lang = lang === "de" ? "de-DE" : "fr-FR";
-  u.rate = 0.85;
-  speechSynthesis.speak(u);
+  speakText(text, lang, { rate: 0.85 });
 }
 
 function ReadingInner() {
@@ -67,7 +65,7 @@ function ReadingInner() {
         ))}
         {tab !== "news" && (
           <div className="ml-auto flex gap-2">
-            {["all", "A1", "A2"].map((l) => (
+            {["all", "Pre-A1", "A1", "A2"].map((l) => (
               <button key={l} onClick={() => setLevel(l)}
                 className={`chip px-3.5 py-2.5 text-sm font-semibold ${level === l ? "bg-ink text-white" : "bg-ink/5"}`}>
                 {l === "all" ? "All levels" : l}

@@ -150,7 +150,24 @@ const mistakeSchema = new Schema({
   userId: { type: Schema.Types.ObjectId, ref: "User", index: true },
   slug: String, language: String, prompt: String, expected: String, given: String,
   repaired: { type: Boolean, default: false },
+  // Mistake-review rule (Dev, 2026-12-25): one tracked item per
+  // user+language+itemKey. Legacy quiz/flashcard mistakes have no
+  // itemKey and stay simple repair records. Logic: lib/mistake-review.ts.
+  itemKey: String, // normalized targetText
+  targetText: String, english: String,
+  formUsed: String, // choice | order | type | listen | speak
+  correctCount: { type: Number, default: 0 }, // correct reviews in later lessons
+  mistakeCount: { type: Number, default: 0 },
+  reviewDueLessonOrder: { type: Number, default: null }, // serial lesson index
+  lastMistakeLessonOrder: Number,
+  lastCorrectLessonOrder: Number,
+  repeatSameForm: { type: Boolean, default: false }, // repeated mistake → same form once
+  retired: { type: Boolean, default: false }, // 2 correct reviews → never again
+  lessonSlug: String,
 }, { timestamps: true });
+// Partial: legacy mistakes without itemKey must not collide on null.
+mistakeSchema.index({ userId: 1, language: 1, itemKey: 1 },
+  { unique: true, partialFilterExpression: { itemKey: { $type: "string" } } });
 
 const activitySchema = new Schema({
   userId: { type: Schema.Types.ObjectId, ref: "User", index: true },
@@ -211,7 +228,7 @@ async function migrateIndexes() {
     try { await model.collection.dropIndex(name); console.log(`[db] dropped legacy index ${name}`); }
     catch { /* index absent — fine */ }
   }
-  try { await Promise.all([LessonProgress.createIndexes(), Activity.createIndexes()]); }
+  try { await Promise.all([LessonProgress.createIndexes(), Activity.createIndexes(), Mistake.createIndexes()]); }
   catch (e) { console.error("[db] index build failed", e); }
 }
 

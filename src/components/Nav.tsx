@@ -3,17 +3,21 @@ import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { useRouter, usePathname } from "next/navigation";
 import type { LanguageChoice } from "@/lib/choice";
+import TtsSpeedToggle from "@/components/TtsSpeedToggle";
 
 type NavUser = { name: string; languageChoice: LanguageChoice | null };
 type Item = { href: string; icon: string; label: string; sub: string; tint: string };
 
 /**
  * Top bar + clean professional menu (Dev, 2026-12-25). Logged-out front
- * page stays simple (Translator · Log in · Start free). After login there
- * is ONE main language and NO top-corner switcher: switching language
- * happens only in Menu → Settings → Learning. The menu is a tidy grouped
- * sheet (Learn / Practice / Account) with icon tiles, subtitles and
- * active states — like a real app.
+ * page stays simple (Translator · Log in · Start free). After login the
+ * top bar is just the logo + menu button, and the menu keeps only the
+ * everyday things up front (Learn: dashboard, lesson path, speaking,
+ * flashcards, quiz). Reading, World news, Translator and What you
+ * learned live under "More" — still one tap away, just not crowding the
+ * top. There is ONE main language and NO top-corner switcher: switching
+ * language happens only in Menu → Settings → Learning. Voice speed
+ * (Slow/Normal) also lives in the menu and applies to every 🔊.
  */
 export default function Nav() {
   const [user, setUser] = useState<NavUser | null>(null);
@@ -57,18 +61,18 @@ export default function Nav() {
       items: [
         { href: "/dashboard", icon: "🏠", label: "Dashboard", sub: "Continue where you left off", tint: "bg-brand/10" },
         { href: `/learn/lessons?lang=${primaryLang}`, icon: "🛤️", label: "Lesson path", sub: "Your serial A1 → A2 journey", tint: "bg-sky-100" },
-        { href: "/learn/progress", icon: "📚", label: "What you learned", sub: "Things you can do now", tint: "bg-red-100" },
-      ],
-    },
-    {
-      title: "Practice",
-      items: [
         { href: `/learn/speaking?lang=${primaryLang}`, icon: "🦊", label: "Speaking with Pip", sub: "Voice call — hold the mic & talk", tint: "bg-red-100" },
         { href: `/learn/flashcards?lang=${primaryLang}`, icon: "🃏", label: "Flashcards", sub: "Words due for review", tint: "bg-sky-100" },
         { href: `/learn/quiz?lang=${primaryLang}`, icon: "❓", label: "Quiz", sub: "Mixed exercises, instant score", tint: "bg-red-100" },
+      ],
+    },
+    {
+      title: "More",
+      items: [
         { href: `/learn/reading?lang=${primaryLang}`, icon: "📖", label: "Reading", sub: "Jokes, stories & fun facts", tint: "bg-sky-100" },
         { href: `/learn/reading?lang=${primaryLang}&tab=news`, icon: "🌍", label: "World news", sub: "Trending headlines, your language", tint: "bg-sky-100" },
-        { href: "/translate", icon: "🌐", label: "Translator", sub: "German ⇄ French dictionary", tint: "bg-sky-100" },
+        { href: "/translate", icon: "🌐", label: "Translator", sub: "Dictionary + AI sentences", tint: "bg-sky-100" },
+        { href: "/learn/progress", icon: "📚", label: "What you learned", sub: "Things you can do now", tint: "bg-red-100" },
       ],
     },
     {
@@ -93,7 +97,7 @@ export default function Nav() {
           <span className="ml-2 hidden text-xs font-semibold text-bleu sm:inline">DE · FR</span>
         </Link>
         <nav className="flex items-center gap-3 sm:gap-5">
-          <Link className={`${link} hidden sm:inline`} href="/translate">Translator</Link>
+          {!user && <Link className={`${link} hidden sm:inline`} href="/translate">Translator</Link>}
           {user ? (
             <div className="relative" ref={menuRef}>
               <button
@@ -173,6 +177,9 @@ export default function Nav() {
                     ))}
                   </div>
 
+                  <div className="border-t border-ink/10 px-4 py-3">
+                    <TtsSpeedToggle />
+                  </div>
                   <div className="border-t border-ink/10 px-2 py-2">
                     <button
                       onClick={logout}

@@ -2,6 +2,8 @@ import { NextResponse } from "next/server";
 import { connectDb, LessonProgress } from "@/lib/db";
 import { currentUser } from "@/lib/auth";
 import { activitiesFor, lessonActivityFor } from "@/lib/activities";
+import { serialLessons } from "@/lib/content";
+import { dueReviewsFor } from "@/lib/mistakes-server";
 import type { LangCode } from "@/lib/content";
 
 /** GET /api/activities?lang=de — fun activity nodes for the serial path
@@ -17,7 +19,12 @@ export async function GET(req: Request) {
   }
   const lesson = new URL(req.url).searchParams.get("lesson");
   if (lesson) {
-    const activity = lessonActivityFor(lang, lesson);
+    // Mistake review (Dev, 2026-12-25): due items from earlier lessons
+    // replace up to 3 of the 24 rounds, in a varied form. Guests inject
+    // the same way from localStorage in ActivityGame.
+    const lessonOrder = serialLessons(lang).findIndex((l) => l.slug === lesson);
+    const reviews = user && lessonOrder >= 0 ? await dueReviewsFor(user.id, lang, lessonOrder) : [];
+    const activity = lessonActivityFor(lang, lesson, reviews);
     if (!activity) return NextResponse.json({ error: "Lesson not found." }, { status: 404 });
     return NextResponse.json({ activity: { ...activity, completed: done.has(activity.id) } });
   }

@@ -5,6 +5,7 @@ import { MainLanguagePicker, GuestLanguageChip } from "@/components/LangToggle";
 import Link from "next/link";
 import { useLanguageChoice } from "@/components/useLanguageChoice";
 import Mascot, { Confetti } from "@/components/Mascot";
+import { speakText } from "@/lib/tts";
 
 /**
  * Child-simple quiz (Dev, 2026-12-25): ONE question at a time, simple
@@ -39,9 +40,7 @@ function QuizInner() {
     (x) => String(answers[x.id] ?? "").trim().toLowerCase() === String(x.answer).trim().toLowerCase()).length;
 
   function speak(text: string) {
-    const u = new SpeechSynthesisUtterance(text);
-    u.lang = lang === "de" ? "de-DE" : "fr-FR"; u.rate = 0.85;
-    speechSynthesis.cancel(); speechSynthesis.speak(u);
+    speakText(text, lang, { rate: 0.85 });
   }
 
   async function start() {
