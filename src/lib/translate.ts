@@ -77,15 +77,15 @@ async function translateViaAi(text: string, from: Lang, to: Lang): Promise<AiTra
   }
   const base = (process.env.AI_API_BASE_URL || "https://api.groq.com/openai/v1").replace(/\/$/, "");
   const model = process.env.AI_MODEL || "llama-3.3-70b-versatile";
-  try {
+  const attempt = async (useModel: string, jsonMode: boolean) => {
     const res = await fetch(`${base}/chat/completions`, {
       method: "POST",
       headers: { "Content-Type": "application/json", Authorization: `Bearer ${key}` },
       body: JSON.stringify({
-        model,
+        model: useModel,
         temperature: 0.2,
         max_tokens: 400,
-        response_format: { type: "json_object" },
+        ...(jsonMode ? { response_format: { type: "json_object" } } : {}),
         messages: [
           { role: "system", content:
             `You are the translator inside DeuFra, a German/French learning app. ` +
@@ -107,8 +107,16 @@ async function translateViaAi(text: string, from: Lang, to: Lang): Promise<AiTra
     if (!translation) throw new Error("empty");
     const tip = String(parsed?.tip ?? "").trim().slice(0, 200);
     return { translation, available: true,
-      note: tip || "Full sentence, translated by AI the natural way. Always double-check important text." };
+      note: tip || "Full sentence, translated by AI the natural way. Always double-check important text." } as AiTranslation;
+  };
+  try {
+    return await attempt(model, true);
   } catch {
+    // Provider/model hiccup (e.g. JSON mode or model retired): one retry
+    // on the small fast model without JSON mode before giving up honestly.
+    try { return await attempt("llama-3.1-8b-instant", false); } catch { /* fall through */ }
+  }
+  {
     return { translation: null, available: false,
       note: "AI translation could not run just now. The dictionary result still works — try again in a moment." };
   }
