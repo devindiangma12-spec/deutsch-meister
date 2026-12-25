@@ -21,7 +21,7 @@ const FEATURES = [
   },
   {
     icon: "🎮", tint: "bg-grape-soft", title: "Fun activities with tricks",
-    text: "34 games per language woven into the path, each opening with a loophole trick that makes the hard part suddenly easy.",
+    text: "98 bonus games per language woven into the path, each opening with a loophole trick that makes the hard part suddenly easy.",
   },
   {
     icon: "🃏", tint: "bg-mint-soft", title: "Smart flashcards",
@@ -72,14 +72,14 @@ export default async function Home() {
         <div className="relative mx-auto mt-12 grid max-w-2xl grid-cols-2 gap-3 sm:grid-cols-4">
           <div className="stat-tile card-hover">
             <p className="stat-num text-brand">{deLessons + frLessons}</p>
-            <p className="stat-label">Lessons</p>
+            <p className="stat-label">Lessons + boss tests</p>
           </div>
           <div className="stat-tile card-hover">
             <p className="stat-num text-bleu">{(deCards + frCards).toLocaleString()}</p>
             <p className="stat-label">Flashcards</p>
           </div>
           <div className="stat-tile card-hover">
-            <p className="stat-num text-grape">68</p>
+            <p className="stat-num text-grape">196</p>
             <p className="stat-label">Fun activities</p>
           </div>
           <div className="stat-tile card-hover">
