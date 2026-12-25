@@ -5,7 +5,7 @@ import { useRouter, usePathname } from "next/navigation";
 import type { LanguageChoice } from "@/lib/choice";
 import TtsSpeedToggle, { VoicePicker } from "@/components/TtsSpeedToggle";
 
-type NavUser = { name: string; languageChoice: LanguageChoice | null };
+type NavUser = { name: string; languageChoice: LanguageChoice | null; isAdmin?: boolean };
 type Item = { href: string; icon: string; label: string; sub: string; tint: string };
 
 /**
@@ -79,6 +79,11 @@ export default function Nav() {
       title: "Account",
       items: [
         { href: "/settings", icon: "⚙️", label: "Settings", sub: "Account & learning language", tint: "bg-ink/5" },
+        // Admin link ONLY for the admin account (server sets isAdmin in
+        // /api/auth/me; /admin itself re-checks on the server).
+        ...(user?.isAdmin
+          ? [{ href: "/admin", icon: "🔐", label: "Admin", sub: "Users & progress overview", tint: "bg-red-100" }]
+          : []),
       ],
     },
   ];

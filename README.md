@@ -262,6 +262,7 @@ Now registered users, XP, streaks and card progress persist in MongoDB.
 |---|---|---|
 | `MONGODB_URI` | Production | MongoDB Atlas connection string. Unset = in-memory demo DB. |
 | `SESSION_SECRET` | Production | Signs session cookies. Use a long random string. |
+| `ADMIN_EMAIL` | Optional | The one account allowed into `/admin`. Defaults to Dev's account email (`src/lib/admin-email.ts`); set it in Vercel to change admin without a code change. |
 | `TRANSLATE_API_KEY` / `TRANSLATE_API_URL` | Optional | Plug in DeepL/Google Translate later (see `src/lib/translate.ts`). |
 
 ## Pages
@@ -284,6 +285,7 @@ Now registered users, XP, streaks and card progress persist in MongoDB.
 | `/learn/activity/[id]` | One bonus fun activity on its own page (same pass gate) |
 | `/learn/today` | Redirects to `/dashboard` (Today's flow lives there) |
 | `/learn/quiz` | Multiple-choice quiz, server-graded |
+| `/admin` | **Admin only** — users, signups, DE/FR split, level distribution, per-user level/unit/lessons/XP/streak/last active. Guest → login, non-admin → access denied |
 
 ## API routes (backend)
 
@@ -306,6 +308,7 @@ Now registered users, XP, streaks and card progress persist in MongoDB.
 | `/api/news?lang=` | GET | ✅ | Live WORLD trending news in de/fr (world-section RSS, hourly cache, seeded fallback labelled) |
 | `/api/speaking/complete` | POST | ✅ | Speaking completion +15 XP (that language), saves session summary |
 | `/api/speaking/chat` | GET/POST | ✅ | AI tutor status / AI conversation A1–C2 + summary (503 until `AI_API_KEY` set) |
+| `/api/admin/users` | GET | 🔐 admin | All-users overview (same data as `/admin`); 403 for guest + normal user; never returns password hashes/session data |
 
 ## Database schema (MongoDB collections)
 
@@ -366,3 +369,19 @@ hand-written unique examples kept, ids/words/English glosses unchanged,
 from 25–57× to ≤8× per file (German B1 was already hand-varied, untouched).
 Stale "A1–B1" landing/menu labels corrected to A1–C2; internal-link audit
 clean.
+
+**Admin page (2026-12-25):** `/admin` is only for the admin account
+(`ADMIN_EMAIL` env, fallback Dev's email in `src/lib/admin-email.ts`).
+Enforcement is server-side in `src/lib/admin.ts` (`requireAdmin()`):
+the page redirects guests to `/login` and shows access-denied to
+logged-in non-admins before reading any data; `GET /api/admin/users`
+returns 403 for both. The menu shows an Admin link only when
+`/api/auth/me` reports `isAdmin` (cosmetic — the server re-checks).
+Shows stat tiles (total users, new today/7 days, active 7 days,
+🇩🇪/🇫🇷 split, total lessons completed), signups per day for the last
+14 days (IST), users by current level (Pre-A1–C2), and a searchable,
+sortable user table (name, email, joined, main language, level + unit
+reached via `serialLessons` unitNumber/level, lessons done x/294 with
+DE/FR split, XP, streak, last active). Password hashes and session
+data are never selected or returned. To open it: log in with the admin
+account, then Menu → Admin (or go to `/admin`).
