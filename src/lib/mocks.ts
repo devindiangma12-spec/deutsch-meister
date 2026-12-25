@@ -16,7 +16,7 @@ import { cardsFor, curriculumFor, type Card, type LangCode } from "./content";
  * says so. This is practice in the style of the exams, not an official
  * Goethe/DELF paper and not a certificate.
  */
-export type MockLevel = "A1" | "A2" | "B1";
+export type MockLevel = "A1" | "A2" | "B1" | "B2" | "C1" | "C2";
 export type MockSectionId = "listening" | "reading" | "writing" | "speaking";
 export type MockQuestion = {
   id: string;
@@ -92,7 +92,8 @@ function optionsFor(answer: string, distractors: string[], rand: () => number): 
 export function buildMock(lang: LangCode, level: MockLevel, seed = 1): MockPaper {
   const rand = rng(`mock:${lang}:${level}:${seed}`);
   const langName = lang === "de" ? "German" : "French";
-  const levels = level === "A1" ? ["A1"] : level === "A2" ? ["A1", "A2"] : ["A1", "A2", "B1"];
+  const ALL = ["A1", "A2", "B1", "B2", "C1", "C2"];
+  const levels = ALL.slice(0, ALL.indexOf(level) + 1);
   const cards = cardsFor(lang).filter((c) => levels.includes(c.level));
   const words = cards.filter((c) => c.kind === "word" && c.english && c.word.length <= 26 && !c.word.includes("/"));
   const chunks = cards.filter((c) => c.kind === "chunk" && c.english && c.word.length <= 60);
@@ -242,18 +243,18 @@ export function buildMock(lang: LangCode, level: MockLevel, seed = 1): MockPaper
 
   const examLabel = lang === "de"
     ? `Goethe-style ${level} practice paper`
-    : `DELF-style ${level} practice paper`;
+    : `${level.startsWith("C") ? "DALF" : "DELF"}-style ${level} practice paper`;
   return {
     id: `mock-${lang}-${level}-${seed}`, lang, level, seed,
     title: `${langName} ${level} mock exam`, examLabel, official: false,
-    disclaimer: `Practice only — this is NOT an official ${lang === "de" ? "Goethe" : "DELF"} paper and gives no certificate. It uses the same 4 parts and pass marks so you can feel the real exam.`,
-    durationMinutes: lang === "de" ? (level === "A1" ? 65 : level === "A2" ? 90 : 120) : (level === "A1" ? 80 : level === "A2" ? 100 : 130),
+    disclaimer: `Practice only — this is NOT an official ${lang === "de" ? "Goethe" : level.startsWith("C") ? "DALF" : "DELF"} paper and gives no certificate. It uses the same 4 parts and pass marks so you can feel the real exam.`,
+    durationMinutes: ({ A1: 65, A2: 90, B1: 120, B2: 150, C1: 180, C2: 210 } as any)[level] + (lang === "fr" ? 15 : 0),
     totalPoints: 100,
-    passRule: lang === "de" && level === "B1"
-      ? { minTotal: 60, minPerSection: 15, text: "Pass: 60 / 100 in EACH module (Goethe B1 is modular) — here at least 15 / 25 in every part and 60 / 100 overall." }
+    passRule: lang === "de" && ["B1", "B2", "C1", "C2"].includes(level)
+      ? { minTotal: 60, minPerSection: 15, text: `Pass: 60 / 100 in EACH module (Goethe ${level} is modular) — here at least 15 / 25 in every part and 60 / 100 overall.` }
       : lang === "de"
       ? { minTotal: 60, minPerSection: null, text: "Pass: 60 / 100 points or more (Goethe rule)." }
-      : { minTotal: 50, minPerSection: 5, text: "Pass: 50 / 100 points or more AND at least 5 / 25 in every part (DELF rule)." },
+      : { minTotal: 50, minPerSection: 5, text: `Pass: 50 / 100 points or more AND at least 5 / 25 in every part (${level.startsWith("C") ? "DALF" : "DELF"} rule).` },
     sections: [
       { id: "listening", title: lang === "de" ? "Listening · Hören" : "Listening · Compréhension orale",
         icon: "🎧", points: 25, questions: listening,

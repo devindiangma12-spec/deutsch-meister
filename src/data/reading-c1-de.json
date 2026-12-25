@@ -1,0 +1,368 @@
+{
+ "de": [
+  {
+   "id": "de-c1-01",
+   "level": "C1",
+   "type": "story",
+   "title": "Die Entscheidung",
+   "text": "Als Frau Sommer das Angebot erhielt, die Abteilung zu leiten, zögerte sie. Einerseits reizte sie die Verantwortung, andererseits wusste sie, dass die Aufgabe mit erheblichen Belastungen verbunden sein würde. Sie sprach mit ihrer Familie, wog die Vor- und Nachteile ab und bat schließlich um Bedenkzeit. Nach einer Woche sagte sie zu, allerdings unter der Bedingung, dass sie ein Team zur Unterstützung bekommen würde. Rückblickend war es die richtige Entscheidung: Die Abteilung entwickelte sich gut, und Frau Sommer lernte, Aufgaben zu delegieren, statt alles selbst erledigen zu wollen.",
+   "english": "When Mrs Sommer received the offer to lead the department, she hesitated. On the one hand the responsibility appealed to her; on the other she knew the task would involve considerable strain. She spoke with her family, weighed the advantages and disadvantages and finally asked for time to think. After a week she accepted, albeit on condition that she would get a team to support her. In retrospect it was the right decision: the department developed well, and Mrs Sommer learned to delegate tasks instead of wanting to do everything herself.",
+   "gloss": [
+    {
+     "word": "zögern",
+     "english": "to hesitate"
+    },
+    {
+     "word": "abwägen",
+     "english": "to weigh up"
+    },
+    {
+     "word": "die Bedenkzeit",
+     "english": "time to think"
+    },
+    {
+     "word": "rückblickend",
+     "english": "in retrospect"
+    }
+   ]
+  },
+  {
+   "id": "de-c1-02",
+   "level": "C1",
+   "type": "story",
+   "title": "Der Brief aus dem Nachlass",
+   "text": "Nach dem Tod ihrer Großmutter fand Anna in einer Schublade einen Brief, der nie abgeschickt worden war. Er war an einen Mann gerichtet, von dem in der Familie nie die Rede gewesen war. Anna las ihn mehrmals und fragte sich, was geschehen wäre, wenn ihre Großmutter ihn damals abgeschickt hätte. Sie beschloss, nach dem Mann zu suchen, und fand schließlich seine Tochter. Die beiden Frauen trafen sich, tauschten Fotos aus und stellten fest, wie viel sie verband. Der Brief, der Jahrzehnte in einer Schublade gelegen hatte, brachte zwei Familien zusammen.",
+   "english": "After her grandmother's death, Anna found a letter in a drawer that had never been sent. It was addressed to a man who had never been mentioned in the family. Anna read it several times and wondered what would have happened if her grandmother had sent it back then. She decided to search for the man and finally found his daughter. The two women met, exchanged photos and realised how much connected them. The letter, which had lain in a drawer for decades, brought two families together.",
+   "gloss": [
+    {
+     "word": "der Nachlass",
+     "english": "the estate"
+    },
+    {
+     "word": "gerichtet an",
+     "english": "addressed to"
+    },
+    {
+     "word": "die Schublade",
+     "english": "the drawer"
+    },
+    {
+     "word": "verbinden",
+     "english": "to connect"
+    }
+   ]
+  },
+  {
+   "id": "de-c1-03",
+   "level": "C1",
+   "type": "fact",
+   "title": "Wussten Sie schon? Warum Städte heißer sind",
+   "text": "In Städten ist es oft mehrere Grad wärmer als auf dem Land. Asphalt und Beton speichern die Wärme des Tages und geben sie nachts nur langsam ab. Hinzu kommt, dass es weniger Bäume und Grünflächen gibt, die für Kühlung sorgen könnten. Fachleute sprechen von einer städtischen Wärmeinsel. Um dem entgegenzuwirken, setzen viele Kommunen auf mehr Begrünung, helle Fassaden und Wasserflächen. Entscheidend ist außerdem, Frischluftschneisen freizuhalten, damit kühle Luft aus dem Umland in die Stadt strömen kann.",
+   "english": "In cities it is often several degrees warmer than in the countryside. Asphalt and concrete store the heat of the day and release it only slowly at night. Added to that, there are fewer trees and green spaces that could provide cooling. Experts speak of an urban heat island. To counteract this, many municipalities rely on more greening, light facades and water areas. It is also crucial to keep fresh-air corridors free so that cool air from the surroundings can flow into the city.",
+   "gloss": [
+    {
+     "word": "speichern",
+     "english": "to store"
+    },
+    {
+     "word": "die Wärmeinsel",
+     "english": "the heat island"
+    },
+    {
+     "word": "entgegenwirken",
+     "english": "to counteract"
+    },
+    {
+     "word": "die Frischluftschneise",
+     "english": "the fresh-air corridor"
+    }
+   ]
+  },
+  {
+   "id": "de-c1-04",
+   "level": "C1",
+   "type": "joke",
+   "title": "Der Bewerber",
+   "text": "Ein Bewerber sitzt im Vorstellungsgespräch. Der Chef fragt: „Was ist Ihre größte Schwäche?“ „Ich bin zu ehrlich“, antwortet der Bewerber. „Das ist doch keine Schwäche“, sagt der Chef. „Doch“, entgegnet der Bewerber, „mir ist völlig egal, was Sie denken.“ Der Chef lacht kurz und fragt weiter: „Und Ihre größte Stärke?“ „Ich erkenne sofort, wenn ein Gespräch schlecht läuft.“ „Und läuft es schlecht?“ Der Bewerber steht auf: „Sagen wir so: Ich finde selbst hinaus.“",
+   "english": "An applicant sits in a job interview. The boss asks: 'What is your greatest weakness?' 'I am too honest,' the applicant replies. 'That is not a weakness,' says the boss. 'Yes it is,' counters the applicant, 'I don't care at all what you think.' The boss laughs briefly and asks further: 'And your greatest strength?' 'I immediately recognise when a conversation is going badly.' 'And is it going badly?' The applicant stands up: 'Let's put it this way: I'll find my own way out.'",
+   "gloss": [
+    {
+     "word": "der Bewerber",
+     "english": "the applicant"
+    },
+    {
+     "word": "die Schwäche",
+     "english": "the weakness"
+    },
+    {
+     "word": "entgegnen",
+     "english": "to counter"
+    },
+    {
+     "word": "hinausfinden",
+     "english": "to find one's way out"
+    }
+   ]
+  },
+  {
+   "id": "de-c1-05",
+   "level": "C1",
+   "type": "fact",
+   "title": "Wussten Sie schon? Das Gedächtnis des Internets",
+   "text": "Was einmal im Internet steht, lässt sich kaum vollständig löschen. Selbst wenn ein Beitrag entfernt wird, existieren oft Kopien auf anderen Servern oder in Archiven. In Europa haben Bürgerinnen und Bürger unter bestimmten Bedingungen ein Recht darauf, dass Suchmaschinen Links zu veralteten Informationen entfernen. Man spricht vom Recht auf Vergessenwerden. Es gilt jedoch nicht uneingeschränkt: Bei Personen des öffentlichen Lebens überwiegt häufig das Informationsinteresse der Allgemeinheit.",
+   "english": "What is once on the internet can hardly be completely deleted. Even if a post is removed, copies often exist on other servers or in archives. In Europe, citizens have, under certain conditions, a right for search engines to remove links to outdated information. This is called the right to be forgotten. However, it does not apply without restriction: for public figures, the public's interest in information often outweighs it.",
+   "gloss": [
+    {
+     "word": "löschen",
+     "english": "to delete"
+    },
+    {
+     "word": "veraltet",
+     "english": "outdated"
+    },
+    {
+     "word": "das Vergessenwerden",
+     "english": "being forgotten"
+    },
+    {
+     "word": "uneingeschränkt",
+     "english": "unrestricted"
+    }
+   ]
+  },
+  {
+   "id": "de-c1-06",
+   "level": "C1",
+   "type": "story",
+   "title": "Die Werkstatt am Fluss",
+   "text": "Seit drei Generationen betrieb Familie Lehmann eine kleine Werkstatt am Fluss. Als die Aufträge zurückgingen, stand der Betrieb kurz vor dem Aus. Die Tochter, die in der Stadt Design studiert hatte, schlug vor, alte Möbel zu restaurieren statt nur zu reparieren. Zunächst war ihr Vater skeptisch, doch die ersten Stücke verkauften sich überraschend gut. Heute kommen Kunden aus der ganzen Region, und die Werkstatt bildet sogar wieder Lehrlinge aus. Manchmal muss man Altes bewahren, indem man es neu denkt.",
+   "english": "For three generations the Lehmann family had run a small workshop by the river. When orders declined, the business was on the verge of closing. The daughter, who had studied design in the city, suggested restoring old furniture instead of only repairing it. At first her father was sceptical, but the first pieces sold surprisingly well. Today customers come from the whole region, and the workshop is even training apprentices again. Sometimes you have to preserve old things by rethinking them.",
+   "gloss": [
+    {
+     "word": "betreiben",
+     "english": "to run (a business)"
+    },
+    {
+     "word": "zurückgehen",
+     "english": "to decline"
+    },
+    {
+     "word": "restaurieren",
+     "english": "to restore"
+    },
+    {
+     "word": "bewahren",
+     "english": "to preserve"
+    }
+   ]
+  },
+  {
+   "id": "de-c1-07",
+   "level": "C1",
+   "type": "joke",
+   "title": "Der Philosoph und der Taxifahrer",
+   "text": "Ein Philosoph steigt in ein Taxi und sagt: „Bringen Sie mich dorthin, wo die Wahrheit wohnt.“ Der Fahrer nickt, fährt los und hält nach zehn Minuten vor einer Bibliothek. „Hier wohnen viele Wahrheiten“, sagt er. Der Philosoph steigt aus, schaut sich um und meint: „Und wo ist der Ausgang?“ Der Fahrer lächelt: „Den müssen Sie selbst finden. Das ist bei der Wahrheit immer so.“ Der Philosoph bezahlt und murmelt: „Für ein Taxi war das erstaunlich tiefgründig.“",
+   "english": "A philosopher gets into a taxi and says: 'Take me to where truth lives.' The driver nods, drives off and stops after ten minutes in front of a library. 'Many truths live here,' he says. The philosopher gets out, looks around and says: 'And where is the exit?' The driver smiles: 'You have to find that yourself. That is always the case with truth.' The philosopher pays and murmurs: 'For a taxi ride, that was astonishingly profound.'",
+   "gloss": [
+    {
+     "word": "die Wahrheit",
+     "english": "the truth"
+    },
+    {
+     "word": "der Ausgang",
+     "english": "the exit"
+    },
+    {
+     "word": "murmeln",
+     "english": "to murmur"
+    },
+    {
+     "word": "tiefgründig",
+     "english": "profound"
+    }
+   ]
+  },
+  {
+   "id": "de-c1-08",
+   "level": "C1",
+   "type": "fact",
+   "title": "Wussten Sie schon? Warum Sprachen sich verändern",
+   "text": "Sprachen verändern sich ständig, weil Sprecherinnen und Sprecher neue Wörter brauchen, alte Bedeutungen verschieben und Aussprache vereinfachen. Das Wort „toll“ bedeutete früher „verrückt“, heute heißt es „großartig“. Auch der Kontakt mit anderen Sprachen hinterlässt Spuren: Viele deutsche Wörter stammen aus dem Lateinischen, Französischen oder Englischen. Sprachwandel ist kein Verfall, sondern ein natürlicher Prozess. Wer ihn verhindern wollte, müsste eine Sprache einfrieren – und würde sie damit zugleich ihrer Lebendigkeit berauben.",
+   "english": "Languages change constantly because speakers need new words, shift old meanings and simplify pronunciation. The word 'toll' used to mean 'crazy'; today it means 'great'. Contact with other languages also leaves traces: many German words come from Latin, French or English. Language change is not decay but a natural process. Anyone wanting to prevent it would have to freeze a language – and would thereby rob it of its vitality at the same time.",
+   "gloss": [
+    {
+     "word": "verschieben",
+     "english": "to shift"
+    },
+    {
+     "word": "der Verfall",
+     "english": "the decay"
+    },
+    {
+     "word": "einfrieren",
+     "english": "to freeze"
+    },
+    {
+     "word": "berauben",
+     "english": "to rob / deprive"
+    }
+   ]
+  },
+  {
+   "id": "de-c1-09",
+   "level": "C1",
+   "type": "story",
+   "title": "Der Nachbar, der nie grüßte",
+   "text": "Jahrelang grüßte Herr Klein seine Nachbarn nie. Man hielt ihn für unfreundlich und ließ ihn in Ruhe. Als er eines Winters auf dem Gehweg stürzte, war es ausgerechnet die junge Nachbarin von gegenüber, die ihm half und ihn ins Krankenhaus begleitete. Später stellte sich heraus, dass Herr Klein fast taub war und die Grüße schlicht nicht hörte. Von da an winkten ihm die Nachbarn zu, und er winkte zurück. Manchmal ist ein Missverständnis nur eine Frage der Wahrnehmung.",
+   "english": "For years Mr Klein never greeted his neighbours. People thought he was unfriendly and left him alone. When he fell on the pavement one winter, it was precisely the young neighbour from across the street who helped him and accompanied him to hospital. Later it turned out that Mr Klein was almost deaf and simply did not hear the greetings. From then on the neighbours waved to him, and he waved back. Sometimes a misunderstanding is only a question of perception.",
+   "gloss": [
+    {
+     "word": "grüßen",
+     "english": "to greet"
+    },
+    {
+     "word": "stürzen",
+     "english": "to fall"
+    },
+    {
+     "word": "taub",
+     "english": "deaf"
+    },
+    {
+     "word": "die Wahrnehmung",
+     "english": "the perception"
+    }
+   ]
+  },
+  {
+   "id": "de-c1-10",
+   "level": "C1",
+   "type": "joke",
+   "title": "Die Zeitmaschine",
+   "text": "Ein Erfinder stellt seine Zeitmaschine vor. „Sie kann jeden in die Vergangenheit bringen“, erklärt er stolz. Ein Journalist fragt: „Und warum sind Sie dann noch hier?“ „Weil ich vergessen habe, wo ich die Schlüssel hingelegt habe“, antwortet der Erfinder. „Sie liegen vermutlich in der Zukunft.“ Der Journalist lacht: „Dann reisen Sie doch in die Zukunft und holen sie.“ „Das geht nicht“, sagt der Erfinder ernst. „Die Maschine fährt nur rückwärts. Vorwärts muss man leben.“",
+   "english": "An inventor presents his time machine. 'It can take anyone into the past,' he explains proudly. A journalist asks: 'And why are you still here?' 'Because I forgot where I put the keys,' the inventor replies. 'They are probably in the future.' The journalist laughs: 'Then travel into the future and fetch them.' 'That doesn't work,' says the inventor seriously. 'The machine only travels backwards. Forwards you have to live.'",
+   "gloss": [
+    {
+     "word": "der Erfinder",
+     "english": "the inventor"
+    },
+    {
+     "word": "stolz",
+     "english": "proudly"
+    },
+    {
+     "word": "vermutlich",
+     "english": "probably"
+    },
+    {
+     "word": "rückwärts",
+     "english": "backwards"
+    }
+   ]
+  },
+  {
+   "id": "de-c1-11",
+   "level": "C1",
+   "type": "fact",
+   "title": "Wussten Sie schon? Die Kraft der Gewohnheit",
+   "text": "Ein großer Teil unseres Alltags läuft über Gewohnheiten, ohne dass wir darüber nachdenken. Das Gehirn spart dadurch Energie, weil es bekannte Abläufe automatisiert. Wer eine Gewohnheit ändern möchte, sollte klein anfangen und das neue Verhalten an eine bestehende Routine koppeln, etwa nach dem Frühstück einen kurzen Spaziergang machen. Studien zeigen, dass es im Durchschnitt etwa zwei Monate dauert, bis ein neues Verhalten zur Gewohnheit wird – Rückschläge gehören dabei ganz normal dazu.",
+   "english": "A large part of our everyday life runs through habits without us thinking about it. The brain saves energy because it automates familiar processes. Anyone wanting to change a habit should start small and link the new behaviour to an existing routine, for example taking a short walk after breakfast. Studies show that it takes on average about two months until a new behaviour becomes a habit – setbacks are a normal part of it.",
+   "gloss": [
+    {
+     "word": "die Gewohnheit",
+     "english": "the habit"
+    },
+    {
+     "word": "automatisieren",
+     "english": "to automate"
+    },
+    {
+     "word": "koppeln an",
+     "english": "to link to"
+    },
+    {
+     "word": "der Rückschlag",
+     "english": "the setback"
+    }
+   ]
+  },
+  {
+   "id": "de-c1-12",
+   "level": "C1",
+   "type": "story",
+   "title": "Das Konzert im Regen",
+   "text": "Das Open-Air-Konzert sollte der Höhepunkt des Sommers werden, doch am Nachmittag zog ein Gewitter auf. Die Veranstalter zögerten, ob sie absagen sollten. Schließlich entschieden sie sich, zu warten. Als die Band die Bühne betrat, regnete es noch immer, aber Tausende blieben und sangen mit. Der Sänger lachte und sagte: „Ihr seid verrückt – und genau deshalb lieben wir euch.“ Später hörte der Regen auf, und über der Bühne erschien ein Regenbogen. Niemand, der dabei war, würde diesen Abend je vergessen.",
+   "english": "The open-air concert was supposed to be the highlight of the summer, but in the afternoon a thunderstorm approached. The organisers hesitated whether to cancel. Finally they decided to wait. When the band entered the stage, it was still raining, but thousands stayed and sang along. The singer laughed and said: 'You are crazy – and that is exactly why we love you.' Later the rain stopped, and a rainbow appeared above the stage. Nobody who was there would ever forget that evening.",
+   "gloss": [
+    {
+     "word": "der Höhepunkt",
+     "english": "the highlight"
+    },
+    {
+     "word": "aufziehen",
+     "english": "to approach (storm)"
+    },
+    {
+     "word": "zögern",
+     "english": "to hesitate"
+    },
+    {
+     "word": "der Regenbogen",
+     "english": "the rainbow"
+    }
+   ]
+  },
+  {
+   "id": "de-c1-13",
+   "level": "C1",
+   "type": "joke",
+   "title": "Der Hund und die Zeitung",
+   "text": "Jeden Morgen bringt der Hund die Zeitung ins Haus. Eines Tages bleibt er ungewöhnlich lange weg. Der Besitzer geht hinaus und findet ihn im Garten, die Zeitung im Maul, vor einer Katze sitzend. „Was machst du da?“, fragt der Mann. Der Hund legt die Zeitung ab und wedelt mit dem Schwanz. Die Katze miaut. Später erzählt der Mann seinem Nachbarn: „Mein Hund verhandelt jetzt mit der Katze. Sie bekommt die Sportseite, er behält den Rest.“ Der Nachbar nickt: „Klingt nach einem fairen Kompromiss.“",
+   "english": "Every morning the dog brings the newspaper into the house. One day he stays away unusually long. The owner goes out and finds him in the garden, newspaper in his mouth, sitting in front of a cat. 'What are you doing?' asks the man. The dog puts the newspaper down and wags his tail. The cat meows. Later the man tells his neighbour: 'My dog is now negotiating with the cat. She gets the sports page, he keeps the rest.' The neighbour nods: 'Sounds like a fair compromise.'",
+   "gloss": [
+    {
+     "word": "das Maul",
+     "english": "the mouth (animal)"
+    },
+    {
+     "word": "wedeln",
+     "english": "to wag"
+    },
+    {
+     "word": "verhandeln",
+     "english": "to negotiate"
+    },
+    {
+     "word": "der Kompromiss",
+     "english": "the compromise"
+    }
+   ]
+  },
+  {
+   "id": "de-c1-14",
+   "level": "C1",
+   "type": "fact",
+   "title": "Wussten Sie schon? Warum Bienen tanzen",
+   "text": "Wenn eine Biene eine gute Futterquelle gefunden hat, teilt sie das ihren Artgenossinnen durch einen Tanz mit. Die Richtung des Tanzes zeigt die Lage zur Sonne an, die Dauer verrät die Entfernung. So können andere Bienen die Blüten gezielt anfliegen, ohne lange suchen zu müssen. Dieses Kommunikationssystem gehört zu den erstaunlichsten im Tierreich. Umso besorgniserregender ist es, dass viele Wildbienenarten durch Pestizide und fehlende Blühflächen bedroht sind.",
+   "english": "When a bee has found a good food source, it communicates this to its fellow bees through a dance. The direction of the dance indicates the position relative to the sun; the duration reveals the distance. This allows other bees to fly to the flowers in a targeted way without searching for long. This communication system is among the most astonishing in the animal kingdom. All the more worrying is that many wild bee species are threatened by pesticides and a lack of flowering areas.",
+   "gloss": [
+    {
+     "word": "die Futterquelle",
+     "english": "the food source"
+    },
+    {
+     "word": "die Artgenossin",
+     "english": "the fellow bee (female)"
+    },
+    {
+     "word": "gezielt",
+     "english": "targeted"
+    },
+    {
+     "word": "besorgniserregend",
+     "english": "worrying"
+    }
+   ]
+  }
+ ]
+}

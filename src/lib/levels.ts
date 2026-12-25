@@ -25,15 +25,19 @@ export const CEFR_PATH = [
   { level: "A1", label: "A1 · First steps", status: "published" },
   { level: "A2", label: "A2 · Everyday life", status: "published" },
   { level: "B1", label: "B1 · Independent user", status: "published" },
-  { level: "B2", label: "B2 · Coming next — structure ready", status: "coming-next" },
+  { level: "B2", label: "B2 · Confident user", status: "published" },
+  { level: "C1", label: "C1 · Advanced", status: "published" },
+  { level: "C2", label: "C2 · Mastery", status: "published" },
 ] as const;
 export const NEXT_LEVELS_NOTE =
-  "B2 coming next — structure ready, no B2 lessons published yet.";
+  "Full path published: Pre-A1 to C2, designed toward CEFR can-dos. No exam pass is guaranteed — practise, speak, and review daily.";
 
 /** CEFR-ish label from cards mastered + lessons done (honest estimate).
  *  Capped at A2: B1/B2 content is not published yet, so we never claim it. */
 export function cefrEstimate(started: number, mastered: number): string {
-  if (mastered >= 600) return "B1 (estimated) — B2 coming next, structure ready";
+  if (mastered >= 3000) return "C1 (estimated)";
+  if (mastered >= 1500) return "B2 (estimated)";
+  if (mastered >= 600) return "B1 (estimated)";
   if (mastered >= 200) return "A2 (estimated)";
   if (started >= 50) return "A1 (in progress)";
   return "A1 (starting)";

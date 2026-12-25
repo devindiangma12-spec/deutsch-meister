@@ -1,0 +1,312 @@
+{
+ "fr": [
+  {
+   "id": "fr-c2-joke-1",
+   "level": "C2",
+   "type": "joke",
+   "title": "Le grand homme",
+   "text": "Lucas présente son nouvel ami : « C'est un grand homme. » L'ami, qui mesure un mètre soixante, rougit de plaisir. Léa précise en souriant : « Grand par le talent, pas par la taille. Mon ancien professeur, lui, habite une maison ancienne et mesure un mètre quatre-vingt-dix : un homme grand, mais pas un grand homme. » L'ami rit : « Tant que la connotation me flatte, je prends les deux. » Lucas conclut : « La place de l'adjectif, voilà le vrai C2. »",
+   "english": "Lucas introduces his new friend: 'He is a great man.' The friend, who is one metre sixty, blushes with pleasure. Léa clarifies smiling: 'Great in talent, not in height. My former teacher lives in an old house and is one metre ninety: a tall man, but not a great man.' The friend laughs: 'As long as connotation flatters me, I take both.' Lucas concludes: 'Adjective placement — that is real C2.'",
+   "gloss": [
+    {
+     "word": "un grand homme",
+     "english": "a great man"
+    },
+    {
+     "word": "un homme grand",
+     "english": "a tall man"
+    },
+    {
+     "word": "la connotation",
+     "english": "connotation"
+    }
+   ]
+  },
+  {
+   "id": "fr-c2-joke-2",
+   "level": "C2",
+   "type": "joke",
+   "title": "Quel temps magnifique",
+   "text": "Sous une pluie battante, Lucas déclare : « Quel temps magnifique ! » Un touriste, qui apprend le français, regarde le ciel, perplexe : « Vous trouvez ? » Léa intervient : « C'est de l'antiphrase : il dit le contraire de ce qu'il pense, et le contexte fait le reste. » Le touriste sourit, trempé : « Alors, je suis ravi d'être mouillé ! » Lucas applaudit : « Bravo, vraiment brillant. L'ironie vous va bien. » Le touriste s'incline sous la pluie, ravi de sa première leçon de second degré.",
+   "english": "In pouring rain, Lucas declares: 'What magnificent weather!' A tourist learning French looks at sky, perplexed: 'You think so?' Léa intervenes: 'It is antiphrasis: he says opposite of what he thinks, and context does the rest.' The tourist smiles, soaked: 'Then I am delighted to be wet!' Lucas applauds: 'Bravo, truly brilliant. Irony suits you.' The tourist bows in rain, delighted with his first lesson in second degree.",
+   "gloss": [
+    {
+     "word": "l'antiphrase",
+     "english": "antiphrasis"
+    },
+    {
+     "word": "trempé",
+     "english": "soaked"
+    },
+    {
+     "word": "le second degré",
+     "english": "second degree/irony"
+    }
+   ]
+  },
+  {
+   "id": "fr-c2-joke-3",
+   "level": "C2",
+   "type": "joke",
+   "title": "Le verlan de l'entretien",
+   "text": "En entretien d'embauche, le candidat, nerveux, répond : « Votre entreprise, c'est ouf, le poste n'est pas relou, je kiffe. » Le recruteur, ancien rappeur, sourit : « Reconnaissance seulement, jeune homme. Ici, on dit : votre entreprise est remarquable, le poste est stimulant, je suis motivé. » Le candidat rougit, puis reformule parfaitement. Il est embauché. Le recruteur confie à Léa : « Il savait déjà quand ne pas utiliser l'argot. C'est rare, et c'est précieux. »",
+   "english": "In a job interview, the nervous candidate replies: 'Your company is crazy, the job is not annoying, I love it.' (slang) The recruiter, former rapper, smiles: 'Recognition only, young man. Here we say: your company is remarkable, the job is stimulating, I am motivated.' The candidate blushes, then reformulates perfectly. He is hired. The recruiter confides to Léa: 'He already knew when not to use slang. That is rare, and precious.'",
+   "gloss": [
+    {
+     "word": "ouf",
+     "english": "crazy/amazing (verlan)"
+    },
+    {
+     "word": "relou",
+     "english": "annoying (verlan)"
+    },
+    {
+     "word": "kiffer",
+     "english": "to love (slang)"
+    }
+   ]
+  },
+  {
+   "id": "fr-c2-joke-4",
+   "level": "C2",
+   "type": "joke",
+   "title": "Le contrat de vingt pages",
+   "text": "Lucas signe un bail de vingt pages sans tout lire. Léa l'arrête : « Lis les clauses : délai, préavis, résiliation, indemnités. À défaut de paiement, mise en demeure. Le cas échéant, indemnité versée. » Lucas soupire : « Le droit cherche la précision, pas l'élégance. » Il lit tout, négocie deux clauses, puis signe : « Lu et approuvé, en connaissance de cause. » Le bailleur, impressionné, lui offre un café : « Voilà un locataire C2. »",
+   "english": "Lucas signs a twenty-page lease without reading everything. Léa stops him: 'Read the clauses: deadline, notice, termination, compensation. Failing payment, formal notice. If applicable, compensation paid.' Lucas sighs: 'Law seeks precision, not elegance.' He reads everything, negotiates two clauses, then signs: 'Read and approved, with full knowledge.' The landlord, impressed, offers him coffee: 'There is a C2 tenant.'",
+   "gloss": [
+    {
+     "word": "un bail",
+     "english": "a lease"
+    },
+    {
+     "word": "à défaut de",
+     "english": "failing"
+    },
+    {
+     "word": "le cas échéant",
+     "english": "if applicable"
+    }
+   ]
+  },
+  {
+   "id": "fr-c2-joke-5",
+   "level": "C2",
+   "type": "joke",
+   "title": "La corrélation du café",
+   "text": "Lucas annonce : « J'ai bu trois cafés et j'ai fini mon rapport : le café rend productif, c'est prouvé ! » Léa, chercheuse, répond : « Ces résultats suggèrent une corrélation, sans démontrer une causalité. Ton échantillon compte un salarié, toi, un mardi matin. » Lucas boit une quatrième tasse : « Dans la limite de mon échantillon, l'hypothèse tient. » Léa rit : « Voilà un auditeur de colloque accompli, et très caféiné. »",
+   "english": "Lucas announces: 'I drank three coffees and finished my report: coffee makes you productive, it is proved!' Léa, a researcher, replies: 'These results suggest a correlation, without demonstrating causality. Your sample counts one employee, you, on a Tuesday morning.' Lucas drinks a fourth cup: 'Within limits of my sample, hypothesis holds.' Léa laughs: 'There is an accomplished conference listener, and very caffeinated.'",
+   "gloss": [
+    {
+     "word": "une corrélation",
+     "english": "a correlation"
+    },
+    {
+     "word": "la causalité",
+     "english": "causality"
+    },
+    {
+     "word": "un échantillon",
+     "english": "a sample"
+    }
+   ]
+  },
+  {
+   "id": "fr-c2-story-1",
+   "level": "C2",
+   "type": "story",
+   "title": "L'éditrice lyonnaise",
+   "text": "Léa éditait l'article de Lucas pour un magazine lyonnais. Chaque « bon » devenait exact : remarquable, abouti, convaincant, chacun avec son ombre. « On prend une décision, on ne la fait pas, dit-elle. Une collocation fausse trahit l'apprenant immédiatement. » Lucas relut à voix haute, chassa les verbes répétés, plaça une phrase courte après une longue. Le texte respira enfin. « La précision, pas l'ornement, conclut Léa. Voilà le travail d'éditeur. » Lucas signa l'article, fier comme un auteur.",
+   "english": "Léa edited Lucas's article for a Lyon magazine. Every 'good' became exact: remarkable, accomplished, convincing, each with its shadow. 'One takes a decision, one does not make it,' she said. 'A wrong collocation betrays the learner immediately.' Lucas reread aloud, hunted repeated verbs, placed a short sentence after a long one. The text finally breathed. 'Precision, not ornament,' Léa concluded. 'That is editor's work.' Lucas signed the article, proud as an author.",
+   "gloss": [
+    {
+     "word": "une collocation",
+     "english": "a collocation"
+    },
+    {
+     "word": "abouti",
+     "english": "accomplished"
+    },
+    {
+     "word": "chasser",
+     "english": "to hunt"
+    }
+   ]
+  },
+  {
+   "id": "fr-c2-story-2",
+   "level": "C2",
+   "type": "story",
+   "title": "La négociation du partenariat",
+   "text": "Rien n'avait été refusé, tout était « difficile à ce stade ». Léa proposa un ajustement du calendrier, en contrepartie d'un délai. En face, on répondit : « Ce n'est pas impossible, moyennant quelques garanties. » La litote comme signal d'ouverture, il fallait savoir l'entendre. Avant de partir, Léa résuma les points d'accord avec précision, car les formules vagues ont besoin d'un résumé précis. Dans le tram du retour, elle écrivit à Lucas : « La face sauvée aujourd'hui ouvre l'accord de demain. »",
+   "english": "Nothing had been refused; everything was 'difficult at this stage'. Léa proposed a timetable adjustment, in return for a deadline extension. Opposite, they replied: 'It is not impossible, subject to some guarantees.' Understatement as signal of openness — one had to hear it. Before leaving, Léa summarised points of agreement precisely, because vague formulae need precise summary. In the tram home, she wrote to Lucas: 'Face saved today opens tomorrow's agreement.'",
+   "gloss": [
+    {
+     "word": "à ce stade",
+     "english": "at this stage"
+    },
+    {
+     "word": "en contrepartie",
+     "english": "in return"
+    },
+    {
+     "word": "moyennant",
+     "english": "subject to"
+    }
+   ]
+  },
+  {
+   "id": "fr-c2-story-3",
+   "level": "C2",
+   "type": "story",
+   "title": "Le groupe de lecture",
+   "text": "Le groupe de lecture disséqua une nouvelle dont l'intrigue tenait en une minute ; la discussion dura deux heures. Le discours indirect libre avait échappé à Lucas : la voix du personnage dans la grammaire du narrateur, sans guillemets. L'incipit posait déjà le thème de la mémoire, une métaphore de la mer revenait comme un leitmotiv, et la chute renversait tout. « Chaque observation, une preuve textuelle, un effet, rappela Léa. » Lucas ne résumerait plus l'intrigue en guise d'analyse. Lire lentement, voir loin : c'était le plaisir du C2.",
+   "english": "The reading group dissected a short story whose plot held in a minute; discussion lasted two hours. Free indirect style had escaped Lucas: character's voice in narrator's grammar, without quotation marks. The opening already set theme of memory, a sea metaphor returned as leitmotif, and ending overturned everything. 'Each observation, textual proof, an effect,' Léa reminded. Lucas would no longer summarise plot as analysis. Read slowly, see far: that was C2 pleasure.",
+   "gloss": [
+    {
+     "word": "le discours indirect libre",
+     "english": "free indirect style"
+    },
+    {
+     "word": "l'incipit",
+     "english": "opening"
+    },
+    {
+     "word": "la chute",
+     "english": "ending/punchline"
+    }
+   ]
+  },
+  {
+   "id": "fr-c2-story-4",
+   "level": "C2",
+   "type": "story",
+   "title": "La médiation",
+   "text": "Pour la simulation DALF C2, Lucas devait médier : expliquer une clause juridique à un non-juriste, transformer un résumé académique en article de presse, rendre l'ironie d'un discours sans la tuer. « Reformuler sans trahir, répétait Léa. Adapter le ton : ministre, collègue, ami. » Le jour venu, Lucas problématisa, concéda, réfuta, synthétisa. Ses erreurs n'étaient plus grammaticales ; c'étaient des choix, et il les assumait. En somme, la maîtrise consiste à choisir, pas à accumuler. Lyon pouvait être fière de lui.",
+   "english": "For DALF C2 simulation, Lucas had to mediate: explain legal clause to layperson, transform academic abstract into press article, render irony of speech without killing it. 'Reformulate without betraying,' Léa repeated. 'Adapt tone: minister, colleague, friend.' On the day, Lucas problematised, conceded, refuted, synthesised. His errors were no longer grammatical; they were choices, and he owned them. In short, mastery consists in choosing, not accumulating. Lyon could be proud of him.",
+   "gloss": [
+    {
+     "word": "médier",
+     "english": "to mediate"
+    },
+    {
+     "word": "reformuler sans trahir",
+     "english": "to reformulate without betraying"
+    },
+    {
+     "word": "assumer",
+     "english": "to own/assume"
+    }
+   ]
+  },
+  {
+   "id": "fr-c2-story-5",
+   "level": "C2",
+   "type": "story",
+   "title": "Le film en verlan",
+   "text": "Au cinéma, Lucas perdit le fil d'un film de banlieue : ouf, relou, chelou, meuf. Léa décoda les syllables dans le noir : fou, lourd, louche, femme. « Reconnaissance seulement, murmura-t-elle. Pas dans un entretien d'embauche. » Lucas, qui kiffait le film, garda son français courant au bureau le lendemain. Quelle galère, ces sous-titres qui défilaient trop vite ! Ils revirent le film avec les sous-titres français. « Cimer », dit Lucas en sortant. Léa rit : « Tu sais déjà quand ne pas l'utiliser. »",
+   "english": "At the cinema, Lucas lost thread of a banlieue film: ouf, relou, chelou, meuf. Léa decoded syllables in the dark: crazy, heavy, shady, woman. 'Recognition only,' she murmured. 'Not in a job interview.' Lucas, who loved the film, kept standard French at office next day. What a hassle, those subtitles scrolling too fast! They rewatched film with French subtitles. 'Thanks (verlan),' Lucas said leaving. Léa laughed: 'You already know when not to use it.'",
+   "gloss": [
+    {
+     "word": "le verlan",
+     "english": "syllable-inversion slang"
+    },
+    {
+     "word": "chelou",
+     "english": "shady (verlan)"
+    },
+    {
+     "word": "kiffer",
+     "english": "to love (slang)"
+    }
+   ]
+  },
+  {
+   "id": "fr-c2-fact-1",
+   "level": "C2",
+   "type": "fact",
+   "title": "Le DALF C2",
+   "text": "Le DALF C2 est le diplôme le plus élevé de français langue étrangère. Il certifie une maîtrise proche de celle d'un locuteur natif cultivé : comprendre des textes complexes et implicites, produire une argumentation structurée à partir d'un dossier, médier entre des sources et des publics différents, adapter son registre du soutenu au familier. La production et l'oral sont les deux grandes épreuves ; il convient de vérifier le barème actuel dans la notice officielle avant de s'inscrire. La précision des choix y compte autant que la correction grammaticale.",
+   "english": "DALF C2 is the highest diploma of French as a foreign language. It certifies mastery close to that of an educated native speaker: understanding complex implicit texts, producing structured argumentation from a dossier, mediating between sources and different audiences, adapting register from formal to familiar. Production and oral are the two major tests; one should check current marking scheme in official notice before registering. Precision of choices counts as much as grammatical correctness.",
+   "gloss": [
+    {
+     "word": "la maîtrise",
+     "english": "mastery"
+    },
+    {
+     "word": "médier",
+     "english": "to mediate"
+    },
+    {
+     "word": "le barème",
+     "english": "marking scheme"
+    }
+   ]
+  },
+  {
+   "id": "fr-c2-fact-2",
+   "level": "C2",
+   "type": "fact",
+   "title": "Le verlan",
+   "text": "Le verlan est un argot français qui inverse les syllabes des mots : fou devient ouf, lourd devient relou, louche devient chelou, fête devient teuf. Né dans les banlieues parisiennes, il s'est diffusé par le rap, le cinéma et les séries. Certains mots sont entrés dans le langage courant des jeunes, d'autres datent vite. Pour un apprenant, le verlan est d'abord une compétence de reconnaissance : le comprendre dans un film, sans l'utiliser dans un contexte formel où il sonnerait faux.",
+   "english": "Verlan is French slang that inverts word syllables: crazy becomes ouf, heavy becomes relou, shady becomes chelou, party becomes teuf. Born in Parisian suburbs, it spread through rap, cinema and series. Some words entered young people's everyday language; others date quickly. For a learner, verlan is first a recognition skill: understand it in a film, without using it in formal context where it would sound fake.",
+   "gloss": [
+    {
+     "word": "inverser",
+     "english": "to invert"
+    },
+    {
+     "word": "se diffuser",
+     "english": "to spread"
+    },
+    {
+     "word": "sonner faux",
+     "english": "to sound fake"
+    }
+   ]
+  },
+  {
+   "id": "fr-c2-fact-3",
+   "level": "C2",
+   "type": "fact",
+   "title": "La langue juridique française",
+   "text": "La langue juridique française cherche la précision plutôt que l'élégance. Elle nominalise, passive et formule : aux termes de, conformément à, à défaut de, le cas échéant. Certains mots y changent de sens : un délai est une limite de temps, non un retard ; résilier un contrat n'est pas démissionner d'un poste. Lire un contrat, c'est chercher qui doit faire quoi, avant quand, sous quelle peine, avec quelles exceptions. Le reste, souvent, n'est que l'échafaudage de la précision.",
+   "english": "French legal language seeks precision rather than elegance. It nominalises, passivises and formulates: under, in accordance with, failing, if applicable. Some words change meaning there: a délai is a time limit, not a delay; terminating a contract is not resigning from a job. Reading a contract is seeking who must do what, by when, under what penalty, with what exceptions. The rest, often, is only scaffolding of precision.",
+   "gloss": [
+    {
+     "word": "aux termes de",
+     "english": "under"
+    },
+    {
+     "word": "un délai",
+     "english": "a deadline"
+    },
+    {
+     "word": "un échafaudage",
+     "english": "scaffolding"
+    }
+   ]
+  },
+  {
+   "id": "fr-c2-fact-4",
+   "level": "C2",
+   "type": "fact",
+   "title": "L'ironie à la française",
+   "text": "L'ironie et la litote occupent une place centrale dans l'humour français : dire « ce n'est pas faux » pour approuver, « quel temps magnifique » sous la pluie, « je te remercie » à qui n'a pas aidé. Ce second degré suppose un contexte partagé ; sans lui, l'ironie se lit comme une sincérité ou une rudesse. À l'écrit, les guillemets, un évidemment ou un détail absurde signalent le jeu. L'autodérision, elle, voyage bien : se moquer de soi d'abord désarme la salle et ouvre la conversation.",
+   "english": "Irony and understatement occupy central place in French humour: saying 'that is not wrong' to approve, 'what magnificent weather' in rain, 'thank you' to someone who did not help. This second degree assumes shared context; without it, irony reads as sincerity or rudeness. In writing, quotation marks, an 'obviously' or absurd detail signal the game. Self-deprecation travels well: mocking oneself first disarms room and opens conversation.",
+   "gloss": [
+    {
+     "word": "la litote",
+     "english": "understatement"
+    },
+    {
+     "word": "le second degré",
+     "english": "second degree/irony"
+    },
+    {
+     "word": "l'autodérision",
+     "english": "self-deprecation"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,312 @@
+{
+ "fr": [
+  {
+   "id": "fr-c1-joke-1",
+   "level": "C1",
+   "type": "joke",
+   "title": "Le subjonctif littéraire au bureau",
+   "text": "Lucas entre au bureau et déclare : « Je voulais que tu vinsses plus tôt ! » Léa lève les yeux de son rapport : « Bien que ton subjonctif fût impeccable, tu sonnes comme un roman du dix-neuvième siècle. » Lucas s'incline : « Ne fût-ce que pour te faire rire, je recommencerai. » Toute l'équipe applaudit, et le manager, perplexe, demande si la réunion peut enfin commencer en français moderne.",
+   "english": "Lucas enters the office and declares: 'I wanted you to come earlier!' (literary subjunctive) Léa looks up from her report: 'Although your subjunctive was impeccable, you sound like a nineteenth-century novel.' Lucas bows: 'If only to make you laugh, I shall do it again.' The whole team applauds, and the manager, perplexed, asks if the meeting can finally begin in modern French.",
+   "gloss": [
+    {
+     "word": "qu'il vînt",
+     "english": "that he came (literary)"
+    },
+    {
+     "word": "ne fût-ce que",
+     "english": "if only"
+    },
+    {
+     "word": "perplexe",
+     "english": "perplexed"
+    }
+   ]
+  },
+  {
+   "id": "fr-c1-joke-2",
+   "level": "C1",
+   "type": "joke",
+   "title": "Le passé simple au marché",
+   "text": "Au marché, Lucas demande à la marchande : « Hier, je fus venu, mais vous fûtes absente. » La marchande, amusée, répond : « Monsieur, ici on dit : je suis venu, vous étiez absente. » Lucas achète des pommes en souriant : « Soudain, la leçon s'ouvrit devant moi. » La marchande lui offre une pomme : « Pour votre narration, jeune romancier. »",
+   "english": "At the market, Lucas asks the stallholder: 'Yesterday I came (passé simple), but you were absent.' The stallholder, amused, replies: 'Sir, here we say: I came (passé composé), you were absent.' Lucas buys apples smiling: 'Suddenly, the lesson opened before me.' The stallholder offers him an apple: 'For your narration, young novelist.'",
+   "gloss": [
+    {
+     "word": "je fus",
+     "english": "I was (passé simple)"
+    },
+    {
+     "word": "soudain",
+     "english": "suddenly"
+    },
+    {
+     "word": "un romancier",
+     "english": "a novelist"
+    }
+   ]
+  },
+  {
+   "id": "fr-c1-joke-3",
+   "level": "C1",
+   "type": "joke",
+   "title": "La litote du manager",
+   "text": "Le manager lit le rapport de Léa et dit : « Pour un premier essai, ce n'est pas mal. » Lucas murmure : « C'est un compliment ? » Léa répond : « C'est une litote plus une restriction : il attendait mieux. » Le lendemain, le manager ajoute : « Votre second rapport n'est pas mauvais non plus. » Léa sourit : « À ce rythme, dans un an, il dira que ce n'est pas faux que je travaille bien. »",
+   "english": "The manager reads Léa's report and says: 'For a first attempt, it is not bad.' Lucas whispers: 'Is that a compliment?' Léa replies: 'It is understatement plus a restriction: he expected better.' Next day the manager adds: 'Your second report is not bad either.' Léa smiles: 'At this rate, in a year he will say it is not wrong that I work well.'",
+   "gloss": [
+    {
+     "word": "la litote",
+     "english": "understatement"
+    },
+    {
+     "word": "une restriction",
+     "english": "a restriction"
+    },
+    {
+     "word": "à ce rythme",
+     "english": "at this rate"
+    }
+   ]
+  },
+  {
+   "id": "fr-c1-joke-4",
+   "level": "C1",
+   "type": "joke",
+   "title": "L'idiome traduit",
+   "text": "Lucas traduit mot à mot : « Il pleut des chats et des chiens. » Léa rit : « En français, il pleut des cordes. » Lucas regarde le ciel lyonnais, gris et menaçant : « Des cordes, des chats, peu importe : je n'ai pas de parapluie et je vais être trempé comme une soupe. » Léa ouvre son parapluie : « Trempé comme une soupe, voilà un idiome que tu maîtrises déjà. »",
+   "english": "Lucas translates word for word: 'It is raining cats and dogs.' Léa laughs: 'In French, it rains ropes.' Lucas looks at the Lyon sky, grey and threatening: 'Ropes, cats, whatever: I have no umbrella and I will be soaked like a soup.' Léa opens her umbrella: 'Soaked like a soup — there is an idiom you already master.'",
+   "gloss": [
+    {
+     "word": "mot à mot",
+     "english": "word for word"
+    },
+    {
+     "word": "il pleut des cordes",
+     "english": "it is pouring"
+    },
+    {
+     "word": "trempé",
+     "english": "soaked"
+    }
+   ]
+  },
+  {
+   "id": "fr-c1-joke-5",
+   "level": "C1",
+   "type": "joke",
+   "title": "Le registre du client",
+   "text": "Lucas écrit à un client : « Désolé, je suis à la bourre, je te joins le doc. » Léa relit et s'écrie : « Trois fautes de registre en une phrase ! » Elle réécrit : « Je vous prie de bien vouloir excuser ce retard ; veuillez trouver ci-joint le document demandé. » Lucas soupire : « Le même message, mais en costume-cravate. » Léa répond : « Exactement. Et le client, lui, porte un costume. »",
+   "english": "Lucas writes to a client: 'Sorry, I am running late, attaching the doc.' Léa rereads and exclaims: 'Three register mistakes in one sentence!' She rewrites: 'I kindly ask you to excuse this delay; please find attached the requested document.' Lucas sighs: 'The same message, but in suit and tie.' Léa replies: 'Exactly. And the client wears a suit.'",
+   "gloss": [
+    {
+     "word": "à la bourre",
+     "english": "running late (familiar)"
+    },
+    {
+     "word": "ci-joint",
+     "english": "attached (formal)"
+    },
+    {
+     "word": "un costume-cravate",
+     "english": "suit and tie"
+    }
+   ]
+  },
+  {
+   "id": "fr-c1-story-1",
+   "level": "C1",
+   "type": "story",
+   "title": "La librairie du vieux Lyon",
+   "text": "Dans une librairie du vieux Lyon, Léa trouva un roman du dix-neuvième siècle dont les pages sentaient la poussière et la vanille. Bien qu'il fût tard, elle continua à lire sous la lampe du libraire. « Je voulais que vous le découvriez, dit le vieil homme. Il fut écrit ici, dans cette rue. » Léa acheta le livre. Le soir, elle le lut à Lucas, qui reconnut les formes littéraires sans les utiliser au bureau. Certaines phrases, comprit-il, sont faites pour être lues, non pour être dites.",
+   "english": "In a bookshop in old Lyon, Léa found a nineteenth-century novel whose pages smelled of dust and vanilla. Although it was late, she kept reading under the bookseller's lamp. 'I wanted you to discover it,' said the old man. 'It was written here, in this street.' Léa bought the book. In the evening she read it to Lucas, who recognised literary forms without using them at the office. Some sentences, he understood, are made to be read, not said.",
+   "gloss": [
+    {
+     "word": "bien qu'il fût tard",
+     "english": "although it was late (literary)"
+    },
+    {
+     "word": "la poussière",
+     "english": "dust"
+    },
+    {
+     "word": "reconnaître",
+     "english": "to recognise"
+    }
+   ]
+  },
+  {
+   "id": "fr-c1-story-2",
+   "level": "C1",
+   "type": "story",
+   "title": "L'essai de Léa",
+   "text": "Léa préparait un essai sur l'intelligence artificielle au travail. S'il est vrai que certaines tâches disparaissent, écrivait-elle, il n'en demeure pas moins que de nouveaux métiers émergent. Lucas jouait l'avocat du diable : « Encore faut-il prouver que ces métiers seront accessibles à tous. » Léa concédait, réfutait, nuançait. À titre d'exemple, elle citait son cabinet, qui avait formé toute l'équipe en trois mois. Sa conclusion tenait en une phrase : ni rejet ni adoption aveugle, un encadrement. Elle relut, satisfaite : l'argumentation avait une architecture.",
+   "english": "Léa was preparing an essay on artificial intelligence at work. While some tasks disappear, she wrote, new jobs nonetheless emerge. Lucas played devil's advocate: 'It still remains to be proved these jobs will be accessible to everyone.' Léa conceded, refuted, qualified. By way of example, she cited her firm, which had trained the whole team in three months. Her conclusion held in one sentence: neither rejection nor blind adoption, a framework. She reread, satisfied: the argumentation had architecture.",
+   "gloss": [
+    {
+     "word": "s'il est vrai que",
+     "english": "while it is true that"
+    },
+    {
+     "word": "encore faut-il",
+     "english": "it still remains necessary"
+    },
+    {
+     "word": "un encadrement",
+     "english": "a framework"
+    }
+   ]
+  },
+  {
+   "id": "fr-c1-story-3",
+   "level": "C1",
+   "type": "story",
+   "title": "La lettre à la fondation",
+   "text": "Léa devait écrire à une fondation culturelle lyonnaise. Elle choisit le style soutenu : « Ainsi avons-nous décidé de vous présenter notre projet. Peut-être le conseil acceptera-t-il de nous recevoir. Je crains qu'il ne soit trop tard pour cette année, néanmoins nous tentons notre chance. » Lucas compara avec son propre message, familier et direct. « Deux langues dans une seule, dit-il. » Léa répondit : « Non, une seule langue, plusieurs registres. Il convient de choisir selon le destinataire. » La fondation répondit en huit jours.",
+   "english": "Léa had to write to a Lyon cultural foundation. She chose elevated style: 'Thus we have decided to present our project. Perhaps the council will accept to receive us. I fear it may be too late for this year; nevertheless we try our luck.' Lucas compared with his own message, familiar and direct. 'Two languages in one,' he said. Léa replied: 'No, one language, several registers. One should choose according to recipient.' The foundation replied within eight days.",
+   "gloss": [
+    {
+     "word": "ainsi avons-nous",
+     "english": "thus we have (inversion)"
+    },
+    {
+     "word": "néanmoins",
+     "english": "nevertheless"
+    },
+    {
+     "word": "le destinataire",
+     "english": "recipient"
+    }
+   ]
+  },
+  {
+   "id": "fr-c1-story-4",
+   "level": "C1",
+   "type": "story",
+   "title": "Le dîner des sous-entendus",
+   "text": "Au dîner, le manager de Léa loua son rapport : « Pour un premier essai, ce n'est pas mal. » Lucas entendit un compliment ; Léa entendit tout le reste. Plus tard, le manager annonça une restructuration, soi-disant par prudence. « Encore un report, murmura Léa. Il doit être sous pression. » Lucas, qui apprenait à lire entre les lignes, hocha la tête : « Le C1, dit-il, c'est entendre ce qui n'est pas dit. » Léa leva son verre : « Tu as beau écouter, tu progresses. »",
+   "english": "At dinner, Léa's manager praised her report: 'For a first attempt, it is not bad.' Lucas heard a compliment; Léa heard everything else. Later the manager announced a restructuring, supposedly out of caution. 'Another postponement,' Léa murmured. 'He must be under pressure.' Lucas, who was learning to read between lines, nodded: 'C1,' he said, 'is hearing what is not said.' Léa raised her glass: 'However hard you listen, you are progressing.'",
+   "gloss": [
+    {
+     "word": "le sous-entendu",
+     "english": "implication"
+    },
+    {
+     "word": "soi-disant",
+     "english": "supposedly"
+    },
+    {
+     "word": "avoir beau",
+     "english": "however hard"
+    }
+   ]
+  },
+  {
+   "id": "fr-c1-story-5",
+   "level": "C1",
+   "type": "story",
+   "title": "La simulation DALF",
+   "text": "Le samedi de la simulation, Lucas croisa les textes par idées, sans opinion personnelle. Alors que le premier document soulignait les bénéfices du tramway, le second insistait sur les risques pour la périphérie. Néanmoins, les deux s'accordaient sur l'urgence d'agir. À l'oral, il concéda, réfuta, nuança, sans copier une phrase. Léa, examinatrice d'un jour, conclut : « Dès lors, ta synthèse montre ta compréhension, pas ta mémoire. En définitive, tu penses en français structuré. » Lucas sourit : c'était le plus beau compliment.",
+   "english": "On simulation Saturday, Lucas crossed texts by ideas, without personal opinion. While the first document stressed tram benefits, the second insisted on risks for outskirts. Nevertheless, both agreed on urgency of acting. Orally, he conceded, refuted, qualified, without copying a sentence. Léa, examiner for a day, concluded: 'Then your synthesis shows understanding, not memory. Ultimately, you think in structured French.' Lucas smiled: it was the finest compliment.",
+   "gloss": [
+    {
+     "word": "croiser par idées",
+     "english": "to cross by ideas"
+    },
+    {
+     "word": "dès lors",
+     "english": "from then on"
+    },
+    {
+     "word": "en définitive",
+     "english": "ultimately"
+    }
+   ]
+  },
+  {
+   "id": "fr-c1-fact-1",
+   "level": "C1",
+   "type": "fact",
+   "title": "Le DALF C1",
+   "text": "Le DALF C1 est le diplôme de français langue étrangère de niveau avancé, reconnu par les universités et les employeurs. Il évalue la compréhension orale et écrite, la production écrite — synthèse de documents et essai argumenté — et la production orale, un exposé suivi d'un débat. À ce niveau, on peut comprendre des textes longs et implicites, argumenter avec nuance et adapter son registre. La note minimale est de 50 sur 100, avec au moins 5 sur 25 dans chaque épreuve.",
+   "english": "DALF C1 is the advanced diploma of French as a foreign language, recognised by universities and employers. It assesses listening and reading comprehension, written production — document synthesis and argued essay — and oral production, a presentation followed by debate. At this level, one can understand long implicit texts, argue with nuance and adapt register. Minimum mark is 50 out of 100, with at least 5 out of 25 in each test.",
+   "gloss": [
+    {
+     "word": "une synthèse",
+     "english": "a synthesis"
+    },
+    {
+     "word": "implicite",
+     "english": "implicit"
+    },
+    {
+     "word": "une épreuve",
+     "english": "a test"
+    }
+   ]
+  },
+  {
+   "id": "fr-c1-fact-2",
+   "level": "C1",
+   "type": "fact",
+   "title": "Le passé simple aujourd'hui",
+   "text": "Le passé simple est le temps de la narration écrite en français : romans, contes, récits historiques. À l'oral, il a disparu au profit du passé composé : on dit « je suis allé » et non « je fus » au marché. Pourtant, tout lecteur de littérature doit le reconnaître : il entra, elle regarda, ils partirent. Les formes les plus fréquentes sont celles de la troisième personne. Le passé antérieur, « quand il eut fini », marque l'événement juste antérieur dans le style littéraire.",
+   "english": "Passé simple is the tense of written narration in French: novels, tales, historical accounts. In speech it disappeared in favour of passé composé: one says 'je suis allé' not 'je fus' at the market. Yet every literature reader must recognise it: he entered, she looked, they left. Most frequent forms are third person. Passé antérieur, 'when he had finished', marks just-before event in literary style.",
+   "gloss": [
+    {
+     "word": "la narration",
+     "english": "narration"
+    },
+    {
+     "word": "au profit de",
+     "english": "in favour of"
+    },
+    {
+     "word": "antérieur",
+     "english": "prior"
+    }
+   ]
+  },
+  {
+   "id": "fr-c1-fact-3",
+   "level": "C1",
+   "type": "fact",
+   "title": "La laïcité française",
+   "text": "La laïcité est un principe central de la République française : l'État est neutre vis-à-vis des religions et garantit la liberté de conscience. La loi de 1905 sépare les Églises et l'État. Dans les écoles publiques, les signes religieux ostensibles sont interdits depuis 2004, au nom de la neutralité du service public. Le principe fait débat : ses défenseurs y voient une protection de l'égalité, ses critiques une restriction des libertés. Comprendre ce débat exige de saisir l'histoire et les implicites du mot.",
+   "english": "Secularism is a central principle of the French Republic: the state is neutral towards religions and guarantees freedom of conscience. The 1905 law separates churches and state. In public schools, ostensible religious signs have been banned since 2004, in the name of public service neutrality. The principle is debated: defenders see protection of equality, critics a restriction of freedoms. Understanding this debate requires grasping history and implications of the word.",
+   "gloss": [
+    {
+     "word": "la laïcité",
+     "english": "secularism"
+    },
+    {
+     "word": "ostensible",
+     "english": "ostensible/conspicuous"
+    },
+    {
+     "word": "la neutralité",
+     "english": "neutrality"
+    }
+   ]
+  },
+  {
+   "id": "fr-c1-fact-4",
+   "level": "C1",
+   "type": "fact",
+   "title": "L'Académie française",
+   "text": "Fondée en 1635 par le cardinal de Richelieu, l'Académie française veille sur la langue française. Ses quarante membres, surnommés les Immortels, rédigent le dictionnaire officiel et donnent leur avis sur les mots nouveaux. L'Académie ne peut pas imposer l'usage : elle recommande, par exemple, « courriel » plutôt que « email », avec un succès variable. Son rôle est symbolique autant que linguistique : elle incarne l'idée que la langue est un patrimoine commun à protéger et à faire vivre.",
+   "english": "Founded in 1635 by Cardinal Richelieu, the Académie française watches over the French language. Its forty members, nicknamed the Immortals, write the official dictionary and give opinions on new words. The Academy cannot impose usage: it recommends, for example, 'courriel' rather than 'email', with variable success. Its role is symbolic as much as linguistic: it embodies the idea that language is common heritage to protect and keep alive.",
+   "gloss": [
+    {
+     "word": "veiller sur",
+     "english": "to watch over"
+    },
+    {
+     "word": "surnommé",
+     "english": "nicknamed"
+    },
+    {
+     "word": "un patrimoine",
+     "english": "heritage"
+    }
+   ]
+  }
+ ]
+}

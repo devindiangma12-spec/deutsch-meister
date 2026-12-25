@@ -1,0 +1,368 @@
+{
+ "de": [
+  {
+   "id": "de-c2-01",
+   "level": "C2",
+   "type": "story",
+   "title": "Die letzte Vorlesung",
+   "text": "Nach vierzig Jahren an der Universität hielt Professorin Brandt ihre letzte Vorlesung. Der Hörsaal war überfüllt; ehemalige Studierende waren aus dem ganzen Land angereist. Sie sprach nicht über ihr Fachgebiet, sondern über das Scheitern: über abgelehnte Anträge, gescheiterte Experimente und die Kunst, trotzdem weiterzumachen. „Wissenschaft“, sagte sie, „ist der organisierte Umgang mit dem Nichtwissen.“ Am Ende standen alle auf und applaudierten minutenlang. Sie verließ den Saal, wie sie ihn betreten hatte: mit einem Stapel Bücher unter dem Arm und einem Lächeln, das mehr sagte als jede Abschiedsrede.",
+   "english": "After forty years at the university, Professor Brandt gave her last lecture. The lecture hall was overcrowded; former students had travelled from all over the country. She did not speak about her field, but about failure: about rejected applications, failed experiments and the art of carrying on nevertheless. 'Science,' she said, 'is the organised handling of not-knowing.' At the end everyone stood up and applauded for minutes. She left the hall as she had entered it: with a stack of books under her arm and a smile that said more than any farewell speech.",
+   "gloss": [
+    {
+     "word": "überfüllt",
+     "english": "overcrowded"
+    },
+    {
+     "word": "das Scheitern",
+     "english": "failure"
+    },
+    {
+     "word": "das Nichtwissen",
+     "english": "not-knowing"
+    },
+    {
+     "word": "der Stapel",
+     "english": "the stack"
+    }
+   ]
+  },
+  {
+   "id": "de-c2-02",
+   "level": "C2",
+   "type": "story",
+   "title": "Der Archivar",
+   "text": "Seit dreißig Jahren arbeitete Herr Lindner im Stadtarchiv, umgeben von Akten, die kaum jemand je anforderte. Eines Tages bat eine junge Historikerin um Unterlagen zu einem längst vergessenen Streik. Gemeinsam fanden sie Briefe, die ein völlig anderes Bild der Ereignisse zeichneten, als es in den Geschichtsbüchern stand. Die Veröffentlichung löste eine heftige Debatte aus. Herr Lindner, der nie im Rampenlicht gestanden hatte, wurde plötzlich interviewt. Er lächelte nur und sagte: „Das Archiv vergisst nichts. Man muss es nur fragen.“",
+   "english": "For thirty years Mr Lindner had worked in the city archive, surrounded by files that hardly anyone ever requested. One day a young historian asked for documents about a long-forgotten strike. Together they found letters that painted a completely different picture of events from that in the history books. The publication triggered a fierce debate. Mr Lindner, who had never stood in the spotlight, was suddenly interviewed. He only smiled and said: 'The archive forgets nothing. You just have to ask it.'",
+   "gloss": [
+    {
+     "word": "das Archiv",
+     "english": "the archive"
+    },
+    {
+     "word": "anfordern",
+     "english": "to request"
+    },
+    {
+     "word": "das Rampenlicht",
+     "english": "the spotlight"
+    },
+    {
+     "word": "auslösen",
+     "english": "to trigger"
+    }
+   ]
+  },
+  {
+   "id": "de-c2-03",
+   "level": "C2",
+   "type": "fact",
+   "title": "Wussten Sie schon? Die Ökonomie der Aufmerksamkeit",
+   "text": "In der digitalen Welt ist Aufmerksamkeit eine knappe Ressource, um die Plattformen, Medien und Werbetreibende konkurrieren. Algorithmen belohnen Inhalte, die starke Emotionen auslösen, weil Empörung und Überraschung Menschen länger auf einer Seite halten. Kritiker warnen, dass dies die öffentliche Debatte verzerrt: Nicht das Wichtigste setzt sich durch, sondern das Lauteste. Wer sich dem entziehen will, muss seine Informationsgewohnheiten bewusst gestalten – eine Fähigkeit, die zunehmend als Teil von Medienkompetenz gilt.",
+   "english": "In the digital world, attention is a scarce resource for which platforms, media and advertisers compete. Algorithms reward content that triggers strong emotions, because outrage and surprise keep people on a page longer. Critics warn that this distorts public debate: not the most important thing prevails, but the loudest. Anyone wanting to escape this must consciously shape their information habits – a skill increasingly regarded as part of media literacy.",
+   "gloss": [
+    {
+     "word": "knapp",
+     "english": "scarce"
+    },
+    {
+     "word": "konkurrieren",
+     "english": "to compete"
+    },
+    {
+     "word": "verzerren",
+     "english": "to distort"
+    },
+    {
+     "word": "sich entziehen",
+     "english": "to escape / withdraw from"
+    }
+   ]
+  },
+  {
+   "id": "de-c2-04",
+   "level": "C2",
+   "type": "joke",
+   "title": "Der Redner",
+   "text": "Ein Redner spricht seit zwei Stunden. Schließlich sagt er: „Ich komme zum Schluss.“ Ein Zuhörer ruft: „Das haben Sie vor einer Stunde auch schon gesagt!“ Der Redner nickt freundlich: „Und ich stehe zu meinem Wort. Ich komme zum Schluss – es dauert nur eben.“ Nach einer weiteren Stunde fragt derselbe Zuhörer: „Sind Sie jetzt fertig?“ „Fast“, antwortet der Redner. „Mir fehlt nur noch der Anfang vom Ende.“ Da steht der Zuhörer auf und geht. „Sehen Sie“, sagt der Redner, „so wirkt Rhetorik.“",
+   "english": "A speaker has been talking for two hours. Finally he says: 'I am coming to a conclusion.' A listener calls: 'You said that an hour ago!' The speaker nods kindly: 'And I stand by my word. I am coming to a conclusion – it just takes time.' After another hour the same listener asks: 'Are you finished now?' 'Almost,' replies the speaker. 'I only lack the beginning of the end.' Then the listener stands up and leaves. 'You see,' says the speaker, 'that is how rhetoric works.'",
+   "gloss": [
+    {
+     "word": "der Redner",
+     "english": "the speaker"
+    },
+    {
+     "word": "zu seinem Wort stehen",
+     "english": "to stand by one's word"
+    },
+    {
+     "word": "die Rhetorik",
+     "english": "rhetoric"
+    },
+    {
+     "word": "wirken",
+     "english": "to have an effect"
+    }
+   ]
+  },
+  {
+   "id": "de-c2-05",
+   "level": "C2",
+   "type": "fact",
+   "title": "Wussten Sie schon? Warum wir Geschichten erzählen",
+   "text": "Menschen erzählen seit jeher Geschichten, um Erfahrungen zu ordnen, Wissen weiterzugeben und Gemeinschaft zu stiften. Neurowissenschaftler vermuten, dass Erzählungen deshalb so wirksam sind, weil das Gehirn sie wie eigene Erlebnisse verarbeitet. Wer eine Geschichte hört, simuliert innerlich mit, was geschieht. Das erklärt, warum abstrakte Statistiken selten überzeugen, ein einzelnes Schicksal aber Menschen bewegt. In Politik und Werbung wird diese Kraft gezielt eingesetzt – zum Guten wie zum Schlechten.",
+   "english": "People have always told stories to order experiences, pass on knowledge and create community. Neuroscientists suspect that narratives are so effective because the brain processes them like one's own experiences. Anyone hearing a story internally simulates what is happening. This explains why abstract statistics rarely convince, but a single fate moves people. In politics and advertising this power is used deliberately – for good and for ill.",
+   "gloss": [
+    {
+     "word": "stiften",
+     "english": "to create / found"
+    },
+    {
+     "word": "simulieren",
+     "english": "to simulate"
+    },
+    {
+     "word": "das Schicksal",
+     "english": "the fate"
+    },
+    {
+     "word": "gezielt einsetzen",
+     "english": "to use deliberately"
+    }
+   ]
+  },
+  {
+   "id": "de-c2-06",
+   "level": "C2",
+   "type": "story",
+   "title": "Die Brücke",
+   "text": "Zwei Dörfer, durch einen Fluss getrennt, stritten seit Generationen darüber, wer die neue Brücke bezahlen sollte. Jede Seite wartete darauf, dass die andere den ersten Schritt machte. Erst als die Fähre ihren Dienst einstellte und die Kinder nicht mehr zur Schule kamen, setzten sich die Bürgermeister an einen Tisch. Die Verhandlungen dauerten Monate, doch am Ende einigte man sich auf eine gemeinsame Finanzierung. Bei der Einweihung sagte die älteste Einwohnerin: „Die Brücke verbindet nicht nur Ufer. Sie verbindet auch Sturköpfe.“ Alle lachten – und nickten.",
+   "english": "Two villages, separated by a river, had argued for generations about who should pay for the new bridge. Each side waited for the other to take the first step. Only when the ferry stopped operating and the children could no longer get to school did the mayors sit down at a table. The negotiations lasted months, but in the end they agreed on joint financing. At the inauguration the oldest resident said: 'The bridge does not only connect banks. It also connects stubborn heads.' Everyone laughed – and nodded.",
+   "gloss": [
+    {
+     "word": "die Fähre",
+     "english": "the ferry"
+    },
+    {
+     "word": "einstellen",
+     "english": "to discontinue"
+    },
+    {
+     "word": "die Einweihung",
+     "english": "the inauguration"
+    },
+    {
+     "word": "der Sturkopf",
+     "english": "the stubborn person"
+    }
+   ]
+  },
+  {
+   "id": "de-c2-07",
+   "level": "C2",
+   "type": "joke",
+   "title": "Der Gutachter",
+   "text": "Ein Gutachter soll den Wert eines alten Hauses schätzen. Er geht durch alle Räume, klopft an Wände und notiert eifrig. Schließlich sagt er zum Besitzer: „Das Haus ist praktisch wertlos.“ „Wieso?“, fragt der Besitzer entsetzt. „Die Lage ist schlecht, die Bausubstanz marode, und das Dach ist undicht.“ „Aber Sie haben doch gar nicht aufs Dach geschaut!“ „Muss ich nicht“, sagt der Gutachter. „Es regnet gerade durch die Decke in meinen Notizblock.“",
+   "english": "An expert is to estimate the value of an old house. He walks through all the rooms, knocks on walls and takes eager notes. Finally he says to the owner: 'The house is practically worthless.' 'Why?' asks the owner, horrified. 'The location is bad, the building fabric is dilapidated, and the roof leaks.' 'But you didn't even look at the roof!' 'I don't need to,' says the expert. 'It is currently raining through the ceiling onto my notebook.'",
+   "gloss": [
+    {
+     "word": "der Gutachter",
+     "english": "the expert / appraiser"
+    },
+    {
+     "word": "schätzen",
+     "english": "to estimate"
+    },
+    {
+     "word": "marode",
+     "english": "dilapidated"
+    },
+    {
+     "word": "undicht",
+     "english": "leaking"
+    }
+   ]
+  },
+  {
+   "id": "de-c2-08",
+   "level": "C2",
+   "type": "fact",
+   "title": "Wussten Sie schon? Das Paradox der Wahl",
+   "text": "Eigentlich müsste eine größere Auswahl Menschen zufriedener machen. Studien zeigen jedoch das Gegenteil: Wer unter zu vielen Optionen wählen muss, entscheidet sich schwerer und ist hinterher weniger zufrieden, weil er ständig denkt, die andere Wahl wäre besser gewesen. Psychologen sprechen von der Qual der Wahl. Unternehmen reagieren darauf, indem sie Sortimente verkleinern oder Empfehlungen aussprechen. Weniger Auswahl kann also mehr Freiheit bedeuten – zumindest gefühlt.",
+   "english": "Actually, a larger choice should make people more satisfied. Studies, however, show the opposite: those who have to choose among too many options find it harder to decide and are less satisfied afterwards, because they constantly think the other choice would have been better. Psychologists speak of the agony of choice. Companies react by reducing ranges or making recommendations. Less choice can therefore mean more freedom – at least in feeling.",
+   "gloss": [
+    {
+     "word": "die Auswahl",
+     "english": "the choice / selection"
+    },
+    {
+     "word": "die Qual der Wahl",
+     "english": "the agony of choice"
+    },
+    {
+     "word": "das Sortiment",
+     "english": "the range"
+    },
+    {
+     "word": "gefühlt",
+     "english": "in feeling / perceived"
+    }
+   ]
+  },
+  {
+   "id": "de-c2-09",
+   "level": "C2",
+   "type": "story",
+   "title": "Der Komponist ohne Publikum",
+   "text": "Jahrzehntelang komponierte Herr Adler Musik, die niemand aufführte. Er schrieb für die Schublade, wie er selbst sagte, und verdiente sein Geld als Klavierlehrer. Erst nach seinem Tod entdeckte eine seiner Schülerinnen die Manuskripte und ließ eines der Werke aufführen. Die Kritik war begeistert; man sprach von einer Wiederentdeckung. Heute wird seine Musik in mehreren Ländern gespielt. Die Schülerin sagt dazu nur: „Er hat nie für den Applaus geschrieben. Vielleicht hört man das seiner Musik an – sie ist ehrlich.“",
+   "english": "For decades Mr Adler composed music that nobody performed. He wrote for the drawer, as he himself said, and earned his money as a piano teacher. Only after his death did one of his pupils discover the manuscripts and have one of the works performed. The critics were enthusiastic; people spoke of a rediscovery. Today his music is played in several countries. The pupil only says: 'He never wrote for applause. Perhaps you can hear that in his music – it is honest.'",
+   "gloss": [
+    {
+     "word": "komponieren",
+     "english": "to compose"
+    },
+    {
+     "word": "aufführen",
+     "english": "to perform"
+    },
+    {
+     "word": "das Manuskript",
+     "english": "the manuscript"
+    },
+    {
+     "word": "die Wiederentdeckung",
+     "english": "the rediscovery"
+    }
+   ]
+  },
+  {
+   "id": "de-c2-10",
+   "level": "C2",
+   "type": "joke",
+   "title": "Die Besprechung",
+   "text": "Eine Besprechung dauert schon drei Stunden. Der Chef fragt: „Hat noch jemand etwas hinzuzufügen?“ Alle schweigen erschöpft. Da meldet sich der Praktikant: „Ich hätte eine Frage: Warum besprechen wir seit drei Stunden, wie wir Besprechungen kürzer machen können?“ Es wird still. Dann lacht der Chef: „Gute Frage. Darüber sollten wir uns nächste Woche ausführlich unterhalten.“ Der Praktikant nickt ernst: „Ich bereite eine Präsentation vor. Sie dauert nur zwei Stunden.“",
+   "english": "A meeting has already lasted three hours. The boss asks: 'Does anyone have anything to add?' Everyone is silent, exhausted. Then the intern speaks up: 'I have a question: why have we been discussing for three hours how to make meetings shorter?' It goes quiet. Then the boss laughs: 'Good question. We should talk about that in detail next week.' The intern nods seriously: 'I'll prepare a presentation. It only lasts two hours.'",
+   "gloss": [
+    {
+     "word": "hinzufügen",
+     "english": "to add"
+    },
+    {
+     "word": "erschöpft",
+     "english": "exhausted"
+    },
+    {
+     "word": "sich melden",
+     "english": "to speak up"
+    },
+    {
+     "word": "ausführlich",
+     "english": "in detail"
+    }
+   ]
+  },
+  {
+   "id": "de-c2-11",
+   "level": "C2",
+   "type": "fact",
+   "title": "Wussten Sie schon? Die Stadt als Ökosystem",
+   "text": "Eine Stadt ist mehr als eine Ansammlung von Gebäuden: Sie ist ein Ökosystem, in dem Menschen, Tiere, Pflanzen, Wasser und Luft in ständiger Wechselwirkung stehen. Parks kühlen die Umgebung, Bäume filtern Staub, und selbst kleine Grünflächen bieten Insekten Lebensraum. Wer Städte plant, ohne diese Zusammenhänge zu berücksichtigen, schafft Probleme, die später teuer zu beheben sind. Umgekehrt zeigt sich: Wo Natur in der Stadt Raum bekommt, steigt nachweislich die Lebensqualität der Bewohnerinnen und Bewohner.",
+   "english": "A city is more than a collection of buildings: it is an ecosystem in which people, animals, plants, water and air are in constant interaction. Parks cool the surroundings, trees filter dust, and even small green spaces offer insects habitat. Anyone planning cities without considering these connections creates problems that are expensive to fix later. Conversely, it is evident: where nature is given space in the city, residents' quality of life demonstrably increases.",
+   "gloss": [
+    {
+     "word": "die Ansammlung",
+     "english": "the collection"
+    },
+    {
+     "word": "die Wechselwirkung",
+     "english": "the interaction"
+    },
+    {
+     "word": "berücksichtigen",
+     "english": "to consider"
+    },
+    {
+     "word": "nachweislich",
+     "english": "demonstrably"
+    }
+   ]
+  },
+  {
+   "id": "de-c2-12",
+   "level": "C2",
+   "type": "story",
+   "title": "Die Rückkehr",
+   "text": "Nach zwanzig Jahren im Ausland kehrte Selin in ihre Heimatstadt zurück. Vieles hatte sich verändert: Neue Häuser standen dort, wo früher Felder gewesen waren, und das Café ihrer Jugend gab es nicht mehr. Zunächst fühlte sie sich fremd. Doch dann traf sie alte Freunde, fand Arbeit an ihrer früheren Schule und merkte, dass auch sie sich verändert hatte. Heimat, verstand sie, ist kein Ort, der auf einen wartet. Heimat entsteht neu, wenn man sich entscheidet, zu bleiben und mitzugestalten.",
+   "english": "After twenty years abroad, Selin returned to her home town. Much had changed: new houses stood where fields used to be, and the café of her youth no longer existed. At first she felt like a stranger. But then she met old friends, found work at her former school and realised that she too had changed. Home, she understood, is not a place that waits for you. Home arises anew when you decide to stay and help shape it.",
+   "gloss": [
+    {
+     "word": "die Heimatstadt",
+     "english": "the home town"
+    },
+    {
+     "word": "sich fremd fühlen",
+     "english": "to feel like a stranger"
+    },
+    {
+     "word": "mitgestalten",
+     "english": "to help shape"
+    },
+    {
+     "word": "entstehen",
+     "english": "to arise"
+    }
+   ]
+  },
+  {
+   "id": "de-c2-13",
+   "level": "C2",
+   "type": "joke",
+   "title": "Der Übersetzer",
+   "text": "Ein Übersetzer soll eine Rede simultan übersetzen. Der Redner spricht schnell und macht viele Witze. Nach einer Stunde sagt der Redner einen besonders langen Witz, und der ganze Saal lacht. Der Übersetzer sagt nur: „Er hat gerade einen Witz erzählt. Lachen Sie bitte.“ Alle lachen noch einmal. Später fragt ihn jemand, warum er den Witz nicht übersetzt habe. „Weil er unübersetzbar war“, antwortet er. „Aber die Wirkung war dieselbe. Und darauf kommt es beim Übersetzen doch an.“",
+   "english": "A translator is to interpret a speech simultaneously. The speaker talks fast and makes many jokes. After an hour the speaker tells a particularly long joke, and the whole hall laughs. The translator only says: 'He just told a joke. Please laugh.' Everyone laughs again. Later someone asks him why he didn't translate the joke. 'Because it was untranslatable,' he replies. 'But the effect was the same. And that is what translation is about.'",
+   "gloss": [
+    {
+     "word": "simultan",
+     "english": "simultaneously"
+    },
+    {
+     "word": "unübersetzbar",
+     "english": "untranslatable"
+    },
+    {
+     "word": "die Wirkung",
+     "english": "the effect"
+    },
+    {
+     "word": "darauf kommt es an",
+     "english": "that is what matters"
+    }
+   ]
+  },
+  {
+   "id": "de-c2-14",
+   "level": "C2",
+   "type": "fact",
+   "title": "Wussten Sie schon? Warum Zeit gefühlt schneller vergeht",
+   "text": "Viele Erwachsene haben den Eindruck, die Jahre vergingen immer schneller. Eine Erklärung lautet: Im Verhältnis zum bisherigen Leben wird jedes Jahr kürzer – für ein zehnjähriges Kind ist ein Jahr ein Zehntel seines Lebens, für einen Fünfzigjährigen nur ein Fünfzigstel. Hinzu kommt, dass Routinen weniger Erinnerungen hinterlassen als neue Erlebnisse. Wer sein Leben abwechslungsreich gestaltet und Neues ausprobiert, dehnt die gefühlte Zeit. Langeweile dagegen lässt Minuten endlos erscheinen, Jahre aber im Rückblick schrumpfen.",
+   "english": "Many adults have the impression that the years pass ever faster. One explanation is: in relation to life so far, each year becomes shorter – for a ten-year-old child a year is a tenth of its life, for a fifty-year-old only a fiftieth. Added to that, routines leave fewer memories than new experiences. Anyone who shapes their life variedly and tries new things stretches perceived time. Boredom, by contrast, makes minutes seem endless, but years shrink in retrospect.",
+   "gloss": [
+    {
+     "word": "im Verhältnis zu",
+     "english": "in relation to"
+    },
+    {
+     "word": "die Routine",
+     "english": "the routine"
+    },
+    {
+     "word": "abwechslungsreich",
+     "english": "varied"
+    },
+    {
+     "word": "im Rückblick",
+     "english": "in retrospect"
+    }
+   ]
+  }
+ ]
+}
