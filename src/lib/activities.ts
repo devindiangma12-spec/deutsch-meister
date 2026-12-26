@@ -151,7 +151,14 @@ export function varyLine(
     if (target.includes(`l'${bare}`) || target.includes(`l’${bare}`)) continue; // elision frame
     const core = glossCore(w.english);
     if (!core || !new RegExp(`\\b${core.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\b`, "i").test(english)) continue;
+    // Only swap inside a plain frame: possessive/case frames
+    // ("meine Küche", "einen Mensch") can turn nonsense or ungrammatical.
+    const before = target.slice(0, target.indexOf(bare)).trim().split(/\s+/).pop()?.toLowerCase() ?? "";
+    if (["mein", "meine", "meinen", "meinem", "meiner", "dein", "deine", "sein", "seine",
+      "ihr", "ihre", "unser", "unsere", "einen", "einem", "einer", "den", "dem", "des",
+      "au", "aux", "du", "mon", "ma", "mes", "ton", "ta", "tes", "son", "sa", "ses"].includes(before)) continue;
     const swaps = nouns.filter((x) => x.a!.article === a!.article && x.a!.noun !== bare
+      && x.w.theme === w.theme // same family: food→food, place→place
       && !(lang === "fr" && /^[aeiouàâéèêîôûh]/i.test(x.a!.noun)) // would need l'
       && glossCore(x.w.english) && !english.toLowerCase().includes(glossCore(x.w.english).toLowerCase()));
     if (!swaps.length) continue;
