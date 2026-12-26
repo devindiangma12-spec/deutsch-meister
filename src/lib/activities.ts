@@ -18,7 +18,7 @@ import { annotateRound, injectReviews, type ReviewForm, type ReviewItem } from "
  * was right, what was wrong, and what they were supposed to make.
  */
 /** Mistake-review metadata (Dev, 2026-12-25): which item a round teaches,
- *  in which form, and whether it is a ⭐ review of an earlier mistake.
+ *  in which form, and whether it is a  review of an earlier mistake.
  *  Match/flip carry one item per pair ([target, english]; `reversed`
  *  only flips which side is shown first). */
 export type RoundMeta = {
@@ -54,16 +54,16 @@ function seeded<T>(arr: T[], seed: number): T[] {
 const pick = <T,>(arr: T[], n: number, seed: number) => seeded(arr, seed).slice(0, n);
 
 const TYPES = [
-  { type: "matching", icon: "🧩", title: "Matching pairs" },
-  { type: "article-race", icon: "🏁", title: "Tap-the-article race" },
-  { type: "listen-choose", icon: "🎧", title: "Listen & choose" },
-  { type: "sentence-order", icon: "🧱", title: "Sentence builder" },
-  { type: "odd-one-out", icon: "🕵️", title: "Odd one out" },
-  { type: "dialogue-complete", icon: "💬", title: "Dialogue completion" },
-  { type: "memory-flip", icon: "🃏", title: "Memory flip" },
-  { type: "speed-round", icon: "⚡", title: "Speed round" },
-  { type: "word-building", icon: "🔤", title: "Word building" },
-  { type: "picture-choice", icon: "🖼️", title: "Picture choice" },
+  { type: "matching", icon: "puzzle", title: "Matching pairs" },
+  { type: "article-race", icon: "flag", title: "Tap-the-article race" },
+  { type: "listen-choose", icon: "headphones", title: "Listen & choose" },
+  { type: "sentence-order", icon: "blocks", title: "Sentence builder" },
+  { type: "odd-one-out", icon: "search", title: "Odd one out" },
+  { type: "dialogue-complete", icon: "chat", title: "Dialogue completion" },
+  { type: "memory-flip", icon: "cards", title: "Memory flip" },
+  { type: "speed-round", icon: "bolt", title: "Speed round" },
+  { type: "word-building", icon: "letters", title: "Word building" },
+  { type: "picture-choice", icon: "image", title: "Picture choice" },
 ] as const;
 
 const TRICKS: Record<string, Record<LangCode, string>> = {
@@ -86,22 +86,21 @@ const TRICKS: Record<string, Record<LangCode, string>> = {
 };
 
 const EMOJI: [RegExp, string][] = [
-  [/dog|hund|chien/i, "🐶"], [/cat|katze|chat/i, "🐱"], [/house|haus|maison/i, "🏠"],
-  [/coffee|kaffee|café/i, "☕"], [/water|wasser|eau/i, "💧"], [/book|buch|livre/i, "📖"],
-  [/car|auto|voiture/i, "🚗"], [/train|zug/i, "🚆"], [/bread|brot|pain/i, "🍞"],
-  [/apple|apfel|pomme/i, "🍎"], [/school|schule|école/i, "🏫"], [/friend|freund|ami/i, "🧑‍🤝‍🧑"],
-  [/family|familie|famille/i, "👨‍👩‍👧"], [/sun|sonne|soleil/i, "☀️"], [/rain|regen|pluie/i, "🌧️"],
-  [/doctor|arzt|médecin/i, "🩺"], [/money|geld|argent/i, "💶"], [/time|zeit|heure/i, "⏰"],
-  [/food|essen|nourriture/i, "🍽️"], [/city|stadt|ville/i, "🏙️"], [/phone|telefon|téléphone/i, "📱"],
-  [/key|schlüssel|clé/i, "🔑"], [/door|tür|porte/i, "🚪"], [/table|tisch/i, "🪑"],
-  [/child|kind|enfant/i, "🧒"], [/man|mann|homme/i, "👨"], [/woman|frau|femme/i, "👩"],
-  [/bird|vogel|oiseau/i, "🐦"], [/fish|fisch|poisson/i, "🐟"], [/tree|baum|arbre/i, "🌳"],
+  [/dog|hund|chien/i, "fox"], [/cat|katze|chat/i, "fox"], [/house|haus|maison/i, "home"],
+  [/coffee|kaffee|café/i, "coffee"], [/water|wasser|eau/i, ""], [/book|buch|livre/i, "book"],
+  [/car|auto|voiture/i, ""], [/train|zug/i, ""], [/bread|brot|pain/i, ""],
+  [/apple|apfel|pomme/i, ""], [/school|schule|école/i, ""], [/friend|freund|ami/i, "‍‍"],
+  [/family|familie|famille/i, "‍‍"], [/sun|sonne|soleil/i, "sun"], [/rain|regen|pluie/i, ""],
+  [/doctor|arzt|médecin/i, "medical"], [/money|geld|argent/i, ""], [/time|zeit|heure/i, "target"],
+  [/food|essen|nourriture/i, ""], [/city|stadt|ville/i, ""], [/phone|telefon|téléphone/i, "phone"],
+  [/key|schlüssel|clé/i, "key"], [/door|tür|porte/i, ""], [/table|tisch/i, ""],
+  [/child|kind|enfant/i, ""], [/man|mann|homme/i, "person"], [/woman|frau|femme/i, "person"],
+  [/bird|vogel|oiseau/i, ""], [/fish|fisch|poisson/i, ""], [/tree|baum|arbre/i, ""],
 ];
 const emojiFor = (w: string, en: string) => EMOJI.find(([re]) => re.test(w) || re.test(en))?.[1];
 
 function articleOf(word: string, lang: LangCode): { article: string; noun: string } | null {
-  const m = word.trim().match(/^(der|die|das|le|la|les|l')\s*(.+)$/i);
-  if (!m) return null;
+  const m = word.trim().match(/^(der|die|das|le|la|les|l')\s*(.+)$/i);  if (!m) return null;
   const article = m[1].toLowerCase();
   if (lang === "de" && !["der", "die", "das"].includes(article)) return null;
   if (lang === "fr" && !["le", "la"].includes(article)) return null; // l'/les hide gender — skip in race
@@ -157,7 +156,7 @@ export function activitiesFor(lang: LangCode): Activity[] {
         pick(pool, 5, seed).forEach((w, i) => {
           const wrong = pick(pool.filter((x) => x.slug !== w.slug), 3, seed + i).map((x) => x.english);
           rounds.push({ kind: "choice", instruction: "Listen. What does it mean? Tap the meaning.",
-            prompt: "🎧 Tap 🔊 to listen again.", speak: w.word, english: w.english, targetText: w.word,
+            prompt: " Tap to listen again.", speak: w.word, english: w.english, targetText: w.word,
             options: seeded([w.english, ...wrong], seed + i), answer: w.english, why: `“${w.word}” means “${w.english}”.` });
         });
         break;
@@ -165,13 +164,13 @@ export function activitiesFor(lang: LangCode): Activity[] {
         pick(pool, 6, seed).forEach((w, i) => {
           const wrong = pick(pool.filter((x) => x.slug !== w.slug), 3, seed + i).map((x) => x.word);
           rounds.push({ kind: "choice", instruction: "Fast! Tap the right word.",
-            prompt: `⚡ “${w.english}”`, english: w.english, targetText: w.word,
+            prompt: ` “${w.english}”`, english: w.english, targetText: w.word,
             options: seeded([w.word, ...wrong], seed + i), answer: w.word, why: `“${w.english}” is “${w.word}”.` });
         });
         break;
       case "picture-choice": {
         const withEmoji = pool.map((w) => ({ w, e: emojiFor(w.word, w.english) })).filter((x) => x.e);
-        pick(withEmoji.length >= 4 ? withEmoji : pool.map((w) => ({ w, e: "⭐" })), 5, seed).forEach(({ w, e }, i) => {
+        pick(withEmoji.length >= 4 ? withEmoji : pool.map((w) => ({ w, e: "star" })), 5, seed).forEach(({ w, e }, i) => {
           const wrong = pick(pool.filter((x) => x.slug !== w.slug), 3, seed + i).map((x) => x.word);
           rounds.push({ kind: "choice", instruction: "Look at the picture. Tap the right word.",
             prompt: `${e}  “${w.english}”`, speak: w.word, english: w.english, targetText: w.word,
@@ -188,7 +187,7 @@ export function activitiesFor(lang: LangCode): Activity[] {
           const stranger = pick(pool.filter((w) => w.theme !== theme), 1, seed + i)[0];
           if (!stranger) return;
           rounds.push({ kind: "choice", instruction: "Three words are friends. One is different. Tap the different one.",
-            prompt: "🕵️ Which one is different?", english: stranger.english, targetText: stranger.word,
+            prompt: " Which one is different?", english: stranger.english, targetText: stranger.word,
             options: seeded([...trio.map((w) => w.word), stranger.word], seed + i),
             answer: stranger.word, why: `The other three are all about “${theme}”. “${stranger.word}” means “${stranger.english}”.` });
         });
@@ -202,7 +201,7 @@ export function activitiesFor(lang: LangCode): Activity[] {
         pick(lines.length ? lines : fallback, 4, seed).forEach((line, i) => {
           const clean = line.target.replace(/[.!?]+$/, "");
           rounds.push({ kind: "order", instruction: "Make this sentence. Tap the words in the right order.",
-            prompt: "🧱 Make this sentence:", english: line.english,
+            prompt: " Make this sentence:", english: line.english,
             words: seeded(clean.split(/\s+/), seed + i),
             answer: clean, why: line.target });
         });
@@ -218,7 +217,7 @@ export function activitiesFor(lang: LangCode): Activity[] {
           pick(dialogue, 4, seed).forEach((d, i) => {
             const wrong = pick(dialogue.filter((x) => x.target !== d.target), 3, seed + i).map((x) => x.target);
             rounds.push({ kind: "choice", instruction: "How does Pip say this? Tap the right sentence.",
-              prompt: `💬 “${d.english}”`, english: d.english, targetText: d.target,
+              prompt: ` “${d.english}”`, english: d.english, targetText: d.target,
               options: seeded([d.target, ...wrong], seed + i), answer: d.target, why: `“${d.english}” is “${d.target}”.` });
           });
         }
@@ -233,7 +232,7 @@ export function activitiesFor(lang: LangCode): Activity[] {
           const bare = w.word.replace(/^(der|die|das|le|la|les)\s+/i, "");
           const letters = seeded(bare.replace(/\s/g, "").split(""), seed + i);
           rounds.push({ kind: "order", instruction: "Make this word. Tap the letters in the right order.",
-            prompt: "🔤 Make this word:", english: w.english,
+            prompt: " Make this word:", english: w.english,
             words: letters, answer: bare.replace(/\s/g, ""), why: w.word });
         });
         break;
@@ -326,7 +325,7 @@ export function lessonActivityFor(
   // Listening ×4 — hear it, choose the meaning
   pick(pool, flavour.listen, seed + 1).forEach((w, i) => rounds.push({
     kind: "choice", instruction: "Listen. What does it mean? Tap the meaning.",
-    prompt: "🎧 Tap 🔊 to listen again.", speak: w.word, english: w.english, targetText: w.word,
+    prompt: " Tap to listen again.", speak: w.word, english: w.english, targetText: w.word,
     options: seeded([w.english, ...wrongEnglish(w, 3, seed + i)], seed + i),
     answer: w.english, why: `“${w.word}” means “${w.english}”.`,
   }));
@@ -334,7 +333,7 @@ export function lessonActivityFor(
   pick(lines.length ? lines : pool.map((w) => ({ target: w.word, english: w.english })), flavour.speak, seed + 2)
     .forEach((l: any) => rounds.push({
       kind: "speak", instruction: "Say this out loud. Then tap the mic and say it again.",
-      prompt: "🎤 Say this:", say: l.target, english: l.english,
+      prompt: " Say this:", say: l.target, english: l.english,
     }));
   // Word arranging ×4 — build the sentence
   const sentences = lines.filter((l: any) => l.target.split(/\s+/).length >= 2 && l.target.split(/\s+/).length <= 9);
@@ -343,7 +342,7 @@ export function lessonActivityFor(
     .forEach((line: any, i: number) => {
       const clean = line.target.replace(/[.!?]+$/, "");
       rounds.push({ kind: "order", instruction: "Make this sentence. Tap the words in the right order.",
-        prompt: "🧱 Make this sentence:", english: line.english,
+        prompt: " Make this sentence:", english: line.english,
         words: seeded(clean.split(/\s+/), seed + i), answer: clean, why: line.target });
     });
   // Matching ×2 + memory flip ×1
@@ -375,13 +374,13 @@ export function lessonActivityFor(
     const wrong = pick(lines.filter((x: any) => x.target !== d.target), 3, seed + rounds.length).map((x: any) => x.target);
     if (wrong.length < 3) break;
     rounds.push({ kind: "choice", instruction: "How does Pip say this? Tap the right sentence.",
-      prompt: `💬 “${d.english}”`, english: d.english, targetText: d.target,
+      prompt: ` “${d.english}”`, english: d.english, targetText: d.target,
       options: seeded([d.target, ...wrong], seed + rounds.length), answer: d.target, why: `“${d.english}” is “${d.target}”.` });
   }
   // Typing ×3 — write the word
   pick(pool, flavour.type, seed + 10).forEach((w) => rounds.push({
     kind: "type", instruction: `Type this word in ${lang === "de" ? "German" : "French"}.`,
-    prompt: `⌨️ “${w.english}”`, english: w.english,
+    prompt: `⌨ “${w.english}”`, english: w.english,
     answer: w.word, why: `“${w.english}” is “${w.word}”.`,
   }));
   // Article race top-up to 24
@@ -390,14 +389,14 @@ export function lessonActivityFor(
   while (rounds.length < 24 && nouns.length) {
     const { w, a } = pick(nouns, 1, seed + 20 + ti)[0]; ti += 1;
     rounds.push({ kind: "choice", instruction: "Which little word goes in front? Tap it.",
-      prompt: `🏁 ___ ${a!.noun}`, speak: w.word, english: w.english, targetText: w.word,
+      prompt: ` ___ ${a!.noun}`, speak: w.word, english: w.english, targetText: w.word,
       options: lang === "de" ? ["der", "die", "das"] : ["le", "la"], answer: a!.article,
       why: `It is “${w.word}”. Learn the little word and the noun together, like one word.` });
   }
   const base = seeded(rounds, seed).slice(0, 24).map(annotateRound);
   return {
     id: `${lessonSlug}:act:lesson`, unitIndex: unitIdx, type: "lesson-activity",
-    icon: "🎮", title: `Activity — ${title}`,
+    icon: "game", title: `Activity — ${title}`,
     trick: TRICKS["article-race"][lang],
     // Mistake review (Dev, 2026-12-25): up to 3 due items from earlier
     // lessons, varied form, replacing rounds — total stays 24.
@@ -452,17 +451,17 @@ export function bossActivityFor(lang: LangCode, slug: string, attempt = 0): Acti
   const nListen = Math.round(total * 0.25), nChoice = Math.round(total * 0.3),
     nOrder = Math.round(total * 0.2), nType = Math.round(total * 0.15);
   pick(pool, nListen, seed + 1).forEach((w, i) => rounds.push({
-    kind: "choice", instruction: "👑 Boss: Listen. What does it mean?",
-    prompt: "🎧 Tap 🔊 to listen again.", speak: w.word, english: w.english, targetText: w.word,
+    kind: "choice", instruction: " Boss: Listen. What does it mean?",
+    prompt: " Tap to listen again.", speak: w.word, english: w.english, targetText: w.word,
     options: seeded([w.english, ...wrongEnglish(w, 3, seed + i)], seed + i),
     answer: w.english, why: `“${w.word}” means “${w.english}”.` }));
   pick(pool, nChoice, seed + 2).forEach((w, i) => rounds.push(i % 2 ? {
-    kind: "choice", instruction: `👑 Boss: How do you say this in ${lang === "de" ? "German" : "French"}?`,
+    kind: "choice", instruction: ` Boss: How do you say this in ${lang === "de" ? "German" : "French"}?`,
     prompt: `“${w.english}”`, english: w.english, targetText: w.word,
     options: seeded([w.word, ...wrongWords(w, 3, seed + i)], seed + i),
     answer: w.word, why: `“${w.english}” is “${w.word}”.`,
   } : {
-    kind: "choice", instruction: "👑 Boss: What does this mean?",
+    kind: "choice", instruction: " Boss: What does this mean?",
     prompt: `“${w.word}”`, speak: w.word, english: w.english, targetText: w.word,
     options: seeded([w.english, ...wrongEnglish(w, 3, seed + i)], seed + i),
     answer: w.english, why: `“${w.word}” means “${w.english}”.`,
@@ -472,25 +471,25 @@ export function bossActivityFor(lang: LangCode, slug: string, attempt = 0): Acti
     .map((w) => ({ target: w.example as string, english: `A sentence with “${w.english}”` })), nOrder, seed + 3)
     .forEach((line: any, i: number) => {
       const clean = line.target.replace(/[.!?]+$/, "");
-      rounds.push({ kind: "order", instruction: "👑 Boss: Make this sentence.",
-        prompt: "🧱 Make this sentence:", english: line.english,
+      rounds.push({ kind: "order", instruction: " Boss: Make this sentence.",
+        prompt: " Make this sentence:", english: line.english,
         words: seeded(clean.split(/\s+/), seed + i), answer: clean, why: line.target });
     });
   pick(pool, nType, seed + 4).forEach((w) => rounds.push({
-    kind: "type", instruction: `👑 Boss: Type this word in ${lang === "de" ? "German" : "French"}.`,
-    prompt: `⌨️ “${w.english}”`, english: w.english, answer: w.word,
+    kind: "type", instruction: ` Boss: Type this word in ${lang === "de" ? "German" : "French"}.`,
+    prompt: `⌨ “${w.english}”`, english: w.english, answer: w.word,
     why: `“${w.english}” is “${w.word}”.` }));
   if (exercises.length) pick(exercises, Math.min(4, exercises.length), seed + 5)
     .forEach((e) => rounds.push({
-      kind: "choice", instruction: "👑 Boss: Read. Then tap the right answer.",
+      kind: "choice", instruction: " Boss: Read. Then tap the right answer.",
       prompt: e.prompt, options: e.options, answer: e.answer, why: e.explanation, targetText: e.answer }));
   let ti = 0;
   while (rounds.length < total && cleanLines.length) {
     const d = pick(cleanLines, 1, seed + 50 + ti)[0]; ti += 1;
     const wrong = pick(cleanLines.filter((x) => x.target !== d.target), 3, seed + 50 + ti).map((x) => x.target);
     if (wrong.length < 3) break;
-    rounds.push({ kind: "choice", instruction: "👑 Boss: How does Pip say this?",
-      prompt: `💬 “${d.english}”`, english: d.english, targetText: d.target,
+    rounds.push({ kind: "choice", instruction: " Boss: How does Pip say this?",
+      prompt: ` “${d.english}”`, english: d.english, targetText: d.target,
       options: seeded([d.target, ...wrong], seed + 50 + ti), answer: d.target,
       why: `“${d.english}” is “${d.target}”.` });
   }
@@ -498,7 +497,7 @@ export function bossActivityFor(lang: LangCode, slug: string, attempt = 0): Acti
     : `${lang}:u${unitIdx + 1}:l12`;
   return {
     id: `${slug}:act:lesson`, unitIndex: unitIdx, type: "boss-test",
-    icon: "👑", title: lesson.title, trick: "Boss trick: say every answer out loud first. Your mouth remembers!",
+    icon: "crown", title: lesson.title, trick: "Boss trick: say every answer out loud first. Your mouth remembers!",
     rounds: seeded(rounds, seed).slice(0, total).map(annotateRound),
     lessonSlug: slug, lessonOrder: lessons.findIndex((l) => l.slug === slug),
     boss: true, passPct: 80,

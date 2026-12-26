@@ -1,5 +1,6 @@
 "use client";
 import { Suspense, useCallback, useEffect, useState } from "react";
+import Icon from "@/components/Icon";
 import Link from "next/link";
 import { useParams } from "next/navigation";
 import { MainLanguagePicker, type Lang } from "@/components/LangToggle";
@@ -30,7 +31,7 @@ function ActivityInner() {
   }, [id, actLang]);
   useEffect(() => { if (ready && !needsPick) load(); }, [load, ready, needsPick]);
 
-  if (!ready) return <p className="py-16 text-center text-ink/50">Loading your game… 🦊</p>;
+  if (!ready) return <p className="py-16 text-center text-ink/50">Loading your game… <Icon name="fox" /> </p>;
   if (needsPick) return <MainLanguagePicker onPick={pick} current={isGuest ? lang : null} />;
   const backBtn = (
     <Link href={`/learn/lessons?lang=${actLang}`} className="btn-ghost min-h-[52px] px-5 py-2.5 text-base">
@@ -41,14 +42,14 @@ function ActivityInner() {
     return (
       <div className="mx-auto max-w-2xl py-12 text-center">
         <div className="card">
-          <p className="display mb-2 text-2xl font-extrabold">🦊 One main language</p>
+          <p className="display mb-2 text-2xl font-extrabold"><Icon name="fox" /> One main language</p>
           <p className="mb-5 text-ink/60">This game is in your other language. Switch in Menu → Settings → Learning.</p>
           {backBtn}
         </div>
       </div>
     );
   }
-  if (!activity) return <p className="py-16 text-center text-ink/50">Loading your game… 🦊</p>;
+  if (!activity) return <p className="py-16 text-center text-ink/50">Loading your game… <Icon name="fox" /> </p>;
 
   const m = id.match(/:act:(-?\d+):(\d+)$/);
   const unitIdx = m ? Number(m[1]) : 0;
@@ -61,14 +62,14 @@ function ActivityInner() {
   return (
     <div className="mx-auto max-w-2xl py-8 sm:py-12">
       {backBtn}
-      <p className="eyebrow mt-6">🎮 Fun activity · +10 XP</p>
-      <h1 className="display mt-2 text-3xl font-extrabold sm:text-4xl">{activity.icon} {activity.title}</h1>
+      <p className="eyebrow mt-6"><Icon name="game" /> Fun activity · +10 XP</p>
+      <h1 className="display mt-2 text-[1.65rem] font-extrabold leading-tight sm:text-4xl"><Icon name={activity.icon} /> {activity.title}</h1>
       {locked ? (
         <div className="card mt-6 text-center">
           <div className="mb-2 flex justify-center">
-            <Mascot size={104} lang={actLang} mood="encourage" message="Clear the lesson first! 🐾" />
+            <Mascot size={104} lang={actLang} mood="encourage" message="Clear the lesson first! " />
           </div>
-          <p className="display mb-2 text-2xl font-extrabold">🔒 This game is locked</p>
+          <p className="display mb-2 text-2xl font-extrabold"><Icon name="lock" /> This game is locked</p>
           <p className="mx-auto mb-6 max-w-md text-ink/60">
             Clear the lesson before it first — every question right, wrong
             answers retried. Then this game unlocks.
@@ -76,21 +77,21 @@ function ActivityInner() {
           {gateLesson && (
             <Link href={`/learn/lesson/${encodeURIComponent(gateLesson.slug)}`}
               className="btn-primary inline-block min-h-[60px] px-8 py-3 text-xl">
-              ▶ Go to my lesson
+              <Icon name="play" /> Go to my lesson
             </Link>
           )}
         </div>
       ) : (
         <div className="card mt-6">
           <p className="mb-4 rounded-2xl bg-amber-50 px-4 py-3 font-bold text-amber-900">
-            🔒 Pass rule: every question must end right. Wrong? Try again until it is right — then you clear it!
+            <Icon name="lock" /> Pass rule: every question must end right. Wrong? Try again until it is right — then you clear it!
           </p>
           <ActivityGame activity={activity} lang={actLang}
             onDone={() => { setCleared(true); load(); }} />
           {cleared && (
             <Link href={`/learn/lessons?lang=${actLang}`}
               className="btn-primary mt-5 block min-h-[60px] px-8 py-3 text-center text-xl">
-              Back to my path ▶
+              Back to my path <Icon name="play" /> 
             </Link>
           )}
         </div>

@@ -1,10 +1,11 @@
 "use client";
 import { useState } from "react";
+import Icon from "@/components/Icon";
 import { speakText } from "@/lib/tts";
 import TtsSpeedToggle, { SlowReplay } from "@/components/TtsSpeedToggle";
 
 type Lang = "de" | "fr" | "en";
-const LABELS: Record<Lang, string> = { de: "🇩🇪 German", fr: "🇫🇷 French", en: "🇬🇧 English" };
+const LABELS: Record<Lang, string> = { de: " German", fr: " French", en: " English" };
 
 /**
  * Translator: dictionary result and AI full-sentence translation side by
@@ -51,15 +52,15 @@ export default function TranslatePage() {
   const listen = (value: string, lang: Lang) => (
     <span className="ml-2 inline-flex items-center gap-1 align-middle">
       <button aria-label="Listen" className="text-xl text-bleu"
-        onClick={() => speakText(value, lang, { rate: 0.9 })}>🔊</button>
+        onClick={() => speakText(value, lang, { rate: 0.9 })}><Icon name="volume" /> </button>
       <SlowReplay text={value} lang={lang} className="!h-9 !w-9 text-base" />
     </span>
   );
 
   return (
     <div className="mx-auto max-w-3xl py-12">
-      <p className="eyebrow">🔁 German ↔ French ↔ English</p>
-      <h1 className="display mb-2 text-3xl font-extrabold sm:text-4xl">Translator</h1>
+      <p className="eyebrow"><Icon name="refresh" /> German ↔ French ↔ English</p>
+      <h1 className="display mb-2 text-[1.65rem] font-extrabold leading-tight sm:text-4xl">Translator</h1>
       <p className="mb-8 text-ink/60">
         Two answers, side by side: the <strong>dictionary</strong> (every flashcard word +
         an everyday phrase book — exact for words, honest about what it does not know) and{" "}
@@ -84,7 +85,7 @@ export default function TranslatePage() {
           <div className="grid gap-4 sm:grid-cols-2">
             {/* Dictionary result */}
             <div className="rounded-2xl bg-paper p-5 ring-2 ring-bleu/15">
-              <p className="mb-2 text-xs font-extrabold uppercase tracking-wide text-bleu">📖 Dictionary</p>
+              <p className="mb-2 text-xs font-extrabold uppercase tracking-wide text-bleu"><Icon name="book" /> Dictionary</p>
               {result.translation ? (
                 <p className="target display text-2xl font-bold">{result.translation}{listen(result.translation, result.to ?? to)}</p>
               ) : (
@@ -97,7 +98,7 @@ export default function TranslatePage() {
             </div>
             {/* AI full-sentence translation */}
             <div className="rounded-2xl bg-paper p-5 ring-2 ring-brand/15">
-              <p className="mb-2 text-xs font-extrabold uppercase tracking-wide text-brand">🤖 AI translation</p>
+              <p className="mb-2 text-xs font-extrabold uppercase tracking-wide text-brand"><Icon name="bot" /> AI translation</p>
               {result.ai?.available && result.ai.translation ? (
                 <p className="target display text-2xl font-bold">{result.ai.translation}{listen(result.ai.translation, result.to ?? to)}</p>
               ) : (

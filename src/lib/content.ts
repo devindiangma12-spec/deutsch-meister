@@ -154,13 +154,13 @@ export function buildRoleTask(lang: LangCode, u: any, ui: number, ri: number): R
   };
   switch (ri) {
     case 0: return {
-      kind: "dialogue", icon: "💬", title: "Meet the talk",
+      kind: "dialogue", icon: "chat", title: "Meet the talk",
       instruction: "First meet the people and the new words. Read the first lines, listen, then check what line 1 means.",
       lines: dialogue.slice(0, 3),
       question: dialogue[0] ? meaningQuestion(dialogue, dialogue[0], ui) : undefined,
     };
     case 1: return {
-      kind: "grammar", icon: "🧩", title: `Rule detective: ${u.grammar?.title ?? "the easy rule"}`,
+      kind: "grammar", icon: "puzzle", title: `Rule detective: ${u.grammar?.title ?? "the easy rule"}`,
       instruction: "This lesson is about ONE rule. Look at the examples, find the pattern, then answer the rule question.",
       lines: rotated(u.grammar?.examples ?? [], ui, 3),
       question: exQuestion(choiceEx, 0),
@@ -173,7 +173,7 @@ export function buildRoleTask(lang: LangCode, u: any, ui: number, ri: number): R
       const order = lines.map((l) => dialogue.indexOf(l) + 1).join(" → ");
       const focus = lines[1] ?? lines[0];
       return {
-        kind: "listening", icon: "🎧", title: "Listening challenge — ears first!",
+        kind: "listening", icon: "headphones", title: "Listening challenge — ears first!",
         instruction: "Do NOT read first. Press play, listen to the whole talk, then answer. Open the words only after you tried.",
         lines, orderLabel: `Talk order in this unit: lines ${order}`,
         question: focus ? { ...meaningQuestion(dialogue, focus, ui + 2),
@@ -181,7 +181,7 @@ export function buildRoleTask(lang: LangCode, u: any, ui: number, ri: number): R
       };
     }
     case 3: return {
-      kind: "words", icon: "🔤", title: "More words — type it yourself",
+      kind: "words", icon: "letters", title: "More words — type it yourself",
       instruction: `Words about: ${(u.vocabThemes ?? []).join(" · ") || u.title}. No buttons this time — type the answer yourself.`,
       lines: rotated(u.grammar?.examples ?? [], ui + 2, 2),
       question: exQuestion(typeEx.length ? typeEx : choiceEx, 1, typeEx.length > 0),
@@ -192,7 +192,7 @@ export function buildRoleTask(lang: LangCode, u: any, ui: number, ri: number): R
       const keywords: string[] = [...new Set<string>(model.toLowerCase().replace(/[^\p{L}\s-]/gu, " ")
         .split(/\s+/).filter((w) => w.length > 3))].slice(0, 6);
       return {
-        kind: "mission", icon: "✍️", title: "Speaking + writing mission",
+        kind: "mission", icon: "pen", title: "Speaking + writing mission",
         instruction: "Your real-life mission. First say it out loud, then write your own sentence — true for YOU.",
         writingPrompt: `Mission: ${u.mission} Now write 1–3 sentences in ${langName}. Start like the model sentence, then make it true for you.`,
         model, modelEnglish: modelLine?.english ?? u.grammar?.examples?.[0]?.english,
@@ -201,7 +201,7 @@ export function buildRoleTask(lang: LangCode, u: any, ui: number, ri: number): R
       };
     }
     default: return {
-      kind: "review", icon: "🏆", title: "Review + mistake clinic",
+      kind: "review", icon: "trophy", title: "Review + mistake clinic",
       instruction: "Last lesson of the unit: check everything, fix one mistake, and prove the can-do.",
       question: exQuestion(choiceEx.length ? choiceEx : exercises, 2),
       checklist: [
@@ -224,17 +224,17 @@ export function buildRoleTask(lang: LangCode, u: any, ui: number, ri: number): R
  * own fun task + game, never the whole unit dialogue/grammar again.
  */
 export const PRACTICE_ROLES = [
-  { role: "🎧 Dictation detective", kind: "dictation", icon: "🎧",
-    title: "Dictation detective", instruction: "Ears only! Listen to each line, catch the words, then type what you heard in the game. Slow replay is your friend 🐢" },
-  { role: "🗣️ Speaking mission", kind: "speaking", icon: "🗣️",
+  { role: " Dictation detective", kind: "dictation", icon: "headphones",
+    title: "Dictation detective", instruction: "Ears only! Listen to each line, catch the words, then type what you heard in the game. Slow replay is your friend " },
+  { role: " Speaking mission", kind: "speaking", icon: "chat",
     title: "Speaking mission — your story", instruction: "Retell the unit story in your own words, out loud. No reading! Pip listens in the game." },
-  { role: "📖 Reading adventure", kind: "reading", icon: "📖",
+  { role: " Reading adventure", kind: "reading", icon: "book",
     title: "Reading adventure", instruction: "Read the talk like a little story. Who says what? What happens next? Answer in the game." },
-  { role: "✍️ Writing workshop", kind: "writing", icon: "✍️",
+  { role: " Writing workshop", kind: "writing", icon: "pen",
     title: "Writing workshop", instruction: "Write your own sentences with this unit's words — true for YOU. Short and fun, 1–3 sentences." },
-  { role: "🔀 Mix-and-match combos", kind: "combos", icon: "🔀",
+  { role: " Mix-and-match combos", kind: "combos", icon: "shuffle",
     title: "Mix-and-match combos", instruction: "New combinations! Old words, new sentences — this is how real talking works." },
-  { role: "👑 Mastery game", kind: "mastery", icon: "👑",
+  { role: " Mastery game", kind: "mastery", icon: "crown",
     title: "Mastery game", instruction: "Everything from this unit, mixed like a game show. Beat it and the Boss level opens!" },
 ] as const;
 
@@ -272,7 +272,7 @@ export function buildDeepTask(lang: LangCode, u: any, ui: number, pi: number): R
 }
 
 export function bossTask(levelBoss: boolean, label: string): RoleTask {
-  return { kind: "boss", icon: "👑",
+  return { kind: "boss", icon: "crown",
     title: levelBoss ? `Level Boss — ${label}` : `Unit Boss — ${label}`,
     instruction: levelBoss
       ? "Boss level! Beat 80% to open the next level. First try counts — wrong answers show you the right one, then you move on. No punishment: fail and Pip gives you a quick repair round, then try again with new questions."
@@ -307,7 +307,7 @@ export function serialLessons(lang: LangCode) {
     order: i, role: "On-ramp", title: l.title, canDo: "Sounds, letters and how this course works — before Lesson 1.",
     body: l.body, examples: l.examples ?? [], practice: l.practice ?? [], kind: "pre",
     roleIndex: i + 1,
-    task: { kind: "onramp", icon: "🌱", title: `Start here ${i + 1}: ${l.title}`,
+    task: { kind: "onramp", icon: "sprout", title: `Start here ${i + 1}: ${l.title}`,
       instruction: "Sounds and letters first — listen, say it out loud, then play the game.",
       lines: (l.examples ?? []).map((e: any) => ({ target: e.target, english: e.english })),
       checklist: ["I listened to every line", "I said every line out loud"] } as RoleTask,
@@ -316,7 +316,7 @@ export function serialLessons(lang: LangCode) {
   lessons.push({
     slug: `${lang}:pre:boss`, language: lang, level: "Pre-A1", unit: "Pre-A1 · Start here",
     unitNumber: 0, unitTitle: "Start here", unitIndex: -1, order: 50,
-    role: "👑 Start Boss", title: "Start Boss — sounds and letters",
+    role: " Start Boss", title: "Start Boss — sounds and letters",
     canDo: "Prove your sounds, letters and gender trick before A1.",
     kind: "boss", bossScope: "pre", roleIndex: 7, task: bossTask(false, "Start here"),
   });
@@ -356,7 +356,7 @@ export function serialLessons(lang: LangCode) {
     lessons.push({
       slug: `${lang}:u${ui + 1}:boss`, language: lang, level: u.level ?? "A1",
       unit: `Unit ${ui + 1} · ${u.title}`, order: 100 + ui * 20 + 12,
-      role: "👑 Unit Boss", unitNumber: ui + 1, unitTitle: u.title, unitIndex: ui,
+      role: " Unit Boss", unitNumber: ui + 1, unitTitle: u.title, unitIndex: ui,
       title: `Unit ${ui + 1} Boss — ${u.title}`, canDo: u.canDo,
       subtitle: "Boss level · beat 80% to open the next unit",
       kind: "boss", bossScope: "unit", unitSlug: u.slug, roleIndex: 13,
@@ -368,7 +368,7 @@ export function serialLessons(lang: LangCode) {
       lessons.push({
         slug: `${lang}:level:${String(lvl).toLowerCase()}:boss`, language: lang, level: lvl,
         unit: `${lvl} · Level Boss`, order: 100 + ui * 20 + 13,
-        role: `🏆 ${lvl} Level Boss`, unitNumber: ui + 1, unitTitle: u.title, unitIndex: ui,
+        role: ` ${lvl} Level Boss`, unitNumber: ui + 1, unitTitle: u.title, unitIndex: ui,
         title: `${lvl} Level Boss`, canDo: `Prove your whole ${lvl} — all 8 units mixed.`,
         subtitle: "Level boss · beat 80% to open the next level",
         kind: "boss", bossScope: "level", roleIndex: 14,
@@ -439,4 +439,4 @@ export function reachedPool(lang: LangCode, doneSlugs: Set<string>) {
   };
 }
 export const FINISH_FIRST_LESSON =
-  "Finish your first lesson first — then your flashcards and quiz unlock with exactly the words you learned. 🦊";
+  "Finish your first lesson first — then your flashcards and quiz unlock with exactly the words you learned. ";

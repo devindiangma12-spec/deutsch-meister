@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import Icon from "@/components/Icon";
 import { ChevronLeft, ChevronRight, Volume2 } from 'lucide-react'
 import interviewData from '../data/interview/interview-questions.json'
 
@@ -39,7 +40,7 @@ export default function InterviewPrep({ apiKey }) {
     <div className="max-w-4xl mx-auto p-8">
       <div className="mb-8">
         <h1 className="text-4xl font-bold text-gray-900 dark:text-white mb-2">
-          💼 German Job Interview Prep
+          <Icon name="briefcase" /> German Job Interview Prep
         </h1>
         <p className="text-gray-600 dark:text-gray-400">
           Question {currentQuestionIndex + 1} of {questions.length}
@@ -67,9 +68,7 @@ export default function InterviewPrep({ apiKey }) {
             <h2 className="text-2xl font-bold mb-4">{currentQuestion.question}</h2>
             <button
               onClick={() => handleSpeechSynthesis(currentQuestion.question)}
-              className="flex items-center gap-2 bg-white/20 hover:bg-white/30 px-4 py-2 rounded
-                transition-all font-semibold"
-            >
+              className="flex items-center gap-2 bg-white/20 hover:bg-white/30 px-4 py-2 rounded                transition-all font-semibold"            >
               <Volume2 size={18} />
               Listen
             </button>
@@ -100,12 +99,10 @@ export default function InterviewPrep({ apiKey }) {
               value={userAnswer}
               onChange={(e) => setUserAnswer(e.target.value)}
               placeholder="Type your answer in German and compare with the model answer..."
-              className="w-full h-40 px-4 py-3 border-2 border-gray-300 dark:border-gray-600
-                rounded-lg focus:outline-none focus:border-primary dark:bg-gray-700
-                dark:text-white transition-colors resize-none"
-            />
+              className="w-full h-40 px-4 py-3 border-2 border-gray-300 dark:border-gray-600                rounded-lg focus:outline-none focus:border-primary dark:bg-gray-700
+                dark:text-white transition-colors resize-none"            />
             <p className="text-xs text-gray-500 dark:text-gray-400 mt-2">
-              💡 Tip: Practice speaking aloud before typing your answer!
+              <Icon name="bulb" /> Tip: Practice speaking aloud before typing your answer!
             </p>
           </div>
         </div>
@@ -114,10 +111,8 @@ export default function InterviewPrep({ apiKey }) {
         <div className="space-y-6">
           <button
             onClick={() => setShowModelAnswer(!showModelAnswer)}
-            className="w-full bg-primary hover:bg-primary/90 text-white font-bold py-3 px-6 rounded-lg
-              transition-all"
-          >
-            {showModelAnswer ? '👁️ Hide' : '👁️ Show'} Model Answer
+            className="w-full bg-primary hover:bg-primary/90 text-white font-bold py-3 px-6 rounded-lg              transition-all"          >
+            {showModelAnswer ? ' Hide' : ' Show'} Model Answer
           </button>
 
           {showModelAnswer && (
@@ -133,7 +128,7 @@ export default function InterviewPrep({ apiKey }) {
                     }
                   `}
                 >
-                  🇩🇪 German
+                  <Icon name="flag-de" /> German
                 </button>
                 <button
                   onClick={() => setActiveTab('english')}
@@ -144,7 +139,7 @@ export default function InterviewPrep({ apiKey }) {
                     }
                   `}
                 >
-                  🇬🇧 English
+                  <Icon name="globe" /> English
                 </button>
                 <button
                   onClick={() => setActiveTab('hinglish')}
@@ -155,7 +150,7 @@ export default function InterviewPrep({ apiKey }) {
                     }
                   `}
                 >
-                  🇮🇳 Hinglish
+                   Hinglish
                 </button>
               </div>
 
@@ -171,9 +166,7 @@ export default function InterviewPrep({ apiKey }) {
                     </p>
                     <button
                       onClick={() => handleSpeechSynthesis(currentQuestion.modelAnswer)}
-                      className="mt-4 flex items-center gap-2 bg-primary hover:bg-primary/90
-                        text-white px-4 py-2 rounded font-semibold transition-all"
-                    >
+                      className="mt-4 flex items-center gap-2 bg-primary hover:bg-primary/90                        text-white px-4 py-2 rounded font-semibold transition-all"                    >
                       <Volume2 size={18} />
                       Listen to Native
                     </button>
@@ -205,7 +198,7 @@ export default function InterviewPrep({ apiKey }) {
 
               {/* Tips */}
               <div className="bg-yellow-50 dark:bg-yellow-900/20 p-4 rounded border-l-4 border-yellow-400">
-                <p className="font-semibold text-gray-900 dark:text-white mb-2">💡 Tips for Success:</p>
+                <p className="font-semibold text-gray-900 dark:text-white mb-2"><Icon name="bulb" /> Tips for Success:</p>
                 <ul className="text-sm text-gray-700 dark:text-gray-300 space-y-1">
                   {currentQuestion.tips.map((tip, idx) => (
                     <li key={idx} className="flex gap-2">
@@ -225,10 +218,8 @@ export default function InterviewPrep({ apiKey }) {
         <button
           onClick={handlePrevious}
           disabled={currentQuestionIndex === 0}
-          className="flex items-center gap-2 px-6 py-3 bg-gray-200 dark:bg-gray-700
-            text-gray-900 dark:text-white rounded-lg font-semibold
-            hover:bg-gray-300 dark:hover:bg-gray-600 disabled:opacity-50 disabled:cursor-not-allowed"
-        >
+          className="flex items-center gap-2 px-6 py-3 bg-gray-200 dark:bg-gray-700            text-gray-900 dark:text-white rounded-lg font-semibold
+            hover:bg-gray-300 dark:hover:bg-gray-600 disabled:opacity-50 disabled:cursor-not-allowed"        >
           <ChevronLeft size={20} />
           Previous
         </button>
@@ -236,9 +227,7 @@ export default function InterviewPrep({ apiKey }) {
         <button
           onClick={handleNext}
           disabled={currentQuestionIndex === questions.length - 1}
-          className="flex items-center gap-2 px-6 py-3 bg-primary text-white rounded-lg font-semibold
-            hover:bg-primary/90 disabled:opacity-50 disabled:cursor-not-allowed"
-        >
+          className="flex items-center gap-2 px-6 py-3 bg-primary text-white rounded-lg font-semibold            hover:bg-primary/90 disabled:opacity-50 disabled:cursor-not-allowed"        >
           Next
           <ChevronRight size={20} />
         </button>
@@ -248,7 +237,7 @@ export default function InterviewPrep({ apiKey }) {
       {apiKey && (
         <div className="mt-8 bg-blue-50 dark:bg-blue-900/20 p-4 rounded border border-blue-200 dark:border-blue-800">
           <p className="text-sm text-blue-900 dark:text-blue-200">
-            ✨ <span className="font-semibold">AI Tutor Enabled:</span> You can ask the AI tutor for roleplay practice!
+            <Icon name="spark" /> <span className="font-semibold">AI Tutor Enabled:</span> You can ask the AI tutor for roleplay practice!
           </p>
         </div>
       )}

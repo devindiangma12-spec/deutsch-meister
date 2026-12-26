@@ -1,5 +1,6 @@
 "use client";
 import { useEffect, useId, useRef, useState } from "react";
+import Icon from "@/components/Icon";
 
 /**
  * Pip — DeuFra's own mascot (Dev, 2026-12-25): a cute round fox with a
@@ -15,8 +16,8 @@ export type MascotMood = "idle" | "happy" | "celebrate" | "encourage" | "think" 
 /* UI text is English (Dev, 2026-12-25) — Pip's bubbles too. German/French
    is learning content only, shown with English translation beside it. */
 const TAP_LINES: string[] = [
-  "Hi there! 👋", "You can do this! 💪", "Keep going!", "Exactly! 😄",
-  "One more lesson?", "Brilliant! ⭐", "Tap, tap — that's me!", "Small steps, big wins 🐾",
+  "Hi there! ", "You can do this! ", "Keep going!", "Exactly! ",
+  "One more lesson?", "Brilliant! ", "Tap, tap — that's me!", "Small steps, big wins ",
 ];
 
 export default function Mascot({
@@ -305,7 +306,7 @@ export default function Mascot({
             </g>
           )}
         </svg>
-        {tap > 0 && <span className="pip-heart" aria-hidden="true">❤️</span>}
+        {tap > 0 && <span className="pip-heart" aria-hidden="true"><Icon name="heart" /> </span>}
       </button>
     </div>
   );

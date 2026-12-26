@@ -1,5 +1,6 @@
 "use client";
 import Link from "next/link";
+import Icon from "@/components/Icon";
 import { useEffect, useRef, useState } from "react";
 import { useRouter, usePathname } from "next/navigation";
 import type { LanguageChoice } from "@/lib/choice";
@@ -21,7 +22,7 @@ type Item = { href: string; icon: string; label: string; sub: string; tint: stri
  * learned live under "More" — still one tap away, just not crowding the
  * top. There is ONE main language and NO top-corner switcher: switching
  * language happens only in Menu → Settings → Learning. Voice speed
- * (Slow/Normal) also lives in the menu and applies to every 🔊.
+ * (Slow/Normal) also lives in the menu and applies to every .
  */
 export default function Nav() {
   const [user, setUser] = useState<NavUser | null>(null);
@@ -63,31 +64,31 @@ export default function Nav() {
     {
       title: "Learn",
       items: [
-        { href: "/dashboard", icon: "🏠", label: "Dashboard", sub: "Continue where you left off", tint: "bg-brand/10" },
-        { href: `/learn/lessons?lang=${primaryLang}`, icon: "🛤️", label: "Lesson path", sub: "Your serial A1 → C2 journey", tint: "bg-sky-100" },
-        { href: `/learn/speaking?lang=${primaryLang}`, icon: "🦊", label: "Speaking with Pip", sub: "Voice call — hold the mic & talk", tint: "bg-red-100" },
-        { href: `/learn/review?lang=${primaryLang}`, icon: "⭐", label: "Daily review", sub: "2-minute memory check", tint: "bg-amber-100" },
-        { href: `/learn/flashcards?lang=${primaryLang}`, icon: "🃏", label: "Flashcards", sub: "Words due for review", tint: "bg-sky-100" },
-        { href: `/learn/quiz?lang=${primaryLang}`, icon: "❓", label: "Quiz", sub: "Mixed exercises, instant score", tint: "bg-red-100" },
+        { href: "/dashboard", icon: "home", label: "Dashboard", sub: "Continue where you left off", tint: "bg-brand/10" },
+        { href: `/learn/lessons?lang=${primaryLang}`, icon: "route", label: "Lesson path", sub: "Your serial A1 → C2 journey", tint: "bg-sky-100" },
+        { href: `/learn/speaking?lang=${primaryLang}`, icon: "fox", label: "Speaking with Pip", sub: "Voice call — hold the mic & talk", tint: "bg-red-100" },
+        { href: `/learn/review?lang=${primaryLang}`, icon: "star", label: "Daily review", sub: "2-minute memory check", tint: "bg-amber-100" },
+        { href: `/learn/flashcards?lang=${primaryLang}`, icon: "cards", label: "Flashcards", sub: "Words due for review", tint: "bg-sky-100" },
+        { href: `/learn/quiz?lang=${primaryLang}`, icon: "help", label: "Quiz", sub: "Mixed exercises, instant score", tint: "bg-red-100" },
       ],
     },
     {
       title: "More",
       items: [
-        { href: `/learn/reading?lang=${primaryLang}`, icon: "📖", label: "Reading", sub: "Jokes, stories & fun facts", tint: "bg-sky-100" },
-        { href: `/learn/reading?lang=${primaryLang}&tab=news`, icon: "🌍", label: "World news", sub: "Trending headlines, your language", tint: "bg-sky-100" },
-        { href: "/translate", icon: "🌐", label: "Translator", sub: "Dictionary + AI sentences", tint: "bg-sky-100" },
-        { href: "/learn/progress", icon: "📚", label: "What you learned", sub: "Things you can do now", tint: "bg-red-100" },
+        { href: `/learn/reading?lang=${primaryLang}`, icon: "book", label: "Reading", sub: "Jokes, stories & fun facts", tint: "bg-sky-100" },
+        { href: `/learn/reading?lang=${primaryLang}&tab=news`, icon: "globe", label: "World news", sub: "Trending headlines, your language", tint: "bg-sky-100" },
+        { href: "/translate", icon: "globe", label: "Translator", sub: "Dictionary + AI sentences", tint: "bg-sky-100" },
+        { href: "/learn/progress", icon: "books", label: "What you learned", sub: "Things you can do now", tint: "bg-red-100" },
       ],
     },
     {
       title: "Account",
       items: [
-        { href: "/settings", icon: "⚙️", label: "Settings", sub: "Account & learning language", tint: "bg-ink/5" },
+        { href: "/settings", icon: "gear", label: "Settings", sub: "Account & learning language", tint: "bg-ink/5" },
         // Admin link ONLY for the admin account (server sets isAdmin in
         // /api/auth/me; /admin itself re-checks on the server).
         ...(user?.isAdmin
-          ? [{ href: "/admin", icon: "🔐", label: "Admin", sub: "Users & progress overview", tint: "bg-red-100" }]
+          ? [{ href: "/admin", icon: "key", label: "Admin", sub: "Users & progress overview", tint: "bg-red-100" }]
           : []),
       ],
     },
@@ -108,10 +109,10 @@ export default function Nav() {
         {user && (
           <nav aria-label="Quick links" className="hidden items-center gap-1 lg:flex">
             {[
-              { href: "/dashboard", label: "🏠 Home" },
-              { href: `/learn/lessons?lang=${primaryLang}`, label: "🛤️ Path" },
-              { href: `/learn/speaking?lang=${primaryLang}`, label: "🦊 Speaking" },
-              { href: `/learn/review?lang=${primaryLang}`, label: "⭐ Review" },
+              { href: "/dashboard", label: " Home" },
+              { href: `/learn/lessons?lang=${primaryLang}`, label: " Path" },
+              { href: `/learn/speaking?lang=${primaryLang}`, label: " Speaking" },
+              { href: `/learn/review?lang=${primaryLang}`, label: " Review" },
             ].map((q) => (
               <Link key={q.label} href={q.href}
                 aria-current={pathname === q.href.split("?")[0] ? "page" : undefined}
@@ -138,7 +139,7 @@ export default function Nav() {
                     : "border-ink/10 bg-white/80 shadow-sm hover:border-ink/20 hover:shadow"
                 }`}
               >
-                <span className="flex h-8 w-8 items-center justify-center rounded-full bg-gradient-to-br from-brand to-bleu text-sm font-extrabold text-white">
+                <span className="flex h-8 w-8 items-center justify-center rounded-full bg-brand text-sm font-extrabold text-white">
                   {initial}
                 </span>
                 <span className="hidden max-w-[7rem] truncate text-sm font-bold sm:inline">{firstName}</span>
@@ -150,18 +151,18 @@ export default function Nav() {
               {menuOpen && (
                 <div
                   role="menu"
-                  className="menu-sheet absolute right-0 top-full z-50 mt-2.5 w-[min(92vw,20rem)] overflow-hidden rounded-3xl border border-ink/10 bg-white shadow-2xl"
+                  className="menu-sheet pop-origin absolute right-0 top-full z-50 mt-2.5 w-[min(92vw,20rem)] overflow-hidden rounded-3xl border border-ink/10 bg-white shadow-2xl"
                 >
                   {/* User header */}
-                  <div className="flex items-center gap-3 bg-gradient-to-r from-brand/[0.07] to-bleu/[0.07] px-4 py-3.5">
-                    <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-brand to-bleu text-lg font-extrabold text-white">
+                  <div className="flex items-center gap-3 bg-sky-50 px-4 py-3.5">
+                    <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-brand text-lg font-extrabold text-white">
                       {initial}
                     </span>
                     <div className="min-w-0">
                       <p className="truncate font-extrabold leading-tight">{user.name}</p>
                       <p className="text-xs text-ink/55">
                         {choice
-                          ? `Learning ${choice === "de" ? "🇩🇪 German" : "🇫🇷 French"} — your main language`
+                          ? `Learning ${choice === "de" ? " German" : " French"} — your main language`
                           : "Pick your main language to start"}
                       </p>
                     </div>
@@ -188,7 +189,7 @@ export default function Nav() {
                                 }`}
                               >
                                 <span className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-xl text-base ${it.tint}`}>
-                                  {it.icon}
+                                  <Icon name={it.icon} className="h-6 w-6" />
                                 </span>
                                 <span className={`min-w-0 truncate text-sm font-bold leading-tight ${active ? "text-brand" : ""}`}>
                                   {it.label}
@@ -203,7 +204,7 @@ export default function Nav() {
 
                   <details className="border-t border-ink/10 px-4 py-2.5">
                     <summary className="cursor-pointer text-sm font-bold text-ink/60">
-                      🔊 Voice settings
+                      <Icon name="volume" /> Voice settings
                     </summary>
                     <div className="pb-1 pt-2">
                       <TtsSpeedToggle />
@@ -216,7 +217,7 @@ export default function Nav() {
                       role="menuitem"
                       className="flex w-full items-center justify-center gap-2 rounded-2xl bg-red-50 px-3 py-2.5 text-sm font-bold text-red-600 transition-colors hover:bg-red-100"
                     >
-                      ↩️ Log out
+                      ↩ Log out
                     </button>
                   </div>
                 </div>

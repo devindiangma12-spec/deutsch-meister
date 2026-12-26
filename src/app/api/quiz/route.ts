@@ -58,7 +58,7 @@ export async function GET(req: Request) {
       answer: w.english, options: shuffle([...opts, w.english]) });
   }
   // Formative quiz: answers ride along so the child-simple UI can show
-  // instant ✅/❌ + the right answer; POST re-grades server-side by slug
+  // instant / + the right answer; POST re-grades server-side by slug
   // and feeds wrong answers into mistake repair.
   return NextResponse.json({ questions: shuffle(questions).slice(0, count) });
 }

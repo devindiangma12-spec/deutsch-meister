@@ -51,7 +51,7 @@ export async function POST(req: Request) {
         if (!(typeof total === "number" && total > 0 && typeof score === "number"
           && score >= Math.ceil(total * 0.8))) {
           return NextResponse.json({
-            error: "Boss not beaten yet — you need 80%. Quick repair round, then try again with new questions. You can do it! 🦊",
+            error: "Boss not beaten yet — you need 80%. Quick repair round, then try again with new questions. You can do it! ",
             locked: true, bossFailed: true, score, total,
           }, { status: 403 });
         }

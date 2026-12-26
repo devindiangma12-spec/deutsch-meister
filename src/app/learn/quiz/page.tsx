@@ -1,5 +1,6 @@
 "use client";
 import { Suspense, useState } from "react";
+import Icon from "@/components/Icon";
 import { useRouter, useSearchParams } from "next/navigation";
 import { MainLanguagePicker, GuestLanguageChip } from "@/components/LangToggle";
 import Link from "next/link";
@@ -10,7 +11,7 @@ import { SlowReplay } from "@/components/TtsSpeedToggle";
 
 /**
  * Child-simple quiz (Dev, 2026-12-25): ONE question at a time, simple
- * English instruction, instant ✅/❌ with the right answer shown and
+ * English instruction, instant / with the right answer shown and
  * spoken, then Next. Same API/XP/mistake-repair as before.
  */
 function instructionFor(q: any): string {
@@ -78,25 +79,25 @@ function QuizInner() {
     setBusy(false);
   }
 
-  if (!ready) return <p className="py-16 text-center text-ink/50">Loading… 🦊</p>;
+  if (!ready) return <p className="py-16 text-center text-ink/50">Loading… <Icon name="fox" /> </p>;
   if (needsPick) return <MainLanguagePicker onPick={pick} current={isGuest ? lang : null} />;
   return (
     <div className="mx-auto max-w-2xl py-12">
-      <p className="eyebrow">🏆 Easy quiz · ⭐ +5 XP for every right answer</p>
+      <p className="eyebrow"><Icon name="trophy" /> Easy quiz · <Icon name="star" /> +5 XP for every right answer</p>
       <div className="mb-6 flex flex-wrap items-center justify-between gap-3">
-        <h1 className="display text-3xl font-extrabold sm:text-4xl">Quiz</h1>
+        <h1 className="display text-[1.65rem] font-extrabold leading-tight sm:text-4xl">Quiz</h1>
         {isGuest && <GuestLanguageChip lang={lang} onChange={reopenPicker} />}
       </div>
 
       {lockedMsg && questions.length === 0 && !result && (
         <div className="card text-center">
           <div className="mb-3 flex justify-center">
-            <Mascot size={100} lang={lang} mood="encourage" message="First lesson first! 🦊" />
+            <Mascot size={100} lang={lang} mood="encourage" message="First lesson first! " />
           </div>
-          <p className="display mb-2 text-2xl font-bold">🔒 Finish your first lesson first</p>
+          <p className="display mb-2 text-2xl font-bold"><Icon name="lock" /> Finish your first lesson first</p>
           <p className="mb-5 text-lg font-semibold text-ink/60">{lockedMsg}</p>
           <Link href={`/learn/lessons?lang=${lang}`} className="btn-primary inline-block min-h-[60px] px-8 py-3 text-xl">
-            ▶ Go to my first lesson
+            <Icon name="play" /> Go to my first lesson
           </Link>
         </div>
       )}
@@ -104,13 +105,13 @@ function QuizInner() {
       {questions.length === 0 && !result && !lockedMsg && (
         <div className="card text-center">
           <div className="mb-3 flex justify-center">
-            <Mascot size={100} lang={lang} mood="happy" message="10 easy questions! 🦊" />
+            <Mascot size={100} lang={lang} mood="happy" message="10 easy questions! " />
           </div>
           <p className="mb-5 text-lg font-semibold text-ink/60">
             One question at a time. Pip shows you the right answer every time.
           </p>
           <button className="btn-primary min-h-[60px] px-8 text-xl" onClick={start} disabled={busy}>
-            ▶ Start quiz
+            <Icon name="play" /> Start quiz
           </button>
         </div>
       )}
@@ -122,7 +123,7 @@ function QuizInner() {
             <div className="min-w-0 flex-1">
               <p className="font-display text-lg font-extrabold">
                 Question {idx + 1} of {questions.length}
-                <span className="ml-2 text-base text-ink/50">{"⭐".repeat(scoreSoFar)}</span>
+                <span className="ml-2 inline-flex gap-0.5">{Array.from({length: scoreSoFar}).map((_,i)=><Icon key={i} name="star" className="h-4 w-4" />)}</span>
               </p>
               <div className="progress mt-1">
                 <div style={{ width: `${Math.round((idx / questions.length) * 100)}%` }} />
@@ -130,7 +131,7 @@ function QuizInner() {
             </div>
           </div>
           <p className="mb-3 rounded-2xl bg-bleu/10 px-4 py-3 text-center font-display text-lg font-extrabold">
-            👉 {instructionFor(q)}
+            <Icon name="point" /> {instructionFor(q)}
           </p>
           <p className="target mb-4 text-center text-2xl font-extrabold leading-snug">{q.prompt}</p>
           {q.example && <p className="target mb-4 text-center text-base text-ink/50">{q.example}</p>}
@@ -145,7 +146,7 @@ function QuizInner() {
                       picked ? (isAnswer ? "bg-green-500 text-white" : "bg-red-500 text-white")
                       : feedback && isAnswer ? "bg-green-200 text-green-900 ring-4 ring-green-400"
                       : "bg-white shadow ring-2 ring-ink/10 hover:ring-bleu/50"}`}>
-                    {opt}{feedback && isAnswer ? " ✅" : picked ? " ❌" : ""}
+                    {opt}{feedback && isAnswer ? <Icon name="check" /> : picked ? <Icon name="x" /> : ""}
                   </button>
                 );
               })}
@@ -159,7 +160,7 @@ function QuizInner() {
               {!feedback && (
                 <button className="btn-primary mt-4 min-h-[60px] w-full text-xl"
                   disabled={!typed.trim()} onClick={() => answer(typed.trim())}>
-                  Check ✓
+                  Check <Icon name="check" /> 
                 </button>
               )}
             </div>
@@ -168,7 +169,7 @@ function QuizInner() {
             <div role="status" className={`mt-4 rounded-3xl border-2 px-5 py-4 ${
               feedback.ok ? "border-emerald-300 bg-emerald-50" : "border-red-300 bg-red-50"}`}>
               <p className="font-display text-2xl font-extrabold">
-                {feedback.ok ? "✅ Correct! Great job!" : "❌ Not quite. Good try!"}
+                {feedback.ok ? " Correct! Great job!" : " Not quite. Good try!"}
               </p>
               {!feedback.ok && (
                 <p className="mt-1.5 font-semibold text-ink/60">
@@ -179,12 +180,12 @@ function QuizInner() {
                 <span className="font-bold text-ink/60">Right answer: </span>
                 <span className="target text-2xl">{q.answer}</span>
                 <button aria-label="Listen to the right answer" onClick={() => speak(String(q.answer))}
-                  className="ml-2 inline-flex h-11 w-11 items-center justify-center rounded-full bg-white text-xl shadow">🔊</button>
+                  className="ml-2 inline-flex h-11 w-11 items-center justify-center rounded-full bg-white text-xl shadow"><Icon name="volume" /> </button>
                 <SlowReplay text={String(q.answer)} lang={lang} className="ml-1.5 align-middle" />
               </p>
-              {q.explanation && <p className="mt-1.5 font-semibold text-ink/70">💡 {q.explanation}</p>}
+              {q.explanation && <p className="mt-1.5 font-semibold text-ink/70"><Icon name="bulb" /> {q.explanation}</p>}
               <button className="btn-primary mt-4 min-h-[60px] w-full text-xl" onClick={next} disabled={busy}>
-                {idx + 1 >= questions.length ? "Finish 🎉" : "Next question ➜"}
+                {idx + 1 >= questions.length ? "Finish " : "Next question "}
               </button>
             </div>
           )}
@@ -197,15 +198,15 @@ function QuizInner() {
           <div className="mb-2 flex justify-center">
             <Mascot size={110} lang={lang}
               mood={result.score === result.total ? "celebrate" : result.score >= result.total / 2 ? "happy" : "encourage"}
-              message={result.score === result.total ? "Perfect! 🏆" : "Good try! 💪"} />
+              message={result.score === result.total ? "Perfect! " : "Good try! "} />
           </div>
           <p className="display mb-1 text-center text-5xl font-extrabold">{result.score} / {result.total}</p>
           <p className="mb-6 text-center text-lg font-semibold text-ink/60">
             {result.score === result.total
-              ? "Perfect score! 🎉"
+              ? "Perfect score! "
               : "The ones you missed will come back in your practice. That is how we learn!"}
           </p>
-          <button className="btn-primary min-h-[60px] w-full text-xl" onClick={start}>▶ Play again</button>
+          <button className="btn-primary min-h-[60px] w-full text-xl" onClick={start}><Icon name="play" /> Play again</button>
         </div>
       )}
     </div>

@@ -1,5 +1,6 @@
 "use client";
 import { Suspense, useCallback, useEffect, useState } from "react";
+import Icon from "@/components/Icon";
 import Link from "next/link";
 import { useParams, useRouter } from "next/navigation";
 import { MainLanguagePicker, type Lang } from "@/components/LangToggle";
@@ -37,7 +38,7 @@ function LessonInner() {
   }, [slug, slugLang]);
   useEffect(() => { if (ready && !needsPick) load(); }, [load, ready, needsPick]);
 
-  if (!ready) return <p className="py-16 text-center text-ink/50">Loading your lesson… 🦊</p>;
+  if (!ready) return <p className="py-16 text-center text-ink/50">Loading your lesson… <Icon name="fox" /> </p>;
   if (needsPick) return <MainLanguagePicker onPick={pick} current={isGuest ? lang : null} />;
 
   const backHref = `/learn/lessons?lang=${slugLang}#lesson-${slug}`;
@@ -53,10 +54,10 @@ function LessonInner() {
     return (
       <div className="mx-auto max-w-2xl py-12 text-center">
         <div className="card">
-          <p className="display mb-2 text-2xl font-extrabold">🦊 One main language</p>
+          <p className="display mb-2 text-2xl font-extrabold"><Icon name="fox" /> One main language</p>
           <p className="mb-5 text-ink/60">
-            This lesson is in {slugLang === "de" ? "🇩🇪 German" : "🇫🇷 French"}, but your main
-            language is {lang === "de" ? "🇩🇪 German" : "🇫🇷 French"}. Switch in
+            This lesson is in {slugLang === "de" ? " German" : " French"}, but your main
+            language is {lang === "de" ? " German" : " French"}. Switch in
             Menu → Settings → Learning if you want to change.
           </p>
           {backBtn}
@@ -64,14 +65,14 @@ function LessonInner() {
       </div>
     );
   }
-  if (!lessons) return <p className="py-16 text-center text-ink/50">Loading your lesson… 🦊</p>;
+  if (!lessons) return <p className="py-16 text-center text-ink/50">Loading your lesson… <Icon name="fox" /> </p>;
 
   const idx = lessons.findIndex((l) => l.slug === slug);
   if (idx < 0) {
     return (
       <div className="mx-auto max-w-2xl py-12 text-center">
         <div className="card">
-          <p className="display mb-2 text-2xl font-extrabold">Lesson not found 🦊</p>
+          <p className="display mb-2 text-2xl font-extrabold">Lesson not found <Icon name="fox" /> </p>
           <p className="mb-5 text-ink/60">This circle is not on your path.</p>
           {backBtn}
         </div>
@@ -105,21 +106,21 @@ function LessonInner() {
         {backBtn}
         <div className="card mt-5 text-center">
           <div className="mb-2 flex justify-center">
-            <Mascot size={110} lang={slugLang} mood="encourage" message="One step at a time! 🐾" />
+            <Mascot size={110} lang={slugLang} mood="encourage" message="One step at a time! " />
           </div>
-          <p className="display mb-2 text-3xl font-extrabold">🔒 This lesson is locked</p>
+          <p className="display mb-2 text-3xl font-extrabold"><Icon name="lock" /> This lesson is locked</p>
           <p className="mb-2 text-lg font-semibold text-ink/60">
             {lesson.unit} · {lesson.role}
           </p>
           <p className="mx-auto mb-6 max-w-md text-ink/60">
             Clear the lesson before it first — finish its game with every
             question right (wrong answers get retried). Then this circle
-            unlocks. No skipping, step by step! 🦊
+            unlocks. No skipping, step by step! <Icon name="fox" /> 
           </p>
           {prev && (
             <Link href={`/learn/lesson/${encodeURIComponent(prev.slug)}`}
               className="btn-primary inline-block min-h-[60px] px-8 py-3 text-xl">
-              ▶ Go to my current lesson
+              <Icon name="play" /> Go to my current lesson
             </Link>
           )}
         </div>
@@ -136,12 +137,12 @@ function LessonInner() {
           {lesson.level} · {lesson.unit}
         </span>
       </div>
-      <p className="eyebrow mt-6">🗺️ Lesson {idx + 1} of {lessons.length}</p>
-      <h1 className="display mt-2 text-3xl font-extrabold sm:text-4xl">{lesson.role}</h1>
+      <p className="eyebrow mt-6"><Icon name="map" /> Lesson {idx + 1} of {lessons.length}</p>
+      <h1 className="display mt-2 text-[1.65rem] font-extrabold leading-tight sm:text-4xl">{lesson.role}</h1>
       <p className="mt-1 text-lg font-semibold text-ink/55">{lesson.title}</p>
       {(cleared || lesson.completed) && (
         <p className="mt-4 rounded-3xl bg-emerald-50 px-5 py-3.5 text-lg font-bold text-emerald-900">
-          ✅ Cleared! {following ? "The next circle is unlocked." : "That was the last published lesson — great job! 🏆"}
+          <Icon name="check" /> Cleared! {following ? "The next circle is unlocked." : "That was the last published lesson — great job! "}
         </p>
       )}
       {gateMsg && (
@@ -149,7 +150,7 @@ function LessonInner() {
       )}
       {needLogin && (
         <p className="mt-4 rounded-3xl bg-amber-50 px-5 py-3.5 text-lg font-bold text-amber-900">
-          🎉 You cleared the game! <Link href="/login" className="underline">Log in</Link> to
+          <Icon name="party" /> You cleared the game! <Link href="/login" className="underline">Log in</Link> to
           save it and unlock the next lesson.
         </p>
       )}
@@ -164,12 +165,12 @@ function LessonInner() {
         {(cleared || lesson.completed) && following && (
           <Link href={`/learn/lesson/${encodeURIComponent(nextSlug ?? following.slug)}`}
             className="btn-primary min-h-[60px] flex-1 px-8 py-3 text-center text-xl">
-            Next lesson ▶ {following.role}
+            Next lesson <Icon name="play" /> {following.role}
           </Link>
         )}
         {!cleared && !lesson.completed && following && (
           <span className="inline-flex min-h-[60px] flex-1 items-center justify-center rounded-full bg-ink/5 px-6 text-center font-bold text-ink/45">
-            🔒 Next lesson unlocks when you clear this one
+            <Icon name="lock" /> Next lesson unlocks when you clear this one
           </span>
         )}
       </div>

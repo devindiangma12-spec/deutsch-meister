@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Icon from "@/components/Icon";
 import { redirect } from "next/navigation";
 import { currentUser } from "@/lib/auth";
 import { requireAdmin, adminData } from "@/lib/admin";
@@ -20,7 +21,7 @@ export default async function AdminPage() {
   if (!admin) {
     return (
       <div className="mx-auto max-w-md py-20 text-center">
-        <p className="text-5xl" aria-hidden="true">🔐</p>
+        <p className="text-5xl" aria-hidden="true"><Icon name="key" /> </p>
         <h1 className="display mb-2 mt-4 text-3xl font-extrabold">Admin only</h1>
         <p className="mb-8 font-semibold text-ink/60">
           This page is only for the DeuFra admin account. You are logged in

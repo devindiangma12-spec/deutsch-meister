@@ -1,5 +1,6 @@
 "use client";
 import { Suspense, useCallback, useEffect, useState } from "react";
+import Icon from "@/components/Icon";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { MainLanguagePicker, type Lang } from "@/components/LangToggle";
@@ -32,9 +33,9 @@ function ReviewInner() {
   }, [lang]);
   useEffect(() => { if (ready && !needsPick) load(); }, [load, ready, needsPick]);
 
-  if (!ready) return <p className="py-16 text-center text-ink/50">Loading your review… 🦊</p>;
+  if (!ready) return <p className="py-16 text-center text-ink/50">Loading your review… <Icon name="fox" /> </p>;
   if (needsPick) return <MainLanguagePicker onPick={pick} current={isGuest ? lang : null} />;
-  if (!rounds) return <p className="py-16 text-center text-ink/50">Loading your review… 🦊</p>;
+  if (!rounds) return <p className="py-16 text-center text-ink/50">Loading your review… <Icon name="fox" /> </p>;
 
   const round = rounds[idx];
   const done = idx >= rounds.length;
@@ -54,42 +55,41 @@ function ReviewInner() {
     setIdx((v) => v + 1);
   }
   const norm = (v: string) => v.toLowerCase().replace(/ß/g, "ss")
-    .normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9' ]/g, " ")
-    .replace(/\s+/g, " ").trim();
+    .normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9' ]/g, " ")    .replace(/\s+/g, " ").trim();
 
   return (
     <div className="mx-auto max-w-2xl py-10">
-      <p className="eyebrow">⭐ Daily review · 2 minutes</p>
-      <h1 className="display mt-2 text-3xl font-extrabold sm:text-4xl">You know this!</h1>
+      <p className="eyebrow"><Icon name="star" /> Daily review · 2 minutes</p>
+      <h1 className="display mt-2 text-[1.65rem] font-extrabold leading-tight sm:text-4xl">You know this!</h1>
       <p className="mt-2 font-semibold text-ink/60">
         Old friends come back after 1, 3, 7, 14 and 30 days — in a new
-        form each time. Pass the 30-day one and it is truly learned 👑
-        {stats && <> · ⭐ {stats.mastered ?? 0} mastered · {stats.due ?? 0} due today</>}
+        form each time. Pass the 30-day one and it is truly learned <Icon name="crown" /> 
+        {stats && <> · <Icon name="star" /> {stats.mastered ?? 0} mastered · {stats.due ?? 0} due today</>}
       </p>
 
       {rounds.length === 0 ? (
         <div className="card mt-6 text-center">
           <div className="flex justify-center">
-            <Mascot size={110} lang={lang} mood="celebrate" message="All caught up! 🎉" />
+            <Mascot size={110} lang={lang} mood="celebrate" message="All caught up! " />
           </div>
-          <p className="display mt-2 text-2xl font-extrabold">Nothing due today 🎉</p>
+          <p className="display mt-2 text-2xl font-extrabold">Nothing due today <Icon name="party" /> </p>
           <p className="mt-1 font-semibold text-ink/60">
             {stats?.guest
               ? "Log in so your review queue is saved and comes back on the right days."
               : "Your memory is safe. Come back tomorrow — or learn something new!"}
           </p>
           <Link href={`/learn/lessons?lang=${lang}`} className="btn-primary mt-4 inline-block min-h-[56px] px-8 py-3 text-lg">
-            ▶ Continue my lessons
+            <Icon name="play" /> Continue my lessons
           </Link>
         </div>
       ) : done ? (
         <div className="card mt-6 text-center">
           <Confetti />
           <div className="flex justify-center">
-            <Mascot size={110} lang={lang} mood="celebrate" message="Memory strong! 💪" />
+            <Mascot size={110} lang={lang} mood="celebrate" message="Memory strong! " />
           </div>
           <p className="display mt-2 text-2xl font-extrabold">
-            Review done — {right} of {rounds.length} remembered ⭐
+            Review done — {right} of {rounds.length} remembered <Icon name="star" /> 
           </p>
           <p className="mt-1 font-semibold text-ink/60">
             {right === rounds.length
@@ -97,7 +97,7 @@ function ReviewInner() {
               : "The tricky ones come back tomorrow — that is how memory grows. No punishment!"}
           </p>
           <Link href={`/learn/lessons?lang=${lang}`} className="btn-primary mt-4 inline-block min-h-[56px] px-8 py-3 text-lg">
-            ▶ Now my new lesson
+            <Icon name="play" /> Now my new lesson
           </Link>
         </div>
       ) : (
@@ -114,7 +114,7 @@ function ReviewInner() {
             </div>
           </div>
           <p className="mt-4 rounded-2xl bg-bleu/10 px-4 py-3 text-center font-display text-lg font-extrabold">
-            👉 {round.instruction}
+            <Icon name="point" /> {round.instruction}
           </p>
 
           {round.kind === "choice" && (
@@ -123,7 +123,7 @@ function ReviewInner() {
               {round.speak && (
                 <p className="mt-3 text-center">
                   <button onClick={() => speakText(round.speak, lang, { rate: 0.85 })}
-                    className="btn-ghost min-h-[56px] px-6 text-lg">🔊 Listen</button>
+                    className="btn-ghost min-h-[56px] px-6 text-lg"><Icon name="volume" /> Listen</button>
                 </p>
               )}
               <div className="mt-4 grid gap-2.5 sm:grid-cols-2">
@@ -145,7 +145,7 @@ function ReviewInner() {
                 onChange={(e) => setTyped(e.target.value)} />
               <button className="btn-primary mt-3 min-h-[56px] w-full text-lg" disabled={!!feedback || !typed.trim()}
                 onClick={() => answer(norm(typed) === norm(round.answer), round.answer, round.english)}>
-                Check ✓
+                Check <Icon name="check" /> 
               </button>
             </div>
           )}
@@ -178,7 +178,7 @@ function ReviewInner() {
                   answer(built.map((i) => round.words[i]).join(joiner) === round.answer,
                     round.why ?? round.answer, round.english);
                 }}>
-                Check ✓
+                Check <Icon name="check" /> 
               </button>
             </div>
           )}
@@ -187,10 +187,10 @@ function ReviewInner() {
               <p className="target font-display text-3xl font-extrabold">{round.say}</p>
               {round.english && <p className="gloss mt-1 text-lg">“{round.english}”</p>}
               <button onClick={() => speakText(round.say, lang, { rate: 0.85 })}
-                className="btn-ghost mt-3 min-h-[56px] px-6 text-lg">🔊 Hear it</button>
+                className="btn-ghost mt-3 min-h-[56px] px-6 text-lg"><Icon name="volume" /> Hear it</button>
               <button className="btn-primary mt-3 block min-h-[60px] w-full text-xl" disabled={!!feedback}
                 onClick={() => answer(true, round.say, round.english)}>
-                🗣️ I said it out loud!
+                <Icon name="chat" /> I said it out loud!
               </button>
             </div>
           )}
@@ -198,14 +198,14 @@ function ReviewInner() {
           {feedback && (
             <div role="status" className={`mt-4 rounded-3xl border-2 px-5 py-4 ${feedback.ok ? "border-emerald-300 bg-emerald-50" : "border-red-300 bg-red-50"}`}>
               <p className="font-display text-2xl font-extrabold">
-                {feedback.ok ? "✅ Remembered! Great job!" : "❌ Not quite — it comes back tomorrow."}
+                {feedback.ok ? " Remembered! Great job!" : " Not quite — it comes back tomorrow."}
               </p>
               <p className="mt-1 text-xl">
                 <span className="target text-2xl">{feedback.correct}</span>
                 {feedback.english && <span className="gloss block text-lg">It means: “{feedback.english}”</span>}
               </p>
               <button className="btn-primary mt-3 min-h-[60px] w-full text-xl" onClick={next}>
-                {idx + 1 >= rounds.length ? "Finish ⭐" : "Next ➜"}
+                {idx + 1 >= rounds.length ? "Finish " : "Next "}
               </button>
             </div>
           )}

@@ -1,5 +1,6 @@
 "use client";
 import { useEffect, useMemo, useRef, useState } from "react";
+import Icon from "@/components/Icon";
 import Mascot, { Confetti, type MascotMood } from "@/components/Mascot";
 import type { Activity, Round } from "@/lib/activities";
 import {
@@ -12,7 +13,7 @@ import { SlowReplay } from "@/components/TtsSpeedToggle";
 /**
  * Child-simple activity player (Dev, 2026-12-25): ONE clear job per
  * screen, in simple English. Every question says what to do, shows the
- * target meaning, and after answering always shows ✅/❌, the correct
+ * target meaning, and after answering always shows /, the correct
  * sentence (spoken + written), its meaning, what was wrong in simple
  * words, and a Try again button. Big tap targets, "Help me" hints,
  * stars, no punishment — made to teach children the easiest way.
@@ -22,7 +23,7 @@ import { SlowReplay } from "@/components/TtsSpeedToggle";
  * MISTAKE REVIEW (Dev, 2026-12-25): every round's first wrong/right is
  * recorded per item (POST /api/mistakes; guests: localStorage, same
  * logic). A mistaked item returns 1–2 times in a later, different
- * lesson in a varied form (⭐ Review rounds replace some of the 24 —
+ * lesson in a varied form ( Review rounds replace some of the 24 —
  * server injects for logged-in learners, guests inject here on mount).
  */
 type AnswerDetail = {
@@ -58,7 +59,7 @@ export default function ActivityGame({
   const total = rounds.length;
   const recorded = useRef<Set<string>>(new Set());
 
-  // Guest mistake-review: no server injection happened (no ⭐ rounds and
+  // Guest mistake-review: no server injection happened (no  rounds and
   // this is a lesson game), so inject due localStorage items the same
   // way — up to 3 rounds replaced, total stays 24.
   useEffect(() => {
@@ -149,7 +150,7 @@ export default function ActivityGame({
   }
 
   const mood: MascotMood = finished ? "celebrate" : feedback ? (feedback.ok ? "happy" : "encourage") : "idle";
-  const stars = "⭐".repeat(Math.min(3, Math.round((score / Math.max(total, 1)) * 3)));
+  const starCount = Math.min(3, Math.round((score / Math.max(total, 1)) * 3));
 
   return (
     <div className="relative">
@@ -157,14 +158,14 @@ export default function ActivityGame({
       {/* Header: Pip + where am I + stars */}
       <div className="mb-3 flex items-center gap-3">
         <Mascot size={72} lang={lang} mood={mood}
-          message={finished ? "You did it! 🎉" : feedback ? (feedback.ok ? "Yes! Great job! ⭐" : "Good try! Look 👇") : undefined} />
+          message={finished ? "You did it! " : feedback ? (feedback.ok ? "Yes! Great job! " : "Good try! Look ") : undefined} />
         <div className="min-w-0 flex-1">
           <p className="font-display text-lg font-extrabold leading-tight">
-            {finished ? (bossFailed ? "👑 Boss not beaten — yet!" : "🎉 Finished!")
-              : `${isBoss ? "👑 Boss · " : ""}Question ${roundIdx + 1} of ${total}${isBoss ? ` · ⭐ ${firstScore} first-try` : ""}`}
+            {finished ? (bossFailed ? " Boss not beaten — yet!" : " Finished!")
+              : `${isBoss ? " Boss · " : ""}Question ${roundIdx + 1} of ${total}${isBoss ? ` · <Icon name="star" /> ${firstScore} first-try` : ""}`}
           </p>
           <p className="text-sm font-bold text-ink/50" aria-label={`${score} stars`}>
-            {"⭐".repeat(Math.min(score, 10))}{score > 10 ? ` ×${score}` : ""}{score === 0 ? "☆" : ""}
+            {Array.from({length: Math.max(1, Math.min(score,10))}).map((_,i)=><Icon key={i} name="star" className="h-4 w-4" />)}{score > 10 ? ` ×${score}` : ""}
           </p>
           <div className="progress mt-1.5">
             <div style={{ width: `${Math.round(((finished ? total : roundIdx) / total) * 100)}%` }} />
@@ -175,7 +176,7 @@ export default function ActivityGame({
       {!finished && (
         <button onClick={() => setShowTrick((v) => !v)}
           className="mb-3 rounded-full bg-amber-100 px-4 py-2 text-sm font-extrabold text-amber-900">
-          💡 Pip&apos;s trick {showTrick ? "▲" : "▼"}
+          <Icon name="bulb" /> Pip&apos;s trick {showTrick ? "▲" : "▼"}
         </button>
       )}
       {showTrick && !finished && (
@@ -185,34 +186,34 @@ export default function ActivityGame({
       {finished ? (
         bossFailed ? (
           <div className="rounded-3xl bg-amber-50 px-5 py-6 text-center ring-2 ring-amber-200">
-            <p className="text-4xl" aria-hidden="true">👑💪</p>
+            <p className="text-4xl" aria-hidden="true"><Icon name="crown" /> <Icon name="muscle" /> </p>
             <p className="font-display mt-2 text-2xl font-extrabold text-amber-900">
               So close! {firstScore} of {total} first-try — you need {Math.ceil(total * 0.8)}.
             </p>
             <p className="mt-1 font-bold text-amber-800">
               No punishment, no lost progress. Quick repair round first,
-              then the Boss again — with new questions. Pip believes in you! 🦊
+              then the Boss again — with new questions. Pip believes in you! <Icon name="fox" /> 
             </p>
             <div className="mt-4 grid gap-2.5">
               {(activity as any).repairHref && (
                 <a href={(activity as any).repairHref} className="btn-bleu min-h-[56px] px-6 py-3 text-lg">
-                  🩹 {(activity as any).repairLabel ?? "Quick repair round"}
+                  <Icon name="medical" /> {(activity as any).repairLabel ?? "Quick repair round"}
                 </a>
               )}
               <button onClick={retryBoss} className="btn-primary min-h-[60px] px-6 text-xl">
-                👑 Try the Boss again (new questions)
+                <Icon name="crown" /> Try the Boss again (new questions)
               </button>
             </div>
           </div>
         ) : (
         <div className="rounded-3xl bg-emerald-50 px-5 py-6 text-center">
-          <p className="text-4xl" aria-hidden="true">{stars || "⭐"}</p>
+          <p className="flex justify-center gap-1" aria-hidden="true">{Array.from({length: Math.max(1, starCount)}).map((_,i)=><Icon key={i} name="star" className="h-9 w-9" />)}</p>
           <p className="font-display mt-2 text-2xl font-extrabold text-emerald-900">
-            {isBoss ? `👑 Boss beaten! ${firstScore} of ${total} first-try 🎉`
-              : `All ${total} right — cleared! 🎉`}
+            {isBoss ? ` Boss beaten! ${firstScore} of ${total} first-try `
+              : `All ${total} right — cleared! `}
           </p>
           <p className="mt-1 font-bold text-emerald-800">
-            {activity.completed ? "Great practice again!" : isBoss ? "+10 XP 🎉 Next circle unlocked!" : "+10 XP 🎉"} Pip is proud of you.
+            {activity.completed ? "Great practice again!" : isBoss ? "+10 XP Next circle unlocked!" : "+10 XP "} Pip is proud of you.
           </p>
         </div>
         )
@@ -222,12 +223,12 @@ export default function ActivityGame({
           {round.review && (
             <p className="mb-2 text-center">
               <span className="rounded-full bg-amber-100 px-4 py-1.5 font-display text-base font-extrabold text-amber-900">
-                ⭐ Review — you know this!
+                <Icon name="star" /> Review — you know this!
               </span>
             </p>
           )}
           <p className="mb-3 rounded-2xl bg-bleu/10 px-4 py-3 text-center font-display text-lg font-extrabold leading-snug">
-            👉 {round.instruction}
+            <Icon name="point" /> {round.instruction}
           </p>
           <RoundPlayer key={`${roundIdx}-${attempt}`} round={round} lang={lang}
             speak={speak} answer={answer} locked={!!feedback} recordItem={recordItem} />
@@ -240,7 +241,7 @@ export default function ActivityGame({
           className={`mt-4 rounded-3xl border-2 px-5 py-4 ${feedback.ok
             ? "border-emerald-300 bg-emerald-50" : "border-red-300 bg-red-50"}`}>
           <p className="font-display text-2xl font-extrabold">
-            {feedback.ok ? "✅ Correct! Great job!" : "❌ Not quite. Good try!"}
+            {feedback.ok ? " Correct! Great job!" : " Not quite. Good try!"}
           </p>
           {!feedback.ok && feedback.yourText && (
             <p className="mt-2 text-base font-semibold text-ink/60">
@@ -252,29 +253,29 @@ export default function ActivityGame({
               <span className="font-bold text-ink/60">{feedback.ok ? "You made: " : "Right answer: "}</span>
               <span className="target text-2xl">{feedback.correctText}</span>
               <button aria-label="Listen to the right answer" onClick={() => speak(feedback.correctText)}
-                className="ml-2 inline-flex h-11 w-11 items-center justify-center rounded-full bg-white text-xl shadow">🔊</button>
+                className="ml-2 inline-flex h-11 w-11 items-center justify-center rounded-full bg-white text-xl shadow"><Icon name="volume" /> </button>
               <SlowReplay text={feedback.correctText} lang={lang} className="ml-1.5 align-middle" />
             </p>
           )}
           {feedback.english && (
             <p className="gloss mt-1 text-lg">It means: “{feedback.english}”</p>
           )}
-          {feedback.why && <p className="mt-2 text-base font-semibold text-ink/70">💡 {feedback.why}</p>}
+          {feedback.why && <p className="mt-2 text-base font-semibold text-ink/70"><Icon name="bulb" /> {feedback.why}</p>}
           <div className="mt-4">
             {!feedback.ok && !isBoss ? (
               <>
                 <p className="mb-2.5 text-center font-bold text-red-800">
-                  Fix this one first — then you can go ahead. You can do it! 💪
+                  Fix this one first — then you can go ahead. You can do it! <Icon name="muscle" /> 
                 </p>
                 <button className="btn-primary min-h-[60px] w-full text-xl"
                   onClick={() => { setFeedback(null); setAttempt((a) => a + 1); }}>
-                  ↩️ Try again
+                  ↩ Try again
                 </button>
               </>
             ) : (
               <button className="btn-primary min-h-[60px] w-full text-xl" onClick={next}>
-                {roundIdx + 1 >= total ? (isBoss ? "See my Boss result 👑" : "Finish 🎉")
-                  : !feedback.ok ? "Got it — next question ➜" : "Next ➜"}
+                {roundIdx + 1 >= total ? (isBoss ? "See my Boss result " : "Finish ")
+                  : !feedback.ok ? "Got it — next question " : "Next "}
               </button>
             )}
           </div>
@@ -292,10 +293,10 @@ function HelpButton({ hint, onHelp }: { hint: string; onHelp?: () => void }) {
       {!open ? (
         <button className="rounded-full bg-white px-5 py-2.5 font-extrabold text-bleu shadow ring-2 ring-bleu/30"
           onClick={() => { setOpen(true); onHelp?.(); }}>
-          🆘 Help me
+          <Icon name="sos" /> Help me
         </button>
       ) : (
-        <p className="inline-block rounded-2xl bg-bleu/10 px-4 py-3 text-base font-bold">💡 {hint}</p>
+        <p className="inline-block rounded-2xl bg-bleu/10 px-4 py-3 text-base font-bold"><Icon name="bulb" /> {hint}</p>
       )}
     </div>
   );
@@ -327,12 +328,12 @@ function ChoiceRound({ round, speak, answer, locked }: any) {
           <span className="mt-3 inline-flex items-center gap-2">
             <button onClick={() => speak(round.speak)}
               className="btn-ghost min-h-[56px] px-6 text-lg">
-              🔊 {isListen ? "Listen again" : "Hear it"}
+              <Icon name="volume" /> {isListen ? "Listen again" : "Hear it"}
             </button>
             <button onClick={() => speak(round.speak, true)}
               aria-label="Listen slowly"
               className="btn-ghost min-h-[56px] px-5 text-lg">
-              🐢 Slow
+              <Icon name="turtle" /> Slow
             </button>
           </span>
         )}
@@ -352,7 +353,7 @@ function ChoiceRound({ round, speak, answer, locked }: any) {
               picked === o ? (o === round.answer ? "bg-green-500 text-white" : "bg-red-500 text-white")
               : picked && o === round.answer ? "bg-green-200 text-green-900 ring-4 ring-green-400"
               : "bg-white shadow ring-2 ring-ink/10 hover:ring-bleu/50"}`}>
-            {o}{picked && o === round.answer ? " ✅" : picked === o ? " ❌" : ""}
+            {o}{picked && o === round.answer ? <Icon name="check" /> : picked === o ? <Icon name="x" /> : ""}
           </button>
         ))}
       </div>
@@ -396,7 +397,7 @@ function MatchRound({ round, answer, recordItem }: any) {
   return (
     <div>
       <p className="mb-3 text-center font-bold text-ink/60">
-        {sel ? <>Now tap the meaning of <span className="target">“{sel}”</span> 👉</> : "Tap a word on the left 👈"}
+        {sel ? <>Now tap the meaning of <span className="target">“{sel}”</span> <Icon name="point" /> </> : "Tap a word on the left "}
         {" · "}{donePairs.size} of {round.pairs.length} pairs done
       </p>
       <div className="grid grid-cols-2 gap-3">
@@ -410,7 +411,7 @@ function MatchRound({ round, answer, recordItem }: any) {
                   : sel === l ? "bg-brand text-white ring-4 ring-brand/40"
                   : flash === l ? "bg-amber-200 ring-4 ring-amber-400"
                   : "bg-white shadow ring-2 ring-ink/10 hover:ring-bleu/50"}`}>
-                {l} {isDone ? "✅" : ""}
+                {l} {isDone ? <Icon name="check" /> : ""}
               </button>
             );
           })}
@@ -423,7 +424,7 @@ function MatchRound({ round, answer, recordItem }: any) {
                 : wrong === r ? "bg-red-500 text-white"
                 : flash === r ? "bg-amber-200 ring-4 ring-amber-400"
                 : "bg-bleu/10 ring-2 ring-bleu/20 hover:bg-bleu/20"}`}>
-              {r} {donePairs.has(r) ? "✅" : wrong === r ? "❌" : ""}
+              {r} {donePairs.has(r) ? <Icon name="check" /> : wrong === r ? <Icon name="x" /> : ""}
             </button>
           ))}
         </div>
@@ -480,8 +481,8 @@ function FlipRound({ round, answer, recordItem }: any) {
               className={`min-h-[76px] rounded-3xl px-1.5 py-2 text-base font-bold transition ${
                 matched.has(c.pair) ? "bg-green-100 text-green-800 ring-2 ring-green-300"
                 : faceUp ? "bg-brand text-white"
-                : "bg-gradient-to-br from-brand/80 to-bleu/80 text-2xl text-white hover:brightness-110"}`}>
-              {faceUp ? c.text : "🦊"}
+                : "bg-brand text-2xl text-white hover:brightness-110"}`}>
+              {faceUp ? c.text : "fox"}
             </button>
           );
         })}
@@ -513,7 +514,7 @@ function OrderRound({ round, speak, answer, locked }: any) {
         <p className="text-sm font-extrabold uppercase tracking-wide text-ink/45">Make this sentence:</p>
         <p className="font-display mt-1 text-3xl font-extrabold leading-snug">“{round.english ?? round.prompt}”</p>
       </div>
-      <p className="mb-2 text-center font-bold text-ink/60">Your sentence 👇 tap a word to take it back</p>
+      <p className="mb-2 text-center font-bold text-ink/60">Your sentence <Icon name="point" /> tap a word to take it back</p>
       <div className="mb-4 flex min-h-[72px] flex-wrap items-center justify-center gap-2 rounded-3xl border-4 border-dashed border-bleu/40 bg-paper px-3 py-3">
         {built.length === 0 && <span className="text-lg font-bold text-ink/35">Tap the words below, one by one…</span>}
         {built.map((wi, pos) => (
@@ -539,7 +540,7 @@ function OrderRound({ round, speak, answer, locked }: any) {
           why: current === round.answer ? undefined
             : "Look at the right order. Say it out loud once — then try again!",
         })}>
-        {complete ? "Check my sentence ✓" : `Use all the words (${built.length} of ${round.words.length})`}
+        {complete ? "Check my sentence " : `Use all the words (${built.length} of ${round.words.length})`}
       </button>
       {!locked && (
         <div className="mt-1">
@@ -551,7 +552,7 @@ function OrderRound({ round, speak, answer, locked }: any) {
             onHelp={help} />
           <p className="mt-2 text-center">
             <button className="font-extrabold text-bleu underline" onClick={() => speak(round.answer, true)}>
-              🔊 Hear the right sentence (slow)
+              <Icon name="volume" /> Hear the right sentence (slow)
             </button>
           </p>
         </div>
@@ -563,8 +564,7 @@ function OrderRound({ round, speak, answer, locked }: any) {
 function normSpeech(s: string) {
   return s.toLowerCase().replace(/ß/g, "ss")
     .normalize("NFD").replace(/[\u0300-\u036f]/g, "")
-    .replace(/[^a-z0-9' ]/g, " ").replace(/\s+/g, " ").trim();
-}
+    .replace(/[^a-z0-9' ]/g, " ").replace(/\s+/g, " ").trim();}
 function SpeakRound({ round, lang, speak, answer, locked }: any) {
   const [heard, setHeard] = useState("");
   const [listening, setListening] = useState(false);
@@ -603,18 +603,18 @@ function SpeakRound({ round, lang, speak, answer, locked }: any) {
         <p className="target mt-1 text-3xl leading-snug">{round.say}</p>
         <p className="gloss mt-1 text-lg">It means: “{round.english}”</p>
         <button className="btn-ghost mt-3 min-h-[56px] px-6 text-lg" onClick={() => speak(round.say, true)}>
-          🔊 Listen first
+          <Icon name="volume" /> Listen first
         </button>
       </div>
-      {heard && <p className="mt-3 text-base font-bold text-ink/60">🎤 Pip heard: “{heard}”</p>}
+      {heard && <p className="mt-3 text-base font-bold text-ink/60"><Icon name="mic" /> Pip heard: “{heard}”</p>}
       {error && <p className="mt-3 font-bold text-red-700">{error}</p>}
       <div className="mt-4 flex flex-wrap justify-center gap-2.5">
         <button className="btn-primary min-h-[64px] flex-1 px-6 text-xl" disabled={locked || listening} onClick={listen}>
-          {listening ? "🔴 Listening… speak now!" : "🎤 Tap and speak"}
+          {listening ? " Listening… speak now!" : " Tap and speak"}
         </button>
         <button className="btn-ghost min-h-[64px] px-6 text-lg" disabled={locked}
           onClick={() => answer(true, { correctText: round.say, english: round.english })}>
-          I said it ✓
+          I said it <Icon name="check" /> 
         </button>
       </div>
       <HelpButton hint="Tap “Listen first”. Say it together with Pip, slowly. Then tap the mic."
@@ -646,7 +646,7 @@ function TypeRound({ round, answer, locked }: any) {
         onChange={(e) => setValue(e.target.value)}
         onKeyDown={(e) => { if (e.key === "Enter") check(); }} />
       <button className="btn-primary mt-4 min-h-[60px] w-full text-xl" disabled={locked || !value.trim()} onClick={check}>
-        Check ✓
+        Check <Icon name="check" /> 
       </button>
       <HelpButton hint={`It starts with “${firstLetters}…”. Pip filled the start for you!`}
         onHelp={() => setValue(firstLetters)} />

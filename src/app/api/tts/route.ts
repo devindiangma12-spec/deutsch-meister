@@ -42,8 +42,7 @@ function genRateLimited(ip: string) {
 
 function escXml(s: string) {
   return s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
-    .replace(/"/g, "&quot;").replace(/'/g, "&apos;");
-}
+    .replace(/"/g, "&quot;").replace(/'/g, "&apos;");}
 
 function audioResponse(buf: Buffer, cache: "hit" | "miss") {
   return new Response(new Uint8Array(buf), {

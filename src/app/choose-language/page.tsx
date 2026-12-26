@@ -1,10 +1,11 @@
 "use client";
 import { useEffect, useState } from "react";
+import Icon from "@/components/Icon";
 import { useRouter } from "next/navigation";
 import { AVAILABLE_LANGUAGES, type LanguageChoice } from "@/lib/choice";
 
 const OPTIONS = AVAILABLE_LANGUAGES.map((l) => ({
-  choice: l.code, title: `${l.flag} ${l.name}`,
+  choice: l.code, title: `$<Icon name={l.flag} /> ${l.name}`,
   detail: `Full serial path in ${l.name}: Pre-A1 on-ramp → A1 units 1–8 → A2 units 9–16 → B1 units 17–24, native real-life track, flashcards, quizzes and speaking practice.`,
 }));
 
@@ -44,8 +45,8 @@ export default function ChooseLanguage() {
 
   return (
     <div className="mx-auto max-w-3xl py-16">
-      <p className="eyebrow">🦊 One main language</p>
-      <h1 className="display mb-2 text-3xl font-extrabold sm:text-4xl">What do you want to study?</h1>
+      <p className="eyebrow"><Icon name="fox" /> One main language</p>
+      <h1 className="display mb-2 text-[1.65rem] font-extrabold leading-tight sm:text-4xl">What do you want to study?</h1>
       <p className="mb-8 text-ink/60">
         Pick your one main language. Every login continues it exactly where you
         left off. Want another language later? Switch in Menu → Settings →
@@ -58,7 +59,7 @@ export default function ChooseLanguage() {
             <p className="display mb-2 text-xl font-extrabold">{o.title}</p>
             <p className="text-sm text-ink/60">{o.detail}</p>
             <p className="mt-4 font-semibold text-brand">
-              {busy === o.choice ? "Saving…" : current === o.choice ? "Current main language ✓" : "Choose →"}
+              {busy === o.choice ? "Saving…" : current === o.choice ? "Current main language " : "Choose"}
             </p>
           </button>
         ))}

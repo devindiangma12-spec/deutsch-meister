@@ -1,4 +1,5 @@
 import { Mail, Lock, User, Eye, EyeOff } from 'lucide-react'
+import Icon from "@/components/Icon";
 import { useState } from 'react'
 
 export default function AuthPage({ onAuthSuccess }) {
@@ -64,7 +65,7 @@ export default function AuthPage({ onAuthSuccess }) {
       <div className="w-full max-w-md">
         {/* Header */}
         <div className="text-center mb-8">
-          <h1 className="text-5xl font-bold text-white mb-2">🇩🇪 Deutsch Meister</h1>
+          <h1 className="text-5xl font-bold text-white mb-2"><Icon name="flag-de" /> Deutsch Meister</h1>
           <p className="text-white/80">Learn German from A1 to C2</p>
         </div>
 
@@ -185,10 +186,8 @@ export default function AuthPage({ onAuthSuccess }) {
             <button
               type="submit"
               disabled={loading}
-              className="w-full bg-gradient-to-r from-primary to-secondary hover:shadow-lg
-                text-white font-bold py-3 px-4 rounded-lg transition-all mt-8
-                disabled:opacity-50 disabled:cursor-not-allowed"
-            >
+              className="w-full bg-gradient-to-r from-primary to-secondary hover:shadow-lg                text-white font-bold py-3 px-4 rounded-lg transition-all mt-8
+                disabled:opacity-50 disabled:cursor-not-allowed"            >
               {loading ? (
                 <span className="flex items-center justify-center gap-2">
                   <div className="w-4 h-4 border-2 border-white border-t-transparent rounded-full animate-spin" />
@@ -204,7 +203,7 @@ export default function AuthPage({ onAuthSuccess }) {
           {isLogin && (
             <div className="mt-6 p-4 bg-yellow-50 dark:bg-yellow-900/30 rounded-lg border border-yellow-200 dark:border-yellow-700">
               <p className="text-xs font-semibold text-yellow-900 dark:text-yellow-100 mb-2">
-                🧪 Demo Credentials:
+                <Icon name="flask" /> Demo Credentials:
               </p>
               <p className="text-xs text-yellow-700 dark:text-yellow-200">
                 Email: <span className="font-mono">test@example.com</span><br />
@@ -216,7 +215,7 @@ export default function AuthPage({ onAuthSuccess }) {
 
         {/* Footer Info */}
         <div className="text-center text-white/80 text-sm">
-          <p>✨ Your progress is securely saved to the cloud</p>
+          <p><Icon name="spark" /> Your progress is securely saved to the cloud</p>
           <p className="text-xs mt-2 text-white/60">
             {isLogin ? 'No account yet? ' : 'Already have an account? '}
             <button
