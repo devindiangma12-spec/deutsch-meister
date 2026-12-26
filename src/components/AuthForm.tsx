@@ -1,5 +1,6 @@
 "use client";
 import { useEffect, useState } from "react";
+import Icon from "@/components/Icon";
 import { useRouter } from "next/navigation";
 import Link from "next/link";
 
@@ -37,7 +38,7 @@ export default function AuthForm({ mode }: { mode: "login" | "register" }) {
 
   return (
     <div className="mx-auto max-w-md py-16">
-      <p className="eyebrow">🦊 DeuFra</p>
+      <p className="eyebrow"><Icon name="fox" /> DeuFra</p>
       <h1 className="display mb-2 text-3xl font-extrabold sm:text-4xl">
         {mode === "register" ? "Create your account" : "Welcome back"}
       </h1>

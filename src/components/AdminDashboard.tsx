@@ -1,5 +1,6 @@
 "use client";
 import { useMemo, useState } from "react";
+import Icon from "@/components/Icon";
 import type { AdminData, AdminUserRow } from "@/lib/admin";
 
 /**
@@ -28,7 +29,7 @@ function fmtActive(iso: string | null): string {
 }
 
 function unitLabel(r: AdminUserRow): string {
-  if (r.courseComplete) return "Course complete 🏆";
+  if (r.courseComplete) return "Course complete ";
   return r.unitNumber === 0 ? "Pre-A1 · Start here" : `Unit ${r.unitNumber} · ${r.unitTitle}`;
 }
 
@@ -55,12 +56,12 @@ export default function AdminDashboard({ data }: { data: AdminData }) {
   }, [data.users, query, sort]);
 
   const tiles = [
-    { icon: "👥", num: s.totalUsers, label: "Total users", sub: `${s.active7d} active in 7 days` },
-    { icon: "🆕", num: s.newToday, label: "New today", sub: `${s.new7d} in last 7 days` },
-    { icon: "🇩🇪", num: s.germanUsers, label: "German learners", sub: "main language" },
-    { icon: "🇫🇷", num: s.frenchUsers, label: "French learners", sub: s.notChosenUsers ? `+ ${s.notChosenUsers} not chosen yet` : "main language" },
-    { icon: "📚", num: s.totalLessonsCompleted, label: "Lessons completed", sub: `🇩🇪 ${s.lessonsCompletedDe} · 🇫🇷 ${s.lessonsCompletedFr}` },
-    { icon: "🛤️", num: s.totalLessonsPerLanguage, label: "Lessons per language", sub: "Pre-A1 → C2 · Units 1–48" },
+    { icon: "users", num: s.totalUsers, label: "Total users", sub: `${s.active7d} active in 7 days` },
+    { icon: "new", num: s.newToday, label: "New today", sub: `${s.new7d} in last 7 days` },
+    { icon: "flag-de", num: s.germanUsers, label: "German learners", sub: "main language" },
+    { icon: "flag-fr", num: s.frenchUsers, label: "French learners", sub: s.notChosenUsers ? `+ ${s.notChosenUsers} not chosen yet` : "main language" },
+    { icon: "books", num: s.totalLessonsCompleted, label: "Lessons completed", sub: ` ${s.lessonsCompletedDe} · ${s.lessonsCompletedFr}` },
+    { icon: "route", num: s.totalLessonsPerLanguage, label: "Lessons per language", sub: "Pre-A1 → C2 · Units 1–48" },
   ];
 
   const maxSignup = Math.max(1, ...data.signupsByDay.map((d) => d.count));
@@ -68,7 +69,7 @@ export default function AdminDashboard({ data }: { data: AdminData }) {
 
   return (
     <div className="py-8 sm:py-10">
-      <p className="eyebrow">🔐 Admin only</p>
+      <p className="eyebrow"><Icon name="key" /> Admin only</p>
       <h1 className="display mb-1 text-3xl font-extrabold sm:text-4xl">
         DeuFra <span className="text-brand">Admin</span>
       </h1>
@@ -81,7 +82,7 @@ export default function AdminDashboard({ data }: { data: AdminData }) {
       <div className="mb-8 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
         {tiles.map((t) => (
           <div key={t.label} className="card card-tint !p-4 text-center">
-            <p className="text-xl" aria-hidden="true">{t.icon}</p>
+            <p className="text-xl" aria-hidden="true"><Icon name={t.icon} className="h-6 w-6" /></p>
             <p className="stat-num mt-1">{t.num.toLocaleString("en-IN")}</p>
             <p className="stat-label">{t.label}</p>
             <p className="mt-1 text-xs font-semibold text-ink/45">{t.sub}</p>
@@ -187,8 +188,8 @@ export default function AdminDashboard({ data }: { data: AdminData }) {
                     {fmtDate(u.joinedAt)}
                   </td>
                   <td className="whitespace-nowrap px-3 py-3 font-bold">
-                    {u.mainLanguage === "de" ? "🇩🇪 German"
-                      : u.mainLanguage === "fr" ? "🇫🇷 French"
+                    {u.mainLanguage === "de" ? " German"
+                      : u.mainLanguage === "fr" ? " French"
                       : <span className="text-ink/45">Not chosen</span>}
                   </td>
                   <td className="px-3 py-3">
@@ -200,18 +201,18 @@ export default function AdminDashboard({ data }: { data: AdminData }) {
                   <td className="whitespace-nowrap px-3 py-3">
                     <p className="font-extrabold">{u.lessonsDone}<span className="text-ink/40">/{u.totalLessons}</span></p>
                     <p className="text-xs font-semibold text-ink/45">
-                      🇩🇪 {u.de.lessonsDone} · 🇫🇷 {u.fr.lessonsDone}
-                      <span className="block">👑 {(u.mainLanguage === "fr" ? u.fr : u.de).bossPassed} boss · ⭐ {(u.mainLanguage === "fr" ? u.fr : u.de).masteryPct}% mastery · 🔁 {(u.mainLanguage === "fr" ? u.fr : u.de).reviewDue} review due · {(u.mainLanguage === "fr" ? u.fr : u.de).reviewMastered} mastered</span>
+                      <Icon name="flag-de" /> {u.de.lessonsDone} · <Icon name="flag-fr" /> {u.fr.lessonsDone}
+                      <span className="block"><Icon name="crown" /> {(u.mainLanguage === "fr" ? u.fr : u.de).bossPassed} boss · <Icon name="star" /> {(u.mainLanguage === "fr" ? u.fr : u.de).masteryPct}% mastery · <Icon name="refresh" /> {(u.mainLanguage === "fr" ? u.fr : u.de).reviewDue} review due · {(u.mainLanguage === "fr" ? u.fr : u.de).reviewMastered} mastered</span>
                     </p>
                   </td>
                   <td className="whitespace-nowrap px-3 py-3">
                     <p className="font-extrabold">{u.xp.toLocaleString("en-IN")}</p>
                     <p className="text-xs font-semibold text-ink/45">
-                      🇩🇪 {u.de.xp} · 🇫🇷 {u.fr.xp}
+                      <Icon name="flag-de" /> {u.de.xp} · <Icon name="flag-fr" /> {u.fr.xp}
                     </p>
                   </td>
                   <td className="whitespace-nowrap px-3 py-3 font-bold">
-                    {u.streak > 0 ? `🔥 ${u.streak}` : "—"}
+                    {u.streak > 0 ? ` ${u.streak}` : "—"}
                   </td>
                   <td className="whitespace-nowrap px-5 py-3 font-semibold text-ink/70">
                     {fmtActive(u.lastActiveAt)}

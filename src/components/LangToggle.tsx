@@ -1,5 +1,6 @@
 "use client";
 import { AVAILABLE_LANGUAGES } from "@/lib/choice";
+import Icon from "@/components/Icon";
 
 export type Lang = "de" | "fr";
 
@@ -19,7 +20,7 @@ export function MainLanguagePicker({
 }) {
   return (
     <div className="mx-auto max-w-2xl py-12">
-      <p className="eyebrow">🦊 One main language</p>
+      <p className="eyebrow"><Icon name="fox" /> One main language</p>
       <h1 className="display mb-2 text-3xl font-extrabold sm:text-4xl">
         What do you want to study?
       </h1>
@@ -38,14 +39,14 @@ export function MainLanguagePicker({
             }`}
           >
             <p className="display mb-2 text-2xl font-extrabold">
-              {l.flag} {l.name}
+              <Icon name={l.flag} /> {l.name}
             </p>
             <p className="text-sm text-ink/60">
               Full serial path: Pre-A1 → A1 → A2 → B1, lessons, games,
               flashcards, quiz and speaking with Pip.
             </p>
             <p className="mt-4 font-semibold text-brand">
-              {current === l.code ? "Your main language ✓" : `Learn ${l.name} →`}
+              {current === l.code ? "Your main language " : `Learn ${l.name} →`}
             </p>
           </button>
         ))}
@@ -66,7 +67,7 @@ export function GuestLanguageChip({
   const label = AVAILABLE_LANGUAGES.find((l) => l.code === lang);
   return (
     <span className="inline-flex items-center gap-2 rounded-full border border-ink/10 bg-white px-3.5 py-1.5 text-sm font-semibold">
-      {label?.flag} {label?.name}
+      <Icon name={label?.flag} /> {label?.name}
       <button onClick={onChange} className="font-bold text-brand hover:underline">
         Change
       </button>

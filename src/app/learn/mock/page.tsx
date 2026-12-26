@@ -1,5 +1,6 @@
 "use client";
 import { Suspense, useCallback, useEffect, useMemo, useRef, useState } from "react";
+import Icon from "@/components/Icon";
 import { useSearchParams } from "next/navigation";
 import { MainLanguagePicker, GuestLanguageChip } from "@/components/LangToggle";
 import { useLanguageChoice } from "@/components/useLanguageChoice";
@@ -96,7 +97,7 @@ function MockInner() {
     (paper.passRule.minPerSection === null ||
       sectionScores.every((s) => s.score >= (paper.passRule.minPerSection ?? 0)));
 
-  if (!ready) return <p className="py-16 text-center text-ink/50">Loading… 🦊</p>;
+  if (!ready) return <p className="py-16 text-center text-ink/50">Loading… <Icon name="fox" /> </p>;
   if (needsPick) return <MainLanguagePicker onPick={pick} current={isGuest ? lang : null} />;
 
   const passText = lang === "de"
@@ -108,10 +109,10 @@ function MockInner() {
 
   return (
     <div className="mx-auto max-w-3xl py-12">
-      <p className="eyebrow">🏆 Mock exam · {LANG_LABEL[lang].name}</p>
+      <p className="eyebrow"><Icon name="trophy" /> Mock exam · {LANG_LABEL[lang].name}</p>
       <div className="mb-6 flex flex-wrap items-center justify-between gap-3">
         <h1 className="display text-3xl font-extrabold sm:text-4xl">
-          Mock exam {LANG_LABEL[lang].flag}
+          Mock exam <Icon name={LANG_LABEL[lang].flag} />
         </h1>
         {isGuest && <GuestLanguageChip lang={lang} onChange={reopenPicker} />}
       </div>
@@ -119,16 +120,16 @@ function MockInner() {
       {phase === "start" && (
         <div className="card">
           <p className="rounded-2xl bg-amber-50 px-4 py-3 font-bold text-amber-900">
-            ⚠️ Practice only — this is NOT an official {lang === "de" ? "Goethe" : "DELF"} paper
+            <Icon name="alert" /> Practice only — this is NOT an official {lang === "de" ? "Goethe" : "DELF"} paper
             and gives no certificate. Same 4 parts, same pass marks, so you can feel the real exam.
           </p>
           <p className="mt-4 text-lg font-semibold text-ink/70">
-            4 parts: 🎧 Listening · 📖 Reading · ✍️ Writing · 🗣️ Speaking.
+            4 parts: <Icon name="headphones" /> Listening · <Icon name="book" /> Reading · <Icon name="pen" /> Writing · <Icon name="chat" /> Speaking.
             Each part is 25 points. Total 100 points.
           </p>
           <p className="mt-2 font-bold">{passText}</p>
           <p className="mt-1 font-semibold text-ink/60">
-            ⏱️ Time: {minutes} minutes. The timer submits your paper at zero.
+            ⏱ Time: {minutes} minutes. The timer submits your paper at zero.
             Speaking is self-checked: say it out loud, then tick honestly.
           </p>
           <div className="mt-5 flex flex-wrap gap-2.5" role="group" aria-label="Choose level">
@@ -144,7 +145,7 @@ function MockInner() {
           </p>
           <button className="btn-primary mt-6 min-h-[64px] w-full px-8 text-xl" disabled={loading}
             onClick={() => start(seed)}>
-            {loading ? "Making your paper… 🦊" : `▶️ Start my ${level} mock (${minutes} min)`}
+            {loading ? "Making your paper… " : ` Start my ${level} mock (${minutes} min)`}
           </button>
         </div>
       )}
@@ -158,7 +159,7 @@ function MockInner() {
             {phase === "exam" ? (
               <p className={`font-display text-2xl font-extrabold ${secondsLeft < 300 ? "text-red-600" : ""}`}
                 aria-label={`Time left ${fmtTime(secondsLeft)}`}>
-                ⏱️ {fmtTime(secondsLeft)}
+                ⏱ {fmtTime(secondsLeft)}
                 <span className="ml-3 text-base font-bold text-ink/50">
                   {answeredCount}/{allQuestions.length} done
                 </span>
@@ -168,13 +169,13 @@ function MockInner() {
             )}
           </div>
           <p className="mb-5 rounded-2xl bg-amber-50 px-4 py-3 text-sm font-bold text-amber-900">
-            ⚠️ {paper.disclaimer}
+            <Icon name="alert" /> {paper.disclaimer}
           </p>
 
           {phase === "result" && (
             <div className={`card mb-6 text-center ${passed ? "bg-emerald-50" : "bg-red-50"}`}>
               <p className="display text-4xl font-extrabold">
-                {passed ? "🎉 PASS!" : "💪 Not yet — keep going!"}
+                {passed ? " PASS!" : " Not yet — keep going!"}
               </p>
               <p className="mt-2 text-xl font-bold">
                 You got {total} / 100 points. {paper.passRule.text}
@@ -183,10 +184,10 @@ function MockInner() {
                 {sectionScores.map(({ section, score }) => (
                   <div key={section.id}>
                     <p className="flex justify-between font-bold">
-                      <span>{section.icon} {section.title}</span>
+                      <span><Icon name={section.icon} /> {section.title}</span>
                       <span>{score} / 25
                         {paper.passRule.minPerSection !== null &&
-                          (score >= paper.passRule.minPerSection ? " ✅" : " ❌ under 5")}
+                          (score >= paper.passRule.minPerSection ? "check" : " under 5")}
                       </span>
                     </p>
                     <div className="progress"><div style={{ width: `${(score / 25) * 100}%` }} /></div>
@@ -200,7 +201,7 @@ function MockInner() {
               <div className="mt-5 flex flex-wrap justify-center gap-3">
                 <button className="btn-primary min-h-[60px] px-7 text-lg" disabled={loading}
                   onClick={() => start(seed + 1)}>
-                  🔀 New paper
+                  <Icon name="shuffle" /> New paper
                 </button>
                 <button className="btn-ghost min-h-[60px] px-7 text-lg"
                   onClick={() => setPhase("start")}>
@@ -213,7 +214,7 @@ function MockInner() {
           {paper.sections.map((section) => (
             <section key={section.id} className="mb-8" aria-label={section.title}>
               <h2 className="display text-2xl font-extrabold">
-                {section.icon} {section.title} <span className="text-base text-ink/45">· 25 points</span>
+                <Icon name={section.icon} /> {section.title} <span className="text-base text-ink/45">· 25 points</span>
               </h2>
               <p className="mb-4 mt-1 font-semibold text-ink/60">{section.instructions}</p>
               <div className="space-y-4">
@@ -238,7 +239,7 @@ function MockInner() {
                       {q.audioText && (
                         <button className="btn-bleu mt-3 min-h-[56px] px-6 text-lg"
                           onClick={() => speakText(q.audioText!, lang, { rate: paper.level === "A1" ? 0.85 : 0.92 })}>
-                          ▶️ Listen{phase === "exam" ? " (again is okay)" : " again"}
+                          <Icon name="play" /> Listen{phase === "exam" ? " (again is okay)" : " again"}
                         </button>
                       )}
 
@@ -255,7 +256,7 @@ function MockInner() {
                                   : picked && phase === "result" ? "bg-red-500 text-white"
                                   : picked ? "bg-brand text-white"
                                   : "bg-paper ring-2 ring-ink/10 hover:ring-bleu/50"}`}>
-                                {o}{showRight ? " ✅" : picked && phase === "result" ? " ❌" : ""}
+                                {o}{showRight ? "check" : picked && phase === "result" ? "x" : ""}
                               </button>
                             );
                           })}
@@ -272,7 +273,7 @@ function MockInner() {
                       {q.kind === "speaking" && (
                         <div className="mt-3 space-y-2.5">
                           <p className="font-bold text-ink/65">
-                            🗣️ Say it out loud now (30–60 seconds).
+                            <Icon name="chat" /> Say it out loud now (30–60 seconds).
                             {q.targetWord && <> Use the word <span className="target">“{q.targetWord}”</span>.</>}
                           </p>
                           {(q.checklist ?? []).map((c, i) => (
@@ -295,13 +296,13 @@ function MockInner() {
                             <>
                               <button className="text-sm font-extrabold text-brand"
                                 onClick={() => setShowModel({ ...showModel, [q.id]: !showModel[q.id] })}>
-                                {showModel[q.id] ? "Hide model sentence" : "👀 Peek at a model sentence"}
+                                {showModel[q.id] ? "Hide model sentence" : " Peek at a model sentence"}
                               </button>
                               {showModel[q.id] && (
                                 <p className="target rounded-2xl bg-paper px-4 py-3 text-lg">
                                   {q.model}
                                   <button aria-label="Listen to model" className="ml-2 text-brand"
-                                    onClick={() => speakText(q.model!, lang, { rate: 0.85 })}>🔊</button>
+                                    onClick={() => speakText(q.model!, lang, { rate: 0.85 })}><Icon name="volume" /> </button>
                                 </p>
                               )}
                             </>
@@ -314,17 +315,17 @@ function MockInner() {
                           score === q.points ? "bg-emerald-100" : score > 0 ? "bg-amber-100" : "bg-red-100"}`}>
                           {q.kind !== "speaking" && (
                             <p className="font-bold">
-                              {score === q.points ? "✅ Correct!" : <>❌ Right answer: <span className="target">{q.answer}</span></>}
+                              {score === q.points ? " Correct!" : <><Icon name="x" /> Right answer: <span className="target">{q.answer}</span></>}
                               {answers[q.id] && score !== q.points && <> · You wrote: “{answers[q.id]}”</>}
                             </p>
                           )}
                           {q.audioText && (
-                            <p className="mt-1">🎧 You heard: <span className="target">{q.audioText}</span></p>
+                            <p className="mt-1"><Icon name="headphones" /> You heard: <span className="target">{q.audioText}</span></p>
                           )}
                           {q.kind === "speaking" && transcripts[q.id] && (
-                            <p className="mt-1">📝 Your transcript: “{transcripts[q.id]}”</p>
+                            <p className="mt-1"><Icon name="pen" /> Your transcript: “{transcripts[q.id]}”</p>
                           )}
-                          {q.explanation && <p className="mt-1 font-semibold text-ink/70">💡 {q.explanation}</p>}
+                          {q.explanation && <p className="mt-1 font-semibold text-ink/70"><Icon name="bulb" /> {q.explanation}</p>}
                         </div>
                       )}
                     </article>
@@ -337,11 +338,11 @@ function MockInner() {
           {phase === "exam" && (
             <div className="card text-center">
               <p className="font-bold text-ink/60">
-                Done: {answeredCount} / {allQuestions.length} questions · ⏱️ {fmtTime(secondsLeft)} left
+                Done: {answeredCount} / {allQuestions.length} questions · ⏱ {fmtTime(secondsLeft)} left
               </p>
               {confirmSubmit && answeredCount < allQuestions.length && (
                 <p className="mt-2 font-extrabold text-red-600">
-                  ⚠️ {allQuestions.length - answeredCount} questions are still empty.
+                  <Icon name="alert" /> {allQuestions.length - answeredCount} questions are still empty.
                   Empty = 0 points. Tap again if you really want to finish.
                 </p>
               )}
@@ -353,7 +354,7 @@ function MockInner() {
                   submit();
                 }}>
                 {confirmSubmit && answeredCount < allQuestions.length
-                  ? "Yes, finish my mock ✓" : "Finish my mock ✓"}
+                  ? "Yes, finish my mock " : "Finish my mock "}
               </button>
             </div>
           )}

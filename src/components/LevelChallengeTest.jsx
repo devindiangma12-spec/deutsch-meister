@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import Icon from "@/components/Icon";
 import { X, ChevronRight, RotateCw } from 'lucide-react'
 import placementData from '../data/tests/placement-test.json'
 
@@ -96,7 +97,7 @@ export default function LevelChallengeTest({ targetLevel, onClose, onLevelUnlock
           </button>
 
           <h1 className="text-4xl font-bold text-gray-900 dark:text-white mb-6">
-            {testPassed ? '🎉 Congratulations!' : '📚 Keep Learning'}
+            {testPassed ? ' Congratulations!' : ' Keep Learning'}
           </h1>
 
           <div className="mb-8 space-y-4">
@@ -123,14 +124,12 @@ export default function LevelChallengeTest({ targetLevel, onClose, onLevelUnlock
             <>
               <div className="bg-green-50 dark:bg-green-900/20 border border-green-300 dark:border-green-700 p-4 mb-8 rounded-lg">
                 <p className="text-sm text-green-900 dark:text-green-200">
-                  ✅ <span className="font-semibold">You passed!</span> Level {targetLevel} is now unlocked. Start learning!
+                  <Icon name="check" /> <span className="font-semibold">You passed!</span> Level {targetLevel} is now unlocked. Start learning!
                 </p>
               </div>
               <button
                 onClick={handleCompleteTest}
-                className="w-full bg-gradient-to-r from-green-600 to-emerald-600 hover:from-green-700 hover:to-emerald-700
-                  text-white font-bold py-4 px-8 rounded-lg transition-all flex items-center justify-center gap-2"
-              >
+                className="w-full bg-gradient-to-r from-green-600 to-emerald-600 hover:from-green-700 hover:to-emerald-700                  text-white font-bold py-4 px-8 rounded-lg transition-all flex items-center justify-center gap-2"              >
                 <ChevronRight size={24} />
                 Learn Level {targetLevel}
               </button>
@@ -139,14 +138,12 @@ export default function LevelChallengeTest({ targetLevel, onClose, onLevelUnlock
             <>
               <div className="bg-blue-50 dark:bg-blue-900/20 border border-blue-300 dark:border-blue-700 p-4 mb-8 rounded-lg">
                 <p className="text-sm text-blue-900 dark:text-blue-200">
-                  💡 <span className="font-semibold">Score: {percentageScore}%</span> — You need 60% to pass. Keep practicing and try again!
+                  <Icon name="bulb" /> <span className="font-semibold">Score: {percentageScore}%</span> — You need 60% to pass. Keep practicing and try again!
                 </p>
               </div>
               <button
                 onClick={handleRetakeTest}
-                className="w-full bg-gradient-to-r from-primary to-purple-600 hover:from-primary/90 hover:to-purple-700
-                  text-white font-bold py-4 px-8 rounded-lg transition-all flex items-center justify-center gap-2"
-              >
+                className="w-full bg-gradient-to-r from-primary to-purple-600 hover:from-primary/90 hover:to-purple-700                  text-white font-bold py-4 px-8 rounded-lg transition-all flex items-center justify-center gap-2"              >
                 <RotateCw size={24} />
                 Retake Test
               </button>
@@ -235,7 +232,7 @@ export default function LevelChallengeTest({ targetLevel, onClose, onLevelUnlock
                       }
                     `}
                   >
-                    {selectedAnswer === idx && (option.correct ? '✓' : '✗')}
+                    {selectedAnswer === idx && (option.correct ? 'check' : '')}
                   </div>
                   <span>{option.text}</span>
                 </div>
@@ -253,7 +250,7 @@ export default function LevelChallengeTest({ targetLevel, onClose, onLevelUnlock
               }`}
             >
               <p className="font-semibold">
-                {currentQuestion.options[selectedAnswer].correct ? '✅ Correct!' : '❌ Not quite'}
+                {currentQuestion.options[selectedAnswer].correct ? ' Correct!' : ' Not quite'}
               </p>
             </div>
           )}
@@ -263,9 +260,7 @@ export default function LevelChallengeTest({ targetLevel, onClose, onLevelUnlock
         {selectedAnswer !== null && (
           <button
             onClick={handleNextQuestion}
-            className="w-full bg-gradient-to-r from-primary to-purple-600 hover:from-primary/90 hover:to-purple-700
-              text-white font-bold py-3 px-8 rounded-lg transition-all flex items-center justify-center gap-2"
-          >
+            className="w-full bg-gradient-to-r from-primary to-purple-600 hover:from-primary/90 hover:to-purple-700              text-white font-bold py-3 px-8 rounded-lg transition-all flex items-center justify-center gap-2"          >
             {answers.length === totalQuestions - 1 ? 'See Results' : 'Next'}
             <ChevronRight size={20} />
           </button>

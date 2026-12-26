@@ -1,4 +1,5 @@
 import { Menu, BookOpen, Mic, Brain, Briefcase, Globe, Settings, Moon, Sun, X, Lock, Trophy, LogOut } from 'lucide-react'
+import Icon from "@/components/Icon";
 import { useState } from 'react'
 
 export default function Sidebar({
@@ -49,11 +50,11 @@ export default function Sidebar({
         z-40
       `}>
         <div className="p-6 border-b border-white/20">
-          <h1 className="text-3xl font-bold">🇩🇪 Deutsch</h1>
+          <h1 className="text-3xl font-bold"><Icon name="flag-de" /> Deutsch</h1>
           <p className="text-sm text-white/80">Meister</p>
-          <p className="text-xs text-white/60 mt-2">👤 {userName}</p>
+          <p className="text-xs text-white/60 mt-2"> {userName}</p>
           {syncLoading && (
-            <p className="text-xs text-yellow-200 mt-1">💾 Syncing...</p>
+            <p className="text-xs text-yellow-200 mt-1"> Syncing...</p>
           )}
         </div>
 
@@ -105,9 +106,7 @@ export default function Sidebar({
                   onChallengeLevel(nextLevel)
                 }
               }}
-              className="w-full mt-3 bg-yellow-400 hover:bg-yellow-500 text-yellow-900 font-bold
-                py-2 px-3 rounded-lg text-xs transition-all flex items-center justify-center gap-2"
-            >
+              className="w-full mt-3 bg-yellow-400 hover:bg-yellow-500 text-yellow-900 font-bold                py-2 px-3 rounded-lg text-xs transition-all flex items-center justify-center gap-2"            >
               <Trophy size={14} />
               Challenge Next Level
             </button>
@@ -117,7 +116,7 @@ export default function Sidebar({
         {/* Navigation Menu */}
         <nav className="px-4 py-6 space-y-2">
           {menuItems.map(item => {
-            const Icon = item.icon
+            const ItemIcon = item.icon
             return (
               <button
                 key={item.id}
@@ -134,7 +133,7 @@ export default function Sidebar({
                   }
                 `}
               >
-                <Icon size={20} />
+                <ItemIcon size={20} />
                 <span>{item.label}</span>
               </button>
             )
@@ -148,9 +147,7 @@ export default function Sidebar({
               toggleDarkMode()
               setIsOpen(false)
             }}
-            className="w-full flex items-center gap-3 px-4 py-3 rounded-lg
-              hover:bg-white/20 text-white transition-all font-medium"
-          >
+            className="w-full flex items-center gap-3 px-4 py-3 rounded-lg              hover:bg-white/20 text-white transition-all font-medium"          >
             {darkMode ? <Sun size={20} /> : <Moon size={20} />}
             <span>{darkMode ? 'Light' : 'Dark'} Mode</span>
           </button>
@@ -159,9 +156,7 @@ export default function Sidebar({
               setShowSettings(true)
               setIsOpen(false)
             }}
-            className="w-full flex items-center gap-3 px-4 py-3 rounded-lg
-              hover:bg-white/20 text-white transition-all font-medium"
-          >
+            className="w-full flex items-center gap-3 px-4 py-3 rounded-lg              hover:bg-white/20 text-white transition-all font-medium"          >
             <Settings size={20} />
             <span>Settings</span>
           </button>
@@ -170,9 +165,7 @@ export default function Sidebar({
               onLogout()
               setIsOpen(false)
             }}
-            className="w-full flex items-center gap-3 px-4 py-3 rounded-lg
-              hover:bg-red-500/20 text-red-200 transition-all font-medium"
-          >
+            className="w-full flex items-center gap-3 px-4 py-3 rounded-lg              hover:bg-red-500/20 text-red-200 transition-all font-medium"          >
             <LogOut size={20} />
             <span>Logout</span>
           </button>

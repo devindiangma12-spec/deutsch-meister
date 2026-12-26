@@ -151,7 +151,7 @@ function seededShuffle<T>(arr: T[], seed: number): T[] {
   return a;
 }
 
-const REVIEW_LABEL = "⭐ Review — you know this!";
+const REVIEW_LABEL = " Review — you know this!";
 
 /** Build one review round for an item, in the next varied form that fits.
  *  Returns null only if no form can be built (caller teaches forward). */
@@ -165,12 +165,12 @@ export function buildReviewRound(
     if (form === "speak") {
       return { kind: "speak", form, ...meta, english: item.english ?? "",
         instruction: `${REVIEW_LABEL} Say this out loud. Then tap the mic and say it again.`,
-        prompt: "🎤 Say this:", say: item.targetText };
+        prompt: " Say this:", say: item.targetText };
     }
     if (form === "type") {
       return { kind: "type", form, ...meta,
         instruction: `${REVIEW_LABEL} Type this word in ${langName}.`,
-        prompt: `⌨️ “${item.english ?? item.targetText}”`, answer: item.targetText,
+        prompt: `⌨ “${item.english ?? item.targetText}”`, answer: item.targetText,
         why: item.english ? `“${item.english}” is “${item.targetText}”.` : undefined };
     }
     if (form === "order") {
@@ -179,7 +179,7 @@ export function buildReviewRound(
       if (parts.length < 2) continue;
       return { kind: "order", form, ...meta,
         instruction: `${REVIEW_LABEL} Make this ${clean.includes(" ") ? "sentence" : "word"}. Tap the ${clean.includes(" ") ? "words" : "letters"} in the right order.`,
-        prompt: clean.includes(" ") ? "🧱 Make this sentence:" : "🔤 Make this word:",
+        prompt: clean.includes(" ") ? " Make this sentence:" : " Make this word:",
         words: seededShuffle(parts, seed), answer: clean, why: item.targetText };
     }
     // choice (read it) / listen (hear it): tap the meaning.
@@ -191,7 +191,7 @@ export function buildReviewRound(
     return form === "listen"
       ? { kind: "choice", form, ...meta, speak: item.targetText,
           instruction: `${REVIEW_LABEL} Listen. What does it mean? Tap the meaning.`,
-          prompt: "🎧 Tap 🔊 to listen again.", options, answer: item.english,
+          prompt: " Tap to listen again.", options, answer: item.english,
           why: `“${item.targetText}” means “${item.english}”.` }
       : { kind: "choice", form, ...meta, speak: item.targetText,
           instruction: `${REVIEW_LABEL} What does this mean? Tap the meaning.`,

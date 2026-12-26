@@ -1,5 +1,6 @@
 "use client";
 import { Suspense, useEffect, useMemo, useRef, useState } from "react";
+import Icon from "@/components/Icon";
 import { useRouter, useSearchParams } from "next/navigation";
 import { MainLanguagePicker, GuestLanguageChip } from "@/components/LangToggle";
 import { useLanguageChoice } from "@/components/useLanguageChoice";
@@ -33,8 +34,7 @@ function norm(s: string) {
   return s.toLowerCase()
     .replace(/ß/g, "ss").replace(/[äàâ]/g, "a").replace(/[öô]/g, "o")
     .replace(/[üûù]/g, "u").replace(/[éèêë]/g, "e").replace(/[îï]/g, "i").replace(/ç/g, "c")
-    .replace(/[^a-z0-9' ]/g, " ").replace(/\s+/g, " ").trim();
-}
+    .replace(/[^a-z0-9' ]/g, " ").replace(/\s+/g, " ").trim();}
 const TTS_RATE: Record<CefrLevel, number> = { A1: 0.8, A2: 0.88, B1: 0.95, B2: 1.0, C1: 1.05, C2: 1.1 };
 
 /**
@@ -45,8 +45,8 @@ const TTS_RATE: Record<CefrLevel, number> = { A1: 0.8, A2: 0.88, B1: 0.95, B2: 1
  * from the transcript — the UI says so; it is NOT an exam mark.
  */
 type Score = { stars: number; percent: number | null; label: string; detail: string; practise: string[] };
-const STAR_LABEL = ["", "Good start! Listen once more 🌱", "Nice try! Listen and try again 💪",
-  "Good speaking! Keep going 😊", "Great speaking! 🌟", "Amazing! You sound like Pip! 🎉"];
+const STAR_LABEL = ["", "Good start! Listen once more ", "Nice try! Listen and try again ",
+  "Good speaking! Keep going ", "Great speaking! ", "Amazing! You sound like Pip! "];
 function wordsOf(s: string) { return norm(s).split(" ").filter(Boolean); }
 /** Multiset overlap: how many target words were heard, and which were missed. */
 function overlap(heard: string, target: string) {
@@ -92,29 +92,29 @@ function SpeakingInner() {
   // UI chrome is ALWAYS English (Dev's rule); only Pip's spoken
   // conversation + suggestion chips stay in the target language.
   const T = {
-    title: "Speaking with Pip", freeTalk: "🦊 Free talk", courseTutor: "Course tutor",
+    title: "Speaking with Pip", freeTalk: " Free talk", courseTutor: "Course tutor",
     level: "Your level", heard: "Heard", understood: "Understood as",
-    hold: "🎤 Hold & speak", holdHint: "Press and hold the button, speak, then release. Slide up = hands-free 🔒",
-    listening: "I'm listening… keep talking", locked: "🔒 Hands-free — tap to send",
-    thinking: "Pip is thinking…", speaking: "Pip is speaking…", tapPip: "Tap Pip 👋",
+    hold: " Hold & speak", holdHint: "Press and hold the button, speak, then release. Slide up = hands-free ",
+    listening: "I'm listening… keep talking", locked: " Hands-free — tap to send",
+    thinking: "Pip is thinking…", speaking: "Pip is speaking…", tapPip: "Tap Pip ",
     suggestions: "You can say — tap one and Pip says it out loud",
-    endSession: "🏁 Finish — summary (+15 XP)", again: "Practice again",
-    summary: "🎉 Summary · +15 XP", canNow: "You can now:", fix: "Say it better:",
-    newChunks: "New phrases:", next: "Next step:", shadow: "🪞 Repeat after me:",
-    focus: { fluency: "🗣️ Fluency", accuracy: "🎯 Accuracy", shadowing: "🪞 Shadowing" } as Record<SpeakingFocus, string>,
+    endSession: " Finish — summary (+15 XP)", again: "Practice again",
+    summary: " Summary · +15 XP", canNow: "You can now:", fix: "Say it better:",
+    newChunks: "New phrases:", next: "Next step:", shadow: " Repeat after me:",
+    focus: { fluency: " Fluency", accuracy: " Accuracy", shadowing: " Shadowing" } as Record<SpeakingFocus, string>,
     aiLive: "AI tutor is live — Pip talks at your course level, automatically.",
     aiOff: "Course tutor active. The AI tutor starts as soon as its key is on the server.",
-    errAi: "⚠️ AI tutor unreachable right now. The course tutor carries on.",
-    errNet: "⚠️ Network problem — try again.",
-    trySuggest: "💡 Almost! Try one of the suggestions below — or say it your own way.",
+    errAi: " AI tutor unreachable right now. The course tutor carries on.",
+    errNet: " Network problem — try again.",
+    trySuggest: " Almost! Try one of the suggestions below — or say it your own way.",
     localNext: "Do the same conversation out loud once more, a little faster.",
     scriptedNext: "Try the same conversation speaking only — no typing.",
-    typeInstead: "⌨️ Type instead of speaking", hideType: "⌨️ Hide typing",
+    typeInstead: "⌨ Type instead of speaking", hideType: "⌨ Hide typing",
     history: "View conversation", send: "Send",
-    micDenied: "🎤 Microphone blocked. Allow the microphone in your browser (lock icon at the top), then hold the button again. Or type below.",
-    micNone: "🎤 No microphone found. Plug one in — or type below.",
-    micUnsupported: "🎤 Speech recognition doesn't work in this browser (Chrome works best). Type below instead.",
-    micNoSpeech: "🎤 Heard nothing — hold the button and speak a little louder.",
+    micDenied: " Microphone blocked. Allow the microphone in your browser (lock icon at the top), then hold the button again. Or type below.",
+    micNone: " No microphone found. Plug one in — or type below.",
+    micUnsupported: " Speech recognition doesn't work in this browser (Chrome works best). Type below instead.",
+    micNoSpeech: " Heard nothing — hold the button and speak a little louder.",
     youSaid: "You:",
   };
 
@@ -166,7 +166,7 @@ function SpeakingInner() {
 
   /* ---------- Pip speaks (TTS, German/French voice, mouth animated) ---------- */
   function speak(text: string, after?: () => void) {
-    const clean = (text || "").replace(/[🎉✅👍💡✏️🔊💬🪞🦊🤖🎤🔒🏁👋]/gu, "").trim();
+    const clean = (text || "").replace(/[<Icon name="party" /> <Icon name="check" /> <Icon name="thumb" /> <Icon name="bulb" /> <Icon name="pen" /> <Icon name="volume" /> <Icon name="chat" /> <Icon name="mirror" /> <Icon name="fox" /> <Icon name="bot" /> <Icon name="mic" /> <Icon name="lock" /> <Icon name="flag" /> <Icon name="wave" /> ]/gu, "").trim();
     if (!clean) { after?.(); return; }
     // Shared helper: most natural de-DE/fr-FR voice + saved Slow/Normal speed.
     speakText(clean, speechLocale(lang), {
@@ -255,9 +255,9 @@ function SpeakingInner() {
       setShadow(focus === "shadowing" ? (d.shadow || "") : "");
       setMsgs((m) => [
         ...m,
-        ...(d.correction ? [{ from: "tip" as const, text: `✏️ ${d.correction}` }] : []),
-        ...(d.pronunciation ? [{ from: "tip" as const, text: `🔊 ${d.pronunciation}` }] : []),
-        ...(d.chunk ? [{ from: "tip" as const, text: `💬 ${d.chunk}` }] : []),
+        ...(d.correction ? [{ from: "tip" as const, text: ` ${d.correction}` }] : []),
+        ...(d.pronunciation ? [{ from: "tip" as const, text: ` ${d.pronunciation}` }] : []),
+        ...(d.chunk ? [{ from: "tip" as const, text: ` ${d.chunk}` }] : []),
         { from: "bot" as const, text: d.reply },
       ]);
       setAiSuggest(d.suggestions ?? []);
@@ -323,11 +323,11 @@ function SpeakingInner() {
     }
     const nextMsgs: Msg[] = [...msgs, { from: "you", text, heard: viaVoice ? text : undefined }];
     if (hit || misses >= 1) {
-      nextMsgs.push({ from: "tip", text: hit ? "✅ Great job!" : "👍 Let's keep going!" });
+      nextMsgs.push({ from: "tip", text: hit ? " Great job!" : " Let's keep going!" });
       const nextStep = step + 1;
       if (nextStep >= scenario.steps.length) {
         const endLine = lang === "de" ? "Fertig! Du hast das Gespräch geschafft." : "Terminé ! Tu as réussi la conversation.";
-        nextMsgs.push({ from: "bot", text: `🎉 ${endLine} +15 XP` });
+        nextMsgs.push({ from: "bot", text: ` ${endLine} +15 XP` });
         setMsgs(nextMsgs); setMisses(0);
         const sum: Summary = { mistakes: [], chunks: [], canDo: `${scenario.title} (${scenario.level})`, nextStep: T.scriptedNext };
         setSummary(sum); setDone(true); saveCompletion(sum, nextStep);
@@ -452,16 +452,16 @@ function SpeakingInner() {
     call === "listening" ? (locked ? T.locked : T.listening)
     : call === "thinking" ? T.thinking
     : call === "speaking" ? T.speaking
-    : done ? "🎉 +15 XP" : T.holdHint;
+    : done ? " +15 XP" : T.holdHint;
   const suggestions: string[] = aiMode ? aiSuggest : (current.suggest ?? []);
 
-  if (!ready) return <p className="py-16 text-center text-ink/50">Loading… 🦊</p>;
+  if (!ready) return <p className="py-16 text-center text-ink/50">Loading… <Icon name="fox" /> </p>;
   if (needsPick) return <MainLanguagePicker onPick={pick} current={isGuest ? lang : null} />;
   return (
     <div className="mx-auto max-w-2xl py-6 sm:py-10">
-      <p className="eyebrow">🎙️ Voice call · {LANG_LABEL[lang].name}</p>
+      <p className="eyebrow"> Voice call · {LANG_LABEL[lang].name}</p>
       <div className="mb-2 flex flex-wrap items-center justify-between gap-3">
-        <h1 className="display text-3xl font-extrabold sm:text-4xl">{T.title} {LANG_LABEL[lang].flag}</h1>
+        <h1 className="display text-3xl font-extrabold sm:text-4xl">{T.title} <Icon name={LANG_LABEL[lang].flag} /></h1>
         {isGuest && <GuestLanguageChip lang={lang} onChange={reopenPicker} />}
       </div>
       <p className="mb-4 text-sm text-ink/50">{aiLive ? T.aiLive : T.aiOff}</p>
@@ -470,7 +470,7 @@ function SpeakingInner() {
       <div className="mb-2 flex flex-wrap items-center gap-1.5">
         <span className="chip bg-brand/10 px-3 py-1.5 text-xs font-bold text-brand"
           title="Pip's level follows your lessons automatically">
-          🎯 {T.level}: {courseLevel}{courseLevel !== level ? ` · speaking ${level}` : ""} · auto
+          <Icon name="target" /> {T.level}: {courseLevel}{courseLevel !== level ? ` · speaking ${level}` : ""} · auto
         </span>
         <span className="mx-1 text-ink/20">|</span>
         {SPEAKING_FOCI.map((f) => (
@@ -489,7 +489,7 @@ function SpeakingInner() {
         {tutor.scenarios.map((s: any) => (
           <button key={s.id} onClick={() => (aiLive ? startAi(s.id) : start(s.id))}
             className={`chip px-4 py-2 text-sm font-semibold ${scenarioId === s.id && (!aiLive || aiMode) ? "bg-brand text-white" : "bg-ink/5"}`}>
-            {({ intro: "👋 Introduce yourself", cafe: "☕ At the café", shopping: "🛒 Shopping", directions: "🧭 Asking directions", doctor: "🩺 At the doctor" } as Record<string, string>)[s.id] ?? s.title}
+            {({ intro: " Introduce yourself", cafe: " At the café", shopping: " Shopping", directions: " Asking directions", doctor: " At the doctor" } as Record<string, string>)[s.id] ?? s.title}
           </button>
         ))}
         {aiLive && aiMode && (
@@ -518,7 +518,7 @@ function SpeakingInner() {
         {subtitle && (
           <p className="target mx-auto mt-3 max-w-md rounded-2xl bg-paper px-4 py-3 text-lg font-bold leading-snug">
             {subtitle}
-            <button aria-label="Listen again" className="ml-2 text-brand" onClick={() => speak(subtitle)}>🔊</button>
+            <button aria-label="Listen again" className="ml-2 text-brand" onClick={() => speak(subtitle)}><Icon name="volume" /> </button>
           </p>
         )}
         {/* Live transcript while you speak */}
@@ -532,7 +532,7 @@ function SpeakingInner() {
             role="status" aria-label={`Speaking score: ${score.stars} of 5 stars`}>
             <p className="text-xs font-extrabold uppercase tracking-wide text-bleu">Your speaking stars</p>
             <p className="mt-0.5 text-3xl leading-none" aria-hidden="true">
-              {"⭐".repeat(score.stars)}<span className="opacity-25">{"⭐".repeat(5 - score.stars)}</span>
+              {"star".repeat(score.stars)}<span className="opacity-25">{"star".repeat(5 - score.stars)}</span>
               {score.percent !== null && <span className="ml-2 align-middle text-base font-extrabold text-ink/70">{score.percent}%</span>}
             </p>
             <p className="mt-1.5 font-bold">{score.label}</p>
@@ -546,13 +546,13 @@ function SpeakingInner() {
         )}
         {correction && call !== "listening" && (
           <p className="mx-auto mt-3 max-w-md rounded-2xl bg-amber-50 px-4 py-2.5 text-sm font-semibold text-amber-900">
-            ✏️ <span className="target">{correction}</span>
+            <Icon name="pen" /> <span className="target">{correction}</span>
           </p>
         )}
         {shadow && (
           <p className="mx-auto mt-3 max-w-md rounded-2xl bg-ink/5 px-4 py-2.5 text-sm">
             {T.shadow} <strong className="target">{shadow}</strong>
-            <button aria-label="Listen again" className="ml-2 text-brand" onClick={() => speak(shadow)}>🔊</button>
+            <button aria-label="Listen again" className="ml-2 text-brand" onClick={() => speak(shadow)}><Icon name="volume" /> </button>
           </p>
         )}
         {micError && (
@@ -577,7 +577,7 @@ function SpeakingInner() {
               {suggestions.map((s) => (
                 <button key={s} onClick={() => tapChip(s)}
                   className="chip target bg-ink/5 px-4 py-2.5 text-sm font-semibold hover:bg-ink/10">
-                  🔊 {s}
+                  <Icon name="volume" /> {s}
                 </button>
               ))}
             </div>
@@ -601,7 +601,7 @@ function SpeakingInner() {
                 onPointerCancel={onMicUp}
                 onContextMenu={(e) => e.preventDefault()}
               >
-                {locked ? "🔒" : "🎤"}
+                {locked ? "lock" : "mic"}
               </button>
               <button
                 type="button"
@@ -612,7 +612,7 @@ function SpeakingInner() {
                   locked ? "border-bleu bg-bleu text-white" : "border-ink/10 bg-white hover:border-bleu/50"
                 }`}
               >
-                {locked ? "🔓" : "🔒"}
+                {locked ? "" : "lock"}
               </button>
             </div>
             <p className="text-sm font-extrabold">{locked ? T.locked : T.hold}</p>
@@ -657,11 +657,11 @@ function SpeakingInner() {
                 : "bg-paper"}`}>
                 <p>{m.text}
                   {m.from === "bot" && (
-                    <button aria-label="Listen" className="ml-2 text-brand" onClick={() => speak(m.text)}>🔊</button>
+                    <button aria-label="Listen" className="ml-2 text-brand" onClick={() => speak(m.text)}><Icon name="volume" /> </button>
                   )}
                 </p>
-                {m.heard && <p className="mt-1 text-xs opacity-70">🎤 {T.heard}: “{m.heard}”</p>}
-                {m.interpreted && <p className="mt-1 text-xs opacity-90">💡 {T.understood}: {m.interpreted}</p>}
+                {m.heard && <p className="mt-1 text-xs opacity-70"><Icon name="mic" /> {T.heard}: “{m.heard}”</p>}
+                {m.interpreted && <p className="mt-1 text-xs opacity-90"><Icon name="bulb" /> {T.understood}: {m.interpreted}</p>}
               </div>
             </div>
           ))}

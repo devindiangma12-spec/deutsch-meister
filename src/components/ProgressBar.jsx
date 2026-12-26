@@ -65,7 +65,7 @@ export default function ProgressBar({ currentLevel }) {
       </div>
 
       <p className="text-xs text-gray-500 dark:text-gray-400 mt-4 text-center">
-        📍 You are at {currentLevel} level. Complete lessons to unlock the next level!
+         You are at {currentLevel} level. Complete lessons to unlock the next level!
       </p>
     </div>
   )

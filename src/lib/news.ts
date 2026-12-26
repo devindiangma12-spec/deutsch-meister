@@ -78,8 +78,7 @@ function glossFor(lang: LangCode, text: string) {
   const out: { word: string; english: string }[] = [];
   for (const card of cardsFor(lang)) {
     if (out.length >= 6) break;
-    const bare = card.word.replace(/^(der|die|das|le|la|les|l')\s+/i, "").toLowerCase();
-    if (bare.length < 4 || seen.has(bare)) continue;
+    const bare = card.word.replace(/^(der|die|das|le|la|les|l')\s+/i, "").toLowerCase();    if (bare.length < 4 || seen.has(bare)) continue;
     if (lower.includes(bare)) { seen.add(bare); out.push({ word: card.word, english: card.english }); }
   }
   return out;

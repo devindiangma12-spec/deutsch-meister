@@ -29,7 +29,6 @@ const norm = (s: string) =>
   s.toLowerCase().trim().replace(/[.!?]+$/g, "").replace(/\s+/g, " ");
 const stripArticle = (s: string) =>
   norm(s).replace(/^(der|die|das|den|dem|le|la|les|l'|un|une|the|a|an)\s+/i, "");
-
 const LANG_NAME: Record<Lang, string> = { de: "German", fr: "French", en: "English" };
 
 /**

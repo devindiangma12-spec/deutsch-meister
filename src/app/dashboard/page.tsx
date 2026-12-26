@@ -1,5 +1,6 @@
 "use client";
 import { useCallback, useEffect, useState } from "react";
+import Icon from "@/components/Icon";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { LANG_LABEL, type LanguageChoice } from "@/lib/choice";
@@ -31,7 +32,7 @@ export default function Dashboard() {
   }, [router]);
   useEffect(() => { load(); }, [load]);
 
-  if (!data) return <p className="py-16 text-center font-display text-xl font-bold text-ink/50">Loading your progress… 🦊</p>;
+  if (!data) return <p className="py-16 text-center font-display text-xl font-bold text-ink/50">Loading your progress… <Icon name="fox" /> </p>;
 
   const lang: LangCode = (data.chosenLangs?.[0] ?? data.languageChoice) as LangCode;
   const s = data[lang];
@@ -44,7 +45,7 @@ export default function Dashboard() {
         <Mascot size={112} lang={lang}
           mood={s?.streak > 0 ? "happy" : "encourage"}
           message={s?.streak > 0
-            ? `${s.streak}-day streak — keep it burning! 🔥`
+            ? `${s.streak}-day streak — keep it burning! `
             : "Hi! Shall we learn together?"} />
         <div className="min-w-0 flex-1">
           <p className="font-display text-xl font-extrabold">Pip, your learning buddy</p>
@@ -59,7 +60,7 @@ export default function Dashboard() {
         {s.nextLesson ? (
           <>
             <Link href={s.nextLesson.href} className="btn-primary w-full !py-3.5 text-base">
-              ▶ {s.lessonsDone > 0 ? `Continue ${name}` : "Start here"}
+              <Icon name="play" /> {s.lessonsDone > 0 ? `Continue ${name}` : "Start here"}
             </Link>
             <p className="mt-3 text-center text-sm text-ink/60">
               Next: <b>{s.nextLesson.unit}</b> · {s.nextLesson.role}
@@ -68,7 +69,7 @@ export default function Dashboard() {
           </>
         ) : (
           <p className="rounded-xl bg-green-50 px-4 py-3 text-center font-semibold text-green-800">
-            🎉 All {name} lessons complete — Pre-A1 to C2. Amazing!
+            <Icon name="party" /> All {name} lessons complete — Pre-A1 to C2. Amazing!
           </p>
         )}
       </section>
@@ -76,7 +77,7 @@ export default function Dashboard() {
       {/* 3 · Daily goal */}
       <section className="card">
         <div className="flex flex-wrap items-center justify-between gap-2">
-          <p className="font-bold">🎯 {name} daily goal</p>
+          <p className="font-bold"><Icon name="target" /> {name} daily goal</p>
           <p className="text-sm text-ink/50">{s.dailyGoal.todayXp} / {s.dailyGoal.goalXp} XP today</p>
         </div>
         <div className="progress mt-3">
@@ -89,7 +90,7 @@ export default function Dashboard() {
         <section className="card">
           <div className="flex flex-wrap items-center justify-between gap-3">
             <div>
-              <p className="eyebrow">☀️ Today, step by step</p>
+              <p className="eyebrow"><Icon name="sun" /> Today, step by step</p>
               <h2 className="display mt-2 text-2xl font-extrabold">Your daily flow</h2>
             </div>
             <div className="flex flex-wrap gap-2">
@@ -114,7 +115,7 @@ export default function Dashboard() {
                   <span className="font-bold">{f.name}</span>
                   <span className="block text-sm text-ink/50">{f.detail}</span>
                 </span>
-                <span aria-hidden="true">{f.done ? "✅" : "→"}</span>
+                <span aria-hidden="true">{f.done ? "check" : "→"}</span>
               </Link>
             ))}
           </div>
@@ -124,9 +125,9 @@ export default function Dashboard() {
       {/* 5 · Account level */}
       <section className="card">
         <div className="flex flex-wrap items-center justify-between gap-2">
-          <p className="font-display text-xl font-extrabold">⭐ Account Level {data.level.level}</p>
+          <p className="font-display text-xl font-extrabold"><Icon name="star" /> Account Level {data.level.level}</p>
           <p className="text-sm text-ink/50">
-            {data.level.xpToNextLevel} XP to Level {data.level.level + 1} · {data.user.xp} total XP · 🔥 {data.user.streak} day streak
+            {data.level.xpToNextLevel} XP to Level {data.level.level + 1} · {data.user.xp} total XP · <Icon name="flame" /> {data.user.streak} day streak
           </p>
         </div>
         <div className="progress mt-3">
@@ -143,7 +144,7 @@ export default function Dashboard() {
           <ul className="space-y-1.5 text-sm">
             {data.activity.map((a: any, i: number) => (
               <li key={i} className="flex items-center justify-between gap-3">
-                <span className="min-w-0 truncate">{a.day}{a.language ? ` · ${LANG_LABEL[a.language as LangCode]?.flag ?? ""} ${LANG_LABEL[a.language as LangCode]?.name ?? ""}` : ""}</span>
+                <span className="min-w-0 truncate">{a.day}{a.language ? ` · ${LANG_LABEL[a.language as LangCode]?.name ?? ""}` : ""}</span>
                 <span className="shrink-0 font-semibold">{a.xp} XP</span>
               </li>
             ))}
@@ -160,7 +161,7 @@ export default function Dashboard() {
           <ul className="space-y-1.5 text-sm">
             {data.quizzes.map((q: any, i: number) => (
               <li key={i} className="flex items-center justify-between gap-3">
-                <span>{q.language === "fr" ? "🇫🇷 French" : "🇩🇪 German"}</span>
+                <span>{q.language === "fr" ? " French" : " German"}</span>
                 <span className="shrink-0 font-semibold">{q.score} / {q.total}</span>
               </li>
             ))}

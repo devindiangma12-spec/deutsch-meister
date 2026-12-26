@@ -198,8 +198,7 @@ export function buildMock(lang: LangCode, level: MockLevel, seed = 1): MockPaper
   const writeChunk = pickDistinct(chunks, 1, (c) => c.word, rand)[0];
   const writeWord = pickDistinct(words, 1, (c) => c.word, rand)[0];
   const writeTypeEx = pickDistinct(typeEx, 1, (e) => e.prompt, rand)[0];
-  const noArticle = writeWord.word.replace(/^(der|die|das|den|dem|le|la|les|l'|un|une)\s+/i, "");
-  const writing: MockQuestion[] = [
+  const noArticle = writeWord.word.replace(/^(der|die|das|den|dem|le|la|les|l'|un|une)\s+/i, "");  const writing: MockQuestion[] = [
     ...writeEx.map((e) => q("writing", {
       kind: "choice" as const, taskType: "Form / message — choose the correct sentence",
       prompt: e.prompt, options: shuffled([...e.options], rand),
@@ -257,16 +256,16 @@ export function buildMock(lang: LangCode, level: MockLevel, seed = 1): MockPaper
       : { minTotal: 50, minPerSection: 5, text: `Pass: 50 / 100 points or more AND at least 5 / 25 in every part (${level.startsWith("C") ? "DALF" : "DELF"} rule).` },
     sections: [
       { id: "listening", title: lang === "de" ? "Listening · Hören" : "Listening · Compréhension orale",
-        icon: "🎧", points: 25, questions: listening,
+        icon: "headphones", points: 25, questions: listening,
         instructions: "Press play and listen. You can listen again. The words stay hidden until your result." },
       { id: "reading", title: lang === "de" ? "Reading · Lesen" : "Reading · Compréhension écrite",
-        icon: "📖", points: 25, questions: reading,
+        icon: "book", points: 25, questions: reading,
         instructions: "Read each short text, sign or message. Choose the right answer." },
       { id: "writing", title: lang === "de" ? "Writing · Schreiben" : "Writing · Production écrite",
-        icon: "✍️", points: 25, questions: writing,
+        icon: "pen", points: 25, questions: writing,
         instructions: "Choose the correct sentence, then type your own answers. Small accent mistakes are okay." },
       { id: "speaking", title: lang === "de" ? "Speaking · Sprechen" : "Speaking · Production orale",
-        icon: "🗣️", points: 25, questions: speaking,
+        icon: "chat", points: 25, questions: speaking,
         instructions: "Say your answer OUT LOUD, then tick honestly what you did. You can also type what you said. No examiner here — this part is self-checked." },
     ],
   };

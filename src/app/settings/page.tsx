@@ -1,5 +1,6 @@
 "use client";
 import { useEffect, useState } from "react";
+import Icon from "@/components/Icon";
 import { useRouter } from "next/navigation";
 import { AVAILABLE_LANGUAGES, type LanguageChoice } from "@/lib/choice";
 
@@ -46,7 +47,7 @@ export default function Settings() {
 
   return (
     <div className="mx-auto max-w-2xl py-12">
-      <p className="eyebrow">⚙️ Your account</p>
+      <p className="eyebrow"><Icon name="gear" /> Your account</p>
       <h1 className="display mb-8 text-3xl font-extrabold sm:text-4xl">Settings</h1>
 
       <section className="card mb-6">
@@ -61,7 +62,7 @@ export default function Settings() {
         <h2 className="section-title mb-1">Learning</h2>
         <p className="mb-5 text-sm text-ink/60">
           You learn <b>one main language</b> at a time
-          {current ? <> — right now <b>{current.flag} {current.name}</b></> : null}.
+          {current ? <> — right now <b><Icon name={current.flag} /> {current.name}</b></> : null}.
           Switch here whenever you want; progress in each language is saved
           separately, so switching back continues exactly where you left it.
         </p>
@@ -71,9 +72,9 @@ export default function Settings() {
             return (
               <button key={l.code} onClick={() => switchTo(l.code)} disabled={busy !== null || isCurrent}
                 className={`card-hover rounded-2xl border-2 p-5 text-left transition ${isCurrent ? "border-brand ring-2 ring-brand/30" : "border-ink/10 hover:border-brand"}`}>
-                <p className="display text-lg font-extrabold">{l.flag} {l.name}</p>
+                <p className="display text-lg font-extrabold"><Icon name={l.flag} /> {l.name}</p>
                 <p className="mt-1 text-sm font-semibold text-brand">
-                  {busy === l.code ? "Switching…" : isCurrent ? "Main language ✓" : `Switch to ${l.name} →`}
+                  {busy === l.code ? "Switching…" : isCurrent ? "Main language " : `Switch to ${l.name} →`}
                 </p>
               </button>
             );

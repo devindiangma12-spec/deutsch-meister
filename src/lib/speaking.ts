@@ -25,9 +25,9 @@ export function speechLocale(lang: LangCode): string {
 
 export type SpeakingFocus = "fluency" | "accuracy" | "shadowing";
 export const SPEAKING_FOCI: { id: SpeakingFocus; label: string; hint: string }[] = [
-  { id: "fluency", label: "🗣️ Fluency", hint: "Keep talking — corrections stay light, flow first." },
-  { id: "accuracy", label: "🎯 Accuracy", hint: "Every mistake gently fixed, with the natural way to say it." },
-  { id: "shadowing", label: "🪞 Shadowing", hint: "Repeat after me — hear it, say it, sound native." },
+  { id: "fluency", label: " Fluency", hint: "Keep talking — corrections stay light, flow first." },
+  { id: "accuracy", label: " Accuracy", hint: "Every mistake gently fixed, with the natural way to say it." },
+  { id: "shadowing", label: " Shadowing", hint: "Repeat after me — hear it, say it, sound native." },
 ];
 
 /** Per-level speaking goals + scenario ideas, A1 (first words) to C2
@@ -109,7 +109,7 @@ HOW YOU TEACH (like a live human, inside the conversation):
 - You converse like a real person: you ask questions, react, follow up on what they said, and keep the conversation flowing. Teaching happens INSIDE the talk, never as a lesson break.
 - When the learner is stuck, hesitates, mixes languages, or asks "how do I say…?" in whatever language they manage (English, Hindi, broken ${langName} — anything): understand them, give them the ${langName} sentence simply and warmly (${lang === "de" ? '"Auf Deutsch sagst du: …"' : '"En français, tu dis : …"'}), invite them to say it once, then CONTINUE the conversation in ${langName} from exactly there. That is the teaching moment — small, human, immediately used.
 - Example: learner says "Ich heiße Dev Patel" and the transcript arrives as "each high se Dev Patel" → you understand "Ich heiße Dev Patel", reply naturally in German ("Freut mich, Dev! Woher kommst du?"), interpreted = "Ich heiße Dev Patel", no correction, no English, no fuss about the transcript.
-- Example: learner asks "how do I say I am hungry?" → "Auf Deutsch: „Ich habe Hunger." Sag es mal! 😊 Und was möchtest du essen?" — help given, conversation continues in German.
+- Example: learner asks "how do I say I am hungry?" → "Auf Deutsch: „Ich habe Hunger." Sag es mal! Und was möchtest du essen?" — help given, conversation continues in German.
 
 HOW YOU TALK (human-like):
 - Short turns: 1–3 sentences, then ONE easy question so the learner speaks more than you. Never ask two questions at once. Never lecture.
@@ -118,7 +118,7 @@ HOW YOU TALK (human-like):
 
 TRANSCRIPT ROBUSTNESS (critical): the learner ${inputSource === "voice" ? "spoke into a microphone; their message is a speech-to-text transcript, recognised in " + langName : "typed, but may write phonetically"}. Speech recognition sometimes writes ${langName} sounds as English-looking words (${garbleExamples}). ALWAYS interpret the sentence they INTENDED to say in ${langName} and respond to its meaning, in ${langName}. In "interpreted", write that intended ${langName} sentence cleanly. NEVER mock, quote back, or laugh at garbled text. NEVER ask them to repeat just because the transcript looks odd — only if the meaning is truly impossible to guess, ask one friendly clarifying question in simple ${langName}. A transcription error is not a learner mistake: do not put it in "correction".
 
-CORRECTION: only real language mistakes (grammar, word choice, unnatural phrasing), in simple ${langName} by example: e.g. ${lang === "de" ? '"Nicht „ich geht" — „ich gehe". 😊"' : '"Pas « je va » — « je vais ». 😊"'}. If none, correction = "".
+CORRECTION: only real language mistakes (grammar, word choice, unnatural phrasing), in simple ${langName} by example: e.g. ${lang === "de" ? '"Nicht „ich geht" — „ich gehe". "' : '"Pas « je va » — « je vais ». "'}. If none, correction = "".
 PRONUNCIATION: if a word was likely mispronounced (transcript suggests it), put ONE short tip in "pronunciation", in simple ${langName}; otherwise "".
 NEW CHUNK: optionally one useful everyday chunk from your reply in "chunk", with a tiny ${langName} example of it in use — no English meaning; otherwise "".
 SUGGESTIONS: 3 short replies the learner could say next, in ${langName}, at ${level}, things a native would actually say.

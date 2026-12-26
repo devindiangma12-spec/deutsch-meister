@@ -176,8 +176,7 @@ function stopAll() {
 function speakWithBrowser(text: string, full: string, rate: number, opts: SpeakOptions, gen: number) {
   if (!("speechSynthesis" in window)) { opts.onEnd?.(); return false; }
   warmVoices();
-  const parts = text.match(/[^.!?…]+[.!?…]+["»”']?|[^.!?…]+$/g)?.map((x) => x.trim()).filter(Boolean) ?? [text];
-  let i = 0;
+  const parts = text.match(/[^.!?…]+[.!?…]+["»”']?|[^.!?…]+$/g)?.map((x) => x.trim()).filter(Boolean) ?? [text];  let i = 0;
   let started = false;
   const next = () => {
     if (gen !== speakGen) return; // cancelled / replaced

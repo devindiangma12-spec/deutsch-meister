@@ -1,5 +1,6 @@
 "use client";
 import { Suspense, useCallback, useEffect, useState } from "react";
+import Icon from "@/components/Icon";
 import { useRouter, useSearchParams } from "next/navigation";
 import { MainLanguagePicker, GuestLanguageChip } from "@/components/LangToggle";
 import { useLanguageChoice } from "@/components/useLanguageChoice";
@@ -9,7 +10,7 @@ import { SlowReplay } from "@/components/TtsSpeedToggle";
 
 type Tab = "joke" | "story" | "fact" | "news";
 const TABS: [Tab, string][] = [
-  ["joke", "😂 Jokes"], ["story", "📖 Stories"], ["fact", "💡 Fun facts"], ["news", "🌍 World news"],
+  ["joke", " Jokes"], ["story", " Stories"], ["fact", " Fun facts"], ["news", " World news"],
 ];
 
 function speak(text: string, lang: string) {
@@ -44,19 +45,18 @@ function ReadingInner() {
   }, [lang, tab, level, router]);
   useEffect(() => { if (ready && !needsPick) load(); }, [load, ready, needsPick]);
 
-  if (!ready) return <p className="py-16 text-center text-ink/50">Loading… 🦊</p>;
+  if (!ready) return <p className="py-16 text-center text-ink/50">Loading… <Icon name="fox" /> </p>;
   if (needsPick) return <MainLanguagePicker onPick={pick} current={isGuest ? lang : null} />;
   return (
     <div className="mx-auto max-w-3xl py-12">
-      <p className="eyebrow">📖 Fun reading · {LANG_LABEL[lang].name}</p>
+      <p className="eyebrow"><Icon name="book" /> Fun reading · {LANG_LABEL[lang].name}</p>
       <div className="mb-6 flex flex-wrap items-center justify-between gap-3">
-        <h1 className="display text-3xl font-extrabold sm:text-4xl">Reading {LANG_LABEL[lang].flag}</h1>
+        <h1 className="display text-3xl font-extrabold sm:text-4xl">Reading <Icon name={LANG_LABEL[lang].flag} /></h1>
         {isGuest && <GuestLanguageChip lang={lang} onChange={reopenPicker} />}
       </div>
       <p className="mb-6 text-sm text-ink/50">
         Fun reading in {LANG_LABEL[lang].name} at your level — jokes, stories, facts,
-        and the world's trending news in your learning language. Tap 🔊 to listen, and open the English help only when you need it.
-      </p>
+        and the world's trending news in your learning language. Tap to listen, and open the English help only when you need it.      </p>
       <div className="mb-4 flex flex-wrap gap-2">
         {TABS.map(([t, label]) => (
           <button key={t} onClick={() => setTab(t)}
@@ -81,7 +81,7 @@ function ReadingInner() {
         <div className="space-y-4">
           <div className={`rounded-2xl px-5 py-4 text-sm ${news?.live ? "bg-green-50 text-green-900" : "bg-amber-50 text-amber-900"}`}>
             <p className="font-bold">
-              {news?.live ? `🟢 Live world trending news — ${news.source}` : "🟡 Starter headlines (live feed unreachable right now)"}
+              {news?.live ? ` Live world trending news — ${news.source}` : " Starter headlines (live feed unreachable right now)"}
             </p>
             <p className="mt-1">{news?.note}</p>
             {news?.fetchedAt && <p className="mt-1 text-xs opacity-70">Updated {new Date(news.fetchedAt).toLocaleString()} · refreshes hourly</p>}
@@ -90,11 +90,11 @@ function ReadingInner() {
             <article key={i} className="card card-hover">
               <h3 className="target text-lg font-bold">
                 {n.title}
-                <button aria-label="Listen" className="ml-2 text-brand" onClick={() => speak(n.title, lang)}>🔊</button><SlowReplay text={n.title} lang={lang} className="ml-1 !h-9 !w-9 align-middle text-base" />
+                <button aria-label="Listen" className="ml-2 text-brand" onClick={() => speak(n.title, lang)}><Icon name="volume" /> </button><SlowReplay text={n.title} lang={lang} className="ml-1 !h-9 !w-9 align-middle text-base" />
               </h3>
               {n.publishedAt && <p className="mt-1 text-xs text-ink/50">{new Date(n.publishedAt).toLocaleString()}</p>}
               {n.summary && <p className="target mt-2 text-ink/80">{n.summary}</p>}
-              {n.englishGloss && <p className="gloss mt-2">🇬🇧 {n.englishGloss}</p>}
+              {n.englishGloss && <p className="gloss mt-2"><Icon name="globe" /> {n.englishGloss}</p>}
               {n.gloss?.length > 0 && (
                 <p className="mt-3 flex flex-wrap gap-2 text-xs">
                   {n.gloss.map((g: any, j: number) => (
@@ -122,7 +122,7 @@ function ReadingInner() {
               </div>
               <p className="target text-ink/85">
                 {it.text}
-                <button aria-label="Listen" className="ml-2 text-brand" onClick={() => speak(it.text, lang)}>🔊</button><SlowReplay text={it.text} lang={lang} className="ml-1 !h-9 !w-9 align-middle text-base" />
+                <button aria-label="Listen" className="ml-2 text-brand" onClick={() => speak(it.text, lang)}><Icon name="volume" /> </button><SlowReplay text={it.text} lang={lang} className="ml-1 !h-9 !w-9 align-middle text-base" />
               </p>
               {it.gloss?.length > 0 && (
                 <p className="mt-3 flex flex-wrap gap-2 text-xs">

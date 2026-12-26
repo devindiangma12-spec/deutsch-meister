@@ -14,8 +14,8 @@ import type { LangCode } from "./content";
 export type LanguageChoice = LangCode;
 
 export const AVAILABLE_LANGUAGES: { code: LangCode; flag: string; name: string }[] = [
-  { code: "de", flag: "🇩🇪", name: "German" },
-  { code: "fr", flag: "🇫🇷", name: "French" },
+  { code: "de", flag: "flag-de", name: "German" },
+  { code: "fr", flag: "flag-fr", name: "French" },
 ];
 
 export function isLanguageChoice(v: unknown): v is LanguageChoice {

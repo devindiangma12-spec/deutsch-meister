@@ -1,5 +1,6 @@
 "use client";
 import { useState } from "react";
+import Icon from "@/components/Icon";
 import type { Lang } from "@/components/LangToggle";
 import ActivityGame from "@/components/ActivityGame";
 import { speakText } from "@/lib/tts";
@@ -14,12 +15,12 @@ import { SlowReplay } from "@/components/TtsSpeedToggle";
  */
 /** Child-simple lesson journey (Dev, 2026-12-25): line by line, one
  *  small step at a time — Look, Listen, Say it, Play. */
-const JOURNEY = ["1 👀 Look", "2 👂 Listen", "3 🗣️ Say it", "4 🎮 Play"];
+const JOURNEY = ["1 Look", "2 Listen", "3 Say it", "4 Play"];
 function StepHead({ n, icon, title }: { n: number; icon: string; title: string }) {
   return (
     <h3 className="mb-3 mt-7 flex items-center gap-2.5 font-display text-2xl font-extrabold">
       <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-brand text-lg text-white shadow">{n}</span>
-      {icon} {title}
+      <Icon name={icon} /> {title}
     </h3>
   );
 }
@@ -33,7 +34,7 @@ function LineCard({ target, english, lang, note }: { target: string; english?: s
       </div>
       <span className="flex shrink-0 items-center gap-1.5">
         <button aria-label={`Listen: ${target}`} onClick={() => speakText(target, lang, { rate: 0.8 })} className="flex h-14 w-14 items-center justify-center rounded-full bg-bleu/15 text-2xl transition hover:bg-bleu/25 active:scale-95">
-          🔊
+          <Icon name="volume" /> 
         </button>
         <SlowReplay text={target} lang={lang} />
       </span>
@@ -44,7 +45,7 @@ function Speak({ text, lang }: { text: string; lang: Lang }) {
   if (!text) return null;
   return (
     <span className="ml-2 inline-flex items-center gap-1 align-middle">
-      <button aria-label="Listen" className="text-brand" onClick={() => speakText(text, lang, { rate: 0.85 })}>🔊</button>
+      <button aria-label="Listen" className="text-brand" onClick={() => speakText(text, lang, { rate: 0.85 })}><Icon name="volume" /> </button>
       <SlowReplay text={text} lang={lang} className="!h-9 !w-9 text-base" />
     </span>
   );
@@ -83,14 +84,14 @@ function RoleTaskCard({ task, lang }: { task: any; lang: Lang }) {
     const used = (task.keywords ?? []).filter((k: string) =>
       words.includes(normAnswer(k)));
     setSentenceMsg(words.length < 3
-      ? "✏️ Write a little more — 3 words or more. Copy the model start, then make it yours!"
+      ? " Write a little more — 3 words or more. Copy the model start, then make it yours!"
       : used.length > 0
-        ? `✅ Good writing! You used “${used[0]}” from this unit. Now say your sentence out loud!`
-        : "💡 Good try! Use one word from the model sentence below, then check again.");
+        ? ` Good writing! You used “${used[0]}” from this unit. Now say your sentence out loud!`
+        : " Good try! Use one word from the model sentence below, then check again.");
   };
   return (
     <section aria-label={task.title} className="mt-7 rounded-3xl bg-bleu/10 p-4 ring-2 ring-bleu/25 sm:p-5">
-      <p className="font-display text-2xl font-extrabold">{task.icon} {task.title}</p>
+      <p className="font-display text-2xl font-extrabold"><Icon name={task.icon} /> {task.title}</p>
       <p className="mt-1 text-base font-semibold text-ink/65">{task.instruction}</p>
       {task.orderLabel && <p className="mt-1 text-sm font-bold text-ink/45">{task.orderLabel}</p>}
 
@@ -99,11 +100,11 @@ function RoleTaskCard({ task, lang }: { task: any; lang: Lang }) {
           {task.kind === "listening" && (
             <div className="flex flex-wrap gap-2.5">
               <button className="btn-bleu min-h-[56px] px-6 text-lg" onClick={playAll}>
-                ▶️ Play the whole talk
+                <Icon name="play" /> Play the whole talk
               </button>
               <button className="btn-ghost min-h-[56px] px-5 text-base"
                 onClick={() => setShowWords((v: boolean) => !v)}>
-                {showWords ? "🙈 Hide the words" : "👀 Show the words (after listening!)"}
+                {showWords ? " Hide the words" : " Show the words (after listening!)"}
               </button>
             </div>
           )}
@@ -117,9 +118,9 @@ function RoleTaskCard({ task, lang }: { task: any; lang: Lang }) {
                 </>
               ) : (
                 <p className="text-lg font-bold text-ink/45">
-                  🎧 Line {i + 1} — listen!
+                  <Icon name="headphones" /> Line {i + 1} — listen!
                   <button aria-label={`Listen to line ${i + 1}`} className="ml-2 text-brand"
-                    onClick={() => speakText(l.target, lang, { rate: 0.85 })}>🔊</button>
+                    onClick={() => speakText(l.target, lang, { rate: 0.85 })}><Icon name="volume" /> </button>
                   <SlowReplay text={l.target} lang={lang} className="ml-1 !h-9 !w-9 align-middle text-base" />
                 </p>
               )}
@@ -130,7 +131,7 @@ function RoleTaskCard({ task, lang }: { task: any; lang: Lang }) {
 
       {q && (
         <div className="mt-4 rounded-3xl bg-white px-5 py-4 shadow ring-2 ring-ink/5">
-          <p className="text-lg font-bold">👉 {q.prompt}</p>
+          <p className="text-lg font-bold"><Icon name="point" /> {q.prompt}</p>
           {q.options?.length > 0 ? (
             <div className="mt-3 grid gap-2.5 sm:grid-cols-2">
               {q.options.map((o: string) => (
@@ -139,7 +140,7 @@ function RoleTaskCard({ task, lang }: { task: any; lang: Lang }) {
                     picked === o ? (o === q.answer ? "bg-green-500 text-white" : "bg-red-500 text-white")
                     : picked && o === q.answer ? "bg-green-200 text-green-900 ring-4 ring-green-400"
                     : "bg-paper ring-2 ring-ink/10 hover:ring-bleu/50"}`}>
-                  {o}{picked && o === q.answer ? " ✅" : picked === o ? " ❌" : ""}
+                  {o}{picked && o === q.answer ? "check" : picked === o ? "x" : ""}
                 </button>
               ))}
             </div>
@@ -150,7 +151,7 @@ function RoleTaskCard({ task, lang }: { task: any; lang: Lang }) {
                 onChange={(e) => { setTyped(e.target.value); setTypedChecked(null); }} />
               <button className="btn-primary min-h-[56px] px-6 text-lg"
                 onClick={() => setTypedChecked(normAnswer(typed) === normAnswer(q.answer))}>
-                Check ✓
+                Check <Icon name="check" /> 
               </button>
             </div>
           )}
@@ -159,13 +160,13 @@ function RoleTaskCard({ task, lang }: { task: any; lang: Lang }) {
               (picked ? picked === q.answer : typedChecked) ? "bg-emerald-100" : "bg-red-100"}`}>
               <p className="font-display text-lg font-extrabold">
                 {(picked ? picked === q.answer : typedChecked)
-                  ? "✅ Correct! Great job!" : "❌ Not quite. Good try!"}
+                  ? " Correct! Great job!" : " Not quite. Good try!"}
               </p>
               {!(picked ? picked === q.answer : typedChecked) && (
                 <p className="mt-1">Right answer: <span className="target">{q.answer}</span>
                   <Speak text={String(q.answer)} lang={lang} /></p>
               )}
-              {q.explanation && <p className="mt-1 font-semibold text-ink/70">💡 {q.explanation}</p>}
+              {q.explanation && <p className="mt-1 font-semibold text-ink/70"><Icon name="bulb" /> {q.explanation}</p>}
             </div>
           )}
         </div>
@@ -173,7 +174,7 @@ function RoleTaskCard({ task, lang }: { task: any; lang: Lang }) {
 
       {task.writingPrompt && (
         <div className="mt-4 rounded-3xl bg-white px-5 py-4 shadow ring-2 ring-ink/5">
-          <p className="text-lg font-bold">🗣️ First say it out loud. Then write it:</p>
+          <p className="text-lg font-bold"><Icon name="chat" /> First say it out loud. Then write it:</p>
           <p className="mt-1 font-semibold text-ink/65">{task.writingPrompt}</p>
           {task.model && (
             <p className="mt-3 rounded-2xl bg-paper px-4 py-3">
@@ -187,7 +188,7 @@ function RoleTaskCard({ task, lang }: { task: any; lang: Lang }) {
             placeholder={lang === "de" ? "Schreib hier deinen Satz…" : "Écris ta phrase ici…"}
             onChange={(e) => { setSentence(e.target.value); setSentenceMsg(null); }} />
           <button className="btn-primary mt-3 min-h-[56px] px-6 text-lg" onClick={checkSentence}>
-            Check my sentence ✓
+            Check my sentence <Icon name="check" /> 
           </button>
           {sentenceMsg && <p role="status" className="mt-3 rounded-2xl bg-paper px-4 py-3 font-bold">{sentenceMsg}</p>}
         </div>
@@ -199,7 +200,7 @@ function RoleTaskCard({ task, lang }: { task: any; lang: Lang }) {
             <label key={i} className="flex cursor-pointer items-center gap-3 rounded-3xl bg-white px-5 py-3.5 font-bold shadow ring-2 ring-ink/5">
               <input type="checkbox" className="h-6 w-6 shrink-0" checked={!!checks[i]}
                 onChange={(e) => { const n = [...checks]; n[i] = e.target.checked; setChecks(n); }} />
-              <span className={checks[i] ? "text-emerald-700" : ""}>{checks[i] ? "✅ " : ""}{c}</span>
+              <span className={checks[i] ? "text-emerald-700" : ""}>{checks[i] ? "check" : ""}{c}</span>
             </label>
           ))}
         </div>
@@ -221,33 +222,33 @@ export default function LessonView({ lesson, lang, activity, cleared, onCleared 
       <div>
         <p className="rounded-3xl bg-emerald-50 px-5 py-3.5 text-lg font-bold text-emerald-900">
           {lesson.kind === "boss"
-            ? `👑 Boss level! Beat 80% first-try to open the next ${lesson.bossScope === "level" ? "level" : "unit"}. Wrong answers teach you, then you move on — no punishment.`
-            : `🎯 Short practice game — about 5 minutes. After this, you can: ${lesson.canDo}`}
+            ? ` Boss level! Beat 80% first-try to open the next ${lesson.bossScope === "level" ? "level" : "unit"}. Wrong answers teach you, then you move on — no punishment.`
+            : ` Short practice game — about 5 minutes. After this, you can: ${lesson.canDo}`}
         </p>
         {lesson.task && <RoleTaskCard task={lesson.task} lang={lang} />}
         <div className="mt-7 rounded-3xl border-4 border-dashed border-brand/30 bg-paper p-4 sm:p-5">
           <p className="font-display text-2xl font-extrabold">
-            {lesson.kind === "boss" ? "👑 The Boss game" : "🎮 Now play the game!"}
+            {lesson.kind === "boss" ? " The Boss game" : " Now play the game!"}
           </p>
           <p className="mt-1.5 text-base font-semibold text-ink/60">
             {lesson.kind === "boss"
-              ? "Mixed questions from everything you learned. First try counts. Fail? Quick repair round, then new questions. Pip cheers for you! 🦊"
-              : "24 easy questions, one at a time. Wrong? Try again until it is right. Pip helps you! 🦊"}
+              ? "Mixed questions from everything you learned. First try counts. Fail? Quick repair round, then new questions. Pip cheers for you! "
+              : "24 easy questions, one at a time. Wrong? Try again until it is right. Pip helps you! "}
           </p>
           <div className="mt-4">
             {activity ? (
               <ActivityGame activity={activity} lang={lang} onDone={() => onCleared()} />
             ) : (
-              <p className="font-display text-lg font-bold text-ink/50">Loading your game… 🦊</p>
+              <p className="font-display text-lg font-bold text-ink/50">Loading your game… <Icon name="fox" /> </p>
             )}
           </div>
         </div>
         <div className={`mt-5 rounded-3xl px-5 py-4 text-center font-bold ${cleared || lesson.completed ? "bg-emerald-50 text-emerald-900" : "bg-amber-50 text-amber-900"}`}>
           {cleared || lesson.completed
-            ? "✅ Cleared — the next circle is unlocked! 🎉"
+            ? " Cleared — the next circle is unlocked! "
             : lesson.kind === "boss"
-              ? "🔒 Beat the Boss (80% first-try) to unlock the next circle."
-              : "🔒 Finish the game with every question right to unlock the next circle."}
+              ? " Beat the Boss (80% first-try) to unlock the next circle."
+              : " Finish the game with every question right to unlock the next circle."}
         </div>
       </div>
     );
@@ -261,20 +262,20 @@ export default function LessonView({ lesson, lang, activity, cleared, onCleared 
     ))}
   </div>
   <p className="mt-4 rounded-3xl bg-emerald-50 px-5 py-3.5 text-lg font-bold text-emerald-900">
-    🎯 After this lesson, you can: {lesson.canDo}
+    <Icon name="target" /> After this lesson, you can: {lesson.canDo}
   </p>
   {lesson.story && (
-    <p className="mt-3 rounded-3xl bg-paper px-5 py-3.5 text-lg font-semibold">📖 {lesson.story}</p>
+    <p className="mt-3 rounded-3xl bg-paper px-5 py-3.5 text-lg font-semibold"><Icon name="book" /> {lesson.story}</p>
   )}
   {lesson.task && (
     <p className="mt-3 rounded-3xl bg-bleu/10 px-5 py-3.5 text-lg font-bold ring-2 ring-bleu/25">
-      {lesson.task.icon} Lesson {lesson.roleIndex ?? ""} task: {lesson.task.title}
+      <Icon name={lesson.task.icon} /> Lesson {lesson.roleIndex ?? ""} task: {lesson.task.title}
       <span className="block text-base font-semibold text-ink/60">{lesson.task.instruction}</span>
     </p>
   )}
 
   {/* STEP 1 — Look: new words, one line each */}
-  {(lesson.examples?.length > 0 || lesson.body) && <StepHead n={1} icon="👀" title="Look at the new words" />}
+  {(lesson.examples?.length > 0 || lesson.body) && <StepHead n={1} icon="eye" title="Look at the new words" />}
   {lesson.body && (
     <div className="space-y-2">
       {String(lesson.body).split(/(?<=[.!?])\s+/).filter(Boolean).map((line: string, i: number) => (
@@ -289,7 +290,7 @@ export default function LessonView({ lesson, lang, activity, cleared, onCleared 
           target={ex.target || ex.german || ex.french}
           english={ex.english} note={ex.note} />
       ))}
-      <p className="pt-1 text-center font-bold text-ink/50">👆 Tap 🔊 to listen, 🐢 to hear it slowly. Say it out loud too!</p>
+      <p className="pt-1 text-center font-bold text-ink/50"> Tap <Icon name="volume" /> to listen, <Icon name="turtle" /> to hear it slowly. Say it out loud too!</p>
     </div>
   )}
   {lesson.vocabThemes?.length > 0 && (
@@ -299,7 +300,7 @@ export default function LessonView({ lesson, lang, activity, cleared, onCleared 
   )}
 
   {/* STEP 2 — Listen: the talk, line by line */}
-  {lesson.dialogue?.length > 0 && <StepHead n={2} icon="👂" title="Listen to the talk" />}
+  {lesson.dialogue?.length > 0 && <StepHead n={2} icon="ear" title="Listen to the talk" />}
   {lesson.dialogue?.length > 0 && (
     <div className="space-y-2.5">
       {lesson.dialogue.map((d: any, i: number) => (
@@ -310,7 +311,7 @@ export default function LessonView({ lesson, lang, activity, cleared, onCleared 
           <p className="gloss text-lg">“{d.english}”</p>
           {d.spoken && d.spoken !== d.target && (
             <p className="mt-1.5 text-base font-semibold text-ink/60">
-              🗣️ Real people say: <span className="target">{d.spoken}</span>
+              <Icon name="chat" /> Real people say: <span className="target">{d.spoken}</span>
               <Speak text={d.spoken} lang={lang} />
             </p>
           )}
@@ -323,7 +324,7 @@ export default function LessonView({ lesson, lang, activity, cleared, onCleared 
   {/* Easy rule */}
   {lesson.grammar && (
     <>
-      <StepHead n={3} icon="💡" title="The easy rule" />
+      <StepHead n={3} icon="bulb" title="The easy rule" />
       <div className="rounded-3xl bg-amber-50 px-5 py-4 ring-2 ring-amber-200">
         <p className="font-display text-xl font-extrabold">{lesson.grammar.title}</p>
         <div className="mt-2 space-y-1.5">
@@ -344,14 +345,14 @@ export default function LessonView({ lesson, lang, activity, cleared, onCleared 
 
   {/* STEP 3/4 — Your turn: say it + practice with clear feedback */}
   {(lesson.practice?.length > 0 || lesson.exercises?.length > 0) && (
-    <StepHead n={lesson.grammar ? 4 : 3} icon="🗣️" title="Your turn — try it!" />
+    <StepHead n={lesson.grammar ? 4 : 3} icon="chat" title="Your turn — try it!" />
   )}
   {lesson.practice?.length > 0 && (
     <div className="space-y-2.5">
       {lesson.practice.map((p: any, i: number) => (
         <details key={i} className="rounded-3xl bg-white px-5 py-4 shadow ring-2 ring-ink/5">
           <summary className="cursor-pointer text-lg font-bold">{p.prompt}
-            <span className="block text-sm font-extrabold text-bleu">Say your answer out loud, then tap to see 👇</span>
+            <span className="block text-sm font-extrabold text-bleu">Say your answer out loud, then tap to see <Icon name="point" /> </span>
           </summary>
           <p className="target mt-2 text-2xl">{p.answer}<Speak text={p.answer} lang={lang} /></p>
         </details>
@@ -367,7 +368,7 @@ export default function LessonView({ lesson, lang, activity, cleared, onCleared 
           String(given).trim().toLowerCase() === String(e.answer).trim().toLowerCase();
         return (
           <div key={key} className="rounded-3xl bg-paper px-5 py-4">
-            <p className="text-lg font-bold">👉 {e.prompt}</p>
+            <p className="text-lg font-bold"><Icon name="point" /> {e.prompt}</p>
             {e.options ? (
               <div className="mt-3 grid gap-2.5 sm:grid-cols-2">
                 {e.options.map((o: string) => (
@@ -376,7 +377,7 @@ export default function LessonView({ lesson, lang, activity, cleared, onCleared 
                       given === o ? (o === e.answer ? "bg-green-500 text-white" : "bg-red-500 text-white")
                       : given && o === e.answer ? "bg-green-200 text-green-900 ring-4 ring-green-400"
                       : "bg-white shadow ring-2 ring-ink/10 hover:ring-bleu/50"}`}>
-                    {o}{given && o === e.answer ? " ✅" : given === o ? " ❌" : ""}
+                    {o}{given && o === e.answer ? "check" : given === o ? "x" : ""}
                   </button>
                 ))}
               </div>
@@ -387,17 +388,17 @@ export default function LessonView({ lesson, lang, activity, cleared, onCleared 
             {given && (
               <div role="status" className={`mt-3 rounded-2xl px-4 py-3 ${isRight ? "bg-emerald-100" : "bg-red-100"}`}>
                 <p className="font-display text-xl font-extrabold">
-                  {isRight ? "✅ Correct! Great job!" : "❌ Not quite. Good try!"}
+                  {isRight ? " Correct! Great job!" : " Not quite. Good try!"}
                 </p>
                 {!isRight && (
                   <p className="mt-1 text-lg">Right answer: <span className="target text-xl">{e.answer}</span>
                     <Speak text={String(e.answer)} lang={lang} /></p>
                 )}
-                {e.explanation && <p className="mt-1 font-semibold text-ink/70">💡 {e.explanation}</p>}
+                {e.explanation && <p className="mt-1 font-semibold text-ink/70"><Icon name="bulb" /> {e.explanation}</p>}
                 {!isRight && (
                   <button className="btn-ghost mt-3 min-h-[52px] px-5 text-base"
                     onClick={() => { const n = { ...answers }; delete n[key]; setAnswers(n); }}>
-                    ↩️ Try again
+                    ↩ Try again
                   </button>
                 )}
               </div>
@@ -409,7 +410,7 @@ export default function LessonView({ lesson, lang, activity, cleared, onCleared 
   )}
   {lesson.mission && (
     <p className="mt-5 rounded-3xl bg-bleu/10 px-5 py-4 text-lg font-bold">
-      🎯 Real-life mission: {lesson.mission}
+      <Icon name="target" /> Real-life mission: {lesson.mission}
     </p>
   )}
 
@@ -418,24 +419,24 @@ export default function LessonView({ lesson, lang, activity, cleared, onCleared 
 
   {/* Final step — Play the game */}
   <div className="mt-7 rounded-3xl border-4 border-dashed border-brand/30 bg-paper p-4 sm:p-5">
-    <p className="font-display text-2xl font-extrabold">🎮 Now play the game!</p>
+    <p className="font-display text-2xl font-extrabold"><Icon name="game" /> Now play the game!</p>
     <p className="mt-1.5 text-base font-semibold text-ink/60">
       24 easy questions. Speaking, listening, word games.
       One question at a time. Wrong? Try again until it is right —
-      that is how you clear the lesson. Pip helps you! 🦊
+      that is how you clear the lesson. Pip helps you! <Icon name="fox" /> 
     </p>
     <div className="mt-4">
       {activity ? (
         <ActivityGame activity={activity} lang={lang} onDone={() => onCleared()} />
       ) : (
-        <p className="font-display text-lg font-bold text-ink/50">Loading your game… 🦊</p>
+        <p className="font-display text-lg font-bold text-ink/50">Loading your game… <Icon name="fox" /> </p>
       )}
     </div>
   </div>
   <div className={`mt-5 rounded-3xl px-5 py-4 text-center font-bold ${cleared || lesson.completed ? "bg-emerald-50 text-emerald-900" : "bg-amber-50 text-amber-900"}`}>
     {cleared || lesson.completed
-      ? "✅ Lesson cleared — every question right. The next circle is unlocked! 🎉"
-      : "🔒 Pass rule: finish the game above with every question right. Wrong answers must be retried and fixed — then this lesson clears and the next circle unlocks. No skipping!"}
+      ? " Lesson cleared — every question right. The next circle is unlocked! "
+      : " Pass rule: finish the game above with every question right. Wrong answers must be retried and fixed — then this lesson clears and the next circle unlocks. No skipping!"}
   </div>
 
     </div>

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Icon from "@/components/Icon";
 import "./globals.css";
 import Nav from "@/components/Nav";
 
@@ -28,7 +29,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <main className="mx-auto w-full max-w-6xl px-4 pb-24 sm:px-6">{children}</main>
         <footer className="border-t-2 border-dashed border-ink/10 py-10 text-center">
           <p className="font-display text-lg font-bold">
-            Deu<span className="text-brand">Fra</span> <span aria-hidden="true">🦊</span>
+            Deu<span className="text-brand">Fra</span> <span aria-hidden="true"><Icon name="fox" /> </span>
           </p>
           <p className="mt-1 text-sm font-semibold text-ink/45">
             German &amp; French, one honest lesson at a time.

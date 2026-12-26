@@ -1,5 +1,6 @@
 "use client";
 import { useCallback, useEffect, useMemo, useRef, useState, Suspense } from "react";
+import Icon from "@/components/Icon";
 import { useRouter, useSearchParams } from "next/navigation";
 import Link from "next/link";
 import { MainLanguagePicker, GuestLanguageChip, type Lang } from "@/components/LangToggle";
@@ -11,7 +12,7 @@ import Mascot from "@/components/Mascot";
  * unit ke hisaab se divide kar do"): LEVEL sections (Pre-A1, A1…C2) →
  * UNIT sections (Unit 1–48, Pre-A1 = start unit) → the unit's 6 lesson
  * circles + its 2 bonus games on the serial S-curve. One long ramp is
- * gone; a sticky chip bar jumps level to level, "▶ My unit" jumps to
+ * gone; a sticky chip bar jumps level to level, " My unit" jumps to
  * where you are, and the page opens scrolled to your current unit.
  * Pass-gate lock logic, own lesson pages and START bubble unchanged.
  */
@@ -25,35 +26,35 @@ const UNIT_COLORS = [
 /** S-curve offsets (px) — serial winding path, our own dotted route. */
 const OFFSETS = [0, 36, 56, 36, 0, -36, -56, -36]; // phone-safe winding (360px)
 const LEVELS = [
-  { level: "Pre-A1", label: "Start here", icon: "🌱" },
-  { level: "A1", label: "First steps", icon: "👋" },
-  { level: "A2", label: "Everyday life", icon: "🛒" },
-  { level: "B1", label: "Independent user", icon: "🧳" },
-  { level: "B2", label: "Confident user", icon: "💼" },
-  { level: "C1", label: "Advanced", icon: "🎓" },
-  { level: "C2", label: "Mastery", icon: "🏆" },
+  { level: "Pre-A1", label: "Start here", icon: "sprout" },
+  { level: "A1", label: "First steps", icon: "wave" },
+  { level: "A2", label: "Everyday life", icon: "cart" },
+  { level: "B1", label: "Independent user", icon: "suitcase" },
+  { level: "B2", label: "Confident user", icon: "briefcase" },
+  { level: "C1", label: "Advanced", icon: "grad" },
+  { level: "C2", label: "Mastery", icon: "trophy" },
 ];
 const levelAnchor = (level: string) => `level-${level.toLowerCase()}`;
 const unitAnchor = (unitNumber: number) => `unit-${unitNumber}`;
 const unitName = (unitNumber: number) => (unitNumber === 0 ? "Start unit" : `Unit ${unitNumber}`);
 
 function roleIcon(role: string, completed: boolean, locked: boolean) {
-  if (completed) return "✅";
-  if (locked) return "🔒";
+  if (completed) return "check";
+  if (locked) return "lock";
   const r = role.toLowerCase();
-  if (r.includes("dialogue") || r.includes("vocab a")) return "💬";
-  if (r.includes("grammar")) return "🧩";
-  if (r.includes("listening") || r.includes("reading")) return "🎧";
-  if (r.includes("speaking") || r.includes("writing")) return "🗣️";
-  if (r.includes("boss")) return "👑";
-  if (r.includes("dictation")) return "🎧";
-  if (r.includes("reading")) return "📖";
-  if (r.includes("writing")) return "✍️";
-  if (r.includes("combos")) return "🔀";
-  if (r.includes("mastery")) return "⭐";
-  if (r.includes("review") || r.includes("quiz") || r.includes("mock")) return "🏆";
-  if (r.includes("sound") || r.includes("alphabet")) return "🔤";
-  return "⭐";
+  if (r.includes("dialogue") || r.includes("vocab a")) return "chat";
+  if (r.includes("grammar")) return "puzzle";
+  if (r.includes("listening") || r.includes("reading")) return "headphones";
+  if (r.includes("speaking") || r.includes("writing")) return "chat";
+  if (r.includes("boss")) return "crown";
+  if (r.includes("dictation")) return "headphones";
+  if (r.includes("reading")) return "book";
+  if (r.includes("writing")) return "pen";
+  if (r.includes("combos")) return "shuffle";
+  if (r.includes("mastery")) return "star";
+  if (r.includes("review") || r.includes("quiz") || r.includes("mock")) return "trophy";
+  if (r.includes("sound") || r.includes("alphabet")) return "letters";
+  return "star";
 }
 /** unitNumber from the API; slug fallback keeps old cached data working. */
 function unitNumberOf(l: any): number {
@@ -201,11 +202,11 @@ function LessonsInner() {
     return () => clearTimeout(t);
   }, [lessons, lang, currentUnit]);
 
-  if (!ready) return <p className="py-16 text-center text-ink/50">Loading… 🦊</p>;
+  if (!ready) return <p className="py-16 text-center text-ink/50">Loading… <Icon name="fox" /> </p>;
   if (needsPick) return <MainLanguagePicker onPick={pick} current={isGuest ? lang : null} />;
   return (
     <div className="mx-auto max-w-3xl py-12">
-      <p className="eyebrow">🗺️ Lessons · unit by unit</p>
+      <p className="eyebrow"><Icon name="map" /> Lessons · unit by unit</p>
       <div className="mb-2 flex flex-wrap items-center justify-between gap-3">
         <h1 className="display text-3xl font-extrabold sm:text-4xl">Your path, unit by unit</h1>
         {isGuest && <GuestLanguageChip lang={lang} onChange={reopenPicker} />}
@@ -220,8 +221,8 @@ function LessonsInner() {
               : "Keep going — you're growing!"} />
         <div className="min-w-0 flex-1">
           <p className="mb-2 text-base font-bold text-ink/60">
-            {doneCount} of {lessons.length} circles done ⭐ {unitCount} units, 7 levels.
-            Every unit: 6 lessons + 6 short practice games + 👑 Boss test.
+            {doneCount} of {lessons.length} circles done <Icon name="star" /> {unitCount} units, 7 levels.
+            Every unit: 6 lessons + 6 short practice games + <Icon name="crown" /> Boss test.
             Clear each circle to unlock the next — beat the Boss (80%) to
             open the next unit!
           </p>
@@ -230,7 +231,7 @@ function LessonsInner() {
       </div>
       <Link href={`/learn/mock?lang=${lang}`}
         className="card card-hover mb-2 flex items-center gap-4 bg-amber-50 ring-2 ring-amber-200">
-        <span className="text-4xl" aria-hidden="true">🏆</span>
+        <span className="text-4xl" aria-hidden="true"><Icon name="trophy" /> </span>
         <span className="min-w-0 flex-1">
           <span className="display block text-xl font-extrabold">Mock exam — A1 to C2</span>
           <span className="block font-semibold text-ink/60">
@@ -249,7 +250,7 @@ function LessonsInner() {
           <button type="button"
             onClick={() => jumpTo(unitAnchor(currentUnit.unitNumber))}
             className="chip chip-on min-h-[44px] shrink-0 px-4">
-            ▶ My unit{currentUnit.unitNumber > 0 ? ` ${currentUnit.unitNumber}` : ""}
+            <Icon name="play" /> My unit{currentUnit.unitNumber > 0 ? ` ${currentUnit.unitNumber}` : ""}
           </button>
         )}
         {levelGroups.map((g) => (
@@ -257,7 +258,7 @@ function LessonsInner() {
             onClick={() => jumpTo(levelAnchor(g.level))}
             aria-label={`Jump to ${g.level} — ${g.label}, ${g.done} of ${g.total} lessons done`}
             className={`chip min-h-[44px] shrink-0 px-4 ${g.state === "current" ? "chip-on" : ""}`}>
-            {g.state === "done" ? "✅" : g.state === "current" ? "▶" : "🔒"} {g.level}
+            {g.state === "done" ? "check" : g.state === "current" ? "play" : "lock"} {g.level}
             <span className={g.state === "current" ? "text-white/85" : "text-ink/45"}>{g.done}/{g.total}</span>
           </button>
         ))}
@@ -275,12 +276,12 @@ function LessonsInner() {
                 : "border-ink/[0.07] bg-white/70"}`}>
             <div className="flex flex-wrap items-center justify-between gap-3">
               <h2 className="display text-3xl font-extrabold sm:text-4xl">
-                <span aria-hidden="true">{g.icon} </span>{g.level}
+                <span aria-hidden="true"><Icon name={g.icon} /> </span>{g.level}
                 <span className="ml-2 align-middle text-lg font-bold text-ink/50">{g.label}</span>
               </h2>
               <span className={`chip ${g.state === "current" ? "chip-on" : ""}`}>
-                {g.state === "done" ? "✅ Level done"
-                  : g.state === "current" ? "▶ You are here" : "🔒 Locked for now"}
+                {g.state === "done" ? " Level done"
+                  : g.state === "current" ? " You are here" : " Locked for now"}
               </span>
             </div>
             <p className="mt-1 font-bold text-ink/60">
@@ -316,12 +317,12 @@ function LessonsInner() {
                       {unitName(u.unitNumber)}
                     </p>
                     <span className="ml-auto rounded-full bg-white/25 px-3 py-1 text-sm font-extrabold">
-                      {u.state === "done" ? "✅ Done"
-                        : u.state === "current" ? "▶ You are here" : "🔒 Locked"}
+                      {u.state === "done" ? " Done"
+                        : u.state === "current" ? " You are here" : " Locked"}
                     </span>
                   </div>
                   <h3 className="mt-2 text-lg font-extrabold leading-tight">{u.unitTitle}</h3>
-                  <p className="mt-1 text-sm text-white/90">🎯 Can-do: {u.canDo}</p>
+                  <p className="mt-1 text-sm text-white/90"><Icon name="target" /> Can-do: {u.canDo}</p>
                   <div className="mt-3 flex items-center gap-3">
                     <div className="h-2.5 flex-1 overflow-hidden rounded-full bg-white/25">
                       <div className="h-full rounded-full bg-white transition-all duration-700"
@@ -329,12 +330,12 @@ function LessonsInner() {
                     </div>
                     <p className="shrink-0 text-sm font-extrabold">
                       {u.done}/{u.lessons.length} lessons
-                      {u.gamesTotal > 0 && ` · 🎮 ${u.gamesDone}/${u.gamesTotal}`}
+                      {u.gamesTotal > 0 && ` · ${u.gamesDone}/${u.gamesTotal}`}
                     </p>
                   </div>
                   {u.state === "locked" && (
                     <p className="mt-1.5 text-sm font-semibold text-white/85">
-                      Finish the unit before this one to open it. You can look — no peeking inside yet! 🦊
+                      Finish the unit before this one to open it. You can look — no peeking inside yet! <Icon name="fox" /> 
                     </p>
                   )}
                 </div>
@@ -364,10 +365,10 @@ function LessonsInner() {
                               outlineOffset: -7,
                             }}
                             onClick={() => router.push(`/learn/activity/${encodeURIComponent(a.id)}`)}>
-                            <span aria-hidden="true">{a.completed ? "✅" : locked ? "🔒" : a.icon}</span>
+                            <span aria-hidden="true"><Icon name={a.completed ? "check" : locked ? "lock" : a.icon} /></span>
                           </button>
                           <p className="mt-2 max-w-[150px] sm:max-w-[190px] text-center text-xs font-bold leading-tight text-ink/70">
-                            🎮 Bonus game · +10 XP
+                            <Icon name="game" /> Bonus game · +10 XP
                             <span className="block font-medium text-ink/45">{a.title}</span>
                           </p>
                         </div>
@@ -391,7 +392,7 @@ function LessonsInner() {
                             boxShadow: isCurrent ? undefined : "0 6px 0 rgba(20,22,31,0.25)",
                           }}
                           onClick={() => router.push(`/learn/lesson/${encodeURIComponent(l.slug)}`)}>
-                          {isCurrent && <span className="start-bubble">▶ START</span>}
+                          {isCurrent && <span className="start-bubble"><Icon name="play" /> START</span>}
                           <span aria-hidden="true">{roleIcon(l.role, !!l.completed, locked)}</span>
                           {/* progress ring: completed = full ring */}
                           <svg className="pointer-events-none absolute inset-0" viewBox="0 0 76 76" aria-hidden="true">
@@ -420,18 +421,18 @@ function LessonsInner() {
       ))}
 
       <div className="card mt-12 text-center ring-2 ring-dashed ring-ink/15">
-        <p className="display text-2xl font-extrabold">🏆 Full path: Pre-A1 to C2</p>
+        <p className="display text-2xl font-extrabold"><Icon name="trophy" /> Full path: Pre-A1 to C2</p>
         <p className="mx-auto mt-1 max-w-md font-semibold text-ink/60">
           48 units, every level here — B2, C1 and C2 included. Each unit
-          ends with a 👑 Boss, each level with a 🏆 Level Boss, and your
-          memory is checked again after 1/3/7/14/30 days. Step by step! 🦊
+          ends with a <Icon name="crown" /> Boss, each level with a <Icon name="trophy" /> Level Boss, and your
+          memory is checked again after 1/3/7/14/30 days. Step by step! <Icon name="fox" /> 
         </p>
       </div>
       <div className="mt-12 flex justify-center">
         <Mascot size={110} lang={lang} mood={nextLesson ? "encourage" : "celebrate"}
           message={nextLesson
-            ? "Step by step 🐾"
-            : "All done — great job! 🏆"} />
+            ? "Step by step "
+            : "All done — great job! "} />
       </div>
     </div>
   );
