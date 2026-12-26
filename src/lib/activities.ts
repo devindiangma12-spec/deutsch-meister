@@ -143,6 +143,25 @@ export function varyLine(
       target: target.replace(num[0], other),
       english: english.replace(num[0], other) };
   }
+  // 2b) Different weekday/month in the same pattern (same category,
+  // grammar unchanged): "Am Samstag …" → "Am Montag …".
+  const CATEGORIES: [string[], string[]][] = [
+    [["Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag", "Sonntag"],
+     ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]],
+    [["lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi", "dimanche"],
+     ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]],
+    [["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"],
+     ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]],
+    [["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"],
+     ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]],
+  ];
+  for (const [words, gloss] of CATEGORIES) {
+    const i = words.findIndex((w) => new RegExp(`\\b${w}\\b`).test(target));
+    if (i < 0) continue;
+    const j = (i + 1 + (seed % (words.length - 1))) % words.length;
+    return { target: target.replace(new RegExp(`\\b${words[i]}\\b`, "g"), words[j]),
+      english: english.replace(new RegExp(`\\b${gloss[i]}\\b`, "g"), gloss[j]) };
+  }
   // 3) Different taught object, same article/gender, same frame.
   const nouns = pool.map((w) => ({ w, a: articleOf(w.word, lang) })).filter((x) => x.a);
   for (const { w, a } of seeded(nouns, seed)) {
@@ -150,13 +169,11 @@ export function varyLine(
     if (!new RegExp(`\\b${bare.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\b`).test(target)) continue;
     if (target.includes(`l'${bare}`) || target.includes(`l’${bare}`)) continue; // elision frame
     const core = glossCore(w.english);
-    if (!core || !new RegExp(`\\b${core.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\b`, "i").test(english)) continue;
-    // Only swap inside a plain frame: possessive/case frames
-    // ("meine Küche", "einen Mensch") can turn nonsense or ungrammatical.
+    if (!core || core.includes(" ") || !new RegExp(`\\b${core.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\b`, "i").test(english)) continue;
+    // Only swap in a plain article frame ("einen Kaffee" → "einen Tee"
+    // is safe; bare/possessive/case frames turned nonsense in testing).
     const before = target.slice(0, target.indexOf(bare)).trim().split(/\s+/).pop()?.toLowerCase() ?? "";
-    if (["mein", "meine", "meinen", "meinem", "meiner", "dein", "deine", "sein", "seine",
-      "ihr", "ihre", "unser", "unsere", "einen", "einem", "einer", "den", "dem", "des",
-      "au", "aux", "du", "mon", "ma", "mes", "ton", "ta", "tes", "son", "sa", "ses"].includes(before)) continue;
+    if (!["ein", "eine", "einen", "der", "die", "das", "le", "la", "les", "un", "une"].includes(before)) continue;
     const swaps = nouns.filter((x) => x.a!.article === a!.article && x.a!.noun !== bare
       && x.w.theme === w.theme // same family: food→food, place→place
       && !(lang === "fr" && /^[aeiouàâéèêîôûh]/i.test(x.a!.noun)) // would need l'
