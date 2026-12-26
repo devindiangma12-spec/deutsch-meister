@@ -115,7 +115,7 @@ export default function Dashboard() {
                   <span className="font-bold">{f.name}</span>
                   <span className="block text-sm text-ink/50">{f.detail}</span>
                 </span>
-                <span aria-hidden="true">{f.done ? "check" : "→"}</span>
+                <span aria-hidden="true">{f.done ? <Icon name="check" /> : <Icon name="arrow" />}</span>
               </Link>
             ))}
           </div>

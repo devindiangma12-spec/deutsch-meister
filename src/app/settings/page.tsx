@@ -74,13 +74,13 @@ export default function Settings() {
                 className={`card-hover rounded-2xl border-2 p-5 text-left transition ${isCurrent ? "border-brand ring-2 ring-brand/30" : "border-ink/10 hover:border-brand"}`}>
                 <p className="display text-lg font-extrabold"><Icon name={l.flag} /> {l.name}</p>
                 <p className="mt-1 text-sm font-semibold text-brand">
-                  {busy === l.code ? "Switching…" : isCurrent ? "Main language " : `Switch to ${l.name} →`}
+                  {busy === l.code ? "Switching…" : isCurrent ? "Main language " : `Switch to ${l.name}`}
                 </p>
               </button>
             );
           })}
         </div>
-        {saved && <p className="mt-4 rounded-xl bg-green-50 px-4 py-2 text-sm font-semibold text-green-800">{saved} <button className="underline" onClick={() => router.push("/dashboard")}>Go to dashboard →</button></p>}
+        {saved && <p className="mt-4 rounded-xl bg-green-50 px-4 py-2 text-sm font-semibold text-green-800">{saved} <button className="underline" onClick={() => router.push("/dashboard")}>Go to dashboard</button></p>}
         {error && <p className="mt-4 rounded-xl bg-red-50 px-4 py-2 text-sm text-red-700">{error}</p>}
       </section>
     </div>

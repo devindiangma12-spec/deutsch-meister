@@ -30,7 +30,7 @@ function UnitMapCard({ lang, s }: { lang: LangCode; s: any }) {
         <p className="text-xs font-semibold text-ink/50"><Icon name="check" /> done · <Icon name="play" /> you are here · <Icon name="lock" /> locked</p>
       </div>
       {cur && (
-        <div className="mt-3 rounded-3xl border-2 border-red-200 bg-gradient-to-br from-red-50 via-white to-sky-50 p-4">
+        <div className="mt-3 rounded-3xl border border-red-200 bg-red-50/60 p-4">
           <div className="flex flex-wrap items-center gap-2">
             <span className="chip chip-on"><Icon name="play" /> You are here</span>
             <span className="chip">{cur.level}</span>
@@ -76,7 +76,7 @@ function UnitMapCard({ lang, s }: { lang: LangCode; s: any }) {
         ))}
       </div>
       <Link href={`/learn/lessons?lang=${lang}`} className="mt-3 inline-block text-sm font-semibold text-brand">
-        See the full unit path →
+        See the full unit path
       </Link>
     </div>
   );
@@ -172,7 +172,7 @@ export default function Progress() {
           (30-day check passed) · <Icon name="crown" /> {s.bossPassed ?? 0} Boss levels beaten.
           {s.review?.due > 0 && (
             <> <Link href={`/learn/review?lang=${lang}`} className="font-extrabold text-brand">
-              <Icon name="star" /> {s.review.due} due today — 2-minute review →</Link></>
+              <Icon name="star" /> {s.review.due} due today — 2-minute review</Link></>
           )}
         </p>
         <div className="mt-3 space-y-1.5">

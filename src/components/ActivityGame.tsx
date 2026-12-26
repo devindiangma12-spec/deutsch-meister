@@ -481,7 +481,7 @@ function FlipRound({ round, answer, recordItem }: any) {
               className={`min-h-[76px] rounded-3xl px-1.5 py-2 text-base font-bold transition ${
                 matched.has(c.pair) ? "bg-green-100 text-green-800 ring-2 ring-green-300"
                 : faceUp ? "bg-brand text-white"
-                : "bg-gradient-to-br from-brand/80 to-bleu/80 text-2xl text-white hover:brightness-110"}`}>
+                : "bg-brand text-2xl text-white hover:brightness-110"}`}>
               {faceUp ? c.text : "fox"}
             </button>
           );

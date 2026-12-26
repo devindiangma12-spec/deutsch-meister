@@ -46,7 +46,7 @@ export function MainLanguagePicker({
               flashcards, quiz and speaking with Pip.
             </p>
             <p className="mt-4 font-semibold text-brand">
-              {current === l.code ? "Your main language " : `Learn ${l.name} →`}
+              {current === l.code ? "Your main language " : `Learn ${l.name}`}
             </p>
           </button>
         ))}

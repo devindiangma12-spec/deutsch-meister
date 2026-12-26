@@ -104,7 +104,7 @@ function ReadingInner() {
               )}
               {n.link && (
                 <a href={n.link} target="_blank" rel="noreferrer" className="mt-3 inline-block font-semibold text-brand">
-                  Read the original →
+                  Read the original
                 </a>
               )}
             </article>

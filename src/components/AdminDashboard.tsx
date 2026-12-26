@@ -101,7 +101,7 @@ export default function AdminDashboard({ data }: { data: AdminData }) {
               <div key={d.day} className="flex flex-1 flex-col items-center gap-1.5" title={`${d.label}: ${d.count} signup${d.count === 1 ? "" : "s"}`}>
                 <span className="text-[0.65rem] font-extrabold text-ink/55">{d.count || ""}</span>
                 <div
-                  className="w-full rounded-t-lg bg-gradient-to-t from-red-600 to-sky-400"
+                  className="w-full rounded-t-lg bg-sky-500"
                   style={{ height: `${Math.max(4, (d.count / maxSignup) * 96)}px` }}
                 />
                 <span className="whitespace-nowrap text-[0.6rem] font-bold text-ink/40">

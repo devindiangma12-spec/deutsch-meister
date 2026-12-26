@@ -59,7 +59,7 @@ export default function ChooseLanguage() {
             <p className="display mb-2 text-xl font-extrabold">{o.title}</p>
             <p className="text-sm text-ink/60">{o.detail}</p>
             <p className="mt-4 font-semibold text-brand">
-              {busy === o.choice ? "Saving…" : current === o.choice ? "Current main language " : "Choose →"}
+              {busy === o.choice ? "Saving…" : current === o.choice ? "Current main language " : "Choose"}
             </p>
           </button>
         ))}

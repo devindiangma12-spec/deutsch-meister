@@ -139,7 +139,7 @@ export default function Nav() {
                     : "border-ink/10 bg-white/80 shadow-sm hover:border-ink/20 hover:shadow"
                 }`}
               >
-                <span className="flex h-8 w-8 items-center justify-center rounded-full bg-gradient-to-br from-brand to-bleu text-sm font-extrabold text-white">
+                <span className="flex h-8 w-8 items-center justify-center rounded-full bg-brand text-sm font-extrabold text-white">
                   {initial}
                 </span>
                 <span className="hidden max-w-[7rem] truncate text-sm font-bold sm:inline">{firstName}</span>
@@ -154,8 +154,8 @@ export default function Nav() {
                   className="menu-sheet absolute right-0 top-full z-50 mt-2.5 w-[min(92vw,20rem)] overflow-hidden rounded-3xl border border-ink/10 bg-white shadow-2xl"
                 >
                   {/* User header */}
-                  <div className="flex items-center gap-3 bg-gradient-to-r from-brand/[0.07] to-bleu/[0.07] px-4 py-3.5">
-                    <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-brand to-bleu text-lg font-extrabold text-white">
+                  <div className="flex items-center gap-3 bg-sky-50 px-4 py-3.5">
+                    <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-brand text-lg font-extrabold text-white">
                       {initial}
                     </span>
                     <div className="min-w-0">

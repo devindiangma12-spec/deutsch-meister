@@ -270,9 +270,9 @@ function LessonsInner() {
           {/* LEVEL header */}
           <div className={`rounded-[2rem] border-2 p-5 sm:p-6 ${
             g.state === "current"
-              ? "border-red-300 bg-gradient-to-br from-red-50 via-white to-sky-50 shadow-[0_18px_36px_-20px_rgba(220,38,38,0.45)]"
+              ? "border-red-200 bg-red-50/60 shadow-[0_18px_36px_-20px_rgba(220,38,38,0.45)]"
               : g.state === "done"
-                ? "border-sky-200 bg-gradient-to-br from-sky-50 to-white"
+                ? "border-sky-200 bg-sky-50/60"
                 : "border-ink/[0.07] bg-white/70"}`}>
             <div className="flex flex-wrap items-center justify-between gap-3">
               <h2 className="display text-3xl font-extrabold sm:text-4xl">

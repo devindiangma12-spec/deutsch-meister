@@ -47,16 +47,12 @@ export default async function Home() {
     <div>
       {/* ---------- Hero ---------- */}
       <section className="relative overflow-hidden py-14 text-center sm:py-20">
-        <span className="hero-blob left-[4%] top-10 h-16 w-16 bg-brand/25" aria-hidden="true" />
-        <span className="hero-blob right-[6%] top-24 h-20 w-20 bg-bleu/25" style={{ animationDelay: "1.4s" }} aria-hidden="true" />
-        <span className="hero-blob bottom-8 left-[12%] h-10 w-10 bg-sky-300/50" style={{ animationDelay: "2.6s" }} aria-hidden="true" />
-        <span className="hero-blob bottom-16 right-[14%] h-12 w-12 bg-red-300/40" style={{ animationDelay: "0.8s" }} aria-hidden="true" />
 
         <div className="relative mb-3 flex justify-center">
           <Mascot size={168} mood="happy" message="Hi! I'm Pip, your learning buddy " />
         </div>
         <p className="eyebrow relative"><Icon name="flag-de" /> German · <Icon name="flag-fr" /> French · taught in English</p>
-        <h1 className="display relative mx-auto mt-5 max-w-3xl text-4xl sm:text-7xl">
+        <h1 className="display relative mx-auto mt-5 max-w-3xl text-[2rem] leading-[1.08] sm:text-6xl">
           Learn German or French,{" "}
           <span className="grad-text">one honest lesson</span> at a time.
         </h1>
@@ -96,9 +92,9 @@ export default async function Home() {
 
       {/* ---------- Try a real sentence ---------- */}
       <section className="card card-tint mx-auto max-w-3xl text-center">
-        <p className="eyebrow">See how it teaches</p>
+        <h2 className="section-title">See how it teaches</h2>
         <div className="mt-5 grid gap-4 sm:grid-cols-2">
-          <div className="rounded-3xl bg-white/80 p-5 text-left">
+          <div className="rounded-2xl border border-black/[0.06] bg-white p-5 text-left">
             <p className="text-xs font-black uppercase tracking-widest text-brand"><Icon name="flag-de" /> German</p>
             <p className="target mt-2 text-xl">Ich hätte gern einen Kaffee.</p>
             <p className="gloss mt-1">I would like a coffee.</p>
@@ -107,7 +103,7 @@ export default async function Home() {
               <span className="gloss">— A coffee, please!</span>
             </p>
           </div>
-          <div className="rounded-3xl bg-white/80 p-5 text-left">
+          <div className="rounded-2xl border border-black/[0.06] bg-white p-5 text-left">
             <p className="text-xs font-black uppercase tracking-widest text-bleu"><Icon name="flag-fr" /> French</p>
             <p className="target mt-2 text-xl">Je voudrais un café.</p>
             <p className="gloss mt-1">I would like a coffee.</p>
@@ -125,14 +121,13 @@ export default async function Home() {
       {/* ---------- Features ---------- */}
       <section className="py-16">
         <div className="text-center">
-          <p className="eyebrow">Why DeuFra</p>
           <h2 className="section-title mt-4">Built to keep you going</h2>
           <p className="lede mx-auto mt-3 max-w-xl">
             No boredom, no jumping around, no fake numbers — just a clear path
             and a fox who celebrates every step.
           </p>
         </div>
-        <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-2">
           {FEATURES.map((f) => (
             <article key={f.title} className="card card-hover">
               <span className={`flex h-14 w-14 items-center justify-center rounded-2xl text-3xl ${f.tint}`} aria-hidden="true">
