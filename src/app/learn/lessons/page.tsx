@@ -1,5 +1,6 @@
 "use client";
 import { useCallback, useEffect, useMemo, useRef, useState, Suspense } from "react";
+import { Skeleton } from "@/components/CountUp";
 import Icon from "@/components/Icon";
 import { useRouter, useSearchParams } from "next/navigation";
 import Link from "next/link";
@@ -202,7 +203,7 @@ function LessonsInner() {
     return () => clearTimeout(t);
   }, [lessons, lang, currentUnit]);
 
-  if (!ready) return <p className="py-16 text-center text-ink/50">Loading… <Icon name="fox" /> </p>;
+  if (!ready) return <Skeleton />;
   if (needsPick) return <MainLanguagePicker onPick={pick} current={isGuest ? lang : null} />;
   return (
     <div className="mx-auto max-w-3xl py-12">

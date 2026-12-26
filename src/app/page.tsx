@@ -4,6 +4,7 @@ import { redirect } from "next/navigation";
 import { contentCounts } from "@/lib/content";
 import { currentUser } from "@/lib/auth";
 import Mascot from "@/components/Mascot";
+import CountUp from "@/components/CountUp";
 
 export const dynamic = "force-dynamic";
 
@@ -68,11 +69,11 @@ export default async function Home() {
 
         <div className="relative mx-auto mt-12 grid max-w-2xl grid-cols-2 gap-3 sm:grid-cols-4">
           <div className="stat-tile card-hover">
-            <p className="stat-num text-brand">{deLessons + frLessons}</p>
+            <p className="stat-num text-brand"><CountUp value={deLessons + frLessons} /></p>
             <p className="stat-label">Lessons + boss tests</p>
           </div>
           <div className="stat-tile card-hover">
-            <p className="stat-num text-bleu">{(deCards + frCards).toLocaleString()}</p>
+            <p className="stat-num text-bleu"><CountUp value={deCards + frCards} /></p>
             <p className="stat-label">Flashcards</p>
           </div>
           <div className="stat-tile card-hover">

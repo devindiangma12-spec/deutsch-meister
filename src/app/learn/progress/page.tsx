@@ -1,5 +1,6 @@
 "use client";
 import { useCallback, useEffect, useState } from "react";
+import { Skeleton } from "@/components/CountUp";
 import Icon from "@/components/Icon";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
@@ -127,7 +128,7 @@ export default function Progress() {
   }, [router]);
   useEffect(() => { load(); }, [load]);
 
-  if (!data) return <p className="py-16 text-center text-ink/50">Loading what you learned… <Icon name="fox" /> </p>;
+  if (!data) return <Skeleton />;
   const lang: LangCode = data.chosenLangs?.[0] ?? data.languageChoice;
   const s = data[lang];
   const canDos: { unit: string; canDo: string; achieved: boolean }[] = s.canDos ?? [];

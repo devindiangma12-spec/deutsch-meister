@@ -1,5 +1,6 @@
 "use client";
 import { Suspense, useCallback, useEffect, useState } from "react";
+import { Skeleton } from "@/components/CountUp";
 import Icon from "@/components/Icon";
 import { useRouter, useSearchParams } from "next/navigation";
 import { MainLanguagePicker, GuestLanguageChip } from "@/components/LangToggle";
@@ -45,7 +46,7 @@ function ReadingInner() {
   }, [lang, tab, level, router]);
   useEffect(() => { if (ready && !needsPick) load(); }, [load, ready, needsPick]);
 
-  if (!ready) return <p className="py-16 text-center text-ink/50">Loading… <Icon name="fox" /> </p>;
+  if (!ready) return <Skeleton />;
   if (needsPick) return <MainLanguagePicker onPick={pick} current={isGuest ? lang : null} />;
   return (
     <div className="mx-auto max-w-3xl py-12">
@@ -57,13 +58,16 @@ function ReadingInner() {
       <p className="mb-6 text-sm text-ink/50">
         Fun reading in {LANG_LABEL[lang].name} at your level — jokes, stories, facts,
         and the world's trending news in your learning language. Tap to listen, and open the English help only when you need it.      </p>
-      <div className="mb-4 flex flex-wrap gap-2">
-        {TABS.map(([t, label]) => (
-          <button key={t} onClick={() => setTab(t)}
-            className={`chip px-4 py-2.5 font-semibold ${tab === t ? "bg-brand text-white" : "bg-ink/5"}`}>
-            {label}
-          </button>
-        ))}
+      <div className="mb-4 flex flex-wrap items-center gap-3">
+        <div className="tab-track" role="tablist">
+          <span className="tab-pill" style={{ transform: `translateX(${Math.max(0, TABS.findIndex(([t]) => t === tab)) * 100}%)`, width: `${100 / TABS.length}%` }} />
+          {TABS.map(([t, label]) => (
+            <button key={t} role="tab" aria-selected={tab === t} onClick={() => setTab(t)}
+              className={`tab-btn ${tab === t ? "text-white" : "text-ink/60"}`}>
+              {label}
+            </button>
+          ))}
+        </div>
         {tab !== "news" && (
           <div className="ml-auto flex gap-2">
             {["all", "Pre-A1", "A1", "A2", "B1", "B2", "C1", "C2"].map((l) => (
@@ -76,7 +80,7 @@ function ReadingInner() {
         )}
       </div>
 
-      {loading ? <p className="py-10 text-center text-ink/50">Loading…</p>
+      {loading ? <Skeleton lines={4} />
       : tab === "news" ? (
         <div className="space-y-4">
           <div className={`rounded-2xl px-5 py-4 text-sm ${news?.live ? "bg-green-50 text-green-900" : "bg-amber-50 text-amber-900"}`}>

@@ -394,3 +394,25 @@ h1, h2, h3, p, li, a, button { overflow-wrap: break-word; }
 }
 .full-svh { min-height: 100svh; }
 :focus-visible { outline: 3px solid rgba(2,132,199,0.55); outline-offset: 2px; }
+
+/* ---------- Motion system (saved design tips) ----------
+   Origin-aware popovers/modals: the surface grows from its trigger
+   (transform-origin at the trigger corner), strong ease-out,
+   tactile press, sliding tab pill, skeleton-to-content. */
+:root { --ease-out-strong: cubic-bezier(.22,1,.36,1); }
+.pop-origin { transform-origin: top right; animation: pop-origin .22s var(--ease-out-strong) both; }
+.pop-origin-bl { transform-origin: bottom left; animation: pop-origin .22s var(--ease-out-strong) both; }
+.pop-origin-br { transform-origin: bottom right; animation: pop-origin .22s var(--ease-out-strong) both; }
+.modal-origin { transform-origin: 50% 85%; animation: modal-origin .28s var(--ease-out-strong) both; }
+@keyframes pop-origin { from { opacity: 0; transform: scale(.92) translateY(-4px); } to { opacity: 1; transform: none; } }
+@keyframes modal-origin { from { opacity: 0; transform: scale(.94) translateY(14px); } to { opacity: 1; transform: none; } }
+.btn:active, .btn-primary:active, .btn-bleu:active, .btn-gold:active, .btn-ghost:active { transform: translateY(3px) scale(.98); }
+button.chip:active, a.chip:active { transform: translateY(2px) scale(.96); }
+.tab-track { position: relative; display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 0; padding: 4px; border-radius: 999px; background: rgb(15 23 42 / .06); }
+.tab-pill { position: absolute; top: 4px; bottom: 4px; left: 0; border-radius: 999px; background: #dc2626; box-shadow: 0 3px 0 #991b1b; transition: transform .32s var(--ease-out-strong); }
+.tab-btn { position: relative; z-index: 1; min-height: 44px; padding: .55rem 1rem; border-radius: 999px; font-weight: 800; white-space: nowrap; transition: color .2s; }
+.tab-btn:active { transform: scale(.96); }
+.skeleton-wrap { display: grid; gap: 12px; }
+.skeleton { height: 20px; border-radius: 10px; background: linear-gradient(90deg, rgb(14 165 233/.10), rgb(14 165 233/.20), rgb(14 165 233/.10)); background-size: 200% 100%; animation: skeleton-slide 1.2s ease-in-out infinite; }
+@keyframes skeleton-slide { from { background-position: 120% 0; } to { background-position: -80% 0; } }
+.empty-in { animation: pop-origin .3s var(--ease-out-strong) both; transform-origin: 50% 60%; }

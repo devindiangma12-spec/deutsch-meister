@@ -151,7 +151,7 @@ export default function Nav() {
               {menuOpen && (
                 <div
                   role="menu"
-                  className="menu-sheet absolute right-0 top-full z-50 mt-2.5 w-[min(92vw,20rem)] overflow-hidden rounded-3xl border border-ink/10 bg-white shadow-2xl"
+                  className="menu-sheet pop-origin absolute right-0 top-full z-50 mt-2.5 w-[min(92vw,20rem)] overflow-hidden rounded-3xl border border-ink/10 bg-white shadow-2xl"
                 >
                   {/* User header */}
                   <div className="flex items-center gap-3 bg-sky-50 px-4 py-3.5">
