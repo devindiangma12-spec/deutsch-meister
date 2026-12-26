@@ -461,7 +461,7 @@ function SpeakingInner() {
     <div className="mx-auto max-w-2xl py-6 sm:py-10">
       <p className="eyebrow"> Voice call · {LANG_LABEL[lang].name}</p>
       <div className="mb-2 flex flex-wrap items-center justify-between gap-3">
-        <h1 className="display text-3xl font-extrabold sm:text-4xl">{T.title} <Icon name={LANG_LABEL[lang].flag} /></h1>
+        <h1 className="display text-[1.65rem] font-extrabold leading-tight sm:text-4xl">{T.title} <Icon name={LANG_LABEL[lang].flag} /></h1>
         {isGuest && <GuestLanguageChip lang={lang} onChange={reopenPicker} />}
       </div>
       <p className="mb-4 text-sm text-ink/50">{aiLive ? T.aiLive : T.aiOff}</p>
@@ -532,7 +532,7 @@ function SpeakingInner() {
             role="status" aria-label={`Speaking score: ${score.stars} of 5 stars`}>
             <p className="text-xs font-extrabold uppercase tracking-wide text-bleu">Your speaking stars</p>
             <p className="mt-0.5 text-3xl leading-none" aria-hidden="true">
-              {"star".repeat(score.stars)}<span className="opacity-25">{"star".repeat(5 - score.stars)}</span>
+              {Array.from({length: score.stars}).map((_,i)=><Icon key={i} name="star" />)}<span className="opacity-25">{Array.from({length: 5-score.stars}).map((_,i)=><Icon key={i} name="star" />)}</span>
               {score.percent !== null && <span className="ml-2 align-middle text-base font-extrabold text-ink/70">{score.percent}%</span>}
             </p>
             <p className="mt-1.5 font-bold">{score.label}</p>
@@ -601,7 +601,7 @@ function SpeakingInner() {
                 onPointerCancel={onMicUp}
                 onContextMenu={(e) => e.preventDefault()}
               >
-                {locked ? "lock" : "mic"}
+                <Icon name={locked ? "lock" : "mic"} className="h-9 w-9" colored={false} />
               </button>
               <button
                 type="button"
@@ -612,7 +612,7 @@ function SpeakingInner() {
                   locked ? "border-bleu bg-bleu text-white" : "border-ink/10 bg-white hover:border-bleu/50"
                 }`}
               >
-                {locked ? "" : "lock"}
+                {locked ? "" : <Icon name="lock" />}
               </button>
             </div>
             <p className="text-sm font-extrabold">{locked ? T.locked : T.hold}</p>

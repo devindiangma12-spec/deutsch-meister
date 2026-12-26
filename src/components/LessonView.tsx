@@ -140,7 +140,7 @@ function RoleTaskCard({ task, lang }: { task: any; lang: Lang }) {
                     picked === o ? (o === q.answer ? "bg-green-500 text-white" : "bg-red-500 text-white")
                     : picked && o === q.answer ? "bg-green-200 text-green-900 ring-4 ring-green-400"
                     : "bg-paper ring-2 ring-ink/10 hover:ring-bleu/50"}`}>
-                  {o}{picked && o === q.answer ? "check" : picked === o ? "x" : ""}
+                  {o}{picked && o === q.answer ? <Icon name="check" /> : picked === o ? <Icon name="x" /> : ""}
                 </button>
               ))}
             </div>
@@ -200,7 +200,7 @@ function RoleTaskCard({ task, lang }: { task: any; lang: Lang }) {
             <label key={i} className="flex cursor-pointer items-center gap-3 rounded-3xl bg-white px-5 py-3.5 font-bold shadow ring-2 ring-ink/5">
               <input type="checkbox" className="h-6 w-6 shrink-0" checked={!!checks[i]}
                 onChange={(e) => { const n = [...checks]; n[i] = e.target.checked; setChecks(n); }} />
-              <span className={checks[i] ? "text-emerald-700" : ""}>{checks[i] ? "check" : ""}{c}</span>
+              <span className={checks[i] ? "text-emerald-700" : ""}>{checks[i] ? <Icon name="check" /> : ""}{c}</span>
             </label>
           ))}
         </div>
@@ -377,7 +377,7 @@ export default function LessonView({ lesson, lang, activity, cleared, onCleared 
                       given === o ? (o === e.answer ? "bg-green-500 text-white" : "bg-red-500 text-white")
                       : given && o === e.answer ? "bg-green-200 text-green-900 ring-4 ring-green-400"
                       : "bg-white shadow ring-2 ring-ink/10 hover:ring-bleu/50"}`}>
-                    {o}{given && o === e.answer ? "check" : given === o ? "x" : ""}
+                    {o}{given && o === e.answer ? <Icon name="check" /> : given === o ? <Icon name="x" /> : ""}
                   </button>
                 ))}
               </div>

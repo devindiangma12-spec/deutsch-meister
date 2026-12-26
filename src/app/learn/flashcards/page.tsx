@@ -52,7 +52,7 @@ function Flashcards() {
     <div className="mx-auto max-w-2xl py-12">
       <p className="eyebrow"><Icon name="cards" /> Spaced repetition · a little every day</p>
       <div className="mb-6 flex flex-wrap items-center justify-between gap-3">
-        <h1 className="display text-3xl font-extrabold sm:text-4xl">Flashcards</h1>
+        <h1 className="display text-[1.65rem] font-extrabold leading-tight sm:text-4xl">Flashcards</h1>
         {isGuest && <GuestLanguageChip lang={lang} onChange={reopenPicker} />}
       </div>
       {counts && (

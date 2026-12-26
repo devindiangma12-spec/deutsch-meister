@@ -60,7 +60,7 @@ export default function TranslatePage() {
   return (
     <div className="mx-auto max-w-3xl py-12">
       <p className="eyebrow"><Icon name="refresh" /> German ↔ French ↔ English</p>
-      <h1 className="display mb-2 text-3xl font-extrabold sm:text-4xl">Translator</h1>
+      <h1 className="display mb-2 text-[1.65rem] font-extrabold leading-tight sm:text-4xl">Translator</h1>
       <p className="mb-8 text-ink/60">
         Two answers, side by side: the <strong>dictionary</strong> (every flashcard word +
         an everyday phrase book — exact for words, honest about what it does not know) and{" "}

@@ -150,7 +150,7 @@ export default function ActivityGame({
   }
 
   const mood: MascotMood = finished ? "celebrate" : feedback ? (feedback.ok ? "happy" : "encourage") : "idle";
-  const stars = "star".repeat(Math.min(3, Math.round((score / Math.max(total, 1)) * 3)));
+  const starCount = Math.min(3, Math.round((score / Math.max(total, 1)) * 3));
 
   return (
     <div className="relative">
@@ -165,7 +165,7 @@ export default function ActivityGame({
               : `${isBoss ? " Boss · " : ""}Question ${roundIdx + 1} of ${total}${isBoss ? ` · <Icon name="star" /> ${firstScore} first-try` : ""}`}
           </p>
           <p className="text-sm font-bold text-ink/50" aria-label={`${score} stars`}>
-            {"star".repeat(Math.min(score, 10))}{score > 10 ? ` ×${score}` : ""}{score === 0 ? "star" : ""}
+            {Array.from({length: Math.max(1, Math.min(score,10))}).map((_,i)=><Icon key={i} name="star" className="h-4 w-4" />)}{score > 10 ? ` ×${score}` : ""}
           </p>
           <div className="progress mt-1.5">
             <div style={{ width: `${Math.round(((finished ? total : roundIdx) / total) * 100)}%` }} />
@@ -207,7 +207,7 @@ export default function ActivityGame({
           </div>
         ) : (
         <div className="rounded-3xl bg-emerald-50 px-5 py-6 text-center">
-          <p className="text-4xl" aria-hidden="true">{stars || "star"}</p>
+          <p className="flex justify-center gap-1" aria-hidden="true">{Array.from({length: Math.max(1, starCount)}).map((_,i)=><Icon key={i} name="star" className="h-9 w-9" />)}</p>
           <p className="font-display mt-2 text-2xl font-extrabold text-emerald-900">
             {isBoss ? ` Boss beaten! ${firstScore} of ${total} first-try `
               : `All ${total} right — cleared! `}
@@ -353,7 +353,7 @@ function ChoiceRound({ round, speak, answer, locked }: any) {
               picked === o ? (o === round.answer ? "bg-green-500 text-white" : "bg-red-500 text-white")
               : picked && o === round.answer ? "bg-green-200 text-green-900 ring-4 ring-green-400"
               : "bg-white shadow ring-2 ring-ink/10 hover:ring-bleu/50"}`}>
-            {o}{picked && o === round.answer ? "check" : picked === o ? "x" : ""}
+            {o}{picked && o === round.answer ? <Icon name="check" /> : picked === o ? <Icon name="x" /> : ""}
           </button>
         ))}
       </div>
@@ -411,7 +411,7 @@ function MatchRound({ round, answer, recordItem }: any) {
                   : sel === l ? "bg-brand text-white ring-4 ring-brand/40"
                   : flash === l ? "bg-amber-200 ring-4 ring-amber-400"
                   : "bg-white shadow ring-2 ring-ink/10 hover:ring-bleu/50"}`}>
-                {l} {isDone ? "check" : ""}
+                {l} {isDone ? <Icon name="check" /> : ""}
               </button>
             );
           })}
@@ -424,7 +424,7 @@ function MatchRound({ round, answer, recordItem }: any) {
                 : wrong === r ? "bg-red-500 text-white"
                 : flash === r ? "bg-amber-200 ring-4 ring-amber-400"
                 : "bg-bleu/10 ring-2 ring-bleu/20 hover:bg-bleu/20"}`}>
-              {r} {donePairs.has(r) ? "check" : wrong === r ? "x" : ""}
+              {r} {donePairs.has(r) ? <Icon name="check" /> : wrong === r ? <Icon name="x" /> : ""}
             </button>
           ))}
         </div>

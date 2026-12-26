@@ -70,7 +70,7 @@ export default function AdminDashboard({ data }: { data: AdminData }) {
   return (
     <div className="py-8 sm:py-10">
       <p className="eyebrow"><Icon name="key" /> Admin only</p>
-      <h1 className="display mb-1 text-3xl font-extrabold sm:text-4xl">
+      <h1 className="display mb-1 text-[1.65rem] font-extrabold leading-tight sm:text-4xl">
         DeuFra <span className="text-brand">Admin</span>
       </h1>
       <p className="mb-8 text-ink/60">

@@ -111,7 +111,7 @@ function MockInner() {
     <div className="mx-auto max-w-3xl py-12">
       <p className="eyebrow"><Icon name="trophy" /> Mock exam · {LANG_LABEL[lang].name}</p>
       <div className="mb-6 flex flex-wrap items-center justify-between gap-3">
-        <h1 className="display text-3xl font-extrabold sm:text-4xl">
+        <h1 className="display text-[1.65rem] font-extrabold leading-tight sm:text-4xl">
           Mock exam <Icon name={LANG_LABEL[lang].flag} />
         </h1>
         {isGuest && <GuestLanguageChip lang={lang} onChange={reopenPicker} />}
@@ -187,7 +187,7 @@ function MockInner() {
                       <span><Icon name={section.icon} /> {section.title}</span>
                       <span>{score} / 25
                         {paper.passRule.minPerSection !== null &&
-                          (score >= paper.passRule.minPerSection ? "check" : " under 5")}
+                          (score >= paper.passRule.minPerSection ? <Icon name="check" /> : " under 5")}
                       </span>
                     </p>
                     <div className="progress"><div style={{ width: `${(score / 25) * 100}%` }} /></div>
@@ -256,7 +256,7 @@ function MockInner() {
                                   : picked && phase === "result" ? "bg-red-500 text-white"
                                   : picked ? "bg-brand text-white"
                                   : "bg-paper ring-2 ring-ink/10 hover:ring-bleu/50"}`}>
-                                {o}{showRight ? "check" : picked && phase === "result" ? "x" : ""}
+                                {o}{showRight ? <Icon name="check" /> : picked && phase === "result" ? <Icon name="x" /> : ""}
                               </button>
                             );
                           })}

@@ -208,7 +208,7 @@ function LessonsInner() {
     <div className="mx-auto max-w-3xl py-12">
       <p className="eyebrow"><Icon name="map" /> Lessons · unit by unit</p>
       <div className="mb-2 flex flex-wrap items-center justify-between gap-3">
-        <h1 className="display text-3xl font-extrabold sm:text-4xl">Your path, unit by unit</h1>
+        <h1 className="display text-[1.65rem] font-extrabold leading-tight sm:text-4xl">Your path, unit by unit</h1>
         {isGuest && <GuestLanguageChip lang={lang} onChange={reopenPicker} />}
       </div>
       <div className="mb-4 flex items-center gap-4">
@@ -258,7 +258,7 @@ function LessonsInner() {
             onClick={() => jumpTo(levelAnchor(g.level))}
             aria-label={`Jump to ${g.level} — ${g.label}, ${g.done} of ${g.total} lessons done`}
             className={`chip min-h-[44px] shrink-0 px-4 ${g.state === "current" ? "chip-on" : ""}`}>
-            {g.state === "done" ? "check" : g.state === "current" ? "play" : "lock"} {g.level}
+            <Icon name={g.state === "done" ? "check" : g.state === "current" ? "play" : "lock"} /> {g.level}
             <span className={g.state === "current" ? "text-white/85" : "text-ink/45"}>{g.done}/{g.total}</span>
           </button>
         ))}
@@ -275,7 +275,7 @@ function LessonsInner() {
                 ? "border-sky-200 bg-sky-50/60"
                 : "border-ink/[0.07] bg-white/70"}`}>
             <div className="flex flex-wrap items-center justify-between gap-3">
-              <h2 className="display text-3xl font-extrabold sm:text-4xl">
+              <h2 className="display text-[1.65rem] font-extrabold leading-tight sm:text-4xl">
                 <span aria-hidden="true"><Icon name={g.icon} /> </span>{g.level}
                 <span className="ml-2 align-middle text-lg font-bold text-ink/50">{g.label}</span>
               </h2>
@@ -393,7 +393,7 @@ function LessonsInner() {
                           }}
                           onClick={() => router.push(`/learn/lesson/${encodeURIComponent(l.slug)}`)}>
                           {isCurrent && <span className="start-bubble"><Icon name="play" /> START</span>}
-                          <span aria-hidden="true">{roleIcon(l.role, !!l.completed, locked)}</span>
+                          <span aria-hidden="true"><Icon name={roleIcon(l.role, !!l.completed, locked)} className="h-7 w-7" /></span>
                           {/* progress ring: completed = full ring */}
                           <svg className="pointer-events-none absolute inset-0" viewBox="0 0 76 76" aria-hidden="true">
                             <circle cx="38" cy="38" r="35" fill="none" stroke="rgba(255,255,255,0.35)" strokeWidth="4" />

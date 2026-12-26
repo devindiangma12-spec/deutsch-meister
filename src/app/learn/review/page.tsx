@@ -60,7 +60,7 @@ function ReviewInner() {
   return (
     <div className="mx-auto max-w-2xl py-10">
       <p className="eyebrow"><Icon name="star" /> Daily review · 2 minutes</p>
-      <h1 className="display mt-2 text-3xl font-extrabold sm:text-4xl">You know this!</h1>
+      <h1 className="display mt-2 text-[1.65rem] font-extrabold leading-tight sm:text-4xl">You know this!</h1>
       <p className="mt-2 font-semibold text-ink/60">
         Old friends come back after 1, 3, 7, 14 and 30 days — in a new
         form each time. Pass the 30-day one and it is truly learned <Icon name="crown" /> 

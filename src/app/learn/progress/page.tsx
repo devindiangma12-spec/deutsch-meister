@@ -68,7 +68,7 @@ function UnitMapCard({ lang, s }: { lang: LangCode; s: any }) {
                   className={`unit-tile unit-tile-${u.state}`}
                   title={`${unitLabel(u.unitNumber)}: ${u.unitTitle} — ${u.done}/${u.total} lessons`}
                   aria-label={`${unitLabel(u.unitNumber)}: ${u.unitTitle}, ${u.done} of ${u.total} lessons done${u.state === "locked" ? ", locked" : u.state === "current" ? ", you are here" : ", done"}`}>
-                  {u.state === "done" ? "check" : u.unitNumber === 0 ? "sprout" : u.unitNumber}
+                  {u.state === "done" ? <Icon name="check" /> : u.unitNumber === 0 ? <Icon name="sprout" /> : u.unitNumber}
                 </Link>
               ))}
             </div>
@@ -94,7 +94,7 @@ function CanDoGroups({ items, done }: { items: any[]; done: boolean }) {
             <ul className="space-y-3">
               {rows.map((c) => (
                 <li key={c.unit} className={`flex gap-3 ${done ? "" : "text-ink/60"}`}>
-                  <span aria-hidden="true">{done ? "check" : ""}</span>
+                  <span aria-hidden="true">{done ? <Icon name="check" /> : ""}</span>
                   <span>
                     {done ? <b>{c.canDo}</b> : c.canDo}
                     <span className={`block text-sm ${done ? "text-ink/50" : "text-ink/40"}`}>
@@ -137,7 +137,7 @@ export default function Progress() {
   return (
     <div className="mx-auto max-w-2xl py-12">
       <p className="eyebrow"><Icon name="books" /> <Icon name={LANG_LABEL[lang].flag} /> {LANG_LABEL[lang].name} · what you learned</p>
-      <h1 className="display text-3xl font-extrabold sm:text-4xl">Things you can do now</h1>
+      <h1 className="display text-[1.65rem] font-extrabold leading-tight sm:text-4xl">Things you can do now</h1>
       <p className="mt-1 text-sm text-ink/50">
         Real things you can say and do — not points. Your XP, streak and
         next lesson live on the <Link href="/dashboard" className="font-semibold text-brand">Dashboard</Link>.

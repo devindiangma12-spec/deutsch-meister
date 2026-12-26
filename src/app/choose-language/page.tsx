@@ -46,7 +46,7 @@ export default function ChooseLanguage() {
   return (
     <div className="mx-auto max-w-3xl py-16">
       <p className="eyebrow"><Icon name="fox" /> One main language</p>
-      <h1 className="display mb-2 text-3xl font-extrabold sm:text-4xl">What do you want to study?</h1>
+      <h1 className="display mb-2 text-[1.65rem] font-extrabold leading-tight sm:text-4xl">What do you want to study?</h1>
       <p className="mb-8 text-ink/60">
         Pick your one main language. Every login continues it exactly where you
         left off. Want another language later? Switch in Menu → Settings →

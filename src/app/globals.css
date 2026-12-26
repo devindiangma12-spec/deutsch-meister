@@ -33,13 +33,14 @@ h1, h2, h3 { @apply font-display; letter-spacing: -0.01em; text-wrap: balance; }
   @apply inline-flex items-center gap-1.5 text-[0.72rem] font-black uppercase tracking-[0.14em];
   color: #b91c1c;
 }
-.section-title { @apply font-display text-2xl font-extrabold sm:text-3xl; }
-.lede { @apply text-base font-semibold leading-relaxed text-ink/60 sm:text-lg; }
+.section-title { @apply font-display text-[1.45rem] font-extrabold sm:text-3xl; }
+.lede { @apply text-[0.95rem] font-semibold leading-relaxed text-ink/60 sm:text-lg; max-width: 65ch; }
 /* Learning content vs its English translation */
 .target { @apply font-display font-bold text-ink; }
 .gloss { @apply font-semibold text-ink/50; }
 .chip {
-  @apply inline-flex items-center gap-1.5 rounded-full border-2 border-ink/10 bg-white px-3.5 py-1.5 text-sm font-extrabold;
+  @apply inline-flex min-h-[44px] items-center gap-1.5 rounded-full bg-white px-3.5 py-1.5 text-sm font-extrabold;
+  border: 1px solid rgb(15 23 42 / 0.12);
   box-shadow: 0 3px 0 rgba(25, 20, 35, 0.1);
   transition: transform 0.12s, border-color 0.12s, background 0.12s;
 }
@@ -340,6 +341,7 @@ button.chip:active, a.chip:active { transform: translateY(2px); box-shadow: 0 1p
 /* Anchors land below the sticky nav (64px) + sticky level chip bar. */
 .unit-anchor { scroll-margin-top: 142px; }
 .level-chipbar {
+  mask-image: linear-gradient(90deg, transparent, #000 18px, #000 calc(100% - 18px), transparent);
   scrollbar-width: none;
   -webkit-overflow-scrolling: touch;
 }
@@ -385,4 +387,10 @@ h1, h2, h3, p, li, a, button { overflow-wrap: break-word; }
   .eyebrow { max-width: 100%; text-align: center; line-height: 1.35; }
   .menu-sheet { width: min(94vw, 20rem); }
   table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  body { font-size: 15px; }
+  .btn, .btn-primary, .btn-bleu, .btn-gold, .btn-ghost { font-size: 0.95rem; padding-inline: 1rem; }
+  .input { font-size: 16px; /* stops iOS focus zoom */ min-height: 48px; }
+  .target { overflow-wrap: anywhere; }
 }
+.full-svh { min-height: 100svh; }
+:focus-visible { outline: 3px solid rgba(2,132,199,0.55); outline-offset: 2px; }

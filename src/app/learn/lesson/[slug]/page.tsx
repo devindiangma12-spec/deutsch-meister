@@ -138,7 +138,7 @@ function LessonInner() {
         </span>
       </div>
       <p className="eyebrow mt-6"><Icon name="map" /> Lesson {idx + 1} of {lessons.length}</p>
-      <h1 className="display mt-2 text-3xl font-extrabold sm:text-4xl">{lesson.role}</h1>
+      <h1 className="display mt-2 text-[1.65rem] font-extrabold leading-tight sm:text-4xl">{lesson.role}</h1>
       <p className="mt-1 text-lg font-semibold text-ink/55">{lesson.title}</p>
       {(cleared || lesson.completed) && (
         <p className="mt-4 rounded-3xl bg-emerald-50 px-5 py-3.5 text-lg font-bold text-emerald-900">

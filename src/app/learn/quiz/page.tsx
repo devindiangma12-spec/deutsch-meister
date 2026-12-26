@@ -85,7 +85,7 @@ function QuizInner() {
     <div className="mx-auto max-w-2xl py-12">
       <p className="eyebrow"><Icon name="trophy" /> Easy quiz · <Icon name="star" /> +5 XP for every right answer</p>
       <div className="mb-6 flex flex-wrap items-center justify-between gap-3">
-        <h1 className="display text-3xl font-extrabold sm:text-4xl">Quiz</h1>
+        <h1 className="display text-[1.65rem] font-extrabold leading-tight sm:text-4xl">Quiz</h1>
         {isGuest && <GuestLanguageChip lang={lang} onChange={reopenPicker} />}
       </div>
 
@@ -123,7 +123,7 @@ function QuizInner() {
             <div className="min-w-0 flex-1">
               <p className="font-display text-lg font-extrabold">
                 Question {idx + 1} of {questions.length}
-                <span className="ml-2 text-base text-ink/50">{"star".repeat(scoreSoFar)}</span>
+                <span className="ml-2 inline-flex gap-0.5">{Array.from({length: scoreSoFar}).map((_,i)=><Icon key={i} name="star" className="h-4 w-4" />)}</span>
               </p>
               <div className="progress mt-1">
                 <div style={{ width: `${Math.round((idx / questions.length) * 100)}%` }} />
@@ -146,7 +146,7 @@ function QuizInner() {
                       picked ? (isAnswer ? "bg-green-500 text-white" : "bg-red-500 text-white")
                       : feedback && isAnswer ? "bg-green-200 text-green-900 ring-4 ring-green-400"
                       : "bg-white shadow ring-2 ring-ink/10 hover:ring-bleu/50"}`}>
-                    {opt}{feedback && isAnswer ? "check" : picked ? "x" : ""}
+                    {opt}{feedback && isAnswer ? <Icon name="check" /> : picked ? <Icon name="x" /> : ""}
                   </button>
                 );
               })}

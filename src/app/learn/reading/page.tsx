@@ -51,7 +51,7 @@ function ReadingInner() {
     <div className="mx-auto max-w-3xl py-12">
       <p className="eyebrow"><Icon name="book" /> Fun reading · {LANG_LABEL[lang].name}</p>
       <div className="mb-6 flex flex-wrap items-center justify-between gap-3">
-        <h1 className="display text-3xl font-extrabold sm:text-4xl">Reading <Icon name={LANG_LABEL[lang].flag} /></h1>
+        <h1 className="display text-[1.65rem] font-extrabold leading-tight sm:text-4xl">Reading <Icon name={LANG_LABEL[lang].flag} /></h1>
         {isGuest && <GuestLanguageChip lang={lang} onChange={reopenPicker} />}
       </div>
       <p className="mb-6 text-sm text-ink/50">
