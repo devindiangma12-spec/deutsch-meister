@@ -142,7 +142,7 @@ export default function Nav() {
                 <span className="flex h-8 w-8 items-center justify-center rounded-full bg-brand text-sm font-extrabold text-white">
                   {initial}
                 </span>
-                <span className="hidden max-w-[7rem] truncate text-sm font-bold sm:inline">{firstName}</span>
+                <span className="hidden max-w-[9rem] break-words text-sm font-bold leading-tight sm:inline">{firstName}</span>
                 <span className="menu-burger" data-open={menuOpen} aria-hidden="true">
                   <span /><span /><span />
                 </span>
@@ -151,7 +151,7 @@ export default function Nav() {
               {menuOpen && (
                 <div
                   role="menu"
-                  className="menu-sheet pop-origin absolute right-0 top-full z-50 mt-2.5 w-[min(92vw,20rem)] overflow-hidden rounded-3xl border border-ink/10 bg-white shadow-2xl"
+                  className="menu-sheet pop-origin absolute right-0 top-full z-50 mt-2.5 w-[min(94vw,22rem)] overflow-hidden rounded-3xl border border-ink/10 bg-white shadow-2xl"
                 >
                   {/* User header */}
                   <div className="flex items-center gap-3 bg-sky-50 px-4 py-3.5">
@@ -159,8 +159,8 @@ export default function Nav() {
                       {initial}
                     </span>
                     <div className="min-w-0">
-                      <p className="truncate font-extrabold leading-tight">{user.name}</p>
-                      <p className="text-xs text-ink/55">
+                      <p className="break-words font-extrabold leading-snug">{user.name}</p>
+                      <p className="text-[0.8rem] font-semibold leading-snug text-ink/55">
                         {choice
                           ? `Learning ${choice === "de" ? " German" : " French"} — your main language`
                           : "Pick your main language to start"}
@@ -168,13 +168,15 @@ export default function Nav() {
                     </div>
                   </div>
 
-                  <div className="max-h-[70vh] overflow-y-auto px-3 py-2">
+                  <div className="max-h-[75dvh] overflow-y-auto px-3 py-2">
                     {groups.map((g) => (
                       <div key={g.title} className="mb-1">
                         <p className="px-1 pb-1.5 pt-2.5 text-[0.65rem] font-extrabold uppercase tracking-[0.14em] text-ink/35">
                           {g.title}
                         </p>
-                        <div className="grid grid-cols-2 gap-1.5">
+                        {/* Serial order, one item per row: full label +
+                            description always visible, never clipped. */}
+                        <div className="flex flex-col gap-1">
                           {g.items.map((it) => {
                             const active = isActive(it.href);
                             return (
@@ -184,15 +186,20 @@ export default function Nav() {
                                 role="menuitem"
                                 aria-current={active ? "page" : undefined}
                                 title={it.sub}
-                                className={`flex items-center gap-2.5 rounded-2xl px-3 py-2.5 transition-colors ${
+                                className={`flex min-h-[52px] items-center gap-3 rounded-2xl px-3 py-2 transition-colors ${
                                   active ? "bg-brand/[0.08] ring-1 ring-brand/25" : "bg-paper/70 hover:bg-paper"
                                 }`}
                               >
                                 <span className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-xl text-base ${it.tint}`}>
                                   <Icon name={it.icon} className="h-6 w-6" />
                                 </span>
-                                <span className={`min-w-0 truncate text-sm font-bold leading-tight ${active ? "text-brand" : ""}`}>
-                                  {it.label}
+                                <span className="min-w-0 flex-1">
+                                  <span className={`block break-words text-[0.95rem] font-extrabold leading-snug ${active ? "text-brand" : ""}`}>
+                                    {it.label}
+                                  </span>
+                                  <span className="block break-words text-[0.8rem] font-semibold leading-snug text-ink/50">
+                                    {it.sub}
+                                  </span>
                                 </span>
                               </Link>
                             );

@@ -2,6 +2,7 @@ import { NextResponse } from "next/server";
 import { connectDb, LessonProgress, awardXp } from "@/lib/db";
 import { currentUser } from "@/lib/auth";
 import { serialLessons, lessonReviewItems, type LangCode } from "@/lib/content";
+import { activitiesFor } from "@/lib/activities";
 import { seedSpacedItems } from "@/lib/review";
 
 /** GET /api/lessons?lang=de — locked serial path: Pre-A1 on-ramp, then
@@ -21,8 +22,9 @@ export async function GET(req: Request) {
  * POST { slug|lessonId, score?, total? } — mark complete (+20 XP lesson,
  * +10 XP activity, once each). PASS GATE (Dev, 2026-12-25), enforced
  * server-side too, not just in the UI:
- * - An activity clears only with score === total (every question ended
- *   correct; wrong answers were retried and fixed — no skipping).
+ * - An activity clears only with score === total (every non-skipped
+ *   question correct; skipped ones leave this lesson for a later one,
+ *   total + skipped = real round count, at most half skipped).
  * - A lesson clears only after its own 24-question activity is cleared,
  *   and only in serial order (every earlier lesson already cleared).
  * - A bonus activity unlocks only after the lesson it sits behind.
@@ -55,8 +57,16 @@ export async function POST(req: Request) {
             locked: true, bossFailed: true, score, total,
           }, { status: 403 });
         }
-      } else if (!(typeof total === "number" && total > 0 && score === total)) {
-        return locked("Pass rule: every question must end correct. Retry the wrong ones until they are right, then finish.");
+      } else {
+        const skipped = typeof body.skipped === "number" ? body.skipped : 0;
+        const expected = String(slug).endsWith(":act:lesson") ? 24
+          : activitiesFor(lang).find((a) => a.id === slug)?.rounds.length;
+        if (!(typeof total === "number" && total > 0 && score === total
+          && Number.isInteger(skipped) && skipped >= 0
+          && (expected === undefined || (total + skipped === expected
+            && skipped <= Math.floor(expected / 2))))) {
+          return locked("Pass rule: every question you did not skip must end correct (at most half may be skipped). Retry or skip the wrong ones, then finish.");
+        }
       }
       if (String(slug).endsWith(":act:lesson")) {
         // Lesson activity: its lesson must be the current one (or done).

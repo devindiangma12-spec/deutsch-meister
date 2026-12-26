@@ -109,7 +109,7 @@ function SpeakingInner() {
     trySuggest: " Almost! Try one of the suggestions below — or say it your own way.",
     localNext: "Do the same conversation out loud once more, a little faster.",
     scriptedNext: "Try the same conversation speaking only — no typing.",
-    typeInstead: "⌨ Type instead of speaking", hideType: "⌨ Hide typing",
+    typeInstead: "Type instead of speaking", hideType: "Hide typing",
     history: "View conversation", send: "Send",
     micDenied: " Microphone blocked. Allow the microphone in your browser (lock icon at the top), then hold the button again. Or type below.",
     micNone: " No microphone found. Plug one in — or type below.",

@@ -15,15 +15,15 @@ const FEATURES = [
   },
   {
     icon: "fox", tint: "bg-red-100", title: "Talk with Pip, out loud",
-    text: "Hold the mic and have a real voice conversation in German or French. Pip listens, understands you, and answers by voice — A1 to C2.",
+    text: "Hold the mic and hold a real voice conversation in German or French. Pip listens, understands you, and replies by voice, at your level from A1 to C2.",
   },
   {
     icon: "chat", tint: "bg-bleu-soft", title: "Book form + real speech",
     text: "Every dialogue shows the correct form and how natives actually say it, labelled formal, casual or slang — with the English meaning beside it.",
   },
   {
-    icon: "game", tint: "bg-grape-soft", title: "Fun activities with tricks",
-    text: "98 bonus games per language woven into the path, each opening with a loophole trick that makes the hard part suddenly easy.",
+    icon: "game", tint: "bg-grape-soft", title: "Practice that sticks",
+    text: "98 bonus games per language woven into the path, plus pattern questions that change slightly every time — so you learn to apply the language, not copy it.",
   },
   {
     icon: "cards", tint: "bg-mint-soft", title: "Smart flashcards",
@@ -50,7 +50,7 @@ export default async function Home() {
       <section className="relative overflow-hidden py-14 text-center sm:py-20">
 
         <div className="relative mb-3 flex justify-center">
-          <Mascot size={168} mood="happy" message="Hi! I'm Pip, your learning buddy " />
+          <Mascot size={168} mood="happy" message="Hi! I'm Pip, your learning buddy" />
         </div>
         <p className="eyebrow relative"><Icon name="flag-de" /> German · <Icon name="flag-fr" /> French · taught in English</p>
         <h1 className="display relative mx-auto mt-5 max-w-3xl text-[2rem] leading-[1.08] sm:text-6xl">
@@ -58,9 +58,9 @@ export default async function Home() {
           <span className="grad-text">one honest lesson</span> at a time.
         </h1>
         <p className="lede relative mx-auto mt-6 max-w-2xl">
-          A complete serial A1 to C2 course with a talking fox, clear computer
-          voices you can slow down, fun games and progress saved to your account. Every number
-          below comes from the real course data — not marketing.
+          A complete Pre-A1 to C2 course in German or French: serial lessons
+          taught through English, speaking practice with Pip, smart review,
+          and progress saved to your account.
         </p>
         <div className="relative mx-auto mt-9 flex max-w-sm flex-col justify-center gap-3 sm:max-w-none sm:flex-row sm:flex-wrap">
           <Link href="/register" className="btn-primary !px-8 !py-3.5 !text-lg"><Icon name="play" /> Start learning free</Link>
@@ -124,8 +124,8 @@ export default async function Home() {
         <div className="text-center">
           <h2 className="section-title mt-4">Built to keep you going</h2>
           <p className="lede mx-auto mt-3 max-w-xl">
-            No boredom, no jumping around, no fake numbers — just a clear path
-            and a fox who celebrates every step.
+            A clear serial path, real spoken language beside the book form,
+            and review timed to your memory — designed to keep you going.
           </p>
         </div>
         <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-2">

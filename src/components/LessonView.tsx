@@ -233,7 +233,7 @@ export default function LessonView({ lesson, lang, activity, cleared, onCleared 
           <p className="mt-1.5 text-base font-semibold text-ink/60">
             {lesson.kind === "boss"
               ? "Mixed questions from everything you learned. First try counts. Fail? Quick repair round, then new questions. Pip cheers for you! "
-              : "24 easy questions, one at a time. Wrong? Try again until it is right. Pip helps you! "}
+              : "24 easy questions, one at a time. Right answer? Next question comes by itself. Wrong? Try again, or skip — Pip asks it again in another lesson!"}
           </p>
           <div className="mt-4">
             {activity ? (
@@ -248,7 +248,7 @@ export default function LessonView({ lesson, lang, activity, cleared, onCleared 
             ? " Cleared — the next circle is unlocked! "
             : lesson.kind === "boss"
               ? " Beat the Boss (80% first-try) to unlock the next circle."
-              : " Finish the game with every question right to unlock the next circle."}
+              : " Finish the game to unlock the next circle. Skipped questions come back in another lesson."}
         </div>
       </div>
     );
@@ -422,8 +422,9 @@ export default function LessonView({ lesson, lang, activity, cleared, onCleared 
     <p className="font-display text-2xl font-extrabold"><Icon name="game" /> Now play the game!</p>
     <p className="mt-1.5 text-base font-semibold text-ink/60">
       24 easy questions. Speaking, listening, word games.
-      One question at a time. Wrong? Try again until it is right —
-      that is how you clear the lesson. Pip helps you! <Icon name="fox" /> 
+      One question at a time. Right answer? The next question comes by
+      itself. Wrong? Try again, or skip — Pip asks it again in another
+      lesson. Pip helps you! <Icon name="fox" />
     </p>
     <div className="mt-4">
       {activity ? (
@@ -435,8 +436,8 @@ export default function LessonView({ lesson, lang, activity, cleared, onCleared 
   </div>
   <div className={`mt-5 rounded-3xl px-5 py-4 text-center font-bold ${cleared || lesson.completed ? "bg-emerald-50 text-emerald-900" : "bg-amber-50 text-amber-900"}`}>
     {cleared || lesson.completed
-      ? " Lesson cleared — every question right. The next circle is unlocked! "
-      : " Pass rule: finish the game above with every question right. Wrong answers must be retried and fixed — then this lesson clears and the next circle unlocks. No skipping!"}
+      ? " Lesson cleared! The next circle is unlocked! "
+      : " Pass rule: finish the game above. Wrong? Try again, or skip — skipped questions are asked again in another lesson. Then this lesson clears and the next circle unlocks."}
   </div>
 
     </div>

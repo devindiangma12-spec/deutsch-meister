@@ -40,6 +40,10 @@ export type Attempt = {
   ok: boolean;
   lessonOrder: number;      // serial index of the lesson being played
   isReview?: boolean;
+  /** Skip rule (Dev, 2026-12-27): user skipped this question — it is
+   *  removed for this lesson and asked again in a later lesson via
+   *  this same review queue (due next lesson, varied form). */
+  skipped?: boolean;
 };
 
 /** One item = one target word/sentence, however it was asked. */
@@ -55,7 +59,7 @@ export function itemKeyFor(targetText: string): string {
 export function applyAttempt(item: ReviewItem | null, a: Attempt): ReviewItem | null {
   const key = itemKeyFor(a.targetText);
   if (!key) return item;
-  if (!a.ok) {
+  if (!a.ok || a.skipped) { // wrong or skipped → returns in a later lesson
     // Same lesson, same round retried: count the mistake once per lesson.
     if (item && item.lastMistakeLessonOrder === a.lessonOrder && !item.retired) {
       return { ...item, formUsed: a.form, english: item.english ?? a.english };
@@ -170,7 +174,7 @@ export function buildReviewRound(
     if (form === "type") {
       return { kind: "type", form, ...meta,
         instruction: `${REVIEW_LABEL} Type this word in ${langName}.`,
-        prompt: `⌨ “${item.english ?? item.targetText}”`, answer: item.targetText,
+        prompt: `“${item.english ?? item.targetText}”`, answer: item.targetText,
         why: item.english ? `“${item.english}” is “${item.targetText}”.` : undefined };
     }
     if (form === "order") {

@@ -84,7 +84,7 @@ function ActivityInner() {
       ) : (
         <div className="card mt-6">
           <p className="mb-4 rounded-2xl bg-amber-50 px-4 py-3 font-bold text-amber-900">
-            <Icon name="lock" /> Pass rule: every question must end right. Wrong? Try again until it is right — then you clear it!
+            <Icon name="lock" /> Pass rule: right answers move on by themselves. Wrong? Try again, or skip — Pip asks it again in another lesson.
           </p>
           <ActivityGame activity={activity} lang={actLang}
             onDone={() => { setCleared(true); load(); }} />

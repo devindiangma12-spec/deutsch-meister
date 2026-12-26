@@ -17,9 +17,12 @@ import { SlowReplay } from "@/components/TtsSpeedToggle";
  * sentence (spoken + written), its meaning, what was wrong in simple
  * words, and a Try again button. Big tap targets, "Help me" hints,
  * stars, no punishment — made to teach children the easiest way.
- * PASS GATE (Dev, 2026-12-25): a wrong answer has NO Next button — the
- * learner must Try again and get it right before moving on. The activity
- * (and its lesson) clears only when every question ends correct.
+ * PASS GATE (Dev, 2026-12-25; updated 2026-12-27): a RIGHT answer
+ * auto-advances to the next question after brief feedback. A WRONG
+ * answer shows BOTH "Try again" and "Skip". Skip removes that
+ * question for this lesson and queues the item to be asked again in
+ * a later lesson (mistake-review). The lesson clears when every
+ * non-skipped question ends correct; at most half may be skipped.
  * MISTAKE REVIEW (Dev, 2026-12-25): every round's first wrong/right is
  * recorded per item (POST /api/mistakes; guests: localStorage, same
  * logic). A mistaked item returns 1–2 times in a later, different
@@ -58,6 +61,12 @@ export default function ActivityGame({
   const round: Round | undefined = rounds[roundIdx];
   const total = rounds.length;
   const recorded = useRef<Set<string>>(new Set());
+  // Skip rule (Dev, 2026-12-27): skipped questions leave this lesson,
+  // return in a later one; cap at half so a lesson can't be skipped whole.
+  const [skipped, setSkipped] = useState(0);
+  const skippedRef = useRef(0);
+  const scoreRef = useRef(0);
+  const maxSkip = Math.floor(total / 2);
 
   // Guest mistake-review: no server injection happened (no  rounds and
   // this is a lesson game), so inject due localStorage items the same
@@ -71,12 +80,12 @@ export default function ActivityGame({
   }, [activity.id]);
 
   /** Record one item attempt once per round (first wrong, first right). */
-  function recordItem(targetText: string, english: string | undefined, form: ReviewForm, ok: boolean, isReview = false) {
+  function recordItem(targetText: string, english: string | undefined, form: ReviewForm, ok: boolean, isReview = false, skippedItem = false) {
     if (activity.lessonOrder === undefined || !targetText) return;
-    const dedupe = `${roundIdx}:${itemKeyFor(targetText)}:${ok}`;
+    const dedupe = `${roundIdx}:${itemKeyFor(targetText)}:${ok}:${skippedItem}`;
     if (recorded.current.has(dedupe)) return;
     recorded.current.add(dedupe);
-    const attempt: Attempt = { targetText, english, form, ok, lessonOrder: activity.lessonOrder, isReview };
+    const attempt: Attempt = { targetText, english, form, ok, lessonOrder: activity.lessonOrder, isReview, skipped: skippedItem };
     fetch("/api/mistakes", {
       method: "POST", headers: { "Content-Type": "application/json" }, keepalive: true,
       body: JSON.stringify({ lang, lessonSlug: activity.lessonSlug, ...attempt }),
@@ -102,7 +111,8 @@ export default function ActivityGame({
     }
     if (ok && !scoredRounds.current.has(roundIdx)) {
       scoredRounds.current.add(roundIdx);
-      setScore((s) => s + 1);
+      scoreRef.current += 1;
+      setScore(scoreRef.current);
     }
     setFeedback({ ok, ...detail });
     if (detail.correctText) speak(detail.correctText);
@@ -127,12 +137,39 @@ export default function ActivityGame({
       if (!activity.completed) {
         await fetch("/api/lessons", {
           method: "POST", headers: { "Content-Type": "application/json" },
-          // Server checks the pass gate: score must equal total.
-          body: JSON.stringify({ slug: activity.id, score, total }),
+          // Pass gate: every non-skipped question correct. Skipped
+          // questions are removed from this lesson (server validates
+          // score + skipped against the real round count, cap half).
+          body: JSON.stringify({ slug: activity.id, score: scoreRef.current,
+            total: total - skippedRef.current, skipped: skippedRef.current }),
         }).catch(() => {});
       }
       onDone(activity.id);
     } else setRoundIdx(roundIdx + 1);
+  }
+  const nextRef = useRef(next);
+  nextRef.current = next;
+
+  // Right answer → brief feedback, then AUTOMATICALLY next question
+  // (Dev, 2026-12-27). No Next tap needed.
+  useEffect(() => {
+    if (!feedback?.ok || finished) return;
+    const t = setTimeout(() => nextRef.current(), 1600);
+    return () => clearTimeout(t);
+  }, [feedback, finished]);
+
+  /** Skip (Dev, 2026-12-27): remove this question for this lesson;
+   *  the item is queued to be asked again in a later lesson. */
+  function skip(pairItems?: { targetText: string; english: string }[]) {
+    if (isBoss || skippedRef.current >= maxSkip) return;
+    if (pairItems?.length) {
+      pairItems.forEach((it) => recordItem(it.targetText, it.english, "choice", false, !!round?.review, true));
+    } else if (round?.targetText && round.form) {
+      recordItem(round.targetText, round.english, round.form, false, !!round.review, true);
+    }
+    skippedRef.current += 1;
+    setSkipped(skippedRef.current);
+    nextRef.current();
   }
 
   async function retryBoss() {
@@ -145,6 +182,8 @@ export default function ActivityGame({
     firstTry.current = new Map();
     recorded.current = new Set();
     scoredRounds.current = new Set();
+    skippedRef.current = 0; scoreRef.current = 0;
+    setSkipped(0);
     setFirstScore(0); setScore(0); setRoundIdx(0);
     setFinished(false); setBossFailed(false); setFeedback(null);
   }
@@ -162,7 +201,7 @@ export default function ActivityGame({
         <div className="min-w-0 flex-1">
           <p className="font-display text-lg font-extrabold leading-tight">
             {finished ? (bossFailed ? " Boss not beaten — yet!" : " Finished!")
-              : `${isBoss ? " Boss · " : ""}Question ${roundIdx + 1} of ${total}${isBoss ? ` · <Icon name="star" /> ${firstScore} first-try` : ""}`}
+              : `${isBoss ? "Boss · " : ""}Question ${roundIdx + 1} of ${total}${isBoss ? ` · ${firstScore} first-try` : ""}`}
           </p>
           <p className="text-sm font-bold text-ink/50" aria-label={`${score} stars`}>
             {Array.from({length: Math.max(1, Math.min(score,10))}).map((_,i)=><Icon key={i} name="star" className="h-4 w-4" />)}{score > 10 ? ` ×${score}` : ""}
@@ -210,10 +249,11 @@ export default function ActivityGame({
           <p className="flex justify-center gap-1" aria-hidden="true">{Array.from({length: Math.max(1, starCount)}).map((_,i)=><Icon key={i} name="star" className="h-9 w-9" />)}</p>
           <p className="font-display mt-2 text-2xl font-extrabold text-emerald-900">
             {isBoss ? ` Boss beaten! ${firstScore} of ${total} first-try `
-              : `All ${total} right — cleared! `}
+              : `All ${total - skipped} right — cleared! `}
           </p>
           <p className="mt-1 font-bold text-emerald-800">
             {activity.completed ? "Great practice again!" : isBoss ? "+10 XP Next circle unlocked!" : "+10 XP "} Pip is proud of you.
+            {skipped > 0 && ` ${skipped} skipped — Pip will ask ${skipped === 1 ? "it" : "them"} again in another lesson.`}
           </p>
         </div>
         )
@@ -231,7 +271,8 @@ export default function ActivityGame({
             <Icon name="point" /> {round.instruction}
           </p>
           <RoundPlayer key={`${roundIdx}-${attempt}`} round={round} lang={lang}
-            speak={speak} answer={answer} locked={!!feedback} recordItem={recordItem} />
+            speak={speak} answer={answer} locked={!!feedback} recordItem={recordItem}
+            onSkip={isBoss ? undefined : skip} canSkip={skipped < maxSkip} />
         </>
       ) : null}
 
@@ -265,17 +306,31 @@ export default function ActivityGame({
             {!feedback.ok && !isBoss ? (
               <>
                 <p className="mb-2.5 text-center font-bold text-red-800">
-                  Fix this one first — then you can go ahead. You can do it! <Icon name="muscle" /> 
+                  Try again — or skip it, and Pip will ask it again in another lesson. <Icon name="muscle" />
                 </p>
-                <button className="btn-primary min-h-[60px] w-full text-xl"
-                  onClick={() => { setFeedback(null); setAttempt((a) => a + 1); }}>
-                  ↩ Try again
-                </button>
+                <div className="grid grid-cols-2 gap-2.5">
+                  <button className="btn-primary min-h-[60px] text-xl"
+                    onClick={() => { setFeedback(null); setAttempt((a) => a + 1); }}>
+                    ↩ Try again
+                  </button>
+                  <button className="btn-ghost min-h-[60px] text-xl disabled:opacity-40"
+                    disabled={skipped >= maxSkip} onClick={() => skip()}>
+                    Skip →
+                  </button>
+                </div>
+                {skipped >= maxSkip && (
+                  <p className="mt-2 text-center text-sm font-bold text-red-800">
+                    No more skips in this lesson — try this one, Pip helps you!
+                  </p>
+                )}
               </>
+            ) : feedback.ok ? (
+              <p className="text-center font-display text-lg font-extrabold text-emerald-800" aria-live="polite">
+                {roundIdx + 1 >= total ? "Finishing…" : "Next question coming…"}
+              </p>
             ) : (
               <button className="btn-primary min-h-[60px] w-full text-xl" onClick={next}>
-                {roundIdx + 1 >= total ? (isBoss ? "See my Boss result " : "Finish ")
-                  : !feedback.ok ? "Got it — next question " : "Next "}
+                {roundIdx + 1 >= total ? "See my Boss result " : "Got it — next question "}
               </button>
             )}
           </div>
@@ -302,15 +357,17 @@ function HelpButton({ hint, onHelp }: { hint: string; onHelp?: () => void }) {
   );
 }
 
-function RoundPlayer({ round, lang, speak, answer, locked, recordItem }: {
+function RoundPlayer({ round, lang, speak, answer, locked, recordItem, onSkip, canSkip }: {
   round: Round; lang: "de" | "fr";
   speak: (t?: string, slow?: boolean) => void;
   answer: (ok: boolean, d?: AnswerDetail) => void; locked: boolean;
   recordItem: (targetText: string, english: string | undefined, form: ReviewForm, ok: boolean) => void;
+  onSkip?: (pairItems?: { targetText: string; english: string }[]) => void;
+  canSkip?: boolean;
 }) {
   if (round.kind === "choice") return <ChoiceRound round={round} speak={speak} answer={answer} locked={locked} />;
-  if (round.kind === "match") return <MatchRound round={round} answer={answer} recordItem={recordItem} />;
-  if (round.kind === "flip") return <FlipRound round={round} answer={answer} recordItem={recordItem} />;
+  if (round.kind === "match") return <MatchRound round={round} answer={answer} recordItem={recordItem} onSkip={onSkip} canSkip={canSkip} />;
+  if (round.kind === "flip") return <FlipRound round={round} answer={answer} recordItem={recordItem} onSkip={onSkip} canSkip={canSkip} />;
   if (round.kind === "speak") return <SpeakRound round={round} lang={lang} speak={speak} answer={answer} locked={locked} />;
   if (round.kind === "type") return <TypeRound round={round} answer={answer} locked={locked} />;
   return <OrderRound round={round} speak={speak} answer={answer} locked={locked} />;
@@ -368,7 +425,7 @@ function ChoiceRound({ round, speak, answer, locked }: any) {
   );
 }
 
-function MatchRound({ round, answer, recordItem }: any) {
+function MatchRound({ round, answer, recordItem, onSkip, canSkip }: any) {
   // Pairs are stored [target, english]; reversed shows meaning first.
   const leftOf = (p: any) => (round.reversed ? p[1] : p[0]);
   const rightOf = (p: any) => (round.reversed ? p[0] : p[1]);
@@ -429,6 +486,15 @@ function MatchRound({ round, answer, recordItem }: any) {
           ))}
         </div>
       </div>
+      {onSkip && mistakes.current > 0 && (
+        <p className="mt-4 text-center">
+          <button className="btn-ghost min-h-[56px] px-6 text-lg disabled:opacity-40" disabled={!canSkip}
+            onClick={() => onSkip((round.pairItems ?? []).filter((_: any, i: number) =>
+              !donePairs.has(rightOf(round.pairs[i]))))}>
+            Skip this one → Pip asks again in another lesson
+          </button>
+        </p>
+      )}
       <HelpButton hint="Look! Pip shows you one pair. Tap those two!"
         onHelp={() => {
           const open = round.pairs.find((p: any) => !donePairs.has(rightOf(p)));
@@ -438,7 +504,7 @@ function MatchRound({ round, answer, recordItem }: any) {
   );
 }
 
-function FlipRound({ round, answer, recordItem }: any) {
+function FlipRound({ round, answer, recordItem, onSkip, canSkip }: any) {
   const cards = useMemo(() => {
     const all = round.pairs.flatMap((p: any, i: number) => [
       { id: `a${i}`, text: p[0], pair: i }, { id: `b${i}`, text: p[1], pair: i },
@@ -482,11 +548,19 @@ function FlipRound({ round, answer, recordItem }: any) {
                 matched.has(c.pair) ? "bg-green-100 text-green-800 ring-2 ring-green-300"
                 : faceUp ? "bg-brand text-white"
                 : "bg-brand text-2xl text-white hover:brightness-110"}`}>
-              {faceUp ? c.text : "fox"}
+              {faceUp ? c.text : <Icon name="fox" className="mx-auto h-8 w-8" />}
             </button>
           );
         })}
       </div>
+      {onSkip && mistakes.current > 0 && (
+        <p className="mt-4 text-center">
+          <button className="btn-ghost min-h-[56px] px-6 text-lg disabled:opacity-40" disabled={!canSkip}
+            onClick={() => onSkip((round.pairItems ?? []).filter((_: any, i: number) => !matched.has(i)))}>
+            Skip this one → Pip asks again in another lesson
+          </button>
+        </p>
+      )}
       <HelpButton hint="Say the word and its meaning out loud every time you flip a card. Your ears help your memory!" />
     </div>
   );

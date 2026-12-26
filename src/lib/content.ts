@@ -396,14 +396,78 @@ export function contentCounts() {
 }
 
 /**
- * Serial gating for flashcards + quiz (Dev, 2026-12-25): only material
- * from lessons already reached in the ONE main language. A brand-new
+ * SERIAL RULE (Dev, 2026-12-27): questions/tasks may only ask from
+ * things actually TAUGHT in that lesson or earlier lessons — never
+ * words/grammar from lessons ahead. A card counts as taught only when
+ * its word(s) really appear in taught material (Pre-A1 examples up to
+ * that on-ramp lesson; unit dialogue/spoken forms, examples, grammar
+ * examples, exercises and practice of units up to the current one —
+ * a core lesson page teaches its whole unit before the game).
+ * This replaces the old proportional level-share pool, which could
+ * ask words no lesson had shown yet.
+ */
+const taughtCache = new Map<string, { words: Card[]; chunks: Card[]; lines: { target: string; english: string }[] }>();
+const normTokens = (s: string): string[] =>
+  s.toLowerCase().replace(/[^\p{L}\p{N}'’-]+/gu, " ").split(/[\s'’]+/).filter(Boolean);
+const ARTICLES = new Set(["der", "die", "das", "le", "la", "les", "l"]);
+export function taughtCards(lang: LangCode, unitIdx: number, preIdx = 5) {
+  const key = `${lang}:${unitIdx}:${unitIdx < 0 ? preIdx : ""}`;
+  const hit = taughtCache.get(key);
+  if (hit) return hit;
+  const { preA1, units } = curriculumFor(lang);
+  const texts: string[] = [];
+  const lines: { target: string; english: string }[] = [];
+  const addLine = (target: any, english: any) => {
+    if (target) texts.push(String(target));
+    if (target && english) lines.push({ target: String(target), english: String(english) });
+  };
+  const preUpTo = unitIdx < 0 ? Math.min(preIdx, (preA1 ?? []).length - 1) : (preA1 ?? []).length - 1;
+  (preA1 ?? []).slice(0, preUpTo + 1).forEach((l: any) =>
+    (l.examples ?? []).forEach((e: any) => addLine(e.target || e.german || e.french, e.english)));
+  (units ?? []).slice(0, unitIdx + 1).forEach((u: any) => {
+    (u.dialogue ?? []).forEach((d: any) => { addLine(d.target, d.english); if (d.spoken) texts.push(String(d.spoken)); });
+    (u.examples ?? []).forEach((e: any) => addLine(e.target || e.german || e.french, e.english));
+    (u.grammar?.examples ?? []).forEach((e: any) => addLine(e.target, e.english));
+    (u.exercises ?? []).forEach((e: any) => texts.push([e.prompt, e.answer, ...(e.options ?? [])].join(" ")));
+    (u.practice ?? []).forEach((p: any) => texts.push([p.prompt, p.answer].join(" ")));
+  });
+  const taught = new Set<string>();
+  texts.forEach((t) => normTokens(t).forEach((tok) => taught.add(tok)));
+  const isTaught = (word: string) => {
+    const bare = normTokens(word).filter((t) => !ARTICLES.has(t));
+    return bare.length > 0 && bare.every((t) => taught.has(t));
+  };
+  const cards = cardsFor(lang);
+  let words = cards.filter((c) => c.kind === "word" && isTaught(c.word));
+  const chunks = cards.filter((c) => c.kind === "chunk" && isTaught(c.word));
+  // Very early lessons teach few dictionary words: the taught example
+  // lines themselves become askable items (they were shown + translated
+  // on the lesson page), so the game never needs untaught filler.
+  if (words.length < 14) {
+    const seen = new Set(words.map((w) => w.word.toLowerCase()));
+    const extra: Card[] = [];
+    for (const l of lines) {
+      const w = l.target.replace(/[.!?]+$/, "");
+      if (seen.has(w.toLowerCase())) continue;
+      seen.add(w.toLowerCase());
+      extra.push({ slug: `${lang}:taught:${extra.length}`, language: lang, word: w, spoken: w,
+        english: l.english, example: "", level: "A1", theme: "This lesson",
+        register: "neutral", examSafe: true, kind: "word" });
+      if (words.length + extra.length >= 20) break;
+    }
+    words = [...words, ...extra];
+  }
+  const out = { words, chunks, lines };
+  taughtCache.set(key, out);
+  return out;
+}
+
+/**
+ * Serial gating for flashcards + quiz (Dev, 2026-12-25; tightened
+ * 2026-12-27): only material actually taught in lessons already
+ * reached in the ONE main language (see taughtCards). A brand-new
  * learner (no lesson finished yet) gets nothing — "Finish your first
- * lesson first" — never A2 words they have not been taught.
- * The unlocked share follows the same serial rule as lesson activities:
- * Pre-A1 = first 60 A1 words; A1 unit k = first (k+1)/8 of A1;
- * A2 unit k = all A1 + first (k-7)/8 of A2. B1+ cards never unlock
- * until B1 lessons exist. Chunks unlock by the same share.
+ * lesson first" — never words they have not been taught.
  */
 export function reachedPool(lang: LangCode, doneSlugs: Set<string>) {
   const lessons = serialLessons(lang);
@@ -414,19 +478,12 @@ export function reachedPool(lang: LangCode, doneSlugs: Set<string>) {
   const unitIdx = !next ? 47 : next.kind === "pre" || next.bossScope === "pre" ? -1
     : typeof next.unitIndex === "number" ? next.unitIndex
     : Number(String(next.slug).match(/:u(\d+):/)?.[1] ?? 1) - 1;
-  const share = <T,>(pools: T[][]): T[] => {
-    if (locked) return [];
-    if (unitIdx < 0) return pools[0].slice(0, 60);
-    const lvl = Math.min(5, Math.floor(unitIdx / 8));
-    const out: T[] = pools.slice(0, lvl).flat();
-    const cur = pools[lvl];
-    const n = Math.ceil((cur.length * (unitIdx - lvl * 8 + 1)) / 8);
-    return [...out, ...cur.slice(0, lvl === 0 ? Math.max(40, n) : n)];
-  };
-  const LEVELS = ["A1", "A2", "B1", "B2", "C1", "C2"];
   const cards = cardsFor(lang);
-  const words = share(LEVELS.map((l) => cards.filter((c) => c.kind === "word" && c.level === l)));
-  const chunks = share(LEVELS.map((l) => cards.filter((c) => c.kind === "chunk" && c.level === l)));
+  // Taught-only pool: Pre-A1 progress counts the on-ramp lessons done.
+  const taught = locked ? { words: [] as Card[], chunks: [] as Card[] }
+    : taughtCards(lang, unitIdx, Math.max(0, contiguous - 1));
+  const words = taught.words;
+  const chunks = taught.chunks;
   const unlocked = [...words, ...chunks];
   return {
     locked,

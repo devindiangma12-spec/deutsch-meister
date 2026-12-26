@@ -48,6 +48,7 @@ export async function POST(req: Request) {
     ok: !!body.ok,
     lessonOrder: Number(body.lessonOrder),
     isReview: !!body.isReview,
+    skipped: !!body.skipped,
   };
   if (!attempt.targetText || !Number.isFinite(attempt.lessonOrder) || attempt.lessonOrder < 0) {
     return NextResponse.json({ error: "targetText and lessonOrder required." }, { status: 400 });
