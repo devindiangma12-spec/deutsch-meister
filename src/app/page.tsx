@@ -1,12 +1,8 @@
 import Link from "next/link";
 import Icon from "@/components/Icon";
-import { redirect } from "next/navigation";
-import { contentCounts } from "@/lib/content";
-import { currentUser } from "@/lib/auth";
 import Mascot from "@/components/Mascot";
 import CountUp from "@/components/CountUp";
 
-export const dynamic = "force-dynamic";
 
 const FEATURES = [
   {
@@ -29,14 +25,15 @@ const FEATURES = [
   },
 ];
 
-export default async function Home() {
-  // Landing page is PRE-login only. Logged-in users go straight to their
-  // own ID/dashboard (or the one-time language choice first).
-  const user = await currentUser();
-  if (user) redirect(user.languageChoice ? "/dashboard" : "/choose-language");
-  const counts = contentCounts();
-  const deCards = counts.de.cards, frCards = counts.fr.cards;
-  const deLessons = counts.de.lessons, frLessons = counts.fr.lessons;
+// Static landing (CDN-cached): logged-in redirect happens in
+// middleware.ts at the edge. Counts are constants so this page never
+// imports the multi-MB content bundle just to print two numbers
+// (that import made cold first hits take ~21s, 2026-12-28).
+// Update when content totals change (contentCounts() in lib/content).
+const deCards = 7920, frCards = 7736;
+const deLessons = 637, frLessons = 637;
+
+export default function Home() {
 
   return (
     <div>

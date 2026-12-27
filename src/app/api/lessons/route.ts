@@ -57,7 +57,7 @@ export async function GET(req: Request) {
     return NextResponse.json({
       lessons: all.map((l) => slimLesson(l, done)),
       nextLesson: next?.slug ?? null, languageChoice,
-    });
+    }, user ? undefined : { headers: { "Cache-Control": "private, max-age=300, stale-while-revalidate=3600" } });
   }
   const lessons = all.map((l) => ({ ...l, id: l.slug, completed: done.has(l.slug) }));
   return NextResponse.json({ lessons, nextLesson: next?.slug ?? null, languageChoice });

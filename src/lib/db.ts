@@ -36,7 +36,16 @@ export async function connectDb(): Promise<typeof mongoose> {
       // request path. Indexes are built once per process in the
       // background below (existing production indexes already exist;
       // new ones appear shortly after the first cold start).
-      await mongoose.connect(uri, { autoIndex: false, maxPoolSize: 10, serverSelectionTimeoutMS: 10000 });
+      await mongoose.connect(uri, {
+        autoIndex: false,
+        maxPoolSize: 5,
+        minPoolSize: 1, // keep one socket warm between requests
+        serverSelectionTimeoutMS: 8000,
+        connectTimeoutMS: 10000,
+        // Atlas SRV + IPv6-first DNS can stall cold connects for many
+        // seconds on serverless; IPv4-only avoids that stall.
+        family: 4,
+      });
       if (!global.__dmDbInit) {
         // Index migration + fresh-DB seeding run ONCE per process in the
         // background — normal requests never wait for them (they added

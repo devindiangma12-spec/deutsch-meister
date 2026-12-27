@@ -51,5 +51,6 @@ export async function GET(req: Request) {
     unitIndex: a.unitIndex, lessonSlug: a.lessonSlug,
     completed: done.has(a.id),
   }));
-  return NextResponse.json({ activities, count: activities.length });
+  return NextResponse.json({ activities, count: activities.length },
+    user ? undefined : { headers: { "Cache-Control": "private, max-age=300, stale-while-revalidate=3600" } });
 }
