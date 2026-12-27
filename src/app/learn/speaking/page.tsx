@@ -38,6 +38,42 @@ function norm(s: string) {
     .replace(/[^a-z0-9' ]/g, " ").replace(/\s+/g, " ").trim();}
 const TTS_RATE: Record<CefrLevel, number> = { A1: 0.8, A2: 0.88, B1: 0.95, B2: 1.0, C1: 1.05, C2: 1.1 };
 
+/** Shadowing must start with a sentence to repeat — never an empty card
+ *  waiting for the first AI reply (live-test bug, 2026-12-28). Simple,
+ *  level-appropriate, taught-style sentences; rotated each round. */
+const SHADOW_OPENERS: Record<string, Record<CefrLevel, string[]>> = {
+  de: {
+    A1: ["Ich heiße Dev und ich komme aus Nepal.", "Ich wohne in Indien und lerne Deutsch.", "Heute ist ein guter Tag."],
+    A2: ["Gestern habe ich mit meinen Freunden Fußball gespielt.", "Am Wochenende möchte ich meine Familie anrufen.", "Ich fahre jeden Tag mit dem Bus zur Uni."],
+    B1: ["Ich lerne Deutsch, weil ich später in Deutschland arbeiten möchte.", "Obwohl es regnet, gehen wir heute spazieren.", "Kannst du mir bitte sagen, wo der Bahnhof ist?"],
+    B2: ["Meiner Meinung nach ist regelmäßiges Üben wichtiger als Talent.", "Wenn ich mehr Zeit hätte, würde ich jeden Tag sprechen üben.", "Das hängt ganz davon ab, wie viel man täglich übt."],
+    C1: ["Je genauer man hinhört, desto mehr Nuancen fallen einem auf.", "Es kommt nicht nur darauf an, was man sagt, sondern wie man es sagt.", "Ehrlich gesagt hätte ich damit überhaupt nicht gerechnet."],
+    C2: ["Zwischen den Zeilen schwingt da noch eine ganze Menge unausgesprochener Ironie mit.", "Das ist so eine Sache, über die man trefflich streiten kann.", "Man muss schon genau hinhören, um die feinen Unterschiede zu bemerken."],
+  },
+  fr: {
+    A1: ["Je m'appelle Dev et je viens du Népal.", "J'habite en Inde et j'apprends le français.", "Aujourd'hui, c'est une belle journée."],
+    A2: ["Hier, j'ai joué au foot avec mes amis.", "Ce week-end, je voudrais appeler ma famille.", "Je vais à l'université en bus tous les jours."],
+    B1: ["J'apprends le français parce que je veux travailler en France plus tard.", "Bien qu'il pleuve, on va se promener aujourd'hui.", "Tu peux me dire où se trouve la gare, s'il te plaît ?"],
+    B2: ["À mon avis, pratiquer régulièrement compte plus que le talent.", "Si j'avais plus de temps, je parlerais français tous les jours.", "Ça dépend vraiment de la pratique quotidienne."],
+    C1: ["Plus on écoute attentivement, plus on remarque les nuances.", "Ce n'est pas seulement ce qu'on dit, c'est la manière de le dire.", "Franchement, je ne m'y attendais pas du tout."],
+    C2: ["Entre les lignes, il y a toute une ironie qui ne dit pas son nom.", "C'est le genre de sujet sur lequel on peut débattre longuement.", "Il faut tendre l'oreille pour saisir les différences les plus fines."],
+  },
+};
+function shadowOpener(lang: string, level: CefrLevel, idx: number) {
+  const list = SHADOW_OPENERS[lang]?.[level] ?? SHADOW_OPENERS.de.A1;
+  return list[idx % list.length];
+}
+/** Local summary fallback — target language only (no-English rule). */
+function localSummary(lang: string, level: CefrLevel, corrections: string[], chunks: string[]): Summary {
+  return lang === "de"
+    ? { mistakes: corrections.slice(0, 5), chunks: chunks.slice(0, 5),
+        canDo: `Du kannst auf ${level}-Niveau ein Gespräch führen.`,
+        nextStep: "Noch einmal, ein bisschen schneller." }
+    : { mistakes: corrections.slice(0, 5), chunks: chunks.slice(0, 5),
+        canDo: `Tu peux tenir une conversation au niveau ${level}.`,
+        nextStep: "Encore une fois, un peu plus vite." };
+}
+
 /**
  * Pronunciation stars after a speaking turn (child-simple, English labels).
  * Shadowing: word-by-word overlap between what was heard and the target
@@ -108,8 +144,6 @@ function SpeakingInner() {
     errAi: " AI tutor unreachable right now. The course tutor carries on.",
     errNet: " Network problem — try again.",
     trySuggest: " Almost!",
-    localNext: "Once more, faster.",
-    scriptedNext: "Try the same conversation speaking only — no typing.",
     typeInstead: "Type instead of speaking", hideType: "Hide typing",
     history: "View conversation", send: "Send",
     micDenied: " Microphone blocked.",
@@ -147,6 +181,8 @@ function SpeakingInner() {
   const [corrections, setCorrections] = useState<string[]>([]);
   const [chunksSeen, setChunksSeen] = useState<string[]>([]);
   const [score, setScore] = useState<Score | null>(null);
+  const [lastSession, setLastSession] = useState<any>(null);
+  const [xpEarned, setXpEarned] = useState<number | null>(null);
 
   const recRef = useRef<any>(null);
   const finalRef = useRef("");
@@ -156,6 +192,16 @@ function SpeakingInner() {
   const holdStartY = useRef<number | null>(null);
   const callRef = useRef<CallState>("idle");
   const replyRef = useRef<(text: string, viaVoice: boolean) => void>(() => {});
+  const speakSeqRef = useRef(0);
+  const speakTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const sessionKeyRef = useRef("");
+  const endingRef = useRef(false);
+  const shadowIdxRef = useRef(0);
+  const chatAbortRef = useRef<AbortController | null>(null);
+  const newSessionKey = () => {
+    sessionKeyRef.current = Math.random().toString(36).slice(2) + Date.now().toString(36);
+    endingRef.current = false; setXpEarned(null);
+  };
   callRef.current = call;
   lockedRef.current = locked;
 
@@ -166,14 +212,42 @@ function SpeakingInner() {
   const current = scenario.steps[Math.min(step, scenario.steps.length - 1)];
 
   /* ---------- Pip speaks (TTS, German/French voice, mouth animated) ---------- */
+  /** Stop any Pip speech and unblock the UI immediately. */
+  function cancelSpeech() {
+    speakSeqRef.current++;
+    if (speakTimerRef.current) { clearTimeout(speakTimerRef.current); speakTimerRef.current = null; }
+    if (typeof window !== "undefined" && "speechSynthesis" in window) speechSynthesis.cancel();
+  }
   function speak(text: string, after?: () => void) {
     const clean = (text || "").replace(/[\p{Extended_Pictographic}\uFE0F\u200D]/gu, "").replace(/\s+/g, " ").trim();
-    if (!clean) { after?.(); return; }
+    if (!clean) { setCall((c) => (c === "thinking" || c === "speaking" ? "idle" : c)); after?.(); return; }
+    // CRITICAL (live-test blocker 2026-12-28): never wait on TTS events to
+    // unblock the conversation. Some browsers never fire onstart/onend, so
+    // "Pip is thinking…" stuck forever and input/chips/Finish died. We set
+    // speaking at once and a watchdog force-clears it after the estimated
+    // speech time; input, chips and Finish never depend on TTS state.
+    const seq = ++speakSeqRef.current;
+    if (speakTimerRef.current) clearTimeout(speakTimerRef.current);
+    setCall((c) => (c === "listening" ? c : "speaking"));
+    let finished = false;
+    const finish = () => {
+      if (finished || seq !== speakSeqRef.current) return;
+      finished = true;
+      if (speakTimerRef.current) { clearTimeout(speakTimerRef.current); speakTimerRef.current = null; }
+      setCall((c) => (c === "speaking" || c === "thinking" ? "idle" : c));
+      after?.();
+    };
+    const estMs = Math.min(20000, Math.max(3500, (clean.length * 105) / TTS_RATE[level] + 2500));
+    speakTimerRef.current = setTimeout(() => {
+      if (typeof window !== "undefined" && "speechSynthesis" in window) speechSynthesis.cancel();
+      finish();
+    }, estMs);
     // Shared helper: most natural de-DE/fr-FR voice + saved Slow/Normal speed.
     speakText(clean, speechLocale(lang), {
       rate: TTS_RATE[level],
-      onStart: () => setCall("speaking"),
-      onEnd: () => { setCall((c) => (c === "speaking" ? "idle" : c)); after?.(); },
+      onStart: () => { if (seq === speakSeqRef.current) setCall((c) => (c === "listening" ? c : "speaking")); },
+      onEnd: finish,
+      onError: finish,
     });
   }
   function pipSays(text: string, after?: () => void) {
@@ -183,21 +257,37 @@ function SpeakingInner() {
 
   function start(id: string, greet = true) {
     const sc = tutor.scenarios.find((s: any) => s.id === id) ?? tutor.scenarios[0];
+    cancelSpeech(); newSessionKey(); setMicError("");
     setScenarioId(id); setStep(0); setMisses(0); setDone(false); setInput("");
-    setSummary(null); setCorrections([]); setChunksSeen([]); setShadow(""); setCorrection(""); setScore(null);
+    setSummary(null); setCorrections([]); setChunksSeen([]); setCorrection(""); setScore(null);
+    const opener = focus === "shadowing" ? shadowOpener(lang, level, shadowIdxRef.current) : "";
+    setShadow(opener);
     setMsgs([{ from: "bot", text: sc.steps[0].bot }]);
     setSubtitle(sc.steps[0].bot);
-    if (greet) speak(sc.steps[0].bot);
+    if (greet) speak(opener || sc.steps[0].bot);
+    else setCall("idle");
   }
   function startAi(mode: string) {
+    cancelSpeech(); newSessionKey(); setMicError("");
     setAiMode(true); setScenarioId(mode); setDone(false); setAiTurns(0); setInput("");
-    setSummary(null); setCorrections([]); setChunksSeen([]); setShadow(""); setCorrection(""); setScore(null);
+    setSummary(null); setCorrections([]); setChunksSeen([]); setCorrection(""); setScore(null);
     const opener = mode === "free"
       ? (lang === "de" ? "Hallo! Ich bin Pip. Worüber möchtest du heute sprechen?" : "Salut ! Je suis Pip. De quoi veux-tu parler aujourd'hui ?")
       : (tutor.scenarios.find((s: any) => s.id === mode)?.steps[0].bot ?? "");
+    const shadowLine = focus === "shadowing" ? shadowOpener(lang, level, shadowIdxRef.current) : "";
+    setShadow(shadowLine);
     setMsgs([{ from: "bot", text: opener }]);
     setAiSuggest([]);
-    pipSays(opener);
+    pipSays(shadowLine || opener);
+    if (shadowLine) setSubtitle(opener);
+  }
+  /** Focus switch: shadowing gets a repeat sentence immediately. */
+  function changeFocus(f: SpeakingFocus) {
+    setFocus(f); setScore(null);
+    if (f === "shadowing" && !done) {
+      const line = shadowOpener(lang, level, shadowIdxRef.current);
+      setShadow(line); speak(line);
+    } else if (f !== "shadowing") setShadow("");
   }
 
   useEffect(() => {
@@ -206,7 +296,17 @@ function SpeakingInner() {
     setCall("idle"); setLocked(false); setLiveText(""); setMicError("");
     start("intro", false);
     setAiMode(false); setAiTurns(0); setAiSuggest([]);
-    fetch("/api/speaking/chat").then((r) => r.json()).then((d) => setAiLive(!!d.ai)).catch(() => setAiLive(false));
+    // AI Free talk is the DEFAULT for logged-in users (live-test verdict:
+    // scripted-first made the model look weak). Guests get the scripted
+    // course tutor (AI route is login-only) with topics still working.
+    fetch("/api/speaking/chat").then(async (r) => {
+      const d = await r.json().catch(() => ({}));
+      const live = r.ok && !!d.ai;
+      setAiLive(live);
+      if (live) startAi("free");
+    }).catch(() => setAiLive(false));
+    fetch(`/api/speaking/complete?lang=${lang}`).then((r) => r.json())
+      .then((d) => setLastSession(d.sessions?.[0] ?? null)).catch(() => {});
     // Auto level = level of the next unfinished lesson in THIS language.
     fetch(`/api/lessons?lang=${lang}&view=next`).then((r) => r.json()).then((d) => {
       const lvl = String(d?.nextLevel ?? "C2"); // all done -> C2
@@ -223,14 +323,23 @@ function SpeakingInner() {
   async function saveCompletion(sum: Summary | null, turns: number) {
     const r = await fetch("/api/speaking/complete", {
       method: "POST", headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ lang, scenario: aiMode ? `ai-${scenarioId}` : scenario.id, level, focus, turns, summary: sum ?? undefined }),
+      body: JSON.stringify({ lang, scenario: aiMode ? `ai-${scenarioId}` : scenario.id, level, focus, turns, sessionKey: sessionKeyRef.current, summary: sum ?? undefined }),
     }).catch(() => null);
     if (r?.status === 401) router.push("/login");
+    if (r?.ok) {
+      const d = await r.json().catch(() => ({}));
+      if (typeof d.xpAwarded === "number") setXpEarned(d.xpAwarded);
+      fetch(`/api/speaking/complete?lang=${lang}`).then((x) => x.json())
+        .then((x) => setLastSession(x.sessions?.[0] ?? null)).catch(() => {});
+    }
   }
 
   async function replyAi(raw: string, viaVoice: boolean) {
     const text = raw.trim();
-    if (!text || callRef.current === "thinking") return;
+    if (!text) return;
+    chatAbortRef.current?.abort(); // a new turn always wins over a stuck one
+    const myAbort = new AbortController(); chatAbortRef.current = myAbort;
+    setTimeout(() => myAbort.abort(), 45000);
     const shadowTarget = focus === "shadowing" ? shadow : ""; // sentence to repeat, before it is replaced
     setInput(""); setCall("thinking"); setCorrection("");
     const history = msgs.filter((m) => m.from !== "tip").map((m) => ({ role: m.from, text: m.interpreted ?? m.text }));
@@ -239,6 +348,7 @@ function SpeakingInner() {
       const r = await fetch("/api/speaking/chat", {
         method: "POST", headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ lang, level, mode: scenarioId, focus, inputSource: viaVoice ? "voice" : "text", history, message: text }),
+        signal: myAbort.signal,
       });
       const d = await r.json().catch(() => ({}));
       if (!r.ok || !d.reply) {
@@ -251,7 +361,10 @@ function SpeakingInner() {
       }
       if (d.correction) { setCorrections((c) => [...c, d.correction]); setCorrection(d.correction); }
       if (d.chunk) setChunksSeen((c) => [...c, d.chunk]);
-      setShadow(focus === "shadowing" ? (d.shadow || "") : "");
+      if (focus === "shadowing") {
+        shadowIdxRef.current += 1;
+        setShadow(d.shadow || shadowOpener(lang, level, shadowIdxRef.current));
+      } else setShadow("");
       setMsgs((m) => [
         ...m,
         ...(d.correction ? [{ from: "tip" as const, text: ` ${d.correction}` }] : []),
@@ -261,25 +374,24 @@ function SpeakingInner() {
       ]);
       setAiSuggest(d.suggestions ?? []);
       setAiTurns((t) => t + 1);
-      if (viaVoice) {
-        setScore(shadowTarget
-          ? shadowScore(text, shadowTarget)
-          : freeTalkScore(text, d.interpreted || "", d.correction || "", d.pronunciation || ""));
-      }
+      if (shadowTarget) setScore(shadowScore(text, shadowTarget)); // typed repeat scores too
+      else if (viaVoice) setScore(freeTalkScore(text, d.interpreted || "", d.correction || "", d.pronunciation || ""));
       // Correction spoken gently first (target language), then the reply.
       const spoken = [d.correction, focus === "shadowing" && d.shadow ? d.shadow : d.reply].filter(Boolean).join(" ");
       setSubtitle(d.reply);
+      setCall("idle"); // reply received: thinking is over, TTS or not
       speak(spoken);
-    } catch {
+    } catch (e: any) {
+      if (e?.name === "AbortError" && chatAbortRef.current !== myAbort) return; // superseded turn
       setCall("idle"); setSubtitle(T.errNet);
       setMsgs((m) => [...m, { from: "tip", text: T.errNet }]);
     }
   }
 
   async function endSession() {
-    if (call === "thinking") return;
-    stopListening(false);
-    if (typeof window !== "undefined" && "speechSynthesis" in window) speechSynthesis.cancel();
+    if (endingRef.current || done) return; // Finish is never blocked by TTS/thinking state
+    endingRef.current = true;
+    stopListening(false); cancelSpeech(); setMicError("");
     setCall("thinking");
     let sum: Summary | null = null;
     if (aiMode && aiLive) {
@@ -288,19 +400,14 @@ function SpeakingInner() {
         const r = await fetch("/api/speaking/chat", {
           method: "POST", headers: { "Content-Type": "application/json" },
           body: JSON.stringify({ lang, level, mode: "summary", history }),
+          signal: AbortSignal.timeout(30000),
         });
         const d = await r.json().catch(() => ({}));
         if (r.ok && d.summary) sum = d.summary;
       } catch { /* local summary below */ }
     }
-    if (!sum) {
-      sum = {
-        mistakes: corrections.slice(0, 5), chunks: chunksSeen.slice(0, 5),
-        canDo: `Hold a conversation at ${level} level`,
-        nextStep: T.localNext,
-      };
-    }
-    setSummary(sum); setDone(true); setCall("idle");
+    if (!sum || !sum.canDo) sum = localSummary(lang, level, corrections, chunksSeen);
+    setSummary(sum); setDone(true); setCall("idle"); setMicError("");
     pipSays(lang === "de" ? "Stark! Das war ein gutes Gespräch. Bis gleich!" : "Super ! C'était une belle conversation. À bientôt !");
     await saveCompletion(sum, aiMode ? aiTurns : step + 1);
   }
@@ -313,7 +420,8 @@ function SpeakingInner() {
     const said = norm(text);
     const groups: string[][] = current.expect ?? [];
     const hit = groups.some((g) => g.some((k) => said.includes(norm(k))));
-    if (viaVoice) {
+    if (focus === "shadowing" && shadow) setScore(shadowScore(text, shadow));
+    else if (viaVoice) {
       const matched = groups.filter((g) => g.some((k) => said.includes(norm(k)))).length;
       const stars = hit ? (matched >= groups.length ? 5 : 4) : misses >= 1 ? 3 : 2;
       setScore({ stars, percent: null, label: STAR_LABEL[stars],
@@ -328,7 +436,7 @@ function SpeakingInner() {
         const endLine = lang === "de" ? "Fertig! Du hast das Gespräch geschafft." : "Terminé ! Tu as réussi la conversation.";
         nextMsgs.push({ from: "bot", text: ` ${endLine} +15 XP` });
         setMsgs(nextMsgs); setMisses(0);
-        const sum: Summary = { mistakes: [], chunks: [], canDo: `${scenario.title} (${scenario.level})`, nextStep: T.scriptedNext };
+        const sum: Summary = localSummary(lang, level, [], []);
         setSummary(sum); setDone(true); saveCompletion(sum, nextStep);
         pipSays(endLine);
       } else {
@@ -352,7 +460,7 @@ function SpeakingInner() {
   function startListening() {
     const SR = (window as any).SpeechRecognition || (window as any).webkitSpeechRecognition;
     if (!SR) { setMicError(T.micUnsupported); setShowType(true); return false; }
-    if (typeof window !== "undefined" && "speechSynthesis" in window) speechSynthesis.cancel();
+    cancelSpeech(); // interrupting Pip is always allowed
     setMicError("");
     finalRef.current = ""; interimRef.current = ""; setLiveText("");
     wantListenRef.current = true;
@@ -412,7 +520,7 @@ function SpeakingInner() {
     e.preventDefault();
     (e.target as HTMLElement).setPointerCapture?.(e.pointerId);
     if (locked) { setLocked(false); stopListening(true); return; } // tap while locked = send
-    if (call === "thinking" || done) return;
+    if (done) return; // even while Pip speaks/thinks, holding the mic interrupts
     holdStartY.current = e.clientY;
     startListening();
   }
@@ -430,13 +538,13 @@ function SpeakingInner() {
   }
   function toggleLock() {
     if (locked) { setLocked(false); stopListening(true); return; }
-    if (call === "thinking" || done) return;
+    if (done) return;
     if (startListening()) setLocked(true);
   }
   /** Suggestion chip: Pip speaks it aloud, then it counts as your answer.
    *  viaVoice=false: tapping a chip is not speaking, so no stars for it. */
   function tapChip(s: string) {
-    if (call === "thinking" || call === "listening") return;
+    if (call === "listening" || done) return; // speaking/thinking never blocks chips
     setSubtitle(s);
     speak(s, () => replyRef.current(s, false));
   }
@@ -451,7 +559,7 @@ function SpeakingInner() {
     call === "listening" ? (locked ? T.locked : T.listening)
     : call === "thinking" ? T.thinking
     : call === "speaking" ? T.speaking
-    : done ? " +15 XP" : T.holdHint;
+    : done ? ` +${xpEarned ?? 15} XP` : T.holdHint;
   const suggestions: string[] = aiMode ? aiSuggest : (current.suggest ?? []);
 
   if (!ready) return <Skeleton variant="page" label="Loading speaking practice" />;
@@ -472,7 +580,7 @@ function SpeakingInner() {
         </span>
         <span className="mx-1 text-ink/20">|</span>
         {SPEAKING_FOCI.map((f) => (
-          <button key={f.id} onClick={() => setFocus(f.id)}
+          <button key={f.id} onClick={() => changeFocus(f.id)}
             className={`chip px-3 py-1.5 text-xs font-bold ${focus === f.id ? "chip-on-blue" : "bg-ink/5"}`}>{T.focus[f.id]}</button>
         ))}
         <span className="ml-auto"><TtsSpeedToggle /></span>
@@ -490,9 +598,9 @@ function SpeakingInner() {
             {({ intro: " Introduce yourself", cafe: " At the café", shopping: " Shopping", directions: " Asking directions", doctor: " At the doctor" } as Record<string, string>)[s.id] ?? s.title}
           </button>
         ))}
-        {aiLive && aiMode && (
+        {aiLive && (
           <button onClick={() => { setAiMode(false); start(scenarioId === "free" ? "intro" : scenarioId); }}
-            className="chip bg-ink/5 px-4 py-2 text-sm font-semibold">{T.courseTutor}</button>
+            className={`chip px-4 py-2 text-sm font-semibold ${!aiMode ? "chip-on" : "bg-ink/5"}`}>{T.courseTutor}</button>
         )}
       </div>
 
@@ -553,13 +661,13 @@ function SpeakingInner() {
             <button aria-label="Listen again" className="ml-2 text-brand" onClick={() => speak(shadow)}><Icon name="volume" /> </button>
           </p>
         )}
-        {micError && (
+        {micError && !done && (
           <p className="mx-auto mt-3 max-w-md rounded-2xl bg-red-50 px-4 py-2.5 text-sm font-semibold text-red-700">{micError}</p>
         )}
 
         {summary && (
           <div className="mx-auto mt-4 max-w-md rounded-2xl bg-emerald-50 px-4 py-3 text-left text-sm text-emerald-900">
-            <p className="font-bold">{T.summary}</p>
+            <p className="font-bold"> Summary · +{xpEarned ?? 15} XP</p>
             <p className="mt-1"><strong>{T.canNow}</strong> <span className="gloss">{summary.canDo}</span></p>
             {summary.mistakes.length > 0 && <><p className="mt-2 font-semibold">{T.fix}</p><ul className="list-disc pl-5">{summary.mistakes.map((x, i) => <li key={i} className="target">{x}</li>)}</ul></>}
             {summary.chunks.length > 0 && <><p className="mt-2 font-semibold">{T.newChunks}</p><ul className="list-disc pl-5">{summary.chunks.map((x, i) => <li key={i} className="target">{x}</li>)}</ul></>}
@@ -615,7 +723,7 @@ function SpeakingInner() {
             </div>
             <p className="text-sm font-extrabold">{locked ? T.locked : T.hold}</p>
             {(aiTurns > 0 || step > 0) && (
-              <button onClick={endSession} disabled={call === "thinking"} className="mt-1 text-sm font-semibold text-brand">
+              <button onClick={endSession} className="mt-1 text-sm font-semibold text-brand">
                 {T.endSession}
               </button>
             )}
@@ -642,6 +750,14 @@ function SpeakingInner() {
           </div>
         )}
       </div>
+
+      {lastSession && (lastSession.canDo || lastSession.nextStep) && (
+        <div className="mt-4 rounded-3xl border border-ink/10 bg-white px-5 py-3 text-sm">
+          <p className="section-title text-sm text-ink/60">Last session{lastSession.createdAt ? ` · ${new Date(lastSession.createdAt).toLocaleDateString()}` : ""}</p>
+          {lastSession.canDo && <p className="target mt-1">{lastSession.canDo}</p>}
+          {lastSession.nextStep && <p className="target mt-0.5 text-ink/60">{lastSession.nextStep}</p>}
+        </div>
+      )}
 
       {/* Transcript history: small + collapsible */}
       <details className="mt-4 rounded-3xl border border-ink/10 bg-white px-5 py-3">

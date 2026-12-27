@@ -187,9 +187,18 @@ function speakWithBrowser(text: string, full: string, rate: number, opts: SpeakO
     if (voice) u.voice = voice;
     u.rate = Math.min(1.15, Math.max(0.5, rate));
     u.pitch = 1.02;
+    // Watchdog: some browsers never fire onstart/onend (autoplay block,
+    // silent synthesis). Without this, callers waiting on onEnd hang
+    // forever — the speaking page stayed on "Pip is thinking…" for good.
+    const estMs = Math.min(30000, Math.max(4000, (u.text.length * 95) / u.rate + 3000));
+    const watchdog = setTimeout(() => {
+      if (gen !== speakGen) return;
+      try { speechSynthesis.cancel(); } catch { /* noop */ }
+      opts.onEnd?.();
+    }, estMs);
     u.onstart = () => { if (!started) { started = true; opts.onStart?.(); } };
-    u.onend = () => { if (gen === speakGen) setTimeout(next, 140); };
-    u.onerror = () => { if (gen === speakGen) (opts.onError ?? opts.onEnd)?.(); };
+    u.onend = () => { clearTimeout(watchdog); if (gen === speakGen) setTimeout(next, 140); };
+    u.onerror = () => { clearTimeout(watchdog); if (gen === speakGen) (opts.onError ?? opts.onEnd)?.(); };
     speechSynthesis.speak(u);
   };
   next();
@@ -215,10 +224,12 @@ export function speakText(text: string, locale: string, opts: SpeakOptions = {})
   // cancel:false = queue after whatever is speaking now (e.g. "listen to
   // the whole dialogue" plays line by line, never overlapping).
   if (opts.cancel === false && (currentAudio || ("speechSynthesis" in window && speechSynthesis.speaking))) {
+    const deadline = Date.now() + 25000; // a stuck utterance must never block the queue forever
     const wait = () => {
       if (gen !== speakGen) { opts.onEnd?.(); return; }
       if (currentAudio || ("speechSynthesis" in window && speechSynthesis.speaking)) {
-        setTimeout(wait, 200); return;
+        if (Date.now() < deadline) { setTimeout(wait, 200); return; }
+        stopAll(); // previous speech hung (onend never fired) — clear it and go on
       }
       speakText(text, locale, { ...opts, cancel: true });
     };
@@ -250,10 +261,21 @@ export function speakText(text: string, locale: string, opts: SpeakOptions = {})
   // Don't leave the learner waiting on a slow network: if the neural
   // voice hasn't started in 6s, speak with the browser voice instead.
   const timer = setTimeout(fallback, 6000);
-  audio.onplaying = () => { settled = true; clearTimeout(timer); if (gen === speakGen) opts.onStart?.(); };
-  audio.onended = () => { clearTimeout(timer); if (gen === speakGen) opts.onEnd?.(); };
+  let endWatchdog: ReturnType<typeof setTimeout> | undefined;
+  audio.onplaying = () => {
+    settled = true; clearTimeout(timer);
+    if (gen === speakGen) opts.onStart?.();
+    const dur = Number.isFinite(audio.duration) && audio.duration > 0 ? audio.duration * 1000 + 3000 : 20000;
+    endWatchdog = setTimeout(() => { // onended never fired: unblock caller
+      if (gen !== speakGen) return;
+      try { audio.pause(); } catch { /* noop */ }
+      if (currentAudio === audio) currentAudio = null;
+      opts.onEnd?.();
+    }, Math.min(40000, dur));
+  };
+  audio.onended = () => { clearTimeout(timer); clearTimeout(endWatchdog); if (gen === speakGen) opts.onEnd?.(); };
   audio.onerror = () => {
-    clearTimeout(timer);
+    clearTimeout(timer); clearTimeout(endWatchdog);
     // 501 = provider not configured yet: stop asking for a while.
     neuralUnavailableUntil = Date.now() + 30 * 60_000;
     fallback();

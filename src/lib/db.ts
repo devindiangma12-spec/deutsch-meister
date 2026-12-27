@@ -240,6 +240,8 @@ const speakingSessionSchema = new Schema(
     chunks: { type: [String], default: [] },
     canDo: String,
     nextStep: String,
+    sessionKey: { type: String, index: true }, // client session id: XP dedupe
+    xpAwarded: { type: Number, default: 0 },
   },
   { timestamps: true },
 );

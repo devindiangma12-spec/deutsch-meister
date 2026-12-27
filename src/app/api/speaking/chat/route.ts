@@ -91,8 +91,8 @@ export async function POST(req: Request) {
         ai: true,
         summary: {
           mistakes: list(parsed.mistakes), chunks: list(parsed.chunks),
-          canDo: String(parsed.canDo || "").slice(0, 300),
-          nextStep: String(parsed.nextStep || "").slice(0, 300),
+          canDo: String(parsed.canDo || (lang === "de" ? `Du kannst auf ${level}-Niveau ein Gespräch führen.` : `Tu peux tenir une conversation au niveau ${level}.`)).slice(0, 300),
+          nextStep: String(parsed.nextStep || (lang === "de" ? "Noch einmal, ein bisschen schneller." : "Encore une fois, un peu plus vite.")).slice(0, 300),
         },
       });
     }
