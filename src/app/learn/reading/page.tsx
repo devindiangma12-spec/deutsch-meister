@@ -12,7 +12,7 @@ import { SlowReplay } from "@/components/TtsSpeedToggle";
 
 type Tab = "joke" | "story" | "fact" | "news";
 const TABS: [Tab, string][] = [
-  ["joke", " Jokes"], ["story", " Stories"], ["fact", " Fun facts"], ["news", " World news"],
+  ["joke", "Jokes"], ["story", "Stories"], ["fact", "Fun facts"], ["news", "World news"],
 ];
 
 function speak(text: string, lang: string) {
@@ -56,9 +56,9 @@ function ReadingInner() {
         <h1 className="display text-[1.65rem] font-extrabold leading-tight sm:text-4xl">Reading <Icon name={LANG_LABEL[lang].flag} /></h1>
         {isGuest && <GuestLanguageChip lang={lang} onChange={reopenPicker} />}
       </div>
-      <div className="mb-4 flex flex-wrap items-center gap-3">
+      <div className="mb-4 flex flex-col gap-3">
         <div className="tab-track" role="tablist">
-          <span className="tab-pill" style={{ transform: `translateX(${Math.max(0, TABS.findIndex(([t]) => t === tab)) * 100}%)`, width: `${100 / TABS.length}%` }} />
+          <span className="tab-pill" style={{ transform: `translateX(${Math.max(0, TABS.findIndex(([t]) => t === tab)) * 100}%)`, width: `calc((100% - 8px) / ${TABS.length})` }} />
           {TABS.map(([t, label]) => (
             <button key={t} role="tab" aria-selected={tab === t} onClick={() => setTab(t)}
               className={`tab-btn ${tab === t ? "text-white" : "text-ink/60"}`}>
@@ -67,10 +67,10 @@ function ReadingInner() {
           ))}
         </div>
         {tab !== "news" && (
-          <div className="ml-auto flex gap-2">
+          <div className="chip-scroll flex max-w-full gap-2 overflow-x-auto px-0.5 py-1">
             {["all", "Pre-A1", "A1", "A2", "B1", "B2", "C1", "C2"].map((l) => (
               <button key={l} onClick={() => setLevel(l)}
-                className={`chip px-3.5 py-2.5 text-sm font-semibold ${level === l ? "bg-ink text-white" : "bg-ink/5"}`}>
+                className={`chip shrink-0 whitespace-nowrap px-3.5 py-2.5 text-sm font-semibold ${level === l ? "bg-ink text-white" : "bg-ink/5"}`}>
                 {l === "all" ? "All levels" : l}
               </button>
             ))}

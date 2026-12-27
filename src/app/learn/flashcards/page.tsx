@@ -107,7 +107,7 @@ function Flashcards() {
                 ["Good", 2, "bg-green-100 text-green-800"], ["Easy", 3, "bg-blue-100 text-blue-800"]].map(
                 ([label, g, cls]: any) => (
                   <button key={label} onClick={() => grade(g)}
-                    className={`rounded-2xl py-3.5 font-bold transition hover:brightness-95 ${cls}`}>{label}</button>
+                    className={`min-h-[44px] whitespace-nowrap rounded-2xl px-1 py-3.5 font-bold transition hover:brightness-95 ${cls}`}>{label}</button>
                 ),
               )}
             </div>

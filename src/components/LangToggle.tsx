@@ -58,9 +58,9 @@ export function GuestLanguageChip({
 }) {
   const label = AVAILABLE_LANGUAGES.find((l) => l.code === lang);
   return (
-    <span className="inline-flex items-center gap-2 rounded-full border border-ink/10 bg-white px-3.5 py-1.5 text-sm font-semibold">
+    <span className="inline-flex min-h-[44px] shrink-0 items-center gap-2 whitespace-nowrap rounded-full border border-ink/10 bg-white px-3.5 py-1.5 text-sm font-semibold">
       <Icon name={label?.flag} /> {label?.name}
-      <button onClick={onChange} className="font-bold text-brand hover:underline">
+      <button onClick={onChange} className="min-h-[44px] px-1 font-bold text-brand hover:underline">
         Change
       </button>
     </span>

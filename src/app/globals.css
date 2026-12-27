@@ -43,7 +43,11 @@ h1, h2, h3 { @apply font-display; letter-spacing: -0.01em; text-wrap: balance; }
    utilities and selected pills rendered white text on white. */
 @layer components {
   .chip {
-    @apply inline-flex min-h-[44px] items-center gap-1.5 rounded-full bg-white px-3.5 py-1.5 text-sm font-extrabold;
+    /* flex:none — a chip NEVER shrinks below its label in a flex row
+       (Dev screenshot 2026-12-27: level chips squeezed into tall ovals
+       with wrapped/clipped text). Long chips clamp to the row width
+       via max-width and wrap inside; long rows scroll instead. */
+    @apply inline-flex min-h-[44px] max-w-full flex-none items-center justify-center gap-1.5 rounded-full bg-white px-3.5 py-1.5 text-center text-sm font-extrabold leading-tight;
     border: 1px solid rgb(15 23 42 / 0.12);
     box-shadow: 0 3px 0 rgba(25, 20, 35, 0.1);
     transition: transform 0.12s, border-color 0.12s, background 0.12s;
@@ -51,6 +55,7 @@ h1, h2, h3 { @apply font-display; letter-spacing: -0.01em; text-wrap: balance; }
 }
 button.chip:hover, a.chip:hover { transform: translateY(-1px); border-color: rgba(220,38,38,0.45); }
 button.chip:active, a.chip:active { transform: translateY(2px); box-shadow: 0 1px 0 rgba(25,20,35,0.1); }
+span.chip { text-align: left; }
 .chip-on { background: #dc2626; border-color: #dc2626; color: #fff; box-shadow: 0 3px 0 #991b1b; }
 .chip-on-blue { background: #0284c7; border-color: #0284c7; color: #fff; box-shadow: 0 3px 0 #075985; }
 
@@ -347,12 +352,12 @@ button.chip:active, a.chip:active { transform: translateY(2px); box-shadow: 0 1p
 }
 /* Anchors land below the sticky nav (64px) + sticky level chip bar. */
 .unit-anchor { scroll-margin-top: 142px; }
-.level-chipbar {
+.level-chipbar, .chip-scroll {
   mask-image: linear-gradient(90deg, transparent, #000 18px, #000 calc(100% - 18px), transparent);
   scrollbar-width: none;
   -webkit-overflow-scrolling: touch;
 }
-.level-chipbar::-webkit-scrollbar { display: none; }
+.level-chipbar::-webkit-scrollbar, .chip-scroll::-webkit-scrollbar { display: none; }
 /* Current unit: red ring so "you are here" is impossible to miss. */
 .unit-current {
   border-radius: 2rem;
@@ -385,7 +390,8 @@ h1, h2, h3, p, li, a, button { overflow-wrap: break-word; }
   .btn, .btn-primary, .btn-bleu, .btn-gold, .btn-ghost {
     max-width: 100%; text-align: center; white-space: normal; line-height: 1.25;
   }
-  .chip { max-width: 100%; white-space: normal; text-align: center; }
+  .chip { max-width: 100%; }
+  .tab-btn { font-size: 0.82rem; padding-inline: 0.15rem; }
   .pip-bubble { max-width: min(240px, 82vw); }
   .node { width: 68px; height: 68px; font-size: 27px; }
   .unit-banner { padding: 0.9rem 1rem; border-radius: 1.4rem; }
@@ -415,9 +421,13 @@ h1, h2, h3, p, li, a, button { overflow-wrap: break-word; }
 @keyframes modal-origin { from { opacity: 0; transform: scale(.94) translateY(14px); } to { opacity: 1; transform: none; } }
 .btn:active, .btn-primary:active, .btn-bleu:active, .btn-gold:active, .btn-ghost:active { transform: translateY(3px) scale(.98); }
 button.chip:active, a.chip:active { transform: translateY(2px) scale(.96); }
-.tab-track { position: relative; display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 0; padding: 4px; border-radius: 999px; background: rgb(15 23 42 / .06); }
-.tab-pill { position: absolute; top: 4px; bottom: 4px; left: 0; border-radius: 999px; background: #dc2626; box-shadow: 0 3px 0 #991b1b; transition: transform .32s var(--ease-out-strong); }
-.tab-btn { position: relative; z-index: 1; min-height: 44px; padding: .55rem 1rem; border-radius: 999px; font-weight: 800; white-space: nowrap; transition: color .2s; }
+/* Equal columns (minmax(0,1fr)) so the sliding pill — one column wide,
+   translated by whole columns — always exactly covers its tab and
+   never overlaps neighbours (Dev screenshot 2026-12-27: plain 1fr
+   columns sized to label content, pill covered "Fun facts"). */
+.tab-track { position: relative; display: grid; width: 100%; max-width: 100%; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 0; padding: 4px; border-radius: 999px; background: rgb(15 23 42 / .06); }
+.tab-pill { position: absolute; top: 4px; bottom: 4px; left: 4px; border-radius: 999px; background: #dc2626; box-shadow: 0 3px 0 #991b1b; transition: transform .32s var(--ease-out-strong); }
+.tab-btn { position: relative; z-index: 1; min-width: 0; min-height: 44px; padding: .55rem .3rem; border-radius: 999px; font-size: .92rem; font-weight: 800; text-align: center; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; transition: color .2s; }
 .tab-btn:active { transform: scale(.96); }
 .skeleton-wrap { display: grid; gap: 12px; }
 .skeleton { height: 20px; border-radius: 10px; background: linear-gradient(90deg, rgb(14 165 233/.10), rgb(14 165 233/.20), rgb(14 165 233/.10)); background-size: 200% 100%; animation: skeleton-slide 1.2s ease-in-out infinite; }

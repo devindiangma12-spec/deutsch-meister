@@ -116,7 +116,7 @@ export default function Nav() {
             ].map((q) => (
               <Link key={q.label} href={q.href}
                 aria-current={pathname === q.href.split("?")[0] ? "page" : undefined}
-                className={`rounded-full px-4 py-2 text-sm font-bold transition-colors ${
+                className={`shrink-0 whitespace-nowrap rounded-full px-4 py-2 text-sm font-bold transition-colors ${
                   pathname === q.href.split("?")[0]
                     ? "bg-brand/10 text-brand" : "text-ink/60 hover:bg-paper hover:text-ink"}`}>
                 {q.label}

@@ -24,7 +24,7 @@ export default function TtsSpeedToggle({ label = true }: { label?: boolean }) {
       type="button"
       aria-pressed={speed === value}
       onClick={() => { setSpeed(value); setTtsSpeed(value); }}
-      className={`rounded-full px-3.5 py-1.5 text-sm font-bold transition ${
+      className={`min-h-[44px] shrink-0 whitespace-nowrap rounded-full px-3.5 py-1.5 text-sm font-bold transition ${
         speed === value ? "bg-bleu text-white shadow" : "bg-ink/5 text-ink/60 hover:bg-ink/10"
       }`}
     >

@@ -532,7 +532,7 @@ function FlipRound({ round, answer, recordItem, onSkip, canSkip }: any) {
           const faceUp = open.includes(c.id) || matched.has(c.pair);
           return (
             <button key={c.id} onClick={() => tap(c)} aria-label={faceUp ? c.text : "Hidden card"}
-              className={`min-h-[64px] rounded-2xl px-1 py-1.5 text-sm sm:min-h-[76px] sm:rounded-3xl sm:px-1.5 sm:py-2 sm:text-base font-bold transition ${
+              className={`min-h-[64px] break-words rounded-2xl px-1 py-1.5 text-sm leading-tight sm:min-h-[76px] sm:rounded-3xl sm:px-1.5 sm:py-2 sm:text-base font-bold transition ${
                 matched.has(c.pair) ? "bg-green-100 text-green-800 ring-2 ring-green-300"
                 : faceUp ? "bg-brand text-white"
                 : "bg-brand text-2xl text-white hover:brightness-110"}`}>
@@ -580,7 +580,7 @@ function OrderRound({ round, speak, answer, locked }: any) {
         {built.length === 0 && <span className="text-lg font-bold text-ink/35">…</span>}
         {built.map((wi, pos) => (
           <button key={pos} disabled={locked} onClick={() => setBuilt(built.filter((_, p) => p !== pos))}
-            className="target min-h-[48px] rounded-2xl bg-brand px-3.5 py-2 text-lg sm:min-h-[56px] sm:px-4 sm:py-2.5 sm:text-xl font-bold text-white shadow">
+            className="target min-h-[48px] max-w-full shrink-0 break-words rounded-2xl bg-brand px-3.5 py-2 text-lg sm:min-h-[56px] sm:px-4 sm:py-2.5 sm:text-xl font-bold text-white shadow">
             {round.words[wi]}
           </button>
         ))}
@@ -588,7 +588,7 @@ function OrderRound({ round, speak, answer, locked }: any) {
       <div className="flex flex-wrap justify-center gap-2">
         {round.words.map((w: string, i: number) => (
           <button key={i} disabled={used.has(i) || locked} onClick={() => setBuilt([...built, i])}
-            className={`target min-h-[48px] rounded-2xl px-3.5 py-2 text-lg sm:min-h-[56px] sm:px-4 sm:py-2.5 sm:text-xl font-bold transition ${
+            className={`target min-h-[48px] max-w-full shrink-0 break-words rounded-2xl px-3.5 py-2 text-lg sm:min-h-[56px] sm:px-4 sm:py-2.5 sm:text-xl font-bold transition ${
               used.has(i) ? "bg-ink/5 opacity-25" : "bg-white shadow ring-2 ring-ink/10 hover:ring-bleu/60"}`}>
             {w}
           </button>
