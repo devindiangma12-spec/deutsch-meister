@@ -2,6 +2,7 @@ import { NextResponse } from "next/server";
 import { connectDb, QuizResult, Mistake, LessonProgress, awardXp } from "@/lib/db";
 import { currentUser } from "@/lib/auth";
 import { cardsFor, curriculumFor, reachedPool, FINISH_FIRST_LESSON, type LangCode } from "@/lib/content";
+import { pickUniqueOptions, uniqueOptions } from "@/lib/options";
 
 /**
  * Mixed exercise quiz (research exercise catalogue): vocab MCQ, native-choice
@@ -31,14 +32,15 @@ export async function GET(req: Request) {
   const questions: any[] = [];
 
   for (const w of shuffle([...words]).slice(0, Math.ceil(count * 0.5))) {
-    const opts = shuffle(words.filter((x) => x.slug !== w.slug)).slice(0, 3).map((x) => x.english);
+    const opts = pickUniqueOptions(shuffle(words.filter((x) => x.slug !== w.slug)).map((x) => x.english), 3, w.english);
     questions.push({ id: `vocab:${w.slug}`, type: "mcq", prompt: `What does “${w.word}” mean?`, example: w.example,
       answer: w.english, options: shuffle([...opts, w.english]) });
   }
   for (const c of shuffle([...chunks]).slice(0, Math.ceil(count * 0.3))) {
     questions.push({ id: `native:${c.slug}`, type: "nativeChoice",
       prompt: `A native speaker wants to say: “${c.english}”. What do they actually say?`,
-      answer: c.spoken, options: shuffle([c.spoken, c.word, ...shuffle(chunks.filter((x) => x.slug !== c.slug)).slice(0, 2).map((x) => x.spoken)]) });
+      answer: c.spoken, options: shuffle(uniqueOptions([c.spoken, c.word,
+        ...pickUniqueOptions(shuffle(chunks.filter((x) => x.slug !== c.slug)).map((x) => x.spoken), 3, c.spoken)], c.spoken).slice(0, 4)) });
   }
   const unitExercises = (curriculumFor(lang).units ?? [])
     .filter((_: any, ui: number) => ui <= pool.unitIdx)
@@ -46,14 +48,14 @@ export async function GET(req: Request) {
   for (const e of shuffle([...unitExercises]).slice(0, count)) {
     if (questions.length >= count) break;
     questions.push({ id: `unit:${Math.random().toString(36).slice(2)}:${e.prompt.slice(0, 40)}`,
-      type: e.type, prompt: e.prompt, options: e.options ? shuffle([...e.options]) : undefined,
+      type: e.type, prompt: e.prompt, options: e.options ? shuffle(e.type === "order" ? [...e.options] : uniqueOptions(e.options, String(e.answer))) : undefined,
       answer: e.answer, explanation: e.explanation });
   }
   // Top up with more vocab if early lessons have few chunks/exercises yet.
   for (const w of shuffle([...words])) {
     if (questions.length >= count) break;
     if (questions.some((q) => q.id === `vocab:${w.slug}`)) continue;
-    const opts = shuffle(words.filter((x) => x.slug !== w.slug)).slice(0, 3).map((x) => x.english);
+    const opts = pickUniqueOptions(shuffle(words.filter((x) => x.slug !== w.slug)).map((x) => x.english), 3, w.english);
     questions.push({ id: `vocab:${w.slug}`, type: "mcq", prompt: `What does “${w.word}” mean?`, example: w.example,
       answer: w.english, options: shuffle([...opts, w.english]) });
   }

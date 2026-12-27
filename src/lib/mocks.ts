@@ -1,4 +1,5 @@
 import { cardsFor, curriculumFor, type Card, type LangCode } from "./content";
+import { uniqueOptions } from "./options";
 
 /**
  * Full timed mock papers (practice, NON-official) for A1 + A2, German
@@ -180,7 +181,7 @@ export function buildMock(lang: LangCode, level: MockLevel, seed = 1): MockPaper
     }),
     q("reading", {
       kind: "choice", taskType: "Read and choose the right sentence",
-      prompt: readEx.prompt, options: shuffled([...readEx.options], rand),
+      prompt: readEx.prompt, options: shuffled(uniqueOptions(readEx.options, String(readEx.answer)), rand),
       answer: String(readEx.answer), explanation: readEx.explanation,
     }),
     q("reading", {
@@ -201,7 +202,7 @@ export function buildMock(lang: LangCode, level: MockLevel, seed = 1): MockPaper
   const noArticle = writeWord.word.replace(/^(der|die|das|den|dem|le|la|les|l'|un|une)\s+/i, "");  const writing: MockQuestion[] = [
     ...writeEx.map((e) => q("writing", {
       kind: "choice" as const, taskType: "Form / message — choose the correct sentence",
-      prompt: e.prompt, options: shuffled([...e.options], rand),
+      prompt: e.prompt, options: shuffled(uniqueOptions(e.options, String(e.answer)), rand),
       answer: String(e.answer), explanation: e.explanation,
     })),
     q("writing", {
