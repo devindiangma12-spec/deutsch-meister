@@ -1,5 +1,6 @@
 "use client";
 import { Suspense, useCallback, useEffect, useState } from "react";
+import Skeleton from "@/components/Skeleton";
 import Icon from "@/components/Icon";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
@@ -33,9 +34,9 @@ function ReviewInner() {
   }, [lang]);
   useEffect(() => { if (ready && !needsPick) load(); }, [load, ready, needsPick]);
 
-  if (!ready) return <p className="py-16 text-center text-ink/50">Loading your review… <Icon name="fox" /> </p>;
+  if (!ready) return <Skeleton variant="game" label="Loading your review" />;
   if (needsPick) return <MainLanguagePicker onPick={pick} current={isGuest ? lang : null} />;
-  if (!rounds) return <p className="py-16 text-center text-ink/50">Loading your review… <Icon name="fox" /> </p>;
+  if (!rounds) return <Skeleton variant="game" label="Loading your review" />;
 
   const round = rounds[idx];
   const done = idx >= rounds.length;
@@ -214,4 +215,4 @@ function ReviewInner() {
     </div>
   );
 }
-export default function Page() { return <Suspense><ReviewInner /></Suspense>; }
+export default function Page() { return <Suspense fallback={<Skeleton variant="game" />}><ReviewInner /></Suspense>; }

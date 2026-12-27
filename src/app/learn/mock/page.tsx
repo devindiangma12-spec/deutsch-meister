@@ -1,5 +1,6 @@
 "use client";
 import { Suspense, useCallback, useEffect, useMemo, useRef, useState } from "react";
+import Skeleton from "@/components/Skeleton";
 import Icon from "@/components/Icon";
 import { useSearchParams } from "next/navigation";
 import { MainLanguagePicker, GuestLanguageChip } from "@/components/LangToggle";
@@ -97,7 +98,7 @@ function MockInner() {
     (paper.passRule.minPerSection === null ||
       sectionScores.every((s) => s.score >= (paper.passRule.minPerSection ?? 0)));
 
-  if (!ready) return <p className="py-16 text-center text-ink/50">Loading… <Icon name="fox" /> </p>;
+  if (!ready) return <Skeleton variant="cards" label="Loading mock tests" />;
   if (needsPick) return <MainLanguagePicker onPick={pick} current={isGuest ? lang : null} />;
 
   const passText = lang === "de"
@@ -363,4 +364,4 @@ function MockInner() {
     </div>
   );
 }
-export default function Page() { return <Suspense><MockInner /></Suspense>; }
+export default function Page() { return <Suspense fallback={<Skeleton variant="cards" />}><MockInner /></Suspense>; }

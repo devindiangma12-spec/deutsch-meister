@@ -1,5 +1,6 @@
 "use client";
 import { Suspense, useEffect, useMemo, useRef, useState } from "react";
+import Skeleton from "@/components/Skeleton";
 import Icon from "@/components/Icon";
 import { useRouter, useSearchParams } from "next/navigation";
 import { MainLanguagePicker, GuestLanguageChip } from "@/components/LangToggle";
@@ -455,7 +456,7 @@ function SpeakingInner() {
     : done ? " +15 XP" : T.holdHint;
   const suggestions: string[] = aiMode ? aiSuggest : (current.suggest ?? []);
 
-  if (!ready) return <p className="py-16 text-center text-ink/50">Loading… <Icon name="fox" /> </p>;
+  if (!ready) return <Skeleton variant="page" label="Loading speaking practice" />;
   if (needsPick) return <MainLanguagePicker onPick={pick} current={isGuest ? lang : null} />;
   return (
     <div className="mx-auto max-w-2xl py-6 sm:py-10">
@@ -670,4 +671,4 @@ function SpeakingInner() {
     </div>
   );
 }
-export default function Page() { return <Suspense><SpeakingInner /></Suspense>; }
+export default function Page() { return <Suspense fallback={<Skeleton variant="page" />}><SpeakingInner /></Suspense>; }

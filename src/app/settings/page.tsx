@@ -1,5 +1,6 @@
 "use client";
 import { useEffect, useState } from "react";
+import Skeleton from "@/components/Skeleton";
 import Icon from "@/components/Icon";
 import { useRouter } from "next/navigation";
 import { AVAILABLE_LANGUAGES, type LanguageChoice } from "@/lib/choice";
@@ -42,7 +43,7 @@ export default function Settings() {
     router.refresh();
   }
 
-  if (!user) return <p className="py-16 text-center text-ink/50">Loading settings…</p>;
+  if (!user) return <Skeleton variant="form" label="Loading settings" />;
   const current = AVAILABLE_LANGUAGES.find((l) => l.code === user.languageChoice);
 
   return (

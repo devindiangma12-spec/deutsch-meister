@@ -1,6 +1,6 @@
 "use client";
 import { useCallback, useEffect, useState } from "react";
-import { Skeleton } from "@/components/CountUp";
+import Skeleton from "@/components/Skeleton";
 import Icon from "@/components/Icon";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
