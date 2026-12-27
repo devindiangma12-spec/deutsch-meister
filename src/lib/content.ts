@@ -56,12 +56,21 @@ export type Card = {
   plural?: string;
 };
 
+// Merged ONCE. This spread used to run inside normVocab's per-row map:
+// ~7,000 German rows each copying ~6,000 plural keys made every cold
+// start take ~18-21s (measured 2026-12-28, local + live).
+const GERMAN_PLURALS: Record<string, string> = {
+  ...(germanPlurals as any), ...(germanPluralsB1 as any),
+  ...(germanPluralsB2 as any), ...(germanPluralsC1 as any),
+  ...(germanPluralsC2 as any),
+};
+
 function normVocab(rows: any[], lang: LangCode, key: string): Card[] {
   return rows.map((v) => ({
     slug: `${lang}:${v.id}`, language: lang, word: v[key], spoken: v.spoken ?? v[key],
     english: v.english, example: v.example ?? "", level: v.level ?? "A1", theme: v.theme ?? "General",
     register: v.register ?? "neutral", examSafe: v.examSafe ?? true, kind: "word" as const,
-    plural: lang === "de" ? ({ ...(germanPlurals as any), ...(germanPluralsB1 as any), ...(germanPluralsB2 as any), ...(germanPluralsC1 as any), ...(germanPluralsC2 as any) } as Record<string, string>)[v[key]] : undefined,
+    plural: lang === "de" ? GERMAN_PLURALS[v[key]] : undefined,
   }));
 }
 
