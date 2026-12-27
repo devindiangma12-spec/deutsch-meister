@@ -51,9 +51,6 @@ export default function Dashboard() {
             : "Hi! Shall we learn together?"} />
         <div className="min-w-0 flex-1">
           <p className="font-display text-xl font-extrabold">Pip, your learning buddy</p>
-          <p className="mt-1 text-sm text-ink/60">
-            Tap Pip — he reacts! He celebrates your lessons and guards your streak.
-          </p>
         </div>
       </section>
 
@@ -92,8 +89,7 @@ export default function Dashboard() {
         <section className="card">
           <div className="flex flex-wrap items-center justify-between gap-3">
             <div>
-              <p className="eyebrow"><Icon name="sun" /> Today, step by step</p>
-              <h2 className="display mt-2 text-2xl font-extrabold">Your daily flow</h2>
+              <h2 className="display text-2xl font-extrabold">Your daily flow</h2>
             </div>
             <div className="flex flex-wrap gap-2">
               {[5, 15, 30, 60].map((m) => (
@@ -104,10 +100,6 @@ export default function Dashboard() {
               ))}
             </div>
           </div>
-          <p className="mt-2 text-sm text-ink/50">
-            Same easy order every day: revision → fix mistakes → new lesson →
-            listening → speaking → wrap-up. {session}-minute session picked.
-          </p>
           <div className="mt-4 space-y-2.5">
             {today.flow.map((f: any) => (
               <Link key={f.step} href={f.href}
@@ -115,7 +107,6 @@ export default function Dashboard() {
                 <span className="min-w-0">
                   <span className="mr-2 font-extrabold text-brand">{f.step}</span>
                   <span className="font-bold">{f.name}</span>
-                  <span className="block text-sm text-ink/50">{f.detail}</span>
                 </span>
                 <span aria-hidden="true">{f.done ? <Icon name="check" /> : <Icon name="arrow" />}</span>
               </Link>
@@ -141,7 +132,7 @@ export default function Dashboard() {
       <section className="card">
         <h3 className="mb-3 text-lg font-extrabold">Last seven days</h3>
         {data.activity.length === 0 ? (
-          <EmptyState compact icon="sun" title="No activity yet" text="Do your first lesson today and your week starts filling up here." actionLabel="Start a lesson" actionHref={`/learn/lessons?lang=${lang}`} />
+          <EmptyState compact icon="sun" title="No activity yet" actionLabel="Start a lesson" actionHref={`/learn/lessons?lang=${lang}`} />
         ) : (
           <ul className="space-y-1.5 text-sm">
             {data.activity.map((a: any, i: number) => (
@@ -158,7 +149,7 @@ export default function Dashboard() {
       <section className="card">
         <h3 className="mb-3 text-lg font-extrabold">Recent quizzes</h3>
         {data.quizzes.length === 0 ? (
-          <EmptyState compact icon="trophy" title="No quizzes yet" text="Ten easy questions, +5 XP for every right answer." actionLabel="Take a quiz" actionHref={`/learn/quiz?lang=${lang}`} />
+          <EmptyState compact icon="trophy" title="No quizzes yet" actionLabel="Take a quiz" actionHref={`/learn/quiz?lang=${lang}`} />
         ) : (
           <ul className="space-y-1.5 text-sm">
             {data.quizzes.map((q: any, i: number) => (

@@ -465,7 +465,6 @@ function SpeakingInner() {
         <h1 className="display text-[1.65rem] font-extrabold leading-tight sm:text-4xl">{T.title} <Icon name={LANG_LABEL[lang].flag} /></h1>
         {isGuest && <GuestLanguageChip lang={lang} onChange={reopenPicker} />}
       </div>
-      <p className="mb-4 text-sm text-ink/50">{aiLive ? T.aiLive : T.aiOff}</p>
 
       {/* Small controls: auto level label (no picker) + focus + scenario */}
       <div className="mb-2 flex flex-wrap items-center gap-1.5">

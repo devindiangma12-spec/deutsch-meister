@@ -227,16 +227,13 @@ function LessonsInner() {
               : "Keep going — you're growing!"} />
         <div className="min-w-0 flex-1">
           <p className="mb-2 text-base font-bold text-ink/60">
-            {doneCount} of {lessons.length} circles done <Icon name="star" /> {unitCount} units, 7 levels.
-            Every unit: 6 lessons + 6 short practice games + <Icon name="crown" /> Boss test.
-            Clear each circle to unlock the next — beat the Boss (80%) to
-            open the next unit!
+            {doneCount} of {lessons.length} circles done · {unitCount} units
           </p>
           <div className="progress"><div style={{ width: `${lessons.length ? Math.round((doneCount / lessons.length) * 100) : 0}%` }} /></div>
         </div>
       </div>
       {loaded && lessons.length === 0 && (
-        <EmptyState icon="route" title="No lessons loaded" text="Your path could not load. Check your connection and try again." actionLabel="Try again" onAction={load} />
+        <EmptyState icon="route" title="No lessons loaded" actionLabel="Try again" onAction={load} />
       )}
       <Link href={`/learn/mock?lang=${lang}`}
         className="card card-hover mb-2 flex items-center gap-4 bg-amber-50 ring-2 ring-amber-200">
@@ -244,9 +241,7 @@ function LessonsInner() {
         <span className="min-w-0 flex-1">
           <span className="display block text-xl font-extrabold">Mock exam — A1 to C2</span>
           <span className="block font-semibold text-ink/60">
-            Full timed practice paper: listening, reading, writing, speaking.
-            {lang === "de" ? " Goethe-style, pass 60/100." : " DELF-style, pass 50/100, min 5/25 each part."}
-            {" "}Practice only, not official.
+            {lang === "de" ? "Goethe-style · pass 60/100" : "DELF-style · pass 50/100"} · Practice only, not official
           </span>
         </span>
         <span className="font-display text-2xl font-extrabold text-brand" aria-hidden="true">→</span>
@@ -342,11 +337,6 @@ function LessonsInner() {
                       {u.gamesTotal > 0 && ` · ${u.gamesDone}/${u.gamesTotal}`}
                     </p>
                   </div>
-                  {u.state === "locked" && (
-                    <p className="mt-1.5 text-sm font-semibold text-white/85">
-                      Finish the unit before this one to open it. You can look — no peeking inside yet! <Icon name="fox" /> 
-                    </p>
-                  )}
                 </div>
 
                 <div className="path-wrap">
@@ -431,11 +421,6 @@ function LessonsInner() {
 
       <div className="card mt-12 text-center ring-2 ring-dashed ring-ink/15">
         <p className="display text-2xl font-extrabold"><Icon name="trophy" /> Full path: Pre-A1 to C2</p>
-        <p className="mx-auto mt-1 max-w-md font-semibold text-ink/60">
-          48 units, every level here — B2, C1 and C2 included. Each unit
-          ends with a <Icon name="crown" /> Boss, each level with a <Icon name="trophy" /> Level Boss, and your
-          memory is checked again after 1/3/7/14/30 days. Step by step! <Icon name="fox" /> 
-        </p>
       </div>
       <div className="mt-12 flex justify-center">
         <Mascot size={110} lang={lang} mood={nextLesson ? "encourage" : "celebrate"}

@@ -46,7 +46,7 @@ function ActivityInner() {
       <div className="mx-auto max-w-2xl py-12 text-center">
         <div className="card">
           <p className="display mb-2 text-2xl font-extrabold"><Icon name="fox" /> One main language</p>
-          <p className="mb-5 text-ink/60">This game is in your other language. Switch in Menu → Settings → Learning.</p>
+          <p className="mb-5 text-ink/60">Menu → Settings → Learning</p>
           {backBtn}
         </div>
       </div>
@@ -73,10 +73,6 @@ function ActivityInner() {
             <Mascot size={104} lang={actLang} mood="encourage" message="Clear the lesson first! " />
           </div>
           <p className="display mb-2 text-2xl font-extrabold"><Icon name="lock" /> This game is locked</p>
-          <p className="mx-auto mb-6 max-w-md text-ink/60">
-            Clear the lesson before it first — every question right, wrong
-            answers retried. Then this game unlocks.
-          </p>
           {gateLesson && (
             <Link href={`/learn/lesson/${encodeURIComponent(gateLesson.slug)}`}
               className="btn-primary inline-block min-h-[60px] px-8 py-3 text-xl">
@@ -86,9 +82,6 @@ function ActivityInner() {
         </div>
       ) : (
         <div className="card mt-6">
-          <p className="mb-4 rounded-2xl bg-amber-50 px-4 py-3 font-bold text-amber-900">
-            <Icon name="lock" /> Pass rule: right answers move on by themselves. Wrong? Try again, or skip — Pip asks it again in another lesson.
-          </p>
           <ActivityGame activity={activity} lang={actLang}
             onDone={() => { setCleared(true); load(); }} />
           {cleared && (

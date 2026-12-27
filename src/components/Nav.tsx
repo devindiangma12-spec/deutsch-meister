@@ -7,7 +7,7 @@ import type { LanguageChoice } from "@/lib/choice";
 import TtsSpeedToggle, { VoicePicker } from "@/components/TtsSpeedToggle";
 
 type NavUser = { name: string; languageChoice: LanguageChoice | null; isAdmin?: boolean };
-type Item = { href: string; icon: string; label: string; sub: string; tint: string };
+type Item = { href: string; icon: string; label: string; tint: string };
 
 /**
  * Top bar + clean professional menu (Dev, 2026-12-25; menu cleanup same
@@ -64,31 +64,31 @@ export default function Nav() {
     {
       title: "Learn",
       items: [
-        { href: "/dashboard", icon: "home", label: "Dashboard", sub: "Continue where you left off", tint: "bg-brand/10" },
-        { href: `/learn/lessons?lang=${primaryLang}`, icon: "route", label: "Lesson path", sub: "Your serial A1 → C2 journey", tint: "bg-sky-100" },
-        { href: `/learn/speaking?lang=${primaryLang}`, icon: "fox", label: "Speaking with Pip", sub: "Voice call — hold the mic & talk", tint: "bg-red-100" },
-        { href: `/learn/review?lang=${primaryLang}`, icon: "star", label: "Daily review", sub: "2-minute memory check", tint: "bg-amber-100" },
-        { href: `/learn/flashcards?lang=${primaryLang}`, icon: "cards", label: "Flashcards", sub: "Words due for review", tint: "bg-sky-100" },
-        { href: `/learn/quiz?lang=${primaryLang}`, icon: "help", label: "Quiz", sub: "Mixed exercises, instant score", tint: "bg-red-100" },
+        { href: "/dashboard", icon: "home", label: "Dashboard", tint: "bg-brand/10" },
+        { href: `/learn/lessons?lang=${primaryLang}`, icon: "route", label: "Lesson path", tint: "bg-sky-100" },
+        { href: `/learn/speaking?lang=${primaryLang}`, icon: "fox", label: "Speaking with Pip", tint: "bg-red-100" },
+        { href: `/learn/review?lang=${primaryLang}`, icon: "star", label: "Daily review", tint: "bg-amber-100" },
+        { href: `/learn/flashcards?lang=${primaryLang}`, icon: "cards", label: "Flashcards", tint: "bg-sky-100" },
+        { href: `/learn/quiz?lang=${primaryLang}`, icon: "help", label: "Quiz", tint: "bg-red-100" },
       ],
     },
     {
       title: "More",
       items: [
-        { href: `/learn/reading?lang=${primaryLang}`, icon: "book", label: "Reading", sub: "Jokes, stories & fun facts", tint: "bg-sky-100" },
-        { href: `/learn/reading?lang=${primaryLang}&tab=news`, icon: "globe", label: "World news", sub: "Trending headlines, your language", tint: "bg-sky-100" },
-        { href: "/translate", icon: "globe", label: "Translator", sub: "Dictionary + AI sentences", tint: "bg-sky-100" },
-        { href: "/learn/progress", icon: "books", label: "What you learned", sub: "Things you can do now", tint: "bg-red-100" },
+        { href: `/learn/reading?lang=${primaryLang}`, icon: "book", label: "Reading", tint: "bg-sky-100" },
+        { href: `/learn/reading?lang=${primaryLang}&tab=news`, icon: "globe", label: "World news", tint: "bg-sky-100" },
+        { href: "/translate", icon: "globe", label: "Translator", tint: "bg-sky-100" },
+        { href: "/learn/progress", icon: "books", label: "What you learned", tint: "bg-red-100" },
       ],
     },
     {
       title: "Account",
       items: [
-        { href: "/settings", icon: "gear", label: "Settings", sub: "Account & learning language", tint: "bg-ink/5" },
+        { href: "/settings", icon: "gear", label: "Settings", tint: "bg-ink/5" },
         // Admin link ONLY for the admin account (server sets isAdmin in
         // /api/auth/me; /admin itself re-checks on the server).
         ...(user?.isAdmin
-          ? [{ href: "/admin", icon: "key", label: "Admin", sub: "Users & progress overview", tint: "bg-red-100" }]
+          ? [{ href: "/admin", icon: "key", label: "Admin", tint: "bg-red-100" }]
           : []),
       ],
     },
@@ -185,7 +185,6 @@ export default function Nav() {
                                 href={it.href}
                                 role="menuitem"
                                 aria-current={active ? "page" : undefined}
-                                title={it.sub}
                                 className={`flex min-h-[52px] items-center gap-3 rounded-2xl px-3 py-2 transition-colors ${
                                   active ? "bg-brand/[0.08] ring-1 ring-brand/25" : "bg-paper/70 hover:bg-paper"
                                 }`}
@@ -196,9 +195,6 @@ export default function Nav() {
                                 <span className="min-w-0 flex-1">
                                   <span className={`block break-words text-[0.95rem] font-extrabold leading-snug ${active ? "text-brand" : ""}`}>
                                     {it.label}
-                                  </span>
-                                  <span className="block break-words text-[0.8rem] font-semibold leading-snug text-ink/50">
-                                    {it.sub}
                                   </span>
                                 </span>
                               </Link>

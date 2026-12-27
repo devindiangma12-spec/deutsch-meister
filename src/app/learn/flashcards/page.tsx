@@ -51,30 +51,26 @@ function Flashcards() {
   if (needsPick) return <MainLanguagePicker onPick={pick} current={isGuest ? lang : null} />;
   return (
     <div className="mx-auto max-w-2xl py-12">
-      <p className="eyebrow"><Icon name="cards" /> Spaced repetition · a little every day</p>
+      <p className="eyebrow"><Icon name="cards" /> Flashcards</p>
       <div className="mb-6 flex flex-wrap items-center justify-between gap-3">
         <h1 className="display text-[1.65rem] font-extrabold leading-tight sm:text-4xl">Flashcards</h1>
         {isGuest && <GuestLanguageChip lang={lang} onChange={reopenPicker} />}
       </div>
       {counts && (
         <p className="mb-6 text-sm text-ink/50">
-          {counts.started} of {counts.total} unlocked cards started · {counts.mastered} mastered
-          {counts.totalCards > counts.total && <> · <Icon name="lock" /> {counts.totalCards - counts.total} more unlock as you finish lessons</>}
-          {loadCap && <> · New today {loadCap.newToday}/{loadCap.cap} ({loadCap.level} load cap — steady beats cramming)</>}
+          {counts.started} of {counts.total} started · {counts.mastered} mastered
+          {loadCap && <> · New today {loadCap.newToday}/{loadCap.cap}</>}
         </p>
       )}
       {lockedMsg ? (
         <div className="card text-center">
           <p className="display mb-2 text-2xl font-bold"><Icon name="lock" /> Finish your first lesson first</p>
-          <p className="mb-5 text-ink/60">{lockedMsg}</p>
           <Link href={`/learn/lessons?lang=${lang}`} className="btn-primary inline-block"><Icon name="play" /> Go to my first lesson</Link>
         </div>
       ) : !card ? (
         <div className="card text-center">
           <p className="display mb-2 text-2xl font-bold">{done > 0 ? " Session complete!" : "Nothing due right now"}</p>
-          <p className="mb-5 text-ink/60">
-            {done > 0 ? `You reviewed ${done} card${done === 1 ? "" : "s"}. Come back when the next batch is due.` : "All caught up! Finish your next lesson to unlock new cards."}
-          </p>
+          {done > 0 && <p className="mb-5 text-ink/60">{done} reviewed</p>}
           <button className="btn-primary" onClick={load}>Load more cards</button>
         </div>
       ) : (
@@ -98,7 +94,7 @@ function Flashcards() {
                 <span className="text-xs text-ink/40">{card.register} · {card.examSafe ? "exam-safe " : "recognise it — not for exams"}</span>
               </>
             ) : (
-              <span className="text-sm text-ink/40">Tap to reveal meaning</span>
+              <span className="text-ink/30" aria-hidden="true"><Icon name="refresh" /></span>
             )}
           </button>
           <span className="mt-3 inline-flex items-center gap-2">

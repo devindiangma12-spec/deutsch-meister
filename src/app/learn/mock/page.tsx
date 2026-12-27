@@ -121,17 +121,14 @@ function MockInner() {
       {phase === "start" && (
         <div className="card">
           <p className="rounded-2xl bg-amber-50 px-4 py-3 font-bold text-amber-900">
-            <Icon name="alert" /> Practice only — this is NOT an official {lang === "de" ? "Goethe" : "DELF"} paper
-            and gives no certificate. Same 4 parts, same pass marks, so you can feel the real exam.
+            <Icon name="alert" /> Practice only — not official, no certificate.
           </p>
           <p className="mt-4 text-lg font-semibold text-ink/70">
-            4 parts: <Icon name="headphones" /> Listening · <Icon name="book" /> Reading · <Icon name="pen" /> Writing · <Icon name="chat" /> Speaking.
-            Each part is 25 points. Total 100 points.
+            <Icon name="headphones" /> Listening · <Icon name="book" /> Reading · <Icon name="pen" /> Writing · <Icon name="chat" /> Speaking · 25 points each
           </p>
           <p className="mt-2 font-bold">{passText}</p>
           <p className="mt-1 font-semibold text-ink/60">
-            ⏱ Time: {minutes} minutes. The timer submits your paper at zero.
-            Speaking is self-checked: say it out loud, then tick honestly.
+            ⏱ {minutes} minutes
           </p>
           <div className="mt-5 flex flex-wrap gap-2.5" role="group" aria-label="Choose level">
             {(["A1", "A2", "B1", "B2", "C1", "C2"] as MockLevel[]).map((l) => (
@@ -141,9 +138,6 @@ function MockInner() {
               </button>
             ))}
           </div>
-          <p className="mt-3 text-sm font-bold text-ink/45">
-            Full path A1–C2. Mocks are practice in exam style (Goethe / DELF / DALF rules), not official papers.
-          </p>
           <button className="btn-primary mt-6 min-h-[64px] w-full px-8 text-xl" disabled={loading}
             onClick={() => start(seed)}>
             {loading ? "Making your paper… " : ` Start my ${level} mock (${minutes} min)`}
@@ -195,10 +189,6 @@ function MockInner() {
                   </div>
                 ))}
               </div>
-              <p className="mt-4 font-semibold text-ink/60">
-                Speaking was self-checked, so treat this score as practice, not a promise.
-                Look at your answers below, then try a new paper.
-              </p>
               <div className="mt-5 flex flex-wrap justify-center gap-3">
                 <button className="btn-primary min-h-[60px] px-7 text-lg" disabled={loading}
                   onClick={() => start(seed + 1)}>

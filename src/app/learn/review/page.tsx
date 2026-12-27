@@ -76,11 +76,11 @@ function ReviewInner() {
     <div className="mx-auto max-w-2xl py-10">
       <p className="eyebrow"><Icon name="star" /> Daily review · 2 minutes</p>
       <h1 className="display mt-2 text-[1.65rem] font-extrabold leading-tight sm:text-4xl">You know this!</h1>
-      <p className="mt-2 font-semibold text-ink/60">
-        Old friends come back after 1, 3, 7, 14 and 30 days — in a new
-        form each time. Pass the 30-day one and it is truly learned <Icon name="crown" /> 
-        {stats && <> · <Icon name="star" /> {stats.mastered ?? 0} mastered · {stats.due ?? 0} due today</>}
-      </p>
+      {stats && (
+        <p className="mt-2 font-semibold text-ink/60">
+          <Icon name="star" /> {stats.mastered ?? 0} mastered · {stats.due ?? 0} due today
+        </p>
+      )}
 
       {rounds.length === 0 ? (
         <div className="card mt-6 text-center">
@@ -88,11 +88,6 @@ function ReviewInner() {
             <Mascot size={110} lang={lang} mood="celebrate" message="All caught up! " />
           </div>
           <p className="display mt-2 text-2xl font-extrabold">Nothing due today <Icon name="party" /> </p>
-          <p className="mt-1 font-semibold text-ink/60">
-            {stats?.guest
-              ? "Log in so your review queue is saved and comes back on the right days."
-              : "Your memory is safe. Come back tomorrow — or learn something new!"}
-          </p>
           <Link href={`/learn/lessons?lang=${lang}`} className="btn-primary mt-4 inline-block min-h-[56px] px-8 py-3 text-lg">
             <Icon name="play" /> Continue my lessons
           </Link>
@@ -105,11 +100,6 @@ function ReviewInner() {
           </div>
           <p className="display mt-2 text-2xl font-extrabold">
             Review done — {right} of {rounds.length} remembered <Icon name="star" /> 
-          </p>
-          <p className="mt-1 font-semibold text-ink/60">
-            {right === rounds.length
-              ? "Perfect memory! These come back later, further apart each time."
-              : "The tricky ones come back tomorrow — that is how memory grows. No punishment!"}
           </p>
           <Link href={`/learn/lessons?lang=${lang}`} className="btn-primary mt-4 inline-block min-h-[56px] px-8 py-3 text-lg">
             <Icon name="play" /> Now my new lesson

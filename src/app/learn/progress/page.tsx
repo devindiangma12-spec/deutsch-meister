@@ -139,10 +139,6 @@ export default function Progress() {
     <div className="mx-auto max-w-2xl py-12">
       <p className="eyebrow"><Icon name="books" /> <Icon name={LANG_LABEL[lang].flag} /> {LANG_LABEL[lang].name} · what you learned</p>
       <h1 className="display text-[1.65rem] font-extrabold leading-tight sm:text-4xl">Things you can do now</h1>
-      <p className="mt-1 text-sm text-ink/50">
-        Real things you can say and do — not points. Your XP, streak and
-        next lesson live on the <Link href="/dashboard" className="font-semibold text-brand">Dashboard</Link>.
-      </p>
 
       <div className="card card-tint mt-6 flex flex-wrap items-center gap-5">
         <Mascot size={104} lang={lang}
@@ -166,11 +162,9 @@ export default function Progress() {
       </div>
 
       <div className="card mt-6">
-        <h2 className="section-title mb-2"><Icon name="crown" /> Mastery — proven, not just clicked</h2>
+        <h2 className="section-title mb-2"><Icon name="crown" /> Mastery</h2>
         <p className="text-sm font-semibold text-ink/60">
-          Mastery = lessons done + Boss beaten + memory reviews passed over
-          1/3/7/14/30 days. <Icon name="star" /> {s.review?.mastered ?? 0} items truly learned
-          (30-day check passed) · <Icon name="crown" /> {s.bossPassed ?? 0} Boss levels beaten.
+          <Icon name="star" /> {s.review?.mastered ?? 0} truly learned · <Icon name="crown" /> {s.bossPassed ?? 0} Boss levels beaten
           {s.review?.due > 0 && (
             <> <Link href={`/learn/review?lang=${lang}`} className="font-extrabold text-brand">
               <Icon name="star" /> {s.review.due} due today — 2-minute review</Link></>

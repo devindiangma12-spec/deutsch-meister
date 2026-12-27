@@ -46,18 +46,12 @@ export default function ChooseLanguage() {
   return (
     <div className="mx-auto max-w-3xl py-16">
       <p className="eyebrow"><Icon name="fox" /> One main language</p>
-      <h1 className="display mb-2 text-[1.65rem] font-extrabold leading-tight sm:text-4xl">What do you want to study?</h1>
-      <p className="mb-8 text-ink/60">
-        Pick your one main language. Every login continues it exactly where you
-        left off. Want another language later? Switch in Menu → Settings →
-        Learning — your progress in each language is saved separately.
-      </p>
+      <h1 className="display mb-8 text-[1.65rem] font-extrabold leading-tight sm:text-4xl">What do you want to study?</h1>
       <div className="grid gap-4 sm:grid-cols-2">
         {OPTIONS.map((o) => (
           <button key={o.choice} onClick={() => pick(o.choice)} disabled={busy !== null}
             className={`card card-hover text-left transition hover:border-brand ${current === o.choice ? "!border-brand ring-2 ring-brand/30" : ""}`}>
             <p className="display mb-2 flex items-center gap-2 text-xl font-extrabold"><Icon name={o.flag} /> {o.name}</p>
-            <p className="text-sm text-ink/60">{o.detail}</p>
             <p className="mt-4 font-semibold text-brand">
               {busy === o.choice ? "Saving…" : current === o.choice ? "Current main language " : "Choose"}
             </p>

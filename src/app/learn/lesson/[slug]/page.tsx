@@ -115,11 +115,6 @@ function LessonInner() {
           <p className="mb-2 text-lg font-semibold text-ink/60">
             {lesson.unit} · {lesson.role}
           </p>
-          <p className="mx-auto mb-6 max-w-md text-ink/60">
-            Clear the lesson before it first — finish its game with every
-            question right (wrong answers get retried). Then this circle
-            unlocks. No skipping, step by step! <Icon name="fox" /> 
-          </p>
           {prev && (
             <Link href={`/learn/lesson/${encodeURIComponent(prev.slug)}`}
               className="btn-primary inline-block min-h-[60px] px-8 py-3 text-xl">

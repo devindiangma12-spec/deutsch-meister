@@ -95,7 +95,7 @@ function QuizInner() {
   if (needsPick) return <MainLanguagePicker onPick={pick} current={isGuest ? lang : null} />;
   return (
     <div className="mx-auto max-w-2xl py-12">
-      <p className="eyebrow"><Icon name="trophy" /> Easy quiz · <Icon name="star" /> +5 XP for every right answer</p>
+      <p className="eyebrow"><Icon name="trophy" /> Quiz · <Icon name="star" /> +5 XP</p>
       <div className="mb-6 flex flex-wrap items-center justify-between gap-3">
         <h1 className="display text-[1.65rem] font-extrabold leading-tight sm:text-4xl">Quiz</h1>
         {isGuest && <GuestLanguageChip lang={lang} onChange={reopenPicker} />}
@@ -107,7 +107,6 @@ function QuizInner() {
             <Mascot size={100} lang={lang} mood="encourage" message="First lesson first! " />
           </div>
           <p className="display mb-2 text-2xl font-bold"><Icon name="lock" /> Finish your first lesson first</p>
-          <p className="mb-5 text-lg font-semibold text-ink/60">{lockedMsg}</p>
           <Link href={`/learn/lessons?lang=${lang}`} className="btn-primary inline-block min-h-[60px] px-8 py-3 text-xl">
             <Icon name="play" /> Go to my first lesson
           </Link>
@@ -119,9 +118,6 @@ function QuizInner() {
           <div className="mb-3 flex justify-center">
             <Mascot size={100} lang={lang} mood="happy" message="10 easy questions! " />
           </div>
-          <p className="mb-5 text-lg font-semibold text-ink/60">
-            One question at a time. Pip shows you the right answer every time.
-          </p>
           <button className="btn-primary min-h-[60px] px-8 text-xl" onClick={start} disabled={busy}>
             <Icon name="play" /> Start quiz
           </button>
@@ -228,7 +224,7 @@ function QuizInner() {
           <p className="mb-6 text-center text-lg font-semibold text-ink/60">
             {result.score === result.total
               ? "Perfect score! "
-              : "The ones you missed will come back in your practice. That is how we learn!"}
+              : ""}
           </p>
           <button className="btn-primary min-h-[60px] w-full text-xl" onClick={start}><Icon name="play" /> Play again</button>
         </div>

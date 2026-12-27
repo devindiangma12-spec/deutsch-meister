@@ -60,13 +60,7 @@ export default function TranslatePage() {
   return (
     <div className="mx-auto max-w-3xl py-12">
       <p className="eyebrow"><Icon name="refresh" /> German ↔ French ↔ English</p>
-      <h1 className="display mb-2 text-[1.65rem] font-extrabold leading-tight sm:text-4xl">Translator</h1>
-      <p className="mb-8 text-ink/60">
-        Two answers, side by side: the <strong>dictionary</strong> (every flashcard word +
-        an everyday phrase book — exact for words, honest about what it does not know) and{" "}
-        <strong>AI translation</strong> for full sentences, the natural way a native would
-        say it. If the AI is not switched on, its card says so — nothing is invented.
-      </p>
+      <h1 className="display mb-8 text-[1.65rem] font-extrabold leading-tight sm:text-4xl">Translator</h1>
       <div className="card space-y-4">
         <div className="flex flex-wrap items-center gap-3">
           {select(from, setFrom)}
@@ -76,7 +70,7 @@ export default function TranslatePage() {
         </div>
         <textarea className="input min-h-28 text-lg" value={text}
           onChange={(e) => setText(e.target.value)}
-          placeholder="Type a word or a full sentence… e.g. Guten Morgen, le chien, I would like a coffee please" />
+          placeholder="Type here…" />
         <button className="btn-primary" onClick={run} disabled={busy || !text.trim()}>
           {busy ? "Translating…" : "Translate"}
         </button>

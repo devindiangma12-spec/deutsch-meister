@@ -56,9 +56,6 @@ function ReadingInner() {
         <h1 className="display text-[1.65rem] font-extrabold leading-tight sm:text-4xl">Reading <Icon name={LANG_LABEL[lang].flag} /></h1>
         {isGuest && <GuestLanguageChip lang={lang} onChange={reopenPicker} />}
       </div>
-      <p className="mb-6 text-sm text-ink/50">
-        Fun reading in {LANG_LABEL[lang].name} at your level — jokes, stories, facts,
-        and the world's trending news in your learning language. Tap to listen, and open the English help only when you need it.      </p>
       <div className="mb-4 flex flex-wrap items-center gap-3">
         <div className="tab-track" role="tablist">
           <span className="tab-pill" style={{ transform: `translateX(${Math.max(0, TABS.findIndex(([t]) => t === tab)) * 100}%)`, width: `${100 / TABS.length}%` }} />
@@ -88,7 +85,6 @@ function ReadingInner() {
             <p className="font-bold">
               {news?.live ? ` Live world trending news — ${news.source}` : " Starter headlines (live feed unreachable right now)"}
             </p>
-            <p className="mt-1">{news?.note}</p>
             {news?.fetchedAt && <p className="mt-1 text-xs opacity-70">Updated {new Date(news.fetchedAt).toLocaleString()} · refreshes hourly</p>}
           </div>
           {(news?.items ?? []).map((n: any, i: number) => (
@@ -116,7 +112,7 @@ function ReadingInner() {
           ))}
         </div>
       ) : items.length === 0 ? (
-        <EmptyState icon="book" title="Nothing at this level yet" text="Try All levels, or another tab — jokes, stories and facts are waiting." actionLabel="Show all levels" onAction={() => setLevel("all")} />
+        <EmptyState icon="book" title="Nothing at this level yet" actionLabel="Show all levels" onAction={() => setLevel("all")} />
       ) : (
         <div className="space-y-4">
           {items.map((it) => (

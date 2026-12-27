@@ -39,14 +39,9 @@ export default function AuthForm({ mode }: { mode: "login" | "register" }) {
   return (
     <div className="mx-auto max-w-md py-16">
       <p className="eyebrow"><Icon name="fox" /> DeuFra</p>
-      <h1 className="display mb-2 text-[1.65rem] font-extrabold leading-tight sm:text-4xl">
+      <h1 className="display mb-8 text-[1.65rem] font-extrabold leading-tight sm:text-4xl">
         {mode === "register" ? "Create your account" : "Welcome back"}
       </h1>
-      <p className="mb-8 text-ink/60">
-        {mode === "register"
-          ? "Free forever for the core learning tools. Your progress is saved to your account."
-          : "Log in to continue your German and French progress."}
-      </p>
       <form onSubmit={submit} className="card space-y-4">
         {mode === "register" && (
           <label className="block">

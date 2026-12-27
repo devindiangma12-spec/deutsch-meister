@@ -61,12 +61,11 @@ export default function Settings() {
 
       <section className="card">
         <h2 className="section-title mb-1">Learning</h2>
-        <p className="mb-5 text-sm text-ink/60">
-          You learn <b>one main language</b> at a time
-          {current ? <> — right now <b><Icon name={current.flag} /> {current.name}</b></> : null}.
-          Switch here whenever you want; progress in each language is saved
-          separately, so switching back continues exactly where you left it.
-        </p>
+        {current && (
+          <p className="mb-5 text-sm font-semibold text-ink/60">
+            <Icon name={current.flag} /> {current.name}
+          </p>
+        )}
         <div className="grid gap-3 sm:grid-cols-2">
           {AVAILABLE_LANGUAGES.map((l) => {
             const isCurrent = user.languageChoice === l.code;

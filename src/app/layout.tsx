@@ -28,14 +28,13 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Nav />
         <main className="mx-auto w-full max-w-6xl px-4 pb-24 sm:px-6">{children}</main>
         <footer className="border-t border-ink/10 bg-white/60">
-          <div className="mx-auto grid w-full max-w-6xl gap-8 px-4 py-10 sm:grid-cols-3 sm:px-6">
+          <div className="mx-auto grid w-full max-w-6xl gap-8 px-4 py-10 sm:grid-cols-2 sm:px-6">
             <div>
               <p className="font-display text-xl font-extrabold">
                 Deu<span className="text-brand">Fra</span>
               </p>
-              <p className="mt-2 max-w-xs text-sm font-semibold leading-relaxed text-ink/55">
-                German and French from Pre-A1 to C2, taught through English —
-                one clear, serial lesson at a time.
+              <p className="mt-2 text-sm font-semibold text-ink/55">
+                <Icon name="flag-de" /> German · <Icon name="flag-fr" /> French · Pre-A1 to C2
               </p>
             </div>
             <nav aria-label="Product" className="text-sm font-semibold text-ink/60">
@@ -46,13 +45,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                 <li><a className="hover:text-brand" href="/login">Log in</a></li>
               </ul>
             </nav>
-            <div className="text-sm font-semibold leading-relaxed text-ink/55">
-              <p className="font-extrabold uppercase tracking-wider text-ink/40">Our promise</p>
-              <p className="mt-3">
-                Nothing is tested before it is taught. Progress is tracked
-                honestly — no inflated numbers, no guaranteed-fluency claims.
-              </p>
-            </div>
           </div>
           <div className="border-t border-ink/[0.06] py-4 text-center text-xs font-semibold text-ink/40">
             © {new Date().getFullYear()} DeuFra. Learn German. Learn French. One lesson at a time.

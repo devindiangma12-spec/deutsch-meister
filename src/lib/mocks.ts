@@ -247,7 +247,7 @@ export function buildMock(lang: LangCode, level: MockLevel, seed = 1): MockPaper
   return {
     id: `mock-${lang}-${level}-${seed}`, lang, level, seed,
     title: `${langName} ${level} mock exam`, examLabel, official: false,
-    disclaimer: `Practice only — this is NOT an official ${lang === "de" ? "Goethe" : level.startsWith("C") ? "DALF" : "DELF"} paper and gives no certificate. It uses the same 4 parts and pass marks so you can feel the real exam.`,
+    disclaimer: "Practice only — not official, no certificate.",
     durationMinutes: ({ A1: 65, A2: 90, B1: 120, B2: 150, C1: 180, C2: 210 } as any)[level] + (lang === "fr" ? 15 : 0),
     totalPoints: 100,
     passRule: lang === "de" && ["B1", "B2", "C1", "C2"].includes(level)
