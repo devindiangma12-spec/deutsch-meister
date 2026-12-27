@@ -614,3 +614,28 @@ html.dark .bg-ink.text-white { color: #0f1720; }
 @keyframes page-in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
 .page-in { animation: page-in .22s ease-out both; }
 @media (prefers-reduced-motion: reduce) { .page-in { animation: none; } }
+
+/* ---------- Streak flame (Dev, 2026-12-28) ----------
+   Alive = today done: flame flickers/sways with a warm glow.
+   Dead = today not done yet: grey and still. Transform/opacity only. */
+.streak-flame { position: relative; display: inline-flex; vertical-align: -0.32em; }
+.streak-flame svg { transform-origin: 50% 88%; }
+.streak-flame-alive::before {
+  content: ""; position: absolute; inset: -55% -45%; border-radius: 999px;
+  background: radial-gradient(circle, rgba(249,115,22,0.38) 0%, rgba(249,115,22,0) 68%);
+  animation: flame-glow 1.15s ease-in-out infinite alternate; pointer-events: none;
+}
+.streak-flame-alive svg { animation: flame-flicker 0.9s ease-in-out infinite; }
+.streak-flame-goal::before { inset: -80% -65%; background: radial-gradient(circle, rgba(220,38,38,0.42) 0%, rgba(249,115,22,0) 70%); }
+.streak-flame-goal svg { animation-duration: 0.62s; }
+.streak-flame-dead { opacity: 0.45; filter: grayscale(1); }
+@keyframes flame-flicker {
+  0%, 100% { transform: scale(1, 1) rotate(-2.5deg); }
+  30% { transform: scale(1.06, 1.14) rotate(2deg); }
+  55% { transform: scale(0.96, 0.93) rotate(-3.5deg); }
+  78% { transform: scale(1.04, 1.1) rotate(3deg); }
+}
+@keyframes flame-glow { from { opacity: 0.55; transform: scale(0.9); } to { opacity: 1; transform: scale(1.12); } }
+@media (prefers-reduced-motion: reduce) {
+  .streak-flame-alive svg, .streak-flame-alive::before { animation: none; }
+}

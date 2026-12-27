@@ -35,19 +35,25 @@ export default function Dashboard() {
 
   const lang: LangCode = (data.chosenLangs?.[0] ?? data.languageChoice) as LangCode;
   const s = data[lang];
+  // Streak flame lives only when today is actually done (Dev, 2026-12-28):
+  // active today = lastActiveDay is today (UTC, same day key the API uses)
+  // or XP already earned today. Goal complete = stronger flame.
+  const todayKey = new Date().toISOString().slice(0, 10);
+  const streakAlive = s?.lastActiveDay === todayKey || (s?.dailyGoal?.todayXp ?? 0) > 0;
+  const goalDone = (s?.dailyGoal?.pct ?? 0) >= 100;
   const { name } = LANG_LABEL[lang];
 
   return (
     <div className="mx-auto w-full max-w-2xl space-y-5 py-8 sm:py-12">
       {/* 1 · Pip */}
       <section className="card card-tint flex flex-col items-center gap-4 text-center sm:flex-row sm:text-left">
-        <Mascot size={112} lang={lang}
-          mood={s?.streak > 0 ? "happy" : "encourage"}
+        <Mascot size={176} lang={lang}
+          mood={goalDone ? "celebrate" : s?.streak > 0 ? "happy" : "encourage"}
           message={s?.streak > 0
             ? `${s.streak}-day streak — keep it burning! `
             : "Hi! Shall we learn together?"} />
         <div className="min-w-0 flex-1">
-          <p className="font-display text-xl font-extrabold">Pip, your learning buddy</p>
+          <p className="font-display text-2xl font-extrabold sm:text-3xl">Pip, your learning buddy</p>
         </div>
       </section>
 
@@ -86,7 +92,11 @@ export default function Dashboard() {
         <div className="flex flex-wrap items-center justify-between gap-2">
           <p className="font-display text-xl font-extrabold"><Icon name="star" /> Account Level {data.level.level}</p>
           <p className="text-sm text-ink/50">
-            {data.level.xpToNextLevel} XP to Level {data.level.level + 1} · {data.user.xp} total XP · <Icon name="flame" /> {data.user.streak} day streak
+            {data.level.xpToNextLevel} XP to Level {data.level.level + 1} · {data.user.xp} total XP ·{" "}
+            <span className={`streak-flame ${streakAlive ? "streak-flame-alive" : "streak-flame-dead"} ${goalDone ? "streak-flame-goal" : ""}`} aria-hidden="true">
+              <Icon name="flame" className="h-6 w-6" />
+            </span>{" "}
+            {data.user.streak} day streak
           </p>
         </div>
         <div className="progress mt-3">

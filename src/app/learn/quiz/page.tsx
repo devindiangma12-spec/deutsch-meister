@@ -98,7 +98,7 @@ function QuizInner() {
       {lockedMsg && questions.length === 0 && !result && (
         <div className="card text-center">
           <div className="mb-3 flex justify-center">
-            <Mascot size={100} lang={lang} mood="encourage" message="Locked" />
+            <Mascot size={132} lang={lang} mood="encourage" message="Locked" />
           </div>
           <p className="display mb-2 text-2xl font-bold"><Icon name="lock" /> Finish your first lesson first</p>
           <Link href={`/learn/lessons?lang=${lang}`} className="btn-primary inline-block min-h-[60px] px-8 py-3 text-xl">
@@ -110,7 +110,7 @@ function QuizInner() {
       {questions.length === 0 && !result && !lockedMsg && (
         <div className="card text-center">
           <div className="mb-3 flex justify-center">
-            <Mascot size={100} lang={lang} mood="happy" message="Quiz!" />
+            <Mascot size={132} lang={lang} mood="happy" message="Quiz!" />
           </div>
           <button className="btn-primary min-h-[60px] px-8 text-xl" onClick={start} disabled={busy}>
             <Icon name="play" /> Start quiz

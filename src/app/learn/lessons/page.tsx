@@ -248,7 +248,7 @@ function LessonsInner() {
         {isGuest && <GuestLanguageChip lang={lang} onChange={reopenPicker} />}
       </div>
       <div className="mb-4 flex items-center gap-4">
-        <Mascot size={92} lang={lang}
+        <Mascot size={124} lang={lang}
           mood={doneCount === 0 ? "happy" : "idle"}
           message={doneCount === 0
             ? "Hi!"
