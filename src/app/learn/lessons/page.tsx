@@ -85,6 +85,14 @@ function LessonsInner() {
   const [nextLesson, setNextLesson] = useState<string | null>(null);
   const [activities, setActivities] = useState<any[]>([]);
   const [loaded, setLoaded] = useState(false);
+  const [visibleUnits, setVisibleUnits] = useState(6);
+  const [showTop, setShowTop] = useState(false);
+  useEffect(() => {
+    const onScroll = () => setShowTop(window.scrollY > 600);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
   const load = useCallback(async () => {
     const [d, a] = await Promise.all([
       fetch(`/api/lessons?lang=${lang}`).then((r) => r.json()),
@@ -168,6 +176,15 @@ function LessonsInner() {
   }, [lessons, activities, nextLesson]);
   const nextIdx = useMemo(
     () => lessons.findIndex((l) => l.slug === nextLesson), [lessons, nextLesson]);
+  const flatUnits = useMemo(() => levelGroups.flatMap((g) => g.units), [levelGroups]);
+  const visibleUnitNumbers = useMemo(
+    () => new Set(flatUnits.slice(0, visibleUnits).map((u) => u.unitNumber)),
+    [flatUnits, visibleUnits]);
+  useEffect(() => {
+    if (!currentUnit) return;
+    const i = flatUnits.findIndex((u) => u.unitNumber === currentUnit.unitNumber);
+    if (i >= 0) setVisibleUnits((v) => Math.max(v, i + 3));
+  }, [currentUnit, flatUnits]);
 
   // ---- Scrolling: hash target wins; otherwise open at your unit ----
   const scrolledFor = useRef<string>("");
@@ -182,9 +199,23 @@ function LessonsInner() {
     };
   }, []);
   const jumpTo = useCallback((id: string, block: ScrollLogicalPosition = "start") => {
-    document.getElementById(id)?.scrollIntoView({ behavior: "smooth", block });
+    // Expand chunks first if target unit/level is not rendered yet.
+    if (id.startsWith("unit-")) {
+      const n = Number(id.slice(5));
+      const i = flatUnits.findIndex((u) => u.unitNumber === n);
+      if (i >= 0) setVisibleUnits((v) => Math.max(v, i + 3));
+    } else if (id.startsWith("level-")) {
+      const g = levelGroups.find((x) => levelAnchor(x.level) === id);
+      if (g?.units.length) {
+        const i = flatUnits.findIndex((u) => u.unitNumber === g.units[0].unitNumber);
+        if (i >= 0) setVisibleUnits((v) => Math.max(v, i + 6));
+      }
+    }
+    requestAnimationFrame(() => setTimeout(() => {
+      document.getElementById(id)?.scrollIntoView({ behavior: "smooth", block });
+    }, 60));
     history.replaceState(null, "", `#${id}`);
-  }, []);
+  }, [flatUnits, levelGroups]);
   useEffect(() => {
     // Wait until the loaded lessons really belong to this language
     // (guest language switch reloads the path).
@@ -208,7 +239,7 @@ function LessonsInner() {
     return () => clearTimeout(t);
   }, [lessons, lang, currentUnit]);
 
-  if (!ready) return <Skeleton />;
+  if (!ready || !loaded) return <Skeleton variant="lesson" />;
   if (needsPick) return <MainLanguagePicker onPick={pick} current={isGuest ? lang : null} />;
   return (
     <div className="mx-auto max-w-3xl py-12">
@@ -268,7 +299,7 @@ function LessonsInner() {
         ))}
       </nav>
 
-      {levelGroups.map((g, gi) => (
+      {levelGroups.filter((g) => g.units.some((u) => visibleUnitNumbers.has(u.unitNumber))).map((g, gi) => (
         <section key={g.level} id={levelAnchor(g.level)} className="unit-anchor mt-12"
           aria-label={`${g.level} — ${g.label}`}>
           {/* LEVEL header */}
@@ -300,7 +331,7 @@ function LessonsInner() {
           </div>
 
           {/* UNIT sections inside the level */}
-          {g.units.map((u) => {
+          {g.units.filter((u) => visibleUnitNumbers.has(u.unitNumber)).map((u) => {
             const [c1, c2] = UNIT_COLORS[(u.unitNumber + gi) % UNIT_COLORS.length];
             const bannerBg = u.state === "done"
               ? "linear-gradient(120deg, #0284c7, #38bdf8)"
@@ -419,6 +450,25 @@ function LessonsInner() {
         </section>
       ))}
 
+      {visibleUnits < flatUnits.length && (
+        <div className="mt-10 text-center">
+          <button type="button"
+            onClick={() => setVisibleUnits((v) => v + 8)}
+            className="btn-primary min-h-[48px] px-6">
+            Show more lessons
+          </button>
+          <p className="mt-2 text-sm font-bold text-ink/50">
+            Showing {Math.min(visibleUnits, flatUnits.length)} of {flatUnits.length} units
+          </p>
+        </div>
+      )}
+      {showTop && (
+        <button type="button" aria-label="Back to top"
+          onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
+          className="fixed bottom-5 right-5 z-40 flex h-12 w-12 items-center justify-center rounded-full bg-brand text-xl font-black text-white shadow-lg">
+          ↑
+        </button>
+      )}
       <div className="card mt-12 text-center ring-2 ring-dashed ring-ink/15">
         <p className="display text-2xl font-extrabold"><Icon name="trophy" /> Full path: Pre-A1 to C2</p>
       </div>
