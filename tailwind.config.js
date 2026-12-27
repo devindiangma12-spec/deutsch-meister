@@ -4,14 +4,14 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        ink: "#191423",
-        paper: "#f7fcff",
-        cream: "#e0f2fe",
-        brand: { DEFAULT: "#dc2626", dark: "#b91c1c", soft: "#fee2e2" },
-        bleu: { DEFAULT: "#0284c7", dark: "#075985", soft: "#e0f2fe" },
-        gold: { DEFAULT: "#38bdf8", soft: "#e0f2fe" },
-        mint: { DEFAULT: "#0284c7", soft: "#e0f2fe" },
-        grape: { DEFAULT: "#dc2626", soft: "#fee2e2" },
+        ink: "rgb(var(--c-ink) / <alpha-value>)",
+        paper: "rgb(var(--c-paper) / <alpha-value>)",
+        cream: "rgb(var(--c-cream) / <alpha-value>)",
+        brand: { DEFAULT: "#dc2626", dark: "#b91c1c", soft: "rgb(var(--c-brand-soft) / <alpha-value>)" },
+        bleu: { DEFAULT: "#0284c7", dark: "#075985", soft: "rgb(var(--c-bleu-soft) / <alpha-value>)" },
+        gold: { DEFAULT: "#38bdf8", soft: "rgb(var(--c-bleu-soft) / <alpha-value>)" },
+        mint: { DEFAULT: "#0284c7", soft: "rgb(var(--c-bleu-soft) / <alpha-value>)" },
+        grape: { DEFAULT: "#dc2626", soft: "rgb(var(--c-brand-soft) / <alpha-value>)" },
       },
       fontFamily: {
         sans: ["var(--font-body)", "system-ui", "sans-serif"],

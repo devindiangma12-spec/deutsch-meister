@@ -4,6 +4,7 @@ import Skeleton from "@/components/Skeleton";
 import Icon from "@/components/Icon";
 import { useRouter } from "next/navigation";
 import { AVAILABLE_LANGUAGES, type LanguageChoice } from "@/lib/choice";
+import { applyTheme, saveTheme, storedTheme, type ThemeChoice } from "@/lib/theme";
 
 /**
  * Settings. Account details + Learning: the ONE place to switch the main
@@ -18,6 +19,22 @@ export default function Settings() {
   const [busy, setBusy] = useState<LanguageChoice | null>(null);
   const [error, setError] = useState("");
   const [saved, setSaved] = useState("");
+  const [theme, setTheme] = useState<ThemeChoice>("light");
+
+  useEffect(() => { setTheme(storedTheme()); }, []);
+  // Follow the device live while "System" is chosen.
+  useEffect(() => {
+    if (theme !== "system") return;
+    const mq = window.matchMedia("(prefers-color-scheme: dark)");
+    const onChange = () => applyTheme("system");
+    mq.addEventListener("change", onChange);
+    return () => mq.removeEventListener("change", onChange);
+  }, [theme]);
+
+  function chooseTheme(choice: ThemeChoice) {
+    setTheme(choice);
+    saveTheme(choice);
+  }
 
   useEffect(() => {
     fetch("/api/auth/me").then(async (r) => {
@@ -57,6 +74,25 @@ export default function Settings() {
           <div className="flex justify-between"><dt className="text-ink/50">Name</dt><dd className="font-semibold">{user.name}</dd></div>
           <div className="flex justify-between"><dt className="text-ink/50">Email</dt><dd className="font-semibold">{user.email}</dd></div>
         </dl>
+      </section>
+
+      <section className="card mb-6">
+        <h2 className="section-title mb-4">Appearance</h2>
+        <div className="grid grid-cols-3 gap-3">
+          {([
+            { code: "light", label: "Light", icon: "sun" },
+            { code: "dark", label: "Dark", icon: "moon" },
+            { code: "system", label: "System", icon: "phone" },
+          ] as const).map((t) => {
+            const isCurrent = theme === t.code;
+            return (
+              <button key={t.code} onClick={() => chooseTheme(t.code)} aria-pressed={isCurrent}
+                className={`card-hover min-h-[44px] rounded-2xl border-2 p-4 text-center transition ${isCurrent ? "border-brand ring-2 ring-brand/30" : "border-ink/10 hover:border-brand"}`}>
+                <p className="display text-lg font-extrabold"><Icon name={t.icon} /> {t.label}</p>
+              </button>
+            );
+          })}
+        </div>
       </section>
 
       <section className="card">

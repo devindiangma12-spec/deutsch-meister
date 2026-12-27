@@ -13,6 +13,31 @@
 :root {
   --font-display: "Baloo 2", "Nunito", system-ui, sans-serif;
   --font-body: "Nunito", system-ui, sans-serif;
+  /* Theme tokens (Dev, 2026-12-27 — dark theme in Menu → Settings).
+     ink/paper/cream/soft tints flip via these variables; brand red and
+     bleu stay Dev's colours in both themes. */
+  --c-ink: 25 20 35;
+  --c-paper: 247 252 255;
+  --c-cream: 224 242 254;
+  --c-brand-soft: 254 226 226;
+  --c-bleu-soft: 224 242 254;
+  --surface: #ffffff;
+  --surface-tint: #f6fbfe;
+  --bg-1: #ffffff;
+  --bg-2: #f2f9fe;
+  color-scheme: light;
+}
+html.dark {
+  --c-ink: 237 242 247;
+  --c-paper: 15 23 32;
+  --c-cream: 27 42 58;
+  --c-brand-soft: 76 20 26;
+  --c-bleu-soft: 14 47 74;
+  --surface: #182633;
+  --surface-tint: #1c2e3e;
+  --bg-1: #0c141d;
+  --bg-2: #101c27;
+  color-scheme: dark;
 }
 body {
   @apply bg-paper font-sans text-ink antialiased;
@@ -21,8 +46,8 @@ body {
      in the corners, one gentle red accent, and a barely-there dot grid
      so white cards still read as cards. Kept very pale for readability
      on mobile in bright light. */
-  background-color: #ffffff;
-  background-image: linear-gradient(180deg, #ffffff 0%, #f2f9fe 100%);
+  background-color: var(--bg-1);
+  background-image: linear-gradient(180deg, var(--bg-1) 0%, var(--bg-2) 100%);
 }
 ::selection { background: #dc2626; color: #fff; }
 h1, h2, h3 { @apply font-display; letter-spacing: -0.01em; text-wrap: balance; }
@@ -47,8 +72,9 @@ h1, h2, h3 { @apply font-display; letter-spacing: -0.01em; text-wrap: balance; }
        (Dev screenshot 2026-12-27: level chips squeezed into tall ovals
        with wrapped/clipped text). Long chips clamp to the row width
        via max-width and wrap inside; long rows scroll instead. */
-    @apply inline-flex min-h-[44px] max-w-full flex-none items-center justify-center gap-1.5 rounded-full bg-white px-3.5 py-1.5 text-center text-sm font-extrabold leading-tight;
-    border: 1px solid rgb(15 23 42 / 0.12);
+    @apply inline-flex min-h-[44px] max-w-full flex-none items-center justify-center gap-1.5 rounded-full px-3.5 py-1.5 text-center text-sm font-extrabold leading-tight;
+    background: var(--surface);
+    border: 1px solid rgb(var(--c-ink) / 0.12);
     box-shadow: 0 3px 0 rgba(25, 20, 35, 0.1);
     transition: transform 0.12s, border-color 0.12s, background 0.12s;
   }
@@ -74,21 +100,23 @@ span.chip { text-align: left; }
 .btn-gold { @apply btn text-ink; background: #0ea5e9; box-shadow: 0 5px 0 #0369a1; }
 .btn-gold:hover { filter: brightness(1.05); transform: translateY(-1px); }
 .btn-gold:active { transform: translateY(3px); box-shadow: 0 1px 0 #0369a1; }
-.btn-ghost { @apply btn border-2 border-ink/10 bg-white hover:border-brand/50 hover:text-brand; box-shadow: 0 4px 0 rgba(25, 20, 35, 0.1); }
+.btn-ghost { @apply btn border-2 border-ink/10 hover:border-brand/50 hover:text-brand; background: var(--surface); box-shadow: 0 4px 0 rgba(25, 20, 35, 0.1); }
 .btn-ghost:active { box-shadow: 0 1px 0 rgba(25, 20, 35, 0.1); }
 .btn:disabled, .btn-primary:disabled, .btn-bleu:disabled, .btn-gold:disabled, .btn-ghost:disabled { opacity: 0.55; pointer-events: none; }
 
 /* Cards */
 .card {
-  @apply rounded-3xl bg-white p-6;
-  border: 1px solid rgb(15 23 42 / 0.08);
+  @apply rounded-3xl p-6;
+  background: var(--surface);
+  border: 1px solid rgb(var(--c-ink) / 0.08);
   box-shadow: 0 1px 1px rgb(2 132 199 / 0.05), 0 4px 10px rgb(2 132 199 / 0.06), 0 18px 36px -22px rgb(15 23 42 / 0.35);
 }
 .card-hover { transition: transform 0.18s cubic-bezier(0.22,1,0.36,1), box-shadow 0.18s; }
 .card-hover:hover { transform: translateY(-3px); box-shadow: 0 4px 0 rgba(25,20,35,0.06), 0 26px 44px -22px rgba(25,20,35,0.4); }
-.card-tint { background: #f6fbfe; }
+.card-tint { background: var(--surface-tint); }
 .input {
-  @apply w-full rounded-2xl border-2 border-ink/10 bg-white px-4 py-3 font-semibold outline-none transition placeholder:font-semibold placeholder:text-ink/35 focus:border-brand focus:ring-4 focus:ring-brand/15;
+  background: var(--surface);
+  @apply w-full rounded-2xl border-2 border-ink/10 px-4 py-3 font-semibold outline-none transition placeholder:font-semibold placeholder:text-ink/35 focus:border-brand focus:ring-4 focus:ring-brand/15;
 }
 .stat-tile { @apply rounded-2xl bg-cream px-4 py-3 text-center; }
 .stat-num { @apply font-display text-2xl font-extrabold leading-none; font-variant-numeric: tabular-nums; }
@@ -149,14 +177,14 @@ span.chip { text-align: left; }
 }
 .pip-bubble {
   position: relative; margin-bottom: 7px; max-width: 240px; text-align: center;
-  background: #fff; border: 2px solid rgba(125, 211, 252, 0.75); border-radius: 18px;
+  background: var(--surface); border: 2px solid rgba(125, 211, 252, 0.75); border-radius: 18px;
   padding: 8px 14px; font-weight: 700; font-size: 0.9rem; line-height: 1.3;
   box-shadow: 0 4px 0 rgba(14, 165, 233, 0.16), 0 14px 24px -16px rgba(2, 132, 199, 0.45);
   animation: pip-pop 0.34s cubic-bezier(0.34, 1.45, 0.64, 1) both;
 }
 .pip-bubble-tail {
   position: absolute; left: 50%; bottom: -8px; width: 14px; height: 14px;
-  background: #fff; border-right: 2px solid rgba(125, 211, 252, 0.75); border-bottom: 2px solid rgba(125, 211, 252, 0.75);
+  background: var(--surface); border-right: 2px solid rgba(125, 211, 252, 0.75); border-bottom: 2px solid rgba(125, 211, 252, 0.75);
   transform: translateX(-50%) rotate(45deg); border-bottom-right-radius: 4px;
 }
 @keyframes pip-bob {
@@ -231,7 +259,7 @@ span.chip { text-align: left; }
 .path-wrap { position: relative; padding-top: 2.25rem; }
 .path-route {
   position: absolute; top: 0; bottom: 0; left: 50%; width: 0;
-  border-left: 4px dotted rgba(20,22,31,0.22); transform: translateX(-50%);
+  border-left: 4px dotted rgb(var(--c-ink) / 0.22); transform: translateX(-50%);
 }
 .unit-banner {
   @apply relative z-10 rounded-3xl px-5 py-4 text-white;
@@ -254,7 +282,7 @@ span.chip { text-align: left; }
 .start-bubble {
   position: absolute; top: -38px; left: 50%; transform: translateX(-50%);
   display: inline-flex; align-items: center; gap: 4px; line-height: 1;
-  background: #fff; color: #dc2626; font-weight: 900; font-size: 0.72rem; letter-spacing: 0.08em;
+  background: var(--surface); color: #dc2626; font-weight: 900; font-size: 0.72rem; letter-spacing: 0.08em;
   padding: 6px 12px; border-radius: 999px; border: 2px solid rgba(20,22,31,0.1);
   box-shadow: 0 3px 0 rgba(20,22,31,0.12); white-space: nowrap; z-index: 30;
   animation: start-bounce 1.2s ease-in-out infinite;
@@ -291,7 +319,7 @@ span.chip { text-align: left; }
 .menu-burger { position: relative; width: 18px; height: 14px; display: inline-block; }
 .menu-burger span {
   position: absolute; left: 0; width: 100%; height: 2.4px; border-radius: 999px;
-  background: rgba(20,22,31,0.75); transition: all 0.22s cubic-bezier(0.22,1,0.36,1);
+  background: rgb(var(--c-ink) / 0.75); transition: all 0.22s cubic-bezier(0.22,1,0.36,1);
 }
 .menu-burger span:nth-child(1) { top: 0; }
 .menu-burger span:nth-child(2) { top: 5.8px; }
@@ -376,7 +404,7 @@ span.chip { text-align: left; }
   box-shadow: 0 3px 0 #991b1b, 0 0 0 3px rgba(220, 38, 38, 0.35);
   animation: node-pulse 1.8s ease-in-out infinite;
 }
-.unit-tile-locked { background: #e7e5e4; color: rgba(20, 22, 31, 0.45); box-shadow: 0 3px 0 rgba(20, 22, 31, 0.12); }
+.unit-tile-locked { background: rgb(var(--c-ink) / 0.1); color: rgb(var(--c-ink) / 0.45); box-shadow: 0 3px 0 rgba(20, 22, 31, 0.12); }
 
 /* ---------- Phone layout (Dev, 2026-12-25) ----------
    Properly arranged at 360–430px: nothing scattered, no overlap,
@@ -425,7 +453,7 @@ button.chip:active, a.chip:active { transform: translateY(2px) scale(.96); }
    translated by whole columns — always exactly covers its tab and
    never overlaps neighbours (Dev screenshot 2026-12-27: plain 1fr
    columns sized to label content, pill covered "Fun facts"). */
-.tab-track { position: relative; display: grid; width: 100%; max-width: 100%; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 0; padding: 4px; border-radius: 999px; background: rgb(15 23 42 / .06); }
+.tab-track { position: relative; display: grid; width: 100%; max-width: 100%; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 0; padding: 4px; border-radius: 999px; background: rgb(var(--c-ink) / .07); }
 .tab-pill { position: absolute; top: 4px; bottom: 4px; left: 4px; border-radius: 999px; background: #dc2626; box-shadow: inset 0 -3px 0 #991b1b; transition: transform .32s var(--ease-out-strong); }
 .tab-btn { position: relative; z-index: 1; min-width: 0; height: 44px; padding: 0 .3rem; border-radius: 999px; font-size: .92rem; line-height: 1; font-weight: 800; text-align: center; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; transition: color .2s; }
 /* Phone widths: 4 equal columns at 360px leave ~80px per tab, so the
@@ -439,3 +467,56 @@ button.chip:active, a.chip:active { transform: translateY(2px) scale(.96); }
 .skeleton { height: 20px; border-radius: 10px; background: linear-gradient(90deg, rgb(14 165 233/.10), rgb(14 165 233/.20), rgb(14 165 233/.10)); background-size: 200% 100%; animation: skeleton-slide 1.2s ease-in-out infinite; }
 @keyframes skeleton-slide { from { background-position: 120% 0; } to { background-position: -80% 0; } }
 .empty-in { animation: pop-origin .3s var(--ease-out-strong) both; transform-origin: 50% 60%; }
+
+/* ---------- Dark theme (Dev, 2026-12-27) ----------
+   Menu → Settings → Appearance. Tokens above flip ink/paper/cream;
+   this block remaps the remaining hard-coded light utilities (white
+   surfaces, pastel feedback tints, deep text shades) so every screen
+   — landing, dashboard, path, game, quiz, speaking, reading, mock,
+   translator, menu, settings, auth — reads cleanly on dark.
+   Brand red / light blue accents stay. */
+html.dark .bg-white { background-color: var(--surface); }
+html.dark .bg-white\/60 { background-color: rgb(24 38 51 / 0.6); }
+html.dark .bg-white\/70 { background-color: rgb(24 38 51 / 0.7); }
+html.dark .bg-white\/80 { background-color: rgb(24 38 51 / 0.8); }
+html.dark .bg-white\/85 { background-color: rgb(24 38 51 / 0.85); }
+html.dark .bg-white\/90 { background-color: rgb(24 38 51 / 0.9); }
+html.dark .bg-white\/95 { background-color: rgb(24 38 51 / 0.95); }
+html.dark .bg-white\/25 { background-color: rgb(255 255 255 / 0.14); }
+html.dark .text-brand, html.dark .hover\:text-brand:hover, html.dark .eyebrow, html.dark .grad-text { color: #f87171; }
+html.dark .text-bleu, html.dark .text-mint { color: #38bdf8; }
+html.dark .text-grape { color: #f87171; }
+html.dark .start-bubble { color: #f87171; border-color: rgb(var(--c-ink) / 0.14); }
+html.dark .card { box-shadow: 0 1px 1px rgb(0 0 0 / 0.25), 0 18px 36px -22px rgb(0 0 0 / 0.7); }
+html.dark .chip { box-shadow: 0 3px 0 rgba(0, 0, 0, 0.45); }
+html.dark .btn-ghost { box-shadow: 0 4px 0 rgba(0, 0, 0, 0.45); }
+html.dark .node-locked { filter: grayscale(0.9) brightness(0.75); }
+html.dark .skeleton { background: linear-gradient(90deg, rgb(56 189 248/.08), rgb(56 189 248/.18), rgb(56 189 248/.08)); background-size: 200% 100%; }
+html.dark ::placeholder { color: rgb(var(--c-ink) / 0.35); }
+html.dark select, html.dark input, html.dark textarea { color-scheme: dark; }
+/* Pastel feedback / tint surfaces → deep tints, text → light shades */
+html.dark .bg-red-50, html.dark .bg-red-50\/60, html.dark .bg-red-50\/40, html.dark .hover\:bg-red-50\/40:hover { background-color: #38161b; }
+html.dark .bg-red-100, html.dark .hover\:bg-red-100:hover { background-color: #471c22; }
+html.dark .text-red-600, html.dark .text-red-700, html.dark .text-red-800 { color: #fca5a5; }
+html.dark .border-red-200, html.dark .border-red-300 { border-color: #7f2d35; }
+html.dark .bg-emerald-50, html.dark .bg-green-50 { background-color: #0d2a1d; }
+html.dark .bg-emerald-100, html.dark .bg-green-100 { background-color: #123626; }
+html.dark .bg-green-200 { background-color: #175133; }
+html.dark .text-emerald-600, html.dark .text-emerald-700, html.dark .text-emerald-800, html.dark .text-emerald-900,
+html.dark .text-green-800, html.dark .text-green-900 { color: #6ee7b7; }
+html.dark .border-emerald-300 { border-color: #065f46; }
+html.dark .ring-green-300, html.dark .ring-green-400 { --tw-ring-color: #059669; }
+html.dark .bg-amber-50 { background-color: #32240a; }
+html.dark .bg-amber-100 { background-color: #41300d; }
+html.dark .bg-amber-200, html.dark .hover\:bg-amber-200:hover { background-color: #57400f; }
+html.dark .text-amber-600, html.dark .text-amber-800, html.dark .text-amber-900 { color: #fcd34d; }
+html.dark .ring-amber-200, html.dark .ring-amber-400 { --tw-ring-color: #b45309; }
+html.dark .bg-sky-50, html.dark .bg-sky-50\/60 { background-color: #0c2a44; }
+html.dark .bg-sky-100, html.dark .bg-blue-100 { background-color: #0e3a5c; }
+html.dark .text-blue-800 { color: #7dd3fc; }
+html.dark .border-sky-200 { border-color: #075985; }
+html.dark .border-black\/\[0\.06\] { border-color: rgb(var(--c-ink) / 0.1); }
+/* Solid ink surface (selected level chip) flips light in dark — its
+   white label must flip dark to stay readable. */
+html.dark .bg-ink { background-color: #e2e8f0; }
+html.dark .bg-ink.text-white { color: #0f1720; }

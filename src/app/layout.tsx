@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Icon from "@/components/Icon";
 import "./globals.css";
 import Nav from "@/components/Nav";
+import { THEME_INIT_SCRIPT } from "@/lib/theme";
 
 /* DeuFra type system (Dev, 2026-12-25): Baloo 2 — chunky, rounded,
    playful display face for headings/buttons; Nunito — warm, highly
@@ -15,8 +16,10 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en">
+    <html lang="en" suppressHydrationWarning>
       <head>
+        {/* Dark theme class before first paint — no flash (Dev, 2026-12-27) */}
+        <script dangerouslySetInnerHTML={{ __html: THEME_INIT_SCRIPT }} />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         <link
