@@ -10,11 +10,12 @@ import Icon from "@/components/Icon";
  * he never slows the site. Lifelike motion: breathing, blinking, ear
  * twitches, tail wag, scarf sway, arms that wave when happy/celebrating,
  * and head + eyes that follow the pointer. Tap = jump-spin + heart.
- * Moods: celebrate / encourage / think / sleep / listening / speaking
+ * Moods: celebrate / happy / sad (disappointed, gentle) / encourage /
+ * think / sleep / listening / speaking
  * (mouth moves while talking). Respects prefers-reduced-motion.
  * Never blocks content: pointer events only on Pip.
  */
-export type MascotMood = "idle" | "happy" | "celebrate" | "encourage" | "think" | "sleep" | "listening" | "speaking";
+export type MascotMood = "idle" | "happy" | "celebrate" | "encourage" | "sad" | "think" | "sleep" | "listening" | "speaking";
 
 /* UI text is English (Dev, 2026-12-25) — Pip's bubbles too. German/French
    is learning content only, shown with English translation beside it. */
@@ -101,10 +102,20 @@ export default function Mascot({
       >
         <svg viewBox="0 0 120 120" width={size} height={size} aria-hidden="true">
           <defs>
-            <radialGradient id={`pip-fur-${uid}`} cx="38%" cy="30%" r="85%">
-              <stop offset="0%" stopColor="#ffc078" />
-              <stop offset="55%" stopColor="#fb923c" />
-              <stop offset="100%" stopColor="#f97316" />
+            <radialGradient id={`pip-fur-${uid}`} cx="34%" cy="24%" r="92%">
+              <stop offset="0%" stopColor="#ffd9a0" />
+              <stop offset="34%" stopColor="#ffb25e" />
+              <stop offset="68%" stopColor="#fb923c" />
+              <stop offset="100%" stopColor="#ea580c" />
+            </radialGradient>
+            <linearGradient id={`pip-fur-side-${uid}`} x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0%" stopColor="#ffffff" stopOpacity="0.34" />
+              <stop offset="42%" stopColor="#ffffff" stopOpacity="0" />
+              <stop offset="100%" stopColor="#9a3412" stopOpacity="0.30" />
+            </linearGradient>
+            <radialGradient id={`pip-gloss-${uid}`} cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stopColor="#ffffff" stopOpacity="0.9" />
+              <stop offset="100%" stopColor="#ffffff" stopOpacity="0" />
             </radialGradient>
             <radialGradient id={`pip-cream-${uid}`} cx="50%" cy="35%" r="80%">
               <stop offset="0%" stopColor="#ffffff" />
@@ -131,7 +142,8 @@ export default function Mascot({
           </defs>
 
           {/* soft ground shadow */}
-          <ellipse className="pip-shadow" cx="60" cy="112" rx="30" ry="5.5" fill="#0284c7" opacity="0.16" />
+          <ellipse className="pip-shadow" cx="60" cy="112" rx="32" ry="6" fill="#0c4a6e" opacity="0.20" />
+          <ellipse cx="60" cy="110.5" rx="21" ry="4" fill="#431407" opacity="0.16" />
 
           {/* fluffy tail with a white tip */}
           <g className="pip-tail">
@@ -145,6 +157,8 @@ export default function Mascot({
             />
             <path d="M94 79 Q102 75 105 66" stroke="#ea580c" strokeWidth="2.4" fill="none" strokeLinecap="round" opacity="0.45" />
             <path d="M88 88 Q97 86 103 79" stroke="#ea580c" strokeWidth="2.4" fill="none" strokeLinecap="round" opacity="0.35" />
+            <path d="M84 88 C96 90 108 79 110 64" stroke="#ffffff" strokeWidth="3.4" fill="none" strokeLinecap="round" opacity="0.28" />
+            <path d="M80 94 C88 96 96 92 101 85 L96 96 C90 99 83 98 80 94Z" fill="#9a3412" opacity="0.22" />
           </g>
 
           {/* dimensional body: torso, cream belly, arms, feet */}
@@ -152,6 +166,8 @@ export default function Mascot({
             <ellipse cx="60" cy="103" rx="28" ry="16" fill={`url(#pip-fur-${uid})`} />
             <ellipse cx="60" cy="106" rx="16.5" ry="10.5" fill={`url(#pip-cream-${uid})`} />
             <ellipse cx="48" cy="97" rx="10" ry="5" fill="#ffffff" opacity="0.22" transform="rotate(-14 48 97)" />
+            <ellipse cx="60" cy="103" rx="28" ry="16" fill={`url(#pip-fur-side-${uid})`} />
+            <ellipse cx="60" cy="112" rx="17" ry="4.5" fill="#9a3412" opacity="0.14" />
           </g>
           <g className="pip-arm pip-arm-l">
             <path d="M36 92 C26 94 20 102 22 109 C24 115 32 115 36 110 C39 106 39 96 36 92Z" fill={`url(#pip-fur-${uid})`} />
@@ -191,7 +207,11 @@ export default function Mascot({
           <g clipPath={`url(#pip-head-clip-${uid})`}>
             {/* soft shading + highlight */}
             <ellipse cx="97" cy="62" rx="20" ry="42" fill="#ea580c" opacity="0.18" />
+            <path d="M60 17 C85 17 100 33 99 56 C98 79 84 97 60 97 C36 97 22 79 21 56 C20 33 35 17 60 17Z" fill={`url(#pip-fur-side-${uid})`} />
             <ellipse cx="40" cy="33" rx="19" ry="11" fill="#ffffff" opacity="0.24" transform="rotate(-18 40 33)" />
+            <ellipse cx="38" cy="29" rx="12" ry="6" fill={`url(#pip-gloss-${uid})`} transform="rotate(-20 38 29)" />
+            <path d="M93 34 C99 45 100 62 94 78" stroke="#ffedd5" strokeWidth="3" fill="none" strokeLinecap="round" opacity="0.55" />
+            <ellipse cx="60" cy="94" rx="27" ry="7" fill="#9a3412" opacity="0.13" />
             {/* cheek fluff */}
             <path d="M19 58 L29 64 L20 70 L30 76 L22 84 C17 76 16 66 19 58Z" fill="#fdba74" opacity="0.9" />
             <path d="M101 58 L91 64 L100 70 L90 76 L98 84 C103 76 104 66 101 58Z" fill="#fdba74" opacity="0.9" />
@@ -217,7 +237,13 @@ export default function Mascot({
           </g>
 
           {/* brows: gentle, one raised while thinking */}
-          {mood === "think" ? (
+          {mood === "sad" ? (
+            /* disappointed brows: inner ends raised, gentle */
+            <g stroke="#9a3412" strokeWidth="2.6" fill="none" strokeLinecap="round" opacity="0.85">
+              <path d="M37 45 Q44 40 51 39" />
+              <path d="M83 45 Q76 40 69 39" />
+            </g>
+          ) : mood === "think" ? (
             <g stroke="#9a3412" strokeWidth="2.4" fill="none" strokeLinecap="round" opacity="0.8">
               <path d="M38 42 Q44 40 50 42" />
               <path d="M70 39 Q76 36 82 39" />
@@ -230,7 +256,20 @@ export default function Mascot({
           )}
 
           {/* big sparkling eyes */}
-          {eyesClosed ? (
+          {mood === "sad" ? (
+            <g className="pip-eyes-sad">
+              <ellipse cx="44" cy="55" rx="6.8" ry="8.2" fill={`url(#pip-eye-${uid})`} />
+              <ellipse cx="76" cy="55" rx="6.8" ry="8.2" fill={`url(#pip-eye-${uid})`} />
+              <ellipse cx="44" cy="57.5" rx="3.1" ry="4.2" fill="#14161f" />
+              <ellipse cx="76" cy="57.5" rx="3.1" ry="4.2" fill="#14161f" />
+              <circle cx="41.8" cy="53.5" r="2.1" fill="#ffffff" opacity="0.9" />
+              <circle cx="73.8" cy="53.5" r="2.1" fill="#ffffff" opacity="0.9" />
+              {/* heavy upper lids */}
+              <path d="M36.5 50 Q44 45.5 51.5 50 L51.5 44 Q44 41 36.5 44Z" fill="#f59e0b" opacity="0.92" />
+              <path d="M68.5 50 Q76 45.5 83.5 50 L83.5 44 Q76 41 68.5 44Z" fill="#f59e0b" opacity="0.92" />
+              <path d="M37 50.5 Q44 46.5 51 50.5 M69 50.5 Q76 46.5 83 50.5" stroke="#9a3412" strokeWidth="2.2" fill="none" strokeLinecap="round" />
+            </g>
+          ) : eyesClosed ? (
             <g stroke="#2b1c10" strokeWidth="3.4" fill="none" strokeLinecap="round">
               {mood === "sleep" ? (
                 <>
@@ -283,6 +322,9 @@ export default function Mascot({
               <path d="M51 79 Q60 91 69 79 Q60 84.5 51 79Z" fill="#7c2d12" />
               <path d="M55.5 84.5 Q60 88.5 64.5 84.5 Q60 82.8 55.5 84.5Z" fill="#fda4af" />
             </g>
+          ) : mood === "sad" ? (
+            /* small disappointed frown — gentle, never angry */
+            <path d="M53.5 84.5 Q60 79.5 66.5 84.5" stroke="#3f2a24" strokeWidth="2.7" fill="none" strokeLinecap="round" />
           ) : mood === "encourage" ? (
             <path d="M53 80 Q60 85.5 67 80" stroke="#3f2a24" strokeWidth="2.6" fill="none" strokeLinecap="round" />
           ) : mood === "think" ? (
@@ -310,6 +352,7 @@ export default function Mascot({
               {/* soft top light + chin shadow */}
               <path d="M25 89 Q60 103 95 89 L95 94 Q60 108 25 94Z" fill="#ffffff" opacity="0.35" />
               <path d="M25 98 Q60 112 95 98 L95 101 Q60 115 25 101Z" fill="#0284c7" opacity="0.14" />
+              <path d="M34 88 L27 110 M58 92 L51 112 M82 90 L75 110" stroke="#0c4a6e" strokeWidth="2" opacity="0.13" strokeLinecap="round" />
             </g>
             <path d="M25 89 Q60 103 95 89" stroke="#e0f2fe" strokeWidth="2" fill="none" strokeLinecap="round" />
             {/* hanging scarf end with stripes + fringe */}
@@ -332,6 +375,18 @@ export default function Mascot({
               <path d="M103 30 l2 5 5 2 -5 2 -2 5 -2 -5 -5 -2 5 -2Z" fill="#dc2626" />
               <circle cx="18" cy="66" r="2.6" fill="#f87171" />
               <circle cx="104" cy="58" r="2.6" fill="#bae6fd" />
+            </g>
+          )}
+          {mood === "celebrate" && (
+            <g className="pip-hearts" fill="#dc2626">
+              <path d="M22 30 c-2.6-4.4-10-2.2-10 2.8 0 4.4 5.4 7.2 10 10.4 4.6-3.2 10-6 10-10.4 0-5-7.4-7.2-10-2.8Z" opacity="0.92" />
+              <path d="M99 44 c-1.9-3.2-7.4-1.6-7.4 2 0 3.2 4 5.3 7.4 7.7 3.4-2.4 7.4-4.5 7.4-7.7 0-3.6-5.5-5.2-7.4-2Z" fill="#f87171" opacity="0.92" />
+            </g>
+          )}
+          {mood === "sad" && (
+            <g className="pip-tear">
+              <path d="M31 58 C28.5 63 27.5 66 29.6 68.4 C31.6 70.6 35 69.6 35.4 66.8 C35.8 63.8 33.4 60.4 31 58Z" fill="#38bdf8" opacity="0.9" />
+              <circle cx="30.4" cy="66" r="1.1" fill="#ffffff" opacity="0.9" />
             </g>
           )}
           {mood === "sleep" && (

@@ -11,16 +11,15 @@ import EmptyState from "@/components/EmptyState";
 
 /**
  * Clean dashboard (Dev, 2026-12-25) — ONLY these, in this order:
- * 1 Pip · 2 Continue / Start here · 3 Daily goal · 4 Your daily flow ·
- * 5 Account level · 6 Last seven days · 7 Recent quizzes.
+ * 1 Pip · 2 Continue / Start here · 3 Daily goal · 4 Account level ·
+ * 5 Last seven days · 6 Recent quizzes. (Your daily flow removed
+ * 2026-12-28 — Dev: kind of useless.)
  * Everything else (unit map, stats, Lesson path, Settings → Learning)
  * lives in the menu / its own page — hidden here, never deleted.
  * One main language only; switch in Menu → Settings → Learning.
  */
 export default function Dashboard() {
   const [data, setData] = useState<any>(null);
-  const [today, setToday] = useState<any>(null);
-  const [session, setSession] = useState(15);
   const router = useRouter();
 
   const load = useCallback(async () => {
@@ -29,8 +28,6 @@ export default function Dashboard() {
     const d = await r.json();
     if (!d.languageChoice) { router.replace("/choose-language"); return; }
     setData(d);
-    fetch(`/api/daily?lang=${d.languageChoice}`)
-      .then((res) => res.json()).then(setToday).catch(() => setToday({ flow: null }));
   }, [router]);
   useEffect(() => { load(); }, [load]);
 
@@ -84,44 +81,7 @@ export default function Dashboard() {
         </div>
       </section>
 
-      {/* 4 · Your daily flow — loads after the dashboard summary */}
-      {!today && (
-        <section className="card" aria-busy="true">
-          <h2 className="display text-2xl font-extrabold">Your daily flow</h2>
-          <div className="mt-4"><Skeleton variant="lines" lines={3} label="Loading your daily flow" /></div>
-        </section>
-      )}
-      {today?.flow && (
-        <section className="card">
-          <div className="flex flex-wrap items-center justify-between gap-3">
-            <div>
-              <h2 className="display text-2xl font-extrabold">Your daily flow</h2>
-            </div>
-            <div className="flex flex-wrap gap-2">
-              {[5, 15, 30, 60].map((m) => (
-                <button key={m} onClick={() => setSession(m)}
-                  className={`chip px-3.5 py-2 text-sm font-semibold ${session === m ? "chip-on" : "bg-ink/5"}`}>
-                  {m} min
-                </button>
-              ))}
-            </div>
-          </div>
-          <div className="mt-4 space-y-2.5">
-            {today.flow.map((f: any) => (
-              <Link key={f.step} href={f.href}
-                className="flex min-h-[56px] items-center justify-between gap-3 rounded-2xl bg-paper px-4 py-3 ring-1 ring-ink/5 transition hover:ring-brand/30">
-                <span className="min-w-0">
-                  <span className="mr-2 font-extrabold text-brand">{f.step}</span>
-                  <span className="font-bold">{f.name}</span>
-                </span>
-                <span aria-hidden="true">{f.done ? <Icon name="check" /> : <Icon name="arrow" />}</span>
-              </Link>
-            ))}
-          </div>
-        </section>
-      )}
-
-      {/* 5 · Account level */}
+      {/* 4 · Account level */}
       <section className="card">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <p className="font-display text-xl font-extrabold"><Icon name="star" /> Account Level {data.level.level}</p>
@@ -134,7 +94,7 @@ export default function Dashboard() {
         </div>
       </section>
 
-      {/* 6 · Last seven days */}
+      {/* 5 · Last seven days */}
       <section className="card">
         <h3 className="mb-3 text-lg font-extrabold">Last seven days</h3>
         {data.activity.length === 0 ? (
@@ -151,7 +111,7 @@ export default function Dashboard() {
         )}
       </section>
 
-      {/* 7 · Recent quizzes */}
+      {/* 6 · Recent quizzes */}
       <section className="card">
         <h3 className="mb-3 text-lg font-extrabold">Recent quizzes</h3>
         {data.quizzes.length === 0 ? (

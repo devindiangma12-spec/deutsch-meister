@@ -157,7 +157,8 @@ span.chip { text-align: left; }
   border-radius: 999px;
   -webkit-tap-highlight-color: transparent;
 }
-.pip:hover { filter: drop-shadow(0 8px 14px rgba(2, 132, 199, 0.22)); }
+.pip { filter: drop-shadow(0 10px 14px rgba(67, 20, 7, 0.20)); }
+.pip:hover { filter: drop-shadow(0 12px 18px rgba(2, 132, 199, 0.28)); }
 .pip:focus-visible { outline: 3px solid rgba(220, 38, 38, 0.65); outline-offset: 3px; }
 .pip-happy { animation: pip-happy 1.5s cubic-bezier(0.45, 0, 0.55, 1) infinite; }
 .pip-celebrate { animation: pip-jump 0.85s cubic-bezier(0.45, 0, 0.55, 1) infinite; }
@@ -411,6 +412,32 @@ span.chip { text-align: left; }
 .pip-encourage .pip-tail { animation-duration: 1.5s; }
 /* Blush glows when happy/celebrating */
 .pip-happy .pip-blush, .pip-celebrate .pip-blush { animation: pip-blush-pulse 1.1s ease-in-out infinite alternate; }
+/* Disappointed reaction (Dev, 2026-12-28): gentle slump, droopy ears
+   and arms, slow tail, faded blush, one tear — sad, never angry. */
+.pip-sad { animation: pip-slump 2.2s cubic-bezier(0.45, 0, 0.55, 1) infinite; }
+@keyframes pip-slump {
+  0%, 100% { transform: translateY(3px) rotate(-1.6deg) scale(1.01, 0.985); }
+  50% { transform: translateY(5px) rotate(1.2deg) scale(1.015, 0.975); }
+}
+.pip-sad .pip-ear-l { animation: none; transform: rotate(-24deg) translateY(3px); }
+.pip-sad .pip-ear-r { animation: none; transform: rotate(24deg) translateY(3px); }
+.pip-sad .pip-arm-l { animation: none; transform: rotate(-14deg); }
+.pip-sad .pip-arm-r { animation: none; transform: rotate(14deg); }
+.pip-sad .pip-tail { animation-duration: 4.4s; }
+.pip-sad .pip-blush { opacity: 0.32; }
+.pip-sad .pip-head { transform: translateY(2.5px) rotate(-2deg); }
+.pip-tear { animation: pip-tear-fall 1.7s ease-in infinite; transform-box: fill-box; transform-origin: 50% 0%; }
+@keyframes pip-tear-fall {
+  0% { opacity: 0; transform: translateY(-3px) scale(0.7); }
+  30% { opacity: 1; transform: translateY(0) scale(1); }
+  75% { opacity: 1; transform: translateY(7px) scale(1); }
+  100% { opacity: 0; transform: translateY(12px) scale(0.9); }
+}
+.pip-hearts { animation: pip-hearts-float 1.15s ease-in-out infinite alternate; transform-box: fill-box; transform-origin: 50% 50%; }
+@keyframes pip-hearts-float {
+  from { opacity: 0.75; transform: translateY(2px) scale(0.94); }
+  to { opacity: 1; transform: translateY(-4px) scale(1.07); }
+}
 @keyframes pip-blush-pulse { from { opacity: 0.65; } to { opacity: 1; } }
 
 /* Voice-call mic button + waveform */

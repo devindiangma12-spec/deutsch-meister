@@ -1,8 +1,8 @@
 import { redirect } from "next/navigation";
 
 /**
- * Today's flow now lives on the Dashboard (Dev, 2026-12-25) — one home
- * screen, no duplicate page. Old links/bookmarks land on the Dashboard.
+ * Old Today's-flow links land on the Dashboard. The daily-flow section
+ * itself was removed 2026-12-28 (Dev: kind of useless).
  */
 export default function Page() {
   redirect("/dashboard");

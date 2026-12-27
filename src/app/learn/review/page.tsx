@@ -109,7 +109,7 @@ function ReviewInner() {
       ) : (
         <div className="card mt-6">
           <div className="flex items-center gap-3">
-            <Mascot size={64} lang={lang} mood={feedback ? (feedback.ok ? "happy" : "encourage") : "idle"} />
+            <Mascot size={64} lang={lang} mood={feedback ? (feedback.ok ? "celebrate" : "sad") : "idle"} />
             <div className="flex-1">
               <p className="font-display text-lg font-extrabold">
                 Review {idx + 1} of {rounds.length}

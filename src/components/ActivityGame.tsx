@@ -189,7 +189,7 @@ export default function ActivityGame({
     setFinished(false); setBossFailed(false); setFeedback(null);
   }
 
-  const mood: MascotMood = finished ? "celebrate" : feedback ? (feedback.ok ? "happy" : "encourage") : "idle";
+  const mood: MascotMood = finished ? "celebrate" : feedback ? (feedback.ok ? "celebrate" : "sad") : "idle";
   const starCount = Math.min(3, Math.round((score / Math.max(total, 1)) * 3));
 
   return (
