@@ -104,9 +104,9 @@ export function VoicePicker({ lang }: { lang: "de" | "fr" }) {
         <select id="deufra-voice" value={mode === "human" ? "" : (saved ?? "")}
           onChange={(e) => choose(e.target.value)}
           className="min-w-0 flex-1 rounded-full bg-ink/5 px-3.5 py-2 text-sm font-bold text-ink/80">
-          <option value=""><Icon name="spark" /> Human-like neural voice (online)</option>
+          <option value="">Human-like neural voice (online)</option>
           {voices.map((v) => (
-            <option key={`${v.name}|${v.lang}`} value={v.name}><Icon name="phone" /> {v.name} ({v.lang})</option>
+            <option key={`${v.name}|${v.lang}`} value={v.name}>{v.name} ({v.lang})</option>
           ))}
         </select>
         <button type="button" aria-label="Hear this voice"
