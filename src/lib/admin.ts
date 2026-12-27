@@ -1,5 +1,5 @@
 import { connectDb, User, LessonProgress, SpacedReview } from "./db";
-import { currentUser } from "./auth";
+import { currentUserDb } from "./auth";
 import { serialLessons, type LangCode } from "./content";
 import { isAdminEmail } from "./admin-email";
 
@@ -18,7 +18,7 @@ export { ADMIN_EMAIL, isAdminEmail } from "./admin-email";
  */
 /** The logged-in user iff they are the admin, else null. */
 export async function requireAdmin() {
-  const user = await currentUser();
+  const user = await currentUserDb(); // sensitive: verify admin in DB, not just cookie claims
   return user && isAdminEmail(user.email) ? user : null;
 }
 
