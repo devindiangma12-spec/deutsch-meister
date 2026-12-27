@@ -103,9 +103,9 @@ function MockInner() {
 
   const passText = lang === "de"
     ? ["B1","B2","C1","C2"].includes(level)
-      ? `Pass: 60 / 100 in EACH module (Goethe ${level} is modular) — here at least 15 / 25 in every part and 60 / 100 overall.`
-      : "Pass: 60 / 100 points or more (Goethe rule)."
-    : `Pass: 50 / 100 or more AND at least 5 / 25 in every part (${level.startsWith("C") ? "DALF" : "DELF"} rule).`;
+      ? "Pass: 15 / 25 in every part · 60 / 100 overall"
+      : "Pass: 60 / 100"
+    : "Pass: 5 / 25 in every part · 50 / 100 overall";
   const minutes = ({ A1: 65, A2: 90, B1: 120, B2: 150, C1: 180, C2: 210 } as any)[level] + (lang === "fr" ? 15 : 0);
 
   return (
@@ -207,7 +207,6 @@ function MockInner() {
               <h2 className="display text-2xl font-extrabold">
                 <Icon name={section.icon} /> {section.title} <span className="text-base text-ink/45">· 25 points</span>
               </h2>
-              <p className="mb-4 mt-1 font-semibold text-ink/60">{section.instructions}</p>
               <div className="space-y-4">
                 {section.questions.map((q, qi) => {
                   const score = questionScore(q, answers[q.id], checks[q.id]);
@@ -282,7 +281,7 @@ function MockInner() {
                       {q.kind === "speaking" && (
                         <div className="mt-3 space-y-2.5">
                           <p className="font-bold text-ink/65">
-                            <Icon name="chat" /> Say it out loud now (30–60 seconds).
+                            <Icon name="chat" /> Speaking · 30–60 seconds
                             {q.targetWord && <> Use the word <span className="target">“{q.targetWord}”</span>.</>}
                           </p>
                           {(q.checklist ?? []).map((c, i) => (
@@ -333,8 +332,7 @@ function MockInner() {
               </p>
               {confirmSubmit && answeredCount < allQuestions.length && (
                 <p className="mt-2 font-extrabold text-red-600">
-                  <Icon name="alert" /> {allQuestions.length - answeredCount} questions are still empty.
-                  Empty = 0 points. Tap again if you really want to finish.
+                  <Icon name="alert" /> {allQuestions.length - answeredCount} empty · 0 points each
                 </p>
               )}
               <button className="btn-primary mt-4 min-h-[64px] w-full px-8 text-xl"

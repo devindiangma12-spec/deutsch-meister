@@ -16,7 +16,6 @@ import { SlowReplay } from "@/components/TtsSpeedToggle";
  */
 /** Child-simple lesson journey (Dev, 2026-12-25): line by line, one
  *  small step at a time — Look, Listen, Say it, Play. */
-const JOURNEY = ["1 Look", "2 Listen", "3 Say it", "4 Play"];
 function StepHead({ n, icon, title }: { n: number; icon: string; title: string }) {
   return (
     <h3 className="mb-2.5 mt-5 flex items-center gap-2 font-display text-xl font-extrabold sm:mb-3 sm:mt-7 sm:gap-2.5 sm:text-2xl">
@@ -85,15 +84,14 @@ function RoleTaskCard({ task, lang }: { task: any; lang: Lang }) {
     const used = (task.keywords ?? []).filter((k: string) =>
       words.includes(normAnswer(k)));
     setSentenceMsg(words.length < 3
-      ? " Write a little more — 3 words or more. Copy the model start, then make it yours!"
+      ? " 3 words or more."
       : used.length > 0
-        ? ` Good writing! You used “${used[0]}” from this unit. Now say your sentence out loud!`
-        : " Good try! Use one word from the model sentence below, then check again.");
+        ? ` Good writing! You used “${used[0]}”.`
+        : " Good try!");
   };
   return (
     <section aria-label={task.title} className="mt-5 rounded-2xl bg-bleu/10 p-3 ring-2 ring-bleu/25 sm:mt-7 sm:rounded-3xl sm:p-5">
       <p className="font-display text-xl font-extrabold sm:text-2xl"><Icon name={task.icon} /> {task.title}</p>
-      <p className="mt-1 text-sm font-semibold text-ink/65 sm:text-base">{task.instruction}</p>
       {task.orderLabel && <p className="mt-1 text-sm font-bold text-ink/45">{task.orderLabel}</p>}
 
       {task.lines?.length > 0 && (
@@ -105,7 +103,7 @@ function RoleTaskCard({ task, lang }: { task: any; lang: Lang }) {
               </button>
               <button className="btn-ghost min-h-[56px] px-5 text-base"
                 onClick={() => setShowWords((v: boolean) => !v)}>
-                {showWords ? " Hide the words" : " Show the words (after listening!)"}
+                {showWords ? " Hide the words" : " Show the words"}
               </button>
             </div>
           )}
@@ -119,7 +117,7 @@ function RoleTaskCard({ task, lang }: { task: any; lang: Lang }) {
                 </>
               ) : (
                 <p className="text-lg font-bold text-ink/45">
-                  <Icon name="headphones" /> Line {i + 1} — listen!
+                  <Icon name="headphones" /> Line {i + 1}
                   <button aria-label={`Listen to line ${i + 1}`} className="ml-2 text-brand"
                     onClick={() => speakText(l.target, lang, { rate: 0.85 })}><Icon name="volume" /> </button>
                   <SlowReplay text={l.target} lang={lang} className="ml-1 !h-9 !w-9 align-middle text-base" />
@@ -176,7 +174,6 @@ function RoleTaskCard({ task, lang }: { task: any; lang: Lang }) {
       {task.writingPrompt && (
         <div className="mt-4 rounded-2xl bg-white px-4 py-3 shadow ring-2 ring-ink/5 sm:rounded-3xl sm:px-5 sm:py-4">
           {sentenceMsg && <p role="status" className="mb-3 rounded-2xl bg-emerald-100 px-4 py-3 font-bold">{sentenceMsg}</p>}
-          <p className="text-lg font-bold"><Icon name="chat" /> First say it out loud. Then write it:</p>
           <p className="mt-1 font-semibold text-ink/65">{task.writingPrompt}</p>
           {task.model && (
             <p className="mt-3 rounded-2xl bg-paper px-4 py-3">
@@ -221,20 +218,10 @@ export default function LessonView({ lesson, lang, activity, cleared, onCleared 
   if (isDeep) {
     return (
       <div>
-        <p className="rounded-2xl bg-emerald-50 px-4 py-2.5 text-[15px] font-bold leading-snug text-emerald-900 sm:rounded-3xl sm:px-5 sm:py-3.5 sm:text-lg">
-          {lesson.kind === "boss"
-            ? ` Boss level! Beat 80% first-try to open the next ${lesson.bossScope === "level" ? "level" : "unit"}. Wrong answers teach you, then you move on — no punishment.`
-            : ` Short practice game — about 5 minutes. After this, you can: ${lesson.canDo}`}
-        </p>
         {lesson.task && <RoleTaskCard task={lesson.task} lang={lang} />}
         <div className="mt-5 rounded-2xl border-[3px] border-dashed border-brand/30 bg-paper p-3 sm:mt-7 sm:rounded-3xl sm:border-4 sm:p-5">
           <p className="font-display text-xl font-extrabold sm:text-2xl">
             {lesson.kind === "boss" ? " The Boss game" : " Now play the game!"}
-          </p>
-          <p className="mt-1 text-sm font-semibold leading-snug text-ink/60 sm:mt-1.5 sm:text-base">
-            {lesson.kind === "boss"
-              ? "Mixed questions from everything you learned. First try counts. Fail? Quick repair round, then new questions. Pip cheers for you! "
-              : "24 easy questions, one at a time. Right answer? Next question comes by itself. Wrong? Try again, or skip — Pip asks it again in another lesson!"}
           </p>
           <div className="mt-3 sm:mt-4">
             {activity ? (
@@ -244,26 +231,18 @@ export default function LessonView({ lesson, lang, activity, cleared, onCleared 
             )}
           </div>
         </div>
-        <div className={`mt-3.5 rounded-2xl px-4 py-3 text-center text-[15px] font-bold leading-snug sm:mt-5 sm:rounded-3xl sm:px-5 sm:py-4 sm:text-base ${cleared || lesson.completed ? "bg-emerald-50 text-emerald-900" : "bg-amber-50 text-amber-900"}`}>
-          {cleared || lesson.completed
-            ? " Cleared — the next circle is unlocked! "
-            : lesson.kind === "boss"
-              ? " Beat the Boss (80% first-try) to unlock the next circle."
-              : " Finish the game to unlock the next circle. Skipped questions come back in another lesson."}
-        </div>
+        {(cleared || lesson.completed) && (
+          <div className="mt-3.5 rounded-2xl bg-emerald-50 px-4 py-3 text-center text-[15px] font-bold text-emerald-900 sm:mt-5 sm:rounded-3xl sm:px-5 sm:py-4 sm:text-base">
+            Cleared!
+          </div>
+        )}
       </div>
     );
   }
   return (
     <div>
-  {/* The journey: 4 easy steps, always the same */}
-  <div className="grid grid-cols-4 gap-1.5 sm:flex sm:flex-wrap sm:gap-2">
-    {JOURNEY.map((j) => (
-      <span key={j} className="rounded-full bg-bleu/10 px-1.5 py-1.5 text-center font-display text-[13px] font-extrabold sm:px-4 sm:py-2 sm:text-base">{j}</span>
-    ))}
-  </div>
   <p className="mt-3 rounded-2xl bg-emerald-50 px-4 py-2.5 text-[15px] font-bold leading-snug text-emerald-900 sm:mt-4 sm:rounded-3xl sm:px-5 sm:py-3.5 sm:text-lg">
-    <Icon name="target" /> After this lesson, you can: {lesson.canDo}
+    <Icon name="target" /> {lesson.canDo}
   </p>
   {lesson.story && (
     <p className="mt-2.5 rounded-2xl bg-paper px-4 py-2.5 text-[15px] font-semibold leading-snug sm:mt-3 sm:rounded-3xl sm:px-5 sm:py-3.5 sm:text-lg"><Icon name="book" /> {lesson.story}</p>
@@ -271,7 +250,6 @@ export default function LessonView({ lesson, lang, activity, cleared, onCleared 
   {lesson.task && (
     <p className="mt-2.5 rounded-2xl bg-bleu/10 px-4 py-2.5 text-[15px] font-bold leading-snug ring-2 ring-bleu/25 sm:mt-3 sm:rounded-3xl sm:px-5 sm:py-3.5 sm:text-lg">
       <Icon name={lesson.task.icon} /> Lesson {lesson.roleIndex ?? ""} task: {lesson.task.title}
-      <span className="block text-sm font-semibold text-ink/60 sm:text-base">{lesson.task.instruction}</span>
     </p>
   )}
 
@@ -291,7 +269,6 @@ export default function LessonView({ lesson, lang, activity, cleared, onCleared 
           target={ex.target || ex.german || ex.french}
           english={ex.english} note={ex.note} />
       ))}
-      <p className="pt-1 text-center font-bold text-ink/50"> Tap <Icon name="volume" /> to listen, <Icon name="turtle" /> to hear it slowly. Say it out loud too!</p>
     </div>
   )}
   {lesson.vocabThemes?.length > 0 && (
@@ -318,7 +295,6 @@ export default function LessonView({ lesson, lang, activity, cleared, onCleared 
           )}
         </div>
       ))}
-      <p className="pt-1 text-center font-bold text-ink/50">Read one line. Listen. Say it. Then the next line!</p>
     </div>
   )}
 
@@ -353,7 +329,6 @@ export default function LessonView({ lesson, lang, activity, cleared, onCleared 
       {lesson.practice.map((p: any, i: number) => (
         <details key={i} className="rounded-2xl bg-white px-4 py-3 shadow ring-2 ring-ink/5 sm:rounded-3xl sm:px-5 sm:py-4">
           <summary className="cursor-pointer text-[15px] font-bold sm:text-lg">{p.prompt}
-            <span className="block text-sm font-extrabold text-bleu">Say your answer out loud, then tap to see <Icon name="point" /> </span>
           </summary>
           <p className="target mt-2 text-2xl">{p.answer}<Speak text={p.answer} lang={lang} /></p>
         </details>
@@ -421,12 +396,6 @@ export default function LessonView({ lesson, lang, activity, cleared, onCleared 
   {/* Final step — Play the game */}
   <div className="mt-5 rounded-2xl border-[3px] border-dashed border-brand/30 bg-paper p-3 sm:mt-7 sm:rounded-3xl sm:border-4 sm:p-5">
     <p className="font-display text-xl font-extrabold sm:text-2xl"><Icon name="game" /> Now play the game!</p>
-    <p className="mt-1 text-sm font-semibold leading-snug text-ink/60 sm:mt-1.5 sm:text-base">
-      24 easy questions. Speaking, listening, word games.
-      One question at a time. Right answer? The next question comes by
-      itself. Wrong? Try again, or skip — Pip asks it again in another
-      lesson. Pip helps you! <Icon name="fox" />
-    </p>
     <div className="mt-4">
       {activity ? (
         <ActivityGame activity={activity} lang={lang} onDone={() => onCleared()} />
@@ -435,11 +404,11 @@ export default function LessonView({ lesson, lang, activity, cleared, onCleared 
       )}
     </div>
   </div>
-  <div className={`mt-3.5 rounded-2xl px-4 py-3 text-center text-[15px] font-bold leading-snug sm:mt-5 sm:rounded-3xl sm:px-5 sm:py-4 sm:text-base ${cleared || lesson.completed ? "bg-emerald-50 text-emerald-900" : "bg-amber-50 text-amber-900"}`}>
-    {cleared || lesson.completed
-      ? " Lesson cleared! The next circle is unlocked! "
-      : " Pass rule: finish the game above. Wrong? Try again, or skip — skipped questions are asked again in another lesson. Then this lesson clears and the next circle unlocks."}
-  </div>
+  {(cleared || lesson.completed) && (
+    <div className="mt-3.5 rounded-2xl bg-emerald-50 px-4 py-3 text-center text-[15px] font-bold text-emerald-900 sm:mt-5 sm:rounded-3xl sm:px-5 sm:py-4 sm:text-base">
+      Lesson cleared!
+    </div>
+  )}
 
     </div>
   );

@@ -70,7 +70,7 @@ function ActivityInner() {
       {locked ? (
         <div className="card mt-6 text-center">
           <div className="mb-2 flex justify-center">
-            <Mascot size={104} lang={actLang} mood="encourage" message="Clear the lesson first! " />
+            <Mascot size={104} lang={actLang} mood="encourage" message="Locked" />
           </div>
           <p className="display mb-2 text-2xl font-extrabold"><Icon name="lock" /> This game is locked</p>
           {gateLesson && (

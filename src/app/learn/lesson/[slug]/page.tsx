@@ -97,7 +97,7 @@ function LessonInner() {
     });
     if (r.status === 401) { setNeedLogin(true); setCleared(true); return; }
     const d = await r.json().catch(() => ({}));
-    if (!r.ok) { setGateMsg(d.error ?? "Not cleared yet — finish the game with every question right."); return; }
+    if (!r.ok) { setGateMsg(d.error ?? "Not cleared yet."); return; }
     setCleared(true);
     setNextSlug(d.nextLesson ?? following?.slug ?? null);
     load();
@@ -109,7 +109,7 @@ function LessonInner() {
         {backBtn}
         <div className="card mt-5 text-center">
           <div className="mb-2 flex justify-center">
-            <Mascot size={110} lang={slugLang} mood="encourage" message="One step at a time! " />
+            <Mascot size={110} lang={slugLang} mood="encourage" message="Locked" />
           </div>
           <p className="display mb-2 text-3xl font-extrabold"><Icon name="lock" /> This lesson is locked</p>
           <p className="mb-2 text-lg font-semibold text-ink/60">
@@ -140,7 +140,7 @@ function LessonInner() {
       <p className="mt-0.5 text-[15px] font-semibold text-ink/55 sm:mt-1 sm:text-lg">{lesson.title}</p>
       {(cleared || lesson.completed) && (
         <p className="mt-3 rounded-2xl bg-emerald-50 px-4 py-2.5 text-[15px] sm:mt-4 sm:rounded-3xl sm:px-5 sm:py-3.5 sm:text-lg font-bold text-emerald-900">
-          <Icon name="check" /> Cleared! {following ? "The next circle is unlocked." : "That was the last published lesson — great job! "}
+          <Icon name="check" /> Cleared!{following ? "" : " Great job!"}
         </p>
       )}
       {gateMsg && (
@@ -148,8 +148,7 @@ function LessonInner() {
       )}
       {needLogin && (
         <p className="mt-3 rounded-2xl bg-amber-50 px-4 py-2.5 text-[15px] sm:mt-4 sm:rounded-3xl sm:px-5 sm:py-3.5 sm:text-lg font-bold text-amber-900">
-          <Icon name="party" /> You cleared the game! <Link href="/login" className="underline">Log in</Link> to
-          save it and unlock the next lesson.
+          <Icon name="party" /> Cleared! <Link href="/login" className="underline">Log in</Link> to save it.
         </p>
       )}
 
@@ -168,7 +167,7 @@ function LessonInner() {
         )}
         {!cleared && !lesson.completed && following && (
           <span className="inline-flex min-h-[52px] min-w-0 flex-1 items-center justify-center gap-1.5 rounded-full bg-ink/5 px-3 text-center text-sm font-bold text-ink/45 sm:min-h-[60px] sm:px-6 sm:text-base">
-            <Icon name="lock" /> <span className="sm:hidden">Locked — clear this lesson</span><span className="hidden sm:inline">Next lesson unlocks when you clear this one</span>
+            <Icon name="lock" /> <span>Locked</span>
           </span>
         )}
       </div>

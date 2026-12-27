@@ -95,27 +95,27 @@ function SpeakingInner() {
   const T = {
     title: "Speaking with Pip", freeTalk: " Free talk", courseTutor: "Course tutor",
     level: "Your level", heard: "Heard", understood: "Understood as",
-    hold: " Hold & speak", holdHint: "Press and hold the button, speak, then release. Slide up = hands-free ",
-    listening: "I'm listening… keep talking", locked: " Hands-free — tap to send",
+    hold: " Hold & speak", holdHint: "Hold & speak · slide up = hands-free",
+    listening: "I'm listening… keep talking", locked: " Hands-free",
     thinking: "Pip is thinking…", speaking: "Pip is speaking…", tapPip: "Tap Pip ",
-    suggestions: "You can say — tap one and Pip says it out loud",
+    suggestions: "You can say:",
     endSession: " Finish — summary (+15 XP)", again: "Practice again",
     summary: " Summary · +15 XP", canNow: "You can now:", fix: "Say it better:",
     newChunks: "New phrases:", next: "Next step:", shadow: " Repeat after me:",
     focus: { fluency: " Fluency", accuracy: " Accuracy", shadowing: " Shadowing" } as Record<SpeakingFocus, string>,
-    aiLive: "AI tutor is live — Pip talks at your course level, automatically.",
-    aiOff: "Course tutor active. The AI tutor starts as soon as its key is on the server.",
+    aiLive: "AI tutor live.",
+    aiOff: "Course tutor active.",
     errAi: " AI tutor unreachable right now. The course tutor carries on.",
     errNet: " Network problem — try again.",
-    trySuggest: " Almost! Try one of the suggestions below — or say it your own way.",
-    localNext: "Do the same conversation out loud once more, a little faster.",
+    trySuggest: " Almost!",
+    localNext: "Once more, faster.",
     scriptedNext: "Try the same conversation speaking only — no typing.",
     typeInstead: "Type instead of speaking", hideType: "Hide typing",
     history: "View conversation", send: "Send",
-    micDenied: " Microphone blocked. Allow the microphone in your browser (lock icon at the top), then hold the button again. Or type below.",
-    micNone: " No microphone found. Plug one in — or type below.",
-    micUnsupported: " Speech recognition doesn't work in this browser (Chrome works best). Type below instead.",
-    micNoSpeech: " Heard nothing — hold the button and speak a little louder.",
+    micDenied: " Microphone blocked.",
+    micNone: " No microphone found.",
+    micUnsupported: " Speech recognition doesn't work in this browser.",
+    micNoSpeech: " Heard nothing.",
     youSaid: "You:",
   };
 
@@ -319,7 +319,7 @@ function SpeakingInner() {
       const matched = groups.filter((g) => g.some((k) => said.includes(norm(k)))).length;
       const stars = hit ? (matched >= groups.length ? 5 : 4) : misses >= 1 ? 3 : 2;
       setScore({ stars, percent: null, label: STAR_LABEL[stars],
-        detail: hit ? "Pip understood you clearly!" : "Almost! Try one of the suggestions, or say it your own way.",
+        detail: hit ? "Pip understood you clearly!" : "Almost!",
         practise: [] });
     }
     const nextMsgs: Msg[] = [...msgs, { from: "you", text, heard: viaVoice ? text : undefined }];
@@ -503,7 +503,7 @@ function SpeakingInner() {
         {done && <Confetti />}
         <div className="flex justify-center">
           <Mascot size={210} lang={lang} mood={mood} talking={call === "speaking"}
-            message={call === "idle" && !done ? T.tapPip : undefined} />
+            message={undefined} />
         </div>
 
         {/* Waveform while listening / speaking */}

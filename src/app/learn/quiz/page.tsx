@@ -17,16 +17,6 @@ import { SlowReplay } from "@/components/TtsSpeedToggle";
  * button, Dev 2026-12-27); wrong answer: Try again or Skip, scored
  * on the first try. Same API/XP/mistake-repair as before.
  */
-function instructionFor(q: any): string {
-  const p = String(q.prompt ?? "");
-  if (q.type === "order" || p.startsWith("Put in order"))
-    return "Put the words in the right order. Type the full sentence.";
-  if (p.includes("native") || p.includes("actually say"))
-    return "How does a real person say this? Tap the right answer.";
-  if (p.startsWith("What does")) return "What does this word mean? Tap the meaning.";
-  if (p.startsWith("How do you say")) return "How do you say this? Tap the right word.";
-  return "Read. Then tap the right answer.";
-}
 
 function QuizInner() {
   const router = useRouter();
@@ -104,7 +94,7 @@ function QuizInner() {
       {lockedMsg && questions.length === 0 && !result && (
         <div className="card text-center">
           <div className="mb-3 flex justify-center">
-            <Mascot size={100} lang={lang} mood="encourage" message="First lesson first! " />
+            <Mascot size={100} lang={lang} mood="encourage" message="Locked" />
           </div>
           <p className="display mb-2 text-2xl font-bold"><Icon name="lock" /> Finish your first lesson first</p>
           <Link href={`/learn/lessons?lang=${lang}`} className="btn-primary inline-block min-h-[60px] px-8 py-3 text-xl">
@@ -116,7 +106,7 @@ function QuizInner() {
       {questions.length === 0 && !result && !lockedMsg && (
         <div className="card text-center">
           <div className="mb-3 flex justify-center">
-            <Mascot size={100} lang={lang} mood="happy" message="10 easy questions! " />
+            <Mascot size={100} lang={lang} mood="happy" message="Quiz!" />
           </div>
           <button className="btn-primary min-h-[60px] px-8 text-xl" onClick={start} disabled={busy}>
             <Icon name="play" /> Start quiz
@@ -174,9 +164,6 @@ function QuizInner() {
               )}
             </div>
           )}
-          <p className="mb-3 rounded-2xl bg-bleu/10 px-4 py-3 text-center font-display text-lg font-extrabold">
-            <Icon name="point" /> {instructionFor(q)}
-          </p>
           <p className="target mb-4 text-center text-2xl font-extrabold leading-snug">{q.prompt}</p>
           {q.example && <p className="target mb-4 text-center text-base text-ink/50">{q.example}</p>}
           {q.options ? (

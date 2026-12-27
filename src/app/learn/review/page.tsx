@@ -121,7 +121,7 @@ function ReviewInner() {
           {feedback && (
             <div role="status" className={`mt-4 rounded-3xl border-2 px-5 py-4 ${feedback.ok ? "border-emerald-300 bg-emerald-50" : "border-red-300 bg-red-50"}`}>
               <p className="font-display text-2xl font-extrabold">
-                {feedback.ok ? " Remembered! Great job!" : " Not quite — it comes back tomorrow."}
+                {feedback.ok ? " Remembered! Great job!" : " Not quite."}
               </p>
               <p className="mt-1 text-xl">
                 <span className="target text-2xl">{feedback.correct}</span>
@@ -184,7 +184,7 @@ function ReviewInner() {
             <div className="mt-4">
               <p className="text-center font-display text-2xl font-extrabold">“{round.english}”</p>
               <div className="mt-3 flex min-h-[64px] flex-wrap items-center justify-center gap-2 rounded-3xl border-4 border-dashed border-bleu/40 bg-paper px-3 py-3">
-                {built.length === 0 && <span className="font-bold text-ink/35">Tap the words below…</span>}
+                {built.length === 0 && <span className="font-bold text-ink/35">…</span>}
                 {built.map((wi, pos) => (
                   <button key={pos} disabled={!!feedback}
                     onClick={() => setBuilt(built.filter((_, p) => p !== pos))}

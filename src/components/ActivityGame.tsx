@@ -198,7 +198,7 @@ export default function ActivityGame({
       {/* Header: Pip + where am I + stars */}
       <div className="mb-2.5 flex items-center gap-2.5 sm:mb-3 sm:gap-3">
         <Mascot size={72} lang={lang} mood={mood}
-          message={finished ? "You did it! " : feedback ? (feedback.ok ? "Yes! Great job! " : "Good try! Look ") : undefined} />
+          message={finished ? "You did it! " : feedback ? (feedback.ok ? "Yes! Great job! " : "Good try!") : undefined} />
         <div className="min-w-0 flex-1">
           <p className="font-display text-base font-extrabold leading-tight sm:text-lg">
             {finished ? (bossFailed ? " Boss not beaten — yet!" : " Finished!")
@@ -230,10 +230,6 @@ export default function ActivityGame({
             <p className="font-display mt-2 text-2xl font-extrabold text-amber-900">
               So close! {firstScore} of {total} first-try — you need {Math.ceil(total * 0.8)}.
             </p>
-            <p className="mt-1 font-bold text-amber-800">
-              No punishment, no lost progress. Quick repair round first,
-              then the Boss again — with new questions. Pip believes in you! <Icon name="fox" /> 
-            </p>
             <div className="mt-4 grid gap-2.5">
               {(activity as any).repairHref && (
                 <a href={(activity as any).repairHref} className="btn-bleu min-h-[56px] px-6 py-3 text-lg">
@@ -241,7 +237,7 @@ export default function ActivityGame({
                 </a>
               )}
               <button onClick={retryBoss} className="btn-primary min-h-[60px] px-6 text-xl">
-                <Icon name="crown" /> Try the Boss again (new questions)
+                <Icon name="crown" /> Try the Boss again
               </button>
             </div>
           </div>
@@ -253,8 +249,7 @@ export default function ActivityGame({
               : `All ${total - skipped} right — cleared! `}
           </p>
           <p className="mt-1 font-bold text-emerald-800">
-            {activity.completed ? "Great practice again!" : isBoss ? "+10 XP Next circle unlocked!" : "+10 XP "} Pip is proud of you.
-            {skipped > 0 && ` ${skipped} skipped — Pip will ask ${skipped === 1 ? "it" : "them"} again in another lesson.`}
+            {activity.completed ? "Great practice again!" : "+10 XP"}
           </p>
         </div>
         )
@@ -289,9 +284,6 @@ export default function ActivityGame({
           <div className="mt-4">
             {!feedback.ok && !isBoss ? (
               <>
-                <p className="mb-2.5 text-center font-bold text-red-800">
-                  Try again — or skip it, and Pip will ask it again in another lesson. <Icon name="muscle" />
-                </p>
                 <div className="grid grid-cols-2 gap-2.5">
                   <button className="btn-primary min-h-[52px] text-lg sm:min-h-[60px] sm:text-xl"
                     onClick={() => { setFeedback(null); setAttempt((a) => a + 1); }}>
@@ -304,7 +296,7 @@ export default function ActivityGame({
                 </div>
                 {skipped >= maxSkip && (
                   <p className="mt-2 text-center text-sm font-bold text-red-800">
-                    No more skips in this lesson — try this one, Pip helps you!
+                    No more skips
                   </p>
                 )}
               </>
@@ -418,7 +410,7 @@ function ChoiceRound({ round, speak, answer, locked }: any) {
       {!picked && (
         <HelpButton
           hint={round.english
-            ? `It means “${round.english}”. Now tap the right one!`
+            ? `It means “${round.english}”.`
             : `The right answer starts with “${String(round.answer).charAt(0)}”.`}
           onHelp={() => round.speak && speak(round.speak, true)} />
       )}
@@ -455,8 +447,7 @@ function MatchRound({ round, answer, recordItem, onSkip, canSkip }: any) {
   return (
     <div>
       <p className="mb-3 text-center font-bold text-ink/60">
-        {sel ? <>Now tap the meaning of <span className="target">“{sel}”</span> <Icon name="point" /> </> : "Tap a word on the left "}
-        {" · "}{donePairs.size} of {round.pairs.length} pairs done
+        {donePairs.size} of {round.pairs.length} pairs
       </p>
       <div className="grid grid-cols-2 gap-2 sm:gap-3">
         <div className="space-y-2.5">
@@ -492,11 +483,11 @@ function MatchRound({ round, answer, recordItem, onSkip, canSkip }: any) {
           <button className="btn-ghost min-h-[56px] px-6 text-lg disabled:opacity-40" disabled={!canSkip}
             onClick={() => onSkip((round.pairItems ?? []).filter((_: any, i: number) =>
               !donePairs.has(rightOf(round.pairs[i]))))}>
-            Skip this one → Pip asks again in another lesson
+            Skip →
           </button>
         </p>
       )}
-      <HelpButton hint="Look! Pip shows you one pair. Tap those two!"
+      <HelpButton hint="One pair is lit up."
         onHelp={() => {
           const open = round.pairs.find((p: any) => !donePairs.has(rightOf(p)));
           if (open) { setFlash(leftOf(open)); setTimeout(() => setFlash(rightOf(open)), 600); setTimeout(() => setFlash(null), 2200); }
@@ -538,7 +529,7 @@ function FlipRound({ round, answer, recordItem, onSkip, canSkip }: any) {
   return (
     <div>
       <p className="mb-3 text-center font-bold text-ink/60">
-        {matched.size} of {round.pairs.length} pairs found. Tap two cards!
+        {matched.size} of {round.pairs.length} pairs
       </p>
       <div className="grid grid-cols-4 gap-2 sm:gap-2.5">
         {cards.map((c: any) => {
@@ -558,11 +549,11 @@ function FlipRound({ round, answer, recordItem, onSkip, canSkip }: any) {
         <p className="mt-4 text-center">
           <button className="btn-ghost min-h-[56px] px-6 text-lg disabled:opacity-40" disabled={!canSkip}
             onClick={() => onSkip((round.pairItems ?? []).filter((_: any, i: number) => !matched.has(i)))}>
-            Skip this one → Pip asks again in another lesson
+            Skip →
           </button>
         </p>
       )}
-      <HelpButton hint="Say the word and its meaning out loud every time you flip a card. Your ears help your memory!" />
+      <HelpButton hint="Same word + meaning = pair." />
     </div>
   );
 }
@@ -589,9 +580,8 @@ function OrderRound({ round, speak, answer, locked }: any) {
         <p className="text-sm font-extrabold uppercase tracking-wide text-ink/45">Make this sentence:</p>
         <p className="font-display mt-1 text-2xl font-extrabold leading-snug sm:text-3xl">“{round.english ?? round.prompt}”</p>
       </div>
-      <p className="mb-2 text-center font-bold text-ink/60">Your sentence <Icon name="point" /> tap a word to take it back</p>
-      <div className="mb-3 flex min-h-[60px] flex-wrap items-center justify-center gap-1.5 rounded-2xl border-[3px] border-dashed border-bleu/40 bg-paper px-2.5 py-2.5 sm:mb-4 sm:min-h-[72px] sm:gap-2 sm:rounded-3xl sm:border-4 sm:px-3 sm:py-3">
-        {built.length === 0 && <span className="text-lg font-bold text-ink/35">Tap the words below, one by one…</span>}
+            <div className="mb-3 flex min-h-[60px] flex-wrap items-center justify-center gap-1.5 rounded-2xl border-[3px] border-dashed border-bleu/40 bg-paper px-2.5 py-2.5 sm:mb-4 sm:min-h-[72px] sm:gap-2 sm:rounded-3xl sm:border-4 sm:px-3 sm:py-3">
+        {built.length === 0 && <span className="text-lg font-bold text-ink/35">…</span>}
         {built.map((wi, pos) => (
           <button key={pos} disabled={locked} onClick={() => setBuilt(built.filter((_, p) => p !== pos))}
             className="target min-h-[48px] rounded-2xl bg-brand px-3.5 py-2 text-lg sm:min-h-[56px] sm:px-4 sm:py-2.5 sm:text-xl font-bold text-white shadow">
@@ -613,7 +603,7 @@ function OrderRound({ round, speak, answer, locked }: any) {
           correctText: round.why ?? round.answer, english: round.english,
           yourText: current === round.answer ? undefined : current,
           why: current === round.answer ? undefined
-            : "Look at the right order. Say it out loud once — then try again!",
+            : undefined,
         })}>
         {complete ? "Check my sentence " : `Use all the words (${built.length} of ${round.words.length})`}
       </button>
@@ -622,8 +612,8 @@ function OrderRound({ round, speak, answer, locked }: any) {
           <HelpButton
             key={helpStep}
             hint={built.length === 0
-              ? `Pip put the first word for you: “${correctWords[0]}”. Now you try the next one!`
-              : "Pip put the next right word for you. Keep going!"}
+              ? `First word: “${correctWords[0]}”.`
+              : "Next word added."}
             onHelp={help} />
           <p className="mt-2 text-center">
             <button className="font-extrabold text-bleu underline" onClick={() => speak(round.answer, true)}>
@@ -646,7 +636,7 @@ function SpeakRound({ round, lang, speak, answer, locked }: any) {
   const [error, setError] = useState("");
   function listen() {
     const SR = (window as any).SpeechRecognition || (window as any).webkitSpeechRecognition;
-    if (!SR) { setError("This browser has no mic listening. Say it out loud, then tap “I said it”."); return; }
+    if (!SR) { setError("No mic listening in this browser."); return; }
     const rec = new SR();
     rec.lang = lang === "de" ? "de-DE" : "fr-FR";
     rec.interimResults = true;
@@ -663,11 +653,11 @@ function SpeakRound({ round, lang, speak, answer, locked }: any) {
         answer(ok, {
           correctText: round.say, english: round.english,
           yourText: ok ? undefined : text,
-          why: ok ? undefined : "Pip heard something different. Listen once, then say it slowly, word by word.",
+          why: ok ? undefined : "Pip heard something different.",
         });
       }
     };
-    rec.onerror = () => { setListening(false); setError("Pip could not hear you. Try again — or say it out loud and tap “I said it”."); };
+    rec.onerror = () => { setListening(false); setError("Pip could not hear you."); };
     rec.onend = () => setListening(false);
     rec.start();
   }
@@ -692,7 +682,7 @@ function SpeakRound({ round, lang, speak, answer, locked }: any) {
           I said it <Icon name="check" /> 
         </button>
       </div>
-      <HelpButton hint="Tap “Listen first”. Say it together with Pip, slowly. Then tap the mic."
+      <HelpButton hint="Slow listen is on."
         onHelp={() => speak(round.say, true)} />
     </div>
   );
@@ -707,7 +697,7 @@ function TypeRound({ round, answer, locked }: any) {
     answer(ok, {
       correctText: round.answer, english: round.english,
       yourText: ok ? undefined : value.trim(),
-      why: ok ? undefined : "Look at every letter. Say the word slowly, then type it again.",
+      why: ok ? undefined : undefined,
     });
   }
   return (
@@ -723,7 +713,7 @@ function TypeRound({ round, answer, locked }: any) {
       <button className="btn-primary mt-3.5 min-h-[52px] w-full text-lg sm:mt-4 sm:min-h-[60px] sm:text-xl" disabled={locked || !value.trim()} onClick={check}>
         Check <Icon name="check" /> 
       </button>
-      <HelpButton hint={`It starts with “${firstLetters}…”. Pip filled the start for you!`}
+      <HelpButton hint={`It starts with “${firstLetters}…”.`}
         onHelp={() => setValue(firstLetters)} />
     </div>
   );

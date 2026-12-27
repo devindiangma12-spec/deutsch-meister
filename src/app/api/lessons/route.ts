@@ -65,7 +65,7 @@ export async function POST(req: Request) {
           && Number.isInteger(skipped) && skipped >= 0
           && (expected === undefined || (total + skipped === expected
             && skipped <= Math.floor(expected / 2))))) {
-          return locked("Pass rule: every question you did not skip must end correct (at most half may be skipped). Retry or skip the wrong ones, then finish.");
+          return locked("Not cleared yet.");
         }
       }
       if (String(slug).endsWith(":act:lesson")) {
@@ -98,7 +98,7 @@ export async function POST(req: Request) {
       if (!done.has(`${slug}:act:lesson`)) {
         return locked(String(slug).includes(":boss")
           ? "Boss rule: beat the boss game with 80% first-try to open the next circle."
-          : "Pass rule: clear this lesson's 24-question game first — every question right, wrong ones retried.");
+          : "Not cleared yet.");
       }
     }
     await LessonProgress.create({ userId: user.id, slug, language: lang });

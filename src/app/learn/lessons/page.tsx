@@ -221,10 +221,10 @@ function LessonsInner() {
         <Mascot size={92} lang={lang}
           mood={doneCount === 0 ? "happy" : "idle"}
           message={doneCount === 0
-            ? "Hi! Tap the START circle!"
+            ? "Hi!"
             : currentUnit
               ? `You are in ${unitName(currentUnit.unitNumber)}!`
-              : "Keep going — you're growing!"} />
+              : "Keep going!"} />
         <div className="min-w-0 flex-1">
           <p className="mb-2 text-base font-bold text-ink/60">
             {doneCount} of {lessons.length} circles done · {unitCount} units

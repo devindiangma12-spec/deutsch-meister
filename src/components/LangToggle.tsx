@@ -24,11 +24,6 @@ export function MainLanguagePicker({
       <h1 className="display mb-2 text-[1.65rem] font-extrabold leading-tight sm:text-4xl">
         What do you want to study?
       </h1>
-      <p className="mb-8 text-ink/60">
-        Pick your <b>one</b> main language. Everything shows only that
-        language — no mixing. You can switch later, and your progress in
-        each language is saved separately.
-      </p>
       <div className="grid gap-4 sm:grid-cols-2">
         {AVAILABLE_LANGUAGES.map((l) => (
           <button
@@ -41,10 +36,7 @@ export function MainLanguagePicker({
             <p className="display mb-2 text-2xl font-extrabold">
               <Icon name={l.flag} /> {l.name}
             </p>
-            <p className="text-sm text-ink/60">
-              Full serial path: Pre-A1 → A1 → A2 → B1, lessons, games,
-              flashcards, quiz and speaking with Pip.
-            </p>
+            <p className="text-sm text-ink/60">Pre-A1 → C2</p>
             <p className="mt-4 font-semibold text-brand">
               {current === l.code ? "Your main language " : `Learn ${l.name}`}
             </p>
