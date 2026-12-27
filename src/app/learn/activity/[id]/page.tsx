@@ -1,5 +1,6 @@
 "use client";
 import { Suspense, useCallback, useEffect, useState } from "react";
+import Skeleton from "@/components/Skeleton";
 import Icon from "@/components/Icon";
 import Link from "next/link";
 import { useParams } from "next/navigation";
@@ -31,11 +32,11 @@ function ActivityInner() {
   }, [id, actLang]);
   useEffect(() => { if (ready && !needsPick) load(); }, [load, ready, needsPick]);
 
-  if (!ready) return <p className="py-16 text-center text-ink/50">Loading your game… <Icon name="fox" /> </p>;
+  if (!ready) return <Skeleton variant="game" label="Loading your game" />;
   if (needsPick) return <MainLanguagePicker onPick={pick} current={isGuest ? lang : null} />;
   const backBtn = (
     <Link href={`/learn/lessons?lang=${actLang}`} className="btn-ghost min-h-[52px] px-5 py-2.5 text-base">
-      ← Back to my path
+      <span className="whitespace-nowrap">← Back<span className="hidden sm:inline"> to my path</span></span>
     </Link>
   );
   if (lang !== actLang || !lessons) {
@@ -49,7 +50,7 @@ function ActivityInner() {
       </div>
     );
   }
-  if (!activity) return <p className="py-16 text-center text-ink/50">Loading your game… <Icon name="fox" /> </p>;
+  if (!activity) return <Skeleton variant="game" label="Loading your game" />;
 
   const m = id.match(/:act:(-?\d+):(\d+)$/);
   const unitIdx = m ? Number(m[1]) : 0;
@@ -91,7 +92,7 @@ function ActivityInner() {
           {cleared && (
             <Link href={`/learn/lessons?lang=${actLang}`}
               className="btn-primary mt-5 block min-h-[60px] px-8 py-3 text-center text-xl">
-              Back to my path <Icon name="play" /> 
+              <span className="whitespace-nowrap">Back<span className="hidden sm:inline"> to my path</span></span> <Icon name="play" /> 
             </Link>
           )}
         </div>
@@ -99,4 +100,4 @@ function ActivityInner() {
     </div>
   );
 }
-export default function Page() { return <Suspense><ActivityInner /></Suspense>; }
+export default function Page() { return <Suspense fallback={<Skeleton variant="game" />}><ActivityInner /></Suspense>; }
