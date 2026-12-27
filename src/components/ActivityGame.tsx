@@ -195,11 +195,11 @@ export default function ActivityGame({
     <div className="relative">
       {finished && <Confetti />}
       {/* Header: Pip + where am I + stars */}
-      <div className="mb-3 flex items-center gap-3">
+      <div className="mb-2.5 flex items-center gap-2.5 sm:mb-3 sm:gap-3">
         <Mascot size={72} lang={lang} mood={mood}
           message={finished ? "You did it! " : feedback ? (feedback.ok ? "Yes! Great job! " : "Good try! Look ") : undefined} />
         <div className="min-w-0 flex-1">
-          <p className="font-display text-lg font-extrabold leading-tight">
+          <p className="font-display text-base font-extrabold leading-tight sm:text-lg">
             {finished ? (bossFailed ? " Boss not beaten — yet!" : " Finished!")
               : `${isBoss ? "Boss · " : ""}Question ${roundIdx + 1} of ${total}${isBoss ? ` · ${firstScore} first-try` : ""}`}
           </p>
@@ -214,7 +214,7 @@ export default function ActivityGame({
 
       {!finished && (
         <button onClick={() => setShowTrick((v) => !v)}
-          className="mb-3 rounded-full bg-amber-100 px-4 py-2 text-sm font-extrabold text-amber-900">
+          className="mb-2.5 min-h-[44px] rounded-full bg-amber-100 px-3.5 py-2 text-sm font-extrabold text-amber-900 sm:mb-3 sm:px-4">
           <Icon name="bulb" /> Pip&apos;s trick {showTrick ? "▲" : "▼"}
         </button>
       )}
@@ -267,7 +267,7 @@ export default function ActivityGame({
               </span>
             </p>
           )}
-          <p className="mb-3 rounded-2xl bg-bleu/10 px-4 py-3 text-center font-display text-lg font-extrabold leading-snug">
+          <p className="mb-2.5 rounded-2xl bg-bleu/10 px-3.5 py-2.5 text-center font-display text-base font-extrabold leading-snug sm:mb-3 sm:px-4 sm:py-3 sm:text-lg">
             <Icon name="point" /> {round.instruction}
           </p>
           <RoundPlayer key={`${roundIdx}-${attempt}`} round={round} lang={lang}
@@ -279,9 +279,9 @@ export default function ActivityGame({
       {/* Feedback: always shows right/wrong + correct sentence + meaning */}
       {feedback && !finished && (
         <div role="status"
-          className={`mt-4 rounded-3xl border-2 px-5 py-4 ${feedback.ok
+          className={`mt-3.5 rounded-2xl border-2 px-4 py-3 sm:mt-4 sm:rounded-3xl sm:px-5 sm:py-4 ${feedback.ok
             ? "border-emerald-300 bg-emerald-50" : "border-red-300 bg-red-50"}`}>
-          <p className="font-display text-2xl font-extrabold">
+          <p className="font-display text-xl font-extrabold sm:text-2xl">
             {feedback.ok ? " Correct! Great job!" : " Not quite. Good try!"}
           </p>
           {!feedback.ok && feedback.yourText && (
@@ -309,11 +309,11 @@ export default function ActivityGame({
                   Try again — or skip it, and Pip will ask it again in another lesson. <Icon name="muscle" />
                 </p>
                 <div className="grid grid-cols-2 gap-2.5">
-                  <button className="btn-primary min-h-[60px] text-xl"
+                  <button className="btn-primary min-h-[52px] text-lg sm:min-h-[60px] sm:text-xl"
                     onClick={() => { setFeedback(null); setAttempt((a) => a + 1); }}>
                     ↩ Try again
                   </button>
-                  <button className="btn-ghost min-h-[60px] text-xl disabled:opacity-40"
+                  <button className="btn-ghost min-h-[52px] text-lg disabled:opacity-40 sm:min-h-[60px] sm:text-xl"
                     disabled={skipped >= maxSkip} onClick={() => skip()}>
                     Skip →
                   </button>
@@ -329,7 +329,7 @@ export default function ActivityGame({
                 {roundIdx + 1 >= total ? "Finishing…" : "Next question coming…"}
               </p>
             ) : (
-              <button className="btn-primary min-h-[60px] w-full text-xl" onClick={next}>
+              <button className="btn-primary min-h-[52px] w-full text-lg sm:min-h-[60px] sm:text-xl" onClick={next}>
                 {roundIdx + 1 >= total ? "See my Boss result " : "Got it — next question "}
               </button>
             )}
@@ -344,14 +344,14 @@ export default function ActivityGame({
 function HelpButton({ hint, onHelp }: { hint: string; onHelp?: () => void }) {
   const [open, setOpen] = useState(false);
   return (
-    <div className="mt-4 text-center">
+    <div className="mt-3 text-center sm:mt-4">
       {!open ? (
-        <button className="rounded-full bg-white px-5 py-2.5 font-extrabold text-bleu shadow ring-2 ring-bleu/30"
+        <button className="min-h-[44px] rounded-full bg-white px-4 py-2 text-sm font-extrabold text-bleu shadow ring-2 ring-bleu/30 sm:px-5 sm:py-2.5 sm:text-base"
           onClick={() => { setOpen(true); onHelp?.(); }}>
           <Icon name="sos" /> Help me
         </button>
       ) : (
-        <p className="inline-block rounded-2xl bg-bleu/10 px-4 py-3 text-base font-bold"><Icon name="bulb" /> {hint}</p>
+        <p className="inline-block rounded-2xl bg-bleu/10 px-3.5 py-2.5 text-sm font-bold sm:px-4 sm:py-3 sm:text-base"><Icon name="bulb" /> {hint}</p>
       )}
     </div>
   );
@@ -379,23 +379,23 @@ function ChoiceRound({ round, speak, answer, locked }: any) {
   useEffect(() => { if (isListen) speak(round.speak); /* eslint-disable-next-line */ }, []);
   return (
     <div>
-      <div className="mb-4 text-center">
-        <p className="font-display text-3xl font-extrabold leading-snug">{round.prompt}</p>
+      <div className="mb-3 text-center sm:mb-4">
+        <p className="font-display text-2xl font-extrabold leading-snug sm:text-3xl">{round.prompt}</p>
         {round.speak && (
-          <span className="mt-3 inline-flex items-center gap-2">
+          <span className="mt-2.5 inline-flex items-center gap-2 sm:mt-3">
             <button onClick={() => speak(round.speak)}
-              className="btn-ghost min-h-[56px] px-6 text-lg">
+              className="btn-ghost min-h-[48px] px-5 text-base sm:min-h-[56px] sm:px-6 sm:text-lg">
               <Icon name="volume" /> {isListen ? "Listen again" : "Hear it"}
             </button>
             <button onClick={() => speak(round.speak, true)}
               aria-label="Listen slowly"
-              className="btn-ghost min-h-[56px] px-5 text-lg">
+              className="btn-ghost min-h-[48px] px-4 text-base sm:min-h-[56px] sm:px-5 sm:text-lg">
               <Icon name="turtle" /> Slow
             </button>
           </span>
         )}
       </div>
-      <div className="grid gap-2.5 sm:grid-cols-2">
+      <div className="grid gap-2 sm:grid-cols-2 sm:gap-2.5">
         {round.options.map((o: string) => (
           <button key={o} disabled={locked || !!picked}
             onClick={() => {
@@ -406,7 +406,7 @@ function ChoiceRound({ round, speak, answer, locked }: any) {
                 yourText: o === round.answer ? undefined : o,
               });
             }}
-            className={`target min-h-[64px] rounded-3xl px-5 py-3 text-xl font-bold transition ${
+            className={`target min-h-[52px] rounded-2xl px-4 py-2.5 text-lg sm:min-h-[64px] sm:rounded-3xl sm:px-5 sm:py-3 sm:text-xl font-bold transition ${
               picked === o ? (o === round.answer ? "bg-green-500 text-white" : "bg-red-500 text-white")
               : picked && o === round.answer ? "bg-green-200 text-green-900 ring-4 ring-green-400"
               : "bg-white shadow ring-2 ring-ink/10 hover:ring-bleu/50"}`}>
@@ -457,13 +457,13 @@ function MatchRound({ round, answer, recordItem, onSkip, canSkip }: any) {
         {sel ? <>Now tap the meaning of <span className="target">“{sel}”</span> <Icon name="point" /> </> : "Tap a word on the left "}
         {" · "}{donePairs.size} of {round.pairs.length} pairs done
       </p>
-      <div className="grid grid-cols-2 gap-3">
+      <div className="grid grid-cols-2 gap-2 sm:gap-3">
         <div className="space-y-2.5">
           {left.map((l: string) => {
             const isDone = round.pairs.some((p: any) => leftOf(p) === l && donePairs.has(rightOf(p)));
             return (
               <button key={l} disabled={isDone} onClick={() => setSel(l)}
-                className={`target block min-h-[60px] w-full rounded-3xl px-4 py-3 text-left text-lg font-bold transition ${
+                className={`target block min-h-[52px] w-full rounded-2xl px-3 py-2.5 text-left text-base sm:min-h-[60px] sm:rounded-3xl sm:px-4 sm:py-3 sm:text-lg font-bold transition ${
                   isDone ? "bg-green-100 text-green-800 opacity-70"
                   : sel === l ? "bg-brand text-white ring-4 ring-brand/40"
                   : flash === l ? "bg-amber-200 ring-4 ring-amber-400"
@@ -476,7 +476,7 @@ function MatchRound({ round, answer, recordItem, onSkip, canSkip }: any) {
         <div className="space-y-2.5">
           {right.map((r: string) => (
             <button key={r} disabled={donePairs.has(r)} onClick={() => tapRight(r)}
-              className={`block min-h-[60px] w-full rounded-3xl px-4 py-3 text-left text-lg font-bold transition ${
+              className={`block min-h-[52px] w-full rounded-2xl px-3 py-2.5 text-left text-base sm:min-h-[60px] sm:rounded-3xl sm:px-4 sm:py-3 sm:text-lg font-bold transition ${
                 donePairs.has(r) ? "bg-green-100 text-green-800 opacity-70"
                 : wrong === r ? "bg-red-500 text-white"
                 : flash === r ? "bg-amber-200 ring-4 ring-amber-400"
@@ -539,12 +539,12 @@ function FlipRound({ round, answer, recordItem, onSkip, canSkip }: any) {
       <p className="mb-3 text-center font-bold text-ink/60">
         {matched.size} of {round.pairs.length} pairs found. Tap two cards!
       </p>
-      <div className="grid grid-cols-4 gap-2.5">
+      <div className="grid grid-cols-4 gap-2 sm:gap-2.5">
         {cards.map((c: any) => {
           const faceUp = open.includes(c.id) || matched.has(c.pair);
           return (
             <button key={c.id} onClick={() => tap(c)} aria-label={faceUp ? c.text : "Hidden card"}
-              className={`min-h-[76px] rounded-3xl px-1.5 py-2 text-base font-bold transition ${
+              className={`min-h-[64px] rounded-2xl px-1 py-1.5 text-sm sm:min-h-[76px] sm:rounded-3xl sm:px-1.5 sm:py-2 sm:text-base font-bold transition ${
                 matched.has(c.pair) ? "bg-green-100 text-green-800 ring-2 ring-green-300"
                 : faceUp ? "bg-brand text-white"
                 : "bg-brand text-2xl text-white hover:brightness-110"}`}>
@@ -584,16 +584,16 @@ function OrderRound({ round, speak, answer, locked }: any) {
   return (
     <div>
       {/* What am I making? The meaning, big and clear. */}
-      <div className="mb-4 rounded-3xl bg-white px-5 py-4 text-center shadow ring-2 ring-bleu/25">
+      <div className="mb-3 rounded-2xl bg-white px-4 py-3 text-center shadow ring-2 ring-bleu/25 sm:mb-4 sm:rounded-3xl sm:px-5 sm:py-4">
         <p className="text-sm font-extrabold uppercase tracking-wide text-ink/45">Make this sentence:</p>
-        <p className="font-display mt-1 text-3xl font-extrabold leading-snug">“{round.english ?? round.prompt}”</p>
+        <p className="font-display mt-1 text-2xl font-extrabold leading-snug sm:text-3xl">“{round.english ?? round.prompt}”</p>
       </div>
       <p className="mb-2 text-center font-bold text-ink/60">Your sentence <Icon name="point" /> tap a word to take it back</p>
-      <div className="mb-4 flex min-h-[72px] flex-wrap items-center justify-center gap-2 rounded-3xl border-4 border-dashed border-bleu/40 bg-paper px-3 py-3">
+      <div className="mb-3 flex min-h-[60px] flex-wrap items-center justify-center gap-1.5 rounded-2xl border-[3px] border-dashed border-bleu/40 bg-paper px-2.5 py-2.5 sm:mb-4 sm:min-h-[72px] sm:gap-2 sm:rounded-3xl sm:border-4 sm:px-3 sm:py-3">
         {built.length === 0 && <span className="text-lg font-bold text-ink/35">Tap the words below, one by one…</span>}
         {built.map((wi, pos) => (
           <button key={pos} disabled={locked} onClick={() => setBuilt(built.filter((_, p) => p !== pos))}
-            className="target min-h-[56px] rounded-2xl bg-brand px-4 py-2.5 text-xl font-bold text-white shadow">
+            className="target min-h-[48px] rounded-2xl bg-brand px-3.5 py-2 text-lg sm:min-h-[56px] sm:px-4 sm:py-2.5 sm:text-xl font-bold text-white shadow">
             {round.words[wi]}
           </button>
         ))}
@@ -601,13 +601,13 @@ function OrderRound({ round, speak, answer, locked }: any) {
       <div className="flex flex-wrap justify-center gap-2">
         {round.words.map((w: string, i: number) => (
           <button key={i} disabled={used.has(i) || locked} onClick={() => setBuilt([...built, i])}
-            className={`target min-h-[56px] rounded-2xl px-4 py-2.5 text-xl font-bold transition ${
+            className={`target min-h-[48px] rounded-2xl px-3.5 py-2 text-lg sm:min-h-[56px] sm:px-4 sm:py-2.5 sm:text-xl font-bold transition ${
               used.has(i) ? "bg-ink/5 opacity-25" : "bg-white shadow ring-2 ring-ink/10 hover:ring-bleu/60"}`}>
             {w}
           </button>
         ))}
       </div>
-      <button className="btn-primary mt-5 min-h-[60px] w-full text-xl" disabled={locked || !complete}
+      <button className="btn-primary mt-4 min-h-[52px] w-full text-lg sm:mt-5 sm:min-h-[60px] sm:text-xl" disabled={locked || !complete}
         onClick={() => answer(current === round.answer, {
           correctText: round.why ?? round.answer, english: round.english,
           yourText: current === round.answer ? undefined : current,
@@ -672,9 +672,9 @@ function SpeakRound({ round, lang, speak, answer, locked }: any) {
   }
   return (
     <div className="text-center">
-      <div className="rounded-3xl bg-white px-5 py-5 shadow ring-2 ring-bleu/25">
+      <div className="rounded-2xl bg-white px-4 py-3.5 shadow ring-2 ring-bleu/25 sm:rounded-3xl sm:px-5 sm:py-5">
         <p className="text-sm font-extrabold uppercase tracking-wide text-ink/45">Say this:</p>
-        <p className="target mt-1 text-3xl leading-snug">{round.say}</p>
+        <p className="target mt-1 text-2xl leading-snug sm:text-3xl">{round.say}</p>
         <p className="gloss mt-1 text-lg">It means: “{round.english}”</p>
         <button className="btn-ghost mt-3 min-h-[56px] px-6 text-lg" onClick={() => speak(round.say, true)}>
           <Icon name="volume" /> Listen first
@@ -683,10 +683,10 @@ function SpeakRound({ round, lang, speak, answer, locked }: any) {
       {heard && <p className="mt-3 text-base font-bold text-ink/60"><Icon name="mic" /> Pip heard: “{heard}”</p>}
       {error && <p className="mt-3 font-bold text-red-700">{error}</p>}
       <div className="mt-4 flex flex-wrap justify-center gap-2.5">
-        <button className="btn-primary min-h-[64px] flex-1 px-6 text-xl" disabled={locked || listening} onClick={listen}>
+        <button className="btn-primary min-h-[56px] flex-1 px-5 text-lg sm:min-h-[64px] sm:px-6 sm:text-xl" disabled={locked || listening} onClick={listen}>
           {listening ? " Listening… speak now!" : " Tap and speak"}
         </button>
-        <button className="btn-ghost min-h-[64px] px-6 text-lg" disabled={locked}
+        <button className="btn-ghost min-h-[56px] px-5 text-base sm:min-h-[64px] sm:px-6 sm:text-lg" disabled={locked}
           onClick={() => answer(true, { correctText: round.say, english: round.english })}>
           I said it <Icon name="check" /> 
         </button>
@@ -713,13 +713,13 @@ function TypeRound({ round, answer, locked }: any) {
     <div className="text-center">
       <div className="mb-4 rounded-3xl bg-white px-5 py-4 shadow ring-2 ring-bleu/25">
         <p className="text-sm font-extrabold uppercase tracking-wide text-ink/45">Type this word:</p>
-        <p className="font-display mt-1 text-3xl font-extrabold">“{round.english ?? round.prompt}”</p>
+        <p className="font-display mt-1 text-2xl font-extrabold sm:text-3xl">“{round.english ?? round.prompt}”</p>
       </div>
-      <input className="input min-h-[64px] text-center text-2xl font-bold" value={value} autoFocus
+      <input className="input min-h-[56px] text-center text-xl font-bold sm:min-h-[64px] sm:text-2xl" value={value} autoFocus
         placeholder="Type here…" autoCapitalize="off" autoCorrect="off"
         onChange={(e) => setValue(e.target.value)}
         onKeyDown={(e) => { if (e.key === "Enter") check(); }} />
-      <button className="btn-primary mt-4 min-h-[60px] w-full text-xl" disabled={locked || !value.trim()} onClick={check}>
+      <button className="btn-primary mt-3.5 min-h-[52px] w-full text-lg sm:mt-4 sm:min-h-[60px] sm:text-xl" disabled={locked || !value.trim()} onClick={check}>
         Check <Icon name="check" /> 
       </button>
       <HelpButton hint={`It starts with “${firstLetters}…”. Pip filled the start for you!`}

@@ -43,7 +43,7 @@ function LessonInner() {
 
   const backHref = `/learn/lessons?lang=${slugLang}#lesson-${slug}`;
   const backBtn = (
-    <Link href={backHref} className="btn-ghost min-h-[52px] px-5 py-2.5 text-base">
+    <Link href={backHref} className="btn-ghost min-h-[44px] px-3.5 py-2 text-sm sm:min-h-[52px] sm:px-5 sm:py-2.5 sm:text-base">
       ← Back to my path
     </Link>
   );
@@ -129,48 +129,48 @@ function LessonInner() {
   }
 
   return (
-    <div className="mx-auto max-w-3xl py-8 sm:py-12">
+    <div className="mx-auto max-w-3xl py-4 sm:py-12">
       {cleared && !lesson.completed && <Confetti />}
-      <div className="flex flex-wrap items-center justify-between gap-3">
+      <div className="flex flex-nowrap items-center justify-between gap-2 sm:flex-wrap sm:gap-3">
         {backBtn}
-        <span className="chip bg-ink/5 px-3.5 py-2 text-sm font-bold">
-          {lesson.level} · {lesson.unit}
+        <span className="chip min-w-0 bg-ink/5 px-3 py-1.5 text-xs font-bold sm:px-3.5 sm:py-2 sm:text-sm"><span className="truncate">
+          {lesson.level} · {lesson.unit}</span>
         </span>
       </div>
-      <p className="eyebrow mt-6"><Icon name="map" /> Lesson {idx + 1} of {lessons.length}</p>
-      <h1 className="display mt-2 text-[1.65rem] font-extrabold leading-tight sm:text-4xl">{lesson.role}</h1>
-      <p className="mt-1 text-lg font-semibold text-ink/55">{lesson.title}</p>
+      <p className="eyebrow mt-4 sm:mt-6"><Icon name="map" /> Lesson {idx + 1} of {lessons.length}</p>
+      <h1 className="display mt-1.5 text-2xl font-extrabold leading-tight sm:mt-2 sm:text-4xl">{lesson.role}</h1>
+      <p className="mt-0.5 text-[15px] font-semibold text-ink/55 sm:mt-1 sm:text-lg">{lesson.title}</p>
       {(cleared || lesson.completed) && (
-        <p className="mt-4 rounded-3xl bg-emerald-50 px-5 py-3.5 text-lg font-bold text-emerald-900">
+        <p className="mt-3 rounded-2xl bg-emerald-50 px-4 py-2.5 text-[15px] sm:mt-4 sm:rounded-3xl sm:px-5 sm:py-3.5 sm:text-lg font-bold text-emerald-900">
           <Icon name="check" /> Cleared! {following ? "The next circle is unlocked." : "That was the last published lesson — great job! "}
         </p>
       )}
       {gateMsg && (
-        <p className="mt-4 rounded-3xl bg-red-50 px-5 py-3.5 text-lg font-bold text-red-800">{gateMsg}</p>
+        <p className="mt-3 rounded-2xl bg-red-50 px-4 py-2.5 text-[15px] sm:mt-4 sm:rounded-3xl sm:px-5 sm:py-3.5 sm:text-lg font-bold text-red-800">{gateMsg}</p>
       )}
       {needLogin && (
-        <p className="mt-4 rounded-3xl bg-amber-50 px-5 py-3.5 text-lg font-bold text-amber-900">
+        <p className="mt-3 rounded-2xl bg-amber-50 px-4 py-2.5 text-[15px] sm:mt-4 sm:rounded-3xl sm:px-5 sm:py-3.5 sm:text-lg font-bold text-amber-900">
           <Icon name="party" /> You cleared the game! <Link href="/login" className="underline">Log in</Link> to
           save it and unlock the next lesson.
         </p>
       )}
 
-      <div className="card mt-6">
+      <div className="card mt-4 sm:mt-6">
         <LessonView lesson={lesson} lang={slugLang} activity={activity}
           cleared={cleared} onCleared={onCleared} />
       </div>
 
-      <div className="mt-6 flex flex-wrap gap-3">
+      <div className="mt-4 flex flex-nowrap items-stretch gap-2 sm:mt-6 sm:flex-wrap sm:gap-3">
         {backBtn}
         {(cleared || lesson.completed) && following && (
           <Link href={`/learn/lesson/${encodeURIComponent(nextSlug ?? following.slug)}`}
-            className="btn-primary min-h-[60px] flex-1 px-8 py-3 text-center text-xl">
+            className="btn-primary min-h-[52px] min-w-0 flex-1 px-4 py-2.5 text-center text-base sm:min-h-[60px] sm:px-8 sm:py-3 sm:text-xl">
             Next lesson <Icon name="play" /> {following.role}
           </Link>
         )}
         {!cleared && !lesson.completed && following && (
-          <span className="inline-flex min-h-[60px] flex-1 items-center justify-center rounded-full bg-ink/5 px-6 text-center font-bold text-ink/45">
-            <Icon name="lock" /> Next lesson unlocks when you clear this one
+          <span className="inline-flex min-h-[52px] min-w-0 flex-1 items-center justify-center gap-1.5 rounded-full bg-ink/5 px-3 text-center text-sm font-bold text-ink/45 sm:min-h-[60px] sm:px-6 sm:text-base">
+            <Icon name="lock" /> <span className="sm:hidden">Locked — clear this lesson</span><span className="hidden sm:inline">Next lesson unlocks when you clear this one</span>
           </span>
         )}
       </div>
