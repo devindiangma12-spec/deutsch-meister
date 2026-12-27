@@ -208,10 +208,8 @@ function SpeakingInner() {
     setAiMode(false); setAiTurns(0); setAiSuggest([]);
     fetch("/api/speaking/chat").then((r) => r.json()).then((d) => setAiLive(!!d.ai)).catch(() => setAiLive(false));
     // Auto level = level of the next unfinished lesson in THIS language.
-    fetch(`/api/lessons?lang=${lang}`).then((r) => r.json()).then((d) => {
-      const lessons: any[] = Array.isArray(d?.lessons) ? d.lessons : [];
-      const next = lessons.find((l) => l.slug === d?.nextLesson) ?? lessons.find((l) => !l.completed);
-      const lvl = String(next?.level ?? "C2"); // all done -> C2
+    fetch(`/api/lessons?lang=${lang}&view=next`).then((r) => r.json()).then((d) => {
+      const lvl = String(d?.nextLevel ?? "C2"); // all done -> C2
       setCourseLevel(lvl);
       setLevel((["A1","A2","B1","B2","C1","C2"].includes(lvl) ? lvl : "A1") as CefrLevel);
     }).catch(() => {});

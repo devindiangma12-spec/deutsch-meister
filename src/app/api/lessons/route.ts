@@ -7,15 +7,60 @@ import { seedSpacedItems } from "@/lib/review";
 
 /** GET /api/lessons?lang=de — locked serial path: Pre-A1 on-ramp, then
  *  A1 units × 6 lesson roles (L1-L6), each with the 12-step lesson structure. */
+const slimLesson = (l: any, done: Set<string>) => ({
+  slug: l.slug, id: l.slug, title: l.title, unit: l.unit, role: l.role,
+  level: l.level, unitNumber: l.unitNumber, unitTitle: l.unitTitle,
+  unitIndex: l.unitIndex, canDo: l.canDo, kind: l.kind, bossScope: l.bossScope,
+  roleIndex: l.roleIndex, completed: done.has(l.slug),
+});
+
 export async function GET(req: Request) {
   const user = await currentUser();
-  await connectDb();
-  const lang: LangCode = new URL(req.url).searchParams.get("lang") === "fr" ? "fr" : "de";
-  const done = user ? new Set((await LessonProgress.distinct("slug", { userId: user.id })).filter(Boolean)) : new Set();
-  const lessons = serialLessons(lang).map((l) => ({ ...l, id: l.slug, completed: done.has(l.slug) }));
+  const params = new URL(req.url).searchParams;
+  const lang: LangCode = params.get("lang") === "fr" ? "fr" : "de";
+  const view = params.get("view");
+  const slug = params.get("slug");
+  const all = serialLessons(lang);
+  // Guests need no DB at all for content; logged-in users get completions.
+  let done = new Set<string>();
+  if (user) {
+    await connectDb();
+    done = new Set((await LessonProgress.distinct("slug", { userId: user.id })).filter(Boolean));
+  }
+  const languageChoice = user?.languageChoice ?? null;
   // Resume point for THIS language only: first incomplete lesson in its path.
-  const nextLesson = lessons.find((l) => !l.completed)?.slug ?? null;
-  return NextResponse.json({ lessons, nextLesson, languageChoice: user?.languageChoice ?? null });
+  const next = all.find((l) => !done.has(l.slug)) ?? null;
+
+  // Speaking page only needs the auto level of the next lesson.
+  if (view === "next") {
+    return NextResponse.json({
+      nextLesson: next?.slug ?? null, nextLevel: next?.level ?? "C2",
+      lessonsDone: all.filter((l) => done.has(l.slug)).length,
+      totalLessons: all.length, languageChoice,
+    });
+  }
+  // One lesson page: that lesson in full + neighbours, not all 637.
+  if (slug) {
+    const idx = all.findIndex((l) => l.slug === slug);
+    if (idx < 0) return NextResponse.json({ error: "Lesson not found." }, { status: 404 });
+    const prev = idx > 0 ? all[idx - 1] : null;
+    const following = idx + 1 < all.length ? all[idx + 1] : null;
+    return NextResponse.json({
+      lesson: { ...all[idx], id: slug, completed: done.has(slug) },
+      prev: prev ? slimLesson(prev, done) : null,
+      following: following ? slimLesson(following, done) : null,
+      index: idx, total: all.length, languageChoice,
+    });
+  }
+  // Path page: slim circles only (no dialogue/grammar/exercises payload).
+  if (view === "path") {
+    return NextResponse.json({
+      lessons: all.map((l) => slimLesson(l, done)),
+      nextLesson: next?.slug ?? null, languageChoice,
+    });
+  }
+  const lessons = all.map((l) => ({ ...l, id: l.slug, completed: done.has(l.slug) }));
+  return NextResponse.json({ lessons, nextLesson: next?.slug ?? null, languageChoice });
 }
 
 /**

@@ -21,16 +21,15 @@ function ActivityInner() {
   const actLang: Lang = id.startsWith("fr:") ? "fr" : "de";
   const { lang, ready, needsPick, isGuest, pick } = useLanguageChoice(actLang);
   const [activity, setActivity] = useState<any>(null);
-  const [lessons, setLessons] = useState<any[] | null>(null);
+  const [gateCompleted, setGateCompleted] = useState<boolean | null>(null);
   const [cleared, setCleared] = useState(false);
 
   const load = useCallback(async () => {
-    const [a, d] = await Promise.all([
-      fetch(`/api/activities?lang=${actLang}`).then((r) => r.json()).catch(() => ({})),
-      fetch(`/api/lessons?lang=${actLang}`).then((r) => r.json()).catch(() => ({})),
-    ]);
-    setActivity((a.activities ?? []).find((x: any) => x.id === id) ?? null);
-    setLessons(d.lessons ?? []);
+    // Only this bonus game (+ its gate state), not all activities/lessons.
+    const a = await fetch(`/api/activities?lang=${actLang}&activity=${encodeURIComponent(id)}`)
+      .then((r) => r.json()).catch(() => ({}));
+    setActivity(a.activity ?? null);
+    setGateCompleted(!!a.gateCompleted);
   }, [id, actLang]);
   useEffect(() => { if (ready && !needsPick) load(); }, [load, ready, needsPick]);
 
@@ -41,7 +40,7 @@ function ActivityInner() {
       <span className="whitespace-nowrap">← Back<span className="hidden sm:inline"> to my path</span></span>
     </Link>
   );
-  if (lang !== actLang || !lessons) {
+  if (lang !== actLang) {
     return (
       <div className="mx-auto max-w-2xl py-12 text-center">
         <div className="card">
@@ -54,13 +53,7 @@ function ActivityInner() {
   }
   if (!activity) return <Skeleton variant="game" label="Loading your game" />;
 
-  const m = id.match(/:act:(-?\d+):(\d+)$/);
-  const unitIdx = m ? Number(m[1]) : 0;
-  const slot = m ? Number(m[2]) : 0;
-  const gateLesson = unitIdx < 0
-    ? lessons[slot === 0 ? 2 : 5]
-    : lessons.find((l: any) => l.slug === `${actLang}:u${unitIdx + 1}:l${slot === 0 ? 3 : 6}`);
-  const locked = !activity.completed && !cleared && !(gateLesson?.completed);
+  const locked = !activity.completed && !cleared && !gateCompleted;
 
   return (
     <div className="mx-auto max-w-2xl py-8 sm:py-12">
@@ -73,8 +66,8 @@ function ActivityInner() {
             <Mascot size={104} lang={actLang} mood="encourage" message="Locked" />
           </div>
           <p className="display mb-2 text-2xl font-extrabold"><Icon name="lock" /> This game is locked</p>
-          {gateLesson && (
-            <Link href={`/learn/lesson/${encodeURIComponent(gateLesson.slug)}`}
+          {activity.lessonSlug && (
+            <Link href={`/learn/lesson/${encodeURIComponent(activity.lessonSlug)}`}
               className="btn-primary inline-block min-h-[60px] px-8 py-3 text-xl">
               <Icon name="play" /> Go to my lesson
             </Link>

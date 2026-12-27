@@ -24,13 +24,13 @@ export default function Dashboard() {
   const router = useRouter();
 
   const load = useCallback(async () => {
-    const r = await fetch("/api/dashboard");
+    const r = await fetch("/api/dashboard?view=summary");
     if (r.status === 401) { router.push("/login"); return; }
     const d = await r.json();
     if (!d.languageChoice) { router.replace("/choose-language"); return; }
     setData(d);
     fetch(`/api/daily?lang=${d.languageChoice}`)
-      .then((res) => res.json()).then(setToday).catch(() => {});
+      .then((res) => res.json()).then(setToday).catch(() => setToday({ flow: null }));
   }, [router]);
   useEffect(() => { load(); }, [load]);
 
@@ -58,7 +58,7 @@ export default function Dashboard() {
       <section className="card">
         {s.nextLesson ? (
           <>
-            <Link href={s.nextLesson.href} className="btn-primary w-full !py-3.5 text-base">
+            <Link href={s.nextLesson.href} prefetch className="btn-primary w-full !py-3.5 text-base">
               <Icon name="play" /> {s.lessonsDone > 0 ? `Continue ${name}` : "Start here"}
             </Link>
             <p className="mt-3 text-center text-sm text-ink/60">
@@ -84,7 +84,13 @@ export default function Dashboard() {
         </div>
       </section>
 
-      {/* 4 · Your daily flow */}
+      {/* 4 · Your daily flow — loads after the dashboard summary */}
+      {!today && (
+        <section className="card" aria-busy="true">
+          <h2 className="display text-2xl font-extrabold">Your daily flow</h2>
+          <div className="mt-4"><Skeleton variant="lines" lines={3} label="Loading your daily flow" /></div>
+        </section>
+      )}
       {today?.flow && (
         <section className="card">
           <div className="flex flex-wrap items-center justify-between gap-3">

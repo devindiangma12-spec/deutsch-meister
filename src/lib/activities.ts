@@ -227,7 +227,18 @@ export function clozeRound(
   return null;
 }
 
+const activitiesCache = new Map<LangCode, Activity[]>();
 export function activitiesFor(lang: LangCode): Activity[] {
+  // Memoized per process: building 98 bonus games (taught-card pools +
+  // rounds) on every request was a major path/activity-page cost.
+  const hit = activitiesCache.get(lang);
+  if (hit) return hit;
+  const built = buildActivities(lang);
+  activitiesCache.set(lang, built);
+  return built;
+}
+
+function buildActivities(lang: LangCode): Activity[] {
   const { preA1, units } = curriculumFor(lang);
   const out: Activity[] = [];
 

@@ -29,6 +29,8 @@ function ReadingInner() {
   const [news, setNews] = useState<any>(null);
   const [showEnglish, setShowEnglish] = useState<Record<string, boolean>>({});
   const [loading, setLoading] = useState(true);
+  const [total, setTotal] = useState(0);
+  const [loadingMore, setLoadingMore] = useState(false);
 
   const load = useCallback(async () => {
     setLoading(true);
@@ -37,14 +39,29 @@ function ReadingInner() {
       if (r.status === 401) { router.push("/login"); return; }
       setNews(await r.json());
     } else {
-      const q = new URLSearchParams({ lang, type: tab });
+      // Page after page: first 10 fast, Show more loads the next chunk.
+      const q = new URLSearchParams({ lang, type: tab, limit: "10", offset: "0" });
       if (level !== "all") q.set("level", level);
       const r = await fetch(`/api/reading?${q}`);
       if (r.status === 401) { router.push("/login"); return; }
-      setItems((await r.json()).items ?? []);
+      const d = await r.json();
+      setItems(d.items ?? []);
+      setTotal(d.total ?? (d.items ?? []).length);
     }
     setLoading(false);
   }, [lang, tab, level, router]);
+  const loadMore = useCallback(async () => {
+    setLoadingMore(true);
+    const q = new URLSearchParams({ lang, type: tab, limit: "10", offset: String(items.length) });
+    if (level !== "all") q.set("level", level);
+    const r = await fetch(`/api/reading?${q}`).catch(() => null);
+    if (r?.ok) {
+      const d = await r.json();
+      setItems((prev) => [...prev, ...(d.items ?? [])]);
+      setTotal(d.total ?? total);
+    }
+    setLoadingMore(false);
+  }, [lang, tab, level, items.length, total]);
   useEffect(() => { if (ready && !needsPick) load(); }, [load, ready, needsPick]);
 
   if (!ready) return <Skeleton />;
@@ -139,6 +156,12 @@ function ReadingInner() {
               {showEnglish[it.id] && <p className="gloss mt-2 rounded-xl bg-paper px-4 py-3 text-sm">{it.english}</p>}
             </article>
           ))}
+          {items.length < total && (
+            <button onClick={loadMore} disabled={loadingMore}
+              className="btn-ghost min-h-[52px] w-full px-5 py-3 font-bold">
+              {loadingMore ? "Loading…" : `Show more (${items.length} of ${total})`}
+            </button>
+          )}
         </div>
       )}
     </div>

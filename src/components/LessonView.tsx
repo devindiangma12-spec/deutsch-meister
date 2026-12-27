@@ -3,7 +3,12 @@ import { useState } from "react";
 import Skeleton from "@/components/Skeleton";
 import Icon from "@/components/Icon";
 import type { Lang } from "@/components/LangToggle";
-import ActivityGame from "@/components/ActivityGame";
+import dynamic from "next/dynamic";
+// Game code splits out: lesson content shows first, game loads after.
+const ActivityGame = dynamic(() => import("@/components/ActivityGame"), {
+  ssr: false,
+  loading: () => <Skeleton variant="game" label="Loading your game" />,
+});
 import { speakText } from "@/lib/tts";
 import { SlowReplay } from "@/components/TtsSpeedToggle";
 

@@ -23,5 +23,10 @@ export async function GET(req: Request) {
   let items = [...(((reading as any)[lang] ?? []) as any[]), ...extra.flatMap((r: any) => (r[lang] ?? []) as any[])];
   if (type) items = items.filter((i) => i.type === type);
   if (level) items = items.filter((i) => i.level === level);
-  return NextResponse.json({ lang, items }, { headers: { "Cache-Control": "private, max-age=3600" } });
+  // Page after page: first chunk fast, Show more fetches the next.
+  const limit = Math.min(50, Math.max(1, Number(url.searchParams.get("limit")) || 10));
+  const offset = Math.max(0, Number(url.searchParams.get("offset")) || 0);
+  return NextResponse.json(
+    { lang, items: items.slice(offset, offset + limit), total: items.length, offset, limit },
+    { headers: { "Cache-Control": "private, max-age=3600" } });
 }

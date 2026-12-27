@@ -24,7 +24,7 @@ function LessonInner() {
   const slug = decodeURIComponent(String(params.slug ?? ""));
   const slugLang: Lang = slug.startsWith("fr:") ? "fr" : "de";
   const { lang, ready, needsPick, isGuest, pick } = useLanguageChoice(slugLang);
-  const [lessons, setLessons] = useState<any[] | null>(null);
+  const [data, setData] = useState<any>(null);
   const [activity, setActivity] = useState<any>(null);
   const [cleared, setCleared] = useState(false);
   const [nextSlug, setNextSlug] = useState<string | null>(null);
@@ -32,12 +32,12 @@ function LessonInner() {
   const [gateMsg, setGateMsg] = useState("");
 
   const load = useCallback(async () => {
-    const [d, a] = await Promise.all([
-      fetch(`/api/lessons?lang=${slugLang}`).then((r) => r.json()),
-      fetch(`/api/activities?lang=${slugLang}&lesson=${encodeURIComponent(slug)}`).then((r) => r.json()).catch(() => ({})),
-    ]);
-    setLessons(d.lessons ?? []);
-    setActivity(a.activity ?? null);
+    // Sequential: this lesson's content first (page shows), its game after.
+    const d = await fetch(`/api/lessons?lang=${slugLang}&slug=${encodeURIComponent(slug)}`)
+      .then((r) => r.json()).catch(() => ({}));
+    setData(d.lesson ? d : { lesson: null });
+    fetch(`/api/activities?lang=${slugLang}&lesson=${encodeURIComponent(slug)}`)
+      .then((r) => r.json()).then((a) => setActivity(a.activity ?? null)).catch(() => {});
   }, [slug, slugLang]);
   useEffect(() => { if (ready && !needsPick) load(); }, [load, ready, needsPick]);
 
@@ -68,10 +68,10 @@ function LessonInner() {
       </div>
     );
   }
-  if (!lessons) return <Skeleton variant="lesson" label="Loading your lesson" />;
+  if (!data) return <Skeleton variant="lesson" label="Loading your lesson" />;
 
-  const idx = lessons.findIndex((l) => l.slug === slug);
-  if (idx < 0) {
+  const idx = data.index ?? -1;
+  if (!data.lesson || idx < 0) {
     return (
       <div className="mx-auto max-w-2xl py-12 text-center">
         <div className="card">
@@ -82,10 +82,10 @@ function LessonInner() {
       </div>
     );
   }
-  const lesson = lessons[idx];
-  const prev = idx > 0 ? lessons[idx - 1] : null;
+  const lesson = data.lesson;
+  const prev = data.prev ?? null;
   const locked = !lesson.completed && !!prev && !prev.completed && !cleared;
-  const following = idx + 1 < lessons.length ? lessons[idx + 1] : null;
+  const following = data.following ?? null;
 
   async function onCleared() {
     // ActivityGame already recorded the cleared game (+10 XP) with the
@@ -135,7 +135,7 @@ function LessonInner() {
           {lesson.level} · {lesson.unit}</span>
         </span>
       </div>
-      <p className="eyebrow mt-4 sm:mt-6"><Icon name="map" /> Lesson {idx + 1} of {lessons.length}</p>
+      <p className="eyebrow mt-4 sm:mt-6"><Icon name="map" /> Lesson {idx + 1} of {data.total}</p>
       <h1 className="display mt-1.5 text-2xl font-extrabold leading-tight sm:mt-2 sm:text-4xl">{lesson.role}</h1>
       <p className="mt-0.5 text-[15px] font-semibold text-ink/55 sm:mt-1 sm:text-lg">{lesson.title}</p>
       {(cleared || lesson.completed) && (

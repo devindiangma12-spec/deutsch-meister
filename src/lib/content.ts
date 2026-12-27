@@ -298,7 +298,19 @@ export function lessonReviewItems(lang: LangCode, slug: string): { targetText: s
  *  6 core (L1–L6) + 6 short practice (L7–L12) + unit boss test;
  *  each level ends with a level boss. Existing core slugs unchanged,
  *  so saved progress migrates safely (new circles insert after core). */
+const serialCache = new Map<LangCode, any[]>();
 export function serialLessons(lang: LangCode) {
+  // Memoized per process: building 637 lesson objects (with tasks) on
+  // every call was a major cold/warm cost on dashboard/lessons APIs.
+  // Callers must treat the returned lessons as read-only (they map/find).
+  const hit = serialCache.get(lang);
+  if (hit) return hit;
+  const built = buildSerialLessons(lang);
+  serialCache.set(lang, built);
+  return built;
+}
+
+function buildSerialLessons(lang: LangCode) {
   const { preA1, units } = curriculumFor(lang);
   const lessons: any[] = (preA1 ?? []).map((l: any, i: number) => ({
     slug: `${lang}:pre:${l.slug}`, language: lang, level: "Pre-A1", unit: "Pre-A1 · Start here",
@@ -383,7 +395,13 @@ export function serialLessons(lang: LangCode) {
   });
   return lessons;
 }
+let countsCache: ReturnType<typeof buildContentCounts> | null = null;
 export function contentCounts() {
+  if (!countsCache) countsCache = buildContentCounts();
+  return countsCache;
+}
+
+function buildContentCounts() {
   const by = (lang: LangCode) => {
     const cards = cardsFor(lang);
     const levels: Record<string, number> = {};

@@ -1,8 +1,7 @@
 import mongoose, { Schema, type Model } from "mongoose";
-import germanVocab from "@/data/german-vocabulary.json";
-import frenchVocab from "@/data/french-vocabulary.json";
-import germanLessons from "@/data/german-lessons.json";
-import frenchLessons from "@/data/french-lessons.json";
+// Seed JSON is imported lazily inside seedIfEmpty() only — normal request
+// paths must not parse curriculum files just to open a DB connection
+// (cold-start cost, 2026-12-27 dashboard speed fix).
 
 /**
  * Database: MongoDB via Mongoose.
@@ -18,6 +17,8 @@ import frenchLessons from "@/data/french-lessons.json";
 declare global {
   // eslint-disable-next-line no-var
   var __dmMongo: Promise<typeof mongoose> | undefined;
+  // eslint-disable-next-line no-var
+  var __dmDbInit: Promise<void> | undefined;
 }
 
 export async function connectDb(): Promise<typeof mongoose> {
@@ -31,11 +32,30 @@ export async function connectDb(): Promise<typeof mongoose> {
         uri = mem.getUri("deutsch-meister");
         console.log("[db] MONGODB_URI not set — using in-memory MongoDB (dev only, data resets on restart)");
       }
-      await mongoose.connect(uri);
-      await migrateIndexes();
-      await seedIfEmpty();
+      // autoIndex off: Mongoose must not build/wait on indexes in the
+      // request path. Indexes are built once per process in the
+      // background below (existing production indexes already exist;
+      // new ones appear shortly after the first cold start).
+      await mongoose.connect(uri, { autoIndex: false, maxPoolSize: 10, serverSelectionTimeoutMS: 10000 });
+      if (!global.__dmDbInit) {
+        // Index migration + fresh-DB seeding run ONCE per process in the
+        // background — normal requests never wait for them (they added
+        // seconds to every cold start). Seeding still happens for a
+        // fresh DB; content itself is served from data files, so no
+        // page depends on the seed having finished.
+        global.__dmDbInit = (async () => {
+          await migrateIndexes();
+          await seedIfEmpty();
+        })().catch((e) => {
+          console.error("[db] background init failed", e);
+          global.__dmDbInit = undefined; // retry on a later cold start
+        });
+      }
       return mongoose;
-    })();
+    })().catch((e) => {
+      global.__dmMongo = undefined; // allow retry after a failed connect
+      throw e;
+    });
   }
   return global.__dmMongo;
 }
@@ -133,6 +153,7 @@ const quizResultSchema = new Schema(
   },
   { timestamps: true },
 );
+quizResultSchema.index({ userId: 1, language: 1, _id: -1 });
 
 const itemProgressSchema = new Schema({
   userId: { type: Schema.Types.ObjectId, ref: "User", index: true },
@@ -145,6 +166,7 @@ const itemProgressSchema = new Schema({
   firstSeenDay: String, // for daily new-card caps
 });
 itemProgressSchema.index({ userId: 1, slug: 1 }, { unique: true });
+itemProgressSchema.index({ userId: 1, language: 1 });
 
 const mistakeSchema = new Schema({
   userId: { type: Schema.Types.ObjectId, ref: "User", index: true },
@@ -168,6 +190,7 @@ const mistakeSchema = new Schema({
 // Partial: legacy mistakes without itemKey must not collide on null.
 mistakeSchema.index({ userId: 1, language: 1, itemKey: 1 },
   { unique: true, partialFilterExpression: { itemKey: { $type: "string" } } });
+mistakeSchema.index({ userId: 1, language: 1, repaired: 1 });
 
 const activitySchema = new Schema({
   userId: { type: Schema.Types.ObjectId, ref: "User", index: true },
@@ -253,31 +276,44 @@ const spacedReviewSchema = new Schema(
   { timestamps: true },
 );
 spacedReviewSchema.index({ userId: 1, language: 1, itemKey: 1 }, { unique: true });
+spacedReviewSchema.index({ userId: 1, language: 1, mastered: 1, dueAt: 1 });
 export const SpacedReview: Model<any> =
   mongoose.models.SpacedReview || mongoose.model("SpacedReview", spacedReviewSchema);
 
 /* ------------------------------ Migration ------------------------------ */
 
 /** Drop legacy unique indexes that mixed/blocked per-language progress, then
- *  build the current ones. Safe to run on every boot; missing indexes are
- *  ignored. Runs once per process via connectDb. */
+ *  build the current ones for every model (autoIndex is off, so this is the
+ *  only index builder). Safe to run on every boot; missing indexes are
+ *  ignored. Runs once per process, in the background, via connectDb. */
 async function migrateIndexes() {
   const drops: [any, string][] = [
     [LessonProgress, "userId_1_lessonId_1"],
     [Activity, "userId_1_day_1"],
   ];
-  for (const [model, name] of drops) {
+  await Promise.all(drops.map(async ([model, name]) => {
     try { await model.collection.dropIndex(name); console.log(`[db] dropped legacy index ${name}`); }
     catch { /* index absent — fine */ }
-  }
-  try { await Promise.all([LessonProgress.createIndexes(), Activity.createIndexes(), Mistake.createIndexes(), SpacedReview.createIndexes()]); }
-  catch (e) { console.error("[db] index build failed", e); }
+  }));
+  const models = [User, Vocabulary, Lesson, CardProgress, LessonProgress,
+    QuizResult, ItemProgress, Mistake, Activity, SpeakingSession, TtsCache, SpacedReview];
+  const results = await Promise.allSettled(models.map((m) => m.createIndexes()));
+  results.forEach((r, i) => {
+    if (r.status === "rejected") console.error(`[db] index build failed for ${models[i].modelName}`, r.reason);
+  });
 }
 
 /* ------------------------------- Seeding ------------------------------- */
 
 async function seedIfEmpty() {
   if ((await Vocabulary.estimatedDocumentCount()) > 0) return;
+  const [{ default: germanVocab }, { default: frenchVocab },
+    { default: germanLessons }, { default: frenchLessons }] = await Promise.all([
+    import("@/data/german-vocabulary.json"),
+    import("@/data/french-vocabulary.json"),
+    import("@/data/german-lessons.json"),
+    import("@/data/french-lessons.json"),
+  ]);
   await Vocabulary.insertMany([
     ...(germanVocab as any[]).map((v) => ({
       language: "de", slug: v.id, word: v.german, english: v.english,

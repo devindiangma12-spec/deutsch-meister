@@ -94,14 +94,13 @@ function LessonsInner() {
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
   const load = useCallback(async () => {
-    const [d, a] = await Promise.all([
-      fetch(`/api/lessons?lang=${lang}`).then((r) => r.json()),
-      fetch(`/api/activities?lang=${lang}`).then((r) => r.json()).catch(() => ({})),
-    ]);
+    // Sequential: slim path circles first (page shows), bonus games after.
+    const d = await fetch(`/api/lessons?lang=${lang}&view=path`).then((r) => r.json());
     setLessons(d.lessons ?? []);
     setNextLesson(d.nextLesson ?? null);
-    setActivities(a.activities ?? []);
     setLoaded(true);
+    fetch(`/api/activities?lang=${lang}`).then((r) => r.json())
+      .then((a) => setActivities(a.activities ?? [])).catch(() => {});
   }, [lang]);
   useEffect(() => { if (ready && !needsPick) load(); }, [load, ready, needsPick]);
   // Old Continue links (?lesson=slug) go to the lesson's own page.

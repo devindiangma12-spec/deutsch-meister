@@ -34,6 +34,22 @@ export async function GET(req: Request) {
     if (!activity) return NextResponse.json({ error: "Lesson not found." }, { status: 404 });
     return NextResponse.json({ activity: { ...activity, completed: done.has(activity.id) } });
   }
-  const activities = activitiesFor(lang).map((a) => ({ ...a, completed: done.has(a.id) }));
+  // One bonus activity in full (its own page) + whether its gate lesson
+  // is cleared — no need to ship all 98 activities with their rounds.
+  const activityId = new URL(req.url).searchParams.get("activity");
+  if (activityId) {
+    const a = activitiesFor(lang).find((x) => x.id === activityId);
+    if (!a) return NextResponse.json({ error: "Activity not found." }, { status: 404 });
+    return NextResponse.json({
+      activity: { ...a, completed: done.has(a.id) },
+      gateCompleted: a.lessonSlug ? done.has(a.lessonSlug) : false,
+    });
+  }
+  // Path page: slim bonus-game nodes only, rounds load on the game page.
+  const activities = activitiesFor(lang).map((a) => ({
+    id: a.id, title: a.title, icon: a.icon, type: a.type,
+    unitIndex: a.unitIndex, lessonSlug: a.lessonSlug,
+    completed: done.has(a.id),
+  }));
   return NextResponse.json({ activities, count: activities.length });
 }

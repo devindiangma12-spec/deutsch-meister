@@ -1,3 +1,4 @@
+import mongoose from "mongoose";
 import { connectDb, SpacedReview } from "./db";
 import { itemKeyFor, buildReviewRound, type ReviewForm } from "./mistake-review";
 import type { LangCode } from "./content";
@@ -36,19 +37,22 @@ export async function seedSpacedItems(
 export async function spacedStats(userId: string, lang: LangCode) {
   await connectDb();
   const now = new Date();
-  const [due, mastered, pending, byUnit] = await Promise.all([
-    SpacedReview.countDocuments({ userId, language: lang, mastered: false, dueAt: { $lte: now } }),
-    SpacedReview.countDocuments({ userId, language: lang, mastered: true }),
-    SpacedReview.countDocuments({ userId, language: lang, mastered: false }),
-    SpacedReview.aggregate([
-      { $match: { userId: new (await import("mongoose")).default.Types.ObjectId(userId), language: lang } },
-      { $group: { _id: "$unitNumber",
-          mastered: { $sum: { $cond: ["$mastered", 1, 0] } },
-          total: { $sum: 1 } } },
-    ]).catch(() => []),
-  ]);
+  // ONE aggregation for everything (was 3 counts + 1 aggregation):
+  // per-unit mastered/total plus due/pending, summed in JS.
+  const byUnit = await SpacedReview.aggregate([
+    { $match: { userId: new mongoose.Types.ObjectId(userId), language: lang } },
+    { $group: { _id: "$unitNumber",
+        mastered: { $sum: { $cond: ["$mastered", 1, 0] } },
+        pending: { $sum: { $cond: ["$mastered", 0, 1] } },
+        due: { $sum: { $cond: [{ $and: [{ $ne: ["$mastered", true] }, { $lte: ["$dueAt", now] }] }, 1, 0] } },
+        total: { $sum: 1 } } },
+  ]).catch(() => []);
   const unitMastery: Record<number, { mastered: number; total: number }> = {};
-  for (const r of byUnit as any[]) unitMastery[r._id ?? 0] = { mastered: r.mastered, total: r.total };
+  let due = 0, mastered = 0, pending = 0;
+  for (const r of byUnit as any[]) {
+    unitMastery[r._id ?? 0] = { mastered: r.mastered, total: r.total };
+    due += r.due ?? 0; mastered += r.mastered ?? 0; pending += r.pending ?? 0;
+  }
   return { due, mastered, pending, unitMastery };
 }
 

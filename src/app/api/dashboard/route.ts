@@ -1,60 +1,107 @@
 import { NextResponse } from "next/server";
+import mongoose from "mongoose";
 import { connectDb, ItemProgress, LessonProgress, QuizResult, Activity, Mistake, User } from "@/lib/db";
 import { currentUser } from "@/lib/auth";
 import { levelInfo, DAILY_GOAL_XP } from "@/lib/levels";
-import { cardsFor, serialLessons, contentCounts, type LangCode } from "@/lib/content";
+import { serialLessons, type LangCode } from "@/lib/content";
 import { chosenLangs, isLanguageChoice } from "@/lib/choice";
 import { spacedStats } from "@/lib/review";
 
 /**
- * Dashboard: account level/XP/streak plus FULLY INDEPENDENT per-language
- * progress. Each language carries its own XP, streak, daily goal, lessons,
- * cards, mistakes, can-do portfolio and Continue point (the exact next
- * lesson where the learner stopped), so German and French run side by side
- * saved separately; only the ONE main language is shown. `languageChoice`
- * null = ask once. Legacy "both" is migrated in currentUser().
+ * Dashboard / Progress data for the ONE main language only (Dev,
+ * 2026-12-25: one main language, switch in Settings → Learning).
+ * Stored progress for the other language is untouched and resumes on
+ * switch; it is simply not loaded here — loading both languages made
+ * the dashboard take 15–35s on a cold start (2026-12-27).
+ *
+ * ?view=summary (dashboard page): only what the clean dashboard shows —
+ * Continue point, daily goal, streak, account level, last 7 days,
+ * recent quizzes. No unit map / can-dos / review stats are computed.
+ * Default (Progress page): full main-language detail incl. units,
+ * levels, can-dos and mastery.
  */
-export async function GET() {
+export async function GET(req: Request) {
   const user = await currentUser();
   if (!user) return NextResponse.json({ error: "Login required." }, { status: 401 });
+  const summary = new URL(req.url).searchParams.get("view") === "summary";
   await connectDb();
   const languageChoice = isLanguageChoice(user.languageChoice) ? user.languageChoice : null;
+  const lang: LangCode | null = chosenLangs(languageChoice)[0] ?? null;
   const today = new Date().toISOString().slice(0, 10);
   const since = new Date(Date.now() - 6 * 864e5).toISOString().slice(0, 10);
-  const [dbUser, doneList, activity] = await Promise.all([
-    User.findById(user.id).lean(),
-    LessonProgress.distinct("slug", { userId: user.id }),
+
+  const dbUserPromise = User.findById(user.id)
+    .select("xp streak streakFreezes sessionMinutes targetLang perLang").lean();
+  if (!lang) {
+    // No main language chosen yet — pages redirect to the picker.
+    const dbUser = await dbUserPromise;
+    return NextResponse.json({
+      user: { name: user.name, email: user.email, xp: dbUser?.xp ?? user.xp, streak: dbUser?.streak ?? 0,
+        streakFreezes: dbUser?.streakFreezes ?? 2, sessionMinutes: dbUser?.sessionMinutes ?? 15,
+        targetLang: dbUser?.targetLang ?? "de", languageChoice },
+      languageChoice, chosenLangs: [],
+      level: levelInfo(dbUser?.xp ?? 0),
+      dailyGoal: { goalXp: DAILY_GOAL_XP, todayXp: 0, pct: 0 },
+      activity: [], quizzes: [],
+    });
+  }
+
+  const [dbUser, doneList, activity, quizzes] = await Promise.all([
+    dbUserPromise,
+    LessonProgress.distinct("slug", { userId: user.id, $or: [{ language: lang }, { slug: { $regex: `^${lang}:` } }] }),
     Activity.find({ userId: user.id, day: { $gte: since } })
       .sort({ day: 1 }).select("day xp language -_id").lean(),
+    // Recent quizzes across both languages in ONE query (dashboard list).
+    QuizResult.find({ userId: user.id }).sort({ _id: -1 }).limit(5)
+      .select("language score total createdAt -_id").lean(),
   ]);
   const doneSlugs = new Set(doneList.filter(Boolean));
+  const lessons = serialLessons(lang);
+  const lessonsDone = lessons.filter((l) => doneSlugs.has(l.slug)).length;
+  const bossPassed = lessons.filter((l) => l.kind === "boss" && doneSlugs.has(l.slug)).length;
+  // Continue exactly where they left off in the main language's path.
+  const next = lessons.find((l) => !doneSlugs.has(l.slug)) ?? null;
+  const stats = dbUser?.perLang?.[lang] ?? {};
+  const todayXpLang = (activity as any[])
+    .filter((a) => a.day === today && a.language === lang)
+    .reduce((sum, a) => sum + (a.xp ?? 0), 0);
+  const base = {
+    totalLessons: lessons.length, lessonsDone, bossPassed,
+    progressPct: lessons.length ? Math.round((lessonsDone / lessons.length) * 100) : 0,
+    xp: stats.xp ?? 0, streak: stats.streak ?? 0, streakFreezes: stats.streakFreezes ?? 2,
+    lastActiveDay: stats.lastActiveDay ?? null,
+    dailyGoal: { goalXp: DAILY_GOAL_XP, todayXp: todayXpLang, pct: Math.min(100, Math.round((todayXpLang / DAILY_GOAL_XP) * 100)) },
+    quizzes: (quizzes as any[]).filter((q) => q.language === lang),
+    nextLesson: next && {
+      slug: next.slug, title: next.title, unit: next.unit, role: next.role, level: next.level,
+      unitNumber: next.unitNumber, unitTitle: next.unitTitle, unitIndex: next.unitIndex,
+      href: `/learn/lesson/${encodeURIComponent(next.slug)}`,
+    },
+  };
 
-  async function perLang(lang: LangCode) {
-    const [progress, mistakesOpen, quizzes, spaced] = await Promise.all([
-      ItemProgress.find({ userId: user!.id, language: lang }).lean(),
-      Mistake.countDocuments({ userId: user!.id, language: lang, repaired: false }),
-      QuizResult.find({ userId: user!.id, language: lang }).sort({ _id: -1 }).limit(5)
-        .select("language score total createdAt -_id").lean(),
-      spacedStats(user!.id, lang),
+  let detail: any = {};
+  if (!summary) {
+    const now = new Date();
+    const [itemAgg, mistakesOpen, spaced] = await Promise.all([
+      // Counts only — never load every ItemProgress document.
+      ItemProgress.aggregate([
+        { $match: { userId: new mongoose.Types.ObjectId(user.id), language: lang } },
+        { $group: { _id: null,
+            started: { $sum: 1 },
+            due: { $sum: { $cond: [{ $lte: ["$dueAt", now] }, 1, 0] } },
+            mastered: { $sum: { $cond: [{ $gte: ["$intervalDays", 21] }, 1, 0] } } } },
+      ]).catch(() => []),
+      Mistake.countDocuments({ userId: user.id, language: lang, repaired: false }),
+      spacedStats(user.id, lang),
     ]);
-    const lessons = serialLessons(lang);
-    const lessonsDone = lessons.filter((l) => doneSlugs.has(l.slug)).length;
+    const item = (itemAgg as any[])[0] ?? { started: 0, due: 0, mastered: 0 };
     const unitsDone = lessons.filter((l) => l.kind === "boss" && l.bossScope === "unit" && doneSlugs.has(l.slug)).length;
-    const bossPassed = lessons.filter((l) => l.kind === "boss" && doneSlugs.has(l.slug)).length;
-    // Continue exactly where they left off: first not-yet-completed lesson
-    // in this language's own serial path.
-    const next = lessons.find((l) => !doneSlugs.has(l.slug)) ?? null;
-    const stats = dbUser?.perLang?.[lang] ?? {};
-    const todayXp = (activity as any[])
-      .filter((a) => a.day === today && a.language === lang)
-      .reduce((sum, a) => sum + (a.xp ?? 0), 0);
     const canDos = lessons.filter((l) => l.kind === "unit" && l.role.startsWith("Dialogue"))
       .map((l) => ({ unit: l.unit, canDo: l.canDo, achieved: doneSlugs.has(l.slug.replace(":l1", ":boss")),
         unitNumber: l.unitNumber, unitTitle: l.unitTitle, unitIndex: l.unitIndex, level: l.level,
         href: `/learn/lessons?lang=${lang}#unit-${l.unitNumber}` }));
-    // Unit-wise progress (Dev, 2026-12-25): every unit (0 = Pre-A1 start,
-    // 1–48 real units) with done/total + state, grouped by level, plus the
-    // current unit card data. Additive — existing fields unchanged.
+    // Unit-wise progress: every unit (0 = Pre-A1 start, 1–48 real units)
+    // with done/total + state, grouped by level, plus current unit card.
     const nextIdx = next ? lessons.indexOf(next) : -1;
     const unitMap = new Map<number, any>();
     lessons.forEach((l, i) => {
@@ -71,7 +118,6 @@ export async function GET() {
     const units = [...unitMap.values()].sort((a, b) => a.unitNumber - b.unitNumber)
       .map(({ firstIdx, ...u }) => {
         // Mastery %: 60% lessons + 20% boss + 20% spaced-review mastered.
-        // "Learned" is proven over days, not by one click-through.
         const bossSlug = u.unitNumber === 0 ? `${lang}:pre:boss` : `${lang}:u${u.unitNumber}:boss`;
         const boss = doneSlugs.has(bossSlug) ? 1 : 0;
         const sp = spaced.unitMastery[u.unitNumber];
@@ -98,49 +144,26 @@ export async function GET() {
             : us.some((u) => u.state === "current") ? "current" : "locked",
           href: `/learn/lessons?lang=${lang}#level-${level.toLowerCase()}` };
       }).filter(Boolean);
-    const currentUnit = next ? units.find((u) => u.unitNumber === next.unitNumber) ?? null : null;
-    return {
-      totalCards: cardsFor(lang).length, started: progress.length,
-      due: progress.filter((p: any) => new Date(p.dueAt) <= new Date()).length,
-      mastered: progress.filter((p: any) => p.intervalDays >= 21).length,
-      totalLessons: lessons.length, lessonsDone, unitsDone,
-      cefr: unitsDone >= 24 ? "B1 complete" : unitsDone >= 16 ? "B1 in progress (A2 complete)" : unitsDone >= 8 ? "A2 in progress (A1 complete)" : lessonsDone > 0 ? "A1 in progress" : "Pre-A1 / A1 starting",
-      progressPct: lessons.length ? Math.round((lessonsDone / lessons.length) * 100) : 0,
-      counts: contentCounts()[lang],
-      // This language's own numbers — never shared with the other language.
-      xp: stats.xp ?? 0, streak: stats.streak ?? 0, streakFreezes: stats.streakFreezes ?? 2,
-      lastActiveDay: stats.lastActiveDay ?? null,
-      dailyGoal: { goalXp: DAILY_GOAL_XP, todayXp, pct: Math.min(100, Math.round((todayXp / DAILY_GOAL_XP) * 100)) },
-      mistakesOpen, quizzes, canDos, units, levels, currentUnit, bossPassed,
+    detail = {
+      started: item.started, due: item.due, mastered: item.mastered,
+      unitsDone, mistakesOpen, canDos, units, levels,
+      currentUnit: next ? units.find((u) => u.unitNumber === next.unitNumber) ?? null : null,
       review: { due: spaced.due, mastered: spaced.mastered, pending: spaced.pending },
-      // Pacing honesty: short lessons, ~1/day estimate, no pressure.
-      pacing: {
-        remainingLessons: lessons.length - lessonsDone,
-        daysAtOnePerDay: lessons.length - lessonsDone,
-        currentLevelRemaining: next
-          ? lessons.filter((l) => l.level === next.level && !doneSlugs.has(l.slug)).length : 0,
-      },
       canDosAchieved: canDos.filter((c) => c.achieved).length,
-      nextLesson: next && {
-        slug: next.slug, title: next.title, unit: next.unit, role: next.role, level: next.level,
-        unitNumber: next.unitNumber, unitTitle: next.unitTitle, unitIndex: next.unitIndex,
-        href: `/learn/lesson/${encodeURIComponent(next.slug)}`,
-      },
     };
   }
 
-  const [de, fr] = await Promise.all([perLang("de"), perLang("fr")]);
   const todayXp = (activity as any[]).filter((a) => a.day === today).reduce((s, a) => s + (a.xp ?? 0), 0);
   return NextResponse.json({
     user: { name: user.name, email: user.email, xp: dbUser?.xp ?? user.xp, streak: dbUser?.streak ?? 0,
       streakFreezes: dbUser?.streakFreezes ?? 2, sessionMinutes: dbUser?.sessionMinutes ?? 15,
       targetLang: dbUser?.targetLang ?? "de", languageChoice },
     languageChoice,
-    chosenLangs: chosenLangs(languageChoice),
+    chosenLangs: [lang],
     level: levelInfo(dbUser?.xp ?? 0),
     dailyGoal: { goalXp: DAILY_GOAL_XP, todayXp, pct: Math.min(100, Math.round((todayXp / DAILY_GOAL_XP) * 100)) },
-    de, fr, activity,
-    quizzes: [...de.quizzes, ...fr.quizzes]
-      .sort((a: any, b: any) => +new Date(b.createdAt) - +new Date(a.createdAt)).slice(0, 5),
+    [lang]: { ...base, ...detail },
+    activity,
+    quizzes,
   });
 }
