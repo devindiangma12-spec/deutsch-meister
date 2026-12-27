@@ -482,13 +482,13 @@ function SpeakingInner() {
       <div className="mb-4 flex flex-wrap gap-1.5">
         {aiLive && (
           <button onClick={() => startAi("free")}
-            className={`chip px-4 py-2 text-sm font-semibold ${aiMode && scenarioId === "free" ? "bg-brand text-white" : "bg-ink/5"}`}>
+            className={`chip px-4 py-2 text-sm font-semibold ${aiMode && scenarioId === "free" ? "chip-on" : "bg-ink/5"}`}>
             {T.freeTalk}
           </button>
         )}
         {tutor.scenarios.map((s: any) => (
           <button key={s.id} onClick={() => (aiLive ? startAi(s.id) : start(s.id))}
-            className={`chip px-4 py-2 text-sm font-semibold ${scenarioId === s.id && (!aiLive || aiMode) ? "bg-brand text-white" : "bg-ink/5"}`}>
+            className={`chip px-4 py-2 text-sm font-semibold ${scenarioId === s.id && (!aiLive || aiMode) ? "chip-on" : "bg-ink/5"}`}>
             {({ intro: " Introduce yourself", cafe: " At the café", shopping: " Shopping", directions: " Asking directions", doctor: " At the doctor" } as Record<string, string>)[s.id] ?? s.title}
           </button>
         ))}

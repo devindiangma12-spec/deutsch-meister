@@ -135,7 +135,7 @@ function MockInner() {
           <div className="mt-5 flex flex-wrap gap-2.5" role="group" aria-label="Choose level">
             {(["A1", "A2", "B1", "B2", "C1", "C2"] as MockLevel[]).map((l) => (
               <button key={l} onClick={() => setLevel(l)}
-                className={`chip px-6 py-3 text-lg font-extrabold ${level === l ? "bg-brand text-white" : "bg-ink/5"}`}>
+                className={`chip px-6 py-3 text-lg font-extrabold ${level === l ? "chip-on" : "bg-ink/5"}`}>
                 {l} {l === "A1" ? "· first steps" : "· everyday life"}
               </button>
             ))}

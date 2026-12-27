@@ -97,7 +97,7 @@ export default function Dashboard() {
             <div className="flex flex-wrap gap-2">
               {[5, 15, 30, 60].map((m) => (
                 <button key={m} onClick={() => setSession(m)}
-                  className={`chip px-3.5 py-2 text-sm font-semibold ${session === m ? "bg-brand text-white" : "bg-ink/5"}`}>
+                  className={`chip px-3.5 py-2 text-sm font-semibold ${session === m ? "chip-on" : "bg-ink/5"}`}>
                   {m} min
                 </button>
               ))}
