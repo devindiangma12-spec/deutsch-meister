@@ -407,7 +407,7 @@ function LessonsInner() {
                     const isCurrent = l.slug === nextLesson;
                     const locked = !l.completed && nextIdx >= 0 && item.idx > nextIdx;
                     return (
-                      <div key={l.slug} className="node-row py-3"
+                      <div key={l.slug} className={`node-row ${isCurrent ? "pt-12 pb-3" : "py-3"}`}
                         style={{ transform: `translateX(${offset}px)` }}>
                         <button type="button"
                           id={`lesson-${l.slug}`}

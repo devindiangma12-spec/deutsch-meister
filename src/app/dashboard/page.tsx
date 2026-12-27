@@ -94,7 +94,19 @@ export default function Dashboard() {
           <p className="text-sm text-ink/50">
             {data.level.xpToNextLevel} XP to Level {data.level.level + 1} · {data.user.xp} total XP ·{" "}
             <span className={`streak-flame ${streakAlive ? "streak-flame-alive" : "streak-flame-dead"} ${goalDone ? "streak-flame-goal" : ""}`} aria-hidden="true">
-              <Icon name="flame" className="h-6 w-6" />
+              <svg viewBox="0 0 24 24" className="h-6 w-6" aria-hidden="true">
+                <defs>
+                  <linearGradient id="streak-flame-grad" x1="0" y1="1" x2="0" y2="0">
+                    <stop offset="0%" stopColor="#dc2626" />
+                    <stop offset="55%" stopColor="#f97316" />
+                    <stop offset="100%" stopColor="#fbbf24" />
+                  </linearGradient>
+                </defs>
+                <path d="M12 22c4 0 7-2.8 7-7 0-3-2-5.5-3.5-7C14 6.5 13 4.5 13 2c-3 2-5 5-5 8-1-.5-1.8-1.5-2.2-3C5 8.5 5 10.5 5 13c0 5 3 9 7 9z"
+                  fill="url(#streak-flame-grad)" stroke="#c2410c" strokeWidth="1" strokeLinejoin="round" />
+                <path d="M12 21c1.8 0 3.2-1.3 3.2-3.1 0-1.4-.9-2.5-1.7-3.4-.6-.7-1-1.5-1.1-2.5-1.3 1-2.2 2.4-2.2 4-.4-.2-.8-.7-1-1.3-.7.8-1 1.8-1 2.9 0 2 1.6 3.4 3.8 3.4z"
+                  fill="#fde68a" opacity="0.95" />
+              </svg>
             </span>{" "}
             {data.user.streak} day streak
           </p>
