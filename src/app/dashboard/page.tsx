@@ -7,6 +7,7 @@ import { useRouter } from "next/navigation";
 import { LANG_LABEL, type LanguageChoice } from "@/lib/choice";
 import type { LangCode } from "@/lib/content";
 import Mascot from "@/components/Mascot";
+import EmptyState from "@/components/EmptyState";
 
 /**
  * Clean dashboard (Dev, 2026-12-25) — ONLY these, in this order:
@@ -140,7 +141,7 @@ export default function Dashboard() {
       <section className="card">
         <h3 className="mb-3 text-lg font-extrabold">Last seven days</h3>
         {data.activity.length === 0 ? (
-          <p className="text-sm text-ink/50">No activity yet — press Continue and do your first lesson today.</p>
+          <EmptyState compact icon="sun" title="No activity yet" text="Do your first lesson today and your week starts filling up here." actionLabel="Start a lesson" actionHref={`/learn/lessons?lang=${lang}`} />
         ) : (
           <ul className="space-y-1.5 text-sm">
             {data.activity.map((a: any, i: number) => (
@@ -157,7 +158,7 @@ export default function Dashboard() {
       <section className="card">
         <h3 className="mb-3 text-lg font-extrabold">Recent quizzes</h3>
         {data.quizzes.length === 0 ? (
-          <p className="text-sm text-ink/50">No quizzes yet. <Link className="font-semibold text-brand" href={`/learn/quiz?lang=${lang}`}>Take one</Link></p>
+          <EmptyState compact icon="trophy" title="No quizzes yet" text="Ten easy questions, +5 XP for every right answer." actionLabel="Take a quiz" actionHref={`/learn/quiz?lang=${lang}`} />
         ) : (
           <ul className="space-y-1.5 text-sm">
             {data.quizzes.map((q: any, i: number) => (

@@ -18,13 +18,16 @@ export async function GET() {
   const user = await currentUser();
   if (!user) return NextResponse.json({ error: "Login required." }, { status: 401 });
   await connectDb();
-  const dbUser = await User.findById(user.id).lean();
   const languageChoice = isLanguageChoice(user.languageChoice) ? user.languageChoice : null;
-  const doneSlugs = new Set((await LessonProgress.distinct("slug", { userId: user.id })).filter(Boolean));
   const today = new Date().toISOString().slice(0, 10);
   const since = new Date(Date.now() - 6 * 864e5).toISOString().slice(0, 10);
-  const activity = await Activity.find({ userId: user.id, day: { $gte: since } })
-    .sort({ day: 1 }).select("day xp language -_id").lean();
+  const [dbUser, doneList, activity] = await Promise.all([
+    User.findById(user.id).lean(),
+    LessonProgress.distinct("slug", { userId: user.id }),
+    Activity.find({ userId: user.id, day: { $gte: since } })
+      .sort({ day: 1 }).select("day xp language -_id").lean(),
+  ]);
+  const doneSlugs = new Set(doneList.filter(Boolean));
 
   async function perLang(lang: LangCode) {
     const [progress, mistakesOpen, quizzes, spaced] = await Promise.all([

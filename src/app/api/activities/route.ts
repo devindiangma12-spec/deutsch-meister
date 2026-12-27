@@ -12,18 +12,23 @@ import type { LangCode } from "@/lib/content";
 export async function GET(req: Request) {
   const user = await currentUser();
   const lang: LangCode = new URL(req.url).searchParams.get("lang") === "fr" ? "fr" : "de";
+  const lesson = new URL(req.url).searchParams.get("lesson");
+  const lessonOrderEarly = lesson ? serialLessons(lang).findIndex((l) => l.slug === lesson) : -1;
   let done = new Set<string>();
+  let reviews: Awaited<ReturnType<typeof dueReviewsFor>> = [];
   if (user) {
     await connectDb();
-    done = new Set((await LessonProgress.distinct("slug", { userId: user.id })).filter(Boolean));
+    const [doneList, due] = await Promise.all([
+      LessonProgress.distinct("slug", { userId: user.id }),
+      lesson && lessonOrderEarly >= 0 ? dueReviewsFor(user.id, lang, lessonOrderEarly) : Promise.resolve([]),
+    ]);
+    done = new Set(doneList.filter(Boolean));
+    reviews = due;
   }
-  const lesson = new URL(req.url).searchParams.get("lesson");
   if (lesson) {
     // Mistake review (Dev, 2026-12-25): due items from earlier lessons
     // replace up to 3 of the 24 rounds, in a varied form. Guests inject
     // the same way from localStorage in ActivityGame.
-    const lessonOrder = serialLessons(lang).findIndex((l) => l.slug === lesson);
-    const reviews = user && lessonOrder >= 0 ? await dueReviewsFor(user.id, lang, lessonOrder) : [];
     const attempt = Math.max(0, Number(new URL(req.url).searchParams.get("attempt")) || 0);
     const activity = lessonActivityFor(lang, lesson, reviews, attempt);
     if (!activity) return NextResponse.json({ error: "Lesson not found." }, { status: 404 });

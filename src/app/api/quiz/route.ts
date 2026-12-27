@@ -75,7 +75,7 @@ export async function POST(req: Request) {
   await connectDb();
   const lang: LangCode = language === "fr" ? "fr" : "de";
   const cards = new Map(cardsFor(lang).map((c) => [c.slug, c]));
-  let score = 0; const detail = [];
+  let score = 0; const detail = []; const mistakeDocs: any[] = [];
   for (const a of answers) {
     let correct = false, expected = a.expected ?? "", prompt = a.prompt ?? a.id;
     if (typeof a.id === "string" && (a.id.startsWith("vocab:") || a.id.startsWith("native:"))) {
@@ -83,14 +83,17 @@ export async function POST(req: Request) {
       expected = a.id.startsWith("vocab:") ? card?.english ?? "" : card?.spoken ?? "";
       prompt = card?.word ?? prompt;
       correct = !!card && a.choice === expected;
-      if (!correct && card) await Mistake.create({ userId: user.id, slug: card.slug, language: lang, prompt, expected, given: a.choice ?? "" });
+      if (!correct && card) mistakeDocs.push({ userId: user.id, slug: card.slug, language: lang, prompt, expected, given: a.choice ?? "" });
     } else {
       correct = !!a.expected && String(a.choice).trim().toLowerCase() === String(a.expected).trim().toLowerCase();
     }
     if (correct) score++;
     detail.push({ id: a.id, correct, correctAnswer: expected, yourChoice: a.choice });
   }
-  await QuizResult.create({ userId: user.id, language: lang, score, total: answers.length });
-  await awardXp(user.id, score * 5, lang);
+  await Promise.all([
+    mistakeDocs.length ? Mistake.insertMany(mistakeDocs) : Promise.resolve(),
+    QuizResult.create({ userId: user.id, language: lang, score, total: answers.length }),
+    awardXp(user.id, score * 5, lang),
+  ]);
   return NextResponse.json({ score, total: answers.length, detail });
 }

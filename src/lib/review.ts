@@ -55,11 +55,11 @@ export async function spacedStats(userId: string, lang: LangCode) {
 /** Due items as playable rounds (varied form by stage) + distractor pool. */
 export async function dueReviewRounds(userId: string, lang: LangCode, cap = DAILY_REVIEW_CAP) {
   await connectDb();
-  const due = await SpacedReview.find({
-    userId, language: lang, mastered: false, dueAt: { $lte: new Date() },
-  }).sort({ dueAt: 1 }).limit(cap).lean();
-  const poolDocs = await SpacedReview.find({ userId, language: lang })
-    .select("targetText english -_id").limit(60).lean();
+  const [due, poolDocs] = await Promise.all([
+    SpacedReview.find({ userId, language: lang, mastered: false, dueAt: { $lte: new Date() } })
+      .sort({ dueAt: 1 }).limit(cap).lean(),
+    SpacedReview.find({ userId, language: lang }).select("targetText english -_id").limit(60).lean(),
+  ]);
   const pool = (poolDocs as any[]).filter((d) => d.english)
     .map((d) => ({ targetText: d.targetText, english: d.english }));
   const rounds: (Round & { itemKey: string })[] = [];

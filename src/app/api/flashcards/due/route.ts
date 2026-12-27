@@ -19,7 +19,11 @@ export async function GET(req: Request) {
   const limit = Math.min(50, Math.max(1, Number(url.searchParams.get("limit")) || 20));
   const cards = cardsFor(lang);
   const bySlug = new Map(cards.map((c) => [c.slug, c]));
-  const doneSlugs = new Set((await LessonProgress.distinct("slug", { userId: user.id })).filter(Boolean));
+  const [doneList, progress] = await Promise.all([
+    LessonProgress.distinct("slug", { userId: user.id }),
+    ItemProgress.find({ userId: user.id, language: lang }).lean(),
+  ]);
+  const doneSlugs = new Set(doneList.filter(Boolean));
   const pool = reachedPool(lang, doneSlugs);
   if (pool.locked) {
     return NextResponse.json({
@@ -28,7 +32,6 @@ export async function GET(req: Request) {
       loadCap: null,
     });
   }
-  const progress = await ItemProgress.find({ userId: user.id, language: lang }).lean();
   const started = new Set(progress.map((p: any) => p.slug));
   const today = new Date().toISOString().slice(0, 10);
   const newToday = progress.filter((p: any) => p.firstSeenDay === today).length;
