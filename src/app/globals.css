@@ -38,15 +38,21 @@ h1, h2, h3 { @apply font-display; letter-spacing: -0.01em; text-wrap: balance; }
 /* Learning content vs its English translation */
 .target { @apply font-display font-bold text-ink; }
 .gloss { @apply font-semibold text-ink/50; }
-.chip {
-  @apply inline-flex min-h-[44px] items-center gap-1.5 rounded-full bg-white px-3.5 py-1.5 text-sm font-extrabold;
-  border: 1px solid rgb(15 23 42 / 0.12);
-  box-shadow: 0 3px 0 rgba(25, 20, 35, 0.1);
-  transition: transform 0.12s, border-color 0.12s, background 0.12s;
+/* In the components layer so Tailwind utilities (bg-bleu, bg-ink, bg-ink/5)
+   on a selected chip WIN over the white default — unlayered, .chip beat
+   utilities and selected pills rendered white text on white. */
+@layer components {
+  .chip {
+    @apply inline-flex min-h-[44px] items-center gap-1.5 rounded-full bg-white px-3.5 py-1.5 text-sm font-extrabold;
+    border: 1px solid rgb(15 23 42 / 0.12);
+    box-shadow: 0 3px 0 rgba(25, 20, 35, 0.1);
+    transition: transform 0.12s, border-color 0.12s, background 0.12s;
+  }
 }
 button.chip:hover, a.chip:hover { transform: translateY(-1px); border-color: rgba(220,38,38,0.45); }
 button.chip:active, a.chip:active { transform: translateY(2px); box-shadow: 0 1px 0 rgba(25,20,35,0.1); }
 .chip-on { background: #dc2626; border-color: #dc2626; color: #fff; box-shadow: 0 3px 0 #991b1b; }
+.chip-on-blue { background: #0284c7; border-color: #0284c7; color: #fff; box-shadow: 0 3px 0 #075985; }
 
 /* Chunky tactile buttons */
 .btn {
