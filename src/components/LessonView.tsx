@@ -83,6 +83,8 @@ function RoleTaskCard({ task, lang }: { task: any; lang: Lang }) {
     const words = normAnswer(sentence).split(" ").filter(Boolean);
     const used = (task.keywords ?? []).filter((k: string) =>
       words.includes(normAnswer(k)));
+    const ok = words.length >= 3 && used.length > 0;
+    if (!ok) setSentence(""); // clear the answer box on incorrect (Dev, 2026-12-27)
     setSentenceMsg(words.length < 3
       ? " 3 words or more."
       : used.length > 0
@@ -163,7 +165,9 @@ function RoleTaskCard({ task, lang }: { task: any; lang: Lang }) {
                 placeholder="Type your answer here…"
                 onChange={(e) => { setTyped(e.target.value); setTypedChecked(null); }} />
               <button className="btn-primary min-h-[56px] px-6 text-lg"
-                onClick={() => setTypedChecked(normAnswer(typed) === normAnswer(q.answer))}>
+                onClick={() => { const ok = normAnswer(typed) === normAnswer(q.answer);
+                  if (!ok) setTyped(""); // clear the answer box on incorrect (Dev, 2026-12-27)
+                  setTypedChecked(ok); }}>
                 Check <Icon name="check" /> 
               </button>
             </div>
@@ -355,12 +359,6 @@ export default function LessonView({ lesson, lang, activity, cleared, onCleared 
                     <Speak text={String(e.answer)} lang={lang} /></p>
                 )}
                 {e.explanation && <p className="mt-1 font-semibold text-ink/70"><Icon name="bulb" /> {e.explanation}</p>}
-                {!isRight && (
-                  <button className="btn-ghost mt-3 min-h-[52px] px-5 text-base"
-                    onClick={() => { const n = { ...answers }; delete n[key]; setAnswers(n); }}>
-                    ↩ Try again
-                  </button>
-                )}
               </div>
             )}
             {e.options ? (

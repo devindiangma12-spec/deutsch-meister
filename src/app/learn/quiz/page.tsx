@@ -14,7 +14,7 @@ import { SlowReplay } from "@/components/TtsSpeedToggle";
  * Child-simple quiz (Dev, 2026-12-25): ONE question at a time, simple
  * English instruction, instant feedback at the TOP with the right
  * answer shown and spoken. Right answer auto-advances (no Next
- * button, Dev 2026-12-27); wrong answer: Try again or Skip, scored
+ * button, Dev 2026-12-27); wrong answer: box clears, retry directly + Skip, scored
  * on the first try. Same API/XP/mistake-repair as before.
  */
 
@@ -49,10 +49,11 @@ function QuizInner() {
   }
 
   function answer(choice: string) {
-    if (feedback || !q) return;
+    if (feedback?.ok || !q) return; // wrong: box cleared, retry directly (no Try again button)
     // Score/mistake-repair use the FIRST try; retries are practice.
     if (answers[q.id] === undefined) setAnswers({ ...answers, [q.id]: choice });
     const ok = choice.trim().toLowerCase() === String(q.answer).trim().toLowerCase();
+    if (!ok) setTyped(""); // clear the answer box on incorrect (Dev, 2026-12-27)
     setFeedback({ ok, your: choice });
     speak(String(q.answer));
   }
@@ -152,15 +153,9 @@ function QuizInner() {
                   {idx + 1 >= questions.length ? "Finishing…" : "Next question coming…"}
                 </p>
               ) : (
-                <div className="mt-4 grid grid-cols-2 gap-2.5">
-                  <button className="btn-primary min-h-[56px] text-lg"
-                    onClick={() => { setFeedback(null); setTyped(""); }}>
-                    ↩ Try again
-                  </button>
-                  <button className="btn-ghost min-h-[56px] text-lg" onClick={next} disabled={busy}>
-                    Skip →
-                  </button>
-                </div>
+                <button className="btn-ghost mt-4 min-h-[56px] w-full text-lg" onClick={next} disabled={busy}>
+                  Skip →
+                </button>
               )}
             </div>
           )}
@@ -169,15 +164,15 @@ function QuizInner() {
           {q.options ? (
             <div className="grid gap-2.5 sm:grid-cols-2">
               {q.options.map((opt: string) => {
-                const picked = feedback && feedback.your === opt;
+                const picked = feedback?.ok && feedback.your === opt;
                 const isAnswer = opt === q.answer;
                 return (
-                  <button key={opt} disabled={!!feedback} onClick={() => answer(opt)}
+                  <button key={opt} disabled={!!feedback?.ok} onClick={() => answer(opt)}
                     className={`target min-h-[64px] rounded-3xl px-5 py-3 text-xl font-bold transition ${
                       picked ? (isAnswer ? "bg-green-500 text-white" : "bg-red-500 text-white")
-                      : feedback && isAnswer ? "bg-green-200 text-green-900 ring-4 ring-green-400"
+                      : feedback?.ok && isAnswer ? "bg-green-200 text-green-900 ring-4 ring-green-400"
                       : "bg-white shadow ring-2 ring-ink/10 hover:ring-bleu/50"}`}>
-                    {opt}{feedback && isAnswer ? <Icon name="check" /> : picked ? <Icon name="x" /> : ""}
+                    {opt}{feedback?.ok && isAnswer ? <Icon name="check" /> : ""}
                   </button>
                 );
               })}
@@ -185,10 +180,10 @@ function QuizInner() {
           ) : (
             <div>
               <input className="input min-h-[64px] text-center text-xl font-bold" placeholder="Type here…"
-                value={typed} disabled={!!feedback} autoCapitalize="off" autoCorrect="off"
+                value={typed} disabled={!!feedback?.ok} autoCapitalize="off" autoCorrect="off"
                 onChange={(e) => setTyped(e.target.value)}
                 onKeyDown={(e) => { if (e.key === "Enter" && typed.trim()) answer(typed.trim()); }} />
-              {!feedback && (
+              {!feedback?.ok && (
                 <button className="btn-primary mt-4 min-h-[60px] w-full text-xl"
                   disabled={!typed.trim()} onClick={() => answer(typed.trim())}>
                   Check <Icon name="check" /> 

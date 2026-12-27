@@ -15,11 +15,11 @@ import { SlowReplay } from "@/components/TtsSpeedToggle";
  * screen, in simple English. Every question says what to do, shows the
  * target meaning, and after answering always shows /, the correct
  * sentence (spoken + written), its meaning, what was wrong in simple
- * words, and a Try again button. Big tap targets, "Help me" hints,
+ * words. Wrong answer clears the box for a direct retry. Big tap targets, "Help me" hints,
  * stars, no punishment — made to teach children the easiest way.
  * PASS GATE (Dev, 2026-12-25; updated 2026-12-27): a RIGHT answer
  * auto-advances to the next question after brief feedback. A WRONG
- * answer shows BOTH "Try again" and "Skip". Skip removes that
+ * answer clears the box, retries directly, and shows "Skip" (no Try again button, Dev 2026-12-27 night). Skip removes that
  * question for this lesson and queues the item to be asked again in
  * a later lesson (mistake-review). The lesson clears when every
  * non-skipped question ends correct; at most half may be skipped.
@@ -154,7 +154,7 @@ export default function ActivityGame({
   // (Dev, 2026-12-27). No Next tap needed.
   useEffect(() => {
     if (!feedback || finished) return;
-    if (!feedback.ok && !isBoss) return; // Try again / Skip buttons
+    if (!feedback.ok && !isBoss) return; // direct retry / Skip, no Try again button
     const t = setTimeout(() => nextRef.current(), feedback.ok ? 1600 : 2800);
     return () => clearTimeout(t);
   }, [feedback, finished, isBoss]);
@@ -284,16 +284,12 @@ export default function ActivityGame({
           <div className="mt-4">
             {!feedback.ok && !isBoss ? (
               <>
-                <div className="grid grid-cols-2 gap-2.5">
-                  <button className="btn-primary min-h-[52px] text-lg sm:min-h-[60px] sm:text-xl"
-                    onClick={() => { setFeedback(null); setAttempt((a) => a + 1); }}>
-                    ↩ Try again
-                  </button>
-                  <button className="btn-ghost min-h-[52px] text-lg disabled:opacity-40 sm:min-h-[60px] sm:text-xl"
-                    disabled={skipped >= maxSkip} onClick={() => skip()}>
-                    Skip →
-                  </button>
-                </div>
+                {/* No Try again button (Dev, 2026-12-27): the answer box
+                    clears and the user retries directly; Skip stays. */}
+                <button className="btn-ghost min-h-[52px] w-full text-lg disabled:opacity-40 sm:min-h-[60px] sm:text-xl"
+                  disabled={skipped >= maxSkip} onClick={() => skip()}>
+                  Skip →
+                </button>
                 {skipped >= maxSkip && (
                   <p className="mt-2 text-center text-sm font-bold text-red-800">
                     No more skips
@@ -324,7 +320,7 @@ export default function ActivityGame({
             <Icon name="point" /> {round.instruction}
           </p>
           <RoundPlayer key={`${roundIdx}-${attempt}`} round={round} lang={lang}
-            speak={speak} answer={answer} locked={!!feedback} recordItem={recordItem}
+            speak={speak} answer={answer} locked={!!feedback && (feedback.ok || isBoss)} recordItem={recordItem}
             onSkip={isBoss ? undefined : skip} canSkip={skipped < maxSkip} />
         </>
       ) : null}
@@ -392,7 +388,7 @@ function ChoiceRound({ round, speak, answer, locked }: any) {
         {round.options.map((o: string) => (
           <button key={o} disabled={locked || !!picked}
             onClick={() => {
-              setPicked(o);
+              setPicked(o === round.answer ? o : null); // clear on incorrect, retry directly
               answer(o === round.answer, {
                 correctText: round.targetText ?? round.answer,
                 english: round.english, why: round.why,
@@ -439,7 +435,7 @@ function MatchRound({ round, answer, recordItem, onSkip, canSkip }: any) {
         answer(true, { why: `All ${round.pairs.length} pairs found${mistakes.current ? ` — and you fixed your mistakes. That is learning!` : " — perfect!"}` });
       }
     } else {
-      mistakes.current += 1; setWrong(r);
+      mistakes.current += 1; setWrong(r); setSel(null); // clear the pick on a wrong pair (Dev, 2026-12-27)
       if (pair) recordItem(pair[0], pair[1], "choice", false); // this item returns in a later lesson
       setTimeout(() => setWrong(null), 700);
     }
@@ -599,12 +595,13 @@ function OrderRound({ round, speak, answer, locked }: any) {
         ))}
       </div>
       <button className="btn-primary mt-4 min-h-[52px] w-full text-lg sm:mt-5 sm:min-h-[60px] sm:text-xl" disabled={locked || !complete}
-        onClick={() => answer(current === round.answer, {
+        onClick={() => { const ok = current === round.answer;
+          if (!ok) setBuilt([]); // clear the answer box on incorrect (Dev, 2026-12-27)
+          answer(ok, {
           correctText: round.why ?? round.answer, english: round.english,
-          yourText: current === round.answer ? undefined : current,
-          why: current === round.answer ? undefined
-            : undefined,
-        })}>
+          yourText: ok ? undefined : current,
+          why: undefined,
+        }); }}>
         {complete ? "Check my sentence " : `Use all the words (${built.length} of ${round.words.length})`}
       </button>
       {!locked && (
@@ -650,6 +647,7 @@ function SpeakRound({ round, lang, speak, answer, locked }: any) {
         const want = normSpeech(round.say).split(" ").filter(Boolean);
         const hits = want.filter((w: string) => said.has(w)).length;
         const ok = hits >= Math.ceil(want.length * 0.6);
+        if (!ok) setHeard(""); // clear the answer box on incorrect (Dev, 2026-12-27)
         answer(ok, {
           correctText: round.say, english: round.english,
           yourText: ok ? undefined : text,
@@ -694,6 +692,7 @@ function TypeRound({ round, answer, locked }: any) {
   const firstLetters = String(round.answer).slice(0, 2);
   function check() {
     if (!value.trim() || locked) return;
+    if (!ok) setValue(""); // clear the answer box on incorrect (Dev, 2026-12-27)
     answer(ok, {
       correctText: round.answer, english: round.english,
       yourText: ok ? undefined : value.trim(),

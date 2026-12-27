@@ -43,11 +43,12 @@ function ReviewInner() {
   const done = idx >= rounds.length;
 
   async function answer(ok: boolean, correct: string, english?: string) {
-    if (feedback) return;
+    if (feedback?.ok) return; // wrong: box cleared, retry directly (no Try again button)
     // Scheduling/score use the FIRST try; retries are practice.
     const firstTry = !attempted.current.has(idx);
     attempted.current.add(idx);
     if (ok && firstTry) setRight((v) => v + 1);
+    if (!ok) { setTyped(""); setBuilt([]); } // clear the answer box on incorrect (Dev, 2026-12-27)
     setFeedback({ ok, correct, english });
     speakText(correct, lang, { rate: 0.85 });
     if (!firstTry) return;
@@ -63,7 +64,7 @@ function ReviewInner() {
   const nextRef = useRef(next);
   nextRef.current = next;
   // Right answer → feedback on top, then auto-advance. No Next
-  // button (Dev, 2026-12-27); wrong answer: Try again or Skip.
+  // button (Dev, 2026-12-27); wrong answer: box clears, retry directly + Skip.
   useEffect(() => {
     if (!feedback?.ok) return;
     const t = setTimeout(() => nextRef.current(), 1600);
@@ -132,15 +133,9 @@ function ReviewInner() {
                   {idx + 1 >= rounds.length ? "Finishing…" : "Next question coming…"}
                 </p>
               ) : (
-                <div className="mt-4 grid grid-cols-2 gap-2.5">
-                  <button className="btn-primary min-h-[56px] text-lg"
-                    onClick={() => { setFeedback(null); setTyped(""); setBuilt([]); }}>
-                    ↩ Try again
-                  </button>
-                  <button className="btn-ghost min-h-[56px] text-lg" onClick={next}>
-                    Skip →
-                  </button>
-                </div>
+                <button className="btn-ghost mt-4 min-h-[56px] w-full text-lg" onClick={next}>
+                  Skip →
+                </button>
               )}
             </div>
           )}
@@ -159,7 +154,7 @@ function ReviewInner() {
               )}
               <div className="mt-4 grid gap-2.5 sm:grid-cols-2">
                 {round.options.map((o: string) => (
-                  <button key={o} disabled={!!feedback}
+                  <button key={o} disabled={!!feedback?.ok}
                     onClick={() => answer(o === round.answer, round.targetText ?? round.answer, round.english)}
                     className="target min-h-[64px] rounded-3xl bg-white px-5 py-3 text-xl font-bold shadow ring-2 ring-ink/10 hover:ring-bleu/50">
                     {o}
@@ -172,9 +167,9 @@ function ReviewInner() {
             <div className="mt-4">
               <p className="text-center font-display text-3xl font-extrabold">{round.prompt}</p>
               <input className="input mt-4 min-h-[60px] w-full text-xl font-bold" value={typed}
-                placeholder="Type here…" disabled={!!feedback}
+                placeholder="Type here…" disabled={!!feedback?.ok}
                 onChange={(e) => setTyped(e.target.value)} />
-              <button className="btn-primary mt-3 min-h-[56px] w-full text-lg" disabled={!!feedback || !typed.trim()}
+              <button className="btn-primary mt-3 min-h-[56px] w-full text-lg" disabled={!!feedback?.ok || !typed.trim()}
                 onClick={() => answer(norm(typed) === norm(round.answer), round.answer, round.english)}>
                 Check <Icon name="check" /> 
               </button>
@@ -186,7 +181,7 @@ function ReviewInner() {
               <div className="mt-3 flex min-h-[64px] flex-wrap items-center justify-center gap-2 rounded-3xl border-4 border-dashed border-bleu/40 bg-paper px-3 py-3">
                 {built.length === 0 && <span className="font-bold text-ink/35">…</span>}
                 {built.map((wi, pos) => (
-                  <button key={pos} disabled={!!feedback}
+                  <button key={pos} disabled={!!feedback?.ok}
                     onClick={() => setBuilt(built.filter((_, p) => p !== pos))}
                     className="target min-h-[52px] rounded-2xl bg-brand px-4 py-2 text-lg font-bold text-white">
                     {round.words[wi]}
@@ -195,7 +190,7 @@ function ReviewInner() {
               </div>
               <div className="mt-3 flex flex-wrap justify-center gap-2">
                 {round.words.map((w: string, i: number) => (
-                  <button key={i} disabled={built.includes(i) || !!feedback}
+                  <button key={i} disabled={built.includes(i) || !!feedback?.ok}
                     onClick={() => setBuilt([...built, i])}
                     className={`target min-h-[52px] rounded-2xl px-4 py-2 text-lg font-bold ${built.includes(i) ? "bg-ink/5 opacity-25" : "bg-white shadow ring-2 ring-ink/10"}`}>
                     {w}
@@ -203,7 +198,7 @@ function ReviewInner() {
                 ))}
               </div>
               <button className="btn-primary mt-4 min-h-[56px] w-full text-lg"
-                disabled={!!feedback || built.length !== round.words.length}
+                disabled={!!feedback?.ok || built.length !== round.words.length}
                 onClick={() => {
                   const joiner = round.words.every((w: string) => w.length === 1) ? "" : " ";
                   answer(built.map((i) => round.words[i]).join(joiner) === round.answer,
@@ -219,7 +214,7 @@ function ReviewInner() {
               {round.english && <p className="gloss mt-1 text-lg">“{round.english}”</p>}
               <button onClick={() => speakText(round.say, lang, { rate: 0.85 })}
                 className="btn-ghost mt-3 min-h-[56px] px-6 text-lg"><Icon name="volume" /> Hear it</button>
-              <button className="btn-primary mt-3 block min-h-[60px] w-full text-xl" disabled={!!feedback}
+              <button className="btn-primary mt-3 block min-h-[60px] w-full text-xl" disabled={!!feedback?.ok}
                 onClick={() => answer(true, round.say, round.english)}>
                 <Icon name="chat" /> I said it out loud!
               </button>

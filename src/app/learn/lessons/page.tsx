@@ -264,7 +264,7 @@ function LessonsInner() {
         </div>
       </div>
       {loaded && lessons.length === 0 && (
-        <EmptyState icon="route" title="No lessons loaded" actionLabel="Try again" onAction={load} />
+        <EmptyState icon="route" title="No lessons loaded" actionLabel="Reload" onAction={load} />
       )}
       <Link href={`/learn/mock?lang=${lang}`}
         className="card card-hover mb-2 flex items-center gap-4 bg-amber-50 ring-2 ring-amber-200">
