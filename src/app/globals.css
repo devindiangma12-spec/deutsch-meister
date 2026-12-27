@@ -223,7 +223,7 @@ button.chip:active, a.chip:active { transform: translateY(2px); box-shadow: 0 1p
 }
 
 /* ---------- Lesson path: serial winding circular nodes ---------- */
-.path-wrap { position: relative; }
+.path-wrap { position: relative; padding-top: 2.25rem; }
 .path-route {
   position: absolute; top: 0; bottom: 0; left: 50%; width: 0;
   border-left: 4px dotted rgba(20,22,31,0.22); transform: translateX(-50%);
@@ -247,10 +247,11 @@ button.chip:active, a.chip:active { transform: translateY(2px); box-shadow: 0 1p
   50% { box-shadow: 0 6px 0 rgba(20,22,31,0.25), 0 0 0 14px rgba(220,38,38,0); }
 }
 .start-bubble {
-  position: absolute; top: -34px; left: 50%; transform: translateX(-50%);
+  position: absolute; top: -38px; left: 50%; transform: translateX(-50%);
+  display: inline-flex; align-items: center; gap: 4px; line-height: 1;
   background: #fff; color: #dc2626; font-weight: 900; font-size: 0.72rem; letter-spacing: 0.08em;
-  padding: 4px 12px; border-radius: 999px; border: 2px solid rgba(20,22,31,0.1);
-  box-shadow: 0 3px 0 rgba(20,22,31,0.12); white-space: nowrap; z-index: 20;
+  padding: 6px 12px; border-radius: 999px; border: 2px solid rgba(20,22,31,0.1);
+  box-shadow: 0 3px 0 rgba(20,22,31,0.12); white-space: nowrap; z-index: 30;
   animation: start-bounce 1.2s ease-in-out infinite;
 }
 @keyframes start-bounce { 0%,100% { transform: translateX(-50%) translateY(0); } 50% { transform: translateX(-50%) translateY(-5px); } }
