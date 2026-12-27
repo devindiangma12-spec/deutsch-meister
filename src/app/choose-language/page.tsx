@@ -5,7 +5,7 @@ import { useRouter } from "next/navigation";
 import { AVAILABLE_LANGUAGES, type LanguageChoice } from "@/lib/choice";
 
 const OPTIONS = AVAILABLE_LANGUAGES.map((l) => ({
-  choice: l.code, title: `$<Icon name={l.flag} /> ${l.name}`,
+  choice: l.code, flag: l.flag, name: l.name,
   detail: `Full serial path in ${l.name}: Pre-A1 on-ramp → A1 units 1–8 → A2 units 9–16 → B1 units 17–24, native real-life track, flashcards, quizzes and speaking practice.`,
 }));
 
@@ -56,7 +56,7 @@ export default function ChooseLanguage() {
         {OPTIONS.map((o) => (
           <button key={o.choice} onClick={() => pick(o.choice)} disabled={busy !== null}
             className={`card card-hover text-left transition hover:border-brand ${current === o.choice ? "!border-brand ring-2 ring-brand/30" : ""}`}>
-            <p className="display mb-2 text-xl font-extrabold">{o.title}</p>
+            <p className="display mb-2 flex items-center gap-2 text-xl font-extrabold"><Icon name={o.flag} /> {o.name}</p>
             <p className="text-sm text-ink/60">{o.detail}</p>
             <p className="mt-4 font-semibold text-brand">
               {busy === o.choice ? "Saving…" : current === o.choice ? "Current main language " : "Choose"}
