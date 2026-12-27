@@ -1,4 +1,5 @@
 import type { Round } from "@/lib/activities";
+import { normOption, pickUniqueOptions } from "@/lib/options";
 
 /**
  * Mistake-review rule (Dev, 2026-12-25): a child mistakes an item → the
@@ -187,9 +188,10 @@ export function buildReviewRound(
         words: seededShuffle(parts, seed), answer: clean, why: item.targetText };
     }
     // choice (read it) / listen (hear it): tap the meaning.
-    const wrong = [...new Set(pool
-      .filter((p) => p.english && itemKeyFor(p.targetText) !== item.itemKey && p.english !== item.english)
-      .map((p) => p.english!))];
+    const wrong = pickUniqueOptions(pool
+      .filter((p) => p.english && itemKeyFor(p.targetText) !== item.itemKey
+        && normOption(p.english) !== normOption(item.english ?? ""))
+      .map((p) => p.english!), pool.length, item.english);
     if (wrong.length < 3 || !item.english) continue;
     const options = seededShuffle([item.english, ...seededShuffle(wrong, seed).slice(0, 3)], seed + 1);
     return form === "listen"

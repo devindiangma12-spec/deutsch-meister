@@ -1,5 +1,6 @@
 import { curriculumFor, serialLessons, taughtCards, type Card, type LangCode } from "@/lib/content";
 import { annotateRound, injectReviews, type ReviewForm, type ReviewItem } from "@/lib/mistake-review";
+import { normOption, pickUniqueOptions, uniqueOptions } from "@/lib/options";
 
 /**
  * Fun activities woven into the serial path (Dev, 2026-12-25): at least 30
@@ -56,6 +57,18 @@ function seeded<T>(arr: T[], seed: number): T[] {
   return a;
 }
 const pick = <T,>(arr: T[], n: number, seed: number) => seeded(arr, seed).slice(0, n);
+/** Match/flip pairs unique on BOTH sides (shared glosses would make
+ *  two cards match the same meaning). */
+function uniquePairs(pool: Card[], n: number, seed: number): [string, string][] {
+  const seenW = new Set<string>(), seenE = new Set<string>(), out: [string, string][] = [];
+  for (const w of seeded(pool, seed)) {
+    if (seenW.has(normOption(w.word)) || seenE.has(normOption(w.english))) continue;
+    seenW.add(normOption(w.word)); seenE.add(normOption(w.english));
+    out.push([w.word, w.english]);
+    if (out.length >= n) break;
+  }
+  return out;
+}
 
 const TYPES = [
   { type: "matching", icon: "puzzle", title: "Matching pairs" },
@@ -201,7 +214,7 @@ export function clozeRound(
     if (!new RegExp(`\\b${bare.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\b`).test(line.target)) continue;
     const sameArticle = nouns.filter((x) => x.a!.article === a!.article && x.a!.noun !== bare);
     if (sameArticle.length < 3) continue;
-    const wrong = pick(sameArticle, 3, seed + 5).map((x) => x.a!.noun);
+    const wrong = pickUniqueOptions(seeded(sameArticle, seed + 5).map((x) => x.a!.noun), 3, bare);
     return {
       kind: "choice", varied: true,
       instruction: "New twist! Complete the sentence. Tap the missing word.",
@@ -224,10 +237,25 @@ export function activitiesFor(lang: LangCode): Activity[] {
     // Serial rule: only words actually taught by the gate lesson.
     const pool = taughtCards(lang, unitIdx, slot === 0 ? 2 : 5).words;
     const dialogue: any[] = unit?.dialogue ?? [];
-    const exercises: any[] = (unit?.exercises ?? []).filter((e: any) => e.options?.length && e.answer);
+    const exercises: any[] = (unit?.exercises ?? []).filter((e: any) => e.options?.length && e.answer && e.type !== "order");
     const rounds: Round[] = [];
-    const wordPairs = (n: number, s: number): [string, string][] =>
-      pick(pool, n, s).map((w) => [w.word, w.english] as [string, string]);
+    const wordPairs = (n: number, s: number): [string, string][] => {
+      // Unique on both sides: two cards can share a gloss ("water").
+      const seenW = new Set<string>(), seenE = new Set<string>(), out: [string, string][] = [];
+      for (const w of seeded(pool, s)) {
+        if (seenW.has(normOption(w.word)) || seenE.has(normOption(w.english))) continue;
+        seenW.add(normOption(w.word)); seenE.add(normOption(w.english));
+        out.push([w.word, w.english]);
+        if (out.length >= n) break;
+      }
+      return out;
+    };
+    // Distractors unique by option TEXT, not just by card: different
+    // cards can share the same gloss/word, which showed "water" twice.
+    const wrongEnglish = (w: any, n: number, sd: number) =>
+      pickUniqueOptions(seeded(pool.filter((x) => x.slug !== w.slug), sd).map((x) => x.english), n, w.english);
+    const wrongWords = (w: any, n: number, sd: number) =>
+      pickUniqueOptions(seeded(pool.filter((x) => x.slug !== w.slug), sd).map((x) => x.word), n, w.word);
 
     switch (t.type) {
       case "matching":
@@ -249,7 +277,7 @@ export function activitiesFor(lang: LangCode): Activity[] {
       }
       case "listen-choose":
         pick(pool, 5, seed).forEach((w, i) => {
-          const wrong = pick(pool.filter((x) => x.slug !== w.slug), 3, seed + i).map((x) => x.english);
+          const wrong = wrongEnglish(w, 3, seed + i);
           rounds.push({ kind: "choice", instruction: "Listen. What does it mean? Tap the meaning.",
             prompt: " Tap to listen again.", speak: w.word, english: w.english, targetText: w.word,
             options: seeded([w.english, ...wrong], seed + i), answer: w.english, why: `“${w.word}” means “${w.english}”.` });
@@ -257,7 +285,7 @@ export function activitiesFor(lang: LangCode): Activity[] {
         break;
       case "speed-round":
         pick(pool, 6, seed).forEach((w, i) => {
-          const wrong = pick(pool.filter((x) => x.slug !== w.slug), 3, seed + i).map((x) => x.word);
+          const wrong = wrongWords(w, 3, seed + i);
           rounds.push({ kind: "choice", instruction: "Fast! Tap the right word.",
             prompt: ` “${w.english}”`, english: w.english, targetText: w.word,
             options: seeded([w.word, ...wrong], seed + i), answer: w.word, why: `“${w.english}” is “${w.word}”.` });
@@ -267,7 +295,7 @@ export function activitiesFor(lang: LangCode): Activity[] {
         const realPool = pool.filter((w) => w.theme !== "This lesson");
         const withEmoji = realPool.map((w) => ({ w, e: emojiFor(w.word, w.english) })).filter((x) => x.e);
         pick(withEmoji.length >= 4 ? withEmoji : realPool.map((w) => ({ w, e: "star" })), 5, seed).forEach(({ w, e }, i) => {
-          const wrong = pick(pool.filter((x) => x.slug !== w.slug), 3, seed + i).map((x) => x.word);
+          const wrong = wrongWords(w, 3, seed + i);
           rounds.push({ kind: "choice", instruction: "Look at the picture. Tap the right word.",
             prompt: `${e}  “${w.english}”`, speak: w.word, english: w.english, targetText: w.word,
             options: seeded([w.word, ...wrong], seed + i), answer: w.word, why: `“${w.english}” is “${w.word}”.` });
@@ -280,8 +308,10 @@ export function activitiesFor(lang: LangCode): Activity[] {
           .forEach((w) => { const a = byTheme.get(w.theme) ?? []; a.push(w); byTheme.set(w.theme, a); });
         const themes = [...byTheme.entries()].filter(([, a]) => a.length >= 3);
         pick(themes, 4, seed).forEach(([theme, arr], i) => {
-          const trio = pick(arr, 3, seed + i);
-          const stranger = pick(pool.filter((w) => w.theme !== theme), 1, seed + i)[0];
+          const trioWords = pickUniqueOptions(seeded(arr, seed + i).map((w) => w.word), 3);
+          const trio = trioWords.map((word) => arr.find((w) => w.word === word)!);
+          const stranger = pick(pool.filter((w) => w.theme !== theme
+            && !trioWords.some((word) => normOption(word) === normOption(w.word))), 1, seed + i)[0];
           if (!stranger) return;
           rounds.push({ kind: "choice", instruction: "Three words are friends. One is different. Tap the different one.",
             prompt: " Which one is different?", english: stranger.english, targetText: stranger.word,
@@ -312,13 +342,13 @@ export function activitiesFor(lang: LangCode): Activity[] {
         if (exercises.length) {
           pick(exercises, Math.min(5, exercises.length), seed).forEach((e) => rounds.push({
             kind: "choice", instruction: "Read. Then tap the right answer.",
-            prompt: e.prompt, options: e.options, answer: e.answer, why: e.explanation, targetText: e.answer,
+            prompt: e.prompt, options: uniqueOptions(e.options, e.answer), answer: e.answer, why: e.explanation, targetText: e.answer,
           }));
         } else {
           pick(dialogue, 4, seed).forEach((d, i) => {
             const v = varyLine({ target: d.target, english: d.english }, pool, lang, seed + i);
             const line = v ?? { target: d.target, english: d.english };
-            const wrong = pick(dialogue.filter((x) => x.target !== d.target), 3, seed + i).map((x) => x.target);
+            const wrong = pickUniqueOptions(seeded(dialogue.filter((x) => normOption(x.target) !== normOption(line.target)), seed + i).map((x) => x.target), 3, line.target);
             rounds.push({ kind: "choice", varied: !!v,
               instruction: v ? "New twist! How does Pip say this? Tap the right sentence."
                 : "How does Pip say this? Tap the right sentence.",
@@ -351,7 +381,7 @@ export function activitiesFor(lang: LangCode): Activity[] {
       const c = line ? clozeRound({ target: line.target, english: line.english }, pool, lang, seed + 400 + guard) : null;
       if (c) { rounds.push(c); continue; }
       const w = pick(pool, 1, seed + 400 + guard)[0];
-      const wrong = pick(pool.filter((x) => x.slug !== w.slug), 3, seed + guard).map((x) => x.english);
+      const wrong = wrongEnglish(w, 3, seed + guard);
       rounds.push({ kind: "choice", instruction: "What does this mean? Tap the meaning.",
         prompt: `“${w.word}”`, speak: w.word, english: w.english, targetText: w.word,
         options: seeded([w.english, ...wrong], seed + guard), answer: w.english,
@@ -424,12 +454,13 @@ export function lessonActivityFor(
     .filter((e: any) => e.target && e.english);
   const lines = [...dialogue.map((d: any) => ({ target: d.target, english: d.english })), ...examples]
     .filter((l: any) => l.target && l.english);
-  const exercises: any[] = (unit.exercises ?? []).filter((e: any) => e.options?.length && e.answer);
+  const exercises: any[] = (unit.exercises ?? []).filter((e: any) => e.options?.length && e.answer && e.type !== "order");
   const rounds: Round[] = [];
+  // Unique by option text, refilled from the pool (see options.ts).
   const wrongWords = (w: any, n: number, s: number) =>
-    pick(pool.filter((x) => x.slug !== w.slug), n, s).map((x) => x.word);
+    pickUniqueOptions(seeded(pool.filter((x) => x.slug !== w.slug), s).map((x) => x.word), n, w.word);
   const wrongEnglish = (w: any, n: number, s: number) =>
-    pick(pool.filter((x) => x.slug !== w.slug), n, s).map((x) => x.english);
+    pickUniqueOptions(seeded(pool.filter((x) => x.slug !== w.slug), s).map((x) => x.english), n, w.english);
 
   // Listening ×4 — hear it, choose the meaning
   pick(pool, flavour.listen, seed + 1).forEach((w, i) => rounds.push({
@@ -466,9 +497,9 @@ export function lessonActivityFor(
     });
   // Matching ×2 + memory flip ×1
   if (roleIdx < 6 || roleIdx === 11) {
-    rounds.push({ kind: "match", instruction: "Tap a word. Then tap its meaning.", pairs: pick(pool, 5, seed + 4).map((w) => [w.word, w.english] as [string, string]) });
-    rounds.push({ kind: "match", instruction: "Tap a meaning. Then tap the word.", reversed: true, pairs: pick(pool, 5, seed + 5).map((w) => [w.word, w.english] as [string, string]) });
-    rounds.push({ kind: "flip", instruction: "Tap two cards. Find the matching pair.", pairs: pick(pool, 4, seed + 6).map((w) => [w.word, w.english] as [string, string]) });
+    rounds.push({ kind: "match", instruction: "Tap a word. Then tap its meaning.", pairs: uniquePairs(pool, 5, seed + 4) });
+    rounds.push({ kind: "match", instruction: "Tap a meaning. Then tap the word.", reversed: true, pairs: uniquePairs(pool, 5, seed + 5) });
+    rounds.push({ kind: "flip", instruction: "Tap two cards. Find the matching pair.", pairs: uniquePairs(pool, 4, seed + 6) });
   }
   // Choosing ×4 — meaning both directions
   pick(pool, Math.ceil(flavour.choice / 2), seed + 7).forEach((w, i) => rounds.push({
@@ -485,12 +516,12 @@ export function lessonActivityFor(
   if (exercises.length) {
     pick(exercises, Math.min(3, exercises.length), seed + 9).forEach((e) => rounds.push({
       kind: "choice", instruction: "Read. Then tap the right answer.",
-      prompt: e.prompt, options: e.options, answer: e.answer, why: e.explanation, targetText: e.answer,
+      prompt: e.prompt, options: uniqueOptions(e.options, e.answer), answer: e.answer, why: e.explanation, targetText: e.answer,
     }));
   }
   while (rounds.length < 21 && lines.length) {
     const d = pick(lines, 1, seed + rounds.length)[0];
-    const wrong = pick(lines.filter((x: any) => x.target !== d.target), 3, seed + rounds.length).map((x: any) => x.target);
+    const wrong = pickUniqueOptions(seeded(lines.filter((x: any) => normOption(x.target) !== normOption(d.target)), seed + rounds.length).map((x: any) => x.target), 3, d.target);
     if (wrong.length < 3) break;
     rounds.push({ kind: "choice", instruction: "How does Pip say this? Tap the right sentence.",
       prompt: ` “${d.english}”`, english: d.english, targetText: d.target,
@@ -579,9 +610,9 @@ export function bossActivityFor(lang: LangCode, slug: string, attempt = 0): Acti
     .filter((e: any) => e.options?.length && e.answer && e.options.includes(e.answer)));
   const rounds: Round[] = [];
   const wrongEnglish = (w: any, n: number, sd: number) =>
-    pick(pool.filter((x) => x.slug !== w.slug), n, sd).map((x) => x.english);
+    pickUniqueOptions(seeded(pool.filter((x) => x.slug !== w.slug), sd).map((x) => x.english), n, w.english);
   const wrongWords = (w: any, n: number, sd: number) =>
-    pick(pool.filter((x) => x.slug !== w.slug), n, sd).map((x) => x.word);
+    pickUniqueOptions(seeded(pool.filter((x) => x.slug !== w.slug), sd).map((x) => x.word), n, w.word);
   const nListen = Math.round(total * 0.25), nChoice = Math.round(total * 0.3),
     nOrder = Math.round(total * 0.2), nType = Math.round(total * 0.15);
   pick(pool, nListen, seed + 1).forEach((w, i) => rounds.push({
@@ -618,11 +649,11 @@ export function bossActivityFor(lang: LangCode, slug: string, attempt = 0): Acti
   if (exercises.length) pick(exercises, Math.min(4, exercises.length), seed + 5)
     .forEach((e) => rounds.push({
       kind: "choice", instruction: " Boss: Read. Then tap the right answer.",
-      prompt: e.prompt, options: e.options, answer: e.answer, why: e.explanation, targetText: e.answer }));
+      prompt: e.prompt, options: uniqueOptions(e.options, e.answer), answer: e.answer, why: e.explanation, targetText: e.answer }));
   let ti = 0;
   while (rounds.length < total && cleanLines.length) {
     const d = pick(cleanLines, 1, seed + 50 + ti)[0]; ti += 1;
-    const wrong = pick(cleanLines.filter((x) => x.target !== d.target), 3, seed + 50 + ti).map((x) => x.target);
+    const wrong = pickUniqueOptions(seeded(cleanLines.filter((x) => normOption(x.target) !== normOption(d.target)), seed + 50 + ti).map((x) => x.target), 3, d.target);
     if (wrong.length < 3) break;
     rounds.push({ kind: "choice", instruction: " Boss: How does Pip say this?",
       prompt: ` “${d.english}”`, english: d.english, targetText: d.target,

@@ -15,6 +15,7 @@ import curriculumA2De from "@/data/curriculum-a2-de.json";
 import curriculumA2Fr from "@/data/curriculum-a2-fr.json";
 import curriculumB1De from "@/data/curriculum-b1-de.json";
 import curriculumB1Fr from "@/data/curriculum-b1-fr.json";
+import { normOption, pickUniqueOptions, uniqueOptions } from "./options";
 import germanPlurals from "@/data/german-plurals.json";
 import germanPluralsB1 from "@/data/german-plurals-b1.json";
 import germanB2Extra from "@/data/german-vocabulary-b2-extra.json";
@@ -131,8 +132,8 @@ function rotated<T>(arr: T[], start: number, take: number): T[] {
   return Array.from({ length: Math.min(take, arr.length) }, (_, i) => arr[(start + i) % arr.length]);
 }
 function meaningQuestion(lines: any[], focus: any, seed: number) {
-  const others = lines.filter((l) => l !== focus && l.english && l.english !== focus.english);
-  const distractors = rotated(others, seed, 2).map((l) => l.english);
+  const others = lines.filter((l) => l !== focus && l.english && normOption(l.english) !== normOption(focus.english));
+  const distractors = pickUniqueOptions(rotated(others, seed, others.length).map((l) => l.english), 2, focus.english);
   const options = [...distractors];
   options.splice(seed % (options.length + 1), 0, focus.english);
   return {
@@ -149,7 +150,7 @@ export function buildRoleTask(lang: LangCode, u: any, ui: number, ri: number): R
   const typeEx = exercises.filter((e) => !e.options || e.type === "fill" || e.type === "order");
   const exQuestion = (pool: any[], offset: number, typeIt = false) => {
     const e = pool.length ? pool[(ui + offset) % pool.length] : null;
-    return e ? { prompt: e.prompt, options: typeIt ? undefined : e.options,
+    return e ? { prompt: e.prompt, options: typeIt || !e.options ? undefined : e.type === "order" ? e.options : uniqueOptions(e.options, String(e.answer)),
       answer: String(e.answer), explanation: e.explanation, typeIt } : undefined;
   };
   switch (ri) {
@@ -335,7 +336,11 @@ export function serialLessons(lang: LangCode) {
         unit: `Unit ${ui + 1} · ${u.title}`, order: 100 + ui * 20 + ri, role,
         unitNumber: ui + 1, unitTitle: u.title, unitIndex: ui,
         title: `${u.title} — ${role}`, canDo: u.canDo, story: u.story, mission: u.mission,
-        grammar: u.grammar, dialogue: u.dialogue, exercises: u.exercises ?? [],
+        grammar: u.grammar, dialogue: u.dialogue,
+        // Stored exercises can carry a duplicated option; show each once.
+        // ("order" exercises are word tiles — repeated words are real.)
+        exercises: (u.exercises ?? []).map((e: any) => e.options && e.type !== "order"
+          ? { ...e, options: uniqueOptions(e.options, String(e.answer)) } : e),
         vocabThemes: u.vocabThemes ?? [], subtitle: sub, kind: "unit", unitSlug: u.slug,
         roleIndex: ri + 1, task: buildRoleTask(lang, u, ui, ri),
       });
