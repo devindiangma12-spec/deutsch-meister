@@ -1,6 +1,7 @@
 "use client";
 import { Suspense, useCallback, useEffect, useState } from "react";
 import Skeleton from "@/components/Skeleton";
+import EmptyState from "@/components/EmptyState";
 import Icon from "@/components/Icon";
 import { useRouter, useSearchParams } from "next/navigation";
 import { MainLanguagePicker, GuestLanguageChip } from "@/components/LangToggle";
@@ -115,7 +116,7 @@ function ReadingInner() {
           ))}
         </div>
       ) : items.length === 0 ? (
-        <p className="py-10 text-center text-ink/50">Nothing at this level yet — try All levels.</p>
+        <EmptyState icon="book" title="Nothing at this level yet" text="Try All levels, or another tab — jokes, stories and facts are waiting." actionLabel="Show all levels" onAction={() => setLevel("all")} />
       ) : (
         <div className="space-y-4">
           {items.map((it) => (

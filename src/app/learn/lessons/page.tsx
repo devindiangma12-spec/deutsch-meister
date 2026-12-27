@@ -1,6 +1,7 @@
 "use client";
 import { useCallback, useEffect, useMemo, useRef, useState, Suspense } from "react";
 import Skeleton from "@/components/Skeleton";
+import EmptyState from "@/components/EmptyState";
 import Icon from "@/components/Icon";
 import { useRouter, useSearchParams } from "next/navigation";
 import Link from "next/link";
@@ -83,12 +84,16 @@ function LessonsInner() {
   const [lessons, setLessons] = useState<any[]>([]);
   const [nextLesson, setNextLesson] = useState<string | null>(null);
   const [activities, setActivities] = useState<any[]>([]);
+  const [loaded, setLoaded] = useState(false);
   const load = useCallback(async () => {
-    const d = await (await fetch(`/api/lessons?lang=${lang}`)).json();
+    const [d, a] = await Promise.all([
+      fetch(`/api/lessons?lang=${lang}`).then((r) => r.json()),
+      fetch(`/api/activities?lang=${lang}`).then((r) => r.json()).catch(() => ({})),
+    ]);
     setLessons(d.lessons ?? []);
     setNextLesson(d.nextLesson ?? null);
-    const a = await (await fetch(`/api/activities?lang=${lang}`)).json().catch(() => ({}));
     setActivities(a.activities ?? []);
+    setLoaded(true);
   }, [lang]);
   useEffect(() => { if (ready && !needsPick) load(); }, [load, ready, needsPick]);
   // Old Continue links (?lesson=slug) go to the lesson's own page.
@@ -230,6 +235,9 @@ function LessonsInner() {
           <div className="progress"><div style={{ width: `${lessons.length ? Math.round((doneCount / lessons.length) * 100) : 0}%` }} /></div>
         </div>
       </div>
+      {loaded && lessons.length === 0 && (
+        <EmptyState icon="route" title="No lessons loaded" text="Your path could not load. Check your connection and try again." actionLabel="Try again" onAction={load} />
+      )}
       <Link href={`/learn/mock?lang=${lang}`}
         className="card card-hover mb-2 flex items-center gap-4 bg-amber-50 ring-2 ring-amber-200">
         <span className="text-4xl" aria-hidden="true"><Icon name="trophy" /> </span>

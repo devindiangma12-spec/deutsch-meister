@@ -25,9 +25,11 @@ function ActivityInner() {
   const [cleared, setCleared] = useState(false);
 
   const load = useCallback(async () => {
-    const a = await (await fetch(`/api/activities?lang=${actLang}`)).json().catch(() => ({}));
+    const [a, d] = await Promise.all([
+      fetch(`/api/activities?lang=${actLang}`).then((r) => r.json()).catch(() => ({})),
+      fetch(`/api/lessons?lang=${actLang}`).then((r) => r.json()).catch(() => ({})),
+    ]);
     setActivity((a.activities ?? []).find((x: any) => x.id === id) ?? null);
-    const d = await (await fetch(`/api/lessons?lang=${actLang}`)).json().catch(() => ({}));
     setLessons(d.lessons ?? []);
   }, [id, actLang]);
   useEffect(() => { if (ready && !needsPick) load(); }, [load, ready, needsPick]);

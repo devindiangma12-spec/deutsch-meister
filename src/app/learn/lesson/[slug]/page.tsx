@@ -32,9 +32,11 @@ function LessonInner() {
   const [gateMsg, setGateMsg] = useState("");
 
   const load = useCallback(async () => {
-    const d = await (await fetch(`/api/lessons?lang=${slugLang}`)).json();
+    const [d, a] = await Promise.all([
+      fetch(`/api/lessons?lang=${slugLang}`).then((r) => r.json()),
+      fetch(`/api/activities?lang=${slugLang}&lesson=${encodeURIComponent(slug)}`).then((r) => r.json()).catch(() => ({})),
+    ]);
     setLessons(d.lessons ?? []);
-    const a = await (await fetch(`/api/activities?lang=${slugLang}&lesson=${encodeURIComponent(slug)}`)).json().catch(() => ({}));
     setActivity(a.activity ?? null);
   }, [slug, slugLang]);
   useEffect(() => { if (ready && !needsPick) load(); }, [load, ready, needsPick]);
