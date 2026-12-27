@@ -41,7 +41,8 @@ html.dark {
 }
 body {
   @apply bg-paper font-sans text-ink antialiased;
-  overflow-x: clip; /* winding path nodes never cause sideways scroll on phones */
+  overflow-x: clip;
+  scrollbar-gutter: stable; /* winding path nodes never cause sideways scroll on phones */
   /* Clean white + light-blue app canvas (Duolingo-style): soft sky glows
      in the corners, one gentle red accent, and a barely-there dot grid
      so white cards still read as cards. Kept very pale for readability
@@ -520,3 +521,8 @@ html.dark .border-black\/\[0\.06\] { border-color: rgb(var(--c-ink) / 0.1); }
    white label must flip dark to stay readable. */
 html.dark .bg-ink { background-color: #e2e8f0; }
 html.dark .bg-ink.text-white { color: #0f1720; }
+
+/* Smooth page transition (template.tsx remounts per route) */
+@keyframes page-in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+.page-in { animation: page-in .22s ease-out both; }
+@media (prefers-reduced-motion: reduce) { .page-in { animation: none; } }

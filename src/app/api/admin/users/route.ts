@@ -10,7 +10,7 @@ export const dynamic = "force-dynamic";
  * get 403 and no data. The payload never contains password hashes or
  * session data (explicit field selection in adminData()).
  */
-export async function GET() {
+export async function GET(req: Request) {
   const admin = await requireAdmin();
   if (!admin) {
     return NextResponse.json(
@@ -19,5 +19,13 @@ export async function GET() {
     );
   }
   const data = await adminData();
-  return NextResponse.json(data, { headers: { "Cache-Control": "no-store" } });
+  const url = new URL(req.url);
+  const limit = Math.min(500, Math.max(1, Number(url.searchParams.get("limit")) || 200));
+  const page = Math.max(1, Number(url.searchParams.get("page")) || 1);
+  const total = data.users.length;
+  const users = data.users.slice((page - 1) * limit, page * limit);
+  return NextResponse.json(
+    { ...data, users, pagination: { page, limit, total, pages: Math.ceil(total / limit) } },
+    { headers: { "Cache-Control": "no-store" } },
+  );
 }

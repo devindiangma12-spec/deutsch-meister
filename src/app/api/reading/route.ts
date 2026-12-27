@@ -23,5 +23,5 @@ export async function GET(req: Request) {
   let items = [...(((reading as any)[lang] ?? []) as any[]), ...extra.flatMap((r: any) => (r[lang] ?? []) as any[])];
   if (type) items = items.filter((i) => i.type === type);
   if (level) items = items.filter((i) => i.level === level);
-  return NextResponse.json({ lang, items });
+  return NextResponse.json({ lang, items }, { headers: { "Cache-Control": "private, max-age=3600" } });
 }

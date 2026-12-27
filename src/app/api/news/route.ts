@@ -8,5 +8,5 @@ export async function GET(req: Request) {
   const user = await currentUser();
   if (!user) return NextResponse.json({ error: "Login required." }, { status: 401 });
   const lang: LangCode = new URL(req.url).searchParams.get("lang") === "fr" ? "fr" : "de";
-  return NextResponse.json(await getNews(lang));
+  return NextResponse.json(await getNews(lang), { headers: { "Cache-Control": "private, max-age=900" } });
 }

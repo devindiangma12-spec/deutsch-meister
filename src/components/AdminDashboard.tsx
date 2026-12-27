@@ -1,5 +1,5 @@
 "use client";
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import Icon from "@/components/Icon";
 import type { AdminData, AdminUserRow } from "@/lib/admin";
 
@@ -35,11 +35,16 @@ function unitLabel(r: AdminUserRow): string {
 
 export default function AdminDashboard({ data }: { data: AdminData }) {
   const [query, setQuery] = useState("");
+  const [debouncedQuery, setDebouncedQuery] = useState("");
+  useEffect(() => {
+    const id = setTimeout(() => setDebouncedQuery(query), 250);
+    return () => clearTimeout(id);
+  }, [query]);
   const [sort, setSort] = useState<SortKey>("joined");
   const s = data.stats;
 
   const users = useMemo(() => {
-    const q = query.trim().toLowerCase();
+    const q = debouncedQuery.trim().toLowerCase();
     const filtered = q
       ? data.users.filter(
           (u) => u.name.toLowerCase().includes(q) || u.email.toLowerCase().includes(q),
@@ -53,7 +58,7 @@ export default function AdminDashboard({ data }: { data: AdminData }) {
       name: (a, b) => a.name.localeCompare(b.name),
     };
     return filtered.sort(by[sort]);
-  }, [data.users, query, sort]);
+  }, [data.users, debouncedQuery, sort]);
 
   const tiles = [
     { icon: "users", num: s.totalUsers, label: "Total users", sub: `${s.active7d} active in 7 days` },

@@ -3,6 +3,7 @@ import { connectDb, QuizResult, Mistake, LessonProgress, awardXp } from "@/lib/d
 import { currentUser } from "@/lib/auth";
 import { cardsFor, curriculumFor, reachedPool, FINISH_FIRST_LESSON, type LangCode } from "@/lib/content";
 import { pickUniqueOptions, uniqueOptions } from "@/lib/options";
+import { rateLimit, tooMany } from "@/lib/ratelimit";
 
 /**
  * Mixed exercise quiz (research exercise catalogue): vocab MCQ, native-choice
@@ -67,6 +68,7 @@ export async function GET(req: Request) {
 
 export async function POST(req: Request) {
   const user = await currentUser();
+  if (user && !rateLimit(`quiz:${user.id}`, 60, 60 * 60_000)) return tooMany();
   if (!user) return NextResponse.json({ error: "Login required." }, { status: 401 });
   const { answers, language } = await req.json().catch(() => ({}));
   if (!Array.isArray(answers) || !answers.length) {
