@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
 import { connectDb, User } from "@/lib/db";
-import { currentUser } from "@/lib/auth";
+import { currentUserDb, refreshSessionClaims } from "@/lib/auth";
 import { isLanguageChoice, chosenLangs } from "@/lib/choice";
 
 /**
@@ -11,7 +11,7 @@ import { isLanguageChoice, chosenLangs } from "@/lib/choice";
  * back continues exactly where it left off.
  */
 export async function POST(req: Request) {
-  const user = await currentUser();
+  const user = await currentUserDb(); // sensitive: verify in DB
   if (!user) return NextResponse.json({ error: "Login required." }, { status: 401 });
   const { choice } = await req.json().catch(() => ({}));
   if (!isLanguageChoice(choice)) {
@@ -22,5 +22,6 @@ export async function POST(req: Request) {
     { _id: user.id },
     { languageChoice: choice, targetLang: choice },
   );
+  await refreshSessionClaims(user, { languageChoice: choice }); // claims never stale
   return NextResponse.json({ ok: true, languageChoice: choice, chosenLangs: chosenLangs(choice) });
 }

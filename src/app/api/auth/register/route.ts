@@ -12,7 +12,7 @@ export async function POST(req: Request) {
     return NextResponse.json({ error: "Account already exists. Please log in." }, { status: 409 });
   }
   const user = await User.create({ name: name.trim(), email: email.toLowerCase(), passwordHash: hashPassword(password) });
-  await createSession(String(user._id));
+  await createSession({ id: String(user._id), name: user.name, email: user.email, languageChoice: null });
   // languageChoice starts null → the app asks for the one main language next.
   return NextResponse.json({ ok: true, user: { id: String(user._id), name: user.name, email: user.email, languageChoice: null } });
 }
