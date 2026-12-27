@@ -2,7 +2,7 @@ import { NextResponse } from "next/server";
 import { currentUser } from "@/lib/auth";
 import { serialLessons, type LangCode } from "@/lib/content";
 import { connectDb, LessonProgress } from "@/lib/db";
-import { asCefr, tutorSystemPrompt, summaryPrompt, type SpeakingFocus } from "@/lib/speaking";
+import { asCefr, tutorSystemPrompt, summaryPrompt, sanitizeLearnerVoice, sanitizeReply, sanitizeSummaryItems, type SpeakingFocus } from "@/lib/speaking";
 import { AI_KEY, AI_PRIMARY_MODEL, askAiJson } from "@/lib/ai";
 
 /**
@@ -87,10 +87,13 @@ export async function POST(req: Request) {
         { role: "user", content: histMsgs.map((m: { role: string; content: string }) => `${m.role === "user" ? "Learner" : "Tutor"}: ${m.content}`).join("\n") },
       ]);
       const list = (v: any) => (Array.isArray(v) ? v.slice(0, 5).map((s: any) => String(s).slice(0, 250)) : []);
+      const learnerText = histMsgs.filter((m: any) => m.role === "user").map((m: any) => m.content).join(" ");
+      const tutorText = histMsgs.filter((m: any) => m.role !== "user").map((m: any) => m.content).join(" ");
       return NextResponse.json({
         ai: true,
         summary: {
-          mistakes: list(parsed.mistakes), chunks: list(parsed.chunks),
+          mistakes: sanitizeSummaryItems(lang, learnerText, tutorText, list(parsed.mistakes)),
+          chunks: sanitizeSummaryItems(lang, learnerText, tutorText, list(parsed.chunks)),
           canDo: String(parsed.canDo || (lang === "de" ? `Du kannst auf ${level}-Niveau ein Gespräch führen.` : `Tu peux tenir une conversation au niveau ${level}.`)).slice(0, 300),
           nextStep: String(parsed.nextStep || (lang === "de" ? "Noch einmal, ein bisschen schneller." : "Encore une fois, un peu plus vite.")).slice(0, 300),
         },
@@ -104,13 +107,22 @@ export async function POST(req: Request) {
       { role: "user", content: message },
     ]);
     const str = (v: any, n = 1000) => String(v || "").slice(0, n);
+    // Place-assumption filter: chunk/suggestions are the learner's voice —
+    // Berlin/Deutschland (Paris/Lyon) never appears there unless the
+    // learner said it. Reply sentences assuming they live there are
+    // neutralised. Shadowing: interpreted is the learner's repeat, never
+    // the tutor's next shadow sentence.
+    const learnerText = [...histMsgs.filter((m: any) => m.role === "user").map((m: any) => m.content), message].join(" ");
+    const rawSuggestions = Array.isArray(parsed.suggestions) ? parsed.suggestions.slice(0, 3).map((s: any) => String(s).slice(0, 200)) : [];
+    const clean = sanitizeLearnerVoice(lang, learnerText, str(parsed.chunk, 250), rawSuggestions);
     return NextResponse.json({
       ai: true,
-      reply: str(parsed.reply),
-      interpreted: str(parsed.interpreted, 500), correction: str(parsed.correction, 500),
-      pronunciation: str(parsed.pronunciation, 300), chunk: str(parsed.chunk, 250),
+      reply: sanitizeReply(lang, learnerText, str(parsed.reply)),
+      interpreted: focus === "shadowing" ? message : str(parsed.interpreted, 500),
+      correction: str(parsed.correction, 500),
+      pronunciation: str(parsed.pronunciation, 300), chunk: clean.chunk,
       shadow: str(parsed.shadow, 300),
-      suggestions: Array.isArray(parsed.suggestions) ? parsed.suggestions.slice(0, 3).map((s: any) => String(s).slice(0, 200)) : [],
+      suggestions: clean.suggestions,
     });
   } catch (e: any) {
     if (e?.status) return NextResponse.json({ ai: true, error: `AI provider error (${e.status}). Try again in a moment.`, detail: e.detail }, { status: 502 });

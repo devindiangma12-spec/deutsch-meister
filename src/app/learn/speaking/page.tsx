@@ -43,17 +43,17 @@ const TTS_RATE: Record<CefrLevel, number> = { A1: 0.8, A2: 0.88, B1: 0.95, B2: 1
  *  level-appropriate, taught-style sentences; rotated each round. */
 const SHADOW_OPENERS: Record<string, Record<CefrLevel, string[]>> = {
   de: {
-    A1: ["Ich heiße Dev und ich komme aus Nepal.", "Ich wohne in Indien und lerne Deutsch.", "Heute ist ein guter Tag."],
+    A1: ["Ich lerne Deutsch und spreche jeden Tag ein bisschen.", "Heute übe ich laut und langsam.", "Heute ist ein guter Tag."],
     A2: ["Gestern habe ich mit meinen Freunden Fußball gespielt.", "Am Wochenende möchte ich meine Familie anrufen.", "Ich fahre jeden Tag mit dem Bus zur Uni."],
-    B1: ["Ich lerne Deutsch, weil ich später in Deutschland arbeiten möchte.", "Obwohl es regnet, gehen wir heute spazieren.", "Kannst du mir bitte sagen, wo der Bahnhof ist?"],
+    B1: ["Ich lerne Deutsch, weil ich später gut sprechen möchte.", "Obwohl es regnet, gehen wir heute spazieren.", "Kannst du mir bitte sagen, wo der Bahnhof ist?"],
     B2: ["Meiner Meinung nach ist regelmäßiges Üben wichtiger als Talent.", "Wenn ich mehr Zeit hätte, würde ich jeden Tag sprechen üben.", "Das hängt ganz davon ab, wie viel man täglich übt."],
     C1: ["Je genauer man hinhört, desto mehr Nuancen fallen einem auf.", "Es kommt nicht nur darauf an, was man sagt, sondern wie man es sagt.", "Ehrlich gesagt hätte ich damit überhaupt nicht gerechnet."],
     C2: ["Zwischen den Zeilen schwingt da noch eine ganze Menge unausgesprochener Ironie mit.", "Das ist so eine Sache, über die man trefflich streiten kann.", "Man muss schon genau hinhören, um die feinen Unterschiede zu bemerken."],
   },
   fr: {
-    A1: ["Je m'appelle Dev et je viens du Népal.", "J'habite en Inde et j'apprends le français.", "Aujourd'hui, c'est une belle journée."],
+    A1: ["J'apprends le français et je parle un peu tous les jours.", "Aujourd'hui, je pratique à voix haute.", "Aujourd'hui, c'est une belle journée."],
     A2: ["Hier, j'ai joué au foot avec mes amis.", "Ce week-end, je voudrais appeler ma famille.", "Je vais à l'université en bus tous les jours."],
-    B1: ["J'apprends le français parce que je veux travailler en France plus tard.", "Bien qu'il pleuve, on va se promener aujourd'hui.", "Tu peux me dire où se trouve la gare, s'il te plaît ?"],
+    B1: ["J'apprends le français parce que je veux bien parler plus tard.", "Bien qu'il pleuve, on va se promener aujourd'hui.", "Tu peux me dire où se trouve la gare, s'il te plaît ?"],
     B2: ["À mon avis, pratiquer régulièrement compte plus que le talent.", "Si j'avais plus de temps, je parlerais français tous les jours.", "Ça dépend vraiment de la pratique quotidienne."],
     C1: ["Plus on écoute attentivement, plus on remarque les nuances.", "Ce n'est pas seulement ce qu'on dit, c'est la manière de le dire.", "Franchement, je ne m'y attendais pas du tout."],
     C2: ["Entre les lignes, il y a toute une ironie qui ne dit pas son nom.", "C'est le genre de sujet sur lequel on peut débattre longuement.", "Il faut tendre l'oreille pour saisir les différences les plus fines."],
@@ -64,12 +64,22 @@ function shadowOpener(lang: string, level: CefrLevel, idx: number) {
   return list[idx % list.length];
 }
 /** Local summary fallback — target language only (no-English rule). */
+function cleanSummaryList(items: string[]): string[] {
+  const seen = new Set<string>();
+  return items.filter((x) => {
+    const sides = x.split(/\s*(?:→|->|–|—|-)\s*/).map((y) => norm(y)).filter(Boolean);
+    if (sides.length >= 2 && sides[0] === sides[1]) return false;
+    const n = norm(x);
+    if (!n || seen.has(n)) return false;
+    seen.add(n); return true;
+  }).slice(0, 5);
+}
 function localSummary(lang: string, level: CefrLevel, corrections: string[], chunks: string[]): Summary {
   return lang === "de"
-    ? { mistakes: corrections.slice(0, 5), chunks: chunks.slice(0, 5),
+    ? { mistakes: cleanSummaryList(corrections), chunks: cleanSummaryList(chunks),
         canDo: `Du kannst auf ${level}-Niveau ein Gespräch führen.`,
         nextStep: "Noch einmal, ein bisschen schneller." }
-    : { mistakes: corrections.slice(0, 5), chunks: chunks.slice(0, 5),
+    : { mistakes: cleanSummaryList(corrections), chunks: cleanSummaryList(chunks),
         canDo: `Tu peux tenir une conversation au niveau ${level}.`,
         nextStep: "Encore une fois, un peu plus vite." };
 }
@@ -136,8 +146,14 @@ function SpeakingInner() {
     thinking: "Pip is thinking…", speaking: "Pip is speaking…", tapPip: "Tap Pip ",
     suggestions: "You can say:",
     endSession: " Finish — summary (+15 XP)", again: "Practice again",
-    summary: " Summary · +15 XP", canNow: "You can now:", fix: "Say it better:",
-    newChunks: "New phrases:", next: "Next step:", shadow: " Repeat after me:",
+    // Summary card headings in the TARGET language (no-English speaking rule).
+    summary: lang === "de" ? "Zusammenfassung" : "Résumé",
+    canNow: lang === "de" ? "Du kannst jetzt:" : "Tu peux maintenant :",
+    fix: lang === "de" ? "Sag es besser:" : "Dis-le mieux :",
+    newChunks: lang === "de" ? "Neue Sätze:" : "Nouvelles phrases :",
+    next: lang === "de" ? "Nächster Schritt:" : "Prochaine étape :",
+    lastSession: lang === "de" ? "Letzte Sitzung" : "Dernière session",
+    shadow: lang === "de" ? " Sprich mir nach:" : " Répète après moi :",
     focus: { fluency: " Fluency", accuracy: " Accuracy", shadowing: " Shadowing" } as Record<SpeakingFocus, string>,
     aiLive: "AI tutor live.",
     aiOff: "Course tutor active.",
@@ -356,7 +372,13 @@ function SpeakingInner() {
         setMsgs((m) => [...m, { from: "tip", text: T.errAi }]);
         return;
       }
-      if (d.interpreted && norm(d.interpreted) !== norm(text)) {
+      // Shadowing: "understood as" is the learner's own repeat, never the
+      // tutor's next shadow sentence (live-test misattribution).
+      if (shadowTarget) {
+        if (norm(text) !== norm(shadowTarget)) {
+          setMsgs((m) => m.map((x, i) => (i === m.length - 1 && x.from === "you" ? { ...x, interpreted: text } : x)));
+        }
+      } else if (d.interpreted && norm(d.interpreted) !== norm(text)) {
         setMsgs((m) => m.map((x, i) => (i === m.length - 1 && x.from === "you" ? { ...x, interpreted: d.interpreted } : x)));
       }
       if (d.correction) { setCorrections((c) => [...c, d.correction]); setCorrection(d.correction); }
@@ -667,7 +689,7 @@ function SpeakingInner() {
 
         {summary && (
           <div className="mx-auto mt-4 max-w-md rounded-2xl bg-emerald-50 px-4 py-3 text-left text-sm text-emerald-900">
-            <p className="font-bold"> Summary · +{xpEarned ?? 15} XP</p>
+            <p className="font-bold">{T.summary} · +{xpEarned ?? 15} XP</p>
             <p className="mt-1"><strong>{T.canNow}</strong> <span className="gloss">{summary.canDo}</span></p>
             {summary.mistakes.length > 0 && <><p className="mt-2 font-semibold">{T.fix}</p><ul className="list-disc pl-5">{summary.mistakes.map((x, i) => <li key={i} className="target">{x}</li>)}</ul></>}
             {summary.chunks.length > 0 && <><p className="mt-2 font-semibold">{T.newChunks}</p><ul className="list-disc pl-5">{summary.chunks.map((x, i) => <li key={i} className="target">{x}</li>)}</ul></>}
@@ -753,7 +775,7 @@ function SpeakingInner() {
 
       {lastSession && (lastSession.canDo || lastSession.nextStep) && (
         <div className="mt-4 rounded-3xl border border-ink/10 bg-white px-5 py-3 text-sm">
-          <p className="section-title text-sm text-ink/60">Last session{lastSession.createdAt ? ` · ${new Date(lastSession.createdAt).toLocaleDateString()}` : ""}</p>
+          <p className="section-title text-sm text-ink/60">{T.lastSession}{lastSession.createdAt ? ` · ${new Date(lastSession.createdAt).toLocaleDateString()}` : ""}</p>
           {lastSession.canDo && <p className="target mt-1">{lastSession.canDo}</p>}
           {lastSession.nextStep && <p className="target mt-0.5 text-ink/60">{lastSession.nextStep}</p>}
         </div>

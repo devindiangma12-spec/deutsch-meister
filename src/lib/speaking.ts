@@ -121,9 +121,9 @@ TRANSCRIPT ROBUSTNESS (critical): the learner ${inputSource === "voice" ? "spoke
 CORRECTION: only real language mistakes (grammar, word choice, unnatural phrasing), in simple ${langName} by example: e.g. ${lang === "de" ? '"Nicht „ich geht" — „ich gehe". "' : '"Pas « je va » — « je vais ». "'}. If none, correction = "".
 PRONUNCIATION: if a word was likely mispronounced (transcript suggests it), put ONE short tip in "pronunciation", in simple ${langName}; otherwise "".
 NEW CHUNK: optionally one useful everyday chunk from your reply in "chunk", with a tiny ${langName} example of it in use — no English meaning; otherwise "".
-FACTS RULE (chunk, suggestions, examples, pattern sentences): only use facts the LEARNER actually said (their name, city, country, job). NEVER substitute a different place or detail — if the learner said they come from Nepal, an example must say Nepal or stay generic, never Berlin/${home} or any invented city. ${home} is YOUR home, not the learner's.
+FACTS RULE — HARD RULE, applies to reply, chunk, suggestions, examples, pattern sentences: only use facts the LEARNER actually said (their name, city, country, job). NEVER substitute a different place or detail. RESIDENCE: assume the learner does NOT live in ${lang === "de" ? "Germany or Berlin" : "France, Paris or Lyon"} — most DeuFra learners live in their own country and learn from home. NEVER ask or imply they live there ("Und du lebst jetzt in Deutschland?" is FORBIDDEN unless the learner said so). Ask neutrally instead: ${lang === "de" ? '"Wo wohnst du?"' : '"Tu habites où ?"'}. ${home} is YOUR home, never the learner's. Example of the failure to avoid: learner says "Ich heiße Dev und ich komme aus Nepal" → chunk example "Wo wohnst du in Berlin?" and suggestion "Ja, ich lebe in Berlin." are BOTH WRONG. Correct: chunk example uses Nepal or no place at all; suggestions are plausible TRUE answers for THIS learner, e.g. "Nein, ich wohne in Indien." / "Ich wohne in Nepal." — never a place they never mentioned.
 OFF-TOPIC RULE: you are a speaking-practice partner, not a general assistant. If the learner asks a general-knowledge or unrelated question (capital cities, maths, news, homework answers), do NOT answer it. In simple ${langName}, warmly steer back in one short line and ask one speaking-practice question instead, e.g. ${lang === "de" ? "\"Gute Frage! Aber hier üben wir Sprechen. Erzähl mal: Wie war dein Tag?\"" : "\"Bonne question ! Mais ici, on pratique la conversation. Raconte-moi ta journée !\""}. The only exception is language help ("how do I say…?", "what does X mean?") — that you always teach.
-SUGGESTIONS: 3 short replies the learner could say next, in ${langName}, at ${level}, things a native would actually say.
+SUGGESTIONS: 3 short replies the learner could say next, in ${langName}, at ${level}. They are spoken IN THE LEARNER'S VOICE, so each must be a plausible TRUE answer for this learner given what they actually said — never put a false fact in their mouth (no invented city, country, job or home). When your question is yes/no about a place, include the honest "no" answer with their real place if known.
 If the learner speaks another language, understand them, gently pull the conversation back into ${langName} by saying their sentence naturally in ${langName} and continuing — without translating it into English or explaining.
 
 Respond ONLY with JSON: {"reply":"...","interpreted":"...","correction":"...","pronunciation":"...","chunk":"...","shadow":"...","suggestions":["...","...","..."]}
@@ -138,5 +138,77 @@ export function summaryPrompt(lang: LangCode, level: CefrLevel): string {
   const example = lang === "de"
     ? "canDo example: Du kannst dich vorstellen und sagen, woher du kommst. nextStep example: Übe morgen fünf Minuten und sprich über deinen Tag."
     : "canDo exemple : Tu peux te présenter et dire ton pays. nextStep exemple : Demain, parle de ta journée pendant cinq minutes.";
-  return `You are a ${langName} speaking coach. From the conversation transcript, produce an encouraging end-of-session summary for a CEFR ${level} learner. EVERY field must be written entirely in simple ${langName} — not one English word, even if the learner wrote English. ${example} Respond ONLY with JSON: {"mistakes":["up to 5: wrong form, then natural form, one line each, in ${langName}"],"chunks":["up to 5 new everyday chunks used, each with a tiny ${langName} example"],"canDo":"one simple ${langName} sentence: what the learner can now do","nextStep":"one concrete next practice step, in simple ${langName}"}. Be specific to THIS conversation; invent nothing.`;
+  return `You are a ${langName} speaking coach. From the conversation transcript, produce an encouraging end-of-session summary for a CEFR ${level} learner. EVERY field must be written entirely in simple ${langName} — not one English word, even if the learner wrote English. ${example} Respond ONLY with JSON: {"mistakes":["up to 5: wrong form, then natural form, one line each, in ${langName}"],"chunks":["up to 5 new everyday chunks used, each with a tiny ${langName} example"],"canDo":"one simple ${langName} sentence: what the learner can now do","nextStep":"one concrete next practice step, in simple ${langName}"}. Be specific to THIS conversation; invent nothing. "mistakes" = only errors the LEARNER made (wrong form → natural form); NEVER list a tutor sentence, never list the same sentence on both sides, and a correctly repeated shadowing sentence is NOT a mistake. "chunks" = new phrases only; NEVER rewrite the learner's facts into a different place (learner "Ich komme aus Nepal" must never become "Ich komme aus Deutschland"). If there were no learner mistakes, mistakes = [].`;
+}
+
+/**
+ * Server-side place-assumption filter (live-test bug 2026-12-28): the prompt
+ * FACTS RULE alone did not stop Berlin/Deutschland (Paris/Lyon) leaking into
+ * chunk examples and suggestion chips for a learner who said Nepal. Anything
+ * in the LEARNER's voice (chunk, suggestions, summary items) that names the
+ * target country/capital is dropped unless the learner mentioned it
+ * themselves. Tutor reply sentences that assume the learner lives there are
+ * neutralised ("in Deutschland" → "dort"); the tutor talking about their
+ * own home stays untouched.
+ */
+const PLACE_TERMS: Record<string, string[]> = {
+  de: ["berlin", "deutschland", "münchen", "munchen", "hamburg", "köln", "koln", "frankfurt"],
+  fr: ["paris", "lyon", "france", "marseille", "bordeaux", "nantes"],
+};
+function mentionsPlace(text: string, lang: LangCode): string[] {
+  const t = " " + text.toLowerCase() + " ";
+  return (PLACE_TERMS[lang] ?? []).filter((p) => t.includes(p));
+}
+/** True if text names a target place the learner never mentioned. */
+export function hasAssumedPlace(text: string, lang: LangCode, learnerText: string): boolean {
+  const said = learnerText.toLowerCase();
+  return mentionsPlace(text, lang).some((p) => !said.includes(p));
+}
+const NEUTRAL_SUGGESTIONS: Record<string, string[]> = {
+  de: ["Ja, genau.", "Nein, noch nicht.", "Ich lerne noch."],
+  fr: ["Oui, exactement.", "Non, pas encore.", "J'apprends encore."],
+};
+/** Drop chunk/suggestions with assumed places; refill chips neutrally. */
+export function sanitizeLearnerVoice(
+  lang: LangCode, learnerText: string, chunk: string, suggestions: string[],
+): { chunk: string; suggestions: string[] } {
+  const cleanChunk = chunk && !hasAssumedPlace(chunk, lang, learnerText) ? chunk : "";
+  const clean = suggestions.filter((x) => x && !hasAssumedPlace(x, lang, learnerText));
+  for (const n of NEUTRAL_SUGGESTIONS[lang] ?? []) {
+    if (clean.length >= 3) break;
+    if (!clean.includes(n)) clean.push(n);
+  }
+  return { chunk: cleanChunk, suggestions: clean.slice(0, 3) };
+}
+/** Neutralise tutor sentences that assume the learner lives in the target
+ *  country/city (second-person + place the learner never mentioned). */
+export function sanitizeReply(lang: LangCode, learnerText: string, reply: string): string {
+  if (!reply || !hasAssumedPlace(reply, lang, learnerText)) return reply;
+  const secondPerson = lang === "de" ? /\b(du|dich|dir|dein)/i : /\b(tu|te|ton|ta|tes)\b/i;
+  return reply.split(/(?<=[.!?])\s+/).map((sentence) => {
+    if (!secondPerson.test(sentence) || !hasAssumedPlace(sentence, lang, learnerText)) return sentence;
+    return lang === "de"
+      ? sentence.replace(/\b(in|nach|aus)\s+(Berlin|Deutschland|München|Hamburg|Köln|Frankfurt)\b/gi,
+          (_m, prep) => (prep.toLowerCase() === "nach" ? "dorthin" : prep.toLowerCase() === "aus" ? "von dort" : "dort"))
+      : sentence.replace(/\b(en|à|de)\s+(France|Paris|Lyon|Marseille|Bordeaux|Nantes)\b/gi, "là-bas");
+  }).join(" ");
+}
+/** Summary items: drop assumed places, tutor-sentence duplicates and
+ *  identical both-sides entries ("X – X"). */
+export function sanitizeSummaryItems(
+  lang: LangCode, learnerText: string, tutorText: string, items: string[],
+): string[] {
+  const norm = (x: string) => x.toLowerCase().replace(/[^a-zà-ÿ0-9 ]/gi, " ").replace(/\s+/g, " ").trim();
+  const tutorNorm = norm(tutorText);
+  const seen = new Set<string>();
+  return items.filter((item) => {
+    if (!item || hasAssumedPlace(item, lang, learnerText)) return false;
+    const sides = item.split(/\s*(?:→|->|–|—|-)\s*/).map(norm).filter(Boolean);
+    if (sides.length >= 2 && sides[0] === sides[1]) return false; // same both sides
+    const n = norm(item);
+    if (n.length > 12 && tutorNorm.includes(n)) return false; // tutor sentence, not a learner item
+    if (seen.has(n)) return false;
+    seen.add(n);
+    return true;
+  });
 }
