@@ -167,7 +167,7 @@ function SpeakingInner() {
 
   /* ---------- Pip speaks (TTS, German/French voice, mouth animated) ---------- */
   function speak(text: string, after?: () => void) {
-    const clean = (text || "").replace(/[<Icon name="party" /> <Icon name="check" /> <Icon name="thumb" /> <Icon name="bulb" /> <Icon name="pen" /> <Icon name="volume" /> <Icon name="chat" /> <Icon name="mirror" /> <Icon name="fox" /> <Icon name="bot" /> <Icon name="mic" /> <Icon name="lock" /> <Icon name="flag" /> <Icon name="wave" /> ]/gu, "").trim();
+    const clean = (text || "").replace(/[\p{Extended_Pictographic}\uFE0F\u200D]/gu, "").replace(/\s+/g, " ").trim();
     if (!clean) { after?.(); return; }
     // Shared helper: most natural de-DE/fr-FR voice + saved Slow/Normal speed.
     speakText(clean, speechLocale(lang), {
@@ -476,7 +476,7 @@ function SpeakingInner() {
         <span className="mx-1 text-ink/20">|</span>
         {SPEAKING_FOCI.map((f) => (
           <button key={f.id} onClick={() => setFocus(f.id)}
-            className={`chip px-3 py-1.5 text-xs font-bold ${focus === f.id ? "bg-bleu text-white" : "bg-ink/5"}`}>{T.focus[f.id]}</button>
+            className={`chip px-3 py-1.5 text-xs font-bold ${focus === f.id ? "chip-on-blue" : "bg-ink/5"}`}>{T.focus[f.id]}</button>
         ))}
         <span className="ml-auto"><TtsSpeedToggle /></span>
       </div>
