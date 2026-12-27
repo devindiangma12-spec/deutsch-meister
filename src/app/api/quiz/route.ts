@@ -77,25 +77,40 @@ export async function POST(req: Request) {
   await connectDb();
   const lang: LangCode = language === "fr" ? "fr" : "de";
   const cards = new Map(cardsFor(lang).map((c) => [c.slug, c]));
+  const norm = (v: any) => String(v ?? "").trim().toLowerCase();
   let score = 0; const detail = []; const mistakeDocs: any[] = [];
-  for (const a of answers) {
+  // One entry per question id: a duplicate submission can never
+  // inflate the total or double-count a mistake.
+  const seenIds = new Set<string>();
+  const graded = answers.filter((a: any) => {
+    const id = String(a?.id ?? "");
+    if (!id || seenIds.has(id)) return false;
+    seenIds.add(id); return true;
+  }).slice(0, 20);
+  for (const a of graded) {
     let correct = false, expected = a.expected ?? "", prompt = a.prompt ?? a.id;
     if (typeof a.id === "string" && (a.id.startsWith("vocab:") || a.id.startsWith("native:"))) {
       const card = cards.get(a.id.split(":").slice(1).join(":"));
-      expected = a.id.startsWith("vocab:") ? card?.english ?? "" : card?.spoken ?? "";
+      // Early-lesson questions can come from taught example lines
+      // (slug "de:taught:N", see taughtCards) which are NOT in
+      // cardsFor. Those used to grade wrong here even when the
+      // client showed Correct — a 9/10 quiz scored 4/10. When no
+      // card exists, grade against the expected answer the GET
+      // issued with the question; real cards stay server-graded.
+      expected = card ? (a.id.startsWith("vocab:") ? card.english : card.spoken) : (a.expected ?? "");
       prompt = card?.word ?? prompt;
-      correct = !!card && a.choice === expected;
+      correct = !!expected && norm(a.choice) === norm(expected);
       if (!correct && card) mistakeDocs.push({ userId: user.id, slug: card.slug, language: lang, prompt, expected, given: a.choice ?? "" });
     } else {
-      correct = !!a.expected && String(a.choice).trim().toLowerCase() === String(a.expected).trim().toLowerCase();
+      correct = !!a.expected && norm(a.choice) === norm(a.expected);
     }
     if (correct) score++;
     detail.push({ id: a.id, correct, correctAnswer: expected, yourChoice: a.choice });
   }
   await Promise.all([
     mistakeDocs.length ? Mistake.insertMany(mistakeDocs) : Promise.resolve(),
-    QuizResult.create({ userId: user.id, language: lang, score, total: answers.length }),
+    QuizResult.create({ userId: user.id, language: lang, score, total: graded.length }),
     awardXp(user.id, score * 5, lang),
   ]);
-  return NextResponse.json({ score, total: answers.length, detail });
+  return NextResponse.json({ score, total: graded.length, detail });
 }

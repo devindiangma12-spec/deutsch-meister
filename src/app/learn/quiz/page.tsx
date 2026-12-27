@@ -29,6 +29,7 @@ function QuizInner() {
   const [feedback, setFeedback] = useState<{ ok: boolean; your: string } | null>(null);
   const [result, setResult] = useState<any>(null);
   const [busy, setBusy] = useState(false);
+  const submitting = useRef(false);
   const [lockedMsg, setLockedMsg] = useState<string | null>(null);
   const q = questions[idx];
   const scoreSoFar = questions.slice(0, idx).filter(
@@ -39,7 +40,7 @@ function QuizInner() {
   }
 
   async function start() {
-    setBusy(true); setResult(null); setAnswers({}); setIdx(0); setFeedback(null); setTyped("");
+    submitting.current = false; setBusy(true); setResult(null); setAnswers({}); setIdx(0); setFeedback(null); setTyped("");
     const r = await fetch(`/api/quiz?lang=${lang}&count=10`);
     if (r.status === 401) { router.push("/login"); return; }
     const d = await r.json();
@@ -51,7 +52,7 @@ function QuizInner() {
   function answer(choice: string) {
     if (feedback?.ok || !q) return; // wrong: box cleared, retry directly (no Try again button)
     // Score/mistake-repair use the FIRST try; retries are practice.
-    if (answers[q.id] === undefined) setAnswers({ ...answers, [q.id]: choice });
+    setAnswers((prev) => (prev[q.id] === undefined ? { ...prev, [q.id]: choice } : prev));
     const ok = choice.trim().toLowerCase() === String(q.answer).trim().toLowerCase();
     if (!ok) setTyped(""); // clear the answer box on incorrect (Dev, 2026-12-27)
     setFeedback({ ok, your: choice });
@@ -61,6 +62,8 @@ function QuizInner() {
   async function next() {
     setFeedback(null); setTyped("");
     if (idx + 1 < questions.length) { setIdx(idx + 1); return; }
+    if (submitting.current) return; // never submit the same quiz twice
+    submitting.current = true;
     setBusy(true);
     const r = await fetch("/api/quiz", {
       method: "POST", headers: { "Content-Type": "application/json" },
