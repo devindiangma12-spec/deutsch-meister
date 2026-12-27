@@ -231,6 +231,24 @@ function MockInner() {
                           </span>
                         )}
                       </p>
+                      {phase === "result" && (
+                        <div role="status" className={`mb-3 mt-3 rounded-2xl px-4 py-3 ${
+                          score === q.points ? "bg-emerald-100" : score > 0 ? "bg-amber-100" : "bg-red-100"}`}>
+                          {q.kind !== "speaking" && (
+                            <p className="font-bold">
+                              {score === q.points ? " Correct!" : <><Icon name="x" /> Right answer: <span className="target">{q.answer}</span></>}
+                              {answers[q.id] && score !== q.points && <> · You wrote: “{answers[q.id]}”</>}
+                            </p>
+                          )}
+                          {q.audioText && (
+                            <p className="mt-1"><Icon name="headphones" /> You heard: <span className="target">{q.audioText}</span></p>
+                          )}
+                          {q.kind === "speaking" && transcripts[q.id] && (
+                            <p className="mt-1"><Icon name="pen" /> Your transcript: “{transcripts[q.id]}”</p>
+                          )}
+                          {q.explanation && <p className="mt-1 font-semibold text-ink/70"><Icon name="bulb" /> {q.explanation}</p>}
+                        </div>
+                      )}
                       <p className="mt-1.5 text-lg font-bold">{q.prompt}</p>
                       {q.stimulus && (
                         <p className="target mt-3 whitespace-pre-line rounded-2xl bg-paper px-4 py-3 text-lg">
@@ -311,24 +329,6 @@ function MockInner() {
                         </div>
                       )}
 
-                      {phase === "result" && (
-                        <div role="status" className={`mt-3 rounded-2xl px-4 py-3 ${
-                          score === q.points ? "bg-emerald-100" : score > 0 ? "bg-amber-100" : "bg-red-100"}`}>
-                          {q.kind !== "speaking" && (
-                            <p className="font-bold">
-                              {score === q.points ? " Correct!" : <><Icon name="x" /> Right answer: <span className="target">{q.answer}</span></>}
-                              {answers[q.id] && score !== q.points && <> · You wrote: “{answers[q.id]}”</>}
-                            </p>
-                          )}
-                          {q.audioText && (
-                            <p className="mt-1"><Icon name="headphones" /> You heard: <span className="target">{q.audioText}</span></p>
-                          )}
-                          {q.kind === "speaking" && transcripts[q.id] && (
-                            <p className="mt-1"><Icon name="pen" /> Your transcript: “{transcripts[q.id]}”</p>
-                          )}
-                          {q.explanation && <p className="mt-1 font-semibold text-ink/70"><Icon name="bulb" /> {q.explanation}</p>}
-                        </div>
-                      )}
                     </article>
                   );
                 })}

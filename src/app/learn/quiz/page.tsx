@@ -1,5 +1,5 @@
 "use client";
-import { Suspense, useState } from "react";
+import { Suspense, useEffect, useRef, useState } from "react";
 import Skeleton from "@/components/Skeleton";
 import Icon from "@/components/Icon";
 import { useRouter, useSearchParams } from "next/navigation";
@@ -12,8 +12,10 @@ import { SlowReplay } from "@/components/TtsSpeedToggle";
 
 /**
  * Child-simple quiz (Dev, 2026-12-25): ONE question at a time, simple
- * English instruction, instant / with the right answer shown and
- * spoken, then Next. Same API/XP/mistake-repair as before.
+ * English instruction, instant feedback at the TOP with the right
+ * answer shown and spoken. Right answer auto-advances (no Next
+ * button, Dev 2026-12-27); wrong answer: Try again or Skip, scored
+ * on the first try. Same API/XP/mistake-repair as before.
  */
 function instructionFor(q: any): string {
   const p = String(q.prompt ?? "");
@@ -58,7 +60,8 @@ function QuizInner() {
 
   function answer(choice: string) {
     if (feedback || !q) return;
-    setAnswers({ ...answers, [q.id]: choice });
+    // Score/mistake-repair use the FIRST try; retries are practice.
+    if (answers[q.id] === undefined) setAnswers({ ...answers, [q.id]: choice });
     const ok = choice.trim().toLowerCase() === String(q.answer).trim().toLowerCase();
     setFeedback({ ok, your: choice });
     speak(String(q.answer));
@@ -79,6 +82,14 @@ function QuizInner() {
     setQuestions([]);
     setBusy(false);
   }
+
+  const nextRef = useRef(next);
+  nextRef.current = next;
+  useEffect(() => {
+    if (!feedback?.ok) return;
+    const t = setTimeout(() => nextRef.current(), 1600);
+    return () => clearTimeout(t);
+  }, [feedback]);
 
   if (!ready) return <Skeleton variant="game" label="Loading quiz" />;
   if (needsPick) return <MainLanguagePicker onPick={pick} current={isGuest ? lang : null} />;
@@ -131,6 +142,42 @@ function QuizInner() {
               </div>
             </div>
           </div>
+          {feedback && (
+            <div role="status" className={`mb-4 rounded-3xl border-2 px-5 py-4 ${
+              feedback.ok ? "border-emerald-300 bg-emerald-50" : "border-red-300 bg-red-50"}`}>
+              <p className="font-display text-2xl font-extrabold">
+                {feedback.ok ? " Correct! Great job!" : " Not quite. Good try!"}
+              </p>
+              {!feedback.ok && (
+                <p className="mt-1.5 font-semibold text-ink/60">
+                  You said: <span className="line-through decoration-red-400 decoration-2">{feedback.your || "—"}</span>
+                </p>
+              )}
+              <p className="mt-1.5 text-lg">
+                <span className="font-bold text-ink/60">Right answer: </span>
+                <span className="target text-2xl">{q.answer}</span>
+                <button aria-label="Listen to the right answer" onClick={() => speak(String(q.answer))}
+                  className="ml-2 inline-flex h-11 w-11 items-center justify-center rounded-full bg-white text-xl shadow"><Icon name="volume" /> </button>
+                <SlowReplay text={String(q.answer)} lang={lang} className="ml-1.5 align-middle" />
+              </p>
+              {q.explanation && <p className="mt-1.5 font-semibold text-ink/70"><Icon name="bulb" /> {q.explanation}</p>}
+              {feedback.ok ? (
+                <p className="mt-3 text-center font-display text-lg font-extrabold text-emerald-800" aria-live="polite">
+                  {idx + 1 >= questions.length ? "Finishing…" : "Next question coming…"}
+                </p>
+              ) : (
+                <div className="mt-4 grid grid-cols-2 gap-2.5">
+                  <button className="btn-primary min-h-[56px] text-lg"
+                    onClick={() => { setFeedback(null); setTyped(""); }}>
+                    ↩ Try again
+                  </button>
+                  <button className="btn-ghost min-h-[56px] text-lg" onClick={next} disabled={busy}>
+                    Skip →
+                  </button>
+                </div>
+              )}
+            </div>
+          )}
           <p className="mb-3 rounded-2xl bg-bleu/10 px-4 py-3 text-center font-display text-lg font-extrabold">
             <Icon name="point" /> {instructionFor(q)}
           </p>
@@ -139,7 +186,7 @@ function QuizInner() {
           {q.options ? (
             <div className="grid gap-2.5 sm:grid-cols-2">
               {q.options.map((opt: string) => {
-                const picked = feedback && answers[q.id] === opt;
+                const picked = feedback && feedback.your === opt;
                 const isAnswer = opt === q.answer;
                 return (
                   <button key={opt} disabled={!!feedback} onClick={() => answer(opt)}
@@ -164,30 +211,6 @@ function QuizInner() {
                   Check <Icon name="check" /> 
                 </button>
               )}
-            </div>
-          )}
-          {feedback && (
-            <div role="status" className={`mt-4 rounded-3xl border-2 px-5 py-4 ${
-              feedback.ok ? "border-emerald-300 bg-emerald-50" : "border-red-300 bg-red-50"}`}>
-              <p className="font-display text-2xl font-extrabold">
-                {feedback.ok ? " Correct! Great job!" : " Not quite. Good try!"}
-              </p>
-              {!feedback.ok && (
-                <p className="mt-1.5 font-semibold text-ink/60">
-                  You said: <span className="line-through decoration-red-400 decoration-2">{feedback.your || "—"}</span>
-                </p>
-              )}
-              <p className="mt-1.5 text-lg">
-                <span className="font-bold text-ink/60">Right answer: </span>
-                <span className="target text-2xl">{q.answer}</span>
-                <button aria-label="Listen to the right answer" onClick={() => speak(String(q.answer))}
-                  className="ml-2 inline-flex h-11 w-11 items-center justify-center rounded-full bg-white text-xl shadow"><Icon name="volume" /> </button>
-                <SlowReplay text={String(q.answer)} lang={lang} className="ml-1.5 align-middle" />
-              </p>
-              {q.explanation && <p className="mt-1.5 font-semibold text-ink/70"><Icon name="bulb" /> {q.explanation}</p>}
-              <button className="btn-primary mt-4 min-h-[60px] w-full text-xl" onClick={next} disabled={busy}>
-                {idx + 1 >= questions.length ? "Finish " : "Next question "}
-              </button>
             </div>
           )}
         </div>

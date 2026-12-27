@@ -133,6 +133,20 @@ function RoleTaskCard({ task, lang }: { task: any; lang: Lang }) {
       {q && (
         <div className="mt-4 rounded-2xl bg-white px-4 py-3 shadow ring-2 ring-ink/5 sm:rounded-3xl sm:px-5 sm:py-4">
           <p className="text-lg font-bold"><Icon name="point" /> {q.prompt}</p>
+          {(picked || typedChecked !== null) && (
+            <div role="status" className={`mb-3 rounded-2xl px-4 py-3 ${
+              (picked ? picked === q.answer : typedChecked) ? "bg-emerald-100" : "bg-red-100"}`}>
+              <p className="font-display text-lg font-extrabold">
+                {(picked ? picked === q.answer : typedChecked)
+                  ? " Correct! Great job!" : " Not quite. Good try!"}
+              </p>
+              {!(picked ? picked === q.answer : typedChecked) && (
+                <p className="mt-1">Right answer: <span className="target">{q.answer}</span>
+                  <Speak text={String(q.answer)} lang={lang} /></p>
+              )}
+              {q.explanation && <p className="mt-1 font-semibold text-ink/70"><Icon name="bulb" /> {q.explanation}</p>}
+            </div>
+          )}
           {q.options?.length > 0 ? (
             <div className="mt-3 grid gap-2.5 sm:grid-cols-2">
               {q.options.map((o: string) => (
@@ -156,25 +170,12 @@ function RoleTaskCard({ task, lang }: { task: any; lang: Lang }) {
               </button>
             </div>
           )}
-          {(picked || typedChecked !== null) && (
-            <div role="status" className={`mt-3 rounded-2xl px-4 py-3 ${
-              (picked ? picked === q.answer : typedChecked) ? "bg-emerald-100" : "bg-red-100"}`}>
-              <p className="font-display text-lg font-extrabold">
-                {(picked ? picked === q.answer : typedChecked)
-                  ? " Correct! Great job!" : " Not quite. Good try!"}
-              </p>
-              {!(picked ? picked === q.answer : typedChecked) && (
-                <p className="mt-1">Right answer: <span className="target">{q.answer}</span>
-                  <Speak text={String(q.answer)} lang={lang} /></p>
-              )}
-              {q.explanation && <p className="mt-1 font-semibold text-ink/70"><Icon name="bulb" /> {q.explanation}</p>}
-            </div>
-          )}
         </div>
       )}
 
       {task.writingPrompt && (
         <div className="mt-4 rounded-2xl bg-white px-4 py-3 shadow ring-2 ring-ink/5 sm:rounded-3xl sm:px-5 sm:py-4">
+          {sentenceMsg && <p role="status" className="mb-3 rounded-2xl bg-emerald-100 px-4 py-3 font-bold">{sentenceMsg}</p>}
           <p className="text-lg font-bold"><Icon name="chat" /> First say it out loud. Then write it:</p>
           <p className="mt-1 font-semibold text-ink/65">{task.writingPrompt}</p>
           {task.model && (
@@ -191,7 +192,6 @@ function RoleTaskCard({ task, lang }: { task: any; lang: Lang }) {
           <button className="btn-primary mt-3 min-h-[56px] px-6 text-lg" onClick={checkSentence}>
             Check my sentence <Icon name="check" /> 
           </button>
-          {sentenceMsg && <p role="status" className="mt-3 rounded-2xl bg-paper px-4 py-3 font-bold">{sentenceMsg}</p>}
         </div>
       )}
 
@@ -370,24 +370,8 @@ export default function LessonView({ lesson, lang, activity, cleared, onCleared 
         return (
           <div key={key} className="rounded-2xl bg-paper px-4 py-3 sm:rounded-3xl sm:px-5 sm:py-4">
             <p className="text-[15px] font-bold sm:text-lg"><Icon name="point" /> {e.prompt}</p>
-            {e.options ? (
-              <div className="mt-3 grid gap-2.5 sm:grid-cols-2">
-                {e.options.map((o: string) => (
-                  <button key={o} onClick={() => setAnswers({ ...answers, [key]: o })}
-                    className={`target min-h-[52px] rounded-2xl px-3.5 py-2.5 text-lg sm:min-h-[60px] sm:rounded-3xl sm:px-4 sm:py-3 sm:text-xl font-bold transition ${
-                      given === o ? (o === e.answer ? "bg-green-500 text-white" : "bg-red-500 text-white")
-                      : given && o === e.answer ? "bg-green-200 text-green-900 ring-4 ring-green-400"
-                      : "bg-white shadow ring-2 ring-ink/10 hover:ring-bleu/50"}`}>
-                    {o}{given && o === e.answer ? <Icon name="check" /> : given === o ? <Icon name="x" /> : ""}
-                  </button>
-                ))}
-              </div>
-            ) : (
-              <input className="input mt-3 min-h-[60px] text-xl font-bold" placeholder="Type your answer here…"
-                value={given ?? ""} onChange={(ev) => setAnswers({ ...answers, [key]: ev.target.value })} />
-            )}
             {given && (
-              <div role="status" className={`mt-3 rounded-2xl px-4 py-3 ${isRight ? "bg-emerald-100" : "bg-red-100"}`}>
+              <div role="status" className={`mb-3 rounded-2xl px-4 py-3 ${isRight ? "bg-emerald-100" : "bg-red-100"}`}>
                 <p className="font-display text-xl font-extrabold">
                   {isRight ? " Correct! Great job!" : " Not quite. Good try!"}
                 </p>
@@ -403,6 +387,22 @@ export default function LessonView({ lesson, lang, activity, cleared, onCleared 
                   </button>
                 )}
               </div>
+            )}
+            {e.options ? (
+              <div className="mt-3 grid gap-2.5 sm:grid-cols-2">
+                {e.options.map((o: string) => (
+                  <button key={o} onClick={() => setAnswers({ ...answers, [key]: o })}
+                    className={`target min-h-[52px] rounded-2xl px-3.5 py-2.5 text-lg sm:min-h-[60px] sm:rounded-3xl sm:px-4 sm:py-3 sm:text-xl font-bold transition ${
+                      given === o ? (o === e.answer ? "bg-green-500 text-white" : "bg-red-500 text-white")
+                      : given && o === e.answer ? "bg-green-200 text-green-900 ring-4 ring-green-400"
+                      : "bg-white shadow ring-2 ring-ink/10 hover:ring-bleu/50"}`}>
+                    {o}{given && o === e.answer ? <Icon name="check" /> : given === o ? <Icon name="x" /> : ""}
+                  </button>
+                ))}
+              </div>
+            ) : (
+              <input className="input mt-3 min-h-[60px] text-xl font-bold" placeholder="Type your answer here…"
+                value={given ?? ""} onChange={(ev) => setAnswers({ ...answers, [key]: ev.target.value })} />
             )}
           </div>
         );

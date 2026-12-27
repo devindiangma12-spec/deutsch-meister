@@ -1,5 +1,5 @@
 "use client";
-import { Suspense, useCallback, useEffect, useState } from "react";
+import { Suspense, useCallback, useEffect, useRef, useState } from "react";
 import Skeleton from "@/components/Skeleton";
 import Icon from "@/components/Icon";
 import Link from "next/link";
@@ -26,6 +26,7 @@ function ReviewInner() {
   const [typed, setTyped] = useState("");
   const [built, setBuilt] = useState<number[]>([]);
   const [right, setRight] = useState(0);
+  const attempted = useRef<Set<number>>(new Set());
 
   const load = useCallback(async () => {
     const d = await (await fetch(`/api/review?lang=${lang}`)).json().catch(() => ({}));
@@ -43,9 +44,13 @@ function ReviewInner() {
 
   async function answer(ok: boolean, correct: string, english?: string) {
     if (feedback) return;
-    if (ok) setRight((v) => v + 1);
+    // Scheduling/score use the FIRST try; retries are practice.
+    const firstTry = !attempted.current.has(idx);
+    attempted.current.add(idx);
+    if (ok && firstTry) setRight((v) => v + 1);
     setFeedback({ ok, correct, english });
     speakText(correct, lang, { rate: 0.85 });
+    if (!firstTry) return;
     fetch("/api/review", {
       method: "POST", headers: { "Content-Type": "application/json" }, keepalive: true,
       body: JSON.stringify({ lang, itemKey: round.itemKey, ok, form: round.form }),
@@ -55,6 +60,15 @@ function ReviewInner() {
     setFeedback(null); setTyped(""); setBuilt([]);
     setIdx((v) => v + 1);
   }
+  const nextRef = useRef(next);
+  nextRef.current = next;
+  // Right answer → feedback on top, then auto-advance. No Next
+  // button (Dev, 2026-12-27); wrong answer: Try again or Skip.
+  useEffect(() => {
+    if (!feedback?.ok) return;
+    const t = setTimeout(() => nextRef.current(), 1600);
+    return () => clearTimeout(t);
+  }, [feedback]);
   const norm = (v: string) => v.toLowerCase().replace(/ß/g, "ss")
     .normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9' ]/g, " ")    .replace(/\s+/g, " ").trim();
 
@@ -114,6 +128,32 @@ function ReviewInner() {
               </div>
             </div>
           </div>
+          {feedback && (
+            <div role="status" className={`mt-4 rounded-3xl border-2 px-5 py-4 ${feedback.ok ? "border-emerald-300 bg-emerald-50" : "border-red-300 bg-red-50"}`}>
+              <p className="font-display text-2xl font-extrabold">
+                {feedback.ok ? " Remembered! Great job!" : " Not quite — it comes back tomorrow."}
+              </p>
+              <p className="mt-1 text-xl">
+                <span className="target text-2xl">{feedback.correct}</span>
+                {feedback.english && <span className="gloss block text-lg">It means: “{feedback.english}”</span>}
+              </p>
+              {feedback.ok ? (
+                <p className="mt-3 text-center font-display text-lg font-extrabold text-emerald-800" aria-live="polite">
+                  {idx + 1 >= rounds.length ? "Finishing…" : "Next question coming…"}
+                </p>
+              ) : (
+                <div className="mt-4 grid grid-cols-2 gap-2.5">
+                  <button className="btn-primary min-h-[56px] text-lg"
+                    onClick={() => { setFeedback(null); setTyped(""); setBuilt([]); }}>
+                    ↩ Try again
+                  </button>
+                  <button className="btn-ghost min-h-[56px] text-lg" onClick={next}>
+                    Skip →
+                  </button>
+                </div>
+              )}
+            </div>
+          )}
           <p className="mt-4 rounded-2xl bg-bleu/10 px-4 py-3 text-center font-display text-lg font-extrabold">
             <Icon name="point" /> {round.instruction}
           </p>
@@ -196,20 +236,6 @@ function ReviewInner() {
             </div>
           )}
 
-          {feedback && (
-            <div role="status" className={`mt-4 rounded-3xl border-2 px-5 py-4 ${feedback.ok ? "border-emerald-300 bg-emerald-50" : "border-red-300 bg-red-50"}`}>
-              <p className="font-display text-2xl font-extrabold">
-                {feedback.ok ? " Remembered! Great job!" : " Not quite — it comes back tomorrow."}
-              </p>
-              <p className="mt-1 text-xl">
-                <span className="target text-2xl">{feedback.correct}</span>
-                {feedback.english && <span className="gloss block text-lg">It means: “{feedback.english}”</span>}
-              </p>
-              <button className="btn-primary mt-3 min-h-[60px] w-full text-xl" onClick={next}>
-                {idx + 1 >= rounds.length ? "Finish " : "Next "}
-              </button>
-            </div>
-          )}
         </div>
       )}
     </div>

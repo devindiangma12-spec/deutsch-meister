@@ -153,10 +153,11 @@ export default function ActivityGame({
   // Right answer → brief feedback, then AUTOMATICALLY next question
   // (Dev, 2026-12-27). No Next tap needed.
   useEffect(() => {
-    if (!feedback?.ok || finished) return;
-    const t = setTimeout(() => nextRef.current(), 1600);
+    if (!feedback || finished) return;
+    if (!feedback.ok && !isBoss) return; // Try again / Skip buttons
+    const t = setTimeout(() => nextRef.current(), feedback.ok ? 1600 : 2800);
     return () => clearTimeout(t);
-  }, [feedback, finished]);
+  }, [feedback, finished, isBoss]);
 
   /** Skip (Dev, 2026-12-27): remove this question for this lesson;
    *  the item is queued to be asked again in a later lesson. */
@@ -259,27 +260,10 @@ export default function ActivityGame({
         )
       ) : round ? (
         <>
-          {/* The ONE job, in simple English */}
-          {round.review && (
-            <p className="mb-2 text-center">
-              <span className="rounded-full bg-amber-100 px-4 py-1.5 font-display text-base font-extrabold text-amber-900">
-                <Icon name="star" /> Review — you know this!
-              </span>
-            </p>
-          )}
-          <p className="mb-2.5 rounded-2xl bg-bleu/10 px-3.5 py-2.5 text-center font-display text-base font-extrabold leading-snug sm:mb-3 sm:px-4 sm:py-3 sm:text-lg">
-            <Icon name="point" /> {round.instruction}
-          </p>
-          <RoundPlayer key={`${roundIdx}-${attempt}`} round={round} lang={lang}
-            speak={speak} answer={answer} locked={!!feedback} recordItem={recordItem}
-            onSkip={isBoss ? undefined : skip} canSkip={skipped < maxSkip} />
-        </>
-      ) : null}
-
       {/* Feedback: always shows right/wrong + correct sentence + meaning */}
       {feedback && !finished && (
         <div role="status"
-          className={`mt-3.5 rounded-2xl border-2 px-4 py-3 sm:mt-4 sm:rounded-3xl sm:px-5 sm:py-4 ${feedback.ok
+          className={`mb-3.5 rounded-2xl border-2 px-4 py-3 sm:mt-4 sm:rounded-3xl sm:px-5 sm:py-4 ${feedback.ok
             ? "border-emerald-300 bg-emerald-50" : "border-red-300 bg-red-50"}`}>
           <p className="font-display text-xl font-extrabold sm:text-2xl">
             {feedback.ok ? " Correct! Great job!" : " Not quite. Good try!"}
@@ -329,13 +313,30 @@ export default function ActivityGame({
                 {roundIdx + 1 >= total ? "Finishing…" : "Next question coming…"}
               </p>
             ) : (
-              <button className="btn-primary min-h-[52px] w-full text-lg sm:min-h-[60px] sm:text-xl" onClick={next}>
-                {roundIdx + 1 >= total ? "See my Boss result " : "Got it — next question "}
-              </button>
+              <p className="text-center font-display text-lg font-extrabold text-red-800" aria-live="polite">
+                {roundIdx + 1 >= total ? "Seeing your Boss result…" : "Next question coming…"}
+              </p>
             )}
           </div>
         </div>
       )}
+          {/* The ONE job, in simple English */}
+          {round.review && (
+            <p className="mb-2 text-center">
+              <span className="rounded-full bg-amber-100 px-4 py-1.5 font-display text-base font-extrabold text-amber-900">
+                <Icon name="star" /> Review — you know this!
+              </span>
+            </p>
+          )}
+          <p className="mb-2.5 rounded-2xl bg-bleu/10 px-3.5 py-2.5 text-center font-display text-base font-extrabold leading-snug sm:mb-3 sm:px-4 sm:py-3 sm:text-lg">
+            <Icon name="point" /> {round.instruction}
+          </p>
+          <RoundPlayer key={`${roundIdx}-${attempt}`} round={round} lang={lang}
+            speak={speak} answer={answer} locked={!!feedback} recordItem={recordItem}
+            onSkip={isBoss ? undefined : skip} canSkip={skipped < maxSkip} />
+        </>
+      ) : null}
+
     </div>
   );
 }
