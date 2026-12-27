@@ -3,12 +3,15 @@ import { useEffect, useId, useRef, useState } from "react";
 import Icon from "@/components/Icon";
 
 /**
- * Pip — DeuFra's own mascot (Dev, 2026-12-25): a cute round fox with a
- * striped scarf (red + white + light blue, Dev's colours / DE-FR flags).
- * Original SVG, no external assets. Interactive: idle bob + blink + tail
- * wag, tap/click reactions (jump, spin, hearts), speech bubbles in
- * English, moods for celebrate / encourage / think / sleep / listening /
- * speaking. Respects prefers-reduced-motion (CSS in globals.css).
+ * Pip — DeuFra's own mascot (Dev, 2026-12-25; animated model upgrade
+ * 2026-12-27): a dimensional layered fox — body, belly, arms, feet,
+ * fluffy tail, striped scarf (red + white + light blue, Dev's colours).
+ * Original SVG + CSS animation, no external assets, no 3D library, so
+ * he never slows the site. Lifelike motion: breathing, blinking, ear
+ * twitches, tail wag, scarf sway, arms that wave when happy/celebrating,
+ * and head + eyes that follow the pointer. Tap = jump-spin + heart.
+ * Moods: celebrate / encourage / think / sleep / listening / speaking
+ * (mouth moves while talking). Respects prefers-reduced-motion.
  * Never blocks content: pointer events only on Pip.
  */
 export type MascotMood = "idle" | "happy" | "celebrate" | "encourage" | "think" | "sleep" | "listening" | "speaking";
@@ -39,6 +42,8 @@ export default function Mascot({
   talking?: boolean;
 }) {
   const [tap, setTap] = useState(0);
+  const [look, setLook] = useState({ x: 0, y: 0 });
+  const lookRaf = useRef<number | null>(null);
   const [bubble, setBubble] = useState<string | null>(message ?? null);
   const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
   /* Unique gradient/clip ids so several Pips can share one page safely. */
@@ -47,6 +52,21 @@ export default function Mascot({
 
   useEffect(() => { setBubble(message ?? null); }, [message]);
   useEffect(() => () => { if (timer.current) clearTimeout(timer.current); }, []);
+
+  /* Head + eyes follow the pointer (desktop hover / touch drag).
+     rAF-throttled, transform-only; skipped for reduced motion. */
+  function onLook(e: React.PointerEvent<HTMLButtonElement>) {
+    if (typeof window !== "undefined" &&
+        window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const r = e.currentTarget.getBoundingClientRect();
+    const x = Math.max(-1, Math.min(1, ((e.clientX - r.left) / r.width) * 2 - 1));
+    const y = Math.max(-1, Math.min(1, ((e.clientY - r.top) / r.height) * 2 - 1));
+    if (lookRaf.current) return;
+    lookRaf.current = requestAnimationFrame(() => {
+      lookRaf.current = null;
+      setLook({ x, y });
+    });
+  }
 
   function onTap() {
     if (!interactive) return;
@@ -71,10 +91,13 @@ export default function Mascot({
       <button
         type="button"
         onClick={onTap}
+        onPointerMove={onLook}
+        onPointerLeave={() => setLook({ x: 0, y: 0 })}
         aria-label="Pip, your mascot — tap me!"
         className={`pip pip-${mood} ${tap ? "pip-tapped" : ""}`}
         key={tap}
-        style={{ width: size, height: size, background: "none", border: "none", padding: 0, cursor: interactive ? "pointer" : "default" }}
+        style={{ width: size, height: size, background: "none", border: "none", padding: 0, cursor: interactive ? "pointer" : "default",
+          ["--pip-look-x" as any]: look.x, ["--pip-look-y" as any]: look.y }}
       >
         <svg viewBox="0 0 120 120" width={size} height={size} aria-hidden="true">
           <defs>
@@ -124,14 +147,40 @@ export default function Mascot({
             <path d="M88 88 Q97 86 103 79" stroke="#ea580c" strokeWidth="2.4" fill="none" strokeLinecap="round" opacity="0.35" />
           </g>
 
+          {/* dimensional body: torso, cream belly, arms, feet */}
+          <g className="pip-body">
+            <ellipse cx="60" cy="103" rx="28" ry="16" fill={`url(#pip-fur-${uid})`} />
+            <ellipse cx="60" cy="106" rx="16.5" ry="10.5" fill={`url(#pip-cream-${uid})`} />
+            <ellipse cx="48" cy="97" rx="10" ry="5" fill="#ffffff" opacity="0.22" transform="rotate(-14 48 97)" />
+          </g>
+          <g className="pip-arm pip-arm-l">
+            <path d="M36 92 C26 94 20 102 22 109 C24 115 32 115 36 110 C39 106 39 96 36 92Z" fill={`url(#pip-fur-${uid})`} />
+            <ellipse cx="27" cy="109" rx="5.5" ry="4.6" fill={`url(#pip-cream-${uid})`} />
+          </g>
+          <g className="pip-arm pip-arm-r">
+            <path d="M84 92 C94 94 100 102 98 109 C96 115 88 115 84 110 C81 106 81 96 84 92Z" fill={`url(#pip-fur-${uid})`} />
+            <ellipse cx="93" cy="109" rx="5.5" ry="4.6" fill={`url(#pip-cream-${uid})`} />
+          </g>
+          <g className="pip-feet">
+            <ellipse cx="43" cy="115" rx="10" ry="4.6" fill={`url(#pip-cream-${uid})`} />
+            <ellipse cx="77" cy="115" rx="10" ry="4.6" fill={`url(#pip-cream-${uid})`} />
+            <path d="M39 112.5 L39 116 M47 112.5 L47 116 M73 112.5 L73 116 M81 112.5 L81 116" stroke="#fdba74" strokeWidth="1.9" strokeLinecap="round" />
+          </g>
+
+          {/* head group: follows the pointer, ears twitch */}
+          <g className="pip-head">
           {/* rounded ears with pink inner ears (perk up while listening) */}
           <g className={mood === "listening" ? "pip-ears-listen" : undefined}>
+            <g className="pip-ear pip-ear-l">
             <path d="M29 44 C18 33 15 13 23 8 C31 3 45 15 49 29 C44 40 36 47 29 44Z" fill={`url(#pip-fur-${uid})`} />
-            <path d="M91 44 C102 33 105 13 97 8 C89 3 75 15 71 29 C76 40 84 47 91 44Z" fill={`url(#pip-fur-${uid})`} />
             <path d="M30 38 C24 30 22 18 26 14 C31 10 40 18 43 27 C39 34 34 39 30 38Z" fill={`url(#pip-ear-${uid})`} />
-            <path d="M90 38 C96 30 98 18 94 14 C89 10 80 18 77 27 C81 34 86 39 90 38Z" fill={`url(#pip-ear-${uid})`} />
             <path d="M31 34 Q28 26 30 19" stroke="#fff1f2" strokeWidth="2.6" fill="none" strokeLinecap="round" opacity="0.85" />
+            </g>
+            <g className="pip-ear pip-ear-r">
+            <path d="M91 44 C102 33 105 13 97 8 C89 3 75 15 71 29 C76 40 84 47 91 44Z" fill={`url(#pip-fur-${uid})`} />
+            <path d="M90 38 C96 30 98 18 94 14 C89 10 80 18 77 27 C81 34 86 39 90 38Z" fill={`url(#pip-ear-${uid})`} />
             <path d="M89 34 Q92 26 90 19" stroke="#fff1f2" strokeWidth="2.6" fill="none" strokeLinecap="round" opacity="0.85" />
+            </g>
           </g>
 
           {/* big round head, chubby cheeks */}
@@ -148,7 +197,7 @@ export default function Mascot({
             <path d="M101 58 L91 64 L100 70 L90 76 L98 84 C103 76 104 66 101 58Z" fill="#fdba74" opacity="0.9" />
           </g>
           {/* forehead tuft */}
-          <path
+          <path className="pip-tuft"
             d="M47 22 Q49 9 57 18 Q60 6 66 17 Q72 8 75 21 Q62 14 47 22Z"
             fill="#ffb25e"
           />
@@ -160,8 +209,8 @@ export default function Mascot({
           />
 
           {/* blush + freckles */}
-          <ellipse cx="33" cy="70" rx="7.5" ry="4.6" fill="#fda4af" opacity="0.8" transform="rotate(-8 33 70)" />
-          <ellipse cx="87" cy="70" rx="7.5" ry="4.6" fill="#fda4af" opacity="0.8" transform="rotate(8 87 70)" />
+          <ellipse className="pip-blush" cx="33" cy="70" rx="7.5" ry="4.6" fill="#fda4af" opacity="0.8" transform="rotate(-8 33 70)" />
+          <ellipse className="pip-blush" cx="87" cy="70" rx="7.5" ry="4.6" fill="#fda4af" opacity="0.8" transform="rotate(8 87 70)" />
           <g fill="#d97706" opacity="0.55">
             <circle cx="40" cy="73" r="1.1" /><circle cx="44" cy="75" r="1.1" /><circle cx="42" cy="70" r="1" />
             <circle cx="80" cy="73" r="1.1" /><circle cx="76" cy="75" r="1.1" /><circle cx="78" cy="70" r="1" />
@@ -199,6 +248,7 @@ export default function Mascot({
             <g className="pip-eyes">
               <ellipse cx="44" cy="54" rx="6.8" ry="8.6" fill={`url(#pip-eye-${uid})`} />
               <ellipse cx="76" cy="54" rx="6.8" ry="8.6" fill={`url(#pip-eye-${uid})`} />
+              <g className="pip-pupils">
               {/* warm amber glow low in each eye */}
               <ellipse cx="44" cy="58.5" rx="4" ry="3.4" fill="#b45309" opacity="0.75" />
               <ellipse cx="76" cy="58.5" rx="4" ry="3.4" fill="#b45309" opacity="0.75" />
@@ -209,6 +259,7 @@ export default function Mascot({
               <circle cx="73.6" cy="50.4" r="2.5" fill="#ffffff" />
               <circle cx="46.8" cy="58.6" r="1.3" fill="#ffffff" opacity="0.95" />
               <circle cx="78.8" cy="58.6" r="1.3" fill="#ffffff" opacity="0.95" />
+              </g>
               {/* tiny lashes */}
               <g stroke="#2b1c10" strokeWidth="2.2" strokeLinecap="round">
                 <path d="M37.5 48.5 L34.5 46" />
@@ -246,13 +297,7 @@ export default function Mascot({
             />
           )}
 
-          {/* tiny paws peeking out */}
-          <g>
-            <ellipse cx="36" cy="106" rx="10" ry="7" fill={`url(#pip-cream-${uid})`} />
-            <ellipse cx="84" cy="106" rx="10" ry="7" fill={`url(#pip-cream-${uid})`} />
-            <path d="M32.5 102.5 L32.5 107 M39.5 102.5 L39.5 107" stroke="#fdba74" strokeWidth="2" strokeLinecap="round" />
-            <path d="M80.5 102.5 L80.5 107 M87.5 102.5 L87.5 107" stroke="#fdba74" strokeWidth="2" strokeLinecap="round" />
-          </g>
+          </g>{/* /pip-head */}
 
           {/* striped scarf: red / white / light blue */}
           <g>
@@ -268,12 +313,14 @@ export default function Mascot({
             </g>
             <path d="M25 89 Q60 103 95 89" stroke="#e0f2fe" strokeWidth="2" fill="none" strokeLinecap="round" />
             {/* hanging scarf end with stripes + fringe */}
+            <g className="pip-scarf-tail">
             <path d="M74 98 Q82 94 90 98 L92 114 Q83 118 75 114Z" fill="#ffffff" />
             <g clipPath={`url(#pip-scarf-tail-clip-${uid})`}>
               <rect x="72" y="101" width="22" height="4.5" fill="#dc2626" transform="rotate(4 83 103)" />
               <rect x="72" y="109" width="22" height="4.5" fill="#38bdf8" transform="rotate(4 83 111)" />
             </g>
             <path d="M77 115.5 L77 118.5 M82.5 116.5 L82.5 119.5 M88 115.5 L88 118.5" stroke="#bae6fd" strokeWidth="2.2" strokeLinecap="round" />
+            </g>
             {/* knot */}
             <ellipse cx="81" cy="97.5" rx="6" ry="4.6" fill="#dc2626" transform="rotate(-14 82 98)" />
             <ellipse cx="79.5" cy="96" rx="2.6" ry="1.5" fill="#ffffff" opacity="0.55" transform="rotate(-14 79.5 96)" />

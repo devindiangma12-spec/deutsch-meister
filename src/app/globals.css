@@ -352,6 +352,67 @@ span.chip { text-align: left; }
   50% { opacity: 1; transform: scale(1.03); }
 }
 
+/* ---------- Pip animated model (Dev, 2026-12-27) ----------
+   Layered dimensional fox: breathing body, waving arms, ear twitches,
+   scarf sway, head + eyes following the pointer (--pip-look-x/y set
+   from Mascot.tsx, rAF-throttled). Transform/opacity only — no layout
+   cost, no library. Global reduced-motion rule stills everything. */
+.pip-head {
+  transform-box: fill-box; transform-origin: 50% 88%;
+  transform: translate(calc(var(--pip-look-x, 0) * 2.6px), calc(var(--pip-look-y, 0) * 1.8px))
+    rotate(calc(var(--pip-look-x, 0) * 3.2deg));
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.pip-pupils {
+  transform: translate(calc(var(--pip-look-x, 0) * 2.1px), calc(var(--pip-look-y, 0) * 1.5px));
+  transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.pip-body { animation: pip-breathe-body 3.4s cubic-bezier(0.45, 0, 0.55, 1) infinite; transform-box: fill-box; transform-origin: 50% 100%; }
+@keyframes pip-breathe-body {
+  0%, 100% { transform: scale(1, 1); }
+  50% { transform: scale(1.022, 1.035); }
+}
+.pip-arm { transform-box: fill-box; }
+.pip-arm-l { transform-origin: 88% 8%; animation: pip-arm-sway-l 3.4s cubic-bezier(0.45, 0, 0.55, 1) infinite; }
+.pip-arm-r { transform-origin: 12% 8%; animation: pip-arm-sway-r 3.4s cubic-bezier(0.45, 0, 0.55, 1) infinite; }
+@keyframes pip-arm-sway-l { 0%, 100% { transform: rotate(0deg); } 50% { transform: rotate(5deg); } }
+@keyframes pip-arm-sway-r { 0%, 100% { transform: rotate(0deg); } 50% { transform: rotate(-5deg); } }
+/* Happy / celebrating: both arms wave up */
+.pip-happy .pip-arm-l, .pip-celebrate .pip-arm-l { animation: pip-wave-l 0.72s cubic-bezier(0.45, 0, 0.55, 1) infinite; }
+.pip-happy .pip-arm-r, .pip-celebrate .pip-arm-r { animation: pip-wave-r 0.72s cubic-bezier(0.45, 0, 0.55, 1) infinite; }
+@keyframes pip-wave-l { 0%, 100% { transform: rotate(118deg); } 50% { transform: rotate(88deg); } }
+@keyframes pip-wave-r { 0%, 100% { transform: rotate(-118deg); } 50% { transform: rotate(-88deg); } }
+/* Listening: arms lift a little, attentive */
+.pip-listening .pip-arm-l { animation: pip-arm-listen-l 1.9s cubic-bezier(0.45, 0, 0.55, 1) infinite; }
+.pip-listening .pip-arm-r { animation: pip-arm-listen-r 1.9s cubic-bezier(0.45, 0, 0.55, 1) infinite; }
+@keyframes pip-arm-listen-l { 0%, 100% { transform: rotate(26deg); } 50% { transform: rotate(38deg); } }
+@keyframes pip-arm-listen-r { 0%, 100% { transform: rotate(-26deg); } 50% { transform: rotate(-38deg); } }
+/* Sleep: arms rest, slow breathing */
+.pip-sleep .pip-arm-l, .pip-sleep .pip-arm-r { animation-duration: 5.2s; }
+.pip-sleep .pip-body { animation-duration: 5.2s; }
+.pip-sleep .pip-tail { animation-duration: 4.6s; }
+/* Occasional ear twitches, alternating sides */
+.pip-ear { transform-box: fill-box; transform-origin: 50% 96%; }
+.pip-ear-l { animation: pip-ear-twitch 5.8s ease-in-out infinite; }
+.pip-ear-r { animation: pip-ear-twitch 7.3s ease-in-out 1.9s infinite; }
+@keyframes pip-ear-twitch {
+  0%, 86%, 100% { transform: rotate(0deg); }
+  89% { transform: rotate(-7deg); }
+  92% { transform: rotate(4deg); }
+  95% { transform: rotate(-3deg); }
+}
+.pip-tuft { animation: pip-tuft-sway 3.4s cubic-bezier(0.45, 0, 0.55, 1) infinite; transform-box: fill-box; transform-origin: 50% 100%; }
+@keyframes pip-tuft-sway { 0%, 100% { transform: rotate(-2.4deg); } 50% { transform: rotate(2.4deg); } }
+.pip-scarf-tail { animation: pip-scarf-sway 2.9s cubic-bezier(0.45, 0, 0.55, 1) infinite; transform-box: fill-box; transform-origin: 50% 4%; }
+@keyframes pip-scarf-sway { 0%, 100% { transform: rotate(-3.5deg); } 50% { transform: rotate(4.5deg); } }
+/* Tail speed follows mood */
+.pip-happy .pip-tail { animation-duration: 0.85s; }
+.pip-celebrate .pip-tail { animation-duration: 0.55s; }
+.pip-encourage .pip-tail { animation-duration: 1.5s; }
+/* Blush glows when happy/celebrating */
+.pip-happy .pip-blush, .pip-celebrate .pip-blush { animation: pip-blush-pulse 1.1s ease-in-out infinite alternate; }
+@keyframes pip-blush-pulse { from { opacity: 0.65; } to { opacity: 1; } }
+
 /* Voice-call mic button + waveform */
 .mic-btn {
   position: relative; width: 88px; height: 88px; border-radius: 999px; border: none;
