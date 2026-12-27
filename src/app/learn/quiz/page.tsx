@@ -1,5 +1,6 @@
 "use client";
 import { Suspense, useState } from "react";
+import Skeleton from "@/components/Skeleton";
 import Icon from "@/components/Icon";
 import { useRouter, useSearchParams } from "next/navigation";
 import { MainLanguagePicker, GuestLanguageChip } from "@/components/LangToggle";
@@ -79,7 +80,7 @@ function QuizInner() {
     setBusy(false);
   }
 
-  if (!ready) return <p className="py-16 text-center text-ink/50">Loading… <Icon name="fox" /> </p>;
+  if (!ready) return <Skeleton variant="game" label="Loading quiz" />;
   if (needsPick) return <MainLanguagePicker onPick={pick} current={isGuest ? lang : null} />;
   return (
     <div className="mx-auto max-w-2xl py-12">
@@ -213,4 +214,4 @@ function QuizInner() {
   );
 }
 
-export default function Quiz() { return <Suspense><QuizInner /></Suspense>; }
+export default function Quiz() { return <Suspense fallback={<Skeleton variant="game" />}><QuizInner /></Suspense>; }

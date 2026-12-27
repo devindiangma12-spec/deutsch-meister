@@ -1,5 +1,6 @@
 "use client";
 import { Suspense, useCallback, useEffect, useState } from "react";
+import Skeleton from "@/components/Skeleton";
 import Icon from "@/components/Icon";
 import Link from "next/link";
 import { useParams, useRouter } from "next/navigation";
@@ -38,13 +39,13 @@ function LessonInner() {
   }, [slug, slugLang]);
   useEffect(() => { if (ready && !needsPick) load(); }, [load, ready, needsPick]);
 
-  if (!ready) return <p className="py-16 text-center text-ink/50">Loading your lesson… <Icon name="fox" /> </p>;
+  if (!ready) return <Skeleton variant="lesson" label="Loading your lesson" />;
   if (needsPick) return <MainLanguagePicker onPick={pick} current={isGuest ? lang : null} />;
 
   const backHref = `/learn/lessons?lang=${slugLang}#lesson-${slug}`;
   const backBtn = (
     <Link href={backHref} className="btn-ghost min-h-[44px] px-3.5 py-2 text-sm sm:min-h-[52px] sm:px-5 sm:py-2.5 sm:text-base">
-      ← Back to my path
+      <span className="whitespace-nowrap">← Back<span className="hidden sm:inline"> to my path</span></span>
     </Link>
   );
 
@@ -65,7 +66,7 @@ function LessonInner() {
       </div>
     );
   }
-  if (!lessons) return <p className="py-16 text-center text-ink/50">Loading your lesson… <Icon name="fox" /> </p>;
+  if (!lessons) return <Skeleton variant="lesson" label="Loading your lesson" />;
 
   const idx = lessons.findIndex((l) => l.slug === slug);
   if (idx < 0) {
@@ -177,4 +178,4 @@ function LessonInner() {
     </div>
   );
 }
-export default function Page() { return <Suspense><LessonInner /></Suspense>; }
+export default function Page() { return <Suspense fallback={<Skeleton variant="lesson" />}><LessonInner /></Suspense>; }

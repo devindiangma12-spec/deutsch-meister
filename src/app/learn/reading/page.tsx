@@ -1,6 +1,6 @@
 "use client";
 import { Suspense, useCallback, useEffect, useState } from "react";
-import { Skeleton } from "@/components/CountUp";
+import Skeleton from "@/components/Skeleton";
 import Icon from "@/components/Icon";
 import { useRouter, useSearchParams } from "next/navigation";
 import { MainLanguagePicker, GuestLanguageChip } from "@/components/LangToggle";
@@ -80,7 +80,7 @@ function ReadingInner() {
         )}
       </div>
 
-      {loading ? <Skeleton lines={4} />
+      {loading ? <Skeleton variant="lines" lines={4} label="Loading reading" />
       : tab === "news" ? (
         <div className="space-y-4">
           <div className={`rounded-2xl px-5 py-4 text-sm ${news?.live ? "bg-green-50 text-green-900" : "bg-amber-50 text-amber-900"}`}>
@@ -147,4 +147,4 @@ function ReadingInner() {
     </div>
   );
 }
-export default function Page() { return <Suspense><ReadingInner /></Suspense>; }
+export default function Page() { return <Suspense fallback={<Skeleton variant="page" />}><ReadingInner /></Suspense>; }

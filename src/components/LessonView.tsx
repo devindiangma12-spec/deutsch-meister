@@ -1,5 +1,6 @@
 "use client";
 import { useState } from "react";
+import Skeleton from "@/components/Skeleton";
 import Icon from "@/components/Icon";
 import type { Lang } from "@/components/LangToggle";
 import ActivityGame from "@/components/ActivityGame";
@@ -239,7 +240,7 @@ export default function LessonView({ lesson, lang, activity, cleared, onCleared 
             {activity ? (
               <ActivityGame activity={activity} lang={lang} onDone={() => onCleared()} />
             ) : (
-              <p className="font-display text-lg font-bold text-ink/50">Loading your game… <Icon name="fox" /> </p>
+              <Skeleton variant="game" label="Loading your game" />
             )}
           </div>
         </div>
@@ -430,7 +431,7 @@ export default function LessonView({ lesson, lang, activity, cleared, onCleared 
       {activity ? (
         <ActivityGame activity={activity} lang={lang} onDone={() => onCleared()} />
       ) : (
-        <p className="font-display text-lg font-bold text-ink/50">Loading your game… <Icon name="fox" /> </p>
+        <Skeleton variant="game" label="Loading your game" />
       )}
     </div>
   </div>

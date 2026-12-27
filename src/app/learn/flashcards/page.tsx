@@ -1,5 +1,6 @@
 "use client";
 import { Suspense, useCallback, useEffect, useState } from "react";
+import Skeleton from "@/components/Skeleton";
 import Icon from "@/components/Icon";
 import { useRouter, useSearchParams } from "next/navigation";
 import { MainLanguagePicker, GuestLanguageChip } from "@/components/LangToggle";
@@ -46,7 +47,7 @@ function Flashcards() {
   }
 
   const card = cards[i];
-  if (!ready) return <p className="py-16 text-center text-ink/50">Loading… <Icon name="fox" /> </p>;
+  if (!ready) return <Skeleton variant="cards" label="Loading flashcards" />;
   if (needsPick) return <MainLanguagePicker onPick={pick} current={isGuest ? lang : null} />;
   return (
     <div className="mx-auto max-w-2xl py-12">
@@ -122,5 +123,5 @@ function Flashcards() {
 }
 
 export default function Page() {
-  return <Suspense><Flashcards /></Suspense>;
+  return <Suspense fallback={<Skeleton variant="cards" />}><Flashcards /></Suspense>;
 }

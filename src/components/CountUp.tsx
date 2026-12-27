@@ -17,12 +17,4 @@ export default function CountUp({ value }: { value: number }) {
   }, [value]);
   return <span ref={ref} style={{ fontVariantNumeric: "tabular-nums" }}>{n.toLocaleString()}</span>;
 }
-export function Skeleton({ lines = 3 }: { lines?: number }) {
-  return (
-    <div className="skeleton-wrap py-10" aria-busy="true" aria-label="Loading">
-      {Array.from({ length: lines }).map((_, i) => (
-        <div key={i} className="skeleton" style={{ width: `${92 - i * 14}%` }} />
-      ))}
-    </div>
-  );
-}
+export { default as Skeleton } from "@/components/Skeleton";

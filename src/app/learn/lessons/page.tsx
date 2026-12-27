@@ -1,6 +1,6 @@
 "use client";
 import { useCallback, useEffect, useMemo, useRef, useState, Suspense } from "react";
-import { Skeleton } from "@/components/CountUp";
+import Skeleton from "@/components/Skeleton";
 import Icon from "@/components/Icon";
 import { useRouter, useSearchParams } from "next/navigation";
 import Link from "next/link";
@@ -438,4 +438,4 @@ function LessonsInner() {
     </div>
   );
 }
-export default function Page() { return <Suspense><LessonsInner /></Suspense>; }
+export default function Page() { return <Suspense fallback={<Skeleton variant="lesson" />}><LessonsInner /></Suspense>; }
