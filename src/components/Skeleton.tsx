@@ -50,22 +50,40 @@ export default function Skeleton({ variant = "page", lines = 3, label = "Loading
         <Bar w="120px" h={40} r={999}/><Bar w="190px" h={14} r={7} className="mt-4 sm:mt-6"/><Bar w="58%" h={34} r={12} className="mt-2"/>
         <div className="card mt-4 grid gap-3 sm:mt-6"><Bar w="64%" h={26}/><Bar w="94%" h={18}/><Bar w="86%" h={18}/><Bar w="70%" h={18}/><Options/><Bar h={56} r={16} className="mt-2"/></div>
       </>)}
-      {(variant === "quiz" || variant === "review") && (<>
-        <Head titleW={variant === "quiz" ? "110px" : "52%"} mb={false}/>
-        {variant === "review" && <Bar w="46%" h={18} className="mt-2"/>}
+      {variant === "quiz" && (<>
+        <Bar w="170px" h={14} r={7}/><Bar w="110px" h={34} r={12} className="mb-6 mt-2"/>
+        <div className="card text-center">
+          <div className="mb-3 flex justify-center"><Circle size={132}/></div>
+          <Bar w="190px" h={60} r={16} className="mx-auto"/>
+        </div>
+      </>)}
+      {variant === "review" && (<>
+        <Head titleW="52%" mb={false}/>
+        <Bar w="46%" h={18} className="mt-2"/>
         <div className="card mt-6">
           <div className="flex items-center gap-3"><Circle size={64}/><div className="flex-1"><Bar w="44%" h={22}/><Bar h={14} r={999} className="mt-2"/></div></div>
           <Bar h={52} r={16} className="mt-4"/><Bar w="56%" h={34} r={12} className="mx-auto mt-4"/><Options/>
         </div>
       </>)}
       {variant === "flashcards" && (<>
-        <Head titleW="190px" mb={false}/><Bar w="42%" h={18} className="mt-2"/>
-        <div className="card mt-6 flex min-h-64 flex-col items-center justify-center gap-3"><Bar w="30%" h={16}/><Bar w="54%" h={40} r={12}/><Bar w="38%" h={18}/></div>
-        <div className="mt-4 grid grid-cols-4 gap-2.5">{[0,1,2,3].map((i)=><Bar key={i} h={52} r={16}/>)}</div>
+        <Bar w="170px" h={14} r={7}/><Bar w="190px" h={34} r={12} className="mb-6 mt-2"/>
+        <Bar w="52%" h={16} className="mb-6"/>
+        <Bar w="44%" h={16} className="mb-3"/>
+        <div className="card flex min-h-64 w-full flex-col items-center justify-center gap-3">
+          <Bar w="46%" h={42} r={12}/><Circle size={26}/>
+        </div>
+        <div className="mt-3 flex items-center gap-2"><Bar w="150px" h={48} r={16}/><Bar w="110px" h={48} r={16}/></div>
       </>)}
       {variant === "mock" && (<>
-        <Head titleW="62%" mb={false}/><Bar w="70%" h={18} className="mt-2"/>
-        <div className="mt-6 grid gap-3 sm:grid-cols-2">{[0,1,2,3].map((i)=>(<div key={i} className="card grid gap-2.5"><Bar w="44%" h={26}/><Bar w="86%" h={16}/><Bar w="120px" h={44} r={999} className="mt-1"/></div>))}</div>
+        <Bar w="210px" h={14} r={7}/><Bar w="46%" h={34} r={12} className="mb-6 mt-2"/>
+        <div className="card">
+          <Bar h={48} r={16}/>
+          <Bar w="88%" h={22} className="mt-4"/>
+          <Bar w="34%" h={20} className="mt-2"/>
+          <Bar w="24%" h={20} className="mt-1"/>
+          <div className="mt-5 flex flex-wrap gap-2.5">{[190,190,190,190,190,190].map((w,i)=><Bar key={i} w={`${w}px`} h={52} r={999}/>)}</div>
+          <Bar h={64} r={16} className="mt-6"/>
+        </div>
       </>)}
       {variant === "progress" && (<>
         <Head titleW="66%" mb={false}/>
