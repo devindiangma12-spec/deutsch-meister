@@ -103,6 +103,25 @@ class _LoginScreenState extends State<LoginScreen> {
     }
   }
 
+  Future<void> _forgot() async {
+    final email = _email.text.trim();
+    if (email.isEmpty) {
+      setState(() => _error = 'Enter your email above, then tap Forgot password.');
+      return;
+    }
+    setState(() { _busy = true; _error = null; });
+    try {
+      final msg = await widget.auth.forgotPassword(email);
+      if (mounted) {
+        ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(msg)));
+      }
+    } catch (_) {
+      if (mounted) setState(() => _error = 'Could not send. Try again.');
+    } finally {
+      if (mounted) setState(() => _busy = false);
+    }
+  }
+
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -163,6 +182,11 @@ class _LoginScreenState extends State<LoginScreen> {
                   : (_register ? 'Create account' : 'Log in'),
               onPressed: _busy ? null : _submit,
             ),
+            if (!_register)
+              TextButton(
+                onPressed: _busy ? null : _forgot,
+                child: const Text('Forgot password?'),
+              ),
             const SizedBox(height: 12),
             TextButton(
               onPressed: () => setState(() => _register = !_register),

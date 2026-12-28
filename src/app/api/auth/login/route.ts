@@ -14,7 +14,7 @@ export async function POST(req: Request) {
   if (!user || !verifyPassword(password ?? "", user.passwordHash)) {
     return NextResponse.json({ error: "Wrong email or password." }, { status: 401 });
   }
-  const sessionUser = { id: String(user._id), name: user.name, email: user.email, languageChoice: migrateLegacyChoice(user) };
+  const sessionUser = { id: String(user._id), name: user.name, email: user.email, languageChoice: migrateLegacyChoice(user), sessionVersion: user.sessionVersion ?? 0 };
   await createSession(sessionUser);
   // token: mobile app stores it securely and sends Authorization: Bearer.
   return NextResponse.json({ ok: true, user: sessionUser, ...createToken(sessionUser) });

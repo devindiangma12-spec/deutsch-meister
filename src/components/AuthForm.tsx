@@ -60,6 +60,9 @@ export default function AuthForm({ mode }: { mode: "login" | "register" }) {
           <input className="input" type="password" placeholder="Password (8+ characters)"
             value={password} onChange={(e) => setPassword(e.target.value)} required minLength={8} />
         </label>
+        {mode === "login" && (
+          <p className="text-right text-sm"><Link className="font-semibold text-brand" href="/forgot-password">Forgot password?</Link></p>
+        )}
         {error && <p className="rounded-xl bg-red-50 px-4 py-2 text-sm text-red-700">{error}</p>}
         <button className="btn-primary w-full" disabled={busy}>
           {busy ? "Please wait…" : mode === "register" ? "Create account" : "Log in"}

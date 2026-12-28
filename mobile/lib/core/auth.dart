@@ -105,6 +105,12 @@ class AuthController extends ChangeNotifier {
     notifyListeners();
   }
 
+  Future<String> forgotPassword(String email) async {
+    final data = await api.post('/api/auth/forgot-password', {'email': email.trim()});
+    return (data['message'] as String?) ??
+        'If that email has a DeuFra account, a reset link is on its way.';
+  }
+
   Future<void> login(String email, String password) async {
     final data = await api.post('/api/auth/login', {'email': email.trim(), 'password': password});
     await _accept(data);

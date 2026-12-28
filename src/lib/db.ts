@@ -102,6 +102,7 @@ const userSchema = new Schema(
     },
     targetLang: { type: String, enum: ["de", "fr"], default: "de" }, // legacy, kept in sync
     sessionMinutes: { type: Number, default: 15 }, // 5/15/30/60 anti-boredom sessions
+    sessionVersion: { type: Number, default: 0 }, // bumped on password reset: old tokens die
   },
   { timestamps: true },
 );
@@ -210,6 +211,15 @@ const activitySchema = new Schema({
 activitySchema.index({ userId: 1, day: 1, language: 1 }, { unique: true });
 
 export const User: Model<any> = mongoose.models.User || mongoose.model("User", userSchema);
+
+const passwordResetSchema = new Schema({
+  userId: { type: Schema.Types.ObjectId, ref: "User", index: true },
+  tokenHash: { type: String, required: true, unique: true, index: true }, // sha256 of raw token; raw only in email
+  expiresAt: { type: Date, required: true },
+  usedAt: { type: Date, default: null },
+}, { timestamps: true });
+export const PasswordReset: Model<any> =
+  mongoose.models.PasswordReset || mongoose.model("PasswordReset", passwordResetSchema);
 export const Vocabulary: Model<any> =
   mongoose.models.Vocabulary || mongoose.model("Vocabulary", vocabSchema);
 export const Lesson: Model<any> = mongoose.models.Lesson || mongoose.model("Lesson", lessonSchema);

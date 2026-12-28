@@ -37,6 +37,7 @@ export type SessionUser = {
   languageChoice: LanguageChoice | null;
   /** Only set by currentUserDb(); null from cookie claims (never trust stale XP). */
   xp: number | null;
+  sessionVersion?: number;
   streak: number | null;
 };
 
@@ -58,7 +59,7 @@ function sign(payload: string): string {
 }
 
 export function issueToken(claims: {
-  uid: string; name: string; email: string; languageChoice: LanguageChoice | null;
+  uid: string; name: string; email: string; languageChoice: LanguageChoice | null; sv?: number;
 }): { token: string; expiresAt: number } {
   const expiresAt = Date.now() + MAX_AGE * 1000;
   const payload = Buffer.from(
@@ -68,7 +69,7 @@ export function issueToken(claims: {
 }
 
 async function writeSession(claims: {
-  uid: string; name: string; email: string; languageChoice: LanguageChoice | null;
+  uid: string; name: string; email: string; languageChoice: LanguageChoice | null; sv?: number;
 }) {
   const { token } = issueToken(claims);
   const jar = await cookies();
@@ -82,16 +83,16 @@ async function writeSession(claims: {
 }
 
 export async function createSession(user: {
-  id: string; name: string; email: string; languageChoice: LanguageChoice | null;
+  id: string; name: string; email: string; languageChoice: LanguageChoice | null; sessionVersion?: number;
 }) {
-  await writeSession({ uid: user.id, name: user.name, email: user.email, languageChoice: user.languageChoice });
+  await writeSession({ uid: user.id, name: user.name, email: user.email, languageChoice: user.languageChoice, sv: user.sessionVersion ?? 0 });
 }
 
 /** Token for the mobile app: same claims/signature as the cookie. */
 export function createToken(user: {
-  id: string; name: string; email: string; languageChoice: LanguageChoice | null;
+  id: string; name: string; email: string; languageChoice: LanguageChoice | null; sessionVersion?: number;
 }) {
-  return issueToken({ uid: user.id, name: user.name, email: user.email, languageChoice: user.languageChoice });
+  return issueToken({ uid: user.id, name: user.name, email: user.email, languageChoice: user.languageChoice, sv: user.sessionVersion ?? 0 });
 }
 
 /**
@@ -134,7 +135,7 @@ async function parseCookie() {
   try {
     const claims = JSON.parse(Buffer.from(payload, "base64url").toString());
     if (!claims?.uid || !claims?.exp || claims.exp < Date.now()) return null;
-    return claims as { uid: string; name?: string; email?: string; languageChoice?: unknown };
+    return claims as { uid: string; name?: string; email?: string; languageChoice?: unknown; sv?: number };
   } catch {
     return null;
   }
@@ -148,6 +149,13 @@ async function parseCookie() {
 export async function currentUser(): Promise<SessionUser | null> {
   const claims = await parseCookie();
   if (!claims) return null;
+  if (typeof claims.sv === "number") {
+    try {
+      await connectDb();
+      const u: any = await User.findById(claims.uid).select("sessionVersion").lean();
+      if (!u || (u.sessionVersion ?? 0) !== claims.sv) return null;
+    } catch { return null; }
+  }
   if (typeof claims.name === "string" && typeof claims.email === "string") {
     return {
       id: claims.uid,
@@ -173,15 +181,17 @@ export async function currentUserDb(): Promise<SessionUser | null> {
     await connectDb();
     const user: any = await User.findById(claims.uid).select("-passwordHash").lean();
     if (!user) return null;
+    if (typeof claims.sv === "number" && (user.sessionVersion ?? 0) !== claims.sv) return null;
     // Legacy "both" accounts migrate once to their most recently used
     // language as the single main language (progress per language kept).
     const languageChoice = migrateLegacyChoice(user);
     if (user.languageChoice === "both" && languageChoice) {
       await User.updateOne({ _id: user._id }, { languageChoice, targetLang: languageChoice });
     }
-    const sessionUser: SessionUser = {
+    const sessionUser: SessionUser & { sessionVersion: number } = {
       id: String(user._id), name: user.name, email: user.email,
       xp: user.xp ?? 0, streak: user.streak ?? 0, languageChoice,
+      sessionVersion: user.sessionVersion ?? 0,
     };
     // Upgrade/refresh claims so plain currentUser() skips Mongo next time.
     // Cookie writes can throw in Server Component render — ignore there;
