@@ -1,5 +1,5 @@
 import crypto from "node:crypto";
-import { cookies } from "next/headers";
+import { cookies, headers } from "next/headers";
 import { connectDb, User } from "./db";
 import { migrateLegacyChoice, isLanguageChoice, type LanguageChoice } from "./choice";
 
@@ -15,6 +15,15 @@ import { migrateLegacyChoice, isLanguageChoice, type LanguageChoice } from "./ch
  * Sensitive actions (admin, profile/language change) use currentUserDb(),
  * which still verifies the user exists in Mongo. No external auth service
  * needed. Set SESSION_SECRET in production.
+ *
+ * Mobile app (Flutter, 28 Dec 2026): the SAME signed token is also
+ * returned by login/register and accepted as `Authorization: Bearer
+ * <token>` on every API route — currentUser()/currentUserDb() check the
+ * header first, then the cookie, so all existing routes work for the
+ * app unchanged. The app stores the token in secure storage (Keychain /
+ * Keystore), never plain preferences. POST /api/auth/refresh exchanges
+ * a still-valid token for a fresh 30-day one (sliding session). Logout
+ * on mobile = delete the stored token (stateless token, like cookie).
  */
 
 const SECRET = process.env.SESSION_SECRET || "dev-only-insecure-secret-change-me";
@@ -48,14 +57,22 @@ function sign(payload: string): string {
   return crypto.createHmac("sha256", SECRET).update(payload).digest("base64url");
 }
 
+export function issueToken(claims: {
+  uid: string; name: string; email: string; languageChoice: LanguageChoice | null;
+}): { token: string; expiresAt: number } {
+  const expiresAt = Date.now() + MAX_AGE * 1000;
+  const payload = Buffer.from(
+    JSON.stringify({ ...claims, exp: expiresAt }),
+  ).toString("base64url");
+  return { token: `${payload}.${sign(payload)}`, expiresAt };
+}
+
 async function writeSession(claims: {
   uid: string; name: string; email: string; languageChoice: LanguageChoice | null;
 }) {
-  const payload = Buffer.from(
-    JSON.stringify({ ...claims, exp: Date.now() + MAX_AGE * 1000 }),
-  ).toString("base64url");
+  const { token } = issueToken(claims);
   const jar = await cookies();
-  jar.set(COOKIE, `${payload}.${sign(payload)}`, {
+  jar.set(COOKIE, token, {
     httpOnly: true,
     sameSite: "lax",
     secure: process.env.NODE_ENV === "production",
@@ -68,6 +85,13 @@ export async function createSession(user: {
   id: string; name: string; email: string; languageChoice: LanguageChoice | null;
 }) {
   await writeSession({ uid: user.id, name: user.name, email: user.email, languageChoice: user.languageChoice });
+}
+
+/** Token for the mobile app: same claims/signature as the cookie. */
+export function createToken(user: {
+  id: string; name: string; email: string; languageChoice: LanguageChoice | null;
+}) {
+  return issueToken({ uid: user.id, name: user.name, email: user.email, languageChoice: user.languageChoice });
 }
 
 /**
@@ -88,9 +112,18 @@ export async function destroySession() {
   jar.delete(COOKIE);
 }
 
-async function parseCookie() {
+async function rawToken(): Promise<string | null> {
+  // Mobile app first: Authorization: Bearer <token>. Web: cookie.
+  try {
+    const auth = (await headers()).get("authorization");
+    if (auth?.toLowerCase().startsWith("bearer ")) return auth.slice(7).trim() || null;
+  } catch { /* no request headers in this context */ }
   const jar = await cookies();
-  const raw = jar.get(COOKIE)?.value;
+  return jar.get(COOKIE)?.value ?? null;
+}
+
+async function parseCookie() {
+  const raw = await rawToken();
   if (!raw) return null;
   const [payload, sig] = raw.split(".");
   if (!payload || !sig) return null;
