@@ -182,6 +182,7 @@ class BackendPipVoice implements PipVoice {
   BackendPipVoice(this.api);
 
   final ApiClient api;
+  double rate = 0.9;
   final _player = AudioPlayer();
   final _fallback = FlutterTts();
   Completer<void>? _done;
@@ -194,7 +195,7 @@ class BackendPipVoice implements PipVoice {
       final bytes = await api.getBytes('/api/tts', query: {
         'lang': lang,
         'text': clean.length > 600 ? clean.substring(0, 600) : clean,
-        'rate': '0.9',
+        'rate': '$rate',
       });
       await _play(bytes);
     } on ApiException catch (e) {

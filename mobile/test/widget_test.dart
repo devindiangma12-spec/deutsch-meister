@@ -19,9 +19,14 @@ void main() {
 
   testWidgets('auth guard: logged out redirects to login', (tester) async {
     final auth = _auth()..debugSetUser(null);
+    tester.view.physicalSize = const Size(390, 844);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.reset);
     await tester.pumpWidget(DeuFraApp(auth: auth));
     expect(find.text('Welcome back'), findsOneWidget);
+    await tester.drag(find.byType(ListView), const Offset(0, -500)); await tester.pump();
     expect(find.text('Log in'), findsOneWidget);
+    expect(find.text('Forgot password?'), findsOneWidget);
   });
 
   testWidgets('auth guard: no language asks to choose', (tester) async {
@@ -30,7 +35,7 @@ void main() {
         const SessionUser(id: '1', name: 'Gaurav', email: 'g@test.dev'),
       );
     await tester.pumpWidget(DeuFraApp(auth: auth));
-    expect(find.text('What do you want to study?'), findsOneWidget);
+    expect(find.text('What do you want\nto study?'), findsOneWidget);
     expect(find.text('German'), findsOneWidget);
     expect(find.text('French'), findsOneWidget);
   });
@@ -74,5 +79,22 @@ void main() {
     auth.debugSetUser(null); // logout clears user -> guard redirects
     await tester.pump();
     expect(find.text('Welcome back'), findsOneWidget);
+  });
+
+  testWidgets('register matches mockup: language cards + sign up', (tester) async {
+    tester.view.physicalSize = const Size(390, 844);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.reset);
+    final auth = _auth()..debugSetUser(null);
+    await tester.pumpWidget(DeuFraApp(auth: auth));
+    await tester.drag(find.byType(ListView), const Offset(0, -600)); await tester.pump();
+    await tester.tap(find.text('Create account'));
+    await tester.pump();
+    expect(find.text('Create account'), findsOneWidget);
+    expect(find.text('Main language'), findsOneWidget);
+    expect(find.text('German'), findsOneWidget);
+    expect(find.text('French'), findsOneWidget);
+    await tester.drag(find.byType(ListView), const Offset(0, -600)); await tester.pump();
+    expect(find.text('Sign up'), findsOneWidget);
   });
 }

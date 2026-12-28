@@ -44,53 +44,91 @@ class _PipPainter extends CustomPainter {
   @override
   void paint(Canvas canvas, Size size) {
     final s = size.width;
-    final orange = Paint()..color = const Color(0xFFF97316);
-    final dark = Paint()..color = const Color(0xFF18181B);
-    final white = Paint()..color = Colors.white;
-    // Ears
-    for (final dx in [0.18, 0.82]) {
-      final ear = Path()
-        ..moveTo(s * (dx - 0.16), s * 0.34)
-        ..lineTo(s * dx, s * 0.04)
-        ..lineTo(s * (dx + 0.16), s * 0.34)
-        ..close();
-      canvas.drawPath(ear, orange);
+    Paint c(Color col) => Paint()..color = col;
+    final orange = c(const Color(0xFFF59E42));
+    final orangeDark = c(const Color(0xFFE67E22));
+    final cream = c(const Color(0xFFFFF3E2));
+    final dark = c(const Color(0xFF2B2118));
+    final pink = c(const Color(0xFFFFB3C1));
+    // Tail
+    canvas.drawOval(Rect.fromLTWH(s*.02,s*.58,s*.34,s*.30), orangeDark);
+    canvas.drawOval(Rect.fromLTWH(s*.02,s*.58,s*.18,s*.18), cream);
+    // Raised waving arm (right)
+    canvas.save();
+    canvas.translate(s*.80,s*.52); canvas.rotate(-.55);
+    canvas.drawRRect(RRect.fromRectAndRadius(Rect.fromLTWH(-s*.07,-s*.34,s*.14,s*.36),Radius.circular(s*.07)), orange);
+    canvas.drawCircle(Offset(0,-s*.36),s*.085,cream);
+    canvas.restore();
+    // Body
+    canvas.drawOval(Rect.fromCenter(center:Offset(s*.5,s*.82),width:s*.58,height:s*.38), orange);
+    canvas.drawOval(Rect.fromCenter(center:Offset(s*.5,s*.86),width:s*.34,height:s*.26), cream);
+    // Ears with pink inner
+    for (final dx in [.24,.76]) {
+      final ear=Path()..moveTo(s*(dx-.17),s*.36)..quadraticBezierTo(s*dx,s*.02,s*(dx+.17),s*.36)..close();
+      canvas.drawPath(ear,orange);
+      final inner=Path()..moveTo(s*(dx-.09),s*.32)..quadraticBezierTo(s*dx,s*.12,s*(dx+.09),s*.32)..close();
+      canvas.drawPath(inner,pink);
     }
     // Head
-    canvas.drawCircle(Offset(s * .5, s * .52), s * .38, orange);
-    // Muzzle
-    canvas.drawOval(
-      Rect.fromCenter(
-        center: Offset(s * .5, s * .68),
-        width: s * .52,
-        height: s * .36,
-      ),
-      white,
-    );
-    // Eyes + nose
-    canvas.drawCircle(Offset(s * .36, s * .48), s * .045, dark);
-    canvas.drawCircle(Offset(s * .64, s * .48), s * .045, dark);
-    canvas.drawOval(
-      Rect.fromCenter(
-        center: Offset(s * .5, s * .62),
-        width: s * .14,
-        height: s * .09,
-      ),
-      dark,
-    );
-    // Scarf: red + blue halves
-    canvas.drawRect(
-      Rect.fromLTWH(s * .2, s * .86, s * .3, s * .1),
-      Paint()..color = DeuFraColors.red,
-    );
-    canvas.drawRect(
-      Rect.fromLTWH(s * .5, s * .86, s * .3, s * .1),
-      Paint()..color = DeuFraColors.blue,
-    );
+    canvas.drawOval(Rect.fromCenter(center:Offset(s*.5,s*.47),width:s*.78,height:s*.70), orange);
+    canvas.drawOval(Rect.fromCenter(center:Offset(s*.5,s*.60),width:s*.58,height:s*.42), cream);
+    // Cheeks
+    canvas.drawOval(Rect.fromCenter(center:Offset(s*.27,s*.57),width:s*.16,height:s*.09), pink);
+    canvas.drawOval(Rect.fromCenter(center:Offset(s*.73,s*.57),width:s*.16,height:s*.09), pink);
+    // Eyes with highlights + lashes
+    for (final dx in [.37,.63]) {
+      canvas.drawOval(Rect.fromCenter(center:Offset(s*dx,s*.46),width:s*.11,height:s*.15), dark);
+      canvas.drawCircle(Offset(s*(dx+.018),s*.425),s*.022,c(Colors.white));
+      final lash=Paint()..color=const Color(0xFF2B2118)..strokeWidth=s*.014..strokeCap=StrokeCap.round;
+      canvas.drawLine(Offset(s*(dx-.05),s*.40),Offset(s*(dx-.085),s*.365),lash);
+    }
+    // Nose + smile
+    canvas.drawOval(Rect.fromCenter(center:Offset(s*.5,s*.585),width:s*.11,height:s*.075), dark);
+    final smile=Paint()..color=const Color(0xFF7C4A21)..style=PaintingStyle.stroke..strokeWidth=s*.016..strokeCap=StrokeCap.round;
+    canvas.drawArc(Rect.fromCenter(center:Offset(s*.5,s*.60),width:s*.22,height:s*.16),.25,2.65,false,smile);
+    // Freckles
+    for (final o in [Offset(.34,.56),Offset(.39,.585),Offset(.66,.56),Offset(.61,.585)])
+      canvas.drawCircle(Offset(s*o.dx,s*o.dy),s*.008,c(const Color(0xFFD98E4A)));
+    // Striped scarf red/white/blue
+    final scarf=RRect.fromRectAndRadius(Rect.fromLTWH(s*.24,s*.735,s*.52,s*.11),Radius.circular(s*.05));
+    canvas.save(); canvas.clipRRect(scarf);
+    const cols=[Color(0xFFDC2626),Colors.white,Color(0xFF38BDF8),Colors.white,Color(0xFFDC2626),Color(0xFF2563EB)];
+    for(var i=0;i<cols.length;i++) canvas.drawRect(Rect.fromLTWH(s*(.24+i*.087),s*.735,s*.087,s*.11),c(cols[i]));
+    canvas.restore();
+    canvas.drawRRect(RRect.fromRectAndRadius(Rect.fromLTWH(s*.63,s*.80,s*.13,s*.16),Radius.circular(s*.03)),c(DeuFraColors.blue));
+    // Paws
+    canvas.drawOval(Rect.fromCenter(center:Offset(s*.36,s*.965),width:s*.20,height:s*.09),cream);
+    canvas.drawOval(Rect.fromCenter(center:Offset(s*.64,s*.965),width:s*.20,height:s*.09),cream);
   }
-
   @override
   bool shouldRepaint(covariant CustomPainter oldDelegate) => false;
+}
+
+/// Pip on the pale-blue disc from the mockups.
+class PipDisc extends StatelessWidget {
+  const PipDisc({super.key, this.size = 210});
+  final double size;
+  @override
+  Widget build(BuildContext context) => Container(
+        width: size, height: size,
+        decoration: const BoxDecoration(color: Color(0xFFE3F0FB), shape: BoxShape.circle),
+        alignment: Alignment.center,
+        child: Pip(size: size * .86),
+      );
+}
+
+/// Rounded flag badge (mockup language cards / splash footer).
+class FlagBadge extends StatelessWidget {
+  const FlagBadge({super.key, required this.lang, this.width = 52, this.height = 36});
+  final String lang; final double width; final double height;
+  @override
+  Widget build(BuildContext context) => Container(
+        width: width, height: height,
+        decoration: BoxDecoration(borderRadius: BorderRadius.circular(7),
+            border: Border.all(color: DeuFraColors.border)),
+        child: ClipRRect(borderRadius: BorderRadius.circular(6),
+            child: FlagStripes(lang: lang, height: height)),
+      );
 }
 
 class DeuFraLogo extends StatelessWidget {
@@ -142,21 +180,22 @@ class ChunkyButton extends StatelessWidget {
     return Container(
       decoration: BoxDecoration(
         color: c,
-        borderRadius: BorderRadius.circular(16),
+        borderRadius: BorderRadius.circular(14),
         boxShadow: [
           BoxShadow(
-            color: c.withValues(alpha: .45),
-            offset: const Offset(0, 4),
+            color: c.withValues(alpha: .35),
+            blurRadius: 12,
+            offset: const Offset(0, 5),
           ),
         ],
       ),
       child: Material(
         color: Colors.transparent,
         child: InkWell(
-          borderRadius: BorderRadius.circular(16),
+          borderRadius: BorderRadius.circular(14),
           onTap: onPressed,
           child: Padding(
-            padding: const EdgeInsets.symmetric(vertical: 16, horizontal: 20),
+            padding: const EdgeInsets.symmetric(vertical: 17, horizontal: 20),
             child: Row(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
@@ -169,7 +208,7 @@ class ChunkyButton extends StatelessWidget {
                   style: const TextStyle(
                     color: Colors.white,
                     fontWeight: FontWeight.w800,
-                    fontSize: 16,
+                    fontSize: 17,
                   ),
                 ),
               ],
@@ -310,7 +349,10 @@ class FloatingNav extends StatelessWidget {
       child: Column(
         mainAxisAlignment: MainAxisAlignment.center,
         children: [
-          Icon(_items[i].$1, color: color, size: 24),
+          Container(width: 42, height: 30, alignment: Alignment.center,
+            decoration: BoxDecoration(color: active ? const Color(0xFFFFE4E6) : Colors.transparent,
+                borderRadius: BorderRadius.circular(999)),
+            child: Icon(_items[i].$1, color: color, size: 23)),
           const SizedBox(height: 2),
           Text(
             _items[i].$2,
@@ -337,8 +379,8 @@ class PipRefresh extends StatelessWidget {
     return RefreshIndicator(
       onRefresh: onRefresh,
       color: DeuFraColors.red,
-      backgroundColor: Colors.white,
-      displacement: 64,
+      backgroundColor: const Color(0xFFFFE4E6),
+      displacement: 72,
       strokeWidth: 3,
       child: child,
     );
@@ -474,4 +516,156 @@ class ErrorState extends StatelessWidget {
       ),
     );
   }
+}
+
+/// Mockup top bar: DeuFra logo left, avatar + menu pill right.
+class AppTopBar extends StatelessWidget {
+  const AppTopBar({super.key, this.initial = 'G', this.trailing});
+  final String initial;
+  final Widget? trailing;
+  @override
+  Widget build(BuildContext context) {
+    final dark = Theme.of(context).brightness == Brightness.dark;
+    return Row(children: [
+      const DeuFraLogo(fontSize: 25),
+      const Spacer(),
+      ?trailing,
+      Container(
+        padding: const EdgeInsets.fromLTRB(5, 5, 12, 5),
+        decoration: BoxDecoration(
+          color: dark ? const Color(0xFF18181B) : Colors.white,
+          borderRadius: BorderRadius.circular(999),
+          border: Border.all(color: dark ? const Color(0xFF27272A) : DeuFraColors.border),
+          boxShadow: [BoxShadow(color: Colors.black.withValues(alpha: .05), blurRadius: 10, offset: const Offset(0, 3))],
+        ),
+        child: Row(mainAxisSize: MainAxisSize.min, children: [
+          CircleAvatar(radius: 15, backgroundColor: DeuFraColors.red,
+              child: Text(initial, style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w900, fontSize: 14))),
+          const SizedBox(width: 8),
+          const Icon(Icons.menu, size: 20),
+        ]),
+      ),
+    ]);
+  }
+}
+
+/// Red tracked eyebrow label above screen titles (mockups).
+class Eyebrow extends StatelessWidget {
+  const Eyebrow(this.text, {super.key, this.icon});
+  final String text; final IconData? icon;
+  @override
+  Widget build(BuildContext context) => Row(mainAxisSize: MainAxisSize.min, children: [
+        if (icon != null) ...[Icon(icon, size: 15, color: DeuFraColors.red), const SizedBox(width: 6)],
+        Text(text.toUpperCase(), style: const TextStyle(color: DeuFraColors.red, fontSize: 12, fontWeight: FontWeight.w900, letterSpacing: 1.1)),
+      ]);
+}
+
+class ScreenTitle extends StatelessWidget {
+  const ScreenTitle(this.text, {super.key, this.size = 29});
+  final String text; final double size;
+  @override
+  Widget build(BuildContext context) => Text(text,
+      style: TextStyle(fontSize: size, fontWeight: FontWeight.w900, letterSpacing: -.6, height: 1.08));
+}
+
+/// Pill chip: selected red (or blue), unselected white bordered.
+class MockChip extends StatelessWidget {
+  const MockChip({super.key, required this.label, required this.selected, required this.onTap, this.blue = false, this.icon});
+  final String label; final bool selected; final VoidCallback onTap; final bool blue; final IconData? icon;
+  @override
+  Widget build(BuildContext context) {
+    final fill = blue ? const Color(0xFF0284C7) : DeuFraColors.red;
+    return Material(
+      color: selected ? fill : Colors.white,
+      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(999),
+          side: BorderSide(color: selected ? fill : DeuFraColors.border)),
+      child: InkWell(
+        borderRadius: BorderRadius.circular(999), onTap: onTap,
+        child: Padding(padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 10),
+          child: Row(mainAxisSize: MainAxisSize.min, children: [
+            if (icon != null) ...[Icon(icon, size: 16, color: selected ? Colors.white : DeuFraColors.ink), const SizedBox(width: 6)],
+            Text(label, style: TextStyle(fontWeight: FontWeight.w800, fontSize: 14,
+                color: selected ? Colors.white : DeuFraColors.ink)),
+          ])),
+      ),
+    );
+  }
+}
+
+/// A/B/C/D answer option tile (lesson/quiz/review mockups).
+class OptionTile extends StatelessWidget {
+  const OptionTile({super.key, required this.letter, required this.text, required this.onTap, this.state = 0});
+  final String letter; final String text; final VoidCallback? onTap;
+  final int state; // 0 idle, 1 selected-red, 2 selected-blue, 3 correct, 4 wrong
+  @override
+  Widget build(BuildContext context) {
+    final (bg, border, badge) = switch (state) {
+      1 => (const Color(0xFFFFE4E6), DeuFraColors.red, DeuFraColors.red),
+      2 => (const Color(0xFFE0F2FE), const Color(0xFF0284C7), const Color(0xFF0284C7)),
+      3 => (const Color(0xFFDCFCE7), DeuFraColors.green, DeuFraColors.green),
+      4 => (const Color(0xFFFFE4E6), DeuFraColors.red, DeuFraColors.red),
+      _ => (Colors.white, DeuFraColors.border, const Color(0xFFF4F4F5)),
+    };
+    return Material(
+      color: bg,
+      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(14),
+          side: BorderSide(color: border, width: state == 0 ? 1 : 1.6)),
+      child: InkWell(
+        borderRadius: BorderRadius.circular(14), onTap: onTap,
+        child: Padding(padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 13),
+          child: Row(children: [
+            CircleAvatar(radius: 15, backgroundColor: badge,
+                child: Text(letter, style: TextStyle(fontWeight: FontWeight.w900, fontSize: 13,
+                    color: state == 0 ? DeuFraColors.muted : Colors.white))),
+            const SizedBox(width: 12),
+            Expanded(child: Text(text, style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w600))),
+          ])),
+      ),
+    );
+  }
+}
+
+/// White soft-shadow card, radius 20 (mockup cards).
+class SoftCard extends StatelessWidget {
+  const SoftCard({super.key, required this.child, this.color, this.padding = const EdgeInsets.all(18), this.onTap});
+  final Widget child; final Color? color; final EdgeInsets padding; final VoidCallback? onTap;
+  @override
+  Widget build(BuildContext context) {
+    final dark = Theme.of(context).brightness == Brightness.dark;
+    return Container(
+      decoration: BoxDecoration(
+        color: color ?? (dark ? const Color(0xFF18181B) : Colors.white),
+        borderRadius: BorderRadius.circular(20),
+        border: Border.all(color: dark ? const Color(0xFF27272A) : const Color(0xFFECECF0)),
+        boxShadow: [BoxShadow(color: Colors.black.withValues(alpha: .045), blurRadius: 16, offset: const Offset(0, 5))],
+      ),
+      child: Material(color: Colors.transparent,
+        child: InkWell(borderRadius: BorderRadius.circular(20), onTap: onTap,
+            child: Padding(padding: padding, child: child))),
+    );
+  }
+}
+
+class SpeechBubble extends StatelessWidget {
+  const SpeechBubble(this.text, {super.key});
+  final String text;
+  @override
+  Widget build(BuildContext context) => Container(
+        padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
+        decoration: BoxDecoration(color: Colors.white, borderRadius: BorderRadius.circular(999),
+            border: Border.all(color: const Color(0xFFBAE6FD))),
+        child: Text(text, style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 13)),
+      );
+}
+
+/// Rounded progress track with red/blue fill.
+class MockProgress extends StatelessWidget {
+  const MockProgress({super.key, required this.value, this.color = DeuFraColors.red, this.height = 8});
+  final double value; final Color color; final double height;
+  @override
+  Widget build(BuildContext context) => ClipRRect(
+        borderRadius: BorderRadius.circular(999),
+        child: LinearProgressIndicator(value: value.clamp(0, 1), minHeight: height,
+            color: color, backgroundColor: const Color(0xFFF0F0F3)),
+      );
 }

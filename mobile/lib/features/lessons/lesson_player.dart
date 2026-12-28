@@ -283,15 +283,17 @@ class _State extends State<LessonPlayerScreen> {
   }
 
   Widget _topBar(BuildContext c, String chip) => Padding(
-        padding: const EdgeInsets.fromLTRB(12, 12, 20, 4),
-        child: Row(children: [
-          TextButton.icon(
-            onPressed: () => Navigator.of(c).maybePop(),
-            icon: const Icon(Icons.arrow_back),
-            label: const Text('Back'),
-          ),
-          const Spacer(),
-          if (chip.isNotEmpty) Chip(label: Text(chip)),
+        padding: const EdgeInsets.fromLTRB(20, 14, 20, 4),
+        child: Column(children: [
+          AppTopBar(initial: (widget.auth.user?.name.isNotEmpty ?? false) ? widget.auth.user!.name[0].toUpperCase() : 'G'),
+          Row(children: [
+            IconButton(icon: const Icon(Icons.arrow_back), onPressed: () => Navigator.of(c).maybePop()),
+            const Spacer(),
+            if (chip.isNotEmpty)
+              Container(padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
+                decoration: BoxDecoration(color: const Color(0xFFFFE4E6), borderRadius: BorderRadius.circular(999)),
+                child: Text(chip, style: const TextStyle(color: DeuFraColors.red, fontWeight: FontWeight.w800, fontSize: 12.5))),
+          ]),
         ]),
       );
 
@@ -299,47 +301,51 @@ class _State extends State<LessonPlayerScreen> {
     final following = _map(_data?['following']);
     final next = _s(_data?['nextLesson'], _s(following['slug']));
     final stars = _game?.stars ?? 3;
-    return Column(children: [
-      _topBar(c, _s(lesson['level'])),
-      Expanded(
-        child: Center(
-          child: Padding(
-            padding: const EdgeInsets.all(24),
-            child: Column(mainAxisSize: MainAxisSize.min, children: [
-              const Pip(size: 170),
-              const SizedBox(height: 12),
-              const Text('Lesson complete!',
-                  style: TextStyle(fontSize: 28, fontWeight: FontWeight.w900)),
-              const SizedBox(height: 8),
-              Row(mainAxisAlignment: MainAxisAlignment.center, children: [
-                for (var i = 0; i < 3; i++)
-                  Icon(Icons.star,
-                      size: 40,
-                      color: i < stars
-                          ? const Color(0xFFF59E0B)
-                          : DeuFraColors.border),
-              ]),
-              const SizedBox(height: 8),
-              const Text('+30 XP earned',
-                  style: TextStyle(
-                      fontWeight: FontWeight.w800, color: DeuFraColors.green)),
-              const SizedBox(height: 24),
-              if (next.isNotEmpty)
-                ChunkyButton(
-                  label: 'Next lesson',
-                  onPressed: () => Navigator.of(c).pushReplacement(
-                      MaterialPageRoute(
-                          builder: (_) => LessonPlayerScreen(
-                              auth: widget.auth, slug: next))),
-                ),
-              const SizedBox(height: 10),
-              TextButton(
-                  onPressed: () => Navigator.of(c).maybePop(),
-                  child: const Text('Back to my path')),
-            ]),
-          ),
-        ),
-      ),
+    const confetti = [DeuFraColors.red, Color(0xFF0284C7), Color(0xFFF59E0B), Color(0xFFEC4899), Color(0xFF22C55E)];
+    return ListView(padding: const EdgeInsets.fromLTRB(24, 14, 24, 30), children: [
+      AppTopBar(initial: (widget.auth.user?.name.isNotEmpty ?? false) ? widget.auth.user!.name[0].toUpperCase() : 'G'),
+      const SizedBox(height: 26),
+      Stack(alignment: Alignment.center, children: [
+        const PipDisc(size: 216),
+        for (var i = 0; i < 14; i++)
+          Positioned(
+            left: 18.0 + (i * 47) % 280, top: (i * 29) % 190,
+            child: Transform.rotate(angle: i * .7,
+              child: Container(width: i.isEven ? 12 : 7, height: 6,
+                  decoration: BoxDecoration(color: confetti[i % confetti.length],
+                      borderRadius: BorderRadius.circular(3))))),
+      ]),
+      const SizedBox(height: 24),
+      const Center(child: ScreenTitle('Lesson complete!', size: 30)),
+      const SizedBox(height: 9),
+      const Text("Great job! You finished today's\nlesson.", textAlign: TextAlign.center,
+          style: TextStyle(color: Color(0xFF52525B), fontSize: 15.5, height: 1.4)),
+      const SizedBox(height: 24),
+      SoftCard(child: Row(children: [
+        const CircleAvatar(radius: 24, backgroundColor: Color(0xFFFEF3C7),
+            child: Icon(Icons.star, color: Color(0xFFF59E0B), size: 26)),
+        const SizedBox(width: 14),
+        const Expanded(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+          Text('XP earned', style: TextStyle(color: Color(0xFF52525B), fontSize: 13)),
+          Text('+30 XP', style: TextStyle(fontSize: 21, fontWeight: FontWeight.w900)),
+        ])),
+        Column(children: [
+          Row(mainAxisSize: MainAxisSize.min, children: [
+            for (var i = 0; i < 3; i++)
+              Icon(Icons.star, size: 25, color: i < stars ? const Color(0xFFF59E0B) : const Color(0xFFE4E4E7)),
+          ]),
+          Text('$stars of 3 stars', style: const TextStyle(color: Color(0xFF52525B), fontSize: 12.5)),
+        ]),
+      ])),
+      const SizedBox(height: 26),
+      if (next.isNotEmpty)
+        ChunkyButton(label: 'Continue', icon: Icons.arrow_forward,
+            onPressed: () => Navigator.of(c).pushReplacement(MaterialPageRoute(
+                builder: (_) => LessonPlayerScreen(auth: widget.auth, slug: next)))),
+      const SizedBox(height: 14),
+      Center(child: TextButton(onPressed: () => Navigator.of(c).maybePop(),
+          child: const Text('Back to home', style: TextStyle(color: DeuFraColors.ink,
+              fontWeight: FontWeight.w800, decoration: TextDecoration.underline)))),
     ]);
   }
 
@@ -515,37 +521,25 @@ class _State extends State<LessonPlayerScreen> {
     return ListView(
       padding: const EdgeInsets.fromLTRB(20, 12, 20, 32),
       children: [
+        AppTopBar(initial: (widget.auth.user?.name.isNotEmpty ?? false) ? widget.auth.user!.name[0].toUpperCase() : 'G'),
+        const SizedBox(height: 10),
         Row(children: [
-          TextButton.icon(
-            onPressed: () => setState(() => _playing = false),
-            icon: const Icon(Icons.arrow_back),
-            label: const Text('Back'),
-          ),
-          const Spacer(),
-          Text('Question ${game.index + 1} of ${game.total}',
-              style: const TextStyle(fontWeight: FontWeight.w800)),
+          IconButton(icon: const Icon(Icons.arrow_back), onPressed: () => setState(() => _playing = false)),
+          Expanded(child: Center(child: Text('Lesson ${game.index + 1} of ${game.total}',
+              style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 15)))),
+          const SizedBox(width: 48),
         ]),
-        const SizedBox(height: 8),
-        LinearProgressIndicator(
-          value: game.progress,
-          minHeight: 10,
-          borderRadius: BorderRadius.circular(5),
-          color: DeuFraColors.red,
-          backgroundColor: DeuFraColors.border,
-        ),
+        const SizedBox(height: 6),
+        Row(children: [
+          Expanded(child: MockProgress(value: game.progress, height: 7)),
+          const SizedBox(width: 12),
+          Text('${game.index + 1} / ${game.total}',
+              style: const TextStyle(color: Color(0xFF52525B), fontWeight: FontWeight.w700)),
+        ]),
         // Feedback ON TOP of the question (Dev rule).
         if (_feedback != null) _banner(_feedback!.$1, _feedback!.$2),
         const SizedBox(height: 16),
-        Container(
-          padding: const EdgeInsets.all(14),
-          decoration: BoxDecoration(
-            color: const Color(0xFFEFF6FF),
-            borderRadius: BorderRadius.circular(18),
-          ),
-          child: Text(_s(round['instruction'], 'Answer'),
-              textAlign: TextAlign.center,
-              style: const TextStyle(fontWeight: FontWeight.w800)),
-        ),
+        Align(alignment: Alignment.centerLeft, child: Eyebrow(_s(round['instruction'], 'Answer'))),
         const SizedBox(height: 16),
         _RoundPlayer(
           key: ValueKey(game.index),
@@ -623,41 +617,37 @@ class _RoundState extends State<_RoundPlayer> {
 
   Widget _choice() {
     final answer = _s(r['answer']);
+    final options = _list(r['options']);
     return Column(children: [
-      _prompt(_s(r['prompt'])),
-      if (_s(r['speak']).isNotEmpty)
-        IconButton.filled(
-          icon: const Icon(Icons.volume_up),
-          onPressed: () =>
-              BackendPipVoice(widget.auth.api).speak(_s(r['speak']), widget.lang),
-        ),
-      for (final o in _list(r['options']))
-        Padding(
-          padding: const EdgeInsets.only(top: 10),
-          child: SizedBox(
-            width: double.infinity,
-            child: OutlinedButton(
-              style: OutlinedButton.styleFrom(
-                padding: const EdgeInsets.all(16),
-                backgroundColor: _picked == '$o'
-                    ? ('$o' == answer
-                        ? DeuFraColors.green
-                        : DeuFraColors.red)
-                    : null,
-                foregroundColor: _picked == '$o' ? Colors.white : null,
-              ),
-              onPressed: () {
-                setState(() => _picked = '$o');
-                widget.onAnswer('$o' == answer, _s(r['why']));
-                if ('$o' != answer) {
-                  Future<void>.delayed(const Duration(milliseconds: 600),
-                      () { if (mounted) setState(() => _picked = null); });
-                }
-              },
-              child: Text('$o', style: const TextStyle(fontSize: 17)),
-            ),
-          ),
-        ),
+      SoftCard(padding: const EdgeInsets.all(22), child: Stack(children: [
+        Center(child: Padding(padding: const EdgeInsets.symmetric(vertical: 26),
+          child: Text(_s(r['prompt']), textAlign: TextAlign.center,
+              style: const TextStyle(fontSize: 31, fontWeight: FontWeight.w900)))),
+        if (_s(r['speak']).isNotEmpty)
+          Align(alignment: Alignment.topRight, child: Material(
+            color: const Color(0xFFEAF4FD), shape: RoundedRectangleBorder(
+                borderRadius: BorderRadius.circular(12), side: const BorderSide(color: Color(0xFFBAE6FD))),
+            child: InkWell(borderRadius: BorderRadius.circular(12),
+              onTap: () => BackendPipVoice(widget.auth.api).speak(_s(r['speak']), widget.lang),
+              child: const SizedBox(width: 44, height: 44,
+                  child: Icon(Icons.volume_up_outlined, color: Color(0xFF0284C7)))))),
+      ])),
+      const SizedBox(height: 22),
+      for (var k = 0; k < options.length; k++) ...[
+        OptionTile(letter: 'ABCD'[k % 4], text: '${options[k]}',
+          state: _picked == null ? 0
+              : '${options[k]}' == answer && _picked == '${options[k]}' ? 3
+              : _picked == '${options[k]}' ? 1 : 0,
+          onTap: () {
+            setState(() => _picked = '${options[k]}');
+            widget.onAnswer('${options[k]}' == answer, _s(r['why']));
+            if ('${options[k]}' != answer) {
+              Future<void>.delayed(const Duration(milliseconds: 600),
+                  () { if (mounted) setState(() => _picked = null); });
+            }
+          }),
+        const SizedBox(height: 12),
+      ],
     ]);
   }
 
