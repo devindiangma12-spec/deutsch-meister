@@ -3,6 +3,7 @@ import '../core/auth.dart';
 import '../core/theme.dart';
 import '../widgets/widgets.dart';
 import 'speaking/voice.dart';
+import 'lessons/lesson_player.dart';
 
 typedef Json = Map<String, dynamic>;
 List<dynamic> _list(dynamic v) => v is List ? v : const [];
@@ -347,7 +348,12 @@ class _LessonsState extends _FetchState<LessonsScreen> {
     final offset = [0.0, 56.0, 88.0, 56.0][i % 4];
     return Padding(
       padding: EdgeInsets.only(left: 32 + offset, right: 20, top: 10),
-      child: Row(
+      child: InkWell(
+        borderRadius: BorderRadius.circular(20),
+        onTap: () => Navigator.of(c).push(MaterialPageRoute(
+            builder: (_) =>
+                LessonPlayerScreen(auth: widget.auth, slug: _s(l['slug'])))),
+        child: Row(
         children: [
           Container(
             width: 64,
@@ -405,6 +411,7 @@ class _LessonsState extends _FetchState<LessonsScreen> {
             ),
           ),
         ],
+        ),
       ),
     );
   }
