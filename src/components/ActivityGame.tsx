@@ -79,6 +79,57 @@ export default function ActivityGame({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [activity.id]);
 
+  // Resume where left off (Dev, 2026-12-28): closing app/site mid-lesson
+  // resumes at the exact question. Server session for logged-in users
+  // (same place on website + app), localStorage for guests. A completed
+  // activity never resumes/repeats — the page sends the learner forward.
+  const restored = useRef(false);
+  useEffect(() => {
+    if (activity.completed || restored.current) return;
+    restored.current = true;
+    const apply = (sess: any) => {
+      if (!sess || typeof sess.roundIdx !== "number") return;
+      const idx = Math.max(0, Math.min(sess.roundIdx, total - 1));
+      if (idx <= 0 && !sess.score && !sess.skipped) return;
+      scoredRounds.current = new Set(Array.isArray(sess.scoredRounds) ? sess.scoredRounds : []);
+      scoreRef.current = sess.score ?? scoredRounds.current.size;
+      skippedRef.current = sess.skipped ?? 0;
+      if (Array.isArray(sess.firstTry)) {
+        firstTry.current = new Map(sess.firstTry);
+        setFirstScore([...firstTry.current.values()].filter(Boolean).length);
+      }
+      setScore(scoreRef.current); setSkipped(skippedRef.current); setRoundIdx(idx);
+    };
+    fetch(`/api/lessons?view=session&slug=${encodeURIComponent(activity.id)}`)
+      .then((r) => r.json())
+      .then((d) => {
+        if (d.session) apply(d.session);
+        else { try { apply(JSON.parse(localStorage.getItem(`deufra-session-${activity.id}`) ?? "null")); } catch {} }
+      })
+      .catch(() => { try { apply(JSON.parse(localStorage.getItem(`deufra-session-${activity.id}`) ?? "null")); } catch {} });
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [activity.id]);
+
+  function saveSession(nextIdx: number) {
+    if (activity.completed) return;
+    const sess = {
+      roundIdx: nextIdx, score: scoreRef.current, skipped: skippedRef.current,
+      scoredRounds: [...scoredRounds.current], firstTry: [...firstTry.current.entries()],
+    };
+    try { localStorage.setItem(`deufra-session-${activity.id}`, JSON.stringify(sess)); } catch {}
+    fetch("/api/lessons", {
+      method: "POST", headers: { "Content-Type": "application/json" }, keepalive: true,
+      body: JSON.stringify({ action: "save-session", slug: activity.id, ...sess }),
+    }).catch(() => {});
+  }
+  function clearSession() {
+    try { localStorage.removeItem(`deufra-session-${activity.id}`); } catch {}
+    fetch("/api/lessons", {
+      method: "POST", headers: { "Content-Type": "application/json" }, keepalive: true,
+      body: JSON.stringify({ action: "clear-session", slug: activity.id }),
+    }).catch(() => {});
+  }
+
   /** Record one item attempt once per round (first wrong, first right). */
   function recordItem(targetText: string, english: string | undefined, form: ReviewForm, ok: boolean, isReview = false, skippedItem = false) {
     if (activity.lessonOrder === undefined || !targetText) return;
@@ -130,10 +181,12 @@ export default function ActivityGame({
         }).catch(() => null);
         setFinished(true);
         if (!r || !r.ok) { setBossFailed(true); return; } // repair + retry
+        clearSession();
         onDone(activity.id);
         return;
       }
       setFinished(true);
+      clearSession();
       if (!activity.completed) {
         await fetch("/api/lessons", {
           method: "POST", headers: { "Content-Type": "application/json" },
@@ -145,7 +198,7 @@ export default function ActivityGame({
         }).catch(() => {});
       }
       onDone(activity.id);
-    } else setRoundIdx(roundIdx + 1);
+    } else { saveSession(roundIdx + 1); setRoundIdx(roundIdx + 1); }
   }
   const nextRef = useRef(next);
   nextRef.current = next;
@@ -187,6 +240,7 @@ export default function ActivityGame({
     setSkipped(0);
     setFirstScore(0); setScore(0); setRoundIdx(0);
     setFinished(false); setBossFailed(false); setFeedback(null);
+    clearSession();
   }
 
   const mood: MascotMood = finished ? "celebrate" : feedback ? (feedback.ok ? "celebrate" : "sad") : "idle";

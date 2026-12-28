@@ -73,6 +73,18 @@ function ActivityInner() {
             </Link>
           )}
         </div>
+      ) : activity.completed && !cleared ? (
+        <div className="card mt-6 text-center">
+          <div className="mb-2 flex justify-center">
+            <Mascot size={104} lang={actLang} mood="celebrate" message="Completed" />
+          </div>
+          <p className="display mb-2 text-2xl font-extrabold"><Icon name="check" /> Game completed</p>
+          <p className="mb-5 text-lg font-semibold text-ink/60">Done — keep moving forward on your path!</p>
+          <Link href={`/learn/lessons?lang=${actLang}`}
+            className="btn-primary inline-block min-h-[60px] px-8 py-3 text-xl">
+            <Icon name="play" /> Go to my path
+          </Link>
+        </div>
       ) : (
         <div className="card mt-6">
           <ActivityGame activity={activity} lang={actLang}

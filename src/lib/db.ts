@@ -226,6 +226,25 @@ export const Mistake: Model<any> =
 export const Activity: Model<any> =
   mongoose.models.Activity || mongoose.model("Activity", activitySchema);
 
+/** In-progress lesson game (Dev, 2026-12-28): closing the app/site
+ *  mid-lesson must resume at the exact question, never restart.
+ *  One live session per user per activity slug, saved server-side so
+ *  website and app resume the same place. Cleared on completion;
+ *  a completed lesson itself can never be repeated. */
+const lessonSessionSchema = new Schema({
+  userId: { type: Schema.Types.ObjectId, ref: "User", index: true },
+  slug: { type: String, index: true }, // activity slug, e.g. de:u1:l3:act:lesson
+  language: String,
+  roundIdx: { type: Number, default: 0 },
+  score: { type: Number, default: 0 },
+  skipped: { type: Number, default: 0 },
+  scoredRounds: { type: [Number], default: [] },
+  firstTry: { type: [Schema.Types.Mixed], default: [] }, // [[roundIdx, ok], ...] boss
+}, { timestamps: true });
+lessonSessionSchema.index({ userId: 1, slug: 1 }, { unique: true });
+export const LessonSession: Model<any> =
+  mongoose.models.LessonSession || mongoose.model("LessonSession", lessonSessionSchema);
+
 /** One speaking-practice session + its end-of-session summary, saved to that
  *  language's own progress (German and French sessions never mix). */
 const speakingSessionSchema = new Schema(

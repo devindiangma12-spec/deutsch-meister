@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { connectDb, LessonProgress, awardXp } from "@/lib/db";
+import { connectDb, LessonProgress, LessonSession, awardXp } from "@/lib/db";
 import { currentUser } from "@/lib/auth";
 import { serialLessons, lessonReviewItems, type LangCode } from "@/lib/content";
 import { activitiesFor } from "@/lib/activities";
@@ -39,6 +39,17 @@ export async function GET(req: Request) {
       totalLessons: all.length, languageChoice,
     });
   }
+  // In-progress game session for one activity (resume where left off).
+  if (view === "session" && slug) {
+    if (!user) return NextResponse.json({ session: null });
+    await connectDb();
+    const session = await LessonSession.findOne({ userId: user.id, slug }).lean();
+    return NextResponse.json({ session: session ? {
+      roundIdx: session.roundIdx ?? 0, score: session.score ?? 0,
+      skipped: session.skipped ?? 0, scoredRounds: session.scoredRounds ?? [],
+      firstTry: session.firstTry ?? [],
+    } : null });
+  }
   // One lesson page: that lesson in full + neighbours, not all 637.
   if (slug) {
     const idx = all.findIndex((l) => l.slug === slug);
@@ -49,7 +60,7 @@ export async function GET(req: Request) {
       lesson: { ...all[idx], id: slug, completed: done.has(slug) },
       prev: prev ? slimLesson(prev, done) : null,
       following: following ? slimLesson(following, done) : null,
-      index: idx, total: all.length, languageChoice,
+      index: idx, total: all.length, languageChoice, nextLesson: next?.slug ?? null,
     });
   }
   // Path page: slim circles only (no dialogue/grammar/exercises payload).
@@ -78,6 +89,35 @@ export async function POST(req: Request) {
   const user = await currentUser();
   if (!user) return NextResponse.json({ error: "Login required." }, { status: 401 });
   const body = await req.json().catch(() => ({}));
+  // Resume session save/clear (Dev, 2026-12-28): every question advance
+  // saves here so closing app/site resumes at the exact question.
+  if (body.action === "save-session" || body.action === "clear-session") {
+    const sSlug = String(body.slug ?? "");
+    if (!sSlug) return NextResponse.json({ error: "slug required." }, { status: 400 });
+    await connectDb();
+    if (body.action === "clear-session") {
+      await LessonSession.deleteOne({ userId: user.id, slug: sSlug });
+      return NextResponse.json({ ok: true });
+    }
+    // Never save a session for an already-completed lesson/activity:
+    // completed means move forward, no repeat (Dev, 2026-12-28).
+    const doneSlug = sSlug.replace(/:act:lesson$/, "");
+    const already = await LessonProgress.exists({ userId: user.id, slug: { $in: [sSlug, doneSlug] } });
+    if (already) return NextResponse.json({ ok: true, alreadyCompleted: true });
+    const num = (v: any, max: number) => Math.max(0, Math.min(max, Math.floor(Number(v) || 0)));
+    await LessonSession.findOneAndUpdate(
+      { userId: user.id, slug: sSlug },
+      { $set: {
+        language: sSlug.startsWith("fr:") ? "fr" : "de",
+        roundIdx: num(body.roundIdx, 100), score: num(body.score, 100),
+        skipped: num(body.skipped, 50),
+        scoredRounds: Array.isArray(body.scoredRounds) ? body.scoredRounds.slice(0, 100).map((n: any) => num(n, 100)) : [],
+        firstTry: Array.isArray(body.firstTry) ? body.firstTry.slice(0, 100) : [],
+      } },
+      { upsert: true },
+    );
+    return NextResponse.json({ ok: true });
+  }
   const slug = body.slug ?? body.lessonId;
   if (!slug) return NextResponse.json({ error: "slug required." }, { status: 400 });
   await connectDb();
@@ -147,6 +187,7 @@ export async function POST(req: Request) {
       }
     }
     await LessonProgress.create({ userId: user.id, slug, language: lang });
+    await LessonSession.deleteMany({ userId: user.id, slug: { $in: [slug, `${slug}:act:lesson`] } }).catch(() => null);
     await awardXp(user.id, isActivity ? 10 : String(slug).includes(":boss") ? 30 : 20, lang);
     if (!isActivity) {
       // Spaced retention: 3 items from this lesson return in 1/3/7/14/30 days.

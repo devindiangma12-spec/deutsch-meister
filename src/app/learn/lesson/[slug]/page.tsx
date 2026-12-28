@@ -103,6 +103,35 @@ function LessonInner() {
     load();
   }
 
+  // Completed lesson can never be repeated (Dev, 2026-12-28): tapping a
+  // done circle shows Completed and sends the learner forward to the
+  // next lesson. Review/mistake-review stays separate and keeps working.
+  if (lesson.completed && !cleared) {
+    const goSlug = data.nextLesson ?? following?.slug ?? null;
+    return (
+      <div className="mx-auto max-w-2xl py-12">
+        {backBtn}
+        <div className="card mt-5 text-center">
+          <div className="mb-2 flex justify-center">
+            <Mascot size={110} lang={slugLang} mood="celebrate" message="Completed" />
+          </div>
+          <p className="display mb-2 text-3xl font-extrabold"><Icon name="check" /> Lesson completed</p>
+          <p className="mb-5 text-lg font-semibold text-ink/60">
+            {lesson.unit} · {lesson.role} — done. Keep moving forward!
+          </p>
+          {goSlug ? (
+            <Link href={`/learn/lesson/${encodeURIComponent(goSlug)}`}
+              className="btn-primary inline-block min-h-[60px] px-8 py-3 text-xl">
+              <Icon name="play" /> Go to my next lesson
+            </Link>
+          ) : (
+            <p className="text-lg font-bold text-emerald-800">Whole path completed. Amazing!</p>
+          )}
+        </div>
+      </div>
+    );
+  }
+
   if (locked) {
     return (
       <div className="mx-auto max-w-2xl py-12">

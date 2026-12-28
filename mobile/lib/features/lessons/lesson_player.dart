@@ -62,6 +62,17 @@ class LessonGame {
     index++;
   }
 
+  /// Resume exactly where left off (Dev, 2026-12-28).
+  void restore({required int index, required int correct, required int skipped}) {
+    this.index = index.clamp(0, total);
+    this.correct = correct;
+    this.skipped = skipped;
+    for (var i = 0; i < this.index; i++) {
+      _attempted.add(i);
+    }
+    firstTryCorrect = correct;
+  }
+
   bool get passed => boss
       ? firstTryCorrect >= (total * 0.8).ceil()
       : correct + skipped == total && skipped <= total ~/ 2;
@@ -83,6 +94,7 @@ class _State extends State<LessonPlayerScreen> {
   bool _cleared = false;
   String? _gateMsg;
   LessonGame? _game;
+  Json? _session;
   (bool, String)? _feedback; // shown ON TOP of question (Dev rule)
 
   String get _lang => widget.slug.startsWith('fr:') ? 'fr' : 'de';
@@ -100,11 +112,14 @@ class _State extends State<LessonPlayerScreen> {
             '/api/lessons?lang=$_lang&slug=${Uri.encodeComponent(widget.slug)}'),
         widget.auth.api.get(
             '/api/activities?lang=$_lang&lesson=${Uri.encodeComponent(widget.slug)}'),
+        widget.auth.api.get(
+            '/api/lessons?view=session&slug=${Uri.encodeComponent('${widget.slug}:act:lesson')}'),
       ]);
       if (!mounted) return;
       setState(() {
         _data = results[0];
         _activity = _map(results[1]['activity']);
+        _session = _map(results[2]['session']);
         _error = null;
       });
     } catch (e) {
@@ -120,7 +135,31 @@ class _State extends State<LessonPlayerScreen> {
         _feedback = null;
         _game = LessonGame(
             total: _rounds.length, boss: _activity?['boss'] == true);
+        final sess = _session;
+        if (sess != null && sess.isNotEmpty) {
+          _game!.restore(
+            index: (sess['roundIdx'] as num?)?.toInt() ?? 0,
+            correct: (sess['score'] as num?)?.toInt() ?? 0,
+            skipped: (sess['skipped'] as num?)?.toInt() ?? 0,
+          );
+        }
       });
+
+  /// Save in-progress state after every question (Dev, 2026-12-28):
+  /// closing the app resumes at the exact question, server-side so
+  /// website and app share the same place.
+  void _saveSession() {
+    final game = _game;
+    if (game == null || game.finished) return;
+    widget.auth.api.post('/api/lessons', {
+      'action': 'save-session',
+      'slug': _s(_activity?['id'], '${widget.slug}:act:lesson'),
+      'roundIdx': game.index,
+      'score': game.correct,
+      'skipped': game.skipped,
+      'scoredRounds': [for (var i = 0; i < game.index; i++) i],
+    }).catchError((_) => <String, dynamic>{});
+  }
 
   Future<void> _onAnswer(bool ok, [String? why]) async {
     final game = _game!;
@@ -135,6 +174,7 @@ class _State extends State<LessonPlayerScreen> {
       await Future<void>.delayed(const Duration(milliseconds: 700));
       await _finish();
     } else if (advanced) {
+      _saveSession();
       await Future<void>.delayed(const Duration(milliseconds: 700));
       if (mounted) setState(() => _feedback = null);
     }
@@ -237,6 +277,7 @@ class _State extends State<LessonPlayerScreen> {
       ]);
     }
     if (_cleared) return _complete(c, lesson);
+    if (completed) return _completedView(c, lesson);
     if (_playing && _game != null && !_game!.finished) return _gameView(c);
     return _lessonView(c, lesson, completed);
   }
@@ -302,6 +343,45 @@ class _State extends State<LessonPlayerScreen> {
     ]);
   }
 
+  /// Completed lesson can never be repeated (Dev, 2026-12-28).
+  Widget _completedView(BuildContext c, Json lesson) {
+    final following = _map(_data?['following']);
+    final next = _s(_data?['nextLesson'], _s(following['slug']));
+    return Column(children: [
+      _topBar(c, _s(lesson['level'])),
+      Expanded(
+        child: Center(
+          child: Padding(
+            padding: const EdgeInsets.all(24),
+            child: Column(mainAxisSize: MainAxisSize.min, children: [
+              const Pip(size: 150),
+              const SizedBox(height: 12),
+              const Text('Lesson completed',
+                  style: TextStyle(fontSize: 28, fontWeight: FontWeight.w900)),
+              const SizedBox(height: 8),
+              Text('${_s(lesson['unit'])} · ${_s(lesson['role'])} — done. Keep moving forward!',
+                  textAlign: TextAlign.center,
+                  style: const TextStyle(color: DeuFraColors.muted)),
+              const SizedBox(height: 24),
+              if (next.isNotEmpty)
+                ChunkyButton(
+                  label: 'Go to my next lesson',
+                  onPressed: () => Navigator.of(c).pushReplacement(
+                      MaterialPageRoute(
+                          builder: (_) => LessonPlayerScreen(
+                              auth: widget.auth, slug: next))),
+                ),
+              const SizedBox(height: 10),
+              TextButton(
+                  onPressed: () => Navigator.of(c).maybePop(),
+                  child: const Text('Back to my path')),
+            ]),
+          ),
+        ),
+      ),
+    ]);
+  }
+
   Widget _lessonView(BuildContext c, Json lesson, bool completed) {
     final idx = (_data?['index'] as num?)?.toInt() ?? 0;
     final total = (_data?['total'] as num?)?.toInt() ?? 0;
@@ -351,7 +431,7 @@ class _State extends State<LessonPlayerScreen> {
                   message: 'The 24-question game is on its way.')
             else
               ChunkyButton(
-                label: completed ? 'Play again' : 'Now play the game!',
+                label: (_session != null && _session!.isNotEmpty && ((_session!['roundIdx'] as num?)?.toInt() ?? 0) > 0) ? 'Continue where I left off' : 'Now play the game!',
                 onPressed: _startGame,
               ),
           ]),
@@ -478,6 +558,7 @@ class _State extends State<LessonPlayerScreen> {
           TextButton(
             onPressed: () async {
               game.skip();
+              _saveSession();
               setState(() => _feedback = null);
               if (game.finished) await _finish();
             },
