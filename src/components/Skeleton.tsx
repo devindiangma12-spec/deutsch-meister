@@ -79,10 +79,22 @@ export default function Skeleton({ variant = "page", lines = 3, label = "Loading
         <div className="mt-6 grid gap-3">{[0,1,2].map((i)=>(<article key={i} className="card grid gap-2.5"><Bar w="52%" h={24}/><Bar w="94%" h={16}/><Bar w="78%" h={16}/></article>))}</div>
       </>)}
       {variant === "speaking" && (<>
-        <Head titleW="64%" mb={false}/>
-        <div className="card relative mt-6 overflow-hidden !px-4 !py-6 text-center sm:!px-8">
+        <Bar w="170px" h={14} r={7}/><Bar w="64%" h={34} r={12} className="mb-2 mt-2"/>
+        {/* level pill + focus chips + voice speed, wrapping like the real row */}
+        <div className="mb-2 flex flex-wrap items-center gap-1.5">
+          <Bar w="300px" h={44} r={999}/>
+          <Bar w="110px" h={44} r={999}/><Bar w="120px" h={44} r={999}/><Bar w="130px" h={44} r={999}/>
+          <span className="ml-auto flex items-center gap-2"><Bar w="92px" h={18}/><Bar w="92px" h={44} r={999}/><Bar w="104px" h={44} r={999}/></span>
+        </div>
+        {/* scenario chips */}
+        <div className="mb-4 flex flex-wrap gap-1.5">
+          {[110,190,130,120,180,150,140].map((w,i)=><Bar key={i} w={`${w}px`} h={44} r={999}/>)}
+        </div>
+        <div className="card relative overflow-hidden !px-4 !py-6 text-center sm:!px-8">
           <div className="flex justify-center"><Circle size={210}/></div>
-          <Bar w="62%" h={44} r={16} className="mx-auto mt-3"/><Bar w="78%" h={52} r={16} className="mx-auto mt-3"/>
+          <Bar w="120px" h={28} r={14} className="mx-auto mt-1"/>
+          <Bar w="150px" h={18} className="mx-auto mt-1"/>
+          <Bar w="78%" h={52} r={16} className="mx-auto mt-3"/>
           <div className="mx-auto mt-5 flex max-w-md items-center justify-center gap-3"><Circle size={64}/><Bar w="150px" h={52} r={999}/></div>
           <Bar w="88%" h={52} r={16} className="mx-auto mt-4"/>
         </div>
