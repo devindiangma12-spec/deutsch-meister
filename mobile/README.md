@@ -1,11 +1,17 @@
 # DeuFra Mobile
 
-## Status (28 Dec 2026, PR #18)
+## Status (28 Dec 2026, PR #18 merged + mock answering)
 Implemented: splash, login/register, choose-language, auth guard
 (logout/401 -> Login), floating pill nav + centre mic, Home, Lessons
-path, Speaking (text chat), Progress, Profile (theme, language switch,
-logout), Flashcards, Quiz, Reading, Review, Mock (paper load),
+path + lesson player (24-question game, feedback on top, complete/XP),
+Speaking (hybrid voice: phone speech-to-text, backend Pip TTS with
+phone-voice fallback), Progress, Profile (theme, language switch,
+logout), Flashcards, Quiz, Reading, Review, Mock exam (timed
+answering matching the website test pattern: Listening / Reading /
+Writing / Speaking, 4 × 25 = 100 points, auto-submit at zero,
+website pass rules, result review with feedback on top, new paper),
 Translator. All wired to live APIs with Bearer token in secure storage.
-Verified: flutter analyze (no issues), flutter test 5/5.
-Placeholders: drawn Pip until animated asset, speaking voice input,
-timed mock answering, lesson player.
+Verified: flutter analyze (no issues), flutter test 23/23.
+Placeholders: drawn Pip until the real animated asset arrives.
+APK/device test still pending: debug APK build was blocked in the VM
+(Gradle proxy), so build locally or in CI before release testing.

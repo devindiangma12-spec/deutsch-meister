@@ -4,6 +4,7 @@ import '../core/theme.dart';
 import '../widgets/widgets.dart';
 import 'speaking/voice.dart';
 import 'lessons/lesson_player.dart';
+import 'mock/mock_exam.dart';
 
 typedef Json = Map<String, dynamic>;
 List<dynamic> _list(dynamic v) => v is List ? v : const [];
@@ -1201,6 +1202,8 @@ class _MockState extends State<MockScreen> {
   String level = 'A1';
   @override
   Widget build(BuildContext c) {
+    final lang = widget.auth.lang;
+    final minutes = MockExam.minutesFor(lang, level);
     return ListView(
       padding: const EdgeInsets.all(20),
       children: [
@@ -1217,20 +1220,36 @@ class _MockState extends State<MockScreen> {
               Icon(Icons.info_outline, color: DeuFraColors.amber),
               SizedBox(width: 10),
               Expanded(
-                child: Text(
-                  'Practice only. Listening, Reading, Writing and Speaking. Pass: 60/100.',
-                ),
+                child: Text('Practice only — not official, no certificate.'),
               ),
             ],
           ),
         ),
+        const SizedBox(height: 16),
+        const Text(
+          'Listening · Reading · Writing · Speaking · 25 points each',
+          style: TextStyle(fontSize: 16, fontWeight: FontWeight.w600),
+        ),
+        const SizedBox(height: 8),
+        Text(
+          MockExam.passTextFor(lang, level),
+          style: const TextStyle(fontWeight: FontWeight.w800),
+        ),
+        const SizedBox(height: 4),
+        Text(
+          '$minutes minutes',
+          style: const TextStyle(
+              color: DeuFraColors.muted, fontWeight: FontWeight.w600),
+        ),
         const SizedBox(height: 20),
         Wrap(
           spacing: 8,
+          runSpacing: 8,
           children: [
             for (final lv in ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'])
               ChoiceChip(
-                label: Text(lv),
+                label: Text(
+                    lv == 'A1' ? '$lv · first steps' : '$lv · everyday life'),
                 selected: level == lv,
                 onSelected: (_) => setState(() => level = lv),
               ),
@@ -1240,45 +1259,13 @@ class _MockState extends State<MockScreen> {
         const Center(child: Pip(size: 130)),
         const SizedBox(height: 24),
         ChunkyButton(
-          label: 'Start my $level mock',
-          onPressed: () async {
-            try {
-              final d = await widget.auth.api.get(
-                '/api/mock?lang=${widget.auth.lang}&level=$level',
-              );
-              if (!c.mounted) return;
-              final paper = _map(d['paper']);
-              _push(
-                c,
-                ListView(
-                  padding: const EdgeInsets.all(20),
-                  children: [
-                    Text(
-                      '$level mock paper',
-                      style: Theme.of(c).textTheme.headlineMedium,
-                    ),
-                    const SizedBox(height: 12),
-                    Text(
-                      'Sections: ${_list(paper['sections']).length} · '
-                      'Questions: ${_list(paper['questions']).length}',
-                    ),
-                    const SizedBox(height: 12),
-                    const EmptyState(
-                      title: 'Paper loaded',
-                      message:
-                          'Full timed mock answering comes in the next milestone.',
-                    ),
-                  ],
-                ),
-              );
-            } catch (e) {
-              if (c.mounted) {
-                ScaffoldMessenger.of(
-                  c,
-                ).showSnackBar(SnackBar(content: Text(e.toString())));
-              }
-            }
-          },
+          label: 'Start my $level mock ($minutes min)',
+          onPressed: () => Navigator.of(c).push(
+            MaterialPageRoute(
+              builder: (_) =>
+                  MockExamScreen(auth: widget.auth, level: level),
+            ),
+          ),
         ),
       ],
     );
