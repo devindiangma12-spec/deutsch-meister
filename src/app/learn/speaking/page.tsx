@@ -729,7 +729,7 @@ function SpeakingInner() {
                 onPointerCancel={onMicUp}
                 onContextMenu={(e) => e.preventDefault()}
               >
-                <Icon name={locked ? "lock" : "mic"} className="h-9 w-9" colored={false} />
+                <Icon name={locked ? "lock" : "mic"} className="h-9 w-9" />
               </button>
               <button
                 type="button"

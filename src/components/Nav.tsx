@@ -7,7 +7,7 @@ import type { LanguageChoice } from "@/lib/choice";
 import TtsSpeedToggle, { VoicePicker } from "@/components/TtsSpeedToggle";
 
 type NavUser = { name: string; languageChoice: LanguageChoice | null; isAdmin?: boolean };
-type Item = { href: string; icon: string; label: string; tint: string };
+type Item = { href: string; icon: string; label: string };
 
 /**
  * Top bar + clean professional menu (Dev, 2026-12-25; menu cleanup same
@@ -64,31 +64,31 @@ export default function Nav() {
     {
       title: "Learn",
       items: [
-        { href: "/dashboard", icon: "home", label: "Dashboard", tint: "bg-brand/10" },
-        { href: `/learn/lessons?lang=${primaryLang}`, icon: "route", label: "Lesson path", tint: "bg-sky-100" },
-        { href: `/learn/speaking?lang=${primaryLang}`, icon: "fox", label: "Speaking with Pip", tint: "bg-red-100" },
-        { href: `/learn/review?lang=${primaryLang}`, icon: "star", label: "Daily review", tint: "bg-amber-100" },
-        { href: `/learn/flashcards?lang=${primaryLang}`, icon: "cards", label: "Flashcards", tint: "bg-sky-100" },
-        { href: `/learn/quiz?lang=${primaryLang}`, icon: "help", label: "Quiz", tint: "bg-red-100" },
+        { href: "/dashboard", icon: "home", label: "Dashboard" },
+        { href: `/learn/lessons?lang=${primaryLang}`, icon: "route", label: "Lesson path" },
+        { href: `/learn/speaking?lang=${primaryLang}`, icon: "fox", label: "Speaking with Pip" },
+        { href: `/learn/review?lang=${primaryLang}`, icon: "star", label: "Daily review" },
+        { href: `/learn/flashcards?lang=${primaryLang}`, icon: "cards", label: "Flashcards" },
+        { href: `/learn/quiz?lang=${primaryLang}`, icon: "help", label: "Quiz" },
       ],
     },
     {
       title: "More",
       items: [
-        { href: `/learn/reading?lang=${primaryLang}`, icon: "book", label: "Reading", tint: "bg-sky-100" },
-        { href: `/learn/reading?lang=${primaryLang}&tab=news`, icon: "globe", label: "World news", tint: "bg-sky-100" },
-        { href: "/translate", icon: "globe", label: "Translator", tint: "bg-sky-100" },
-        { href: "/learn/progress", icon: "books", label: "What you learned", tint: "bg-red-100" },
+        { href: `/learn/reading?lang=${primaryLang}`, icon: "book", label: "Reading" },
+        { href: `/learn/reading?lang=${primaryLang}&tab=news`, icon: "globe", label: "World news" },
+        { href: "/translate", icon: "globe", label: "Translator" },
+        { href: "/learn/progress", icon: "books", label: "What you learned" },
       ],
     },
     {
       title: "Account",
       items: [
-        { href: "/settings", icon: "gear", label: "Settings", tint: "bg-ink/5" },
+        { href: "/settings", icon: "gear", label: "Settings" },
         // Admin link ONLY for the admin account (server sets isAdmin in
         // /api/auth/me; /admin itself re-checks on the server).
         ...(user?.isAdmin
-          ? [{ href: "/admin", icon: "key", label: "Admin", tint: "bg-red-100" }]
+          ? [{ href: "/admin", icon: "key", label: "Admin" }]
           : []),
       ],
     },
@@ -151,10 +151,10 @@ export default function Nav() {
               {menuOpen && (
                 <div
                   role="menu"
-                  className="menu-sheet pop-origin absolute right-0 top-full z-50 mt-2.5 w-[min(94vw,22rem)] overflow-hidden rounded-3xl border border-ink/10 bg-white shadow-2xl"
+                  className="menu-sheet pop-origin absolute right-0 top-full z-50 mt-2.5 flex max-h-[calc(100dvh-5.5rem)] w-[min(94vw,22rem)] flex-col overflow-hidden rounded-3xl border border-ink/10 bg-white shadow-2xl"
                 >
                   {/* User header */}
-                  <div className="flex items-center gap-3 bg-sky-50 px-4 py-3.5">
+                  <div className="flex shrink-0 items-center gap-3 bg-sky-50 px-4 py-3.5">
                     <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-brand text-lg font-extrabold text-white">
                       {initial}
                     </span>
@@ -168,7 +168,7 @@ export default function Nav() {
                     </div>
                   </div>
 
-                  <div className="max-h-[75dvh] overflow-y-auto px-3 py-2">
+                  <div className="min-h-0 flex-1 overflow-y-auto px-3 py-2">
                     {groups.map((g) => (
                       <div key={g.title} className="mb-1">
                         <p className="px-1 pb-1.5 pt-2.5 text-[0.65rem] font-extrabold uppercase tracking-[0.14em] text-ink/35">
@@ -189,7 +189,7 @@ export default function Nav() {
                                   active ? "bg-brand/[0.08] ring-1 ring-brand/25" : "bg-paper/70 hover:bg-paper"
                                 }`}
                               >
-                                <span className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-xl text-base ${it.tint}`}>
+                                <span className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-xl ${active ? "bg-brand/10 text-brand" : "bg-ink/[0.05] text-ink/70"}`}>
                                   <Icon name={it.icon} className="h-6 w-6" />
                                 </span>
                                 <span className="min-w-0 flex-1">
@@ -205,7 +205,7 @@ export default function Nav() {
                     ))}
                   </div>
 
-                  <details className="border-t border-ink/10 px-4 py-2.5">
+                  <details className="max-h-[35dvh] shrink-0 overflow-y-auto border-t border-ink/10 px-4 py-2.5">
                     <summary className="cursor-pointer text-sm font-bold text-ink/60">
                       <Icon name="volume" /> Voice settings
                     </summary>
@@ -214,7 +214,7 @@ export default function Nav() {
                       <VoicePicker lang={primaryLang} />
                     </div>
                   </details>
-                  <div className="border-t border-ink/10 px-3 py-2.5">
+                  <div className="shrink-0 border-t border-ink/10 bg-white px-3 py-2.5">
                     <button
                       onClick={logout}
                       role="menuitem"
