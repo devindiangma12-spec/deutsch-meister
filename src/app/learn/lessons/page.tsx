@@ -1,5 +1,6 @@
 "use client";
 import { useCallback, useEffect, useMemo, useRef, useState, Suspense } from "react";
+import { createPortal } from "react-dom";
 import Skeleton from "@/components/Skeleton";
 import EmptyState from "@/components/EmptyState";
 import Icon from "@/components/Icon";
@@ -88,7 +89,7 @@ function LessonsInner() {
   const [visibleUnits, setVisibleUnits] = useState(6);
   const [showTop, setShowTop] = useState(false);
   useEffect(() => {
-    const onScroll = () => setShowTop(window.scrollY > 600);
+    const onScroll = () => setShowTop(window.scrollY > 300);
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => window.removeEventListener("scroll", onScroll);
@@ -461,12 +462,16 @@ function LessonsInner() {
           </p>
         </div>
       )}
-      {showTop && (
-        <button type="button" aria-label="Back to top"
+      {/* Portal to <body>: page-transition transforms on ancestors can
+          turn position:fixed into "fixed to the page" on mobile, which
+          left this button sitting at the very bottom instead of floating. */}
+      {showTop && createPortal(
+        <button type="button" aria-label="Back to top" title="Back to top"
           onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
-          className="fixed bottom-5 right-5 z-40 flex h-12 w-12 items-center justify-center rounded-full bg-brand text-xl font-black text-white shadow-lg">
+          className="back-to-top fixed bottom-[max(1.25rem,env(safe-area-inset-bottom))] right-5 z-[60] flex h-12 w-12 items-center justify-center rounded-full bg-brand text-xl font-black text-white shadow-lg">
           ↑
-        </button>
+        </button>,
+        document.body,
       )}
       <div className="card mt-12 text-center ring-2 ring-dashed ring-ink/15">
         <p className="display text-2xl font-extrabold"><Icon name="trophy" /> Full path: Pre-A1 to C2</p>

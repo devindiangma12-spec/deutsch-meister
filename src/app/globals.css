@@ -639,3 +639,16 @@ html.dark .bg-ink.text-white { color: #0f1720; }
 @media (prefers-reduced-motion: reduce) {
   .streak-flame-alive svg, .streak-flame-alive::before { animation: none; }
 }
+
+/* Back-to-top: gentle heartbeat — two soft beats, then rest.
+   Slight on purpose; transform/box-shadow only. */
+@keyframes back-to-top-heartbeat {
+  0%, 100% { transform: scale(1); box-shadow: 0 10px 24px -8px rgba(220,38,38,0.55), 0 0 0 0 rgba(220,38,38,0.28); }
+  12% { transform: scale(1.07); box-shadow: 0 12px 26px -8px rgba(220,38,38,0.6), 0 0 0 7px rgba(220,38,38,0); }
+  24% { transform: scale(1); }
+  36% { transform: scale(1.045); }
+  52%, 100% { transform: scale(1); box-shadow: 0 10px 24px -8px rgba(220,38,38,0.55), 0 0 0 0 rgba(220,38,38,0); }
+}
+.back-to-top { animation: back-to-top-heartbeat 2.6s ease-in-out infinite; }
+.back-to-top:active { transform: scale(0.94); }
+@media (prefers-reduced-motion: reduce) { .back-to-top { animation: none; } }

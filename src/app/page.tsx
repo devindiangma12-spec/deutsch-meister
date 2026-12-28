@@ -6,22 +6,22 @@ import CountUp from "@/components/CountUp";
 
 const FEATURES = [
   {
-    icon: "route", tint: "bg-brand-soft", title: "A path that never jumps",
+    icon: "route", title: "A path that never jumps",
   },
   {
-    icon: "fox", tint: "bg-red-100", title: "Talk with Pip, out loud",
+    icon: "fox", title: "Talk with Pip, out loud",
   },
   {
-    icon: "chat", tint: "bg-bleu-soft", title: "Book form + real speech",
+    icon: "chat", title: "Book form + real speech",
   },
   {
-    icon: "game", tint: "bg-grape-soft", title: "Practice that sticks",
+    icon: "game", title: "Practice that sticks",
   },
   {
-    icon: "cards", tint: "bg-mint-soft", title: "Smart flashcards",
+    icon: "cards", title: "Smart flashcards",
   },
   {
-    icon: "globe", tint: "bg-gold-soft", title: "Reading & world news",
+    icon: "globe", title: "Reading & world news",
   },
 ];
 
@@ -106,7 +106,7 @@ export default function Home() {
         <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-2">
           {FEATURES.map((f) => (
             <article key={f.title} className="card card-hover">
-              <span className={`flex h-14 w-14 items-center justify-center rounded-2xl text-3xl ${f.tint}`} aria-hidden="true">
+              <span className="flex h-14 w-14 items-center justify-center rounded-2xl bg-ink/[0.05] text-ink/75" aria-hidden="true">
                 <Icon name={f.icon} className="h-8 w-8" />
               </span>
               <h3 className="mt-4 text-xl font-extrabold">{f.title}</h3>

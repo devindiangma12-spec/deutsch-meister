@@ -1,7 +1,8 @@
 "use client";
 /** Hand-rolled SVG icon set — replaces every UI emoji.
- *  No dependency, tree-shaken by name, colored via currentColor or
- *  the built-in brand tints below. Flags are real SVG stripes. */
+ *  One consistent style everywhere: 24px grid, same stroke weight,
+ *  round caps/joins, monochrome currentColor. No per-icon colours.
+ *  Flags keep their real stripes so the language stays recognisable. */
 const PATHS: Record<string, React.ReactNode> = {
   check: <path d="M20 6 9 17l-5-5" />,
   x: <><path d="M18 6 6 18M6 6l12 12" /></>,
@@ -31,7 +32,8 @@ const PATHS: Record<string, React.ReactNode> = {
   globe: <><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3z" /></>,
   eye: <><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7z" /><circle cx="12" cy="12" r="3" /></>,
   ear: <path d="M6 10a6 6 0 0 1 12 0c0 4-3 5-3 8a3 3 0 0 1-6 0" />,
-  gear: <><circle cx="12" cy="12" r="3.5" /><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9 17 7M7 17l-2.1 2.1" /></>,
+  // Proper cog: toothed outline + centre hole, same 1.8 stroke as the rest.
+  gear: <><path d="M10.3 3.2a1.8 1.8 0 0 1 3.4 0l.5 2 1.9.8 1.8-1a1.8 1.8 0 0 1 2.4 2.4l-1 1.8.8 1.9 2 .5a1.8 1.8 0 0 1 0 3.4l-2 .5-.8 1.9 1 1.8a1.8 1.8 0 0 1-2.4 2.4l-1.8-1-1.9.8-.5 2a1.8 1.8 0 0 1-3.4 0l-.5-2-1.9-.8-1.8 1a1.8 1.8 0 0 1-2.4-2.4l1-1.8-.8-1.9-2-.5a1.8 1.8 0 0 1 0-3.4l2-.5.8-1.9-1-1.8A1.8 1.8 0 0 1 6.1 5l1.8 1 1.9-.8z" /><circle cx="12" cy="12" r="3.2" /></>,
   phone: <rect x="7" y="2" width="10" height="20" rx="2" />,
   search: <><circle cx="11" cy="11" r="7" /><path d="m21 21-4.3-4.3" /></>,
   bolt: <path d="M13 2 4 14h6l-1 8 9-12h-6z" />,
@@ -71,13 +73,6 @@ const PATHS: Record<string, React.ReactNode> = {
   image: <><rect x="3" y="4" width="18" height="16" rx="2" /><circle cx="9" cy="10" r="2" /><path d="m4 18 5-5 3 3 3-3 5 5" /></>,
   suitcase: <><rect x="4" y="8" width="16" height="12" rx="2" /><path d="M9 8V6a3 3 0 0 1 6 0v2M4 13h16" /></>,
 };
-const TINTS: Record<string, string> = {
-  check: "#16a34a", x: "#dc2626", lock: "#64748b", volume: "#0284c7", star: "#f59e0b",
-  crown: "#f59e0b", party: "#dc2626", bulb: "#f59e0b", chat: "#0284c7", headphones: "#7c3aed",
-  trophy: "#f59e0b", mic: "#dc2626", book: "#0284c7", game: "#7c3aed", target: "#dc2626",
-  flame: "#ea580c", heart: "#dc2626", fox: "#ea580c", sprout: "#16a34a", bolt: "#f59e0b",
-  globe: "#0284c7", route: "#0284c7", cards: "#0891b2", flag: "#dc2626", alert: "#d97706",
-};
 export function Flag({ code, className = "" }: { code: string; className?: string }) {
   const de = code === "de";
   return (
@@ -87,14 +82,14 @@ export function Flag({ code, className = "" }: { code: string; className?: strin
     </svg>
   );
 }
-export default function Icon({ name, className = "h-5 w-5", colored = true }: { name?: string | null; className?: string; colored?: boolean }) {
+export default function Icon({ name, className = "h-5 w-5" }: { name?: string | null; className?: string }) {
   if (!name) return null;
   if (name === "flag-de") return <Flag code="de" className={className} />;
   if (name === "flag-fr") return <Flag code="fr" className={className} />;
   const body = PATHS[name] ?? PATHS.spark;
   return (
-    <svg viewBox="0 0 24 24" fill="none" stroke={colored ? (TINTS[name] ?? "currentColor") : "currentColor"}
-      strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"
       className={`inline-block shrink-0 align-[-0.18em] ${className}`} aria-hidden="true">{body}</svg>
   );
 }
