@@ -33,7 +33,7 @@ function ActivityInner() {
   }, [id, actLang]);
   useEffect(() => { if (ready && !needsPick) load(); }, [load, ready, needsPick]);
 
-  if (!ready) return <Skeleton variant="game" label="Loading your game" />;
+  if (!ready) return <Skeleton variant="activity" label="Loading your game" />;
   if (needsPick) return <MainLanguagePicker onPick={pick} current={isGuest ? lang : null} />;
   const backBtn = (
     <Link href={`/learn/lessons?lang=${actLang}`} className="btn-ghost min-h-[52px] px-5 py-2.5 text-base">
@@ -51,7 +51,7 @@ function ActivityInner() {
       </div>
     );
   }
-  if (!activity) return <Skeleton variant="game" label="Loading your game" />;
+  if (!activity) return <Skeleton variant="activity" label="Loading your game" />;
 
   const locked = !activity.completed && !cleared && !gateCompleted;
 
@@ -88,4 +88,4 @@ function ActivityInner() {
     </div>
   );
 }
-export default function Page() { return <Suspense fallback={<Skeleton variant="game" />}><ActivityInner /></Suspense>; }
+export default function Page() { return <Suspense fallback={<Skeleton variant="activity" />}><ActivityInner /></Suspense>; }

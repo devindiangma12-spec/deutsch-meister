@@ -47,7 +47,7 @@ function Flashcards() {
   }
 
   const card = cards[i];
-  if (!ready) return <Skeleton variant="cards" label="Loading flashcards" />;
+  if (!ready) return <Skeleton variant="flashcards" label="Loading flashcards" />;
   if (needsPick) return <MainLanguagePicker onPick={pick} current={isGuest ? lang : null} />;
   return (
     <div className="mx-auto max-w-2xl py-12">
@@ -119,5 +119,5 @@ function Flashcards() {
 }
 
 export default function Page() {
-  return <Suspense fallback={<Skeleton variant="cards" />}><Flashcards /></Suspense>;
+  return <Suspense fallback={<Skeleton variant="flashcards" />}><Flashcards /></Suspense>;
 }

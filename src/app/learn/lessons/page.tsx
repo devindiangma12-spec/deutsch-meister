@@ -239,7 +239,7 @@ function LessonsInner() {
     return () => clearTimeout(t);
   }, [lessons, lang, currentUnit]);
 
-  if (!ready || !loaded) return <Skeleton variant="lesson" />;
+  if (!ready || !loaded) return <Skeleton variant="lessons" />;
   if (needsPick) return <MainLanguagePicker onPick={pick} current={isGuest ? lang : null} />;
   return (
     <div className="mx-auto max-w-3xl py-12">
@@ -485,4 +485,4 @@ function LessonsInner() {
     </div>
   );
 }
-export default function Page() { return <Suspense fallback={<Skeleton variant="lesson" />}><LessonsInner /></Suspense>; }
+export default function Page() { return <Suspense fallback={<Skeleton variant="lessons" />}><LessonsInner /></Suspense>; }

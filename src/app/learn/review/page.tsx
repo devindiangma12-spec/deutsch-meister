@@ -71,7 +71,7 @@ function ReviewInner() {
 
   // Early returns AFTER every hook above — returning before useRef/useEffect
   // changed the hook count once rounds loaded and crashed the page.
-  if (!ready || !rounds) return <Skeleton variant="game" label="Loading your review" />;
+  if (!ready || !rounds) return <Skeleton variant="review" label="Loading your review" />;
   if (needsPick) return <MainLanguagePicker onPick={pick} current={isGuest ? lang : null} />;
 
   return (
@@ -227,4 +227,4 @@ function ReviewInner() {
     </div>
   );
 }
-export default function Page() { return <Suspense fallback={<Skeleton variant="game" />}><ReviewInner /></Suspense>; }
+export default function Page() { return <Suspense fallback={<Skeleton variant="review" />}><ReviewInner /></Suspense>; }

@@ -31,7 +31,7 @@ export default function Dashboard() {
   }, [router]);
   useEffect(() => { load(); }, [load]);
 
-  if (!data) return <Skeleton />;
+  if (!data) return <Skeleton variant="dashboard" />;
 
   const lang: LangCode = (data.chosenLangs?.[0] ?? data.languageChoice) as LangCode;
   const s = data[lang];

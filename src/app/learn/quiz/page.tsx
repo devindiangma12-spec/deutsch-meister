@@ -85,7 +85,7 @@ function QuizInner() {
     return () => clearTimeout(t);
   }, [feedback]);
 
-  if (!ready) return <Skeleton variant="game" label="Loading quiz" />;
+  if (!ready) return <Skeleton variant="quiz" label="Loading quiz" />;
   if (needsPick) return <MainLanguagePicker onPick={pick} current={isGuest ? lang : null} />;
   return (
     <div className="mx-auto max-w-2xl py-12">
@@ -218,4 +218,4 @@ function QuizInner() {
   );
 }
 
-export default function Quiz() { return <Suspense fallback={<Skeleton variant="game" />}><QuizInner /></Suspense>; }
+export default function Quiz() { return <Suspense fallback={<Skeleton variant="quiz" />}><QuizInner /></Suspense>; }

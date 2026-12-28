@@ -128,7 +128,7 @@ export default function Progress() {
   }, [router]);
   useEffect(() => { load(); }, [load]);
 
-  if (!data) return <Skeleton />;
+  if (!data) return <Skeleton variant="progress" />;
   const lang: LangCode = data.chosenLangs?.[0] ?? data.languageChoice;
   const s = data[lang];
   const canDos: { unit: string; canDo: string; achieved: boolean }[] = s.canDos ?? [];
