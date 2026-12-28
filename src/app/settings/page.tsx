@@ -60,7 +60,7 @@ export default function Settings() {
     router.refresh();
   }
 
-  if (!user) return <Skeleton variant="form" label="Loading settings" />;
+  if (!user) return <Skeleton variant="settings" label="Loading settings" />;
   const current = AVAILABLE_LANGUAGES.find((l) => l.code === user.languageChoice);
 
   return (

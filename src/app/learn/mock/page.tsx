@@ -98,7 +98,7 @@ function MockInner() {
     (paper.passRule.minPerSection === null ||
       sectionScores.every((s) => s.score >= (paper.passRule.minPerSection ?? 0)));
 
-  if (!ready) return <Skeleton variant="cards" label="Loading mock tests" />;
+  if (!ready) return <Skeleton variant="mock" label="Loading mock tests" />;
   if (needsPick) return <MainLanguagePicker onPick={pick} current={isGuest ? lang : null} />;
 
   const passText = lang === "de"
@@ -352,4 +352,4 @@ function MockInner() {
     </div>
   );
 }
-export default function Page() { return <Suspense fallback={<Skeleton variant="cards" />}><MockInner /></Suspense>; }
+export default function Page() { return <Suspense fallback={<Skeleton variant="mock" />}><MockInner /></Suspense>; }

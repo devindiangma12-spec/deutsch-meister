@@ -584,7 +584,7 @@ function SpeakingInner() {
     : done ? ` +${xpEarned ?? 15} XP` : T.holdHint;
   const suggestions: string[] = aiMode ? aiSuggest : (current.suggest ?? []);
 
-  if (!ready) return <Skeleton variant="page" label="Loading speaking practice" />;
+  if (!ready) return <Skeleton variant="speaking" label="Loading speaking practice" />;
   if (needsPick) return <MainLanguagePicker onPick={pick} current={isGuest ? lang : null} />;
   return (
     <div className="mx-auto max-w-2xl py-6 sm:py-10">
@@ -806,4 +806,4 @@ function SpeakingInner() {
     </div>
   );
 }
-export default function Page() { return <Suspense fallback={<Skeleton variant="page" />}><SpeakingInner /></Suspense>; }
+export default function Page() { return <Suspense fallback={<Skeleton variant="speaking" />}><SpeakingInner /></Suspense>; }

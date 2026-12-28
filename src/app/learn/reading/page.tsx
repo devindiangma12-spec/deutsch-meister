@@ -64,7 +64,7 @@ function ReadingInner() {
   }, [lang, tab, level, items.length, total]);
   useEffect(() => { if (ready && !needsPick) load(); }, [load, ready, needsPick]);
 
-  if (!ready) return <Skeleton />;
+  if (!ready) return <Skeleton variant="reading" />;
   if (needsPick) return <MainLanguagePicker onPick={pick} current={isGuest ? lang : null} />;
   return (
     <div className="mx-auto max-w-3xl py-12">
@@ -167,4 +167,4 @@ function ReadingInner() {
     </div>
   );
 }
-export default function Page() { return <Suspense fallback={<Skeleton variant="page" />}><ReadingInner /></Suspense>; }
+export default function Page() { return <Suspense fallback={<Skeleton variant="reading" />}><ReadingInner /></Suspense>; }
