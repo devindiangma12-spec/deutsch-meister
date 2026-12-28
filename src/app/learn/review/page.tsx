@@ -35,12 +35,8 @@ function ReviewInner() {
   }, [lang]);
   useEffect(() => { if (ready && !needsPick) load(); }, [load, ready, needsPick]);
 
-  if (!ready) return <Skeleton variant="game" label="Loading your review" />;
-  if (needsPick) return <MainLanguagePicker onPick={pick} current={isGuest ? lang : null} />;
-  if (!rounds) return <Skeleton variant="game" label="Loading your review" />;
-
-  const round = rounds[idx];
-  const done = idx >= rounds.length;
+  const round = rounds?.[idx];
+  const done = !!rounds && idx >= rounds.length;
 
   async function answer(ok: boolean, correct: string, english?: string) {
     if (feedback?.ok) return; // wrong: box cleared, retry directly (no Try again button)
@@ -54,7 +50,7 @@ function ReviewInner() {
     if (!firstTry) return;
     fetch("/api/review", {
       method: "POST", headers: { "Content-Type": "application/json" }, keepalive: true,
-      body: JSON.stringify({ lang, itemKey: round.itemKey, ok, form: round.form }),
+      body: JSON.stringify({ lang, itemKey: round?.itemKey, ok, form: round?.form }),
     }).catch(() => {});
   }
   function next() {
@@ -72,6 +68,11 @@ function ReviewInner() {
   }, [feedback]);
   const norm = (v: string) => v.toLowerCase().replace(/ß/g, "ss")
     .normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9' ]/g, " ")    .replace(/\s+/g, " ").trim();
+
+  // Early returns AFTER every hook above — returning before useRef/useEffect
+  // changed the hook count once rounds loaded and crashed the page.
+  if (!ready || !rounds) return <Skeleton variant="game" label="Loading your review" />;
+  if (needsPick) return <MainLanguagePicker onPick={pick} current={isGuest ? lang : null} />;
 
   return (
     <div className="mx-auto max-w-2xl py-10">
@@ -153,7 +154,7 @@ function ReviewInner() {
                 </p>
               )}
               <div className="mt-4 grid gap-2.5 sm:grid-cols-2">
-                {round.options.map((o: string) => (
+                {(round.options ?? []).map((o: string) => (
                   <button key={o} disabled={!!feedback?.ok}
                     onClick={() => answer(o === round.answer, round.targetText ?? round.answer, round.english)}
                     className="target min-h-[64px] rounded-3xl bg-white px-5 py-3 text-xl font-bold shadow ring-2 ring-ink/10 hover:ring-bleu/50">
@@ -189,7 +190,7 @@ function ReviewInner() {
                 ))}
               </div>
               <div className="mt-3 flex flex-wrap justify-center gap-2">
-                {round.words.map((w: string, i: number) => (
+                {(round.words ?? []).map((w: string, i: number) => (
                   <button key={i} disabled={built.includes(i) || !!feedback?.ok}
                     onClick={() => setBuilt([...built, i])}
                     className={`target min-h-[52px] rounded-2xl px-4 py-2 text-lg font-bold ${built.includes(i) ? "bg-ink/5 opacity-25" : "bg-white shadow ring-2 ring-ink/10"}`}>
@@ -198,9 +199,9 @@ function ReviewInner() {
                 ))}
               </div>
               <button className="btn-primary mt-4 min-h-[56px] w-full text-lg"
-                disabled={!!feedback?.ok || built.length !== round.words.length}
+                disabled={!!feedback?.ok || built.length !== (round.words ?? []).length}
                 onClick={() => {
-                  const joiner = round.words.every((w: string) => w.length === 1) ? "" : " ";
+                  const joiner = (round.words ?? []).every((w: string) => w.length === 1) ? "" : " ";
                   answer(built.map((i) => round.words[i]).join(joiner) === round.answer,
                     round.why ?? round.answer, round.english);
                 }}>
