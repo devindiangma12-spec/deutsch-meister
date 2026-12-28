@@ -80,6 +80,8 @@ class _LoginScreenState extends State<LoginScreen> {
   final _password = TextEditingController();
   bool _busy = false;
   bool _register = false;
+  bool _showPw = false;
+  String _lang = 'de';
   final _name = TextEditingController();
   String? _error;
   String? _verifyMsg;
@@ -92,12 +94,16 @@ class _LoginScreenState extends State<LoginScreen> {
     });
     try {
       if (_register) {
-        final msg = await widget.auth.register(_name.text, _email.text, _password.text);
+        final msg = await widget.auth.register(
+          _name.text,
+          _email.text,
+          _password.text,
+          languageChoice: _lang,
+        );
         if (msg != null && mounted) setState(() => _verifyMsg = msg);
       } else {
         await widget.auth.login(_email.text, _password.text);
       }
-      // Auth guard in app root redirects automatically.
     } catch (e) {
       if (mounted) setState(() => _error = e.toString());
     } finally {
@@ -124,55 +130,179 @@ class _LoginScreenState extends State<LoginScreen> {
     }
   }
 
+  Widget _label(String text) => Padding(
+        padding: const EdgeInsets.only(bottom: 6),
+        child: Text(text, style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 14)),
+      );
+
+  Widget _langCard(String code, String name, String native) {
+    final selected = _lang == code;
+    return Expanded(
+      child: InkWell(
+        borderRadius: BorderRadius.circular(16),
+        onTap: () => setState(() => _lang = code),
+        child: Container(
+          padding: const EdgeInsets.symmetric(vertical: 14, horizontal: 10),
+          decoration: BoxDecoration(
+            color: selected
+                ? DeuFraColors.blue.withValues(alpha: .07)
+                : Theme.of(context).cardTheme.color,
+            borderRadius: BorderRadius.circular(16),
+            border: Border.all(
+              color: selected ? DeuFraColors.blue : DeuFraColors.border,
+              width: selected ? 2 : 1,
+            ),
+          ),
+          child: Stack(
+            children: [
+              Center(
+                child: Column(
+                  children: [
+                    SizedBox(width: 56, child: FlagStripes(lang: code, height: 36)),
+                    const SizedBox(height: 8),
+                    Text(name, style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 16)),
+                    Text(native, style: const TextStyle(color: DeuFraColors.muted, fontSize: 12)),
+                  ],
+                ),
+              ),
+              if (selected)
+                const Positioned(
+                  right: 0,
+                  top: 0,
+                  child: CircleAvatar(
+                    radius: 10,
+                    backgroundColor: DeuFraColors.blue,
+                    child: Icon(Icons.check, size: 13, color: Colors.white),
+                  ),
+                ),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+
   @override
   Widget build(BuildContext context) {
+    final headline = Theme.of(context).textTheme.headlineMedium;
     return Scaffold(
       body: SafeArea(
         child: ListView(
-          padding: const EdgeInsets.all(24),
+          padding: const EdgeInsets.fromLTRB(24, 20, 24, 24),
           children: [
-            const SizedBox(height: 24),
-            const Center(child: Pip(size: 140)),
-            const SizedBox(height: 16),
-            const Center(child: DeuFraLogo(fontSize: 36)),
-            const SizedBox(height: 8),
-            Center(
-              child: Text(
-                _register ? 'Create your account' : 'Welcome back',
-                style: Theme.of(context).textTheme.headlineMedium,
+            const Align(alignment: Alignment.centerLeft, child: DeuFraLogo(fontSize: 34)),
+            if (_register) ...[
+              const SizedBox(height: 22),
+              Row(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Expanded(
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Text('Create account', style: headline),
+                        const SizedBox(height: 6),
+                        const Text(
+                          'Start learning with Pip in just a minute.',
+                          style: TextStyle(color: DeuFraColors.muted, fontWeight: FontWeight.w600),
+                        ),
+                      ],
+                    ),
+                  ),
+                  const Pip(size: 104),
+                ],
               ),
-            ),
-            const SizedBox(height: 28),
+            ] else ...[
+              const SizedBox(height: 10),
+              const Center(child: Pip(size: 176)),
+              const SizedBox(height: 8),
+              Center(child: Text('Welcome back', style: headline)),
+              const SizedBox(height: 6),
+              const Center(
+                child: Text(
+                  'Log in to continue learning German\nor French with Pip.',
+                  textAlign: TextAlign.center,
+                  style: TextStyle(color: DeuFraColors.muted, fontWeight: FontWeight.w600),
+                ),
+              ),
+            ],
+            const SizedBox(height: 26),
             Form(
               key: _form,
               child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   if (_register) ...[
+                    _label('Name'),
                     TextFormField(
                       controller: _name,
-                      decoration: const InputDecoration(labelText: 'Name'),
+                      decoration: const InputDecoration(
+                        hintText: 'Your name',
+                        prefixIcon: Icon(Icons.person_outline),
+                      ),
                       validator: (v) => (v == null || v.trim().isEmpty)
                           ? 'Enter your name'
                           : null,
                     ),
                     const SizedBox(height: 14),
+                    _label('Email'),
                   ],
                   TextFormField(
                     controller: _email,
                     keyboardType: TextInputType.emailAddress,
-                    decoration: const InputDecoration(labelText: 'Email'),
+                    decoration: InputDecoration(
+                      hintText: _register ? 'you@example.com' : 'Email address',
+                      prefixIcon: const Icon(Icons.mail_outline),
+                    ),
                     validator: validateEmail,
                   ),
                   const SizedBox(height: 14),
+                  if (_register) _label('Password'),
                   TextFormField(
                     controller: _password,
-                    obscureText: true,
-                    decoration: const InputDecoration(labelText: 'Password'),
+                    obscureText: !_showPw,
+                    decoration: InputDecoration(
+                      hintText: _register ? 'Create a password' : 'Password',
+                      prefixIcon: const Icon(Icons.lock_outline),
+                      suffixIcon: IconButton(
+                        icon: Icon(_showPw ? Icons.visibility_off_outlined : Icons.visibility_outlined),
+                        onPressed: () => setState(() => _showPw = !_showPw),
+                      ),
+                    ),
                     validator: validatePassword,
                   ),
                 ],
               ),
             ),
+            if (!_register)
+              Align(
+                alignment: Alignment.centerRight,
+                child: TextButton(
+                  onPressed: _busy ? null : _forgot,
+                  child: const Text(
+                    'Forgot password?',
+                    style: TextStyle(color: DeuFraColors.blue, fontWeight: FontWeight.w700),
+                  ),
+                ),
+              ),
+            if (_register) ...[
+              const SizedBox(height: 16),
+              _label('Main language'),
+              Row(
+                children: [
+                  _langCard('de', 'German', 'Deutsch'),
+                  const SizedBox(width: 12),
+                  _langCard('fr', 'French', 'Français'),
+                ],
+              ),
+              if (_verifyMsg == null) ...[
+                const SizedBox(height: 12),
+                const Text(
+                  'Use your real email — we send a verification link, and your account activates only after you open it.',
+                  style: TextStyle(color: DeuFraColors.muted, fontWeight: FontWeight.w600),
+                ),
+              ],
+            ],
             if (_verifyMsg != null) ...[
               const SizedBox(height: 14),
               Text(_verifyMsg!, style: const TextStyle(fontWeight: FontWeight.w600)),
@@ -187,33 +317,53 @@ class _LoginScreenState extends State<LoginScreen> {
                 child: const Text('Resend verification email'),
               ),
             ],
-            if (_register && _verifyMsg == null) ...[
-              const SizedBox(height: 10),
-              const Text('Use your real email — we send a verification link, and your account activates only after you open it.'),
-            ],
             if (_error != null) ...[
               const SizedBox(height: 14),
               Text(_error!, style: const TextStyle(color: DeuFraColors.red)),
             ],
-            const SizedBox(height: 22),
+            const SizedBox(height: 20),
             ChunkyButton(
               label: _busy
                   ? 'Please wait...'
-                  : (_register ? 'Create account' : 'Log in'),
+                  : (_register ? 'Sign up' : 'Log in'),
               onPressed: _busy ? null : _submit,
             ),
-            if (!_register)
-              TextButton(
-                onPressed: _busy ? null : _forgot,
-                child: const Text('Forgot password?'),
-              ),
-            const SizedBox(height: 12),
-            TextButton(
-              onPressed: () => setState(() => _register = !_register),
+            const SizedBox(height: 18),
+            Center(
+              child: _register
+                  ? Wrap(
+                      children: [
+                        const Text('Already have an account? ',
+                            style: TextStyle(fontWeight: FontWeight.w600)),
+                        GestureDetector(
+                          onTap: () => setState(() => _register = false),
+                          child: const Text('Log in',
+                              style: TextStyle(
+                                  color: DeuFraColors.red, fontWeight: FontWeight.w800)),
+                        ),
+                      ],
+                    )
+                  : Column(
+                      children: [
+                        const Text("Don't have an account?",
+                            style: TextStyle(fontWeight: FontWeight.w600)),
+                        GestureDetector(
+                          onTap: () => setState(() => _register = true),
+                          child: const Text('Create account',
+                              style: TextStyle(
+                                  color: DeuFraColors.red, fontWeight: FontWeight.w800)),
+                        ),
+                      ],
+                    ),
+            ),
+            const SizedBox(height: 22),
+            Center(
               child: Text(
                 _register
-                    ? 'Already have an account? Log in'
-                    : 'New here? Create account',
+                    ? 'By signing up you agree to our\nTerms & Privacy Policy.'
+                    : 'German  •  French  •  Pre-A1 to C2',
+                textAlign: TextAlign.center,
+                style: const TextStyle(color: DeuFraColors.muted, fontSize: 12, fontWeight: FontWeight.w600),
               ),
             ),
           ],

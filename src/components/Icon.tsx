@@ -68,6 +68,7 @@ const PATHS: Record<string, React.ReactNode> = {
   new: <><rect x="3" y="6" width="18" height="13" rx="2" /><path d="M7 15V9l5 6V9M16 9v6M16 9h3M16 12h2.5M16 15h3" /></>,
   medical: <><rect x="3" y="7" width="18" height="13" rx="2" /><path d="M9 7V5a3 3 0 0 1 6 0v2M12 11v6M9 14h6" /></>,
   sos: <><circle cx="12" cy="12" r="9" /><path d="M12 8v5M12 16.5v.5" /></>,
+  mail: <><rect x="3" y="5" width="18" height="14" rx="2" /><path d="m3 7 9 6 9-6" /></>,
   person: <><circle cx="12" cy="8" r="4" /><path d="M4 21a8 8 0 0 1 16 0" /></>,
   mirror: <><rect x="6" y="3" width="12" height="15" rx="6" /><path d="M12 18v3M8 21h8" /></>,
   image: <><rect x="3" y="4" width="18" height="16" rx="2" /><circle cx="9" cy="10" r="2" /><path d="m4 18 5-5 3 3 3-3 5 5" /></>,

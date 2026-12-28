@@ -15,6 +15,7 @@ export async function POST(req: Request) {
   const name = typeof body?.name === "string" ? body.name : "";
   const email = typeof body?.email === "string" ? body.email.trim().toLowerCase() : "";
   const password = typeof body?.password === "string" ? body.password : "";
+  const languageChoice = body?.languageChoice === "fr" ? "fr" : body?.languageChoice === "de" ? "de" : null;
   if (!name.trim() || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || password.length < 8) {
     return NextResponse.json({ error: "Name, a valid email and a password of 8+ characters are required." }, { status: 400 });
   }
@@ -29,10 +30,11 @@ export async function POST(req: Request) {
       return NextResponse.json({ error: "Account already exists. Please log in." }, { status: 409 });
     }
     // Still pending: send a fresh link instead of a dead end.
+    if (languageChoice && existing.languageChoice !== languageChoice) { existing.languageChoice = languageChoice; await existing.save(); }
     if (rateLimit(`resend-verify-mail:${email}`, 3, 60 * 60_000)) await issueVerification(existing, origin);
     return NextResponse.json({ ok: true, needsVerification: true, message: "Verify your email: we sent a verification link to your email. Open it within 24 hours to activate your account, then log in." });
   }
-  const user = await User.create({ name: name.trim(), email, passwordHash: hashPassword(password), emailVerified: false });
+  const user = await User.create({ name: name.trim(), email, passwordHash: hashPassword(password), emailVerified: false, languageChoice });
   await issueVerification(user, origin);
   return NextResponse.json({ ok: true, needsVerification: true, message: "Verify your email: we sent a verification link to your email. Open it within 24 hours to activate your account, then log in." });
 }
