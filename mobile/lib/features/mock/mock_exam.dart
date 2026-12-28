@@ -294,32 +294,23 @@ class _State extends State<MockExamScreen> {
   }
 
   Widget _topBar(BuildContext c, MockExam? exam) => Padding(
-    padding: const EdgeInsets.fromLTRB(12, 12, 20, 4),
-    child: Row(
-      children: [
-        TextButton.icon(
-          onPressed: () => Navigator.of(c).maybePop(),
-          icon: const Icon(Icons.arrow_back),
-          // Mobile back label never wraps (standing rule).
-          label: const Text('Back', softWrap: false),
-        ),
+    padding: const EdgeInsets.fromLTRB(20, 14, 20, 6),
+    child: Column(children: [
+      AppTopBar(initial: (widget.auth.user?.name.isNotEmpty ?? false) ? widget.auth.user!.name[0].toUpperCase() : 'G'),
+      Row(children: [
+        IconButton(icon: const Icon(Icons.arrow_back), onPressed: () => Navigator.of(c).maybePop()),
+        const Text('Back', softWrap: false, style: TextStyle(fontWeight: FontWeight.w800)),
         const Spacer(),
         if (exam != null)
-          Text(
-            exam.submitted
-                ? '${fmtMockScore(exam.total)} / 100'
-                : '${fmtMockTime(exam.secondsLeft)} · '
-                      '${exam.answeredCount}/${exam.allQuestions.length} done',
-            style: TextStyle(
-              fontSize: 18,
-              fontWeight: FontWeight.w900,
-              color: !exam.submitted && exam.secondsLeft < 300
-                  ? DeuFraColors.red
-                  : null,
-            ),
-          ),
-      ],
-    ),
+          Container(padding: const EdgeInsets.symmetric(horizontal: 13, vertical: 7),
+            decoration: BoxDecoration(color: const Color(0xFFFFE4E6), borderRadius: BorderRadius.circular(999)),
+            child: Text(
+              exam.submitted ? '${fmtMockScore(exam.total)} / 100'
+                  : '${fmtMockTime(exam.secondsLeft)} · ${exam.answeredCount}/${exam.allQuestions.length} done',
+              style: TextStyle(fontSize: 15, fontWeight: FontWeight.w900,
+                  color: !exam.submitted && exam.secondsLeft < 300 ? DeuFraColors.red : DeuFraColors.ink))),
+      ]),
+    ]),
   );
 
   Widget _body(BuildContext c) {
@@ -369,9 +360,8 @@ class _State extends State<MockExamScreen> {
               for (final s in exam.sections)
                 Padding(
                   padding: const EdgeInsets.only(right: 8),
-                  child: ActionChip(
-                    label: Text(_s(s['title']).split('·').first.trim()),
-                    onPressed: () {
+                  child: MockChip(label: _s(s['title']).split('·').first.trim(), selected: false,
+                    onTap: () {
                       final ctx = _sectionKeys[_s(s['id'])]?.currentContext;
                       if (ctx != null) {
                         Scrollable.ensureVisible(
@@ -390,10 +380,9 @@ class _State extends State<MockExamScreen> {
             controller: _scroll,
             padding: const EdgeInsets.fromLTRB(20, 8, 20, 32),
             children: [
-              Text(
-                '${_s(paper['examLabel'])} · Paper ${_n(paper['seed'])}',
-                style: Theme.of(c).textTheme.headlineMedium,
-              ),
+              Eyebrow('Mock exam · ${widget.auth.lang == 'fr' ? 'French' : 'German'}', icon: Icons.emoji_events_outlined),
+              const SizedBox(height: 7),
+              ScreenTitle('${_s(paper['examLabel'])} · Paper ${_n(paper['seed'])}', size: 26),
               const SizedBox(height: 12),
               Container(
                 padding: const EdgeInsets.all(14),

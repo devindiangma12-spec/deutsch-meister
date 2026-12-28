@@ -349,7 +349,10 @@ class FloatingNav extends StatelessWidget {
       child: Column(
         mainAxisAlignment: MainAxisAlignment.center,
         children: [
-          Icon(_items[i].$1, color: color, size: 24),
+          Container(width: 42, height: 30, alignment: Alignment.center,
+            decoration: BoxDecoration(color: active ? const Color(0xFFFFE4E6) : Colors.transparent,
+                borderRadius: BorderRadius.circular(999)),
+            child: Icon(_items[i].$1, color: color, size: 23)),
           const SizedBox(height: 2),
           Text(
             _items[i].$2,
@@ -376,8 +379,8 @@ class PipRefresh extends StatelessWidget {
     return RefreshIndicator(
       onRefresh: onRefresh,
       color: DeuFraColors.red,
-      backgroundColor: Colors.white,
-      displacement: 64,
+      backgroundColor: const Color(0xFFFFE4E6),
+      displacement: 72,
       strokeWidth: 3,
       child: child,
     );

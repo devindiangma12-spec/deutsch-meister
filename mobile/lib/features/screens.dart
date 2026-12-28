@@ -838,93 +838,103 @@ class _FlashState extends _FetchState<FlashcardsScreen> {
   int i = 0;
   bool flipped = false;
   @override
-  Future<Json> fetch() => widget.auth.api.get(
-    '/api/flashcards/due?lang=${widget.auth.lang}&limit=20',
-  );
+  Future<Json> fetch() => widget.auth.api.get('/api/flashcards/due?lang=${widget.auth.lang}&limit=20');
   @override
   Widget body(BuildContext c, Json d) {
     final cards = _list(d['cards'] ?? d['items'] ?? d['due']);
-    if (cards.isEmpty)
-      return const EmptyState(
-        title: 'No cards due',
-        message: 'Great job. Come back later for review.',
-      );
-    final card = _map(cards[i % cards.length]);
-    return ListView(
-      padding: const EdgeInsets.all(20),
-      children: [
-        Text('Flashcards', style: Theme.of(c).textTheme.headlineMedium),
-        Text(
-          'Card ${i % cards.length + 1} of ${cards.length}',
-          style: const TextStyle(color: DeuFraColors.muted),
-        ),
-        const SizedBox(height: 20),
-        GestureDetector(
-          onTap: () => setState(() => flipped = !flipped),
-          child: Card(
-            child: SizedBox(
-              height: 280,
-              child: Center(
-                child: Padding(
-                  padding: const EdgeInsets.all(24),
-                  child: Text(
-                    flipped
-                        ? _s(
-                            card['back'] ??
-                                card['meaning'] ??
-                                card['translation'],
-                            '—',
-                          )
-                        : _s(
-                            card['front'] ?? card['word'] ?? card['term'],
-                            '—',
-                          ),
-                    textAlign: TextAlign.center,
-                    style: const TextStyle(
-                      fontSize: 32,
-                      fontWeight: FontWeight.w800,
-                    ),
-                  ),
-                ),
-              ),
-            ),
-          ),
-        ),
-        const SizedBox(height: 12),
-        const Center(
-          child: Text(
-            'Tap card to flip',
-            style: TextStyle(color: DeuFraColors.muted),
-          ),
-        ),
-        const SizedBox(height: 20),
-        Row(
-          children: [
-            Expanded(
-              child: ChunkyButton(
-                label: 'Again',
-                color: DeuFraColors.muted,
-                onPressed: () => setState(() {
-                  i++;
-                  flipped = false;
-                }),
-              ),
-            ),
-            const SizedBox(width: 12),
-            Expanded(
-              child: ChunkyButton(
-                label: 'Got it',
-                onPressed: () => setState(() {
-                  i++;
-                  flipped = false;
-                }),
-              ),
-            ),
-          ],
-        ),
-      ],
-    );
+    final langName = widget.auth.lang == 'fr' ? 'French' : 'German';
+    if (cards.isEmpty) {
+      return ListView(children: [
+        _header(c, 'Flashcards', null, 'Flashcards · $langName', Icons.layers_outlined),
+        const EmptyState(title: 'No cards due', message: 'Great job. Come back later for review.'),
+      ]);
+    }
+    final idx = i % cards.length;
+    final card = _map(cards[idx]);
+    final front = _s(card['front'] ?? card['word'] ?? card['term'], '—');
+    final back = _s(card['back'] ?? card['meaning'] ?? card['translation'], '—');
+    return ListView(padding: const EdgeInsets.fromLTRB(20, 0, 20, 30), children: [
+      _header(c, 'Flashcards', null, 'Flashcards · $langName', Icons.layers_outlined),
+      Padding(padding: const EdgeInsets.symmetric(horizontal: 0), child: Row(children: [
+        Text('${cards.length} due today', style: const TextStyle(color: Color(0xFF3F3F46), fontSize: 14.5)),
+        const Spacer(),
+        Text('${idx + 1} / ${cards.length}', style: const TextStyle(color: Color(0xFF3F3F46), fontWeight: FontWeight.w700)),
+      ])),
+      const SizedBox(height: 10),
+      MockProgress(value: (idx + 1) / cards.length, color: const Color(0xFF0284C7), height: 7),
+      const SizedBox(height: 22),
+      GestureDetector(
+        onTap: () => setState(() => flipped = !flipped),
+        child: SoftCard(padding: const EdgeInsets.all(22), child: SizedBox(height: 300,
+          child: Stack(children: [
+            Align(alignment: Alignment.topLeft, child: Container(
+              padding: const EdgeInsets.symmetric(horizontal: 11, vertical: 5),
+              decoration: BoxDecoration(borderRadius: BorderRadius.circular(8),
+                  border: Border.all(color: const Color(0xFF7DD3FC))),
+              child: Text('NOUN · ${_s(card['level'], 'A1')}'.toUpperCase(),
+                  style: const TextStyle(color: Color(0xFF0284C7), fontWeight: FontWeight.w900, fontSize: 12, letterSpacing: .6)))),
+            const Align(alignment: Alignment.topRight, child: CircleAvatar(radius: 19,
+                backgroundColor: Color(0xFFEAF4FD),
+                child: Icon(Icons.swap_horiz, color: Color(0xFF0284C7), size: 19))),
+            Center(child: Column(mainAxisSize: MainAxisSize.min, children: [
+              Text(flipped ? back : front, textAlign: TextAlign.center,
+                  style: const TextStyle(fontSize: 36, fontWeight: FontWeight.w900, letterSpacing: -.5)),
+              if (!flipped) ...[
+                const SizedBox(height: 8),
+                Text(back, style: const TextStyle(color: DeuFraColors.muted, fontSize: 16)),
+                const SizedBox(height: 10),
+                Container(width: 42, height: 4, decoration: BoxDecoration(
+                    color: const Color(0xFFBAE6FD), borderRadius: BorderRadius.circular(999))),
+              ],
+            ])),
+            const Align(alignment: Alignment.bottomCenter,
+                child: Text('Tap to flip', style: TextStyle(color: DeuFraColors.muted, fontSize: 13.5))),
+          ]))),
+      ),
+      const SizedBox(height: 22),
+      Center(child: Material(color: const Color(0xFF0284C7), borderRadius: BorderRadius.circular(999),
+        child: InkWell(borderRadius: BorderRadius.circular(999),
+          onTap: () => BackendPipVoice(widget.auth.api).speak(front, widget.auth.lang),
+          child: const Padding(padding: EdgeInsets.symmetric(horizontal: 34, vertical: 15),
+            child: Row(mainAxisSize: MainAxisSize.min, children: [
+              Icon(Icons.volume_up, color: Colors.white, size: 21), SizedBox(width: 9),
+              Text('Pronounce', style: TextStyle(color: Colors.white, fontWeight: FontWeight.w900, fontSize: 16)),
+            ]))))),
+      const SizedBox(height: 24),
+      Row(children: [
+        _roundBtn(Icons.chevron_left, () => setState(() { i = (i - 1) % cards.length; flipped = false; })),
+        const SizedBox(width: 10),
+        Expanded(child: OutlinedButton(
+          onPressed: () => setState(() { i++; flipped = false; }),
+          style: OutlinedButton.styleFrom(padding: const EdgeInsets.symmetric(vertical: 14),
+              shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(999))),
+          child: const Text('Still learning  ✕', style: TextStyle(color: DeuFraColors.ink, fontWeight: FontWeight.w800)))),
+        const SizedBox(width: 10),
+        Expanded(child: FilledButton(
+          onPressed: () => setState(() { i++; flipped = false; }),
+          style: FilledButton.styleFrom(backgroundColor: DeuFraColors.red,
+              padding: const EdgeInsets.symmetric(vertical: 14),
+              shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(999))),
+          child: const Text('Know  ✓', style: TextStyle(fontWeight: FontWeight.w900)))),
+        const SizedBox(width: 10),
+        _roundBtn(Icons.chevron_right, () => setState(() { i++; flipped = false; })),
+      ]),
+      const SizedBox(height: 18),
+      Row(mainAxisAlignment: MainAxisAlignment.center, children: [
+        for (var k = 0; k < 5; k++)
+          Container(margin: const EdgeInsets.symmetric(horizontal: 3), width: 7, height: 7,
+              decoration: BoxDecoration(shape: BoxShape.circle,
+                  color: k == idx % 5 ? const Color(0xFF0284C7) : const Color(0xFFD4D4D8))),
+      ]),
+      const SizedBox(height: 10),
+      Center(child: Text('Word ${idx + 1} of ${cards.length}',
+          style: const TextStyle(color: DeuFraColors.muted, fontSize: 13.5))),
+    ]);
   }
+  Widget _roundBtn(IconData icon, VoidCallback tap) => Material(
+        color: Colors.white, shape: const CircleBorder(side: BorderSide(color: DeuFraColors.border)),
+        child: InkWell(customBorder: const CircleBorder(), onTap: tap,
+            child: SizedBox(width: 46, height: 46, child: Icon(icon))));
 }
 
 class QuizScreen extends _FetchScreen {
@@ -937,93 +947,102 @@ class _QuizState extends _FetchState<QuizScreen> {
   int i = 0;
   int score = 0;
   String? picked;
+  bool started = false;
   @override
-  Future<Json> fetch() =>
-      widget.auth.api.get('/api/quiz?lang=${widget.auth.lang}&count=10');
+  Future<Json> fetch() => widget.auth.api.get('/api/quiz?lang=${widget.auth.lang}&count=10');
   @override
   Widget body(BuildContext c, Json d) {
     final qs = _list(d['questions']);
     if (d['locked'] == true || qs.isEmpty) {
-      return EmptyState(
-        title: 'Quiz locked',
-        message: _s(
-          d['message'],
-          'Finish your first lesson to unlock the quiz.',
-        ),
-      );
+      return ListView(children: [
+        _header(c, 'Quiz', 'Practice only', 'Quiz · Practice only'),
+        EmptyState(title: 'Quiz locked',
+            message: _s(d['message'], 'Finish your first lesson to unlock the quiz.')),
+      ]);
+    }
+    if (!started) {
+      return ListView(padding: const EdgeInsets.fromLTRB(20, 0, 20, 30), children: [
+        _header(c, 'Mock exam', 'A1 to C2 · Goethe-style', 'Quiz · Practice only'),
+        const Center(child: PipDisc(size: 228)),
+        const SizedBox(height: 26),
+        SoftCard(padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 6), child: Column(children: [
+          _infoRow(Icons.list_alt_outlined, 'Questions', '${qs.length}'),
+          const Divider(height: 1),
+          _infoRow(Icons.schedule_outlined, 'Time', '~15 min'),
+          const Divider(height: 1),
+          _infoRow(Icons.emoji_events_outlined, 'Pass mark', '60 / 100'),
+        ])),
+        const SizedBox(height: 26),
+        ChunkyButton(label: 'Start quiz', icon: Icons.arrow_forward,
+            onPressed: () => setState(() => started = true)),
+        const SizedBox(height: 16),
+        const Center(child: Text('ⓘ Practice only, not official',
+            style: TextStyle(color: Color(0xFF52525B), fontSize: 13.5))),
+      ]);
     }
     if (i >= qs.length) {
-      return Center(
-        child: Column(
-          mainAxisSize: MainAxisSize.min,
-          children: [
-            const Pip(size: 140),
-            const SizedBox(height: 16),
-            Text(
-              'Score: $score / ${qs.length}',
-              style: Theme.of(c).textTheme.headlineMedium,
-            ),
-            const SizedBox(height: 16),
-            ChunkyButton(
-              label: 'Play again',
-              onPressed: () => setState(() {
-                i = 0;
-                score = 0;
-              }),
-            ),
-          ],
-        ),
-      );
+      return ListView(padding: const EdgeInsets.all(24), children: [
+        const SizedBox(height: 30),
+        const Center(child: PipDisc(size: 190)),
+        const SizedBox(height: 22),
+        const Center(child: ScreenTitle('Quiz complete!')),
+        const SizedBox(height: 10),
+        Center(child: Text('Score: $score / ${qs.length}',
+            style: const TextStyle(fontSize: 19, fontWeight: FontWeight.w900))),
+        const SizedBox(height: 24),
+        ChunkyButton(label: 'Play again', onPressed: () => setState(() { i = 0; score = 0; started = false; })),
+      ]);
     }
     final q = _map(qs[i]);
     final options = _list(q['options'] ?? q['choices']);
     final answer = _s(q['answer'] ?? q['correct']);
-    return ListView(
-      padding: const EdgeInsets.all(20),
-      children: [
-        Text(
-          'Quiz ${i + 1} of ${qs.length}',
-          style: const TextStyle(color: DeuFraColors.muted),
+    return ListView(padding: const EdgeInsets.fromLTRB(20, 14, 20, 30), children: [
+      Row(children: [
+        IconButton(icon: const Icon(Icons.arrow_back), onPressed: () => Navigator.of(c).maybePop()),
+        Expanded(child: Center(child: Text('Question ${i + 1} of ${qs.length}',
+            style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 15)))),
+        const SizedBox(width: 48),
+      ]),
+      const SizedBox(height: 8),
+      Row(children: [
+        Expanded(child: MockProgress(value: (i + 1) / qs.length, height: 7)),
+        const SizedBox(width: 12),
+        Text('${i + 1} / ${qs.length}', style: const TextStyle(color: Color(0xFF52525B), fontWeight: FontWeight.w700)),
+      ]),
+      const SizedBox(height: 26),
+      const Eyebrow('Choose the correct meaning'),
+      const SizedBox(height: 8),
+      ScreenTitle(_s(q['question'] ?? q['prompt'], 'Question'), size: 26),
+      const SizedBox(height: 22),
+      for (var k = 0; k < options.length; k++) ...[
+        OptionTile(
+          letter: 'ABCD'[k % 4],
+          text: _s(_map(options[k])['text'] ?? options[k]),
+          state: picked == null ? 0
+              : _s(options[k]) == answer ? 3
+              : _s(options[k]) == picked ? 4 : 0,
+          onTap: picked != null ? null : () => setState(() {
+            picked = _s(options[k]);
+            if (picked == answer) score++;
+          }),
         ),
         const SizedBox(height: 12),
-        Text(
-          _s(q['question'] ?? q['prompt'], 'Question'),
-          style: Theme.of(c).textTheme.titleLarge,
-        ),
-        const SizedBox(height: 20),
-        for (final o in options)
-          Padding(
-            padding: const EdgeInsets.only(bottom: 12),
-            child: Card(
-              color: picked == null
-                  ? null
-                  : _s(o) == answer
-                  ? DeuFraColors.green.withValues(alpha: .15)
-                  : _s(o) == picked
-                  ? DeuFraColors.red.withValues(alpha: .12)
-                  : null,
-              child: ListTile(
-                title: Text(_s(_map(o)['text'] ?? o)),
-                onTap: picked != null
-                    ? null
-                    : () => setState(() {
-                        picked = _s(o);
-                        if (picked == answer) score++;
-                      }),
-              ),
-            ),
-          ),
-        if (picked != null)
-          ChunkyButton(
-            label: 'Next',
-            onPressed: () => setState(() {
-              i++;
-              picked = null;
-            }),
-          ),
       ],
-    );
+      if (picked != null) ...[
+        const SizedBox(height: 8),
+        ChunkyButton(label: i + 1 >= qs.length ? 'See result' : 'Check',
+            onPressed: () => setState(() { i++; picked = null; })),
+      ],
+    ]);
   }
+  Widget _infoRow(IconData icon, String label, String value) => Padding(
+        padding: const EdgeInsets.symmetric(vertical: 16),
+        child: Row(children: [
+          Icon(icon, size: 23), const SizedBox(width: 14),
+          Text(label, style: const TextStyle(fontSize: 16)),
+          const Spacer(),
+          Text(value, style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w800)),
+        ]));
 }
 
 class ReadingScreen extends _FetchScreen {
@@ -1033,56 +1052,88 @@ class ReadingScreen extends _FetchScreen {
 }
 
 class _ReadingState extends _FetchState<ReadingScreen> {
+  String _cat = 'Jokes';
+  String _level = 'All';
   @override
-  Future<Json> fetch() =>
-      widget.auth.api.get('/api/reading?lang=${widget.auth.lang}');
+  Future<Json> fetch() => widget.auth.api.get('/api/reading?lang=${widget.auth.lang}');
   @override
   Widget body(BuildContext c, Json d) {
-    final items = _list(d['items']);
-    return ListView(
-      children: [
-        _header(c, 'Reading'),
-        if (items.isEmpty)
-          const EmptyState(
-            title: 'Nothing to read yet',
-            message: 'Stories and jokes will appear here.',
-          ),
-        for (final item in items)
-          Padding(
-            padding: const EdgeInsets.fromLTRB(20, 0, 20, 12),
-            child: Card(
-              child: ListTile(
-                title: Text(
-                  _s(_map(item)['title'], 'Story'),
-                  style: const TextStyle(fontWeight: FontWeight.w700),
-                ),
-                subtitle: Text(_s(_map(item)['level'] ?? _map(item)['type'])),
-                trailing: const Icon(Icons.chevron_right),
-                onTap: () => _push(
-                  c,
-                  ListView(
-                    padding: const EdgeInsets.all(20),
-                    children: [
-                      Text(
-                        _s(_map(item)['title'], 'Story'),
-                        style: Theme.of(c).textTheme.headlineMedium,
-                      ),
-                      const SizedBox(height: 16),
-                      Text(
-                        _s(
-                          _map(item)['body'] ??
-                              _map(item)['text'] ??
-                              _map(item)['content'],
-                        ),
-                      ),
-                    ],
-                  ),
-                ),
-              ),
-            ),
-          ),
-      ],
-    );
+    var items = _list(d['items']);
+    final filtered = items.where((it) {
+      final m = _map(it);
+      final catOk = _s(m['type'] ?? m['category']).toLowerCase().contains(_cat.toLowerCase().replaceAll(' ', '')) ||
+          _s(m['type'] ?? m['category']).isEmpty;
+      final lvlOk = _level == 'All' || _s(m['level']) == _level;
+      return catOk && lvlOk;
+    }).toList();
+    final shown = filtered.isEmpty ? items : filtered;
+    const thumbBgs = [Color(0xFFEAF4FD), Color(0xFFFEF3C7), Color(0xFFFFE4E6), Color(0xFFDCFCE7)];
+    const thumbIcons = [Icons.menu_book_outlined, Icons.wb_sunny_outlined, Icons.public_outlined, Icons.favorite_border];
+    return ListView(children: [
+      _header(c, 'Read & enjoy', 'Short texts in German and French, at your level.', 'Reading', Icons.menu_book_outlined),
+      SingleChildScrollView(scrollDirection: Axis.horizontal, padding: const EdgeInsets.fromLTRB(20, 12, 20, 0),
+        child: Row(children: [
+          for (final cat in ['Jokes', 'Stories', 'Fun facts', 'World news']) ...[
+            MockChip(label: cat, selected: _cat == cat, onTap: () => setState(() => _cat = cat)),
+            const SizedBox(width: 9),
+          ],
+        ])),
+      SingleChildScrollView(scrollDirection: Axis.horizontal, padding: const EdgeInsets.fromLTRB(20, 12, 20, 4),
+        child: Row(children: [
+          for (final lv in ['All', 'A1', 'A2', 'B1', 'B2']) ...[
+            Material(color: _level == lv ? DeuFraColors.ink : Colors.white,
+              shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(999),
+                  side: const BorderSide(color: DeuFraColors.border)),
+              child: InkWell(borderRadius: BorderRadius.circular(999),
+                onTap: () => setState(() => _level = lv),
+                child: Padding(padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 9),
+                  child: Text(lv, style: TextStyle(fontWeight: FontWeight.w800,
+                      color: _level == lv ? Colors.white : DeuFraColors.ink))))),
+            const SizedBox(width: 9),
+          ],
+        ])),
+      const SizedBox(height: 14),
+      if (shown.isEmpty)
+        const EmptyState(title: 'Nothing to read yet', message: 'Stories and jokes will appear here.'),
+      for (var i = 0; i < shown.length; i++)
+        Padding(padding: const EdgeInsets.fromLTRB(20, 0, 20, 14),
+          child: SoftCard(padding: const EdgeInsets.all(14),
+            onTap: () => _push(c, ListView(padding: const EdgeInsets.all(20), children: [
+              ScreenTitle(_s(_map(shown[i])['title'], 'Story'), size: 26),
+              const SizedBox(height: 16),
+              Text(_s(_map(shown[i])['body'] ?? _map(shown[i])['text'] ?? _map(shown[i])['content']),
+                  style: const TextStyle(fontSize: 16, height: 1.55)),
+            ])),
+            child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+              Container(width: 92, height: 92, alignment: Alignment.center,
+                decoration: BoxDecoration(color: thumbBgs[i % 4], borderRadius: BorderRadius.circular(16)),
+                child: Icon(thumbIcons[i % 4], size: 42, color: const Color(0xFF0284C7))),
+              const SizedBox(width: 16),
+              Expanded(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                  Expanded(child: Text(_s(_map(shown[i])['title'], 'Story'),
+                      style: const TextStyle(fontSize: 16.5, fontWeight: FontWeight.w900, height: 1.25))),
+                  Container(padding: const EdgeInsets.symmetric(horizontal: 9, vertical: 3),
+                    decoration: BoxDecoration(color: const Color(0xFFEAF4FD), borderRadius: BorderRadius.circular(8)),
+                    child: Text(_s(_map(shown[i])['level'], 'A1'),
+                        style: const TextStyle(color: Color(0xFF0284C7), fontWeight: FontWeight.w900, fontSize: 12.5))),
+                ]),
+                const SizedBox(height: 6),
+                Text(_s(_map(shown[i])['subtitle'] ?? _map(shown[i])['summary'] ?? _map(shown[i])['type']),
+                    style: const TextStyle(color: Color(0xFF52525B), fontSize: 13.5, height: 1.35)),
+                const SizedBox(height: 10),
+                Row(children: [
+                  const Icon(Icons.schedule_outlined, size: 16, color: Color(0xFF52525B)),
+                  const SizedBox(width: 5),
+                  Text('${_n(_map(shown[i])['minutes']) == 0 ? 2 : _n(_map(shown[i])['minutes'])} min read',
+                      style: const TextStyle(color: Color(0xFF52525B), fontSize: 13)),
+                  const Spacer(),
+                  const Icon(Icons.chevron_right, color: DeuFraColors.red),
+                ]),
+              ])),
+            ]))),
+      const SizedBox(height: 110),
+    ]);
   }
 }
 
@@ -1093,41 +1144,83 @@ class ReviewScreen extends _FetchScreen {
 }
 
 class _ReviewState extends _FetchState<ReviewScreen> {
+  int i = 0;
+  String? picked;
   @override
-  Future<Json> fetch() =>
-      widget.auth.api.get('/api/review?lang=${widget.auth.lang}');
+  Future<Json> fetch() => widget.auth.api.get('/api/review?lang=${widget.auth.lang}');
   @override
   Widget body(BuildContext c, Json d) {
     final rounds = _list(d['rounds']);
-    return ListView(
-      children: [
-        _header(
-          c,
-          'Daily review',
-          '${_n(d['due'])} due · ${_n(d['mastered'])} mastered',
-        ),
-        if (rounds.isEmpty)
-          const EmptyState(
-            title: 'All caught up',
-            message: 'Nothing due for review right now.',
-          ),
-        for (final r in rounds)
-          Padding(
-            padding: const EdgeInsets.fromLTRB(20, 0, 20, 12),
-            child: Card(
-              child: ListTile(
-                leading: const Icon(Icons.replay_outlined),
-                title: Text(
-                  _s(
-                    _map(r)['prompt'] ?? _map(r)['word'] ?? _map(r)['title'],
-                    'Review item',
-                  ),
-                ),
-              ),
-            ),
-          ),
-      ],
-    );
+    final langName = widget.auth.lang == 'fr' ? 'French' : 'German';
+    if (rounds.isEmpty || i >= rounds.length) {
+      return ListView(children: [
+        _header(c, 'You know this', null, 'Daily review · $langName', Icons.check_circle_outline),
+        const EmptyState(title: 'All caught up', message: 'Nothing due for review right now.'),
+      ]);
+    }
+    final r = _map(rounds[i]);
+    final options = _list(r['options'] ?? r['choices']);
+    final answer = _s(r['answer'] ?? r['correct']);
+    final prompt = _s(r['prompt'] ?? r['word'] ?? r['title'], 'Review item');
+    return ListView(padding: const EdgeInsets.fromLTRB(20, 0, 20, 30), children: [
+      Padding(padding: const EdgeInsets.only(top: 14), child: AppTopBar(
+          initial: (widget.auth.user?.name.isNotEmpty ?? false) ? widget.auth.user!.name[0].toUpperCase() : 'G')),
+      const SizedBox(height: 18),
+      Eyebrow('Daily review · $langName', icon: Icons.check_circle_outline),
+      const SizedBox(height: 7),
+      Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+        const Expanded(child: ScreenTitle('You know this')),
+        const Pip(size: 92),
+      ]),
+      Text('Review ${i + 1} of ${rounds.length}', style: const TextStyle(color: Color(0xFF3F3F46), fontSize: 14.5)),
+      const SizedBox(height: 10),
+      MockProgress(value: (i + 1) / rounds.length, height: 7),
+      const SizedBox(height: 18),
+      Container(padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 14),
+        decoration: BoxDecoration(color: const Color(0xFFEAF4FD), borderRadius: BorderRadius.circular(14)),
+        child: const Row(children: [
+          Icon(Icons.lightbulb_outline, color: Color(0xFF0284C7), size: 21),
+          SizedBox(width: 10),
+          Text('Choose the correct translation.', style: TextStyle(fontSize: 15)),
+        ])),
+      const SizedBox(height: 18),
+      SoftCard(padding: const EdgeInsets.all(20), child: Column(children: [
+        Stack(children: [
+          Center(child: Column(children: [
+            Text(langName.toUpperCase(), style: const TextStyle(color: DeuFraColors.red,
+                fontWeight: FontWeight.w900, fontSize: 12.5, letterSpacing: 1.2)),
+            const SizedBox(height: 6),
+            Text(prompt, textAlign: TextAlign.center,
+                style: const TextStyle(fontSize: 31, fontWeight: FontWeight.w900)),
+          ])),
+          Align(alignment: Alignment.centerRight, child: Material(
+            color: const Color(0xFF0284C7), shape: const CircleBorder(),
+            child: InkWell(customBorder: const CircleBorder(),
+              onTap: () => BackendPipVoice(widget.auth.api).speak(prompt, widget.auth.lang),
+              child: const SizedBox(width: 46, height: 46,
+                  child: Icon(Icons.volume_up, color: Colors.white, size: 22))))),
+        ]),
+        const SizedBox(height: 22),
+        if (options.isEmpty)
+          const Text('Say it out loud, then tap Check.', style: TextStyle(color: DeuFraColors.muted))
+        else
+          for (var k = 0; k < options.length; k++) ...[
+            OptionTile(letter: 'ABCD'[k % 4],
+                text: _s(_map(options[k])['text'] ?? options[k]),
+                state: picked == null ? 0
+                    : _s(options[k]) == answer ? 3
+                    : _s(options[k]) == picked ? 1 : 0,
+                onTap: () => setState(() => picked = _s(options[k]))),
+            const SizedBox(height: 12),
+          ],
+        const SizedBox(height: 8),
+        ChunkyButton(label: 'Check', icon: Icons.arrow_forward,
+            onPressed: () => setState(() { i++; picked = null; })),
+      ])),
+      const SizedBox(height: 16),
+      Center(child: Text('${_n(d['due'])} due · ${_n(d['mastered'])} mastered',
+          style: const TextStyle(color: DeuFraColors.muted, fontSize: 13.5))),
+    ]);
   }
 }
 
@@ -1143,72 +1236,62 @@ class _MockState extends State<MockScreen> {
   @override
   Widget build(BuildContext c) {
     final lang = widget.auth.lang;
+    final langName = lang == 'fr' ? 'French' : 'German';
     final minutes = MockExam.minutesFor(lang, level);
-    return ListView(
-      padding: const EdgeInsets.all(20),
-      children: [
-        Text('Mock exam', style: Theme.of(c).textTheme.headlineMedium),
-        const SizedBox(height: 14),
-        Container(
-          padding: const EdgeInsets.all(16),
-          decoration: BoxDecoration(
-            color: DeuFraColors.amberBg,
-            borderRadius: BorderRadius.circular(16),
-          ),
-          child: const Row(
-            children: [
-              Icon(Icons.info_outline, color: DeuFraColors.amber),
-              SizedBox(width: 10),
-              Expanded(
-                child: Text('Practice only — not official, no certificate.'),
-              ),
-            ],
-          ),
-        ),
-        const SizedBox(height: 16),
-        const Text(
-          'Listening · Reading · Writing · Speaking · 25 points each',
-          style: TextStyle(fontSize: 16, fontWeight: FontWeight.w600),
-        ),
-        const SizedBox(height: 8),
-        Text(
-          MockExam.passTextFor(lang, level),
-          style: const TextStyle(fontWeight: FontWeight.w800),
-        ),
-        const SizedBox(height: 4),
-        Text(
-          '$minutes minutes',
-          style: const TextStyle(
-              color: DeuFraColors.muted, fontWeight: FontWeight.w600),
-        ),
-        const SizedBox(height: 20),
-        Wrap(
-          spacing: 8,
-          runSpacing: 8,
-          children: [
-            for (final lv in ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'])
-              ChoiceChip(
-                label: Text(
-                    lv == 'A1' ? '$lv · first steps' : '$lv · everyday life'),
-                selected: level == lv,
-                onSelected: (_) => setState(() => level = lv),
-              ),
-          ],
-        ),
-        const SizedBox(height: 24),
-        const Center(child: Pip(size: 130)),
-        const SizedBox(height: 24),
-        ChunkyButton(
-          label: 'Start my $level mock ($minutes min)',
-          onPressed: () => Navigator.of(c).push(
-            MaterialPageRoute(
-              builder: (_) =>
-                  MockExamScreen(auth: widget.auth, level: level),
-            ),
-          ),
-        ),
+    const sections = [
+      (Icons.headphones_outlined, 'Listening', 'Audio + questions', '25 min'),
+      (Icons.menu_book_outlined, 'Reading', 'Texts + tasks', '30 min'),
+      (Icons.edit_outlined, 'Writing', 'Short answers', '20 min'),
+      (Icons.mic_none_outlined, 'Speaking', 'Record answers', '15 min'),
+    ];
+    return ListView(padding: const EdgeInsets.fromLTRB(20, 0, 20, 30), children: [
+      _header(c, 'Mock exam — A1\nto C2', 'Goethe-style practice', 'Mock exam · $langName', Icons.emoji_events_outlined),
+      Container(padding: const EdgeInsets.all(16),
+        decoration: BoxDecoration(color: const Color(0xFFFEF3C7), borderRadius: BorderRadius.circular(16),
+            border: Border.all(color: const Color(0xFFFDE68A))),
+        child: const Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+          Icon(Icons.info_outline, color: DeuFraColors.amber, size: 22),
+          SizedBox(width: 11),
+          Expanded(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            Text('Practice only, not official.', style: TextStyle(fontWeight: FontWeight.w800, fontSize: 15)),
+            Text('For learning — no certificate.', style: TextStyle(color: Color(0xFF52525B), fontSize: 13.5)),
+          ])),
+        ])),
+      const SizedBox(height: 18),
+      for (final sec in sections) ...[
+        SoftCard(padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 15),
+          child: Row(children: [
+            CircleAvatar(radius: 21, backgroundColor: const Color(0xFFF4F4F5),
+                child: Icon(sec.$1, size: 21, color: DeuFraColors.ink)),
+            const SizedBox(width: 14),
+            Expanded(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+              Text(sec.$2, style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w900)),
+              Text(sec.$3, style: const TextStyle(color: Color(0xFF52525B), fontSize: 13.5)),
+            ])),
+            Text(sec.$4, style: const TextStyle(color: Color(0xFF52525B), fontWeight: FontWeight.w700)),
+          ])),
+        const SizedBox(height: 11),
       ],
-    );
+      Container(padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 13),
+        decoration: BoxDecoration(color: const Color(0xFFF4F4F5), borderRadius: BorderRadius.circular(999)),
+        child: Row(children: [
+          const Icon(Icons.track_changes_outlined, color: DeuFraColors.red, size: 19),
+          const SizedBox(width: 9),
+          Text(MockExam.passTextFor(lang, level), style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 14.5)),
+        ])),
+      const SizedBox(height: 18),
+      Wrap(spacing: 9, runSpacing: 9, children: [
+        for (final lv in ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'])
+          MockChip(label: lv, selected: level == lv, onTap: () => setState(() => level = lv)),
+      ]),
+      const SizedBox(height: 24),
+      ChunkyButton(label: 'Start my $level mock', icon: Icons.play_arrow,
+          onPressed: () => Navigator.of(c).push(MaterialPageRoute(
+              builder: (_) => MockExamScreen(auth: widget.auth, level: level)))),
+      const SizedBox(height: 14),
+      Center(child: Text('8 questions · about $minutes minutes',
+          style: const TextStyle(color: Color(0xFF52525B), fontSize: 13.5))),
+    ]);
   }
 }
 
@@ -1250,58 +1333,79 @@ class _TranslatorState extends State<TranslatorScreen> {
 
   @override
   Widget build(BuildContext c) {
-    return ListView(
-      padding: const EdgeInsets.all(20),
-      children: [
-        Text('Translator', style: Theme.of(c).textTheme.headlineMedium),
-        const SizedBox(height: 16),
-        Row(
-          children: [
-            Expanded(
-              child: _langPicker(_from, (v) => setState(() => _from = v)),
-            ),
-            IconButton(
-              onPressed: () => setState(() {
-                final t = _from;
-                _from = _to;
-                _to = t;
-              }),
-              icon: const Icon(Icons.swap_horiz),
-            ),
-            Expanded(child: _langPicker(_to, (v) => setState(() => _to = v))),
-          ],
-        ),
-        const SizedBox(height: 14),
-        TextField(
-          controller: _input,
-          maxLines: 4,
-          decoration: const InputDecoration(hintText: 'Type here...'),
-        ),
-        const SizedBox(height: 16),
-        ChunkyButton(
-          label: _busy ? 'Translating...' : 'Translate',
-          onPressed: _busy ? null : _translate,
-        ),
-        if (_result != null) ...[
-          const SizedBox(height: 20),
-          Card(
-            child: Padding(
-              padding: const EdgeInsets.all(20),
-              child: Text(_result!, style: const TextStyle(fontSize: 18)),
-            ),
-          ),
-        ],
+    return ListView(padding: const EdgeInsets.fromLTRB(20, 0, 20, 30), children: [
+      _header(c, 'Translate', 'German ↔ French ↔ English', 'Translator', Icons.translate_outlined),
+      Row(children: [
+        Expanded(child: _langPicker(_from, (v) => setState(() => _from = v))),
+        const SizedBox(width: 10),
+        Material(color: const Color(0xFFF4F4F5), shape: const CircleBorder(),
+          child: InkWell(customBorder: const CircleBorder(),
+            onTap: () => setState(() { final t = _from; _from = _to; _to = t; }),
+            child: const SizedBox(width: 44, height: 44, child: Icon(Icons.swap_horiz, size: 21)))),
+        const SizedBox(width: 10),
+        Expanded(child: _langPicker(_to, (v) => setState(() => _to = v))),
+      ]),
+      const SizedBox(height: 16),
+      Container(decoration: BoxDecoration(color: Colors.white, borderRadius: BorderRadius.circular(18),
+          border: Border.all(color: const Color(0xFFE7E7EC))),
+        child: Column(children: [
+          TextField(controller: _input, maxLines: 5, maxLength: 500,
+            onChanged: (_) => setState(() {}),
+            decoration: const InputDecoration(hintText: 'Type here...', border: InputBorder.none,
+                counterText: '', contentPadding: EdgeInsets.all(18))),
+          Padding(padding: const EdgeInsets.fromLTRB(14, 0, 14, 12),
+            child: Row(children: [
+              const Icon(Icons.mic_none_outlined, size: 20, color: Color(0xFF52525B)),
+              const SizedBox(width: 8),
+              Text('${_input.text.length} / 500', style: const TextStyle(color: Color(0xFF52525B), fontSize: 13)),
+              const Spacer(),
+              const Icon(Icons.volume_up_outlined, size: 20, color: Color(0xFF52525B)),
+            ])),
+        ])),
+      const SizedBox(height: 18),
+      ChunkyButton(label: _busy ? 'Translating...' : 'Translate', icon: Icons.swap_horiz,
+          onPressed: _busy ? null : _translate),
+      if (_result != null) ...[
+        const SizedBox(height: 20),
+        Container(padding: const EdgeInsets.all(18),
+          decoration: BoxDecoration(color: const Color(0xFFEAF4FD), borderRadius: BorderRadius.circular(18),
+              border: Border.all(color: const Color(0xFFBAE6FD))),
+          child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            const Text('RESULT', style: TextStyle(color: Color(0xFF0284C7),
+                fontWeight: FontWeight.w900, fontSize: 12, letterSpacing: 1)),
+            const SizedBox(height: 8),
+            Row(children: [
+              Expanded(child: Text(_result!, style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w700))),
+              IconButton(icon: const Icon(Icons.volume_up_outlined, color: Color(0xFF0284C7)),
+                  onPressed: () => BackendPipVoice(widget.auth.api).speak(_result!, _to == 'en' ? widget.auth.lang : _to)),
+            ]),
+          ])),
       ],
-    );
+      const SizedBox(height: 24),
+      const Text('Try an example', style: TextStyle(color: Color(0xFF52525B), fontSize: 14)),
+      const SizedBox(height: 11),
+      Wrap(spacing: 9, runSpacing: 9, children: [
+        for (final ex in ['Guten Morgen', 'Merci beaucoup', 'Ich lerne Deutsch'])
+          MockChip(label: ex, selected: false, onTap: () => setState(() => _input.text = ex)),
+      ]),
+    ]);
   }
 
   Widget _langPicker(String value, ValueChanged<String> onChanged) =>
       DropdownButtonFormField<String>(
         initialValue: value,
-        items: const [
-          DropdownMenuItem(value: 'de', child: Text('German')),
-          DropdownMenuItem(value: 'fr', child: Text('French')),
-          DropdownMenuItem(value: 'en', child: Text('English')),
+        decoration: InputDecoration(filled: true, fillColor: Colors.white,
+            contentPadding: const EdgeInsets.symmetric(horizontal: 14, vertical: 13),
+            border: OutlineInputBorder(borderRadius: BorderRadius.circular(14),
+                borderSide: const BorderSide(color: Color(0xFFE7E7EC))),
+            enabledBorder: OutlineInputBorder(borderRadius: BorderRadius.circular(14),
+                borderSide: const BorderSide(color: Color(0xFFE7E7EC)))),
+        items: [
+          for (final (code, name) in [('de', 'German'), ('fr', 'French'), ('en', 'English')])
+            DropdownMenuItem(value: code, child: Row(mainAxisSize: MainAxisSize.min, children: [
+              if (code != 'en') ...[FlagBadge(lang: code, width: 30, height: 21), const SizedBox(width: 9)],
+              Text(name, style: const TextStyle(fontWeight: FontWeight.w700)),
+            ])),
         ],
         onChanged: (v) {
           if (v != null) onChanged(v);

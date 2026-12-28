@@ -11,7 +11,8 @@ answering matching the website test pattern: Listening / Reading /
 Writing / Speaking, 4 × 25 = 100 points, auto-submit at zero,
 website pass rules, result review with feedback on top, new paper),
 Translator. All wired to live APIs with Bearer token in secure storage.
-Verified: flutter analyze (no issues), flutter test 23/23.
+Verified: flutter analyze (no errors; pre-existing material.dart deprecation infos on new Flutter), flutter test 24/24.
+Design: all screens matched to 28 Dec mockup sheets (auth, splash, choose-language, home, lessons path, speaking, progress, profile, flashcards, quiz, reading, review, mock, translator, lesson player/complete, floating nav).
 Placeholders: drawn Pip until the real animated asset arrives.
 APK/device test still pending: debug APK build was blocked in the VM
 (Gradle proxy), so build locally or in CI before release testing.
