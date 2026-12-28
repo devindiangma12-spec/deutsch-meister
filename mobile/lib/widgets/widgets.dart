@@ -14,8 +14,9 @@ class Pip extends StatefulWidget {
 
 class _PipState extends State<Pip> with SingleTickerProviderStateMixin {
   late final AnimationController _c = AnimationController(
-      vsync: this, duration: const Duration(milliseconds: 1600))
-    ..repeat(reverse: true);
+    vsync: this,
+    duration: const Duration(milliseconds: 1600),
+  )..repeat(reverse: true);
   @override
   void dispose() {
     _c.dispose();
@@ -59,17 +60,33 @@ class _PipPainter extends CustomPainter {
     canvas.drawCircle(Offset(s * .5, s * .52), s * .38, orange);
     // Muzzle
     canvas.drawOval(
-        Rect.fromCenter(center: Offset(s * .5, s * .68), width: s * .52, height: s * .36), white);
+      Rect.fromCenter(
+        center: Offset(s * .5, s * .68),
+        width: s * .52,
+        height: s * .36,
+      ),
+      white,
+    );
     // Eyes + nose
     canvas.drawCircle(Offset(s * .36, s * .48), s * .045, dark);
     canvas.drawCircle(Offset(s * .64, s * .48), s * .045, dark);
     canvas.drawOval(
-        Rect.fromCenter(center: Offset(s * .5, s * .62), width: s * .14, height: s * .09), dark);
+      Rect.fromCenter(
+        center: Offset(s * .5, s * .62),
+        width: s * .14,
+        height: s * .09,
+      ),
+      dark,
+    );
     // Scarf: red + blue halves
-    canvas.drawRect(Rect.fromLTWH(s * .2, s * .86, s * .3, s * .1),
-        Paint()..color = DeuFraColors.red);
-    canvas.drawRect(Rect.fromLTWH(s * .5, s * .86, s * .3, s * .1),
-        Paint()..color = DeuFraColors.blue);
+    canvas.drawRect(
+      Rect.fromLTWH(s * .2, s * .86, s * .3, s * .1),
+      Paint()..color = DeuFraColors.red,
+    );
+    canvas.drawRect(
+      Rect.fromLTWH(s * .5, s * .86, s * .3, s * .1),
+      Paint()..color = DeuFraColors.blue,
+    );
   }
 
   @override
@@ -81,13 +98,25 @@ class DeuFraLogo extends StatelessWidget {
   final double fontSize;
   @override
   Widget build(BuildContext context) {
-    final ink = Theme.of(context).brightness == Brightness.dark ? Colors.white : DeuFraColors.ink;
+    final ink = Theme.of(context).brightness == Brightness.dark
+        ? Colors.white
+        : DeuFraColors.ink;
     return RichText(
       text: TextSpan(
-        style: TextStyle(fontSize: fontSize, fontWeight: FontWeight.w900, letterSpacing: -0.5),
+        style: TextStyle(
+          fontSize: fontSize,
+          fontWeight: FontWeight.w900,
+          letterSpacing: -0.5,
+        ),
         children: [
-          TextSpan(text: 'Deu', style: TextStyle(color: ink)),
-          const TextSpan(text: 'Fra', style: TextStyle(color: DeuFraColors.red)),
+          TextSpan(
+            text: 'Deu',
+            style: TextStyle(color: ink),
+          ),
+          const TextSpan(
+            text: 'Fra',
+            style: TextStyle(color: DeuFraColors.red),
+          ),
         ],
       ),
     );
@@ -96,7 +125,13 @@ class DeuFraLogo extends StatelessWidget {
 
 /// Chunky tactile primary button, like the website.
 class ChunkyButton extends StatelessWidget {
-  const ChunkyButton({super.key, required this.label, required this.onPressed, this.icon, this.color});
+  const ChunkyButton({
+    super.key,
+    required this.label,
+    required this.onPressed,
+    this.icon,
+    this.color,
+  });
   final String label;
   final VoidCallback? onPressed;
   final IconData? icon;
@@ -108,7 +143,12 @@ class ChunkyButton extends StatelessWidget {
       decoration: BoxDecoration(
         color: c,
         borderRadius: BorderRadius.circular(16),
-        boxShadow: [BoxShadow(color: c.withValues(alpha: .45), offset: const Offset(0, 4))],
+        boxShadow: [
+          BoxShadow(
+            color: c.withValues(alpha: .45),
+            offset: const Offset(0, 4),
+          ),
+        ],
       ),
       child: Material(
         color: Colors.transparent,
@@ -117,12 +157,23 @@ class ChunkyButton extends StatelessWidget {
           onTap: onPressed,
           child: Padding(
             padding: const EdgeInsets.symmetric(vertical: 16, horizontal: 20),
-            child: Row(mainAxisAlignment: MainAxisAlignment.center, children: [
-              if (icon != null) ...[Icon(icon, color: Colors.white), const SizedBox(width: 8)],
-              Text(label,
+            child: Row(
+              mainAxisAlignment: MainAxisAlignment.center,
+              children: [
+                if (icon != null) ...[
+                  Icon(icon, color: Colors.white),
+                  const SizedBox(width: 8),
+                ],
+                Text(
+                  label,
                   style: const TextStyle(
-                      color: Colors.white, fontWeight: FontWeight.w800, fontSize: 16)),
-            ]),
+                    color: Colors.white,
+                    fontWeight: FontWeight.w800,
+                    fontSize: 16,
+                  ),
+                ),
+              ],
+            ),
           ),
         ),
       ),
@@ -145,8 +196,16 @@ class FlagStripes extends StatelessWidget {
       child: SizedBox(
         height: height,
         child: vertical
-            ? Row(children: [for (final c in colors) Expanded(child: Container(color: c))])
-            : Column(children: [for (final c in colors) Expanded(child: Container(color: c))]),
+            ? Row(
+                children: [
+                  for (final c in colors) Expanded(child: Container(color: c)),
+                ],
+              )
+            : Column(
+                children: [
+                  for (final c in colors) Expanded(child: Container(color: c)),
+                ],
+              ),
       ),
     );
   }
@@ -182,47 +241,59 @@ class FloatingNav extends StatelessWidget {
               decoration: BoxDecoration(
                 color: dark ? const Color(0xFF18181B) : Colors.white,
                 borderRadius: BorderRadius.circular(999),
-                border: Border.all(color: dark ? const Color(0xFF27272A) : DeuFraColors.border),
+                border: Border.all(
+                  color: dark ? const Color(0xFF27272A) : DeuFraColors.border,
+                ),
                 boxShadow: [
                   BoxShadow(
-                      color: Colors.black.withValues(alpha: .14),
-                      blurRadius: 24,
-                      offset: const Offset(0, 8)),
+                    color: Colors.black.withValues(alpha: .14),
+                    blurRadius: 24,
+                    offset: const Offset(0, 8),
+                  ),
                 ],
               ),
               child: Row(
                 children: [
                   for (var i = 0; i < _items.length; i++)
-                    Expanded(child: i == 2 ? const SizedBox() : _tab(context, i)),
+                    Expanded(
+                      child: i == 2 ? const SizedBox() : _tab(context, i),
+                    ),
                 ],
               ),
             ),
             Positioned(
               top: -22,
-              child: Column(mainAxisSize: MainAxisSize.min, children: [
-                Material(
-                  color: DeuFraColors.red,
-                  shape: const CircleBorder(
-                      side: BorderSide(color: Colors.white, width: 4)),
-                  elevation: 8,
-                  shadowColor: DeuFraColors.red.withValues(alpha: .5),
-                  child: InkWell(
-                    customBorder: const CircleBorder(),
-                    onTap: () => onTap(2),
-                    child: const SizedBox(
-                      width: 62,
-                      height: 62,
-                      child: Icon(Icons.mic, color: Colors.white, size: 30),
+              child: Column(
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  Material(
+                    color: DeuFraColors.red,
+                    shape: const CircleBorder(
+                      side: BorderSide(color: Colors.white, width: 4),
+                    ),
+                    elevation: 8,
+                    shadowColor: DeuFraColors.red.withValues(alpha: .5),
+                    child: InkWell(
+                      customBorder: const CircleBorder(),
+                      onTap: () => onTap(2),
+                      child: const SizedBox(
+                        width: 62,
+                        height: 62,
+                        child: Icon(Icons.mic, color: Colors.white, size: 30),
+                      ),
                     ),
                   ),
-                ),
-                const SizedBox(height: 2),
-                Text('Speaking',
+                  const SizedBox(height: 2),
+                  Text(
+                    'Speaking',
                     style: TextStyle(
-                        fontSize: 11,
-                        fontWeight: FontWeight.w700,
-                        color: index == 2 ? DeuFraColors.red : DeuFraColors.muted)),
-              ]),
+                      fontSize: 11,
+                      fontWeight: FontWeight.w700,
+                      color: index == 2 ? DeuFraColors.red : DeuFraColors.muted,
+                    ),
+                  ),
+                ],
+              ),
             ),
           ],
         ),
@@ -236,12 +307,21 @@ class FloatingNav extends StatelessWidget {
     return InkWell(
       borderRadius: BorderRadius.circular(999),
       onTap: () => onTap(i),
-      child: Column(mainAxisAlignment: MainAxisAlignment.center, children: [
-        Icon(_items[i].$1, color: color, size: 24),
-        const SizedBox(height: 2),
-        Text(_items[i].$2,
-            style: TextStyle(fontSize: 11, fontWeight: FontWeight.w700, color: color)),
-      ]),
+      child: Column(
+        mainAxisAlignment: MainAxisAlignment.center,
+        children: [
+          Icon(_items[i].$1, color: color, size: 24),
+          const SizedBox(height: 2),
+          Text(
+            _items[i].$2,
+            style: TextStyle(
+              fontSize: 11,
+              fontWeight: FontWeight.w700,
+              color: color,
+            ),
+          ),
+        ],
+      ),
     );
   }
 }
@@ -266,7 +346,12 @@ class PipRefresh extends StatelessWidget {
 }
 
 class SkeletonBox extends StatefulWidget {
-  const SkeletonBox({super.key, this.height = 20, this.width, this.radius = 12});
+  const SkeletonBox({
+    super.key,
+    this.height = 20,
+    this.width,
+    this.radius = 12,
+  });
   final double height;
   final double? width;
   final double radius;
@@ -274,10 +359,12 @@ class SkeletonBox extends StatefulWidget {
   State<SkeletonBox> createState() => _SkeletonBoxState();
 }
 
-class _SkeletonBoxState extends State<SkeletonBox> with SingleTickerProviderStateMixin {
-  late final AnimationController _c =
-      AnimationController(vsync: this, duration: const Duration(milliseconds: 1100))
-        ..repeat(reverse: true);
+class _SkeletonBoxState extends State<SkeletonBox>
+    with SingleTickerProviderStateMixin {
+  late final AnimationController _c = AnimationController(
+    vsync: this,
+    duration: const Duration(milliseconds: 1100),
+  )..repeat(reverse: true);
   @override
   void dispose() {
     _c.dispose();
@@ -288,11 +375,15 @@ class _SkeletonBoxState extends State<SkeletonBox> with SingleTickerProviderStat
   Widget build(BuildContext context) {
     return AnimatedBuilder(
       animation: _c,
-      builder: (_, __) => Container(
+      builder: (_, child) => Container(
         height: widget.height,
         width: widget.width,
         decoration: BoxDecoration(
-          color: Color.lerp(const Color(0xFFF4F4F5), const Color(0xFFE4E4E7), _c.value),
+          color: Color.lerp(
+            const Color(0xFFF4F4F5),
+            const Color(0xFFE4E4E7),
+            _c.value,
+          ),
           borderRadius: BorderRadius.circular(widget.radius),
         ),
       ),
@@ -320,7 +411,12 @@ class PageSkeleton extends StatelessWidget {
 }
 
 class EmptyState extends StatelessWidget {
-  const EmptyState({super.key, required this.title, required this.message, this.icon = Icons.inbox_outlined});
+  const EmptyState({
+    super.key,
+    required this.title,
+    required this.message,
+    this.icon = Icons.inbox_outlined,
+  });
   final String title;
   final String message;
   final IconData icon;
@@ -329,14 +425,24 @@ class EmptyState extends StatelessWidget {
     return Center(
       child: Padding(
         padding: const EdgeInsets.all(32),
-        child: Column(mainAxisSize: MainAxisSize.min, children: [
-          const Pip(size: 96),
-          const SizedBox(height: 16),
-          Text(title, style: Theme.of(context).textTheme.titleLarge, textAlign: TextAlign.center),
-          const SizedBox(height: 8),
-          Text(message,
-              style: const TextStyle(color: DeuFraColors.muted), textAlign: TextAlign.center),
-        ]),
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            const Pip(size: 96),
+            const SizedBox(height: 16),
+            Text(
+              title,
+              style: Theme.of(context).textTheme.titleLarge,
+              textAlign: TextAlign.center,
+            ),
+            const SizedBox(height: 8),
+            Text(
+              message,
+              style: const TextStyle(color: DeuFraColors.muted),
+              textAlign: TextAlign.center,
+            ),
+          ],
+        ),
       ),
     );
   }
@@ -351,13 +457,20 @@ class ErrorState extends StatelessWidget {
     return Center(
       child: Padding(
         padding: const EdgeInsets.all(32),
-        child: Column(mainAxisSize: MainAxisSize.min, children: [
-          const Icon(Icons.cloud_off_outlined, size: 48, color: DeuFraColors.muted),
-          const SizedBox(height: 16),
-          Text(message, textAlign: TextAlign.center),
-          const SizedBox(height: 16),
-          ChunkyButton(label: 'Try again', onPressed: onRetry),
-        ]),
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            const Icon(
+              Icons.cloud_off_outlined,
+              size: 48,
+              color: DeuFraColors.muted,
+            ),
+            const SizedBox(height: 16),
+            Text(message, textAlign: TextAlign.center),
+            const SizedBox(height: 16),
+            ChunkyButton(label: 'Try again', onPressed: onRetry),
+          ],
+        ),
       ),
     );
   }
