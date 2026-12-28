@@ -83,7 +83,7 @@ h1, h2, h3 { @apply font-display; letter-spacing: -0.01em; text-wrap: balance; }
 button.chip:hover, a.chip:hover { transform: translateY(-1px); border-color: rgba(220,38,38,0.45); }
 button.chip:active, a.chip:active { transform: translateY(2px); box-shadow: 0 1px 0 rgba(25,20,35,0.1); }
 span.chip { text-align: left; }
-.chip-on { background: #dc2626; border-color: #dc2626; color: #fff; box-shadow: 0 3px 0 #991b1b; }
+.chip-on { background: #0284c7; border-color: #0284c7; color: #fff; box-shadow: 0 3px 0 #075985; } .chip-on-red { background: #dc2626; border-color: #dc2626; color: #fff; box-shadow: 0 3px 0 #991b1b; }
 .chip-on-blue { background: #0284c7; border-color: #0284c7; color: #fff; box-shadow: 0 3px 0 #075985; }
 
 /* Chunky tactile buttons */
@@ -117,7 +117,7 @@ span.chip { text-align: left; }
 .card-tint { background: var(--surface-tint); }
 .input {
   background: var(--surface);
-  @apply w-full rounded-2xl border-2 border-ink/10 px-4 py-3 font-semibold outline-none transition placeholder:font-semibold placeholder:text-ink/35 focus:border-brand focus:ring-4 focus:ring-brand/15;
+  @apply w-full rounded-2xl border border-ink/15 px-4 py-3 font-semibold outline-none transition placeholder:font-semibold placeholder:text-ink/35 focus:border-bleu focus:ring-4 focus:ring-bleu/15;
 }
 .stat-tile { @apply rounded-2xl bg-cream px-4 py-3 text-center; }
 .stat-num { @apply font-display text-2xl font-extrabold leading-none; font-variant-numeric: tabular-nums; }

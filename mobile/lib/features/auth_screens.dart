@@ -100,7 +100,8 @@ class _LoginScreenState extends State<LoginScreen> {
     setState(() { _busy = true; _error = null; });
     try {
       if (_register) {
-        final msg = await widget.auth.register(_name.text, _email.text, _password.text);
+        final msg = await widget.auth.register(_name.text, _email.text, _password.text,
+            languageChoice: _lang);
         if (msg != null && mounted) setState(() => _verifyMsg = msg);
         if (msg == null) {
           // Direct session (legacy): apply the language picked on the card.

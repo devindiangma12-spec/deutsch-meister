@@ -3,7 +3,7 @@ import 'package:flutter/material.dart';
 class DeuFraColors {
   static const red = Color(0xFFDC2626);
   static const redDark = Color(0xFF991B1B);
-  static const blue = Color(0xFF2563EB);
+  static const blue = Color(0xFF0284C7);
   static const ink = Color(0xFF18181B);
   static const muted = Color(0xFF71717A);
   static const border = Color(0xFFE4E4E7);
@@ -35,24 +35,24 @@ ThemeData deuFraTheme(Brightness brightness) {
       elevation: 0,
       color: dark ? const Color(0xFF18181B) : Colors.white,
       shape: RoundedRectangleBorder(
-        borderRadius: BorderRadius.circular(20),
+        borderRadius: BorderRadius.circular(24),
         side: BorderSide(color: dark ? const Color(0xFF27272A) : DeuFraColors.border),
       ),
     ),
     inputDecorationTheme: InputDecorationTheme(
       filled: true,
-      fillColor: dark ? const Color(0xFF18181B) : DeuFraColors.surface,
+      fillColor: dark ? const Color(0xFF18181B) : Colors.white,
       border: OutlineInputBorder(
-        borderRadius: BorderRadius.circular(14),
+        borderRadius: BorderRadius.circular(16),
         borderSide: const BorderSide(color: DeuFraColors.border),
       ),
       enabledBorder: OutlineInputBorder(
-        borderRadius: BorderRadius.circular(14),
+        borderRadius: BorderRadius.circular(16),
         borderSide: const BorderSide(color: DeuFraColors.border),
       ),
       focusedBorder: OutlineInputBorder(
-        borderRadius: BorderRadius.circular(14),
-        borderSide: const BorderSide(color: DeuFraColors.red, width: 2),
+        borderRadius: BorderRadius.circular(16),
+        borderSide: const BorderSide(color: DeuFraColors.blue, width: 2),
       ),
     ),
     chipTheme: ChipThemeData(
