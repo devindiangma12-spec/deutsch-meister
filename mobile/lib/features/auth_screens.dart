@@ -82,6 +82,7 @@ class _LoginScreenState extends State<LoginScreen> {
   bool _register = false;
   final _name = TextEditingController();
   String? _error;
+  String? _verifyMsg;
 
   Future<void> _submit() async {
     if (!_form.currentState!.validate()) return;
@@ -91,7 +92,8 @@ class _LoginScreenState extends State<LoginScreen> {
     });
     try {
       if (_register) {
-        await widget.auth.register(_name.text, _email.text, _password.text);
+        final msg = await widget.auth.register(_name.text, _email.text, _password.text);
+        if (msg != null && mounted) setState(() => _verifyMsg = msg);
       } else {
         await widget.auth.login(_email.text, _password.text);
       }
@@ -171,6 +173,24 @@ class _LoginScreenState extends State<LoginScreen> {
                 ],
               ),
             ),
+            if (_verifyMsg != null) ...[
+              const SizedBox(height: 14),
+              Text(_verifyMsg!, style: const TextStyle(fontWeight: FontWeight.w600)),
+              const SizedBox(height: 8),
+              TextButton(
+                onPressed: _busy ? null : () async {
+                  final msg = await widget.auth.resendVerification(_email.text);
+                  if (mounted) {
+                    ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(msg)));
+                  }
+                },
+                child: const Text('Resend verification email'),
+              ),
+            ],
+            if (_register && _verifyMsg == null) ...[
+              const SizedBox(height: 10),
+              const Text('Use your real email — we send a verification link, and your account activates only after you open it.'),
+            ],
             if (_error != null) ...[
               const SizedBox(height: 14),
               Text(_error!, style: const TextStyle(color: DeuFraColors.red)),

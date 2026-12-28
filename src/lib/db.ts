@@ -103,6 +103,10 @@ const userSchema = new Schema(
     targetLang: { type: String, enum: ["de", "fr"], default: "de" }, // legacy, kept in sync
     sessionMinutes: { type: Number, default: 15 }, // 5/15/30/60 anti-boredom sessions
     sessionVersion: { type: Number, default: 0 }, // bumped on password reset: old tokens die
+    // Email verification: new accounts start false and cannot log in until
+    // the emailed link is opened. No default on purpose — accounts created
+    // before verification existed have no field and stay grandfathered.
+    emailVerified: { type: Boolean },
   },
   { timestamps: true },
 );
@@ -220,6 +224,14 @@ const passwordResetSchema = new Schema({
 }, { timestamps: true });
 export const PasswordReset: Model<any> =
   mongoose.models.PasswordReset || mongoose.model("PasswordReset", passwordResetSchema);
+const emailVerificationSchema = new Schema({
+  userId: { type: Schema.Types.ObjectId, ref: "User", index: true },
+  tokenHash: { type: String, required: true, unique: true, index: true }, // sha256; raw only in email
+  expiresAt: { type: Date, required: true },
+  usedAt: { type: Date, default: null },
+}, { timestamps: true });
+export const EmailVerification: Model<any> =
+  mongoose.models.EmailVerification || mongoose.model("EmailVerification", emailVerificationSchema);
 export const Vocabulary: Model<any> =
   mongoose.models.Vocabulary || mongoose.model("Vocabulary", vocabSchema);
 export const Lesson: Model<any> = mongoose.models.Lesson || mongoose.model("Lesson", lessonSchema);

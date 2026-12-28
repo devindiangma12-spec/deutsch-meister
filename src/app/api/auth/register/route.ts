@@ -1,24 +1,38 @@
 import { NextResponse } from "next/server";
 import { connectDb, User } from "@/lib/db";
-import { hashPassword, createSession, createToken } from "@/lib/auth";
+import { hashPassword } from "@/lib/auth";
 import { rateLimit, clientIp, tooMany } from "@/lib/ratelimit";
+import { issueVerification, isEmailVerified, isDisposableEmail } from "@/lib/verify-email";
 
+/**
+ * Register: account stays pending until the emailed verification link
+ * is opened (real email required). No session/token before that.
+ * Accounts created before verification existed are grandfathered.
+ */
 export async function POST(req: Request) {
   if (!rateLimit(`register:${clientIp(req)}`, 10, 60 * 60_000)) return tooMany();
   const body = await req.json().catch(() => ({}));
   const name = typeof body?.name === "string" ? body.name : "";
-  const email = typeof body?.email === "string" ? body.email : "";
+  const email = typeof body?.email === "string" ? body.email.trim().toLowerCase() : "";
   const password = typeof body?.password === "string" ? body.password : "";
   if (!name.trim() || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || password.length < 8) {
     return NextResponse.json({ error: "Name, a valid email and a password of 8+ characters are required." }, { status: 400 });
   }
-  await connectDb();
-  if (await User.findOne({ email: email.toLowerCase() })) {
-    return NextResponse.json({ error: "Account already exists. Please log in." }, { status: 409 });
+  if (isDisposableEmail(email)) {
+    return NextResponse.json({ error: "Please use your real email address — temporary email services are not accepted." }, { status: 400 });
   }
-  const user = await User.create({ name: name.trim(), email: email.toLowerCase(), passwordHash: hashPassword(password) });
-  const sessionUser = { id: String(user._id), name: user.name, email: user.email, languageChoice: null };
-  await createSession(sessionUser);
-  // languageChoice starts null → the app asks for the one main language next.
-  return NextResponse.json({ ok: true, user: sessionUser, ...createToken(sessionUser) });
+  await connectDb();
+  const origin = process.env.NEXT_PUBLIC_SITE_URL || new URL(req.url).origin;
+  const existing: any = await User.findOne({ email });
+  if (existing) {
+    if (isEmailVerified(existing)) {
+      return NextResponse.json({ error: "Account already exists. Please log in." }, { status: 409 });
+    }
+    // Still pending: send a fresh link instead of a dead end.
+    if (rateLimit(`resend-verify-mail:${email}`, 3, 60 * 60_000)) await issueVerification(existing, origin);
+    return NextResponse.json({ ok: true, needsVerification: true, message: "Verify your email: we sent a verification link to your email. Open it within 24 hours to activate your account, then log in." });
+  }
+  const user = await User.create({ name: name.trim(), email, passwordHash: hashPassword(password), emailVerified: false });
+  await issueVerification(user, origin);
+  return NextResponse.json({ ok: true, needsVerification: true, message: "Verify your email: we sent a verification link to your email. Open it within 24 hours to activate your account, then log in." });
 }

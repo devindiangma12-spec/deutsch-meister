@@ -117,11 +117,24 @@ class AuthController extends ChangeNotifier {
     notifyListeners();
   }
 
-  Future<void> register(String name, String email, String password) async {
+  /// Returns a verify-your-email message when the account is pending
+  /// verification (no session yet); null when logged in directly.
+  Future<String?> register(String name, String email, String password) async {
     final data = await api.post('/api/auth/register',
         {'name': name.trim(), 'email': email.trim(), 'password': password});
+    if (data['needsVerification'] == true) {
+      return (data['message'] as String?) ??
+          'Verify your email: open the link we sent, then log in.';
+    }
     await _accept(data);
     notifyListeners();
+    return null;
+  }
+
+  Future<String> resendVerification(String email) async {
+    final data = await api.post('/api/auth/resend-verification', {'email': email.trim()});
+    return (data['message'] as String?) ??
+        'If that email is waiting for verification, a new link is on its way.';
   }
 
   Future<void> chooseLanguage(String choice) async {
