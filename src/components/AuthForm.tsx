@@ -65,7 +65,7 @@ export default function AuthForm({ mode }: { mode: "login" | "register" }) {
   }
 
   const field = "relative block";
-  const inputCls = "input !rounded-2xl !border !border-ink/15 py-3.5 pl-11 pr-11 shadow-none focus:!border-bleu focus:!ring-bleu/15";
+  const inputCls = "input !rounded-2xl !border !border-ink/15 py-3.5 !pl-11 !pr-11 shadow-none focus:!border-bleu focus:!ring-bleu/15";
   const iconCls = "pointer-events-none absolute left-3.5 top-1/2 -translate-y-1/2 text-ink/45";
 
   return (
