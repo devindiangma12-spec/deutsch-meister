@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import '../core/auth.dart';
 import '../core/theme.dart';
 import '../widgets/widgets.dart';
+import 'speaking/voice.dart';
 
 typedef Json = Map<String, dynamic>;
 List<dynamic> _list(dynamic v) => v is List ? v : const [];
@@ -422,92 +423,138 @@ class _SpeakingState extends State<SpeakingScreen> {
   String _focus = 'fluency';
   String _topic = 'Free talk';
   bool _busy = false;
-  Future<void> _send() async {
-    final text = _input.text.trim();
-    if (text.isEmpty || _busy) return;
+  late final VoiceController _voice;
+
+  @override
+  void initState() {
+    super.initState();
+    _voice = VoiceController(
+      recognizer: PluginSpeechRecognizer(),
+      pipVoice: BackendPipVoice(widget.auth.api),
+      onTranscript: (t) => _sendText(t, voice: true),
+    )..addListener(() { if (mounted) setState(() {}); });
+  }
+
+  @override
+  void dispose() {
+    _voice.dispose();
+    _input.dispose();
+    super.dispose();
+  }
+
+  /// Sends to /api/speaking/chat, returns Pip reply for TTS.
+  Future<String?> _sendText(String text, {bool voice = false}) async {
+    if (text.isEmpty) return null;
     setState(() {
       _messages.add((true, text));
       _busy = true;
-      _input.clear();
     });
     try {
       final d = await widget.auth.api.post('/api/speaking/chat', {
         'lang': widget.auth.lang,
         'mode': _topic,
         'focus': _focus,
-        'inputSource': 'text',
+        'inputSource': voice ? 'voice' : 'text',
         'message': text,
         'history': [
           for (final m in _messages)
-            {'role': m.$1 ? 'user' : 'assistant', 'content': m.$2},
+            {'role': m.$1 ? 'you' : 'pip', 'text': m.$2},
         ],
       });
-      final reply = _s(
-        d['reply'] ?? d['message'] ?? d['text'],
-        'Pip is listening. Try again.',
-      );
+      final reply = _s(d['reply'], 'Pip is listening. Try again.');
       if (mounted) setState(() => _messages.add((false, reply)));
+      return reply;
     } catch (e) {
       if (mounted) setState(() => _messages.add((false, e.toString())));
+      return null;
     } finally {
       if (mounted) setState(() => _busy = false);
     }
   }
 
+  Future<void> _send() async {
+    final text = _input.text.trim();
+    if (text.isEmpty || _busy) return;
+    _input.clear();
+    final reply = await _sendText(text);
+    if (reply != null) await _voice.speakReply(reply, widget.auth.lang);
+  }
+
+  String get _status => switch (_voice.phase) {
+        VoicePhase.listening => 'Listening... tap mic to stop',
+        VoicePhase.thinking => 'Pip is thinking...',
+        VoicePhase.speaking => 'Pip is speaking... tap mic to stop',
+        VoicePhase.error => _voice.error ?? 'Voice error. Try again.',
+        VoicePhase.idle => 'Tap the mic or type to talk with Pip',
+      };
+
   @override
   Widget build(BuildContext c) {
+    final active = _voice.phase == VoicePhase.listening ||
+        _voice.phase == VoicePhase.speaking;
     return Column(
       children: [
-        _header(
-          c,
-          'Speaking with Pip',
-          widget.auth.lang == 'fr' ? 'French' : 'German',
-        ),
+        _header(c, 'Speaking with Pip',
+            widget.auth.lang == 'fr' ? 'French' : 'German'),
         SingleChildScrollView(
           scrollDirection: Axis.horizontal,
           padding: const EdgeInsets.symmetric(horizontal: 20),
-          child: Row(
-            children: [
-              for (final f in ['fluency', 'accuracy', 'shadowing'])
-                Padding(
-                  padding: const EdgeInsets.only(right: 8),
-                  child: ChoiceChip(
-                    label: Text(f[0].toUpperCase() + f.substring(1)),
-                    selected: _focus == f,
-                    onSelected: (_) => setState(() => _focus = f),
-                  ),
+          child: Row(children: [
+            for (final f in ['fluency', 'accuracy', 'shadowing'])
+              Padding(
+                padding: const EdgeInsets.only(right: 8),
+                child: ChoiceChip(
+                  label: Text(f[0].toUpperCase() + f.substring(1)),
+                  selected: _focus == f,
+                  onSelected: (_) => setState(() => _focus = f),
                 ),
-              for (final t in [
-                'Free talk',
-                'Introduce yourself',
-                'At the café',
-              ])
-                Padding(
-                  padding: const EdgeInsets.only(right: 8),
-                  child: ChoiceChip(
-                    label: Text(t),
-                    selected: _topic == t,
-                    onSelected: (_) => setState(() => _topic = t),
-                  ),
+              ),
+            for (final t in ['Free talk', 'Introduce yourself', 'At the café'])
+              Padding(
+                padding: const EdgeInsets.only(right: 8),
+                child: ChoiceChip(
+                  label: Text(t),
+                  selected: _topic == t,
+                  onSelected: (_) => setState(() => _topic = t),
                 ),
-            ],
+              ),
+          ]),
+        ),
+        const SizedBox(height: 8),
+        // Pip + waveform/status card, like website speaking page.
+        Container(
+          margin: const EdgeInsets.symmetric(horizontal: 20),
+          padding: const EdgeInsets.symmetric(vertical: 14),
+          decoration: BoxDecoration(
+            color: const Color(0xFFF4F4F5),
+            borderRadius: BorderRadius.circular(24),
           ),
+          child: Column(children: [
+            const Pip(size: 110),
+            const SizedBox(height: 8),
+            _Waveform(active: active),
+            const SizedBox(height: 6),
+            Text(_status,
+                textAlign: TextAlign.center,
+                style: TextStyle(
+                    color: _voice.phase == VoicePhase.error
+                        ? DeuFraColors.red
+                        : DeuFraColors.muted)),
+            if (_voice.partial.isNotEmpty &&
+                _voice.phase == VoicePhase.listening)
+              Padding(
+                padding: const EdgeInsets.fromLTRB(16, 6, 16, 0),
+                child: Text('"${_voice.partial}"',
+                    textAlign: TextAlign.center,
+                    style: const TextStyle(fontStyle: FontStyle.italic)),
+              ),
+          ]),
         ),
         Expanded(
           child: _messages.isEmpty
               ? const Center(
-                  child: Column(
-                    mainAxisSize: MainAxisSize.min,
-                    children: [
-                      Pip(size: 180),
-                      SizedBox(height: 12),
-                      Text(
-                        'Tap the mic or type to talk with Pip',
-                        style: TextStyle(color: DeuFraColors.muted),
-                      ),
-                    ],
-                  ),
-                )
+                  child: Text('Your conversation with Pip appears here.',
+                      style: TextStyle(color: DeuFraColors.muted)))
               : ListView(
                   padding: const EdgeInsets.all(20),
                   children: [
@@ -526,45 +573,97 @@ class _SpeakingState extends State<SpeakingScreen> {
                                 : const Color(0xFFF4F4F5),
                             borderRadius: BorderRadius.circular(18),
                           ),
-                          child: Text(
-                            m.$2,
-                            style: TextStyle(
-                              color: m.$1 ? Colors.white : DeuFraColors.ink,
-                            ),
-                          ),
+                          child: Text(m.$2,
+                              style: TextStyle(
+                                  color: m.$1
+                                      ? Colors.white
+                                      : DeuFraColors.ink)),
                         ),
                       ),
-                    if (_busy)
-                      const Text(
-                        'Pip is speaking...',
-                        style: TextStyle(color: DeuFraColors.muted),
-                      ),
+                    if (_busy && _voice.phase == VoicePhase.idle)
+                      const Text('Pip is speaking...',
+                          style: TextStyle(color: DeuFraColors.muted)),
                   ],
                 ),
         ),
         Padding(
           padding: const EdgeInsets.fromLTRB(20, 8, 20, 104),
-          child: Row(
-            children: [
-              Expanded(
-                child: TextField(
-                  controller: _input,
-                  decoration: const InputDecoration(
-                    hintText: 'Type in German or French...',
-                  ),
-                  onSubmitted: (_) => _send(),
-                ),
+          child: Row(children: [
+            IconButton.filled(
+              key: const Key('speaking-mic'),
+              onPressed: () => _voice.toggleMic(widget.auth.lang),
+              icon: Icon(active ? Icons.stop : Icons.mic),
+              style: IconButton.styleFrom(
+                  backgroundColor: active
+                      ? DeuFraColors.ink
+                      : DeuFraColors.red),
+            ),
+            const SizedBox(width: 10),
+            Expanded(
+              child: TextField(
+                controller: _input,
+                decoration: const InputDecoration(
+                    hintText: 'Type in German or French...'),
+                onSubmitted: (_) => _send(),
               ),
-              const SizedBox(width: 10),
-              IconButton.filled(
-                onPressed: _send,
-                icon: const Icon(Icons.send),
-                style: IconButton.styleFrom(backgroundColor: DeuFraColors.red),
-              ),
-            ],
-          ),
+            ),
+            const SizedBox(width: 10),
+            IconButton.filled(
+              onPressed: _send,
+              icon: const Icon(Icons.send),
+              style:
+                  IconButton.styleFrom(backgroundColor: DeuFraColors.red),
+            ),
+          ]),
         ),
       ],
+    );
+  }
+}
+
+/// Animated bars while listening/speaking, still otherwise.
+class _Waveform extends StatefulWidget {
+  const _Waveform({required this.active});
+  final bool active;
+  @override
+  State<_Waveform> createState() => _WaveformState();
+}
+
+class _WaveformState extends State<_Waveform>
+    with SingleTickerProviderStateMixin {
+  late final _c = AnimationController(
+      vsync: this, duration: const Duration(milliseconds: 700))
+    ..repeat(reverse: true);
+
+  @override
+  void dispose() {
+    _c.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return AnimatedBuilder(
+      animation: _c,
+      builder: (context, child) => Row(
+        mainAxisAlignment: MainAxisAlignment.center,
+        children: [
+          for (var i = 0; i < 9; i++)
+            Container(
+              width: 4,
+              height: widget.active
+                  ? 8 + 18 * (0.5 + 0.5 * ((_c.value + i / 9) % 1 - 0.5).abs() * 2)
+                  : 8,
+              margin: const EdgeInsets.symmetric(horizontal: 2),
+              decoration: BoxDecoration(
+                color: widget.active
+                    ? DeuFraColors.red
+                    : DeuFraColors.muted,
+                borderRadius: BorderRadius.circular(2),
+              ),
+            ),
+        ],
+      ),
     );
   }
 }

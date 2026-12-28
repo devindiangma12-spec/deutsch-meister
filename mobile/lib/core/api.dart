@@ -1,4 +1,5 @@
 import 'dart:convert';
+import 'dart:typed_data';
 import 'package:http/http.dart' as http;
 
 class ApiException implements Exception {
@@ -28,6 +29,21 @@ class ApiClient {
   Future<Map<String, dynamic>> get(String path) async {
     final res = await _client.get(Uri.parse('$baseUrl$path'), headers: _headers);
     return _decode(res);
+  }
+
+  /// Raw bytes (backend TTS mp3 from GET /api/tts).
+  Future<Uint8List> getBytes(String path,
+      {Map<String, String> query = const {}}) async {
+    final uri = Uri.parse('$baseUrl$path').replace(queryParameters: query);
+    final res = await _client.get(uri, headers: _headers);
+    if (res.statusCode == 401) {
+      onUnauthorized?.call();
+      throw ApiException('Login required.', 401);
+    }
+    if (res.statusCode >= 400) {
+      throw ApiException('Voice unavailable (${res.statusCode}).', res.statusCode);
+    }
+    return res.bodyBytes;
   }
 
   Future<Map<String, dynamic>> post(String path, Map<String, dynamic> body) async {
