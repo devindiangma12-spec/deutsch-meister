@@ -151,6 +151,47 @@ function meaningQuestion(lines: any[], focus: any, seed: number) {
     explanation: `“${focus.target}” = “${focus.english}”`,
   };
 }
+
+/** Teach sentences (Dev, 2026-12-29): EVERY lesson teaches 8–10
+ *  sentences (min 7 new), not 3. Pool = unit dialogue + grammar
+ *  examples + unit examples, unique; rotated per lesson role so
+ *  consecutive lessons do not show the identical set. */
+export function teachSentencesFor(u: any, seed: number) {
+  const seen = new Set<string>(); const pool: any[] = [];
+  for (const x of [...(u.dialogue ?? []), ...(u.grammar?.examples ?? []), ...(u.examples ?? [])]) {
+    const t = x.target || x.german || x.french;
+    if (!t || seen.has(String(t).toLowerCase())) continue;
+    seen.add(String(t).toLowerCase());
+    pool.push({ speaker: x.speaker, target: t, english: x.english });
+  }
+  return rotated(pool, pool.length ? (seed * 3) % pool.length : 0, 10);
+}
+const PRE_EXTRA: Record<LangCode, { target: string; english: string }[]> = {
+  de: [
+    { target: "Hallo! Wie geht es dir?", english: "Hello! How are you?" },
+    { target: "Mir geht es gut, danke.", english: "I am fine, thanks." },
+    { target: "Ich heiße Dev.", english: "My name is Dev." },
+    { target: "Ich komme aus Nepal.", english: "I come from Nepal." },
+    { target: "Ich wohne in Indien.", english: "I live in India." },
+    { target: "Ich lerne Deutsch.", english: "I am learning German." },
+    { target: "Das ist mein Buch.", english: "That is my book." },
+    { target: "Der Kaffee ist heiß.", english: "The coffee is hot." },
+    { target: "Die Stadt ist groß.", english: "The city is big." },
+    { target: "Bis morgen!", english: "See you tomorrow!" },
+  ],
+  fr: [
+    { target: "Bonjour ! Comment ça va ?", english: "Hello! How are you?" },
+    { target: "Je vais bien, merci.", english: "I am fine, thanks." },
+    { target: "Je m'appelle Dev.", english: "My name is Dev." },
+    { target: "Je viens du Népal.", english: "I come from Nepal." },
+    { target: "J'habite en Inde.", english: "I live in India." },
+    { target: "J'apprends le français.", english: "I am learning French." },
+    { target: "C'est mon livre.", english: "That is my book." },
+    { target: "Le café est chaud.", english: "The coffee is hot." },
+    { target: "La ville est grande.", english: "The city is big." },
+    { target: "À demain !", english: "See you tomorrow!" },
+  ],
+};
 export function buildRoleTask(lang: LangCode, u: any, ui: number, ri: number): RoleTask {
   const dialogue: any[] = u.dialogue ?? [];
   const exercises: any[] = u.exercises ?? [];
@@ -166,21 +207,21 @@ export function buildRoleTask(lang: LangCode, u: any, ui: number, ri: number): R
     case 0: return {
       kind: "dialogue", icon: "chat", title: "Meet the talk",
       instruction: "First meet the people and the new words. Read the first lines, listen, then check what line 1 means.",
-      lines: dialogue.slice(0, 3),
+      lines: teachSentencesFor(u, ri),
       question: dialogue[0] ? meaningQuestion(dialogue, dialogue[0], ui) : undefined,
     };
     case 1: return {
       kind: "grammar", icon: "puzzle", title: `Rule detective: ${u.grammar?.title ?? "the easy rule"}`,
       instruction: "This lesson is about ONE rule. Look at the examples, find the pattern, then answer the rule question.",
-      lines: rotated(u.grammar?.examples ?? [], ui, 3),
+      lines: teachSentencesFor(u, ri),
       question: exQuestion(choiceEx, 0),
     };
     case 2: {
       // Listening variant: start point rotates per unit, so the subset
       // and order of dialogue lines differ from unit to unit.
       const start = dialogue.length ? (ui * 2 + 1) % dialogue.length : 0;
-      const lines = rotated(dialogue, start, 4);
-      const order = lines.map((l) => dialogue.indexOf(l) + 1).join(" → ");
+      const lines = teachSentencesFor(u, ri);
+      const order = lines.map((l: any) => dialogue.findIndex((d: any) => d.target === l.target) + 1).filter((n: number) => n > 0).join(" → ");
       const focus = lines[1] ?? lines[0];
       return {
         kind: "listening", icon: "headphones", title: "Listening challenge — ears first!",
@@ -193,7 +234,7 @@ export function buildRoleTask(lang: LangCode, u: any, ui: number, ri: number): R
     case 3: return {
       kind: "words", icon: "letters", title: "More words — type it yourself",
       instruction: `Words about: ${(u.vocabThemes ?? []).join(" · ") || u.title}. No buttons this time — type the answer yourself.`,
-      lines: rotated(u.grammar?.examples ?? [], ui + 2, 2),
+      lines: teachSentencesFor(u, ri),
       question: exQuestion(typeEx.length ? typeEx : choiceEx, 1, typeEx.length > 0),
     };
     case 4: {
@@ -203,6 +244,7 @@ export function buildRoleTask(lang: LangCode, u: any, ui: number, ri: number): R
         .split(/\s+/).filter((w) => w.length > 3))].slice(0, 6);
       return {
         kind: "mission", icon: "pen", title: "Speaking + writing mission",
+        lines: teachSentencesFor(u, ri),
         instruction: "Your real-life mission. First say it out loud, then write your own sentence — true for YOU.",
         writingPrompt: `Mission: ${u.mission} Now write 1–3 sentences in ${langName}. Start like the model sentence, then make it true for you.`,
         model, modelEnglish: modelLine?.english ?? u.grammar?.examples?.[0]?.english,
@@ -212,6 +254,7 @@ export function buildRoleTask(lang: LangCode, u: any, ui: number, ri: number): R
     }
     default: return {
       kind: "review", icon: "trophy", title: "Review + mistake clinic",
+      lines: teachSentencesFor(u, ri),
       instruction: "Last lesson of the unit: check everything, fix one mistake, and prove the can-do.",
       question: exQuestion(choiceEx.length ? choiceEx : exercises, 2),
       checklist: [
@@ -253,7 +296,7 @@ export function buildDeepTask(lang: LangCode, u: any, ui: number, pi: number): R
   const dialogue: any[] = u.dialogue ?? [];
   const langName = lang === "de" ? "German" : "French";
   const start = dialogue.length ? (ui * 2 + pi) % dialogue.length : 0;
-  const lines = rotated(dialogue, start, 3);
+  const lines = teachSentencesFor(u, 6 + pi);
   const modelLine = dialogue.length ? dialogue[(ui + pi) % dialogue.length] : null;
   const model: string = modelLine?.target ?? u.grammar?.examples?.[0]?.target ?? "";
   const keywords: string[] = [...new Set<string>(model.toLowerCase().replace(/[^\p{L}\s-]/gu, " ")
@@ -268,15 +311,15 @@ export function buildDeepTask(lang: LangCode, u: any, ui: number, pi: number): R
         : ["I read the whole story", "I can say what happened"] };
   }
   if (meta.kind === "speaking") {
-    return { ...base, lines: lines.slice(0, 2), speakPrompt: u.mission,
+    return { ...base, lines, speakPrompt: u.mission,
       checklist: ["I retold it without reading", "I spoke out loud, not in my head"] };
   }
   if (meta.kind === "writing") {
-    return { ...base, writingPrompt: `Mission: ${u.mission} Write 1–3 sentences in ${langName}, true for you.`,
+    return { ...base, lines, writingPrompt: `Mission: ${u.mission} Write 1–3 sentences in ${langName}, true for you.`,
       model, modelEnglish: modelLine?.english, keywords,
       checklist: ["My sentences are true for me", "I read them out loud"] };
   }
-  return { ...base, lines: lines.slice(0, 2),
+  return { ...base, lines,
     question: lines[1] ? meaningQuestion(dialogue, lines[1], ui + pi + 1) : undefined,
     checklist: ["I mixed old words into new sentences", "I am ready for the next circle"] };
 }
@@ -326,12 +369,25 @@ function buildSerialLessons(lang: LangCode) {
     // Unit-wise path (Dev, 2026-12-25): additive grouping fields only —
     // Pre-A1 is unit 0; real units are 1–48. Slugs/fields above unchanged.
     unitNumber: 0, unitTitle: "Start here", unitIndex: -1,
-    order: i, role: "On-ramp", title: l.title, canDo: "Sounds, letters and how this course works — before Lesson 1.",
-    body: l.body, examples: l.examples ?? [], practice: l.practice ?? [], kind: "pre",
+    order: i, role: "On-ramp",
+    title: i === 4 ? (lang === "de" ? "Your first German sentences" : "Your first French sentences") : l.title,
+    canDo: i === 4 ? "Say 10 real sentences about yourself." : "Sounds and letters — before Lesson 1.",
+    body: i === 4 ? undefined : l.body, examples: l.examples ?? [], practice: l.practice ?? [], kind: "pre",
     roleIndex: i + 1,
-    task: { kind: "onramp", icon: "sprout", title: `Start here ${i + 1}: ${l.title}`,
+    teachSentences: (() => { const seen = new Set<string>(); const pool: any[] = [];
+      for (const e of [...(l.examples ?? []), ...PRE_EXTRA[lang]]) {
+        const t = e.target || e.german || e.french;
+        if (!t || seen.has(String(t).toLowerCase())) continue;
+        seen.add(String(t).toLowerCase()); pool.push({ target: t, english: e.english });
+      } return rotated(pool, (i * 3) % pool.length, 10); })(),
+    task: { kind: "onramp", icon: "sprout", title: `Start here ${i + 1}: ${i === 4 ? (lang === "de" ? "Your first German sentences" : "Your first French sentences") : l.title}`,
       instruction: "Sounds and letters first — listen, say it out loud, then play the game.",
-      lines: (l.examples ?? []).map((e: any) => ({ target: e.target, english: e.english })),
+      lines: (() => { const seen = new Set<string>(); const pool: any[] = [];
+        for (const e of [...(l.examples ?? []), ...PRE_EXTRA[lang]]) {
+          const t = e.target || e.german || e.french;
+          if (!t || seen.has(String(t).toLowerCase())) continue;
+          seen.add(String(t).toLowerCase()); pool.push({ target: t, english: e.english });
+        } return rotated(pool, (i * 3) % pool.length, 10); })(),
       checklist: ["I listened to every line", "I said every line out loud"] } as RoleTask,
   }));
   // Pre-A1 boss: prove the start before A1 opens.
@@ -363,7 +419,7 @@ function buildSerialLessons(lang: LangCode) {
         exercises: (u.exercises ?? []).map((e: any) => e.options && e.type !== "order"
           ? { ...e, options: uniqueOptions(e.options, String(e.answer)) } : e),
         vocabThemes: u.vocabThemes ?? [], subtitle: sub, kind: "unit", unitSlug: u.slug,
-        roleIndex: ri + 1, task: buildRoleTask(lang, u, ui, ri),
+        roleIndex: ri + 1, teachSentences: teachSentencesFor(u, ri), task: buildRoleTask(lang, u, ui, ri),
       });
     });
     // 6 short practice lessons — own fun task only, no text-wall repeat.
@@ -374,7 +430,7 @@ function buildSerialLessons(lang: LangCode) {
         unitNumber: ui + 1, unitTitle: u.title, unitIndex: ui,
         title: `${u.title} — ${meta.title}`, canDo: u.canDo, mission: u.mission,
         vocabThemes: u.vocabThemes ?? [], subtitle: "Short practice game · about 5 minutes",
-        kind: "practice", unitSlug: u.slug, roleIndex: 7 + pi,
+        kind: "practice", unitSlug: u.slug, roleIndex: 7 + pi, teachSentences: teachSentencesFor(u, 6 + pi),
         task: buildDeepTask(lang, u, ui, pi),
       });
     });

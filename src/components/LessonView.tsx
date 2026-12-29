@@ -70,7 +70,7 @@ function normAnswer(v: string) {
  * L4 type-it words · L5 speaking+writing mission · L6 review clinic.
  * Practice only — the 24-question game below still clears the lesson.
  */
-function RoleTaskCard({ task, lang }: { task: any; lang: Lang }) {
+function RoleTaskCard({ task, lang, hideLines }: { task: any; lang: Lang; hideLines?: boolean }) {
   const [picked, setPicked] = useState<string | null>(null);
   const [typed, setTyped] = useState("");
   const [typedChecked, setTypedChecked] = useState<boolean | null>(null);
@@ -101,7 +101,7 @@ function RoleTaskCard({ task, lang }: { task: any; lang: Lang }) {
       <p className="font-display text-xl font-extrabold sm:text-2xl"><Icon name={task.icon} /> {task.title}</p>
       {task.orderLabel && <p className="mt-1 text-sm font-bold text-ink/45">{task.orderLabel}</p>}
 
-      {task.lines?.length > 0 && (
+      {!hideLines && task.lines?.length > 0 && (
         <div className="mt-4 space-y-2.5">
           {task.kind === "listening" && (
             <div className="flex flex-wrap gap-2.5">
@@ -287,10 +287,10 @@ export default function LessonView({ lesson, lang, activity, cleared, onCleared 
   )}
 
   {/* STEP 2 — Listen: the talk, line by line */}
-  {lesson.dialogue?.length > 0 && <StepHead n={2} icon="ear" title="Listen to the talk" />}
-  {lesson.dialogue?.length > 0 && (
+  {(lesson.teachSentences?.length > 0 || lesson.dialogue?.length > 0) && <StepHead n={2} icon="ear" title={`Listen — ${lesson.teachSentences?.length ?? lesson.dialogue.length} sentences`} />}
+  {(lesson.teachSentences?.length > 0 || lesson.dialogue?.length > 0) && (
     <div className="space-y-2.5">
-      {lesson.dialogue.map((d: any, i: number) => (
+      {(lesson.teachSentences?.length ? lesson.teachSentences : lesson.dialogue).map((d: any, i: number) => (
         <div key={i} className={`max-w-[94%] rounded-2xl px-4 py-2.5 shadow sm:max-w-[92%] sm:rounded-3xl sm:px-5 sm:py-3.5 ring-2 ring-ink/5 ${i % 2 ? "ml-auto bg-bleu/10" : "bg-white"}`}>
           <p className="text-sm font-extrabold uppercase tracking-wide text-ink/45">{d.speaker}</p>
           <p className="target mt-0.5 text-xl leading-snug sm:text-2xl">{d.target}
@@ -394,7 +394,7 @@ export default function LessonView({ lesson, lang, activity, cleared, onCleared 
   )}
 
   {/* Distinct task for this lesson role (L1–L6 all differ) */}
-  {lesson.task && <RoleTaskCard task={lesson.task} lang={lang} />}
+  {lesson.task && <RoleTaskCard task={lesson.task} lang={lang} hideLines={lesson.teachSentences?.length > 0 && lesson.dialogue?.length > 0} />}
 
   {/* Final step — Play the game */}
   <div className="mt-5 rounded-2xl border-[3px] border-dashed border-brand/30 bg-paper p-3 sm:mt-7 sm:rounded-3xl sm:border-4 sm:p-5">

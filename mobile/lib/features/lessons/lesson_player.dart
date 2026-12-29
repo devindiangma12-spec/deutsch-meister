@@ -417,7 +417,13 @@ class _State extends State<LessonPlayerScreen> {
               _section('Look at the new words', _s(lesson['body'])),
             for (final ex in _list(lesson['examples']))
               _example(_map(ex)),
-            if (_list(lesson['dialogue']).isNotEmpty) ...[
+            if (_list(lesson['teachSentences']).isNotEmpty) ...[
+              _section(
+                  'Listen — ${_list(lesson['teachSentences']).length} sentences',
+                  ''),
+              for (final d in _list(lesson['teachSentences']))
+                _example(_map(d)),
+            ] else if (_list(lesson['dialogue']).isNotEmpty) ...[
               _section('Listen to the talk', ''),
               for (final d in _list(lesson['dialogue']))
                 _example(_map(d)),
