@@ -409,14 +409,11 @@ class _State extends State<LessonPlayerScreen> {
             if (completed)
               _banner(true, 'Cleared!'),
             if (_gateMsg != null) _banner(false, _gateMsg!),
-            if (_s(lesson['canDo']).isNotEmpty)
-              _section('You can do this', _s(lesson['canDo'])),
-            if (_s(lesson['story']).isNotEmpty)
-              _section('Story', _s(lesson['story'])),
-            if (_s(lesson['body']).isNotEmpty)
-              _section('Look at the new words', _s(lesson['body'])),
-            for (final ex in _list(lesson['examples']))
-              _example(_map(ex)),
+            // Teach = 10 real sentences first; no can-do/instruction
+            // prompt above them (Dev, 2026-12-29).
+            if (_list(lesson['teachSentences']).isEmpty)
+              for (final ex in _list(lesson['examples']))
+                _example(_map(ex)),
             if (_list(lesson['teachSentences']).isNotEmpty) ...[
               _section(
                   'Listen — ${_list(lesson['teachSentences']).length} sentences',
@@ -434,8 +431,6 @@ class _State extends State<LessonPlayerScreen> {
               for (final ex in _list(_map(lesson['grammar'])['examples']))
                 _example(_map(ex)),
             ],
-            if (_s(lesson['mission']).isNotEmpty)
-              _section('Real-life mission', _s(lesson['mission'])),
             const SizedBox(height: 20),
             if (_rounds.isEmpty)
               const EmptyState(

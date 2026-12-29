@@ -250,28 +250,9 @@ export default function LessonView({ lesson, lang, activity, cleared, onCleared 
   }
   return (
     <div>
-  <p className="mt-3 rounded-2xl bg-emerald-50 px-4 py-2.5 text-[15px] font-bold leading-snug text-emerald-900 sm:mt-4 sm:rounded-3xl sm:px-5 sm:py-3.5 sm:text-lg">
-    <Icon name="target" /> {lesson.canDo}
-  </p>
-  {lesson.story && (
-    <p className="mt-2.5 rounded-2xl bg-paper px-4 py-2.5 text-[15px] font-semibold leading-snug sm:mt-3 sm:rounded-3xl sm:px-5 sm:py-3.5 sm:text-lg"><Icon name="book" /> {lesson.story}</p>
-  )}
-  {lesson.task && (
-    <p className="mt-2.5 rounded-2xl bg-bleu/10 px-4 py-2.5 text-[15px] font-bold leading-snug ring-2 ring-bleu/25 sm:mt-3 sm:rounded-3xl sm:px-5 sm:py-3.5 sm:text-lg">
-      <Icon name={lesson.task.icon} /> Lesson {lesson.roleIndex ?? ""} task: {lesson.task.title}
-    </p>
-  )}
-
-  {/* STEP 1 — Look: new words, one line each */}
-  {(lesson.examples?.length > 0 || lesson.body) && <StepHead n={1} icon="eye" title="Look at the new words" />}
-  {lesson.body && (
-    <div className="space-y-2">
-      {String(lesson.body).split(/(?<=[.!?])\s+/).filter(Boolean).map((line: string, i: number) => (
-        <p key={i} className="rounded-2xl bg-paper px-4 py-2.5 text-[15px] font-semibold leading-relaxed sm:rounded-3xl sm:px-5 sm:py-3.5 sm:text-lg">{line}</p>
-      ))}
-    </div>
-  )}
-  {lesson.examples?.length > 0 && (
+  {/* New words only when there are no teach sentences (teach = sentences, no instruction text) */}
+  {!(lesson.teachSentences?.length > 0) && lesson.examples?.length > 0 && <StepHead n={1} icon="eye" title="Look at the new words" />}
+  {!(lesson.teachSentences?.length > 0) && lesson.examples?.length > 0 && (
     <div className="mt-3 space-y-2.5">
       {lesson.examples.map((ex: any, i: number) => (
         <LineCard key={i} lang={lang}
@@ -287,7 +268,7 @@ export default function LessonView({ lesson, lang, activity, cleared, onCleared 
   )}
 
   {/* STEP 2 — Listen: the talk, line by line */}
-  {(lesson.teachSentences?.length > 0 || lesson.dialogue?.length > 0) && <StepHead n={2} icon="ear" title={`Listen — ${lesson.teachSentences?.length ?? lesson.dialogue.length} sentences`} />}
+  {(lesson.teachSentences?.length > 0 || lesson.dialogue?.length > 0) && <StepHead n={1} icon="ear" title={`Listen — ${lesson.teachSentences?.length ?? lesson.dialogue.length} sentences`} />}
   {(lesson.teachSentences?.length > 0 || lesson.dialogue?.length > 0) && (
     <div className="space-y-2.5">
       {(lesson.teachSentences?.length ? lesson.teachSentences : lesson.dialogue).map((d: any, i: number) => (
@@ -310,7 +291,7 @@ export default function LessonView({ lesson, lang, activity, cleared, onCleared 
   {/* Easy rule */}
   {lesson.grammar && (
     <>
-      <StepHead n={3} icon="bulb" title="The easy rule" />
+      <StepHead n={2} icon="bulb" title="The easy rule" />
       <div className="rounded-2xl bg-amber-50 px-4 py-3 ring-2 ring-amber-200 sm:rounded-3xl sm:px-5 sm:py-4">
         <p className="font-display text-lg font-extrabold sm:text-xl">{lesson.grammar.title}</p>
         <div className="mt-2 space-y-1.5">
@@ -331,7 +312,7 @@ export default function LessonView({ lesson, lang, activity, cleared, onCleared 
 
   {/* STEP 3/4 — Your turn: say it + practice with clear feedback */}
   {(lesson.practice?.length > 0 || lesson.exercises?.length > 0) && (
-    <StepHead n={lesson.grammar ? 4 : 3} icon="chat" title="Your turn — try it!" />
+    <StepHead n={lesson.grammar ? 3 : 2} icon="chat" title="Your turn — try it!" />
   )}
   {lesson.practice?.length > 0 && (
     <div className="space-y-2.5">
@@ -386,11 +367,6 @@ export default function LessonView({ lesson, lang, activity, cleared, onCleared 
         );
       })}
     </div>
-  )}
-  {lesson.mission && (
-    <p className="mt-4 rounded-2xl bg-bleu/10 px-4 py-3 text-[15px] font-bold sm:mt-5 sm:rounded-3xl sm:px-5 sm:py-4 sm:text-lg">
-      <Icon name="target" /> Real-life mission: {lesson.mission}
-    </p>
   )}
 
   {/* Distinct task for this lesson role (L1–L6 all differ) */}

@@ -166,30 +166,159 @@ export function teachSentencesFor(u: any, seed: number) {
   }
   return rotated(pool, pool.length ? (seed * 3) % pool.length : 0, 10);
 }
-const PRE_EXTRA: Record<LangCode, { target: string; english: string }[]> = {
+/** Pre-A1 teach sentences (Dev, 2026-12-29): every on-ramp lesson
+ *  TEACHES 10 real target-language sentences with meanings — never an
+ *  English instruction/prompt ("Say ten sentences...") in place of
+ *  sentences the learner has not been taught yet. Lesson 1 = the
+ *  essential first sentences; later lessons match their topic. */
+const PRE_SENTENCES: Record<LangCode, { target: string; english: string }[][]> = {
   de: [
-    { target: "Hallo! Wie geht es dir?", english: "Hello! How are you?" },
-    { target: "Mir geht es gut, danke.", english: "I am fine, thanks." },
-    { target: "Ich heiße Dev.", english: "My name is Dev." },
-    { target: "Ich komme aus Nepal.", english: "I come from Nepal." },
-    { target: "Ich wohne in Indien.", english: "I live in India." },
-    { target: "Ich lerne Deutsch.", english: "I am learning German." },
-    { target: "Das ist mein Buch.", english: "That is my book." },
-    { target: "Der Kaffee ist heiß.", english: "The coffee is hot." },
-    { target: "Die Stadt ist groß.", english: "The city is big." },
-    { target: "Bis morgen!", english: "See you tomorrow!" },
+    [
+      { target: "Hallo! Wie geht es dir?", english: "Hello! How are you?" },
+      { target: "Mir geht es gut, danke.", english: "I am fine, thanks." },
+      { target: "Ich heiße Anna.", english: "My name is Anna." },
+      { target: "Ich komme aus Indien.", english: "I come from India." },
+      { target: "Ich wohne in Berlin.", english: "I live in Berlin." },
+      { target: "Ich lerne Deutsch.", english: "I am learning German." },
+      { target: "Das ist mein Buch.", english: "That is my book." },
+      { target: "Der Kaffee ist heiß.", english: "The coffee is hot." },
+      { target: "Die Stadt ist groß.", english: "The city is big." },
+      { target: "Bis morgen!", english: "See you tomorrow!" },
+    ],
+    [
+      { target: "Der Tisch ist neu.", english: "The table is new." },
+      { target: "Die Tür ist offen.", english: "The door is open." },
+      { target: "Das Haus ist klein.", english: "The house is small." },
+      { target: "Der Apfel ist rot.", english: "The apple is red." },
+      { target: "Die Stadt ist groß.", english: "The city is big." },
+      { target: "Das Buch ist gut.", english: "The book is good." },
+      { target: "Der Kaffee ist heiß.", english: "The coffee is hot." },
+      { target: "Die Schule ist nah.", english: "The school is near." },
+      { target: "Das Wasser ist kalt.", english: "The water is cold." },
+      { target: "Die Frau ist nett.", english: "The woman is nice." },
+    ],
+    [
+      { target: "Wie heißt du?", english: "What is your name? (friendly)" },
+      { target: "Wie heißen Sie?", english: "What is your name? (formal)" },
+      { target: "Du bist nett.", english: "You are nice. (friendly)" },
+      { target: "Sie sind nett.", english: "You are nice. (formal)" },
+      { target: "Woher kommst du?", english: "Where do you come from? (friendly)" },
+      { target: "Woher kommen Sie?", english: "Where do you come from? (formal)" },
+      { target: "Sprichst du Deutsch?", english: "Do you speak German? (friendly)" },
+      { target: "Sprechen Sie Deutsch?", english: "Do you speak German? (formal)" },
+      { target: "Danke dir!", english: "Thanks to you! (friendly)" },
+      { target: "Vielen Dank, Frau Müller.", english: "Thank you very much, Mrs Müller. (formal)" },
+    ],
+    [
+      { target: "Das ist schön.", english: "That is beautiful." },
+      { target: "Ich bin schon hier.", english: "I am already here." },
+      { target: "Die Straße ist lang.", english: "The street is long." },
+      { target: "Das Mädchen ist nett.", english: "The girl is nice." },
+      { target: "Ich möchte einen Kaffee.", english: "I would like a coffee." },
+      { target: "Fünf ist eine Zahl.", english: "Five is a number." },
+      { target: "Das Frühstück ist gut.", english: "The breakfast is good." },
+      { target: "Ich höre Musik.", english: "I listen to music." },
+      { target: "Der Käse ist gut.", english: "The cheese is good." },
+      { target: "Ich trinke Wasser.", english: "I drink water." },
+    ],
+    [
+      { target: "Noch einmal, bitte.", english: "Once more, please." },
+      { target: "Langsamer, bitte.", english: "More slowly, please." },
+      { target: "Ich übe jeden Tag.", english: "I practise every day." },
+      { target: "Ich spreche laut.", english: "I speak out loud." },
+      { target: "Ich höre zuerst zu.", english: "I listen first." },
+      { target: "Dann spreche ich.", english: "Then I speak." },
+      { target: "Zehn Minuten sind genug.", english: "Ten minutes are enough." },
+      { target: "Kleine Schritte sind gut.", english: "Small steps are good." },
+      { target: "Fehler sind okay.", english: "Mistakes are okay." },
+      { target: "Morgen übe ich wieder.", english: "Tomorrow I practise again." },
+    ],
+    [
+      { target: "Lena lernt Deutsch.", english: "Lena is learning German." },
+      { target: "Ich lerne Deutsch.", english: "I am learning German." },
+      { target: "Das Haus ist klein.", english: "The house is small." },
+      { target: "Heute lerne ich Deutsch.", english: "Today I am learning German." },
+      { target: "Er trinkt Kaffee.", english: "He drinks coffee." },
+      { target: "Wir wohnen in Berlin.", english: "We live in Berlin." },
+      { target: "Sie liest ein Buch.", english: "She is reading a book." },
+      { target: "Morgen fahren wir nach Hause.", english: "Tomorrow we are going home." },
+      { target: "Das Kind spielt im Garten.", english: "The child is playing in the garden." },
+      { target: "Ich spreche langsam.", english: "I speak slowly." },
+    ],
   ],
   fr: [
-    { target: "Bonjour ! Comment ça va ?", english: "Hello! How are you?" },
-    { target: "Je vais bien, merci.", english: "I am fine, thanks." },
-    { target: "Je m'appelle Dev.", english: "My name is Dev." },
-    { target: "Je viens du Népal.", english: "I come from Nepal." },
-    { target: "J'habite en Inde.", english: "I live in India." },
-    { target: "J'apprends le français.", english: "I am learning French." },
-    { target: "C'est mon livre.", english: "That is my book." },
-    { target: "Le café est chaud.", english: "The coffee is hot." },
-    { target: "La ville est grande.", english: "The city is big." },
-    { target: "À demain !", english: "See you tomorrow!" },
+    [
+      { target: "Bonjour ! Comment ça va ?", english: "Hello! How are you?" },
+      { target: "Je vais bien, merci.", english: "I am fine, thanks." },
+      { target: "Je m'appelle Anna.", english: "My name is Anna." },
+      { target: "Je viens d'Inde.", english: "I come from India." },
+      { target: "J'habite à Paris.", english: "I live in Paris." },
+      { target: "J'apprends le français.", english: "I am learning French." },
+      { target: "C'est mon livre.", english: "That is my book." },
+      { target: "Le café est chaud.", english: "The coffee is hot." },
+      { target: "La ville est grande.", english: "The city is big." },
+      { target: "À demain !", english: "See you tomorrow!" },
+    ],
+    [
+      { target: "Le livre est nouveau.", english: "The book is new." },
+      { target: "La table est grande.", english: "The table is big." },
+      { target: "Un café, s'il vous plaît.", english: "A coffee, please." },
+      { target: "Une maison est ici.", english: "A house is here." },
+      { target: "Les livres sont bons.", english: "The books are good." },
+      { target: "La ville est grande.", english: "The city is big." },
+      { target: "Le café est chaud.", english: "The coffee is hot." },
+      { target: "La porte est ouverte.", english: "The door is open." },
+      { target: "Le chat est petit.", english: "The cat is small." },
+      { target: "La femme est gentille.", english: "The woman is kind." },
+    ],
+    [
+      { target: "Comment tu t'appelles ?", english: "What is your name? (friendly)" },
+      { target: "Comment vous appelez-vous ?", english: "What is your name? (formal)" },
+      { target: "Tu es gentil.", english: "You are kind. (friendly)" },
+      { target: "Vous êtes gentil.", english: "You are kind. (formal)" },
+      { target: "Tu viens d'où ?", english: "Where do you come from? (friendly)" },
+      { target: "Vous venez d'où ?", english: "Where do you come from? (formal)" },
+      { target: "Tu parles français ?", english: "Do you speak French? (friendly)" },
+      { target: "Vous parlez français ?", english: "Do you speak French? (formal)" },
+      { target: "Merci à toi !", english: "Thanks to you! (friendly)" },
+      { target: "Merci beaucoup, Madame Martin.", english: "Thank you very much, Mrs Martin. (formal)" },
+    ],
+    [
+      { target: "Un café, s'il vous plaît.", english: "A coffee, please." },
+      { target: "C'est très bien.", english: "That is very good." },
+      { target: "J'habite à Paris.", english: "I live in Paris." },
+      { target: "Je parle français.", english: "I speak French." },
+      { target: "Où est la gare ?", english: "Where is the station?" },
+      { target: "Le thé est chaud.", english: "The tea is hot." },
+      { target: "La fête est demain.", english: "The party is tomorrow." },
+      { target: "C'est mon frère.", english: "That is my brother." },
+      { target: "La leçon est facile.", english: "The lesson is easy." },
+      { target: "Je suis prêt.", english: "I am ready." },
+    ],
+    [
+      { target: "Encore une fois, s'il vous plaît.", english: "Once more, please." },
+      { target: "Plus lentement, s'il vous plaît.", english: "More slowly, please." },
+      { target: "Je pratique tous les jours.", english: "I practise every day." },
+      { target: "Je parle à voix haute.", english: "I speak out loud." },
+      { target: "J'écoute d'abord.", english: "I listen first." },
+      { target: "Ensuite, je parle.", english: "Then I speak." },
+      { target: "Dix minutes suffisent.", english: "Ten minutes are enough." },
+      { target: "Les petits pas sont bons.", english: "Small steps are good." },
+      { target: "Les erreurs sont normales.", english: "Mistakes are normal." },
+      { target: "Demain, je pratique encore.", english: "Tomorrow I practise again." },
+    ],
+    [
+      { target: "Léa apprend le français.", english: "Léa is learning French." },
+      { target: "Je parle français.", english: "I speak French." },
+      { target: "La maison est petite.", english: "The house is small." },
+      { target: "Aujourd'hui, j'apprends le français.", english: "Today I am learning French." },
+      { target: "Il boit un café.", english: "He drinks a coffee." },
+      { target: "Nous habitons à Lyon.", english: "We live in Lyon." },
+      { target: "Elle lit un livre.", english: "She is reading a book." },
+      { target: "Demain, nous rentrons à la maison.", english: "Tomorrow we are going home." },
+      { target: "L'enfant joue dans le jardin.", english: "The child is playing in the garden." },
+      { target: "Je parle lentement.", english: "I speak slowly." },
+    ],
   ],
 };
 export function buildRoleTask(lang: LangCode, u: any, ui: number, ri: number): RoleTask {
@@ -258,7 +387,6 @@ export function buildRoleTask(lang: LangCode, u: any, ui: number, ri: number): R
       instruction: "Last lesson of the unit: check everything, fix one mistake, and prove the can-do.",
       question: exQuestion(choiceEx.length ? choiceEx : exercises, 2),
       checklist: [
-        `I can do this: ${u.canDo}`,
         "I found and fixed one mistake",
         "I can do the mission without reading",
       ],
@@ -366,28 +494,21 @@ function buildSerialLessons(lang: LangCode) {
   const { preA1, units } = curriculumFor(lang);
   const lessons: any[] = (preA1 ?? []).map((l: any, i: number) => ({
     slug: `${lang}:pre:${l.slug}`, language: lang, level: "Pre-A1", unit: "Pre-A1 · Start here",
-    // Unit-wise path (Dev, 2026-12-25): additive grouping fields only —
-    // Pre-A1 is unit 0; real units are 1–48. Slugs/fields above unchanged.
     unitNumber: 0, unitTitle: "Start here", unitIndex: -1,
     order: i, role: "On-ramp",
-    title: i === 4 ? (lang === "de" ? "Your first German sentences" : "Your first French sentences") : l.title,
-    canDo: i === 4 ? "Say 10 real sentences about yourself." : "Sounds and letters — before Lesson 1.",
-    body: i === 4 ? undefined : l.body, examples: l.examples ?? [], practice: l.practice ?? [], kind: "pre",
+    title: i === 0 ? (lang === "de" ? "Your first German sentences" : "Your first French sentences")
+      : i === 4 ? "A little every day" : l.title,
+    canDo: i === 0
+      ? (lang === "de" ? "I can introduce myself in German." : "I can introduce myself in French.")
+      : "I can use my first sounds, letters and sentences.",
+    // No English instruction body in the teach display (Dev, 2026-12-29):
+    // the lesson teaches 10 real sentences, then the game asks.
+    examples: l.examples ?? [], practice: l.practice ?? [], kind: "pre",
     roleIndex: i + 1,
-    teachSentences: (() => { const seen = new Set<string>(); const pool: any[] = [];
-      for (const e of [...(l.examples ?? []), ...PRE_EXTRA[lang]]) {
-        const t = e.target || e.german || e.french;
-        if (!t || seen.has(String(t).toLowerCase())) continue;
-        seen.add(String(t).toLowerCase()); pool.push({ target: t, english: e.english });
-      } return rotated(pool, (i * 3) % pool.length, 10); })(),
-    task: { kind: "onramp", icon: "sprout", title: `Start here ${i + 1}: ${i === 4 ? (lang === "de" ? "Your first German sentences" : "Your first French sentences") : l.title}`,
+    teachSentences: PRE_SENTENCES[lang][i] ?? PRE_SENTENCES[lang][0],
+    task: { kind: "onramp", icon: "sprout", title: `Start here ${i + 1}: ${i === 0 ? (lang === "de" ? "Your first German sentences" : "Your first French sentences") : i === 4 ? "A little every day" : l.title}`,
       instruction: "Sounds and letters first — listen, say it out loud, then play the game.",
-      lines: (() => { const seen = new Set<string>(); const pool: any[] = [];
-        for (const e of [...(l.examples ?? []), ...PRE_EXTRA[lang]]) {
-          const t = e.target || e.german || e.french;
-          if (!t || seen.has(String(t).toLowerCase())) continue;
-          seen.add(String(t).toLowerCase()); pool.push({ target: t, english: e.english });
-        } return rotated(pool, (i * 3) % pool.length, 10); })(),
+      lines: PRE_SENTENCES[lang][i] ?? PRE_SENTENCES[lang][0],
       checklist: ["I listened to every line", "I said every line out loud"] } as RoleTask,
   }));
   // Pre-A1 boss: prove the start before A1 opens.
@@ -395,7 +516,7 @@ function buildSerialLessons(lang: LangCode) {
     slug: `${lang}:pre:boss`, language: lang, level: "Pre-A1", unit: "Pre-A1 · Start here",
     unitNumber: 0, unitTitle: "Start here", unitIndex: -1, order: 50,
     role: " Start Boss", title: "Start Boss — sounds and letters",
-    canDo: "Prove your sounds, letters and gender trick before A1.",
+    canDo: "I can use my first sounds, letters and sentences.",
     kind: "boss", bossScope: "pre", roleIndex: 7, task: bossTask(false, "Start here"),
   });
   (units ?? []).forEach((u: any, ui: number) => {
@@ -451,7 +572,7 @@ function buildSerialLessons(lang: LangCode) {
         slug: `${lang}:level:${String(lvl).toLowerCase()}:boss`, language: lang, level: lvl,
         unit: `${lvl} · Level Boss`, order: 100 + ui * 20 + 13,
         role: ` ${lvl} Level Boss`, unitNumber: ui + 1, unitTitle: u.title, unitIndex: ui,
-        title: `${lvl} Level Boss`, canDo: `Prove your whole ${lvl} — all 8 units mixed.`,
+        title: `${lvl} Level Boss`, canDo: `I can use my whole ${lvl} — all 8 units mixed.`,
         subtitle: "Level boss · beat 80% to open the next level",
         kind: "boss", bossScope: "level", roleIndex: 14,
         task: bossTask(true, lvl),
