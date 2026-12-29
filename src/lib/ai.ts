@@ -111,7 +111,7 @@ async function attempt(
  */
 export async function askAiJson(
   messages: { role: string; content: string }[],
-  opts: { temperature?: number; maxTokens?: number; timeoutMs?: number } = {},
+  opts: { temperature?: number; maxTokens?: number; timeoutMs?: number; models?: string[] } = {},
 ): Promise<AiJsonResult> {
   const o = {
     temperature: opts.temperature ?? 0.7,
@@ -119,7 +119,7 @@ export async function askAiJson(
     timeoutMs: opts.timeoutMs ?? 30000,
   };
   let lastError: any = null;
-  for (const model of aiModels()) {
+  for (const model of opts.models?.length ? opts.models : aiModels()) {
     try {
       return await attempt(model, messages, { ...o, jsonMode: true });
     } catch (e: any) {

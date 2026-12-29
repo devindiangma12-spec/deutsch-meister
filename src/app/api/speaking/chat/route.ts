@@ -48,10 +48,15 @@ export async function GET() {
   return NextResponse.json({ ai: !!AI_KEY, model: AI_KEY ? AI_PRIMARY_MODEL : null });
 }
 
-async function askModel(messages: { role: string; content: string }[]) {
+async function askModel(messages: { role: string; content: string }[], fast = false) {
   // Model chain + reasoning-strip + robust JSON parse live in src/lib/ai.ts.
   // Plain-text fallback: cleaned final answer only, never thinking text.
-  const { parsed, raw } = await askAiJson(messages, { temperature: 0.8, maxTokens: 1500, timeoutMs: 30000 });
+  // Live voice turns must feel instant (Dev, 2026-12-29: reply took ~1 min):
+  // small fast model first, tight token budget, 15s cap — the big reasoning
+  // model at 30s × chain was the delay. Summary keeps the quality chain.
+  const { parsed, raw } = await askAiJson(messages, fast
+    ? { temperature: 0.8, maxTokens: 700, timeoutMs: 15000, models: ["openai/gpt-oss-20b", "openai/gpt-oss-120b"] }
+    : { temperature: 0.8, maxTokens: 1500, timeoutMs: 30000 });
   return parsed ?? { reply: raw };
 }
 
@@ -74,7 +79,7 @@ export async function POST(req: Request) {
   const focus: SpeakingFocus = ["fluency", "accuracy", "shadowing"].includes(body.focus) ? body.focus : "fluency";
   const inputSource = body.inputSource === "voice" ? "voice" : "text";
   const message = String(body.message || "").slice(0, 500).trim();
-  const history = Array.isArray(body.history) ? body.history.slice(-16) : [];
+  const history = Array.isArray(body.history) ? body.history.slice(-8) : [];
   const histMsgs = history
     .filter((h: any) => h && typeof h.text === "string")
     .map((h: any) => ({ role: h.role === "you" ? "user" : "assistant", content: String(h.text).slice(0, 500) }));
@@ -105,7 +110,7 @@ export async function POST(req: Request) {
       { role: "system", content: tutorSystemPrompt({ lang, level, mode, focus, inputSource }) },
       ...histMsgs,
       { role: "user", content: message },
-    ]);
+    ], true);
     const str = (v: any, n = 1000) => String(v || "").slice(0, n);
     // Place-assumption filter: chunk/suggestions are the learner's voice —
     // Berlin/Deutschland (Paris/Lyon) never appears there unless the
