@@ -694,12 +694,21 @@ class Reveal extends StatefulWidget {
 }
 
 class _RevealState extends State<Reveal> with SingleTickerProviderStateMixin {
+  // Stagger is an interval inside one controller (no timers), so the
+  // delay is 70ms per index, then a 520ms ease-out reveal.
+  late final int _delayMs = 70 * widget.index.clamp(0, 10);
   late final AnimationController _c = AnimationController(
     vsync: this,
-    duration: const Duration(milliseconds: 520),
+    duration: Duration(milliseconds: _delayMs + 520),
   );
-  late final Animation<double> _t =
-      CurvedAnimation(parent: _c, curve: Curves.easeOutCubic);
+  late final Animation<double> _t = CurvedAnimation(
+    parent: _c,
+    curve: Interval(
+      _delayMs / (_delayMs + 520),
+      1,
+      curve: Curves.easeOutCubic,
+    ),
+  );
   bool _started = false;
 
   @override
@@ -711,10 +720,7 @@ class _RevealState extends State<Reveal> with SingleTickerProviderStateMixin {
       _c.value = 1;
       return;
     }
-    final delay = Duration(milliseconds: 70 * widget.index.clamp(0, 10));
-    Future.delayed(delay, () {
-      if (mounted) _c.forward();
-    });
+    _c.forward();
   }
 
   @override

@@ -85,7 +85,7 @@ void main() {
     await tester.pumpWidget(const MaterialApp(
       home: Scaffold(body: Reveal(index: 2, child: Text('Hello'))),
     ));
-    final opacity = () => tester.widget<Opacity>(find.byType(Opacity)).opacity;
+    double opacity() => tester.widget<Opacity>(find.byType(Opacity)).opacity;
     expect(opacity(), 0);
     await tester.pump(const Duration(milliseconds: 140)); // stagger delay
     await tester.pump(const Duration(milliseconds: 260)); // mid-animation
