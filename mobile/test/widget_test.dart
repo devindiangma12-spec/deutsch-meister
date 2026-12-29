@@ -81,6 +81,21 @@ void main() {
     expect(find.text('Welcome back'), findsOneWidget);
   });
 
+  testWidgets('reveal fades/slides in and settles fully visible', (tester) async {
+    await tester.pumpWidget(const MaterialApp(
+      home: Scaffold(body: Reveal(index: 2, child: Text('Hello'))),
+    ));
+    double opacity() => tester.widget<Opacity>(find.byType(Opacity)).opacity;
+    expect(opacity(), 0);
+    await tester.pump(const Duration(milliseconds: 140)); // stagger delay
+    await tester.pump(const Duration(milliseconds: 260)); // mid-animation
+    expect(opacity(), greaterThan(0));
+    expect(opacity(), lessThan(1));
+    await tester.pumpAndSettle();
+    expect(opacity(), 1);
+    expect(find.text('Hello'), findsOneWidget);
+  });
+
   testWidgets('register matches mockup: language cards + sign up', (tester) async {
     tester.view.physicalSize = const Size(390, 844);
     tester.view.devicePixelRatio = 1;

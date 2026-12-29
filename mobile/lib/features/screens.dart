@@ -102,7 +102,7 @@ class _HomeState extends _FetchState<HomeScreen> {
         Padding(
           padding: const EdgeInsets.fromLTRB(20, 18, 20, 0),
           child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-            SoftCard(color: const Color(0xFFF2F8FE), padding: const EdgeInsets.all(18),
+            Reveal(index: 0, child: SoftCard(color: const Color(0xFFF2F8FE), padding: const EdgeInsets.all(18),
               child: Column(children: [
                 Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
                   const Pip(size: 104),
@@ -117,9 +117,9 @@ class _HomeState extends _FetchState<HomeScreen> {
                 const SizedBox(height: 16),
                 ChunkyButton(label: lang == 'fr' ? 'Continue French' : 'Continue German',
                     icon: Icons.arrow_forward, onPressed: () => widget.go(1)),
-              ])),
+              ]))),
             const SizedBox(height: 16),
-            Row(children: [
+            Reveal(index: 1, child: Row(children: [
               Expanded(child: SoftCard(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                 const CircleAvatar(radius: 19, backgroundColor: Color(0xFFFFE4E6),
                     child: Icon(Icons.track_changes_outlined, color: DeuFraColors.red, size: 20)),
@@ -139,9 +139,9 @@ class _HomeState extends _FetchState<HomeScreen> {
                 Text(_n(user['streak']) == 0 ? 'Start today!' : 'Keep it going!',
                     style: const TextStyle(color: Color(0xFF52525B), fontSize: 13.5)),
               ]))),
-            ]),
+            ])),
             const SizedBox(height: 16),
-            SoftCard(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            Reveal(index: 2, child: SoftCard(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
               const Row(children: [
                 Text('Your week', style: TextStyle(fontSize: 17, fontWeight: FontWeight.w900)),
                 Spacer(),
@@ -161,9 +161,9 @@ class _HomeState extends _FetchState<HomeScreen> {
                           : null),
                   ]),
               ]),
-            ])),
+            ]))),
             const SizedBox(height: 16),
-            SoftCard(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            Reveal(index: 3, child: SoftCard(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
               const Text('Choose your language', style: TextStyle(fontSize: 17, fontWeight: FontWeight.w900)),
               const SizedBox(height: 14),
               Row(children: [
@@ -171,27 +171,27 @@ class _HomeState extends _FetchState<HomeScreen> {
                 const SizedBox(width: 12),
                 _langChoice(c, 'fr', 'French', lang),
               ]),
-            ])),
+            ]))),
             const SizedBox(height: 20),
             const Text('Practice', style: TextStyle(fontSize: 17, fontWeight: FontWeight.w900)),
             const SizedBox(height: 12),
-            Row(children: [
+            Reveal(index: 4, child: Row(children: [
               Expanded(child: _quick(c, Icons.style_outlined, 'Flashcards', () => _push(c, FlashcardsScreen(auth: widget.auth)))),
               const SizedBox(width: 12),
               Expanded(child: _quick(c, Icons.quiz_outlined, 'Quiz', () => _push(c, QuizScreen(auth: widget.auth)))),
-            ]),
+            ])),
             const SizedBox(height: 12),
-            Row(children: [
+            Reveal(index: 5, child: Row(children: [
               Expanded(child: _quick(c, Icons.menu_book_outlined, 'Reading', () => _push(c, ReadingScreen(auth: widget.auth)))),
               const SizedBox(width: 12),
               Expanded(child: _quick(c, Icons.translate_outlined, 'Translator', () => _push(c, TranslatorScreen(auth: widget.auth)))),
-            ]),
+            ])),
             const SizedBox(height: 12),
-            Row(children: [
+            Reveal(index: 6, child: Row(children: [
               Expanded(child: _quick(c, Icons.fact_check_outlined, 'Mock exam', () => _push(c, MockScreen(auth: widget.auth)))),
               const SizedBox(width: 12),
               Expanded(child: _quick(c, Icons.replay_outlined, 'Review', () => _push(c, ReviewScreen(auth: widget.auth)))),
-            ]),
+            ])),
             const SizedBox(height: 110),
           ]),
         ),
@@ -242,11 +242,23 @@ class _HomeState extends _FetchState<HomeScreen> {
 }
 
 void _push(BuildContext c, Widget page) => Navigator.of(c).push(
-  MaterialPageRoute(
-    builder: (_) => Scaffold(
+  PageRouteBuilder(
+    transitionDuration: const Duration(milliseconds: 380),
+    reverseTransitionDuration: const Duration(milliseconds: 300),
+    pageBuilder: (_, _, _) => Scaffold(
       appBar: AppBar(title: const DeuFraLogo(fontSize: 22)),
       body: page,
     ),
+    transitionsBuilder: (_, animation, _, child) {
+      final t = CurvedAnimation(parent: animation, curve: Curves.easeOutCubic);
+      return FadeTransition(
+        opacity: t,
+        child: SlideTransition(
+          position: Tween(begin: const Offset(0, .045), end: Offset.zero).animate(t),
+          child: child,
+        ),
+      );
+    },
   ),
 );
 
@@ -265,14 +277,21 @@ class _LessonsState extends _FetchState<LessonsScreen> {
     final all = _list(d['lessons']);
     final doneAll = all.where((l) => _map(l)['completed'] == true).length;
     final levels = <String>{for (final l in all) _s(_map(l)['level'], 'Pre-A1')}.toList();
-    var lessons = level == null ? all : all.where((l) => _s(_map(l)['level'], 'Pre-A1') == level).toList();
-    final done = lessons.where((l) => _map(l)['completed'] == true).length;
     final next = _s(d['nextLesson']);
-    final shownLevel = level ?? (lessons.isNotEmpty ? _s(_map(lessons.first)['level'], 'Pre-A1') : 'Pre-A1');
+    // "My unit" = level of the next unfinished lesson, not every lesson
+    // in the course (that made the unit progress bar wrong).
+    final nextLesson = all.cast<dynamic>().firstWhere(
+        (l) => _s(_map(l)['slug']) == next,
+        orElse: () => all.cast<dynamic>().firstWhere(
+            (l) => _map(l)['completed'] != true,
+            orElse: () => all.isEmpty ? const {} : all.first));
+    final shownLevel = level ?? _s(_map(nextLesson)['level'], 'Pre-A1');
+    var lessons = all.where((l) => _s(_map(l)['level'], 'Pre-A1') == shownLevel).toList();
+    final done = lessons.where((l) => _map(l)['completed'] == true).length;
     return ListView(children: [
       _header(c, 'Your path, unit by unit', null, 'Lessons · Unit by unit', Icons.menu_book_outlined,
           (widget.auth.user?.name.isNotEmpty ?? false) ? widget.auth.user!.name[0].toUpperCase() : 'G'),
-      Padding(padding: const EdgeInsets.fromLTRB(20, 6, 20, 0), child: Column(children: [
+      Reveal(index: 0, child: Padding(padding: const EdgeInsets.fromLTRB(20, 6, 20, 0), child: Column(children: [
         Row(children: [
           Column(children: [const SpeechBubble('Hi!'), const Pip(size: 92)]),
           const SizedBox(width: 16),
@@ -296,7 +315,7 @@ class _LessonsState extends _FetchState<LessonsScreen> {
             ])),
             const Icon(Icons.arrow_forward, color: DeuFraColors.red),
           ])),
-      ])),
+      ]))),
       SingleChildScrollView(scrollDirection: Axis.horizontal,
         padding: const EdgeInsets.fromLTRB(20, 18, 20, 6),
         child: Row(children: [
@@ -320,7 +339,7 @@ class _LessonsState extends _FetchState<LessonsScreen> {
               const SizedBox(width: 8),
               Text(shownLevel, style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w900)),
               const SizedBox(width: 10),
-              const Text('Start here', style: TextStyle(color: Color(0xFF52525B))),
+              const Flexible(child: Text('Start here', maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(color: Color(0xFF52525B)))),
               const Spacer(),
               Container(padding: const EdgeInsets.symmetric(horizontal: 13, vertical: 6),
                 decoration: BoxDecoration(color: DeuFraColors.red, borderRadius: BorderRadius.circular(999)),
@@ -335,7 +354,7 @@ class _LessonsState extends _FetchState<LessonsScreen> {
             if (lessons.isEmpty)
               const EmptyState(title: 'No lessons here yet', message: 'Try another level.'),
             for (var i = 0; i < lessons.length && i < 60; i++)
-              _lessonTile(c, _map(lessons[i]), i, next),
+              Reveal(index: i, child: _lessonTile(c, _map(lessons[i]), i, next)),
             const SizedBox(height: 14),
           ]),
         )),
@@ -346,7 +365,8 @@ class _LessonsState extends _FetchState<LessonsScreen> {
   Widget _lessonTile(BuildContext c, Json l, int i, String next) {
     final completed = l['completed'] == true;
     final isNext = _s(l['slug']) == next;
-    final offset = [0.0, 54.0, 86.0, 54.0][i % 4];
+    final narrow = MediaQuery.sizeOf(c).width < 380;
+    final offset = (narrow ? [0.0, 22.0, 38.0, 22.0] : [0.0, 34.0, 54.0, 34.0])[i % 4];
     final size = isNext ? 76.0 : 52.0;
     return Padding(
       padding: EdgeInsets.only(left: offset, top: 12),
@@ -373,7 +393,7 @@ class _LessonsState extends _FetchState<LessonsScreen> {
           const SizedBox(width: 16),
           Expanded(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
             Text('${i + 1}', style: const TextStyle(fontWeight: FontWeight.w900, fontSize: 15)),
-            Text(_s(l['title'], 'Lesson'),
+            Text(_s(l['title'], 'Lesson'), maxLines: 2, overflow: TextOverflow.ellipsis,
                 style: const TextStyle(color: Color(0xFF3F3F46), fontSize: 14.5)),
             if (_s(l['canDo']).isNotEmpty)
               Text(_s(l['canDo']), style: const TextStyle(color: DeuFraColors.muted, fontSize: 12.5)),
@@ -628,6 +648,17 @@ class _ProgressState extends _FetchState<ProgressScreen> {
     final per = _map(d[widget.auth.lang]);
     final canDos = _list(per['canDos'] ?? d['canDos']);
     final mastered = canDos.where((i) => _map(i)['achieved'] == true).length;
+    final units = _list(per['units']);
+    double canDoPct(Json cd) {
+      if (cd['achieved'] == true) return 1;
+      for (final u in units) {
+        final um = _map(u);
+        if (um['unitNumber'] == cd['unitNumber'] && _n(um['total']) > 0) {
+          return (_n(um['done']) / _n(um['total'])).clamp(0, 1).toDouble();
+        }
+      }
+      return 0;
+    }
     const icons = [Icons.chat_bubble_outline, Icons.chat_bubble_outline, Icons.verified_user_outlined, Icons.star_outline, Icons.track_changes_outlined];
     const bgs = [Color(0xFFFFE4E6), Color(0xFFE0F2FE), Color(0xFFDCFCE7), Color(0xFFF3E8FF), Color(0xFFE0F2FE)];
     const fgs = [DeuFraColors.red, Color(0xFF0284C7), DeuFraColors.green, Color(0xFF9333EA), Color(0xFF0284C7)];
@@ -636,7 +667,7 @@ class _ProgressState extends _FetchState<ProgressScreen> {
           (widget.auth.user?.name.isNotEmpty ?? false) ? widget.auth.user!.name[0].toUpperCase() : 'G'),
       Padding(padding: const EdgeInsets.fromLTRB(20, 10, 20, 0),
         child: Column(children: [
-          SoftCard(color: const Color(0xFFEAF4FD), child: Row(children: [
+          Reveal(index: 0, child: SoftCard(color: const Color(0xFFEAF4FD), child: Row(children: [
             Column(children: [const SpeechBubble('Keep going!'), const Pip(size: 92)]),
             const SizedBox(width: 16),
             Expanded(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
@@ -658,13 +689,13 @@ class _ProgressState extends _FetchState<ProgressScreen> {
               Text('${_n(user['xp'])} XP · ${_n(per['lessonsDone'])} lessons done',
                   style: const TextStyle(color: Color(0xFF52525B), fontSize: 13, fontWeight: FontWeight.w700)),
             ])),
-          ])),
+          ]))),
           const SizedBox(height: 16),
           if (canDos.isEmpty)
             const EmptyState(title: 'Nothing mastered yet',
                 message: 'Finish your first lesson and it will show up here.'),
           for (var i = 0; i < canDos.length; i++) ...[
-            SoftCard(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            Reveal(index: i + 1, child: SoftCard(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
               Row(children: [
                 CircleAvatar(radius: 22, backgroundColor: bgs[i % bgs.length],
                     child: Icon(icons[i % icons.length], color: fgs[i % fgs.length], size: 21)),
@@ -684,13 +715,13 @@ class _ProgressState extends _FetchState<ProgressScreen> {
                     style: const TextStyle(color: Color(0xFF52525B), fontSize: 12.5)),
                 const SizedBox(width: 12),
                 Expanded(child: MockProgress(
-                    value: _map(canDos[i])['achieved'] == true ? 1 : .45,
+                    value: canDoPct(_map(canDos[i])),
                     color: fgs[i % fgs.length], height: 7)),
               ]),
-            ])),
+            ]))),
             const SizedBox(height: 12),
           ],
-          SoftCard(color: const Color(0xFFFFF7ED), child: Row(children: [
+          Reveal(index: 6, child: SoftCard(color: const Color(0xFFFFF7ED), child: Row(children: [
             const CircleAvatar(radius: 22, backgroundColor: Color(0xFFFFEDD5),
                 child: Icon(Icons.local_fire_department, color: Color(0xFFF97316), size: 22)),
             const SizedBox(width: 14),
@@ -701,7 +732,7 @@ class _ProgressState extends _FetchState<ProgressScreen> {
             for (var i = 0; i < 5; i++)
               Icon(Icons.local_fire_department, size: 19,
                   color: i < _n(user['streak']) ? const Color(0xFFF97316) : const Color(0xFFD4D4D8)),
-          ])),
+          ]))),
           const SizedBox(height: 110),
         ])),
     ]);
@@ -734,7 +765,7 @@ class ProfileScreen extends StatelessWidget {
         ])),
       Padding(padding: const EdgeInsets.fromLTRB(20, 20, 20, 0),
         child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-          SoftCard(child: Row(children: [
+          Reveal(index: 0, child: SoftCard(child: Row(children: [
             Container(width: 58, height: 58, alignment: Alignment.center,
               decoration: const BoxDecoration(color: Color(0xFFE3F0FB), shape: BoxShape.circle),
               child: const Pip(size: 50, bounce: false)),
@@ -749,25 +780,25 @@ class ProfileScreen extends StatelessWidget {
                     style: TextStyle(color: DeuFraColors.red, fontWeight: FontWeight.w800, fontSize: 12))),
             ])),
             const Icon(Icons.chevron_right),
-          ])),
+          ]))),
           const SizedBox(height: 24),
           const Text('Appearance', style: TextStyle(fontSize: 16.5, fontWeight: FontWeight.w900)),
           const SizedBox(height: 12),
-          Row(children: [
+          Reveal(index: 1, child: Row(children: [
             _themeTile(ThemeMode.light, Icons.light_mode_outlined, 'Light'),
             const SizedBox(width: 12),
             _themeTile(ThemeMode.dark, Icons.dark_mode_outlined, 'Dark'),
             const SizedBox(width: 12),
             _themeTile(ThemeMode.system, Icons.laptop_outlined, 'System'),
-          ]),
+          ])),
           const SizedBox(height: 24),
           const Text('Learning language', style: TextStyle(fontSize: 16.5, fontWeight: FontWeight.w900)),
           const SizedBox(height: 12),
-          _langRow('de', 'German', 'Current language · Deutsch'),
+          Reveal(index: 2, child: _langRow('de', 'German', 'Current language · Deutsch')),
           const SizedBox(height: 12),
-          _langRow('fr', 'French', 'Français'),
+          Reveal(index: 3, child: _langRow('fr', 'French', 'Français')),
           const SizedBox(height: 26),
-          Material(color: const Color(0xFFFFF1F2),
+          Reveal(index: 4, child: Material(color: const Color(0xFFFFF1F2),
             shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(14),
                 side: const BorderSide(color: Color(0xFFFECDD3))),
             child: InkWell(borderRadius: BorderRadius.circular(14), onTap: auth.logout,
@@ -777,7 +808,7 @@ class ProfileScreen extends StatelessWidget {
                   Expanded(child: Center(child: Text('Log out',
                       style: TextStyle(color: DeuFraColors.red, fontWeight: FontWeight.w900, fontSize: 16)))),
                   SizedBox(width: 24),
-                ])))),
+                ]))))),
           const SizedBox(height: 110),
         ])),
     ]);
