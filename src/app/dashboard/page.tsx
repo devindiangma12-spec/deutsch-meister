@@ -79,12 +79,20 @@ export default function Dashboard() {
       {/* 3 · Daily goal */}
       <section className="card">
         <div className="flex flex-wrap items-center justify-between gap-2">
-          <p className="font-bold"><Icon name="target" /> {name} daily goal</p>
-          <p className="text-sm text-ink/50">{s.dailyGoal.todayXp} / {s.dailyGoal.goalXp} XP today</p>
+          <p className="font-bold"><Icon name={goalDone ? "check" : "target"} /> {name} daily goal</p>
+          <p className="flex items-center gap-2 text-sm text-ink/50">
+            {s.dailyGoal.todayXp} / {s.dailyGoal.goalXp} XP today
+            {goalDone && (
+              <span className="inline-flex items-center gap-1 rounded-full bg-green-600 px-2.5 py-0.5 text-xs font-extrabold text-white">
+                ✓ Done
+              </span>
+            )}
+          </p>
         </div>
         <div className="progress mt-3">
-          <div style={{ width: `${s.dailyGoal.pct}%` }} />
+          <div style={{ width: `${s.dailyGoal.pct}%`, ...(goalDone ? { background: "#16a34a" } : {}) }} />
         </div>
+        {goalDone && <p className="mt-2 font-extrabold text-green-700">✓ Goal complete!</p>}
       </section>
 
       {/* 4 · Account level */}
