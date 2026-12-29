@@ -658,14 +658,81 @@ class SpeechBubble extends StatelessWidget {
       );
 }
 
-/// Rounded progress track with red/blue fill.
+/// Rounded progress track with red/blue fill. Animates to its value so
+/// bars sweep in smoothly instead of jumping (29 Dec reveal pass).
 class MockProgress extends StatelessWidget {
   const MockProgress({super.key, required this.value, this.color = DeuFraColors.red, this.height = 8});
   final double value; final Color color; final double height;
   @override
-  Widget build(BuildContext context) => ClipRRect(
+  Widget build(BuildContext context) {
+    final target = value.clamp(0, 1).toDouble();
+    if (MediaQuery.disableAnimationsOf(context)) return _bar(target);
+    return TweenAnimationBuilder<double>(
+      tween: Tween(begin: 0, end: target),
+      duration: const Duration(milliseconds: 700),
+      curve: Curves.easeOutCubic,
+      builder: (_, v, _) => _bar(v),
+    );
+  }
+  Widget _bar(double v) => ClipRRect(
         borderRadius: BorderRadius.circular(999),
-        child: LinearProgressIndicator(value: value.clamp(0, 1), minHeight: height,
+        child: LinearProgressIndicator(value: v, minHeight: height,
             color: color, backgroundColor: const Color(0xFFF0F0F3)),
+      );
+}
+
+/// Staggered reveal: fade + slide-up, delayed by [index] so cards on a
+/// screen cascade in one after another (reel-inspired, 29 Dec 2026).
+/// Layout is untouched — only opacity/transform animate, so nothing
+/// shifts or overlaps while it plays. Respects reduced-motion.
+class Reveal extends StatefulWidget {
+  const Reveal({super.key, required this.child, this.index = 0});
+  final Widget child;
+  final int index;
+  @override
+  State<Reveal> createState() => _RevealState();
+}
+
+class _RevealState extends State<Reveal> with SingleTickerProviderStateMixin {
+  late final AnimationController _c = AnimationController(
+    vsync: this,
+    duration: const Duration(milliseconds: 520),
+  );
+  late final Animation<double> _t =
+      CurvedAnimation(parent: _c, curve: Curves.easeOutCubic);
+  bool _started = false;
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    if (_started) return;
+    _started = true;
+    if (MediaQuery.disableAnimationsOf(context)) {
+      _c.value = 1;
+      return;
+    }
+    final delay = Duration(milliseconds: 70 * widget.index.clamp(0, 10));
+    Future.delayed(delay, () {
+      if (mounted) _c.forward();
+    });
+  }
+
+  @override
+  void dispose() {
+    _c.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) => AnimatedBuilder(
+        animation: _t,
+        builder: (_, child) => Opacity(
+          opacity: _t.value,
+          child: Transform.translate(
+            offset: Offset(0, 18 * (1 - _t.value)),
+            child: child,
+          ),
+        ),
+        child: widget.child,
       );
 }
