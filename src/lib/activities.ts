@@ -30,6 +30,9 @@ export type RoundMeta = {
    *  copy of the taught line, so the learner applies the pattern. */
   varied?: boolean;
   pairItems?: { targetText: string; english: string }[];
+  /** Task distribution (Dev, 2026-12-29): 70% recent (current +
+   *  previous 2 lessons), 30% earlier lessons. */
+  band?: "recent" | "earlier";
 };
 export type Round = RoundMeta & (
   | { kind: "choice"; instruction: string; prompt: string; speak?: string; options: string[]; answer: string; why?: string }
@@ -450,7 +453,18 @@ export function lessonActivityFor(
   }
   // Serial rule (Dev, 2026-12-27): only words actually taught in this
   // lesson's unit or earlier (Pre-A1: up to this on-ramp lesson).
-  const pool = taughtCards(lang, unitIdx, roleIdx).words;
+  const allLessons = serialLessons(lang);
+  const myIdx = allLessons.findIndex((l) => l.slug === lessonSlug);
+  const teachOf = (l: any) => (l?.teachSentences ?? []).filter((x: any) => x.target && x.english);
+  const recentLines = allLessons.slice(Math.max(0, myIdx - 2), myIdx + 1).flatMap(teachOf);
+  const earlierLines = allLessons.slice(0, Math.max(0, myIdx - 2))
+    .filter((l) => l.kind !== "boss").flatMap(teachOf);
+  const fullPool = taughtCards(lang, unitIdx, roleIdx).words;
+  const recentText = recentLines.map((l: any) => l.target.toLowerCase()).join(" ");
+  const recentPool = fullPool.filter((w) =>
+    w.word.toLowerCase().replace(/^(der|die|das|le|la|les|l')\s+/, "").split(/\s+/)
+      .every((t) => recentText.includes(t)));
+  const pool = recentPool.length >= 12 ? recentPool : fullPool;
   const seed = (unitIdx + 3) * 1000 + roleIdx * 131 + attempt * 7919 + (lang === "fr" ? 7 : 0);
   // Practice-lesson flavour (short + varied, never the same grind):
   const flavour = roleIdx === 6 ? { listen: 6, speak: 2, order: 3, choice: 3, type: 6 }
@@ -463,8 +477,9 @@ export function lessonActivityFor(
   const examples: any[] = [...(unit.examples ?? []), ...(unit.grammar?.examples ?? [])]
     .map((e: any) => ({ target: e.target || e.german || e.french, english: e.english }))
     .filter((e: any) => e.target && e.english);
-  const lines = [...dialogue.map((d: any) => ({ target: d.target, english: d.english })), ...examples]
+  const unitLines = [...dialogue.map((d: any) => ({ target: d.target, english: d.english })), ...examples]
     .filter((l: any) => l.target && l.english);
+  const lines = recentLines.length >= 8 ? recentLines : unitLines;
   const exercises: any[] = (unit.exercises ?? []).filter((e: any) => e.options?.length && e.answer && e.type !== "order");
   const rounds: Round[] = [];
   // Unique by option text, refilled from the pool (see options.ts).
@@ -577,7 +592,34 @@ export function lessonActivityFor(
       answer: w.word, why: `“${w.english}” is “${w.word}”.`,
     });
   }
-  const base = seeded(rounds, seed).slice(0, 24).map(annotateRound);
+  // 70/30 task rule: 17 recent + 7 earlier (of 24) when earlier
+  // lessons exist; early lessons use what's available (mostly recent).
+  const recentRounds = seeded(rounds, seed).slice(0, earlierLines.length >= 7 ? 17 : 24)
+    .map((r) => ({ ...r, band: "recent" as const }));
+  const earlierRounds: Round[] = [];
+  if (earlierLines.length >= 7) {
+    const chosen = pick(earlierLines, 7, seed + 500);
+    chosen.forEach((l: any, i: number) => {
+      const kind = i % 3;
+      if (kind === 1 && l.target.split(/\s+/).length >= 2 && l.target.split(/\s+/).length <= 9) {
+        const clean = l.target.replace(/[.!?]+$/, "");
+        earlierRounds.push({ kind: "order", band: "earlier", instruction: "Old friend! Make this sentence.",
+          prompt: " Make this sentence:", english: l.english,
+          words: seeded(clean.split(/\s+/), seed + 600 + i), answer: clean, why: l.target });
+      } else if (kind === 2) {
+        earlierRounds.push({ kind: "speak", band: "earlier", instruction: "Old friend! Say this out loud.",
+          prompt: " Say this:", say: l.target, english: l.english });
+      } else {
+        const wrong = pickUniqueOptions(seeded(earlierLines.filter((x: any) =>
+          normOption(x.english) !== normOption(l.english)), seed + 700 + i).map((x: any) => x.english), 3, l.english);
+        earlierRounds.push({ kind: "choice", band: "earlier", instruction: "Old friend! What does this mean?",
+          prompt: `“${l.target}”`, speak: l.target, english: l.english, targetText: l.target,
+          options: seeded([l.english, ...wrong], seed + 700 + i), answer: l.english,
+          why: `“${l.target}” means “${l.english}”.` });
+      }
+    });
+  }
+  const base = seeded([...recentRounds, ...earlierRounds], seed + 900).slice(0, 24).map(annotateRound);
   return {
     id: `${lessonSlug}:act:lesson`, unitIndex: unitIdx, type: "lesson-activity",
     icon: "game", title: `Activity — ${title}`,
