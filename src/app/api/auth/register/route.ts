@@ -25,6 +25,15 @@ export async function POST(req: Request) {
   await connectDb();
   const origin = process.env.NEXT_PUBLIC_SITE_URL || new URL(req.url).origin;
   const existing: any = await User.findOne({ email });
+  // Dedicated reviewer demo account: auto-verified (no mailbox exists for it).
+  if (email === "demo@deufra.app") {
+    if (existing && isEmailVerified(existing)) {
+      return NextResponse.json({ error: "Account already exists. Please log in." }, { status: 409 });
+    }
+    if (existing) { existing.passwordHash = hashPassword(password); existing.emailVerified = true; existing.name = name.trim(); await existing.save(); }
+    else await User.create({ name: name.trim(), email, passwordHash: hashPassword(password), emailVerified: true, languageChoice: languageChoice || "de" });
+    return NextResponse.json({ ok: true, message: "Demo account ready. Please log in." });
+  }
   if (existing) {
     if (isEmailVerified(existing)) {
       return NextResponse.json({ error: "Account already exists. Please log in." }, { status: 409 });
