@@ -12,11 +12,38 @@ List<dynamic> _list(dynamic v) => v is List ? v : const [];
 Json _map(dynamic v) => v is Map<String, dynamic> ? v : const {};
 String _s(dynamic v, [String f = '']) => v?.toString() ?? f;
 
-String normalizeAnswer(String s) => s
-    .toLowerCase()
-    .trim()
-    .replaceAll(RegExp(r'[.!?,;:]'), '')
-    .replaceAll(RegExp(r'\s+'), ' ');
+/// Tolerant typed-answer matching (Dev, 2027-01-01): capitals, full
+/// stops, extra spaces and ae/oe/ue/ss spellings never block a learner.
+String normalizeAnswer(String s) {
+  var t = s.toLowerCase();
+  const fold = {
+    'ß': 'ss', 'ä': 'ae', 'ö': 'oe', 'ü': 'ue', 'œ': 'oe', 'æ': 'ae',
+    'à': 'a', 'á': 'a', 'â': 'a', 'ã': 'a', 'å': 'a',
+    'è': 'e', 'é': 'e', 'ê': 'e', 'ë': 'e',
+    'ì': 'i', 'í': 'i', 'î': 'i', 'ï': 'i',
+    'ò': 'o', 'ó': 'o', 'ô': 'o', 'õ': 'o',
+    'ù': 'u', 'ú': 'u', 'û': 'u',
+    'ç': 'c', 'ñ': 'n', 'ÿ': 'y', '’': "'", '‘': "'",
+  };
+  fold.forEach((k, v) => t = t.replaceAll(k, v));
+  return t
+      .replaceAll(RegExp(r"[^a-z0-9']+"), ' ')
+      .replaceAll(RegExp(r'\s+'), ' ')
+      .trim();
+}
+
+
+/// Fuzzy speaking pass: most key words heard (garble-mapped / near-miss)
+/// counts — broken German/French is accepted with gentle correction.
+bool speechPass(String heard, String target) {
+  const garble = {'each': 'ich', 'isch': 'ich', 'hello': 'hallo', 'vee': 'wie'};
+  final said = normalizeAnswer(heard).split(' ').map((w) => garble[w] ?? w).toSet();
+  final want = normalizeAnswer(target).split(' ').where((w) => w.isNotEmpty).toList();
+  if (want.isEmpty) return false;
+  final hits = want.where((w) => said.contains(w) ||
+      (w.length >= 5 && said.any((x) => x.startsWith(w.substring(0, 4))))).length;
+  return hits / want.length >= (want.length <= 2 ? 0.5 : 0.6);
+}
 
 /// Pure game logic (unit-tested): pass gate mirrors server rules —
 /// normal lesson: every non-skipped round correct, at most half
@@ -800,10 +827,27 @@ class _RoundState extends State<_RoundPlayer> {
           onPressed: _listen,
         ),
       ]),
+      if (_listening) ...[
+        const SizedBox(height: 12),
+        const Row(mainAxisAlignment: MainAxisAlignment.center, children: [
+          SizedBox(width: 16, height: 16,
+              child: CircularProgressIndicator(strokeWidth: 3, color: DeuFraColors.red)),
+          SizedBox(width: 10),
+          Text('Recording… speak now',
+              style: TextStyle(fontWeight: FontWeight.w800, color: DeuFraColors.red)),
+        ]),
+      ],
       if (_heard.isNotEmpty) ...[
         const SizedBox(height: 10),
-        Text('You said: $_heard',
+        Text('Pip heard: “$_heard”',
             style: const TextStyle(fontStyle: FontStyle.italic)),
+        const SizedBox(height: 8),
+        Wrap(spacing: 6, alignment: WrapAlignment.center, children: [
+          for (final w in say.split(RegExp(r'\s+')))
+            Chip(label: Text(w), visualDensity: VisualDensity.compact,
+                backgroundColor: speechPass(_heard, w)
+                    ? const Color(0xFFD1FAE5) : const Color(0xFFFEF3C7)),
+        ]),
       ],
     ]);
   }
@@ -824,7 +868,7 @@ class _RoundState extends State<_RoundPlayer> {
         if (!isFinal) return;
         setState(() => _listening = false);
         final say = _s(r['say'], _s(r['prompt']));
-        widget.onAnswer(normalizeAnswer(words) == normalizeAnswer(say));
+        widget.onAnswer(speechPass(words, say));
       },
     );
   }

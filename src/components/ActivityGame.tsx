@@ -8,6 +8,7 @@ import {
   type Attempt, type ReviewForm,
 } from "@/lib/mistake-review";
 import { speakText } from "@/lib/tts";
+import { answersMatch, speechMatch, type SpeechResult } from "@/lib/answer";
 import { SlowReplay } from "@/components/TtsSpeedToggle";
 
 /**
@@ -317,9 +318,9 @@ export default function ActivityGame({
           <p className="font-display text-xl font-extrabold sm:text-2xl">
             {feedback.ok ? " Correct! Great job!" : " Not quite. Good try!"}
           </p>
-          {!feedback.ok && feedback.yourText && (
+          {feedback.yourText && (
             <p className="mt-2 text-base font-semibold text-ink/60">
-              You made: <span className="line-through decoration-red-400 decoration-2">{feedback.yourText}</span>
+              Pip heard: <span className={feedback.ok ? "" : "line-through decoration-red-400 decoration-2"}>{feedback.yourText}</span>
             </p>
           )}
           {feedback.correctText && (
@@ -649,7 +650,7 @@ function OrderRound({ round, speak, answer, locked }: any) {
         ))}
       </div>
       <button className="btn-primary mt-4 min-h-[52px] w-full text-lg sm:mt-5 sm:min-h-[60px] sm:text-xl" disabled={locked || !complete}
-        onClick={() => { const ok = current === round.answer;
+        onClick={() => { const ok = answersMatch(current, round.answer);
           if (!ok) setBuilt([]); // clear the answer box on incorrect (Dev, 2026-12-27)
           answer(ok, {
           correctText: round.why ?? round.answer, english: round.english,
@@ -677,35 +678,31 @@ function OrderRound({ round, speak, answer, locked }: any) {
   );
 }
 
-function normSpeech(s: string) {
-  return s.toLowerCase().replace(/ß/g, "ss")
-    .normalize("NFD").replace(/[\u0300-\u036f]/g, "")
-    .replace(/[^a-z0-9' ]/g, " ").replace(/\s+/g, " ").trim();}
+
 function SpeakRound({ round, lang, speak, answer, locked }: any) {
   const [heard, setHeard] = useState("");
   const [listening, setListening] = useState(false);
   const [error, setError] = useState("");
+  const [result, setResult] = useState<SpeechResult | null>(null);
   function listen() {
     const SR = (window as any).SpeechRecognition || (window as any).webkitSpeechRecognition;
     if (!SR) { setError("No mic listening in this browser."); return; }
     const rec = new SR();
     rec.lang = lang === "de" ? "de-DE" : "fr-FR";
     rec.interimResults = true;
-    setListening(true); setError("");
+    setListening(true); setError(""); setHeard(""); setResult(null);
     rec.onresult = (e: any) => {
       const text = Array.from(e.results).map((r: any) => r[0].transcript).join(" ");
       setHeard(text);
       if (e.results[e.results.length - 1].isFinal) {
         setListening(false);
-        const said = new Set(normSpeech(text).split(" "));
-        const want = normSpeech(round.say).split(" ").filter(Boolean);
-        const hits = want.filter((w: string) => said.has(w)).length;
-        const ok = hits >= Math.ceil(want.length * 0.6);
-        if (!ok) setHeard(""); // clear the answer box on incorrect (Dev, 2026-12-27)
-        answer(ok, {
+        const r = speechMatch(text, round.say);
+        setResult(r); // heard-vs-target stays visible, never cleared
+        answer(r.ok, {
           correctText: round.say, english: round.english,
-          yourText: ok ? undefined : text,
-          why: ok ? undefined : "Pip heard something different.",
+          yourText: text,
+          why: r.ok && r.score < 1 ? "Almost perfect — listen once more for the marked words."
+            : r.ok ? undefined : "Pip heard something different — try once more, slowly.",
         });
       }
     };
@@ -723,7 +720,26 @@ function SpeakRound({ round, lang, speak, answer, locked }: any) {
           <Icon name="volume" /> Listen first
         </button>
       </div>
-      {heard && <p className="mt-3 text-base font-bold text-ink/60"><Icon name="mic" /> Pip heard: “{heard}”</p>}
+      {listening && (
+        <div role="status" className="mt-4 rounded-3xl bg-red-50 px-4 py-4 ring-2 ring-red-200">
+          <p className="flex items-center justify-center gap-2 font-display text-lg font-extrabold text-red-700">
+            <span className="relative flex h-4 w-4"><span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-red-400 opacity-75" /><span className="relative inline-flex h-4 w-4 rounded-full bg-red-600" /></span>
+            Recording… speak now
+          </p>
+          <p className="mt-2 flex items-end justify-center gap-1" aria-hidden="true">
+            {[10,18,26,18,10].map((h,i)=>(<span key={i} className="w-2 animate-pulse rounded bg-red-400" style={{height:h}} />))}
+          </p>
+          <p className="mt-2 min-h-[28px] text-lg font-bold text-ink/70">{heard ? `“${heard}”` : "Listening…"}</p>
+        </div>
+      )}
+      {!listening && heard && (
+        <div role="status" className="mt-4 rounded-3xl bg-paper px-4 py-3 ring-2 ring-ink/10">
+          <p className="text-base font-bold text-ink/60"><Icon name="mic" /> Pip heard: “{heard}”</p>
+          {result && <p className="mt-2 flex flex-wrap justify-center gap-1.5">
+            {result.words.map((w,i)=>(<span key={i} className={`rounded-full px-2.5 py-1 text-base font-extrabold ${w.heard ? "bg-emerald-100 text-emerald-800" : "bg-amber-100 text-amber-800"}`}>{w.word}</span>))}
+          </p>}
+        </div>
+      )}
       {error && <p className="mt-3 font-bold text-red-700">{error}</p>}
       <div className="mt-4 flex flex-wrap justify-center gap-2.5">
         <button className="btn-primary min-h-[56px] flex-1 px-5 text-lg sm:min-h-[64px] sm:px-6 sm:text-xl" disabled={locked || listening} onClick={listen}>
@@ -742,7 +758,7 @@ function SpeakRound({ round, lang, speak, answer, locked }: any) {
 
 function TypeRound({ round, answer, locked }: any) {
   const [value, setValue] = useState("");
-  const ok = normSpeech(value) === normSpeech(round.answer);
+  const ok = answersMatch(value, round.answer);
   const firstLetters = String(round.answer).slice(0, 2);
   function check() {
     if (!value.trim() || locked) return;

@@ -8,6 +8,7 @@ import { MainLanguagePicker, type Lang } from "@/components/LangToggle";
 import { useLanguageChoice } from "@/components/useLanguageChoice";
 import Mascot, { Confetti } from "@/components/Mascot";
 import { speakText } from "@/lib/tts";
+import { answersMatch, speechMatch } from "@/lib/answer";
 
 /**
  * Daily 2-minute spaced review (deep course, Dev 2026-12-25): items from
@@ -24,6 +25,8 @@ function ReviewInner() {
   const [idx, setIdx] = useState(0);
   const [feedback, setFeedback] = useState<{ ok: boolean; correct: string; english?: string } | null>(null);
   const [typed, setTyped] = useState("");
+  const [heard, setHeard] = useState("");
+  const [listening, setListening] = useState(false);
   const [built, setBuilt] = useState<number[]>([]);
   const [right, setRight] = useState(0);
   const attempted = useRef<Set<number>>(new Set());
@@ -66,8 +69,6 @@ function ReviewInner() {
     const t = setTimeout(() => nextRef.current(), 1600);
     return () => clearTimeout(t);
   }, [feedback]);
-  const norm = (v: string) => v.toLowerCase().replace(/ß/g, "ss")
-    .normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9' ]/g, " ")    .replace(/\s+/g, " ").trim();
 
   // Early returns AFTER every hook above — returning before useRef/useEffect
   // changed the hook count once rounds loaded and crashed the page.
@@ -169,9 +170,10 @@ function ReviewInner() {
               <p className="text-center font-display text-3xl font-extrabold">{round.prompt}</p>
               <input className="input mt-4 min-h-[60px] w-full text-xl font-bold" value={typed}
                 placeholder="Type here…" disabled={!!feedback?.ok}
-                onChange={(e) => setTyped(e.target.value)} />
+                onChange={(e) => setTyped(e.target.value)}
+                onKeyDown={(e) => { if (e.key === "Enter" && typed.trim() && !feedback?.ok) answer(answersMatch(typed, round.answer), round.answer, round.english); }} />
               <button className="btn-primary mt-3 min-h-[56px] w-full text-lg" disabled={!!feedback?.ok || !typed.trim()}
-                onClick={() => answer(norm(typed) === norm(round.answer), round.answer, round.english)}>
+                onClick={() => answer(answersMatch(typed, round.answer), round.answer, round.english)}>
                 Check <Icon name="check" /> 
               </button>
             </div>
@@ -202,7 +204,7 @@ function ReviewInner() {
                 disabled={!!feedback?.ok || built.length !== (round.words ?? []).length}
                 onClick={() => {
                   const joiner = (round.words ?? []).every((w: string) => w.length === 1) ? "" : " ";
-                  answer(built.map((i) => round.words[i]).join(joiner) === round.answer,
+                  answer(answersMatch(built.map((i) => round.words[i]).join(joiner), round.answer),
                     round.why ?? round.answer, round.english);
                 }}>
                 Check <Icon name="check" /> 
@@ -215,10 +217,26 @@ function ReviewInner() {
               {round.english && <p className="gloss mt-1 text-lg">“{round.english}”</p>}
               <button onClick={() => speakText(round.say, lang, { rate: 0.85 })}
                 className="btn-ghost mt-3 min-h-[56px] px-6 text-lg"><Icon name="volume" /> Hear it</button>
-              <button className="btn-primary mt-3 block min-h-[60px] w-full text-xl" disabled={!!feedback?.ok}
-                onClick={() => answer(true, round.say, round.english)}>
-                <Icon name="chat" /> I said it out loud!
+              {listening && <div role="status" className="mt-3 rounded-3xl bg-red-50 px-4 py-3 ring-2 ring-red-200">
+                <p className="font-display text-lg font-extrabold text-red-700"><span className="mr-2 inline-block h-3 w-3 animate-ping rounded-full bg-red-500" />Recording… speak now</p>
+                <p className="mt-1 min-h-[28px] text-lg font-bold text-ink/70">{heard ? `“${heard}”` : "Listening…"}</p></div>}
+              {!listening && heard && <p role="status" className="mt-3 text-base font-bold text-ink/60">Pip heard: “{heard}”</p>}
+              <button className="btn-primary mt-3 block min-h-[60px] w-full text-xl" disabled={!!feedback?.ok || listening}
+                onClick={() => {
+                  const SR = (window as any).SpeechRecognition || (window as any).webkitSpeechRecognition;
+                  if (!SR) { answer(true, round.say, round.english); return; }
+                  const rec = new SR(); rec.lang = lang === "de" ? "de-DE" : "fr-FR"; rec.interimResults = true;
+                  setHeard(""); setListening(true);
+                  rec.onresult = (e: any) => { const text = Array.from(e.results).map((r: any) => r[0].transcript).join(" ");
+                    setHeard(text);
+                    if (e.results[e.results.length - 1].isFinal) { setListening(false);
+                      answer(speechMatch(text, round.say).ok, round.say, round.english); } };
+                  rec.onerror = () => setListening(false); rec.onend = () => setListening(false); rec.start();
+                }}>
+                <Icon name="mic" /> {listening ? "Listening…" : "Tap and speak"}
               </button>
+              <button className="btn-ghost mt-2 block min-h-[52px] w-full text-lg" disabled={!!feedback?.ok || listening}
+                onClick={() => answer(true, round.say, round.english)}>I said it out loud!</button>
             </div>
           )}
 

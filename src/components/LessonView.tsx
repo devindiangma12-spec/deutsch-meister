@@ -10,6 +10,7 @@ const ActivityGame = dynamic(() => import("@/components/ActivityGame"), {
   loading: () => <Skeleton variant="game" label="Loading your game" />,
 });
 import { speakText } from "@/lib/tts";
+import { normalizeAnswer as normAnswer, answersMatch } from "@/lib/answer";
 import { SlowReplay } from "@/components/TtsSpeedToggle";
 
 /**
@@ -56,13 +57,6 @@ function Speak({ text, lang }: { text: string; lang: Lang }) {
   );
 }
 
-/** Loose compare for typed answers: case, accents and punctuation don't
- *  block a child who knows the word (ä = a, é = e, ß = ss). */
-function normAnswer(v: string) {
-  return v.toLowerCase().replace(/ß/g, "ss").normalize("NFD")
-    .replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9 ]/g, " ")
-    .replace(/\s+/g, " ").trim();
-}
 
 /**
  * The distinct task for THIS lesson role (content.ts buildRoleTask):
@@ -168,9 +162,10 @@ function RoleTaskCard({ task, lang, hideLines }: { task: any; lang: Lang; hideLi
             <div className="mt-3 flex flex-wrap gap-2.5">
               <input className="input min-h-[56px] flex-1 text-lg font-bold" value={typed}
                 placeholder="Type your answer here…"
-                onChange={(e) => { setTyped(e.target.value); setTypedChecked(null); }} />
+                onChange={(e) => { setTyped(e.target.value); setTypedChecked(null); }}
+                onKeyDown={(e) => { if (e.key === "Enter" && typed.trim()) { const ok = answersMatch(typed, q.answer); if (!ok) setTyped(""); setTypedChecked(ok); } }} />
               <button className="btn-primary min-h-[56px] px-6 text-lg"
-                onClick={() => { const ok = normAnswer(typed) === normAnswer(q.answer);
+                onClick={() => { const ok = answersMatch(typed, q.answer);
                   if (!ok) setTyped(""); // clear the answer box on incorrect (Dev, 2026-12-27)
                   setTypedChecked(ok); }}>
                 Check <Icon name="check" /> 
@@ -220,6 +215,7 @@ export default function LessonView({ lesson, lang, activity, cleared, onCleared 
   lesson: any; lang: Lang; activity: any; cleared: boolean; onCleared: () => void;
 }) {
   const [answers, setAnswers] = useState<Record<string, string>>({});
+  const [checked, setChecked] = useState<Record<string, boolean>>({});
   // Deep practice + boss circles stay SHORT and fun (Dev guardrail:
   // deepening must never feel lengthy/boring) — own task + game only,
   // never the whole unit dialogue/grammar/exercises repeated again.
@@ -330,12 +326,15 @@ export default function LessonView({ lesson, lang, activity, cleared, onCleared 
       {lesson.exercises.map((e: any, i: number) => {
         const key = `${lesson.slug}:${i}`;
         const given = answers[key];
-        const isRight = given !== undefined &&
-          String(given).trim().toLowerCase() === String(e.answer).trim().toLowerCase();
+        // Typing never judges mid-sentence (Dev, 2027-01-01): feedback
+        // only after Check/Enter (options check on tap), matching is
+        // case/punctuation tolerant via answersMatch.
+        const isChecked = e.options ? !!given : !!checked[key];
+        const isRight = isChecked && answersMatch(given, e.answer);
         return (
           <div key={key} className="rounded-2xl bg-paper px-4 py-3 sm:rounded-3xl sm:px-5 sm:py-4">
             <p className="text-[15px] font-bold sm:text-lg"><Icon name="point" /> {e.prompt}</p>
-            {given && (
+            {isChecked && (
               <div role="status" className={`mb-3 rounded-2xl px-4 py-3 ${isRight ? "bg-emerald-100" : "bg-red-100"}`}>
                 <p className="font-display text-xl font-extrabold">
                   {isRight ? " Correct! Great job!" : " Not quite. Good try!"}
@@ -353,15 +352,28 @@ export default function LessonView({ lesson, lang, activity, cleared, onCleared 
                   <button key={o} onClick={() => setAnswers({ ...answers, [key]: o })}
                     className={`target min-h-[52px] rounded-2xl px-3.5 py-2.5 text-lg sm:min-h-[60px] sm:rounded-3xl sm:px-4 sm:py-3 sm:text-xl font-bold transition ${
                       given === o ? (o === e.answer ? "bg-green-500 text-white" : "bg-red-500 text-white")
-                      : given && o === e.answer ? "bg-green-200 text-green-900 ring-4 ring-green-400"
+                      : isChecked && o === e.answer ? "bg-green-200 text-green-900 ring-4 ring-green-400"
                       : "bg-white shadow ring-2 ring-ink/10 hover:ring-bleu/50"}`}>
-                    {o}{given && o === e.answer ? <Icon name="check" /> : given === o ? <Icon name="x" /> : ""}
+                    {o}{isChecked && o === e.answer ? <Icon name="check" /> : given === o ? <Icon name="x" /> : ""}
                   </button>
                 ))}
               </div>
             ) : (
-              <input className="input mt-3 min-h-[60px] text-xl font-bold" placeholder="Type your answer here…"
-                value={given ?? ""} onChange={(ev) => setAnswers({ ...answers, [key]: ev.target.value })} />
+              <div className="mt-3 flex flex-wrap gap-2.5">
+                <input className="input min-h-[60px] flex-1 text-xl font-bold" placeholder="Type your answer here…"
+                  value={given ?? ""} autoCapitalize="off" autoCorrect="off"
+                  onChange={(ev) => { setAnswers({ ...answers, [key]: ev.target.value });
+                    if (checked[key]) setChecked({ ...checked, [key]: false }); }}
+                  onKeyDown={(ev) => { if (ev.key === "Enter" && (given ?? "").trim()) {
+                    setChecked({ ...checked, [key]: true });
+                    if (!answersMatch(given, e.answer)) setAnswers({ ...answers, [key]: "" });
+                  } }} />
+                <button className="btn-primary min-h-[60px] px-6 text-lg" disabled={!(given ?? "").trim()}
+                  onClick={() => { setChecked({ ...checked, [key]: true });
+                    if (!answersMatch(given, e.answer)) setAnswers({ ...answers, [key]: "" }); }}>
+                  Check <Icon name="check" />
+                </button>
+              </div>
             )}
           </div>
         );

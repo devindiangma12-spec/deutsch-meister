@@ -8,6 +8,7 @@ import Link from "next/link";
 import { useLanguageChoice } from "@/components/useLanguageChoice";
 import Mascot, { Confetti } from "@/components/Mascot";
 import { speakText } from "@/lib/tts";
+import { answersMatch } from "@/lib/answer";
 import { SlowReplay } from "@/components/TtsSpeedToggle";
 
 /**
@@ -33,7 +34,7 @@ function QuizInner() {
   const [lockedMsg, setLockedMsg] = useState<string | null>(null);
   const q = questions[idx];
   const scoreSoFar = questions.slice(0, idx).filter(
-    (x) => String(answers[x.id] ?? "").trim().toLowerCase() === String(x.answer).trim().toLowerCase()).length;
+    (x) => answersMatch(answers[x.id] ?? "", x.answer)).length;
 
   function speak(text: string) {
     speakText(text, lang, { rate: 0.85 });
@@ -53,7 +54,7 @@ function QuizInner() {
     if (feedback?.ok || !q) return; // wrong: box cleared, retry directly (no Try again button)
     // Score/mistake-repair use the FIRST try; retries are practice.
     setAnswers((prev) => (prev[q.id] === undefined ? { ...prev, [q.id]: choice } : prev));
-    const ok = choice.trim().toLowerCase() === String(q.answer).trim().toLowerCase();
+    const ok = answersMatch(choice, q.answer);
     if (!ok) setTyped(""); // clear the answer box on incorrect (Dev, 2026-12-27)
     setFeedback({ ok, your: choice });
     speak(String(q.answer));

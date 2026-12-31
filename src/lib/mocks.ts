@@ -1,5 +1,6 @@
 import { cardsFor, curriculumFor, type Card, type LangCode } from "./content";
 import { uniqueOptions } from "./options";
+import { normalizeAnswer } from "./answer";
 
 /**
  * Full timed mock papers (practice, NON-official) for A1 + A2, German
@@ -274,7 +275,5 @@ export function buildMock(lang: LangCode, level: MockLevel, seed = 1): MockPaper
 
 /** Loose typed-answer compare: accents/case/punctuation don't block you. */
 export function normalizeMockAnswer(v: string): string {
-  return v.toLowerCase().replace(/ß/g, "ss").normalize("NFD")
-    .replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9 ]/g, " ")
-    .replace(/\s+/g, " ").trim();
+  return normalizeAnswer(v);
 }
