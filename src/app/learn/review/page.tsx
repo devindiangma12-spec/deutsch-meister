@@ -78,7 +78,7 @@ function ReviewInner() {
   return (
     <div className="mx-auto max-w-2xl py-10">
       <p className="eyebrow"><Icon name="star" /> Daily review · 2 minutes</p>
-      <h1 className="display mt-2 text-[1.65rem] font-extrabold leading-tight sm:text-4xl">You know this!</h1>
+      <h1 className="display mt-2 text-3xl font-extrabold leading-tight sm:text-4xl">You know this!</h1>
       {stats && (
         <p className="mt-2 font-semibold text-ink/60">
           <Icon name="star" /> {stats.mastered ?? 0} mastered · {stats.due ?? 0} due today

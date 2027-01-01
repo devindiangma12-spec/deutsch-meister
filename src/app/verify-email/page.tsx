@@ -14,7 +14,7 @@ function Form() {
   }, [token]);
   return (<div className="mx-auto max-w-md py-16">
     <p className="eyebrow"><Icon name="fox" /> DeuFra</p>
-    <h1 className="display mb-8 text-[1.65rem] font-extrabold leading-tight sm:text-4xl">Verify your email</h1>
+    <h1 className="display mb-8 text-3xl font-extrabold leading-tight sm:text-4xl">Verify your email</h1>
     <div className="card space-y-4">
       {!msg && !err && <p className="text-sm">Verifying…</p>}
       {err && <p className="rounded-xl bg-red-50 px-4 py-2 text-sm text-red-700">{err}</p>}

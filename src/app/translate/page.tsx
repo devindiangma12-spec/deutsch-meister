@@ -60,7 +60,7 @@ export default function TranslatePage() {
   return (
     <div className="mx-auto max-w-3xl py-12">
       <p className="eyebrow"><Icon name="refresh" /> German ↔ French ↔ English</p>
-      <h1 className="display mb-8 text-[1.65rem] font-extrabold leading-tight sm:text-4xl">Translator</h1>
+      <h1 className="display mb-8 text-3xl font-extrabold leading-tight sm:text-4xl">Translator</h1>
       <div className="card space-y-4">
         <div className="flex flex-wrap items-center gap-3">
           {select(from, setFrom)}

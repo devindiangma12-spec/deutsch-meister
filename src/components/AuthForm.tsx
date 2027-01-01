@@ -11,7 +11,7 @@ import Link from "next/link";
    language as the rest of the site/app. */
 function Logo() {
   return (
-    <p className="font-display text-[2rem] font-extrabold leading-none tracking-tight" aria-label="DeuFra">
+    <p className="font-display text-4xl font-extrabold leading-none tracking-tight" aria-label="DeuFra">
       Deu<span className="text-brand">Fra</span>
     </p>
   );
@@ -74,8 +74,8 @@ export default function AuthForm({ mode }: { mode: "login" | "register" }) {
         <div className="flex items-start justify-between gap-3">
           <div>
             <Logo />
-            <h1 className="display mt-6 text-[1.7rem]">Create account</h1>
-            <p className="mt-1.5 max-w-[15rem] text-[0.95rem] font-semibold leading-snug text-ink/60">
+            <h1 className="display mt-6 text-3xl">Create account</h1>
+            <p className="mt-1.5 max-w-[15rem] text-base font-semibold leading-snug text-ink/60">
               Start learning with Pip in just a minute.
             </p>
           </div>
@@ -89,8 +89,8 @@ export default function AuthForm({ mode }: { mode: "login" | "register" }) {
           <div className="mx-auto mt-2 w-fit rounded-full bg-bleu-soft p-2">
             <Mascot size={168} interactive={false} />
           </div>
-          <h1 className="display mt-3 text-[1.9rem]">Welcome back</h1>
-          <p className="mx-auto mt-1.5 max-w-[19rem] text-[0.95rem] font-semibold leading-snug text-ink/60">
+          <h1 className="display mt-3 text-3xl">Welcome back</h1>
+          <p className="mx-auto mt-1.5 max-w-[19rem] text-base font-semibold leading-snug text-ink/60">
             Log in to continue learning German or French with Pip.
           </p>
         </div>
@@ -173,12 +173,12 @@ export default function AuthForm({ mode }: { mode: "login" | "register" }) {
             setNotice(d.message || "If that email is waiting for verification, a new link is on its way.");
           }}>Resend verification email</button>
         )}
-        <button className="btn-primary w-full !rounded-2xl py-3.5 text-[1.05rem]" disabled={busy}>
+        <button className="btn-primary w-full !rounded-2xl py-3.5 text-base" disabled={busy}>
           {busy ? "Please wait…" : register ? "Sign up" : "Log in"}
         </button>
       </form>
 
-      <p className="mt-6 text-center text-[0.95rem] font-semibold text-ink/70">
+      <p className="mt-6 text-center text-base font-semibold text-ink/70">
         {register ? (
           <>Already have an account? <Link className="font-extrabold text-brand hover:underline" href="/login">Log in</Link></>
         ) : (

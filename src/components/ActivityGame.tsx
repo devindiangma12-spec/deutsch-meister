@@ -50,6 +50,7 @@ export default function ActivityGame({
   const scoredRounds = useRef<Set<number>>(new Set());
   const [feedback, setFeedback] = useState<({ ok: boolean } & AnswerDetail) | null>(null);
   const [finished, setFinished] = useState(false);
+  const [combo, setCombo] = useState(0);
   const [showTrick, setShowTrick] = useState(false);
   const [rounds, setRounds] = useState<Round[]>(activity.rounds);
   // Boss mode (deep course): first-try scoring, wrong = learn + move on,
@@ -166,6 +167,7 @@ export default function ActivityGame({
       scoreRef.current += 1;
       setScore(scoreRef.current);
     }
+    setCombo((c) => (ok ? c + 1 : 0));
     setFeedback({ ok, ...detail });
     if (detail.correctText) speak(detail.correctText);
   }
@@ -248,23 +250,30 @@ export default function ActivityGame({
   const starCount = Math.min(3, Math.round((score / Math.max(total, 1)) * 3));
 
   return (
-    <div className="relative">
+    <div className="exercise-shell relative">
       {finished && <Confetti />}
-      {/* Header: Pip + where am I + stars */}
-      <div className="mb-2.5 flex items-center gap-2.5 sm:mb-3 sm:gap-3">
-        <Mascot size={72} lang={lang} mood={mood}
-          message={finished ? "You did it! " : feedback ? (feedback.ok ? "Yes! Great job! " : "Good try!") : undefined} />
-        <div className="min-w-0 flex-1">
-          <p className="font-display text-base font-extrabold leading-tight sm:text-lg">
-            {finished ? (bossFailed ? " Boss not beaten — yet!" : " Finished!")
-              : `${isBoss ? "Boss · " : ""}Question ${roundIdx + 1} of ${total}${isBoss ? ` · ${firstScore} first-try` : ""}`}
+      {/* Top bar (Dev design, 2027-01-02): thick progress + combo + XP */}
+      <div className="mb-4 flex items-center gap-3">
+        <div className="progress exercise-progress flex-1" role="progressbar"
+          aria-valuenow={finished ? total : roundIdx} aria-valuemax={total}>
+          <div style={{ width: `${Math.round(((finished ? total : roundIdx) / total) * 100)}%` }} />
+        </div>
+        {combo >= 2 && !finished && (
+          <span className="combo-pill">COMBO x{combo}</span>
+        )}
+        <span className="xp-pill"><Icon name="bolt" className="h-4 w-4" /> {score * 2}</span>
+      </div>
+      {/* Pip + speech bubble: one clear job, big and clean */}
+      <div className="mb-4 flex items-end gap-3">
+        <Mascot size={88} lang={lang} mood={mood} />
+        <div className="speech-bubble min-w-0 flex-1">
+          <p className="font-display text-lg font-extrabold leading-snug sm:text-xl">
+            {finished ? (bossFailed ? "Boss not beaten — yet!" : "Finished!")
+              : round?.instruction}
           </p>
-          <p className="text-sm font-bold text-ink/50" aria-label={`${score} stars`}>
-            {Array.from({length: Math.max(1, Math.min(score,10))}).map((_,i)=><Icon key={i} name="star" className="h-4 w-4" />)}{score > 10 ? ` ×${score}` : ""}
+          <p className="mt-1 text-sm font-bold text-ink/45">
+            {finished ? "" : `${isBoss ? "Boss · " : ""}Question ${roundIdx + 1} of ${total}${isBoss ? ` · ${firstScore} first-try` : ""}`}
           </p>
-          <div className="progress mt-1.5">
-            <div style={{ width: `${Math.round(((finished ? total : roundIdx) / total) * 100)}%` }} />
-          </div>
         </div>
       </div>
 
@@ -371,9 +380,6 @@ export default function ActivityGame({
               </span>
             </p>
           )}
-          <p className="mb-2.5 rounded-2xl bg-bleu/10 px-3.5 py-2.5 text-center font-display text-base font-extrabold leading-snug sm:mb-3 sm:px-4 sm:py-3 sm:text-lg">
-            <Icon name="point" /> {round.instruction}
-          </p>
           <RoundPlayer key={`${roundIdx}-${attempt}`} round={round} lang={lang}
             speak={speak} answer={answer} locked={!!feedback && (feedback.ok || isBoss)} recordItem={recordItem}
             onSkip={isBoss ? undefined : skip} canSkip={skipped < maxSkip} />
@@ -410,7 +416,9 @@ function RoundPlayer({ round, lang, speak, answer, locked, recordItem, onSkip, c
   canSkip?: boolean;
 }) {
   if (round.kind === "choice") return <ChoiceRound round={round} speak={speak} answer={answer} locked={locked} />;
-  if (round.kind === "match") return <MatchRound round={round} answer={answer} recordItem={recordItem} onSkip={onSkip} canSkip={canSkip} />;
+  if (round.kind === "match") return <MatchRound round={round} speak={speak} answer={answer} recordItem={recordItem} onSkip={onSkip} canSkip={canSkip} />;
+  if (round.kind === "fill") return <FillRound round={round} speak={speak} answer={answer} locked={locked} />;
+  if (round.kind === "hear") return <HearRound round={round} speak={speak} answer={answer} locked={locked} />;
   if (round.kind === "flip") return <FlipRound round={round} answer={answer} recordItem={recordItem} onSkip={onSkip} canSkip={canSkip} />;
   if (round.kind === "speak") return <SpeakRound round={round} lang={lang} speak={speak} answer={answer} locked={locked} />;
   if (round.kind === "type") return <TypeRound round={round} answer={answer} locked={locked} />;
@@ -439,7 +447,7 @@ function ChoiceRound({ round, speak, answer, locked }: any) {
           </span>
         )}
       </div>
-      <div className="grid gap-2 sm:grid-cols-2 sm:gap-2.5">
+      <div className="grid gap-3 sm:grid-cols-2 sm:gap-4">
         {round.options.map((o: string) => (
           <button key={o} disabled={locked || !!picked}
             onClick={() => {
@@ -450,7 +458,7 @@ function ChoiceRound({ round, speak, answer, locked }: any) {
                 yourText: o === round.answer ? undefined : o,
               });
             }}
-            className={`target min-h-[52px] rounded-2xl px-4 py-2.5 text-lg sm:min-h-[64px] sm:rounded-3xl sm:px-5 sm:py-3 sm:text-xl font-bold transition ${
+            className={`target pair-card min-h-[72px] px-4 py-3 text-lg sm:min-h-[80px] sm:px-5 sm:text-xl font-bold transition ${
               picked === o ? (o === round.answer ? "bg-green-500 text-white" : "bg-red-500 text-white")
               : picked && o === round.answer ? "bg-green-200 text-green-900 ring-4 ring-green-400"
               : "bg-white shadow ring-2 ring-ink/10 hover:ring-bleu/50"}`}>
@@ -469,80 +477,185 @@ function ChoiceRound({ round, speak, answer, locked }: any) {
   );
 }
 
-function MatchRound({ round, answer, recordItem, onSkip, canSkip }: any) {
-  // Pairs are stored [target, english]; reversed shows meaning first.
-  const leftOf = (p: any) => (round.reversed ? p[1] : p[0]);
-  const rightOf = (p: any) => (round.reversed ? p[0] : p[1]);
-  const left = useMemo(() => round.pairs.map(leftOf), [round]); // eslint-disable-line
-  const right = useMemo(() => [...round.pairs.map(rightOf)].sort(() => 0.5 - Math.random()), [round]); // eslint-disable-line
-  const [sel, setSel] = useState<string | null>(null);
-  const [donePairs, setDonePairs] = useState<Set<string>>(new Set());
-  const [wrong, setWrong] = useState<string | null>(null);
-  const [flash, setFlash] = useState<string | null>(null);
+function MatchRound({ round, speak, answer, recordItem, onSkip, canSkip }: any) {
+  // Tap the matching pairs (Dev design, 2027-01-02): big clean cards,
+  // both columns shuffled, matched pairs fade, combo + PERFECT burst.
+  // Audio variant: left cards are speaker + waveform, tap to hear.
+  const left = useMemo(() => [...round.pairs].sort(() => 0.5 - Math.random()), [round]); // eslint-disable-line
+  const right = useMemo(() => [...round.pairs].sort(() => 0.5 - Math.random()), [round]); // eslint-disable-line
+  const [sel, setSel] = useState<number | null>(null); // pair index picked on left
+  const [done, setDone] = useState<Set<number>>(new Set());
+  const [wrong, setWrong] = useState<number | null>(null);
+  const [combo, setCombo] = useState(0);
+  const [burst, setBurst] = useState(0);
   const mistakes = useRef(0);
-  function tapRight(r: string) {
-    if (!sel || donePairs.has(r)) return;
-    const pair = round.pairs.find((p: any) => leftOf(p) === sel);
-    if (pair && rightOf(pair) === r) {
-      const next = new Set(donePairs); next.add(r); setDonePairs(next); setSel(null);
+  function tapLeft(i: number) {
+    if (done.has(i)) return;
+    if (round.audio) speak(round.pairs[i][0]);
+    setSel(i);
+  }
+  function tapRight(i: number) {
+    if (sel === null || done.has(i)) return;
+    if (sel === i) {
+      const next = new Set(done); next.add(i); setDone(next); setSel(null);
+      const c = combo + 1; setCombo(c);
+      if (c >= 2) { setBurst(c); setTimeout(() => setBurst(0), 1100); }
       if (next.size === round.pairs.length) {
         (round.pairItems ?? []).forEach((it: any) => recordItem(it.targetText, it.english, "choice", true));
-        answer(true, { why: `All ${round.pairs.length} pairs found${mistakes.current ? ` — and you fixed your mistakes. That is learning!` : " — perfect!"}` });
+        answer(true, { why: mistakes.current ? "All pairs found — and you fixed your mistakes. That is learning!" : "Perfect — every pair first try!" });
       }
     } else {
-      mistakes.current += 1; setWrong(r); setSel(null); // clear the pick on a wrong pair (Dev, 2026-12-27)
-      if (pair) recordItem(pair[0], pair[1], "choice", false); // this item returns in a later lesson
+      mistakes.current += 1; setCombo(0); setWrong(i); setSel(null);
+      const pair = round.pairs[sel];
+      if (pair) recordItem(pair[0], pair[1], "choice", false);
       setTimeout(() => setWrong(null), 700);
     }
   }
   return (
-    <div>
-      <p className="mb-3 text-center font-bold text-ink/60">
-        {donePairs.size} of {round.pairs.length} pairs
+    <div className="relative">
+      {burst > 0 && (
+        <div className="perfect-burst" aria-live="polite">
+          <span>PERFECT</span><span>+2 XP</span>
+        </div>
+      )}
+      <p className="mb-4 text-center text-sm font-extrabold uppercase tracking-wide text-ink/45">
+        {combo >= 2 ? `COMBO x${combo} · ` : ""}{done.size} of {round.pairs.length} pairs
       </p>
-      <div className="grid grid-cols-2 gap-2 sm:gap-3">
-        <div className="space-y-2.5">
-          {left.map((l: string) => {
-            const isDone = round.pairs.some((p: any) => leftOf(p) === l && donePairs.has(rightOf(p)));
+      <div className="grid grid-cols-2 gap-3 sm:gap-4">
+        <div className="space-y-3 sm:space-y-4">
+          {left.map((pair: any) => {
+            const i = round.pairs.indexOf(pair);
+            const isDone = done.has(i);
             return (
-              <button key={l} disabled={isDone} onClick={() => setSel(l)}
-                className={`target block min-h-[52px] w-full rounded-2xl px-3 py-2.5 text-left text-base sm:min-h-[60px] sm:rounded-3xl sm:px-4 sm:py-3 sm:text-lg font-bold transition ${
-                  isDone ? "bg-green-100 text-green-800 opacity-70"
-                  : sel === l ? "bg-brand text-white ring-4 ring-brand/40"
-                  : flash === l ? "bg-amber-200 ring-4 ring-amber-400"
-                  : "bg-white shadow ring-2 ring-ink/10 hover:ring-bleu/50"}`}>
-                {l} {isDone ? <Icon name="check" /> : ""}
+              <button key={pair[0]} disabled={isDone} onClick={() => tapLeft(i)}
+                aria-label={round.audio ? "Listen to this word" : pair[0]}
+                className={`pair-card target block min-h-[72px] w-full px-4 py-3 text-center text-lg font-bold transition sm:min-h-[80px] sm:text-xl ${
+                  isDone ? "pair-done" : sel === i ? "pair-selected" : ""}`}>
+                {round.audio && !isDone ? (
+                  <span className="flex items-center justify-center gap-2 text-bleu">
+                    <Icon name="volume" className="h-7 w-7" />
+                    <span className="wave-bars" aria-hidden="true">{[8,16,24,16,8].map((h,k)=>(<span key={k} style={{height:h}} />))}</span>
+                  </span>
+                ) : <>{pair[0]}{isDone ? <> <Icon name="check" /></> : ""}</>}
               </button>
             );
           })}
         </div>
-        <div className="space-y-2.5">
-          {right.map((r: string) => (
-            <button key={r} disabled={donePairs.has(r)} onClick={() => tapRight(r)}
-              className={`block min-h-[52px] w-full rounded-2xl px-3 py-2.5 text-left text-base sm:min-h-[60px] sm:rounded-3xl sm:px-4 sm:py-3 sm:text-lg font-bold transition ${
-                donePairs.has(r) ? "bg-green-100 text-green-800 opacity-70"
-                : wrong === r ? "bg-red-500 text-white"
-                : flash === r ? "bg-amber-200 ring-4 ring-amber-400"
-                : "bg-bleu/10 ring-2 ring-bleu/20 hover:bg-bleu/20"}`}>
-              {r} {donePairs.has(r) ? <Icon name="check" /> : wrong === r ? <Icon name="x" /> : ""}
-            </button>
-          ))}
+        <div className="space-y-3 sm:space-y-4">
+          {right.map((pair: any) => {
+            const i = round.pairs.indexOf(pair);
+            const isDone = done.has(i);
+            return (
+              <button key={pair[1]} disabled={isDone} onClick={() => tapRight(i)}
+                className={`pair-card block min-h-[72px] w-full px-4 py-3 text-center text-lg font-bold transition sm:min-h-[80px] sm:text-xl ${
+                  isDone ? "pair-done" : wrong === i ? "pair-wrong" : ""}`}>
+                {pair[1]}{isDone ? <> <Icon name="check" /></> : wrong === i ? <> <Icon name="x" /></> : ""}
+              </button>
+            );
+          })}
         </div>
       </div>
       {onSkip && mistakes.current > 0 && (
-        <p className="mt-4 text-center">
-          <button className="btn-ghost min-h-[56px] px-6 text-lg disabled:opacity-40" disabled={!canSkip}
-            onClick={() => onSkip((round.pairItems ?? []).filter((_: any, i: number) =>
-              !donePairs.has(rightOf(round.pairs[i]))))}>
+        <div className="check-bar">
+          <button className="btn-ghost min-h-[56px] w-full text-lg disabled:opacity-40" disabled={!canSkip}
+            onClick={() => onSkip((round.pairItems ?? []).filter((_: any, i: number) => !done.has(i)))}>
             Skip →
           </button>
-        </p>
+        </div>
       )}
-      <HelpButton hint="One pair is lit up."
-        onHelp={() => {
-          const open = round.pairs.find((p: any) => !donePairs.has(rightOf(p)));
-          if (open) { setFlash(leftOf(open)); setTimeout(() => setFlash(rightOf(open)), 600); setTimeout(() => setFlash(null), 2200); }
-        }} />
+    </div>
+  );
+}
+
+function FillRound({ round, speak, answer, locked }: any) {
+  const [value, setValue] = useState("");
+  const [before, after] = String(round.prompt).split("___");
+  function check() {
+    if (!value.trim() || locked) return;
+    const ok = answersMatch(value, round.answer);
+    if (!ok) setValue("");
+    answer(ok, {
+      correctText: round.targetText ?? round.answer, english: round.english,
+      yourText: ok ? undefined : value.trim(), why: ok ? undefined : round.why,
+    });
+  }
+  return (
+    <div className="text-center">
+      <p className="mb-4 inline-block rounded-full bg-brand/10 px-4 py-1.5 text-sm font-extrabold uppercase tracking-wide text-brand">
+        Hard exercise
+      </p>
+      <div className="rounded-3xl bg-white px-5 py-6 shadow ring-2 ring-bleu/25">
+        <p className="target text-2xl leading-relaxed sm:text-3xl">
+          {before}<span className="fill-blank">{value.trim() || "…"}</span>{after}
+        </p>
+        <p className="gloss mt-3 text-lg">It means: “{round.english}”</p>
+        <button className="btn-ghost mt-4 min-h-[52px] px-5 text-base" onClick={() => speak(round.targetText, true)}>
+          <Icon name="volume" /> Hear it slow
+        </button>
+      </div>
+      <input className="input mt-4 min-h-[64px] text-center text-xl font-bold sm:text-2xl" value={value} autoFocus
+        placeholder="Type the missing word…" autoCapitalize="off" autoCorrect="off"
+        onChange={(e) => setValue(e.target.value)}
+        onKeyDown={(e) => { if (e.key === "Enter") check(); }} />
+      <div className="check-bar">
+        <button className="btn-primary min-h-[60px] w-full text-xl" disabled={locked || !value.trim()} onClick={check}>
+          Check <Icon name="check" />
+        </button>
+      </div>
+    </div>
+  );
+}
+
+function HearRound({ round, speak, answer, locked }: any) {
+  const [built, setBuilt] = useState<number[]>([]);
+  useEffect(() => { speak(round.speak); /* eslint-disable-next-line */ }, []);
+  const used = new Set(built);
+  const current = built.map((i) => round.words[i]).join(" ");
+  const answerWords = String(round.answer).split(/\s+/).length;
+  function check() {
+    if (locked || built.length !== answerWords) return;
+    const ok = answersMatch(current, round.answer);
+    if (!ok) setBuilt([]);
+    answer(ok, {
+      correctText: round.why ?? round.answer, english: round.english,
+      yourText: ok ? undefined : current,
+    });
+  }
+  return (
+    <div>
+      <div className="mb-4 flex justify-center gap-3">
+        <button onClick={() => speak(round.speak)} aria-label="Listen again"
+          className="btn-bleu min-h-[72px] min-w-[72px] rounded-3xl px-6 text-xl">
+          <Icon name="volume" className="h-8 w-8" />
+        </button>
+        <button onClick={() => speak(round.speak, true)} aria-label="Listen slowly"
+          className="btn-ghost min-h-[72px] rounded-3xl px-5 text-base">
+          <Icon name="turtle" /> Slow
+        </button>
+      </div>
+      <div className="mb-4 flex min-h-[72px] flex-wrap items-center justify-center gap-2 rounded-3xl border-[3px] border-dashed border-bleu/40 bg-paper px-3 py-3">
+        {built.length === 0 && <span className="text-lg font-bold text-ink/35">Tap the words you hear…</span>}
+        {built.map((wi, pos) => (
+          <button key={pos} disabled={locked} onClick={() => setBuilt(built.filter((_, p) => p !== pos))}
+            className="target min-h-[52px] max-w-full shrink-0 break-words rounded-2xl bg-brand px-4 py-2 text-lg font-bold text-white shadow sm:text-xl">
+            {round.words[wi]}
+          </button>
+        ))}
+      </div>
+      <div className="flex flex-wrap justify-center gap-2.5">
+        {round.words.map((w: string, i: number) => (
+          <button key={i} disabled={used.has(i) || locked} onClick={() => setBuilt([...built, i])}
+            className={`target pair-card min-h-[56px] max-w-full shrink-0 break-words px-4 py-2 text-lg font-bold transition sm:text-xl ${
+              used.has(i) ? "opacity-25" : ""}`}>
+            {w}
+          </button>
+        ))}
+      </div>
+      <div className="check-bar">
+        <button className="btn-primary min-h-[60px] w-full text-xl" disabled={locked || built.length !== answerWords} onClick={check}>
+          {built.length === answerWords ? <>Check <Icon name="check" /></> : `Tap ${answerWords} words (${built.length} of ${answerWords})`}
+        </button>
+      </div>
     </div>
   );
 }
@@ -649,7 +762,7 @@ function OrderRound({ round, speak, answer, locked }: any) {
           </button>
         ))}
       </div>
-      <button className="btn-primary mt-4 min-h-[52px] w-full text-lg sm:mt-5 sm:min-h-[60px] sm:text-xl" disabled={locked || !complete}
+      <div className="check-bar"><button className="btn-primary min-h-[60px] w-full text-xl" disabled={locked || !complete}
         onClick={() => { const ok = answersMatch(current, round.answer);
           if (!ok) setBuilt([]); // clear the answer box on incorrect (Dev, 2026-12-27)
           answer(ok, {
@@ -658,7 +771,7 @@ function OrderRound({ round, speak, answer, locked }: any) {
           why: undefined,
         }); }}>
         {complete ? "Check my sentence " : `Use all the words (${built.length} of ${round.words.length})`}
-      </button>
+      </button></div>
       {!locked && (
         <div className="mt-1">
           <HelpButton
@@ -779,9 +892,9 @@ function TypeRound({ round, answer, locked }: any) {
         placeholder="Type here…" autoCapitalize="off" autoCorrect="off"
         onChange={(e) => setValue(e.target.value)}
         onKeyDown={(e) => { if (e.key === "Enter") check(); }} />
-      <button className="btn-primary mt-3.5 min-h-[52px] w-full text-lg sm:mt-4 sm:min-h-[60px] sm:text-xl" disabled={locked || !value.trim()} onClick={check}>
-        Check <Icon name="check" /> 
-      </button>
+      <div className="check-bar"><button className="btn-primary min-h-[60px] w-full text-xl" disabled={locked || !value.trim()} onClick={check}>
+        Check <Icon name="check" />
+      </button></div>
       <HelpButton hint={`It starts with “${firstLetters}…”.`}
         onHelp={() => setValue(firstLetters)} />
     </div>

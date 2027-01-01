@@ -10,7 +10,7 @@ export default function Page() {
     setMsg(d.message || d.error || "If that email has a DeuFra account, a reset link is on its way."); }
   return (<div className="mx-auto max-w-md py-16">
     <p className="eyebrow"><Icon name="fox" /> DeuFra</p>
-    <h1 className="display mb-8 text-[1.65rem] font-extrabold leading-tight sm:text-4xl">Forgot password?</h1>
+    <h1 className="display mb-8 text-3xl font-extrabold leading-tight sm:text-4xl">Forgot password?</h1>
     <form onSubmit={submit} className="card space-y-4">
       <label className="block"><span className="mb-1 block text-sm font-bold">Email</span>
         <input className="input" type="email" placeholder="Email" value={email} onChange={(e) => setEmail(e.target.value)} required /></label>

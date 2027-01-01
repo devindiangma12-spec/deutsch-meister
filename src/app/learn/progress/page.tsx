@@ -61,7 +61,7 @@ function UnitMapCard({ lang, s }: { lang: LangCode; s: any }) {
               className="w-14 shrink-0 text-sm font-extrabold text-ink/70 hover:text-brand"
               aria-label={`${lv.label}: ${lv.done} of ${lv.total} lessons done — see on the path`}>
               {lv.level}
-              <span className="block text-[11px] font-bold text-ink/40">{lv.done}/{lv.total}</span>
+              <span className="block text-xs font-bold text-ink/40">{lv.done}/{lv.total}</span>
             </Link>
             <div className="flex flex-1 gap-1.5">
               {units.filter((u) => u.level === lv.level).map((u) => (
@@ -138,7 +138,7 @@ export default function Progress() {
   return (
     <div className="mx-auto max-w-2xl py-12">
       <p className="eyebrow"><Icon name="books" /> <Icon name={LANG_LABEL[lang].flag} /> {LANG_LABEL[lang].name} · what you learned</p>
-      <h1 className="display text-[1.65rem] font-extrabold leading-tight sm:text-4xl">Things you can do now</h1>
+      <h1 className="display text-3xl font-extrabold leading-tight sm:text-4xl">Things you can do now</h1>
 
       <div className="card card-tint mt-6 flex flex-wrap items-center gap-5">
         <Mascot size={104} lang={lang}

@@ -35,7 +35,7 @@ function LineCard({ target, english, lang, note }: { target: string; english?: s
     <div className="flex items-center gap-2.5 rounded-2xl bg-white px-4 py-3 shadow ring-2 ring-ink/5 sm:gap-3 sm:rounded-3xl sm:px-5 sm:py-4">
       <div className="min-w-0 flex-1">
         <p className="target text-xl leading-snug sm:text-2xl">{target}</p>
-        {english && <p className="gloss mt-0.5 text-[15px] sm:text-lg">“{english}”</p>}
+        {english && <p className="gloss mt-0.5 text-base sm:text-lg">“{english}”</p>}
         {note && <p className="mt-0.5 text-sm font-semibold text-ink/50">{note}</p>}
       </div>
       <span className="flex shrink-0 items-center gap-1.5">
@@ -237,7 +237,7 @@ export default function LessonView({ lesson, lang, activity, cleared, onCleared 
           </div>
         </div>
         {(cleared || lesson.completed) && (
-          <div className="mt-3.5 rounded-2xl bg-emerald-50 px-4 py-3 text-center text-[15px] font-bold text-emerald-900 sm:mt-5 sm:rounded-3xl sm:px-5 sm:py-4 sm:text-base">
+          <div className="mt-3.5 rounded-2xl bg-emerald-50 px-4 py-3 text-center text-base font-bold text-emerald-900 sm:mt-5 sm:rounded-3xl sm:px-5 sm:py-4 sm:text-base">
             Cleared!
           </div>
         )}
@@ -272,7 +272,7 @@ export default function LessonView({ lesson, lang, activity, cleared, onCleared 
           <p className="text-sm font-extrabold uppercase tracking-wide text-ink/45">{d.speaker}</p>
           <p className="target mt-0.5 text-xl leading-snug sm:text-2xl">{d.target}
             <Speak text={d.target} lang={lang} /></p>
-          <p className="gloss text-[15px] sm:text-lg">“{d.english}”</p>
+          <p className="gloss text-base sm:text-lg">“{d.english}”</p>
           {d.spoken && d.spoken !== d.target && (
             <p className="mt-1 text-sm font-semibold leading-snug text-ink/60 sm:mt-1.5 sm:text-base">
               <Icon name="chat" /> Real people say: <span className="target">{d.spoken}</span>
@@ -292,7 +292,7 @@ export default function LessonView({ lesson, lang, activity, cleared, onCleared 
         <p className="font-display text-lg font-extrabold sm:text-xl">{lesson.grammar.title}</p>
         <div className="mt-2 space-y-1.5">
           {String(lesson.grammar.plainEnglish).split(/(?<=[.!?])\s+/).filter(Boolean).map((line: string, i: number) => (
-            <p key={i} className="text-[15px] font-semibold leading-relaxed sm:text-lg">{line}</p>
+            <p key={i} className="text-base font-semibold leading-relaxed sm:text-lg">{line}</p>
           ))}
         </div>
       </div>
@@ -314,7 +314,7 @@ export default function LessonView({ lesson, lang, activity, cleared, onCleared 
     <div className="space-y-2.5">
       {lesson.practice.map((p: any, i: number) => (
         <details key={i} className="rounded-2xl bg-white px-4 py-3 shadow ring-2 ring-ink/5 sm:rounded-3xl sm:px-5 sm:py-4">
-          <summary className="cursor-pointer text-[15px] font-bold sm:text-lg">{p.prompt}
+          <summary className="cursor-pointer text-base font-bold sm:text-lg">{p.prompt}
           </summary>
           <p className="target mt-2 text-2xl">{p.answer}<Speak text={p.answer} lang={lang} /></p>
         </details>
@@ -333,7 +333,7 @@ export default function LessonView({ lesson, lang, activity, cleared, onCleared 
         const isRight = isChecked && answersMatch(given, e.answer);
         return (
           <div key={key} className="rounded-2xl bg-paper px-4 py-3 sm:rounded-3xl sm:px-5 sm:py-4">
-            <p className="text-[15px] font-bold sm:text-lg"><Icon name="point" /> {e.prompt}</p>
+            <p className="text-base font-bold sm:text-lg"><Icon name="point" /> {e.prompt}</p>
             {isChecked && (
               <div role="status" className={`mb-3 rounded-2xl px-4 py-3 ${isRight ? "bg-emerald-100" : "bg-red-100"}`}>
                 <p className="font-display text-xl font-extrabold">
@@ -396,7 +396,7 @@ export default function LessonView({ lesson, lang, activity, cleared, onCleared 
     </div>
   </div>
   {(cleared || lesson.completed) && (
-    <div className="mt-3.5 rounded-2xl bg-emerald-50 px-4 py-3 text-center text-[15px] font-bold text-emerald-900 sm:mt-5 sm:rounded-3xl sm:px-5 sm:py-4 sm:text-base">
+    <div className="mt-3.5 rounded-2xl bg-emerald-50 px-4 py-3 text-center text-base font-bold text-emerald-900 sm:mt-5 sm:rounded-3xl sm:px-5 sm:py-4 sm:text-base">
       Lesson cleared!
     </div>
   )}

@@ -46,7 +46,7 @@ export default function ChooseLanguage() {
   return (
     <div className="mx-auto max-w-3xl py-16">
       <p className="eyebrow"><Icon name="fox" /> One main language</p>
-      <h1 className="display mb-8 text-[1.65rem] font-extrabold leading-tight sm:text-4xl">What do you want to study?</h1>
+      <h1 className="display mb-8 text-3xl font-extrabold leading-tight sm:text-4xl">What do you want to study?</h1>
       <div className="grid gap-4 sm:grid-cols-2">
         {OPTIONS.map((o) => (
           <button key={o.choice} onClick={() => pick(o.choice)} disabled={busy !== null}

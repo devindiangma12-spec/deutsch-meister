@@ -21,7 +21,7 @@ export function MainLanguagePicker({
   return (
     <div className="mx-auto max-w-2xl py-12">
       <p className="eyebrow"><Icon name="fox" /> One main language</p>
-      <h1 className="display mb-2 text-[1.65rem] font-extrabold leading-tight sm:text-4xl">
+      <h1 className="display mb-2 text-3xl font-extrabold leading-tight sm:text-4xl">
         What do you want to study?
       </h1>
       <div className="grid gap-4 sm:grid-cols-2">

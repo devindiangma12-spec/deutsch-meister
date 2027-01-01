@@ -245,7 +245,7 @@ function LessonsInner() {
     <div className="mx-auto max-w-3xl py-12">
       <p className="eyebrow"><Icon name="map" /> Lessons · unit by unit</p>
       <div className="mb-2 flex flex-wrap items-center justify-between gap-3">
-        <h1 className="display text-[1.65rem] font-extrabold leading-tight sm:text-4xl">Your path, unit by unit</h1>
+        <h1 className="display text-3xl font-extrabold leading-tight sm:text-4xl">Your path, unit by unit</h1>
         {isGuest && <GuestLanguageChip lang={lang} onChange={reopenPicker} />}
       </div>
       <div className="mb-4 flex items-center gap-4">
@@ -310,7 +310,7 @@ function LessonsInner() {
                 ? "border-sky-200 bg-sky-50/60"
                 : "border-ink/[0.07] bg-white/70"}`}>
             <div className="flex flex-wrap items-center justify-between gap-3">
-              <h2 className="display text-[1.65rem] font-extrabold leading-tight sm:text-4xl">
+              <h2 className="display text-3xl font-extrabold leading-tight sm:text-4xl">
                 <span aria-hidden="true"><Icon name={g.icon} /> </span>{g.level}
                 <span className="ml-2 align-middle text-lg font-bold text-ink/50">{g.label}</span>
               </h2>

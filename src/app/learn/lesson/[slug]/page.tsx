@@ -166,17 +166,17 @@ function LessonInner() {
       </div>
       <p className="eyebrow mt-4 sm:mt-6"><Icon name="map" /> Lesson {idx + 1} of {data.total}</p>
       <h1 className="display mt-1.5 text-2xl font-extrabold leading-tight sm:mt-2 sm:text-4xl">{lesson.role}</h1>
-      <p className="mt-0.5 text-[15px] font-semibold text-ink/55 sm:mt-1 sm:text-lg">{lesson.title}</p>
+      <p className="mt-0.5 text-base font-semibold text-ink/55 sm:mt-1 sm:text-lg">{lesson.title}</p>
       {(cleared || lesson.completed) && (
-        <p className="mt-3 rounded-2xl bg-emerald-50 px-4 py-2.5 text-[15px] sm:mt-4 sm:rounded-3xl sm:px-5 sm:py-3.5 sm:text-lg font-bold text-emerald-900">
+        <p className="mt-3 rounded-2xl bg-emerald-50 px-4 py-2.5 text-base sm:mt-4 sm:rounded-3xl sm:px-5 sm:py-3.5 sm:text-lg font-bold text-emerald-900">
           <Icon name="check" /> Cleared!{following ? "" : " Great job!"}
         </p>
       )}
       {gateMsg && (
-        <p className="mt-3 rounded-2xl bg-red-50 px-4 py-2.5 text-[15px] sm:mt-4 sm:rounded-3xl sm:px-5 sm:py-3.5 sm:text-lg font-bold text-red-800">{gateMsg}</p>
+        <p className="mt-3 rounded-2xl bg-red-50 px-4 py-2.5 text-base sm:mt-4 sm:rounded-3xl sm:px-5 sm:py-3.5 sm:text-lg font-bold text-red-800">{gateMsg}</p>
       )}
       {needLogin && (
-        <p className="mt-3 rounded-2xl bg-amber-50 px-4 py-2.5 text-[15px] sm:mt-4 sm:rounded-3xl sm:px-5 sm:py-3.5 sm:text-lg font-bold text-amber-900">
+        <p className="mt-3 rounded-2xl bg-amber-50 px-4 py-2.5 text-base sm:mt-4 sm:rounded-3xl sm:px-5 sm:py-3.5 sm:text-lg font-bold text-amber-900">
           <Icon name="party" /> Cleared! <Link href="/login" className="underline">Log in</Link> to save it.
         </p>
       )}

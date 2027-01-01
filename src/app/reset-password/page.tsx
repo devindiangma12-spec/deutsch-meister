@@ -12,7 +12,7 @@ function Form() {
     if (!r.ok) { setErr(d.error || "Something went wrong."); return; } setMsg(d.message || "Password changed."); }
   return (<div className="mx-auto max-w-md py-16">
     <p className="eyebrow"><Icon name="fox" /> DeuFra</p>
-    <h1 className="display mb-8 text-[1.65rem] font-extrabold leading-tight sm:text-4xl">Set a new password</h1>
+    <h1 className="display mb-8 text-3xl font-extrabold leading-tight sm:text-4xl">Set a new password</h1>
     <form onSubmit={submit} className="card space-y-4">
       <label className="block"><span className="mb-1 block text-sm font-bold">New password</span>
         <input className="input" type="password" placeholder="Password (8+ characters)" value={password} onChange={(e) => setPassword(e.target.value)} required minLength={8} /></label>

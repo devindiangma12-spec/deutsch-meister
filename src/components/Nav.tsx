@@ -160,7 +160,7 @@ export default function Nav() {
                     </span>
                     <div className="min-w-0">
                       <p className="break-words font-extrabold leading-snug">{user.name}</p>
-                      <p className="text-[0.8rem] font-semibold leading-snug text-ink/55">
+                      <p className="text-sm font-semibold leading-snug text-ink/55">
                         {choice
                           ? `Learning ${choice === "de" ? " German" : " French"} — your main language`
                           : "Pick your main language to start"}
@@ -193,7 +193,7 @@ export default function Nav() {
                                   <Icon name={it.icon} className="h-6 w-6" />
                                 </span>
                                 <span className="min-w-0 flex-1">
-                                  <span className={`block break-words text-[0.95rem] font-extrabold leading-snug ${active ? "text-brand" : ""}`}>
+                                  <span className={`block break-words text-base font-extrabold leading-snug ${active ? "text-brand" : ""}`}>
                                     {it.label}
                                   </span>
                                 </span>

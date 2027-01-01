@@ -66,7 +66,7 @@ export default function Settings() {
   return (
     <div className="mx-auto max-w-2xl py-12">
       <p className="eyebrow"><Icon name="gear" /> Your account</p>
-      <h1 className="display mb-8 text-[1.65rem] font-extrabold leading-tight sm:text-4xl">Settings</h1>
+      <h1 className="display mb-8 text-3xl font-extrabold leading-tight sm:text-4xl">Settings</h1>
 
       <section className="card mb-6">
         <h2 className="section-title mb-3">Account</h2>

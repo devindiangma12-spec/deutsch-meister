@@ -652,3 +652,201 @@ html.dark .bg-ink.text-white { color: #0f1720; }
 .back-to-top { animation: back-to-top-heartbeat 2.6s ease-in-out infinite; }
 .back-to-top:active { transform: scale(0.94); }
 @media (prefers-reduced-motion: reduce) { .back-to-top { animation: none; } }
+
+/* ============================================================
+   UI v3 (Dev, 2027-01-02 — reel ke 5 points):
+   1) Visual hierarchy  2) 8-point grid  3) Sirf 4 font sizes
+   4) Layered glass     5) Ambient light
+   Colours (red/white/light-blue), Baloo 2/Nunito, Pip — same.
+   ============================================================ */
+:root {
+  --fs-small: 0.8125rem;   /* 13 */
+  --fs-body: 1rem;         /* 16 */
+  --fs-title: clamp(1.25rem, 3vw, 1.5rem);  /* 24 */
+  --fs-display: clamp(2rem, 6vw, 2.5rem);   /* 40 */
+  --glass: rgb(255 255 255 / 0.72);
+  --glass-strong: rgb(255 255 255 / 0.88);
+  --glass-border: rgb(255 255 255 / 0.65);
+  --glass-shadow: inset 0 1px 0 rgb(255 255 255 / 0.9), inset 0 -1px 0 rgb(2 132 199 / 0.06),
+    0 8px 24px -12px rgb(2 132 199 / 0.22), 0 24px 48px -24px rgb(15 23 42 / 0.28);
+}
+html.dark {
+  --glass: rgb(24 38 51 / 0.66);
+  --glass-strong: rgb(24 38 51 / 0.86);
+  --glass-border: rgb(125 211 252 / 0.18);
+  --glass-shadow: inset 0 1px 0 rgb(255 255 255 / 0.08),
+    0 8px 24px -12px rgb(0 0 0 / 0.5), 0 24px 48px -24px rgb(0 0 0 / 0.7);
+}
+
+/* 5) Ambient light — soft sky glow top, gentle red warmth corner,
+   pale enough for bright-light phone reading. Fixed layer so the
+   light stays while content scrolls under the glass. */
+body {
+  background-image:
+    radial-gradient(56rem 32rem at 85% -8%, rgb(56 189 248 / 0.20), transparent 62%),
+    radial-gradient(42rem 28rem at -12% 22%, rgb(220 38 38 / 0.07), transparent 60%),
+    radial-gradient(48rem 30rem at 50% 108%, rgb(125 211 252 / 0.16), transparent 64%),
+    linear-gradient(180deg, var(--bg-1) 0%, var(--bg-2) 100%);
+  background-attachment: fixed;
+}
+html.dark body {
+  background-image:
+    radial-gradient(56rem 32rem at 85% -8%, rgb(2 132 199 / 0.22), transparent 62%),
+    radial-gradient(42rem 28rem at -12% 22%, rgb(220 38 38 / 0.10), transparent 60%),
+    radial-gradient(48rem 30rem at 50% 108%, rgb(14 165 233 / 0.14), transparent 64%),
+    linear-gradient(180deg, var(--bg-1) 0%, var(--bg-2) 100%);
+}
+
+/* 1+3) Hierarchy on the 4-size scale: display > title > body > small,
+   weight + colour do the rest. Helpers pinned to the tokens. */
+body { font-size: var(--fs-body); line-height: 1.55; }
+/* .display headings carry text-3xl (title) / text-4xl (display) tokens */
+.section-title { font-size: var(--fs-title); line-height: 1.3; }
+.lede { font-size: var(--fs-body); }
+.eyebrow { font-size: var(--fs-small); }
+.stat-num { font-size: var(--fs-title); }
+.stat-label { font-size: var(--fs-small); letter-spacing: 0.08em; }
+.gloss { font-size: var(--fs-body); }
+
+/* 4) Layered glass — translucent surface, blur, bright top edge,
+   soft blue depth shadow. Cards, nav, menu, chips, inputs, tiles. */
+.card, .stat-tile, .menu-sheet, .pip-bubble {
+  background: var(--glass);
+  -webkit-backdrop-filter: blur(14px) saturate(1.5);
+  backdrop-filter: blur(14px) saturate(1.5);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--glass-shadow);
+}
+.card-tint { background: var(--glass-strong); }
+header.sticky {
+  background: var(--glass-strong) !important;
+  -webkit-backdrop-filter: blur(16px) saturate(1.6);
+  backdrop-filter: blur(16px) saturate(1.6);
+  box-shadow: inset 0 -1px 0 rgb(2 132 199 / 0.08), 0 12px 32px -20px rgb(2 132 199 / 0.35);
+}
+footer { background: var(--glass) !important; -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); }
+.chip {
+  background: var(--glass-strong);
+  -webkit-backdrop-filter: blur(10px) saturate(1.4);
+  backdrop-filter: blur(10px) saturate(1.4);
+}
+.chip-on, .chip-on-red, .chip-on-blue { -webkit-backdrop-filter: none; backdrop-filter: none; }
+.input {
+  background: var(--glass-strong);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+}
+.btn-ghost { background: var(--glass-strong); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); }
+.tab-track { background: var(--glass); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); border: 1px solid var(--glass-border); }
+.unit-banner { box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.35), 0 4px 0 rgba(20,22,31,0.22), 0 20px 36px -18px rgba(20,22,31,0.45); }
+
+/* 2) 8-point grid — padding/radius on shared surfaces snap to
+   8/16/24/32. (Layout gaps in components already use Tailwind's
+   4px-based scale; these pin the surfaces Dev sees everywhere.) */
+.card { padding: 24px; border-radius: 24px; }
+.stat-tile { padding: 16px 8px; border-radius: 16px; }
+.btn, .btn-primary, .btn-bleu, .btn-gold, .btn-ghost { padding: 8px 24px; border-radius: 16px; font-size: var(--fs-body); }
+.chip { padding: 8px 16px; font-size: var(--fs-small); }
+.input { padding: 16px; border-radius: 16px; font-size: var(--fs-body); }
+.unit-banner { padding: 16px 24px; border-radius: 24px; }
+.menu-sheet { border-radius: 24px; }
+.pip-bubble { padding: 8px 16px; border-radius: 16px; font-size: var(--fs-small); }
+@media (max-width: 640px) {
+  .card { padding: 16px; border-radius: 24px; }
+  .unit-banner { padding: 16px; }
+  body { font-size: var(--fs-body); }
+  .btn, .btn-primary, .btn-bleu, .btn-gold, .btn-ghost { font-size: var(--fs-body); padding-inline: 16px; }
+}
+
+/* ---------- Exercise design (Dev screenshots, 2027-01-02) ----------
+   Clean white big-card layout, thick top progress, Pip + speech
+   bubble, big tap cards, sticky bottom check bar. DeuFra colours
+   (red/white/light-blue) + original Pip — design language only,
+   no copied assets. */
+.exercise-shell {
+  background: var(--glass-strong);
+  -webkit-backdrop-filter: blur(16px) saturate(1.5);
+  backdrop-filter: blur(16px) saturate(1.5);
+  border: 1px solid var(--glass-border);
+  border-radius: 32px;
+  box-shadow: var(--glass-shadow);
+  padding: 24px;
+}
+@media (max-width: 640px) { .exercise-shell { padding: 16px; border-radius: 24px; } }
+.exercise-progress { height: 16px; }
+.exercise-progress > div { background: linear-gradient(180deg, #38bdf8, #0284c7); }
+.combo-pill {
+  font-family: var(--font-display); font-weight: 800; font-size: var(--fs-small);
+  color: #b91c1c; background: rgb(254 226 226 / 0.9);
+  padding: 4px 12px; border-radius: 999px; white-space: nowrap;
+  animation: pip-pop 0.3s cubic-bezier(0.34, 1.45, 0.64, 1) both;
+}
+.xp-pill {
+  display: inline-flex; align-items: center; gap: 4px;
+  font-family: var(--font-display); font-weight: 800; font-size: var(--fs-body);
+  color: #0284c7; white-space: nowrap;
+}
+.speech-bubble {
+  position: relative;
+  background: var(--surface);
+  border: 2px solid rgb(125 211 252 / 0.7);
+  border-radius: 24px;
+  padding: 16px;
+  box-shadow: 0 4px 0 rgb(14 165 233 / 0.14), 0 16px 28px -18px rgb(2 132 199 / 0.45);
+}
+.speech-bubble::before {
+  content: ""; position: absolute; left: -9px; bottom: 24px;
+  width: 16px; height: 16px; background: var(--surface);
+  border-left: 2px solid rgb(125 211 252 / 0.7);
+  border-bottom: 2px solid rgb(125 211 252 / 0.7);
+  transform: rotate(45deg); border-bottom-left-radius: 4px;
+}
+.pair-card {
+  background: var(--surface);
+  border: 2px solid rgb(var(--c-ink) / 0.12);
+  border-radius: 24px;
+  box-shadow: 0 4px 0 rgb(var(--c-ink) / 0.10);
+  transition: transform 0.12s, border-color 0.12s, background 0.12s, opacity 0.25s;
+}
+button.pair-card:hover:not(:disabled) { border-color: rgb(2 132 199 / 0.55); transform: translateY(-1px); }
+button.pair-card:active:not(:disabled) { transform: translateY(2px); box-shadow: 0 1px 0 rgb(var(--c-ink) / 0.10); }
+.pair-selected {
+  background: rgb(224 242 254 / 0.95) !important;
+  border-color: #0284c7 !important; color: #075985;
+  box-shadow: 0 4px 0 #075985 !important;
+}
+.pair-done { opacity: 0.38; background: rgb(220 252 231 / 0.7) !important; border-color: rgb(34 197 94 / 0.4) !important; box-shadow: none !important; }
+.pair-wrong { background: #dc2626 !important; color: #fff !important; border-color: #991b1b !important; animation: pair-shake 0.4s ease-in-out; }
+@keyframes pair-shake { 0%,100% { transform: translateX(0); } 25% { transform: translateX(-5px); } 75% { transform: translateX(5px); } }
+.wave-bars { display: inline-flex; align-items: center; gap: 3px; }
+.wave-bars span { width: 4px; border-radius: 999px; background: #0284c7; }
+.perfect-burst {
+  position: absolute; inset: 0; z-index: 20; pointer-events: none;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  font-family: var(--font-display); font-weight: 800; line-height: 1.05;
+  color: #fff; font-size: var(--fs-display); text-align: center;
+  text-shadow: 0 3px 0 #b45309, 0 6px 0 rgb(180 83 9 / 0.55), 0 14px 28px rgb(180 83 9 / 0.45);
+  -webkit-text-stroke: 2px #f59e0b;
+  animation: perfect-pop 1.1s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+@keyframes perfect-pop {
+  0% { opacity: 0; transform: scale(0.6) rotate(-4deg); }
+  22% { opacity: 1; transform: scale(1.12) rotate(2deg); }
+  40% { transform: scale(1) rotate(0); }
+  78% { opacity: 1; }
+  100% { opacity: 0; transform: scale(1.04) translateY(-10px); }
+}
+.fill-blank {
+  display: inline-block; min-width: 5ch; padding: 0 8px;
+  border-bottom: 4px solid #dc2626; color: #b91c1c; text-align: center;
+}
+.check-bar {
+  position: sticky; bottom: 16px; z-index: 30; margin-top: 24px;
+  background: var(--glass-strong);
+  -webkit-backdrop-filter: blur(14px) saturate(1.5);
+  backdrop-filter: blur(14px) saturate(1.5);
+  border: 1px solid var(--glass-border);
+  border-radius: 24px; padding: 8px;
+  box-shadow: 0 16px 36px -16px rgb(15 23 42 / 0.35);
+}
+@media (prefers-reduced-motion: reduce) { .perfect-burst, .pair-wrong, .combo-pill { animation: none; } }

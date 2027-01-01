@@ -248,6 +248,8 @@ export function annotateRound(round: Round): Round {
     : (round.targetText ?? round.answer);
   const form: ReviewForm = round.kind === "choice"
     ? (round.instruction.startsWith("Listen") ? "listen" : "choice")
+    : round.kind === "fill" ? "type"
+    : round.kind === "hear" ? "listen"
     : round.kind;
   return { ...round, targetText, itemKey: itemKeyFor(targetText), form };
 }

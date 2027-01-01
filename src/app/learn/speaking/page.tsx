@@ -590,7 +590,7 @@ function SpeakingInner() {
     <div className="mx-auto max-w-2xl py-6 sm:py-10">
       <p className="eyebrow"> Voice call · {LANG_LABEL[lang].name}</p>
       <div className="mb-2 flex flex-wrap items-center justify-between gap-3">
-        <h1 className="display text-[1.65rem] font-extrabold leading-tight sm:text-4xl">{T.title} <Icon name={LANG_LABEL[lang].flag} /></h1>
+        <h1 className="display text-3xl font-extrabold leading-tight sm:text-4xl">{T.title} <Icon name={LANG_LABEL[lang].flag} /></h1>
         {isGuest && <GuestLanguageChip lang={lang} onChange={reopenPicker} />}
       </div>
 

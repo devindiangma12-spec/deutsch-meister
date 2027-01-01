@@ -44,7 +44,7 @@ export default function Home() {
           <Mascot size={168} mood="happy" message="Hi! I'm Pip, your learning buddy" />
         </div>
         <p className="eyebrow relative"><Icon name="flag-de" /> German · <Icon name="flag-fr" /> French · taught in English</p>
-        <h1 className="display relative mx-auto mt-5 max-w-3xl text-[2rem] leading-[1.08] sm:text-6xl">
+        <h1 className="display relative mx-auto mt-5 max-w-3xl text-4xl">
           Learn German or French,{" "}
           <span className="grad-text">one honest lesson</span> at a time.
         </h1>

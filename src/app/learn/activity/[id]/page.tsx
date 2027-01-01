@@ -59,7 +59,7 @@ function ActivityInner() {
     <div className="mx-auto max-w-2xl py-8 sm:py-12">
       {backBtn}
       <p className="eyebrow mt-6"><Icon name="game" /> Fun activity · +10 XP</p>
-      <h1 className="display mt-2 text-[1.65rem] font-extrabold leading-tight sm:text-4xl"><Icon name={activity.icon} /> {activity.title}</h1>
+      <h1 className="display mt-2 text-3xl font-extrabold leading-tight sm:text-4xl"><Icon name={activity.icon} /> {activity.title}</h1>
       {locked ? (
         <div className="card mt-6 text-center">
           <div className="mb-2 flex justify-center">

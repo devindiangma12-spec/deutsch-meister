@@ -36,7 +36,9 @@ export type RoundMeta = {
 };
 export type Round = RoundMeta & (
   | { kind: "choice"; instruction: string; prompt: string; speak?: string; options: string[]; answer: string; why?: string }
-  | { kind: "match"; instruction: string; pairs: [string, string][] }
+  | { kind: "match"; instruction: string; pairs: [string, string][]; audio?: boolean }
+  | { kind: "fill"; instruction: string; prompt: string; answer: string; why?: string }
+  | { kind: "hear"; instruction: string; prompt: string; speak: string; words: string[]; answer: string; why?: string }
   | { kind: "order"; instruction: string; prompt: string; words: string[]; answer: string; why?: string }
   | { kind: "flip"; instruction: string; pairs: [string, string][] }
   | { kind: "speak"; instruction: string; prompt: string; say: string; english: string }
@@ -182,7 +184,7 @@ export function varyLine(
   const nouns = pool.map((w) => ({ w, a: articleOf(w.word, lang) })).filter((x) => x.a);
   for (const { w, a } of seeded(nouns, seed)) {
     const bare = a!.noun;
-    if (!new RegExp(`\\b${bare.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\b`).test(target)) continue;
+    if (!new RegExp(`\b${bare.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\b`).test(target)) continue;
     if (target.includes(`l'${bare}`) || target.includes(`l’${bare}`)) continue; // elision frame
     const core = glossCore(w.english);
     if (!core || core.includes(" ") || !new RegExp(`\\b${core.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\b`, "i").test(english)) continue;
@@ -197,7 +199,7 @@ export function varyLine(
     if (!swaps.length) continue;
     const swap = pick(swaps, 1, seed + 3)[0];
     return {
-      target: target.replace(new RegExp(`\\b${bare.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\b`), swap.a!.noun),
+      target: target.replace(new RegExp(`\b${bare.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\b`), swap.a!.noun),
       english: english.replace(new RegExp(`\\b${core.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\b`, "i"),
         glossCore(swap.w.english)),
     };
@@ -214,20 +216,54 @@ export function clozeRound(
   const nouns = pool.map((w) => ({ w, a: articleOf(w.word, lang) })).filter((x) => x.a);
   for (const { w, a } of seeded(nouns, seed)) {
     const bare = a!.noun;
-    if (!new RegExp(`\\b${bare.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\b`).test(line.target)) continue;
+    if (!new RegExp(`\b${bare.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\b`).test(line.target)) continue;
     const sameArticle = nouns.filter((x) => x.a!.article === a!.article && x.a!.noun !== bare);
     if (sameArticle.length < 3) continue;
     const wrong = pickUniqueOptions(seeded(sameArticle, seed + 5).map((x) => x.a!.noun), 3, bare);
     return {
       kind: "choice", varied: true,
       instruction: "New twist! Complete the sentence.",
-      prompt: `${line.target.replace(new RegExp(`\\b${bare.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\b`), "___")}  (“${line.english}”)`,
+      prompt: `${line.target.replace(new RegExp(`\b${bare.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\b`), "___")}  (“${line.english}”)`,
       options: seeded([bare, ...wrong], seed + 6), answer: bare,
       english: line.english, targetText: line.target,
       why: `The full sentence is “${line.target}” — “${line.english}”.`,
     };
   }
   return null;
+}
+
+/** Hard fill-the-blank (Dev, 2027-01-02): same taught sentence,
+ *  missing taught noun, NO options — type it from memory. */
+export function fillRound(
+  line: VariedLine, pool: Card[], lang: LangCode, seed: number,
+): Round | null {
+  const nouns = pool.map((w) => ({ w, a: articleOf(w.word, lang) })).filter((x) => x.a);
+  for (const { w, a } of seeded(nouns, seed)) {
+    const bare = a!.noun;
+    if (!new RegExp(`\b${bare.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\b`).test(line.target)) continue;
+    return {
+      kind: "fill", varied: true,
+      instruction: "Hard one! Fill the blank.",
+      prompt: line.target.replace(new RegExp(`\b${bare.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\b`), "___"),
+      answer: bare, english: line.english, targetText: line.target,
+      why: `The full sentence is “${line.target}” — “${line.english}”.`,
+    };
+  }
+  // Fallback: blank any taught content word in the sentence.
+  const strip = (t: string) => t.replace(/[^\p{L}'-]/gu, "");
+  const tokens = line.target.replace(/[.!?]+$/, "").split(/\s+/);
+  const taught = new Set(pool.flatMap((w) =>
+    w.word.replace(/^(der|die|das|le|la|les|l')\s+/i, "").split(/\s+/).map((t) => strip(t).toLowerCase())));
+  const candidates = tokens.slice(1).map(strip).filter((t) => t.length >= 3 && taught.has(t.toLowerCase()));
+  if (!candidates.length) return null;
+  const answer = pick(candidates.sort((a, b) => b.length - a.length).slice(0, 3), 1, seed)[0];
+  return {
+    kind: "fill", varied: true,
+    instruction: "Hard one! Fill the blank.",
+    prompt: line.target.replace(new RegExp(`\\b${answer.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\b`), "___"),
+    answer, english: line.english, targetText: line.target,
+    why: `The full sentence is “${line.target}” — “${line.english}”.`,
+  };
 }
 
 const activitiesCache = new Map<LangCode, Activity[]>();
@@ -523,8 +559,8 @@ export function lessonActivityFor(
     });
   // Matching ×2 + memory flip ×1
   if (roleIdx < 6 || roleIdx === 11) {
-    rounds.push({ kind: "match", instruction: "Match the pairs.", pairs: uniquePairs(pool, 5, seed + 4) });
-    rounds.push({ kind: "match", instruction: "Match the pairs.", reversed: true, pairs: uniquePairs(pool, 5, seed + 5) });
+    rounds.push({ kind: "match", instruction: "Tap the matching pairs.", pairs: uniquePairs(pool, 4, seed + 4) });
+    rounds.push({ kind: "match", audio: true, instruction: "Listen. Tap the matching pairs.", pairs: uniquePairs(pool, 4, seed + 5) });
     rounds.push({ kind: "flip", instruction: "Find the pairs.", pairs: uniquePairs(pool, 4, seed + 6) });
   }
   // Choosing ×4 — meaning both directions
@@ -560,6 +596,25 @@ export function lessonActivityFor(
     const c = clozeRound(l, pool, lang, seed + 80 + i);
     if (c) rounds.push(c);
   });
+  // Hard fill-the-blank ×2 — type the missing taught word, no options
+  pick(lines, Math.min(6, lines.length), seed + 12).forEach((l: any, i: number) => {
+    if (rounds.filter((r) => r.kind === "fill").length >= 2) return;
+    const f = fillRound(l, pool, lang, seed + 120 + i);
+    if (f) rounds.push(f);
+  });
+  // Tap what you hear ×2 — audio sentence, word bank with extra words
+  pick(sentences, 2, seed + 13).forEach((line: any, i: number) => {
+    const words = line.target.replace(/[.!?]+$/, "").split(/\s+/)
+      .filter((w: string) => /[\p{L}\d]/u.test(w));
+    const clean = words.join(" ");
+    const extras = pickUniqueOptions(
+      seeded(pool, seed + 140 + i).map((w) => w.word.replace(/^(der|die|das|le|la|les|l')\s+/i, "").split(/\s+/)[0]),
+      3, words.join(" ")).filter((w) => !words.some((x: string) => normOption(x) === normOption(w)));
+    rounds.push({ kind: "hear", instruction: "Tap what you hear.",
+      prompt: "Listen, then tap the words in order.", speak: line.target,
+      english: line.english, targetText: line.target,
+      words: seeded([...words, ...extras], seed + 150 + i), answer: clean, why: line.target });
+  });
   // Typing ×3 — write the word (short taught items only)
   pick(pool.filter((w) => w.word.split(/\s+/).length <= 3), flavour.type, seed + 10).forEach((w) => rounds.push({
     kind: "type", instruction: `Type this word in ${lang === "de" ? "German" : "French"}.`,
@@ -594,8 +649,16 @@ export function lessonActivityFor(
   }
   // 70/30 task rule: 17 recent + 7 earlier (of 24) when earlier
   // lessons exist; early lessons use what's available (mostly recent).
-  const recentRounds = seeded(rounds, seed).slice(0, earlierLines.length >= 7 ? 17 : 24)
-    .map((r) => ({ ...r, band: "recent" as const }));
+  const recentCount = earlierLines.length >= 7 ? 17 : 24;
+  const mustHave: Round[] = [];
+  for (const pred of [
+    (r: Round) => r.kind === "match" && !r.audio,
+    (r: Round) => r.kind === "match" && !!r.audio,
+    (r: Round) => r.kind === "fill",
+    (r: Round) => r.kind === "hear",
+  ]) { const hit = rounds.find((r) => pred(r) && !mustHave.includes(r)); if (hit) mustHave.push(hit); }
+  const recentRounds = [...mustHave, ...seeded(rounds.filter((r) => !mustHave.includes(r)), seed)]
+    .slice(0, recentCount).map((r) => ({ ...r, band: "recent" as const }));
   const earlierRounds: Round[] = [];
   if (earlierLines.length >= 7) {
     const chosen = pick(earlierLines, 7, seed + 500);
