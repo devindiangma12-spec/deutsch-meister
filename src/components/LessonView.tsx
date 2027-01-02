@@ -93,7 +93,6 @@ function RoleTaskCard({ task, lang, hideLines }: { task: any; lang: Lang; hideLi
   return (
     <section aria-label={task.title} className="mt-5 rounded-2xl bg-bleu/10 p-3 ring-2 ring-bleu/25 sm:mt-7 sm:rounded-3xl sm:p-5">
       <p className="font-display text-xl font-extrabold sm:text-2xl"><Icon name={task.icon} /> {task.title}</p>
-      {task.orderLabel && <p className="mt-1 text-sm font-bold text-ink/45">{task.orderLabel}</p>}
 
       {!hideLines && task.lines?.length > 0 && (
         <div className="mt-4 space-y-2.5">
@@ -131,6 +130,16 @@ function RoleTaskCard({ task, lang, hideLines }: { task: any; lang: Lang; hideLi
 
       {q && (
         <div className="mt-4 rounded-2xl bg-white px-4 py-3 shadow ring-2 ring-ink/5 sm:rounded-3xl sm:px-5 sm:py-4">
+          {task.kind === "listening" && task.listenText && (
+            <div className="mb-3 flex flex-wrap items-center gap-2.5">
+              <button type="button" aria-label="Listen to this line"
+                className="btn-bleu min-h-[56px] px-6 text-lg"
+                onClick={() => speakText(task.listenText, lang, { rate: 0.85 })}>
+                <Icon name="volume" /> Tap speaker — listen to this line
+              </button>
+              <SlowReplay text={task.listenText} lang={lang} />
+            </div>
+          )}
           <p className="text-lg font-bold"><Icon name="point" /> {q.prompt}</p>
           {(picked || typedChecked !== null) && (
             <div role="status" className={`mb-3 rounded-2xl px-4 py-3 ${

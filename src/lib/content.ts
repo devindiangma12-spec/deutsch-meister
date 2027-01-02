@@ -131,7 +131,7 @@ export type RoleTask = {
   kind: "onramp" | "dialogue" | "grammar" | "listening" | "words" | "mission" | "review" | "dictation" | "speaking" | "reading" | "writing" | "combos" | "mastery" | "boss";
   icon: string; title: string; instruction: string;
   lines?: { speaker?: string; target: string; english?: string }[];
-  orderLabel?: string;
+  listenText?: string;
   question?: { prompt: string; options?: string[]; answer: string; explanation?: string; typeIt?: boolean };
   writingPrompt?: string; model?: string; modelEnglish?: string; keywords?: string[];
   speakPrompt?: string; checklist?: string[];
@@ -350,14 +350,13 @@ export function buildRoleTask(lang: LangCode, u: any, ui: number, ri: number): R
       // and order of dialogue lines differ from unit to unit.
       const start = dialogue.length ? (ui * 2 + 1) % dialogue.length : 0;
       const lines = teachSentencesFor(u, ri);
-      const order = lines.map((l: any) => dialogue.findIndex((d: any) => d.target === l.target) + 1).filter((n: number) => n > 0).join(" → ");
       const focus = lines[1] ?? lines[0];
       return {
         kind: "listening", icon: "headphones", title: "Listening challenge — ears first!",
-        instruction: "Do NOT read first. Press play, listen to the whole talk, then answer. Open the words only after you tried.",
-        lines, orderLabel: `Talk order in this unit: lines ${order}`,
+        instruction: "Tap the speaker, listen to the line, then choose what it means.",
+        lines, listenText: focus?.target,
         question: focus ? { ...meaningQuestion(dialogue, focus, ui + 2),
-          prompt: "You heard the talk. What does the second line you heard mean?" } : undefined,
+          prompt: "What does the line you just heard mean?" } : undefined,
       };
     }
     case 3: return {
