@@ -26,7 +26,13 @@ import { migrateLegacyChoice, isLanguageChoice, type LanguageChoice } from "./ch
  * on mobile = delete the stored token (stateless token, like cookie).
  */
 
-const SECRET = process.env.SESSION_SECRET || "dev-only-insecure-secret-change-me";
+// Fail closed: in production a missing SESSION_SECRET must never fall back
+// to a known default (anyone could forge sessions). Dev-only fallback keeps
+// local work running; production without the secret cannot sign or verify.
+function sessionSecret(): string | null {
+  if (process.env.SESSION_SECRET) return process.env.SESSION_SECRET;
+  return process.env.NODE_ENV === "production" ? null : "dev-only-insecure-secret-change-me";
+}
 const COOKIE = "dm_session";
 const MAX_AGE = 60 * 60 * 24 * 30; // 30 days
 
@@ -55,7 +61,9 @@ export function verifyPassword(password: string, stored: string): boolean {
 }
 
 function sign(payload: string): string {
-  return crypto.createHmac("sha256", SECRET).update(payload).digest("base64url");
+  const secret = sessionSecret();
+  if (!secret) throw new Error("SESSION_SECRET is not set in production");
+  return crypto.createHmac("sha256", secret).update(payload).digest("base64url");
 }
 
 export function issueToken(claims: {
@@ -105,6 +113,9 @@ export async function refreshSessionClaims(user: SessionUser, patch: Partial<Pic
     name: patch.name ?? user.name,
     email: patch.email ?? user.email,
     languageChoice: patch.languageChoice !== undefined ? patch.languageChoice : user.languageChoice,
+    // Carry sessionVersion: dropping it made password-reset invalidation
+    // bypassable after a language change.
+    sv: user.sessionVersion ?? 0,
   });
 }
 
@@ -128,7 +139,8 @@ async function parseCookie() {
   if (!raw) return null;
   const [payload, sig] = raw.split(".");
   if (!payload || !sig) return null;
-  const expected = sign(payload);
+  let expected: string;
+  try { expected = sign(payload); } catch { return null; }
   // Constant-time compare; lengths must match first.
   if (sig.length !== expected.length ||
       !crypto.timingSafeEqual(Buffer.from(sig), Buffer.from(expected))) return null;
@@ -155,6 +167,10 @@ export async function currentUser(): Promise<SessionUser | null> {
       const u: any = await User.findById(claims.uid).select("sessionVersion").lean();
       if (!u || (u.sessionVersion ?? 0) !== claims.sv) return null;
     } catch { return null; }
+  } else {
+    // Token without sessionVersion (pre-fix language-change cookie or legacy):
+    // verify against DB and upgrade; never trust it on claims alone.
+    return currentUserDb();
   }
   if (typeof claims.name === "string" && typeof claims.email === "string") {
     return {
@@ -164,6 +180,7 @@ export async function currentUser(): Promise<SessionUser | null> {
       languageChoice: isLanguageChoice(claims.languageChoice) ? claims.languageChoice : null,
       xp: null,
       streak: null,
+      sessionVersion: claims.sv,
     };
   }
   return currentUserDb(); // legacy cookie: DB once + upgrade inside
@@ -182,6 +199,7 @@ export async function currentUserDb(): Promise<SessionUser | null> {
     const user: any = await User.findById(claims.uid).select("-passwordHash").lean();
     if (!user) return null;
     if (typeof claims.sv === "number" && (user.sessionVersion ?? 0) !== claims.sv) return null;
+    if (typeof claims.sv !== "number" && (user.sessionVersion ?? 0) > 0) return null; // pre-fix token after a reset
     // Legacy "both" accounts migrate once to their most recently used
     // language as the single main language (progress per language kept).
     const languageChoice = migrateLegacyChoice(user);

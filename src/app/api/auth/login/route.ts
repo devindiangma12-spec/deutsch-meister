@@ -10,6 +10,7 @@ export async function POST(req: Request) {
   const body = await req.json().catch(() => ({}));
   const email = typeof body?.email === "string" ? body.email : "";
   const password = typeof body?.password === "string" ? body.password : "";
+  if (email.length > 254 || password.length > 128) return NextResponse.json({ error: "Wrong email or password." }, { status: 401 });
   await connectDb();
   const user = await User.findOne({ email: email.toLowerCase() });
   if (!user || !verifyPassword(password ?? "", user.passwordHash)) {

@@ -16,8 +16,8 @@ export async function POST(req: Request) {
   const email = typeof body?.email === "string" ? body.email.trim().toLowerCase() : "";
   const password = typeof body?.password === "string" ? body.password : "";
   const languageChoice = body?.languageChoice === "fr" ? "fr" : body?.languageChoice === "de" ? "de" : null;
-  if (!name.trim() || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || password.length < 8) {
-    return NextResponse.json({ error: "Name, a valid email and a password of 8+ characters are required." }, { status: 400 });
+  if (!name.trim() || name.trim().length > 80 || email.length > 254 || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || password.length < 8 || password.length > 128) {
+    return NextResponse.json({ error: "Name (max 80 chars), a valid email and a password of 8-128 characters are required." }, { status: 400 });
   }
   if (isDisposableEmail(email)) {
     return NextResponse.json({ error: "Please use your real email address — temporary email services are not accepted." }, { status: 400 });

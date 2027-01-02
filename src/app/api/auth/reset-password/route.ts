@@ -11,7 +11,7 @@ export async function POST(req: Request) {
   const body = await req.json().catch(() => ({}));
   const token = typeof body?.token === "string" ? body.token : "";
   const password = typeof body?.password === "string" ? body.password : "";
-  if (password.length < 8) return NextResponse.json({ error: "Password must be 8+ characters." }, { status: 400 });
+  if (password.length < 8 || password.length > 128) return NextResponse.json({ error: "Password must be 8-128 characters." }, { status: 400 });
   if (!token) return NextResponse.json({ error: "This reset link is not valid. Ask for a new one." }, { status: 400 });
   await connectDb();
   const tokenHash = crypto.createHash("sha256").update(token).digest("hex");
