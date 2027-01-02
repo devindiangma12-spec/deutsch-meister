@@ -307,7 +307,7 @@ export default function ActivityGame({
           </div>
         ) : (
         <div className="rounded-3xl bg-emerald-50 px-5 py-6 text-center">
-          <p className="flex justify-center gap-1" aria-hidden="true">{Array.from({length: Math.max(1, starCount)}).map((_,i)=><Icon key={i} name="star" className="h-9 w-9" />)}</p>
+          <p className="flex justify-center gap-1" aria-label={`${starCount} of 3 stars`}>{Array.from({length: 3}).map((_,i)=><span key={i} className={i < starCount ? "text-amber-400" : "text-ink/20"}><Icon name="star" className="h-10 w-10" /></span>)}</p>
           <p className="font-display mt-2 text-2xl font-extrabold text-emerald-900">
             {isBoss ? ` Boss beaten! ${firstScore} of ${total} first-try `
               : `All ${total - skipped} right — cleared! `}

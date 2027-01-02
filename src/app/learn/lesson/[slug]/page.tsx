@@ -27,7 +27,6 @@ function LessonInner() {
   const [data, setData] = useState<any>(null);
   const [activity, setActivity] = useState<any>(null);
   const [cleared, setCleared] = useState(false);
-  const [nextSlug, setNextSlug] = useState<string | null>(null);
   const [needLogin, setNeedLogin] = useState(false);
   const [gateMsg, setGateMsg] = useState("");
 
@@ -40,6 +39,12 @@ function LessonInner() {
       .then((r) => r.json()).then((a) => setActivity(a.activity ?? null)).catch(() => {});
   }, [slug, slugLang]);
   useEffect(() => { if (ready && !needsPick) load(); }, [load, ready, needsPick]);
+  useEffect(() => {
+    if (data?.lesson?.completed && !cleared) {
+      const t = setTimeout(() => router.push(`/learn/lessons?lang=${slugLang}#lesson-${slug}`), 1800);
+      return () => clearTimeout(t);
+    }
+  }, [data, cleared, router, slug, slugLang]);
 
   if (!ready) return <Skeleton variant="lesson" label="Loading your lesson" />;
   if (needsPick) return <MainLanguagePicker onPick={pick} current={isGuest ? lang : null} />;
@@ -99,15 +104,14 @@ function LessonInner() {
     const d = await r.json().catch(() => ({}));
     if (!r.ok) { setGateMsg(d.error ?? "Not cleared yet."); return; }
     setCleared(true);
-    setNextSlug(d.nextLesson ?? following?.slug ?? null);
-    load();
+    // Dev: no Next button — celebrate briefly, then back to the ramp.
+    setTimeout(() => router.push(backHref), 2600);
   }
 
   // Completed lesson can never be repeated (Dev, 2026-12-28): tapping a
   // done circle shows Completed and sends the learner forward to the
   // next lesson. Review/mistake-review stays separate and keeps working.
   if (lesson.completed && !cleared) {
-    const goSlug = data.nextLesson ?? following?.slug ?? null;
     return (
       <div className="mx-auto max-w-2xl py-12">
         {backBtn}
@@ -119,14 +123,7 @@ function LessonInner() {
           <p className="mb-5 text-lg font-semibold text-ink/60">
             {lesson.unit} · {lesson.role} — done. Keep moving forward!
           </p>
-          {goSlug ? (
-            <Link href={`/learn/lesson/${encodeURIComponent(goSlug)}`}
-              className="btn-primary inline-block min-h-[60px] px-8 py-3 text-xl">
-              <Icon name="play" /> Go to my next lesson
-            </Link>
-          ) : (
-            <p className="text-lg font-bold text-emerald-800">Whole path completed. Amazing!</p>
-          )}
+          <p className="text-lg font-bold text-emerald-800">Back to your path…</p>
         </div>
       </div>
     );
@@ -186,20 +183,6 @@ function LessonInner() {
           cleared={cleared} onCleared={onCleared} />
       </div>
 
-      <div className="mt-4 flex flex-nowrap items-stretch gap-2 sm:mt-6 sm:flex-wrap sm:gap-3">
-        {backBtn}
-        {(cleared || lesson.completed) && following && (
-          <Link href={`/learn/lesson/${encodeURIComponent(nextSlug ?? following.slug)}`}
-            className="btn-primary min-h-[52px] min-w-0 flex-1 px-4 py-2.5 text-center text-base sm:min-h-[60px] sm:px-8 sm:py-3 sm:text-xl">
-            Next lesson <Icon name="play" /> {following.role}
-          </Link>
-        )}
-        {!cleared && !lesson.completed && following && (
-          <span className="inline-flex min-h-[52px] min-w-0 flex-1 items-center justify-center gap-1.5 rounded-full bg-ink/5 px-3 text-center text-sm font-bold text-ink/45 sm:min-h-[60px] sm:px-6 sm:text-base">
-            <Icon name="lock" /> <span>Locked</span>
-          </span>
-        )}
-      </div>
     </div>
   );
 }
