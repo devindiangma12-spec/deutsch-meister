@@ -165,7 +165,7 @@ function SpeakingInner() {
     micDenied: " Microphone blocked.",
     micNone: " No microphone found.",
     micUnsupported: " Speech recognition doesn't work in this browser.",
-    micNoSpeech: " Heard nothing.",
+    micNoSpeech: "Heard nothing — hold the mic and speak again.",
     youSaid: "You:",
   };
 
@@ -483,7 +483,7 @@ function SpeakingInner() {
     const SR = (window as any).SpeechRecognition || (window as any).webkitSpeechRecognition;
     if (!SR) { setMicError(T.micUnsupported); setShowType(true); return false; }
     cancelSpeech(); // interrupting Pip is always allowed
-    setMicError("");
+    setMicError(""); setScore(null); // new attempt: never show last turn stars
     finalRef.current = ""; interimRef.current = ""; setLiveText("");
     wantListenRef.current = true;
     const rec = new SR();
@@ -510,7 +510,7 @@ function SpeakingInner() {
         wantListenRef.current = false; setLocked(false); setCall("idle");
         setMicError(T.micNone); setShowType(true);
       } else if (e.error === "no-speech" && !lockedRef.current) {
-        setMicError(T.micNoSpeech);
+        setScore(null); setMicError(T.micNoSpeech);
       }
       // network/aborted: onend decides (restart if still wanted)
     };
@@ -535,12 +535,12 @@ function SpeakingInner() {
     if (send) {
       setLiveText("");
       if (text) replyRef.current(text, true);
-      else setMicError(T.micNoSpeech);
+      else { setScore(null); setMicError(T.micNoSpeech); }
     }
   }
   function onMicDown(e: React.PointerEvent) {
     e.preventDefault();
-    (e.target as HTMLElement).setPointerCapture?.(e.pointerId);
+    e.currentTarget.setPointerCapture?.(e.pointerId);
     if (locked) { setLocked(false); stopListening(true); return; } // tap while locked = send
     if (done) return; // even while Pip speaks/thinks, holding the mic interrupts
     holdStartY.current = e.clientY;
@@ -587,7 +587,7 @@ function SpeakingInner() {
   if (!ready) return <Skeleton variant="speaking" label="Loading speaking practice" />;
   if (needsPick) return <MainLanguagePicker onPick={pick} current={isGuest ? lang : null} />;
   return (
-    <div className="mx-auto max-w-2xl py-6 sm:py-10">
+    <div className="mx-auto max-w-2xl select-none py-6 [-webkit-touch-callout:none] sm:py-10">
       <p className="eyebrow"> Voice call · {LANG_LABEL[lang].name}</p>
       <div className="mb-2 flex flex-wrap items-center justify-between gap-3">
         <h1 className="display text-3xl font-extrabold leading-tight sm:text-4xl">{T.title} <Icon name={LANG_LABEL[lang].flag} /></h1>
@@ -627,7 +627,8 @@ function SpeakingInner() {
       </div>
 
       {/* ===== Voice-call stage: Pip large in the centre ===== */}
-      <div className="card relative overflow-hidden !px-4 !py-6 text-center sm:!px-8">
+      <div className="card relative select-none overflow-hidden !px-4 !py-6 text-center [-webkit-touch-callout:none] sm:!px-8"
+        onContextMenu={(e) => e.preventDefault()}>
         {done && <Confetti />}
         <div className="flex justify-center">
           <Mascot size={210} lang={lang} mood={mood} talking={call === "speaking"}
@@ -655,7 +656,7 @@ function SpeakingInner() {
             {T.youSaid} {liveText || "…"}
           </p>
         )}
-        {score && call !== "listening" && (
+        {score && !micError && call !== "listening" && (
           <div className="mx-auto mt-3 max-w-md rounded-2xl bg-sky-50 px-4 py-3 ring-2 ring-bleu/15"
             role="status" aria-label={`Speaking score: ${score.stars} of 5 stars`}>
             <p className="text-xs font-extrabold uppercase tracking-wide text-bleu">Your speaking stars</p>
@@ -719,7 +720,7 @@ function SpeakingInner() {
               <span className="w-12" aria-hidden="true" />
               <button
                 type="button"
-                className="mic-btn"
+                className="mic-btn touch-none select-none [-webkit-touch-callout:none]"
                 data-live={call === "listening" && !locked}
                 data-locked={locked}
                 aria-label={T.hold}
@@ -764,7 +765,7 @@ function SpeakingInner() {
             </button>
             {showType && (
               <form className="mx-auto mt-2 flex max-w-md gap-2" onSubmit={(e) => { e.preventDefault(); reply(input); }}>
-                <input className="input flex-1" value={input} onChange={(e) => setInput(e.target.value)}
+                <input className="input flex-1 select-text" value={input} onChange={(e) => setInput(e.target.value)}
                   placeholder={`Reply in ${LANG_LABEL[lang].name}…`} />
                 <button className="btn-primary" type="submit">{T.send}</button>
               </form>
